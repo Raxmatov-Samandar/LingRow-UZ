@@ -1033,7 +1033,7 @@ function DtmDocCard({ doc, onRemove }: { doc: DtmDocument; onRemove: () => void 
 
 // ───────────────────────── Lessons ─────────────────────────
 
-const LEVELS: LessonLevel[] = ['beginner', 'intermediate', 'advanced', 'mastery']
+const LEVELS: LessonLevel[] = ['beginner', 'elementary', 'intermediate', 'advanced']
 const KINDS:  LessonKind[]  = ['video', 'reading', 'speaking', 'writing', 'quiz']
 
 function LessonsTab() {

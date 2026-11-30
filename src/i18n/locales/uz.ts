@@ -136,9 +136,10 @@ export const uz: Translation = {
     },
     level: {
       title: "Hozirgi darajangiz qanday?",
-      beginner: 'Boshlang\'ich',
-      intermediate: "O'rta",
-      advanced: 'Yuqori',
+      beginner: 'Beginner (A1)',
+      elementary: 'Elementary (A2)',
+      intermediate: 'Intermediate (B1–B2)',
+      advanced: 'Advanced (C1)',
       mastery: 'Mukammal',
     },
     ielts: {
@@ -178,9 +179,10 @@ export const uz: Translation = {
     nextLessonTitle: 'Salomlashish',
     lessonsCount: '30 ta dars / 30 ta tayyor',
     levelDescription: 'Kristal shisha to\'qimasi',
-    beginner: 'Boshlang\'ich',
-    intermediate: "O'rta",
-    advanced: 'Yuqori',
+    beginner: 'Beginner (A1)',
+    elementary: 'Elementary (A2)',
+    intermediate: 'Intermediate (B1–B2)',
+    advanced: 'Advanced (C1)',
     mastery: 'Mukammal',
 
     // right sidebar panels

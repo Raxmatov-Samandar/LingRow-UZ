@@ -20,13 +20,14 @@ export interface User {
 
 export interface OnboardingState {
   goal?: 'travel' | 'school' | 'ielts' | 'dtm' | 'work';
-  level?: 'beginner' | 'intermediate' | 'advanced' | 'mastery';
+  level?: 'beginner' | 'elementary' | 'intermediate' | 'advanced';
   examDate?: string;          // ISO string for IELTS/DTM
   bandTarget?: number;        // 4.5 – 9
   dailyMinutes?: number;
 }
 
-export type LessonLevel = 'beginner' | 'intermediate' | 'advanced' | 'mastery';
+/** Curriculum levels (A1, A2, B1–B2, C1). "mastery" was retired in migration 0022. */
+export type LessonLevel = 'beginner' | 'elementary' | 'intermediate' | 'advanced';
 
 export interface Lesson {
   id: string;

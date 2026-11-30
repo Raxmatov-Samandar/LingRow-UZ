@@ -22,7 +22,7 @@ export function Onboarding() {
   const isDtm   = user.role === 'dtm';
   const [step, setStep] = useState(0);
   const [goal, setGoal] = useState<'travel' | 'school' | 'ielts' | 'dtm' | 'work'>('school');
-  const [level, setLevel] = useState<'beginner' | 'intermediate' | 'advanced' | 'mastery'>('beginner');
+  const [level, setLevel] = useState<'beginner' | 'elementary' | 'intermediate' | 'advanced'>('beginner');
   const [bandTarget, setBandTarget] = useState(6.5);
   const [examDate, setExamDate] = useState('');
   const [dailyMinutes, setDailyMinutes] = useState(30);
@@ -62,9 +62,9 @@ export function Onboarding() {
 
           {step === 1 && (
             <Section title={t('onboarding.level.title')}>
-              {(['beginner','intermediate','advanced','mastery'] as const).map(l => (
+              {(['beginner','elementary','intermediate','advanced'] as const).map(l => (
                 <Choice key={l} active={level === l} onClick={() => setLevel(l)}
-                        emoji={l === 'beginner' ? '🌱' : l === 'intermediate' ? '🌿' : l === 'advanced' ? '🌳' : '🏆'}
+                        emoji={l === 'beginner' ? '🌱' : l === 'elementary' ? '🌿' : l === 'intermediate' ? '🌳' : '🏆'}
                         text={t(`onboarding.level.${l}`)} />
               ))}
             </Section>

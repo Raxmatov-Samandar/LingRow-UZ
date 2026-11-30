@@ -141,9 +141,10 @@ export const en = {
     },
     level: {
       title: "What's your current level?",
-      beginner: 'Beginner',
-      intermediate: 'Intermediate',
-      advanced: 'Advanced',
+      beginner: 'Beginner (A1)',
+      elementary: 'Elementary (A2)',
+      intermediate: 'Intermediate (B1–B2)',
+      advanced: 'Advanced (C1)',
       mastery: 'Mastery',
     },
     ielts: {
@@ -184,9 +185,10 @@ export const en = {
     nextLessonTitle: 'Greetings',
     lessonsCount: '30 lessons / 30 play',
     levelDescription: 'Crystal glass texture',
-    beginner: 'Beginner',
-    intermediate: 'Intermediate',
-    advanced: 'Advanced',
+    beginner: 'Beginner (A1)',
+    elementary: 'Elementary (A2)',
+    intermediate: 'Intermediate (B1–B2)',
+    advanced: 'Advanced (C1)',
     mastery: 'Mastery',
 
     // right sidebar panels

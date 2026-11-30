@@ -16,9 +16,9 @@ import type {
 
 export const LEVELS: Lesson[] = [
   { id: 'beginner',     title: 'Beginner',     level: 'beginner',     totalLessons: 30, completedLessons: 12, type: 'video',    description: 'Crystal glass texture' },
+  { id: 'elementary',   title: 'Elementary',   level: 'elementary',   totalLessons: 30, completedLessons: 0,  type: 'video',    description: 'Crystal glass texture' },
   { id: 'intermediate', title: 'Intermediate', level: 'intermediate', totalLessons: 40, completedLessons: 0,  type: 'video',    description: 'Crystal glass texture' },
   { id: 'advanced',     title: 'Advanced',     level: 'advanced',     totalLessons: 50, completedLessons: 0,  type: 'video',    description: 'Crystal glass texture' },
-  { id: 'mastery',      title: 'Mastery',      level: 'mastery',      totalLessons: 60, completedLessons: 0,  type: 'video',    description: 'Crystal glass texture' },
 ];
 
 export const VOCAB: VocabWord[] = [
