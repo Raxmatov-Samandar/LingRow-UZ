@@ -1,9 +1,10 @@
 // =============================================================================
 // LingRow Daily Read — curated articles for academic vocabulary + reading
-// comprehension. Ranges B1 → C2.
+// comprehension. Ranges A1 → C2.
 // =============================================================================
 
 import type { CEFR } from '@/data/vocabulary/cambridge-bank';
+import { MORE_ARTICLES } from './more-articles';
 
 export interface GlossaryEntry {
   word:       string;
@@ -36,7 +37,7 @@ export interface Article {
 
 // -----------------------------------------------------------------------------
 
-export const ARTICLES: Article[] = [
+const FIRST_BATCH: Article[] = [
   {
     id: 'a1-ai-classrooms',
     title: 'How AI Is Reshaping the Classroom',
@@ -256,6 +257,9 @@ Whatever the precise mechanism, the lesson of dream research is humbling. The br
     source: 'LingRow Daily',
   },
 ];
+
+/** Built-in articles, newest first. */
+export const ARTICLES: Article[] = [...MORE_ARTICLES, ...FIRST_BATCH];
 
 // -----------------------------------------------------------------------------
 
