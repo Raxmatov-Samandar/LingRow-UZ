@@ -215,32 +215,62 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
   let kind: QuestionKind = 'unknown'
   let current: ParsedQuestion | null = null
   let open = false
+  const lastNum = () => current?.num ?? questions[questions.length - 1]?.num ?? (questionRange ? questionRange[0] - 1 : 0)
+  const inRange = (n: number) => !questionRange || (n >= questionRange[0] && n <= questionRange[1])
+  const accepts = (n: number) => inRange(n) && n > lastNum() && n - lastNum() <= 6
+  const start = (num: number, k: QuestionKind, prompt: string, i: number) => {
+    if (current) questions.push(current)
+    current = { num, kind: k, prompt }
+    questionLine.add(i)
+  }
+  const isCompletion = (k: QuestionKind) => k === 'note_completion' || k === 'table_completion' || k === 'summary_completion'
+
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i]
+    const m = line.match(RE_QNUM)
+    const num = m ? Number(m[1]) : NaN
     if (lineIsBlockStart[i]) open = true
     else if (open && startsPassage(i)) {
       open = false
       if (current) questions.push(current)
       current = null
     }
-    if (!open) continue
+    if (!open) {
+      // Long heading-list items can look like prose and close a block early;
+      // the exact next question number on a short line reopens it.
+      if (m && num === lastNum() + 1 && inRange(num) && line.length <= 120) open = true
+      else continue
+    }
     kind = kindFor(line, kind)
     if (lineIsBlockStart[i]) {
       if (current) questions.push(current)
       current = null
       continue
     }
-    const m = line.match(RE_QNUM)
-    const num = m ? Number(m[1]) : NaN
-    const last = current?.num ?? questions[questions.length - 1]?.num ?? (questionRange ? questionRange[0] - 1 : 0)
-    const inRange = !questionRange || (num >= questionRange[0] && num <= questionRange[1])
-    if (m && inRange && num > last && num - last <= 6) {
-      if (current) questions.push(current)
-      current = { num, kind, prompt: m[2].trim() }
-      questionLine.add(i)
-    } else if (current && !RE_INSTRUCTION.test(line) && !RE_ROMAN.test(line)) {
+    if (m && accepts(num)) {
+      start(num, kind, m[2].trim(), i)
+      continue
+    }
+    // Gap-fill items numbered inside the line (notes, tables, summaries):
+    // "used for 9 ………… and 10 ……", or a bare "12" in a table cell. Only the
+    // exact next numbers are taken, so years and quantities are ignored.
+    const k = isCompletion(kind) ? kind : 'note_completion'
+    const dotted = [...line.matchAll(/(?:^|[\s|(])(\d{1,2})\s*[.…_·]{2,}/g)].map(x => Number(x[1]))
+    const bare = isCompletion(kind) ? [...line.matchAll(/(?:^|[\s|])(\d{1,2})(?=[\s|]|$)/g)].map(x => Number(x[1])) : []
+    const inline = [...new Set([...dotted, ...bare])].sort((a, b) => a - b)
+    let took = false
+    for (const n of inline) {
+      if (n === lastNum() + 1 && inRange(n)) {
+        start(n, k, line, i)
+        took = true
+      }
+    }
+    if (took) continue
+    // `current` is reassigned inside start(); TS cannot see that and narrows it to null.
+    const cur = current as ParsedQuestion | null
+    if (cur && !RE_INSTRUCTION.test(line) && !RE_ROMAN.test(line)) {
       // A bare number line takes its prompt from the next line.
-      current.prompt = (current.prompt ? current.prompt + ' ' : '') + line
+      cur.prompt = (cur.prompt ? cur.prompt + ' ' : '') + line
       questionLine.add(i)
     }
   }

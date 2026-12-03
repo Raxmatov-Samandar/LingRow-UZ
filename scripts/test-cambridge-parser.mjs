@@ -35,12 +35,19 @@ TRUE if the statement agrees with the information
 FALSE if the statement contradicts the information
 NOT GIVEN if there is no information on this
 ${q(1, 5)}
-Questions 6-13
+Questions 6-8
 Complete the notes below.
 Choose ONE WORD ONLY from the passage for each answer.
 6
 the wells were built near ............
-${q(7, 13)}
+${q(7, 8)}
+Questions 9-13
+Complete the table below.
+Well | Location | Feature
+Old well | near the 9 ........... | deep steps used in 1995
+New well | 10 ........ | 11 ........... water
+Town well | 12 | carvings of 13 ……
+
 15
 READING PASSAGE 2
 You should spend about 20 minutes on Questions 14-26, which are based on Reading
@@ -51,9 +58,14 @@ Choose the correct heading for paragraphs A-E and G-I from the list of headings 
 List of Headings
 i Early problems
 ii A new method
-iii The cost of change
-iv Results of a trial
-${q(14, 21, 'Paragraph ')}
+iii The rising cost of travelling by air for families with small children
+iv Results of a trial that compared day trains with night trains in winter
+${q(14, 18, 'Paragraph ')}
+Example Answer
+Paragraph F vi
+vii How passengers felt about sleeping on a moving train during long trips
+viii Why governments stopped paying for night trains in the last century
+${q(19, 21, 'Paragraph ')}
 Night Trains
 A Night trains were once the fastest way to cross the country and many people
 remember the long journeys, the small beds and the tea served at dawn by the staff.
@@ -96,8 +108,10 @@ assert.equal(t.parts[1].questions[8].kind, 'mcq')
 assert.equal(t.warnings.length, 0, 'no warnings on a clean sample')
 
 // A missing question is reported instead of silently shrinking the count.
-const broken = sample.replace('9 statement number 9 about the text\n', '')
+const broken = sample.replace('20 Paragraph statement number 20 about the text\n', '')
 const tb = parseCambridgeReading({ fullText: broken }, 1)
-assert.ok(tb.warnings.some(w => w.includes('missing 9')), 'missing question is reported')
+assert.ok(tb.warnings.some(w => w.includes('missing 20')), 'missing question is reported')
+assert.equal(t.parts[0].questions[8].kind, 'table_completion')
+assert.equal(t.parts[0].questions.map(q => q.num).join(','), '1,2,3,4,5,6,7,8,9,10,11,12,13')
 
 console.log('OK — all assertions passed')
