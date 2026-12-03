@@ -69,6 +69,8 @@ export interface LessonDetail {
    */
   cues?:        TranscriptCue[];
   durationMin?: number;
+  /** Curriculum block id ("beg-01"): the app shows the lesson on that block's page. */
+  blockId?:     string;
   orderIndex:   number;
   isPublished:  boolean;
   createdAt:    string;

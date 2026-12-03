@@ -1038,6 +1038,47 @@ function DtmDocCard({ doc, onRemove }: { doc: DtmDocument; onRemove: () => void 
 const LEVELS: LessonLevel[] = ['beginner', 'elementary', 'intermediate', 'advanced']
 const KINDS:  LessonKind[]  = ['video', 'reading', 'speaking', 'writing', 'quiz']
 
+/** "Beg-1", " BEG-01 " → "beg-01"; empty → undefined. */
+function normalizeBlockId(raw: string): string | undefined {
+  const m = raw.trim().toLowerCase().match(/^([a-z]{3})-?(\d{1,2})$/)
+  if (!m) return raw.trim() ? raw.trim().toLowerCase() : undefined
+  return `${m[1]}-${m[2].padStart(2, '0')}`
+}
+
+function LessonBlockEditor({ lesson, onSaved, onError }: {
+  lesson: LessonDetail; onSaved: () => void; onError: (e: string) => void
+}) {
+  const { t } = useTranslation()
+  const [value, setValue] = useState(lesson.blockId ?? '')
+  const [saving, setSaving] = useState(false)
+  const changed = (normalizeBlockId(value) ?? '') !== (lesson.blockId ?? '')
+
+  async function save() {
+    setSaving(true)
+    try {
+      await admin.setLessonBlock(lesson.id, normalizeBlockId(value) ?? '')
+      onSaved()
+    } catch (e) {
+      onError(e instanceof Error ? e.message : String(e))
+    } finally {
+      setSaving(false)
+    }
+  }
+
+  return (
+    <div className="flex items-center gap-2 mt-2">
+      <span className="text-[10px] text-slate-400 shrink-0">{t('dev.lessons.blockId')}:</span>
+      <input className="input-glass !py-1 !text-xs w-24" value={value} placeholder="beg-01"
+             onChange={e => setValue(e.target.value)} />
+      {changed && (
+        <button onClick={save} disabled={saving} className="btn-mint !py-1 !px-2.5 text-[11px] disabled:opacity-40">
+          {saving ? '…' : t('dev.lessons.blockSave')}
+        </button>
+      )}
+    </div>
+  )
+}
+
 function LessonsTab() {
   const { t } = useTranslation()
 
@@ -1050,6 +1091,7 @@ function LessonsTab() {
   const [desc,  setDesc]  = useState('')
   const [body,  setBody]  = useState('')
   const [mediaUrl, setMediaUrl] = useState('')
+  const [blockId, setBlockId] = useState('')
   const [cues, setCues] = useState<TranscriptCue[]>([])
   const [duration, setDuration] = useState<number | ''>('')
   const [publishing, setPublishing] = useState(false)
@@ -1073,8 +1115,9 @@ function LessonsTab() {
         mediaUrl: mediaUrl.trim() || undefined,
         durationMin: typeof duration === 'number' ? duration : undefined,
         cues: cues.length ? cues : undefined,
+        blockId: normalizeBlockId(blockId),
       })
-      setTitle(''); setDesc(''); setBody(''); setMediaUrl(''); setDuration(''); setCues([])
+      setTitle(''); setDesc(''); setBody(''); setMediaUrl(''); setDuration(''); setCues([]); setBlockId('')
       setAdding(false)
       refresh()
     } catch (e) {
@@ -1133,6 +1176,11 @@ function LessonsTab() {
                        value={duration} onChange={e => setDuration(e.target.value ? Number(e.target.value) : '')} />
               </Field>
             </div>
+            <Field label={t('dev.lessons.blockId')}>
+              <input className="input-glass" value={blockId} onChange={e => setBlockId(e.target.value)}
+                     placeholder="beg-01" />
+              <p className="text-[10px] text-slate-500 mt-1">{t('dev.lessons.blockIdHint')}</p>
+            </Field>
             <Field label={t('dev.lessons.desc')}>
               <input className="input-glass" value={desc} onChange={e => setDesc(e.target.value)} />
             </Field>
@@ -1186,6 +1234,7 @@ function LessonsTab() {
                   {l.description && <p className="text-[11px] text-slate-300 mt-0.5">{l.description}</p>}
                   <p className="text-[11px] text-slate-400 mt-1 line-clamp-2">{l.body}</p>
                   {l.mediaUrl && <MediaPreview url={l.mediaUrl} compact />}
+                  <LessonBlockEditor lesson={l} onSaved={refresh} onError={setError} />
                 </div>
               ))}
             </div>

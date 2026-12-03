@@ -379,13 +379,14 @@ function mapCambridgeBookRow(r: {
 function mapLessonRow(r: {
   id: string; title: string; level: string; type: string; description: string | null;
   order_index: number; duration_min: number | null;
-  content: { body?: string; mediaUrl?: string; cues?: TranscriptCue[] } | null;
+  content: { body?: string; mediaUrl?: string; cues?: TranscriptCue[]; blockId?: string } | null;
   is_published: boolean; created_at: string;
 }): LessonDetail {
   return {
     id: r.id, title: r.title, level: r.level as LessonLevel, kind: r.type as LessonKind,
     description: r.description ?? undefined, body: r.content?.body ?? '',
     mediaUrl: r.content?.mediaUrl, cues: r.content?.cues, durationMin: r.duration_min ?? undefined,
+    blockId: r.content?.blockId,
     orderIndex: r.order_index, isPublished: r.is_published, createdAt: r.created_at,
   };
 }
@@ -781,14 +782,14 @@ export const admin = {
    *  the founder's own browser. */
   async publishLesson(input: {
     title: string; level: LessonLevel; kind: LessonKind; description?: string;
-    body: string; mediaUrl?: string; durationMin?: number; cues?: TranscriptCue[];
+    body: string; mediaUrl?: string; durationMin?: number; cues?: TranscriptCue[]; blockId?: string;
   }): Promise<LessonDetail> {
     if (useMock) throw new Error('Dars nashr qilish faqat real backend rejimida ishlaydi (mock rejimda emas).');
     const { data, error } = await supabase!.from('lessons').insert({
       title: input.title, level: input.level, type: input.kind,
       description: input.description ?? null,
       duration_min: input.durationMin ?? null,
-      content: { body: input.body, mediaUrl: input.mediaUrl, cues: input.cues },
+      content: { body: input.body, mediaUrl: input.mediaUrl, cues: input.cues, blockId: input.blockId },
       is_published: true,
     }).select().single();
     if (error) throw error;
@@ -802,6 +803,17 @@ export const admin = {
       .from('lessons').select('content').eq('id', id).single();
     if (readErr) throw readErr;
     const content = { ...(data?.content ?? {}), cues };
+    const { error } = await supabase!.from('lessons').update({ content }).eq('id', id);
+    if (error) throw error;
+  },
+
+  /** Attach a lesson to a curriculum block ("beg-01"), or detach it with ''. */
+  async setLessonBlock(id: string, blockId: string): Promise<void> {
+    if (useMock) throw new Error('Faqat real backend rejimida ishlaydi.');
+    const { data, error: readErr } = await supabase!
+      .from('lessons').select('content').eq('id', id).single();
+    if (readErr) throw readErr;
+    const content = { ...(data?.content ?? {}), blockId: blockId || undefined };
     const { error } = await supabase!.from('lessons').update({ content }).eq('id', id);
     if (error) throw error;
   },
