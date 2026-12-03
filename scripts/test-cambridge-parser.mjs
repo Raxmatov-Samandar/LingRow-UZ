@@ -140,11 +140,28 @@ console.log('  warnings:', tr.warnings)
 assert.deepEqual(tr.parts.map(p => p.title), ['City Bees', 'Old Maps', 'Deep Sea Light'], 'contents page and stamps do not break the parts')
 assert.deepEqual(tr.parts.map(p => p.questions.length), [13, 13, 14], 'every question found')
 assert.deepEqual(tr.parts[1].questions.slice(5, 8).map(x => x.prompt), ['a map of the coast', 'a map of the hills', 'a map of the town'], 'page numbers are not questions')
-assert.ok(tr.parts[0].questions[9].prompt.startsWith('Which TWO reasons') && tr.parts[0].questions[9].prompt.endsWith('passage?'), 'choose-two prompt, wrapped')
+assert.ok(/^Which TWO reasons.* passage\? A honey B money C flowers$/.test(tr.parts[0].questions[9].prompt), 'choose-two prompt, wrapped, with its options')
 assert.equal(tr.parts[0].questions[10].prompt, tr.parts[0].questions[9].prompt)
 assert.ok(tr.parts[1].questions.slice(8).every(x => x.kind === 'summary_completion'), 'summary kind kept after "ONE WORD ONLY"')
 assert.ok(tr.parts[1].questions[11].prompt.includes('25'), 'two gaps on one line')
 assert.ok(tr.warnings.some(w => /question 2 in a table/.test(w)), 'only the lost table number is flagged')
 assert.ok(!tr.parts[0].questions.some(x => /some_library|Qp\. 120/.test(x.prompt)), 'watermark and page marks stripped')
+
+// Two-column item list read across, a gap number glued to a word, a single
+// "Question 26" and a distributor footer with a web address (own text).
+const book2 = [
+  'Reading\nREADING PASSAGE 1\nYou should spend about 20 minutes on Questions 1-3, which are based on\nReading Passage 1 below.\ni . . . i\n: Glass Towns :\n' + prose('Glass making towns'),
+  'Test 1\nQuestions 1-3\nComplete the table below.\nTown | Has1............ which | old\nPort | 2 ........ | Has3........\nSOME SHOP | www.example-shop.com 20',
+  'Reading\nREADING PASSAGE 2\nYou should spend about 20 minutes on Questions 14-26, which are based on Reading\nPassage 2 below.\nRivers\n' + prose('Rivers in winter'),
+  'Questions 14-21\nChoose the correct heading for paragraphs A-E and G-I from the list of headings below.\nList of Headings\ni One\nii Two\n14 Paragraph A 19 Paragraph G\n15 Paragraph B 20 Paragraph H\n16 Paragraph C 21 Paragraph |\n17 Paragraph D\n18 Paragraph E\nExample Answer\nParagraph F vii\nQuestions 22-25\nWhich paragraph contains the following information?\n' + q(22, 25) + '\nQuestion 26\nChoose the correct letter, A, B, C or D.\nWhat is the writer\'s main aim?\nA to warn\nB to praise\nC to compare\nD to explain',
+  'WRITING',
+].join(P)
+const t2 = parseCambridgeReading({ fullText: book2 }, 1)
+assert.deepEqual(t2.parts.map(p => p.title), ['Glass Towns', 'Rivers'], 'stamp dots and colons removed from titles')
+assert.deepEqual(t2.parts[0].questions.map(x => x.num), [1, 2, 3], 'glued gap numbers found')
+assert.equal(t2.parts[1].questions.length, 13, 'two-column items and single question found')
+assert.deepEqual(t2.parts[1].questions.slice(0, 8).map(x => x.prompt), ['Paragraph A', 'Paragraph B', 'Paragraph C', 'Paragraph D', 'Paragraph E', 'Paragraph G', 'Paragraph H', 'Paragraph I'])
+assert.equal(t2.parts[1].questions[12].prompt, "What is the writer's main aim? A to warn B to praise C to compare D to explain")
+assert.equal(t2.warnings.length, 0)
 
 console.log('OK — all assertions passed')
