@@ -8,6 +8,9 @@ import { LanguageSwitcher } from '@/components/ui/LanguageSwitcher';
 import type { User } from '@/types';
 
 interface Props {
+  searchValue?: string;
+  onSearchChange?: (value: string) => void;
+  searchPlaceholder?: string;
   variant?: 'search' | 'banner';
   bannerTitle?: string;
   bannerSubtitle?: string;
@@ -22,7 +25,7 @@ interface Props {
 const DEFAULT_BANNER_IMAGE = 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&q=80';
 
 export function Topbar({
-  variant = 'search', bannerTitle, bannerSubtitle,
+  variant = 'search', bannerTitle, bannerSubtitle, searchValue, onSearchChange, searchPlaceholder,
   bannerEmoji, bannerImage, bannerTint,
 }: Props) {
   const user = useAuth(s => s.user);
@@ -35,7 +38,7 @@ export function Topbar({
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" className="shrink-0">
             <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>
           </svg>
-          <input className="bg-transparent border-0 outline-none text-white w-full min-w-0 text-sm placeholder:text-slate-400" placeholder={t('topbar.searchPlaceholder')} />
+          <input aria-label="Search lessons and words" value={searchValue} onChange={e => onSearchChange?.(e.target.value)} className="bg-transparent border-0 outline-none text-white w-full min-w-0 text-sm placeholder:text-slate-400" placeholder={searchPlaceholder ?? t('topbar.searchPlaceholder')} />
         </div>
       ) : (
         <div className="glass-soft flex-1 min-w-0 max-w-[720px] flex items-center gap-2.5 lg:gap-3.5 pl-2 pr-3 lg:pr-4 py-2 rounded-2xl">

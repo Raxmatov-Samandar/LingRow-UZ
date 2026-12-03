@@ -511,6 +511,19 @@ export const uz: Translation = {
     appsLabel: 'Tezkor ilovalar',
   },
 
+  lessonPage: {
+    sections: "Dars bo'limlari",
+    grammar: 'Grammatika',
+    ielts: 'IELTS',
+    skills: "IELTS ko'nikmalari",
+    reading: 'Reading',
+    listening: 'Listening',
+    speaking: 'Speaking',
+    writing: 'Writing',
+    yourLevel: 'Darajangiz: {{level}}',
+    empty: "Bu bo'limda hali dars yo'q",
+    emptyHint: "Darajangizga mos yangi darslar shu yerda chiqadi.",
+  },
   notFound: {
     msg: 'Bu sahifa kosmosga adashib ketdi.',
     home: 'Bosh sahifaga qaytish',
@@ -621,6 +634,8 @@ export const uz: Translation = {
       duration: 'Davomiyligi (daq)',
       blockId: 'Blok',
       blockIdHint: "Blok ID, masalan beg-01 (Beginner 1-blok) yoki ele-03. Ilova bu darsni o'sha blok sahifasida \"Video dars\" qilib ko'rsatadi.",
+      track: "Bo'lim",
+      skill: "IELTS ko'nikmasi",
       blockSave: 'Saqlash',
       save: 'Nashr etish',
       noneYet: "Hali darslar yo'q — birinchisini yarating.",

@@ -1,4 +1,22 @@
-# Login image-to-code QA
+# Lesson image-to-code QA — 2026-12-03
+
+User correction: sidebar restored through existing AppShell; duplicate logo removed, workspace capped1440px, cards/type/padding reduced, viewport-height stretching removed. Desktop1356x904: full panel ends743px, fits available height. Sidebar collapse/expand and mobile drawer verified. No console errors. Updated evidence: C:/Users/raymo/.codex/visualizations/lesson-sidebar.jpg. This sidebar composition supersedes the original full-width comparison below.
+
+Reference: C:/Users/raymo/AppData/Local/Temp/codex-clipboard-a9bf96b9-b628-4402-ad4c-0b30d6c65d74.png
+Implementation: http://127.0.0.1:5173/lesson/demo-reading
+Evidence: C:/Users/raymo/.codex/visualizations/lesson-final.jpg (1672x941); lesson-mobile.jpg (391x844 CSS viewport).
+
+Source and desktop screenshot inspected together. Grid starts at44,98; left1113, right448, gap24. Fixed invalid calc spacing, language control size, glass star bleed and icon blending. Mobile stacks panels, horizontally scrolls lesson/word rows; no page overflow.
+
+Layout, typography hierarchy, IPA, bilingual live text, luminous borders, purple/blue glass and mint actions reproduced. Decorative source icons and existing mascot reused. Presenter generated to match composition, not identical photograph. Stars/gradients vary; frame bottom differs about5px. Avatar reflects signed-in user.
+
+Checks: search Hello yields1word; Good morning updates card; demo Play/Pause toggles; lesson switching changes title; Quiz Start opens question1/8 and correct answer awards points. No captured console errors. Real media player/synced transcript retained when supplied; mock fallback is labelled narrated Demo. No real video supplied. Production TypeScript/Vite build passed; viewport reset. No deployment.
+
+Result: functional/responsive QA passed. Strict pixel-identical1:1 blocked by missing original clean presenter photograph and exact assets. Remaining visual differences documented above.
+
+---
+
+# Previous Login image-to-code QA
 
 Source: C:/Users/raymo/AppData/Local/Temp/codex-clipboard-84f5f83a-b651-4dd7-a06f-6d2701b9b259.png
 Implementation: http://127.0.0.1:5173/login

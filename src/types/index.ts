@@ -41,6 +41,10 @@ export interface Lesson {
 
 export type LessonKind = 'video' | 'reading' | 'speaking' | 'writing' | 'quiz';
 
+/** Lesson page sections: grammar lessons, or IELTS lessons split by skill. */
+export type LessonTrack = 'grammar' | 'ielts';
+export type IeltsSkill = 'reading' | 'listening' | 'speaking' | 'writing';
+
 /** One real, individually-viewable lesson row (Dashboard's `Lesson` type
  *  above is the aggregated level-card shape). Read/written against the
  *  real Supabase `lessons` table, not the local dev-content store, so a
@@ -71,6 +75,10 @@ export interface LessonDetail {
   durationMin?: number;
   /** Curriculum block id ("beg-01"): the app shows the lesson on that block's page. */
   blockId?:     string;
+  /** Lesson page section. Unset on older rows — see `lessonTrack()`. */
+  track?:       LessonTrack;
+  /** IELTS skill, only for `track === 'ielts'`. */
+  skill?:       IeltsSkill;
   orderIndex:   number;
   isPublished:  boolean;
   createdAt:    string;

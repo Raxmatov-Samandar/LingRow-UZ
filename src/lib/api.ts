@@ -9,6 +9,7 @@ import type {
   DiagnosticQuestion, DiagnosticAnswerCheck, DnaScores, ErrorCategory, ErrorCatalogEntry,
   Subscription, Invoice, RetentionRow, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind,
   CambridgeBook, CambridgeBookPart, BookKind, TranscriptCue, OnboardingState,
+  LessonTrack, IeltsSkill,
 } from '@/types';
 import {
   LEVELS, VOCAB, QUIZ, BADGES, LEADERBOARD,
@@ -379,14 +380,14 @@ function mapCambridgeBookRow(r: {
 function mapLessonRow(r: {
   id: string; title: string; level: string; type: string; description: string | null;
   order_index: number; duration_min: number | null;
-  content: { body?: string; mediaUrl?: string; cues?: TranscriptCue[]; blockId?: string } | null;
+  content: { body?: string; mediaUrl?: string; cues?: TranscriptCue[]; blockId?: string; track?: LessonTrack; skill?: IeltsSkill } | null;
   is_published: boolean; created_at: string;
 }): LessonDetail {
   return {
     id: r.id, title: r.title, level: r.level as LessonLevel, kind: r.type as LessonKind,
     description: r.description ?? undefined, body: r.content?.body ?? '',
     mediaUrl: r.content?.mediaUrl, cues: r.content?.cues, durationMin: r.duration_min ?? undefined,
-    blockId: r.content?.blockId,
+    blockId: r.content?.blockId, track: r.content?.track, skill: r.content?.skill,
     orderIndex: r.order_index, isPublished: r.is_published, createdAt: r.created_at,
   };
 }
@@ -783,13 +784,17 @@ export const admin = {
   async publishLesson(input: {
     title: string; level: LessonLevel; kind: LessonKind; description?: string;
     body: string; mediaUrl?: string; durationMin?: number; cues?: TranscriptCue[]; blockId?: string;
+    track?: LessonTrack; skill?: IeltsSkill;
   }): Promise<LessonDetail> {
     if (useMock) throw new Error('Dars nashr qilish faqat real backend rejimida ishlaydi (mock rejimda emas).');
     const { data, error } = await supabase!.from('lessons').insert({
       title: input.title, level: input.level, type: input.kind,
       description: input.description ?? null,
       duration_min: input.durationMin ?? null,
-      content: { body: input.body, mediaUrl: input.mediaUrl, cues: input.cues, blockId: input.blockId },
+      content: {
+        body: input.body, mediaUrl: input.mediaUrl, cues: input.cues, blockId: input.blockId,
+        track: input.track, skill: input.track === 'ielts' ? input.skill : undefined,
+      },
       is_published: true,
     }).select().single();
     if (error) throw error;

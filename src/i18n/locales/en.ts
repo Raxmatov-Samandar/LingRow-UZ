@@ -529,6 +529,19 @@ export const en = {
   },
 
   // ──────────────── 404 ────────────────
+  lessonPage: {
+    sections: 'Lesson sections',
+    grammar: 'Grammar',
+    ielts: 'IELTS',
+    skills: 'IELTS skills',
+    reading: 'Reading',
+    listening: 'Listening',
+    speaking: 'Speaking',
+    writing: 'Writing',
+    yourLevel: 'Your level: {{level}}',
+    empty: 'No lessons here yet',
+    emptyHint: 'New lessons for your level will appear here.',
+  },
   notFound: {
     msg: 'This page wandered off into the cosmos.',
     home: 'Take me home',
@@ -641,6 +654,8 @@ export const en = {
       duration: 'Duration (min)',
       blockId: 'Curriculum block',
       blockIdHint: 'Block id such as beg-01 (Beginner block 1) or ele-03. The app shows this lesson as "Video lesson" on that block page.',
+      track: 'Section',
+      skill: 'IELTS skill',
       blockSave: 'Save',
       save: 'Publish',
       noneYet: 'No lessons yet — create your first.',

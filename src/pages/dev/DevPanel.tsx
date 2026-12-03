@@ -21,7 +21,8 @@ import { extractPdfText, parseCambridgeReading, parseCambridgeListening, looksSc
 import { MediaPlayer } from '@/components/ui/MediaPlayer'
 import { admin, learning, isMockMode } from '@/lib/api'
 import { detectMedia } from '@/lib/media'
-import type { RetentionRow, UserRole, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind, CambridgeBook, BookKind, TranscriptCue } from '@/types'
+import type { RetentionRow, UserRole, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind, CambridgeBook, BookKind, TranscriptCue, LessonTrack, IeltsSkill } from '@/types'
+import { IELTS_SKILLS, LESSON_TRACKS } from '@/lib/lessonTracks'
 
 type Tab = 'panels' | 'audio' | 'articles' | 'cambridge' | 'books' | 'dtm' | 'lessons' | 'stats' | 'retention'
 
@@ -1092,6 +1093,8 @@ function LessonsTab() {
   const [body,  setBody]  = useState('')
   const [mediaUrl, setMediaUrl] = useState('')
   const [blockId, setBlockId] = useState('')
+  const [track, setTrack] = useState<LessonTrack>('grammar')
+  const [skill, setSkill] = useState<IeltsSkill>('reading')
   const [cues, setCues] = useState<TranscriptCue[]>([])
   const [duration, setDuration] = useState<number | ''>('')
   const [publishing, setPublishing] = useState(false)
@@ -1116,6 +1119,7 @@ function LessonsTab() {
         durationMin: typeof duration === 'number' ? duration : undefined,
         cues: cues.length ? cues : undefined,
         blockId: normalizeBlockId(blockId),
+        track, skill,
       })
       setTitle(''); setDesc(''); setBody(''); setMediaUrl(''); setDuration(''); setCues([]); setBlockId('')
       setAdding(false)
@@ -1175,6 +1179,20 @@ function LessonsTab() {
                 <input type="number" className="input-glass" min={1} max={120}
                        value={duration} onChange={e => setDuration(e.target.value ? Number(e.target.value) : '')} />
               </Field>
+            </div>
+            <div className="grid grid-cols-2 gap-2">
+              <Field label={t('dev.lessons.track')}>
+                <select className="input-glass" value={track} onChange={e => setTrack(e.target.value as LessonTrack)}>
+                  {LESSON_TRACKS.map(x => <option key={x} value={x} className="bg-slate-900 text-white">{t(`lessonPage.${x}`)}</option>)}
+                </select>
+              </Field>
+              {track === 'ielts' && (
+                <Field label={t('dev.lessons.skill')}>
+                  <select className="input-glass" value={skill} onChange={e => setSkill(e.target.value as IeltsSkill)}>
+                    {IELTS_SKILLS.map(x => <option key={x} value={x} className="bg-slate-900 text-white">{t(`lessonPage.${x}`)}</option>)}
+                  </select>
+                </Field>
+              )}
             </div>
             <Field label={t('dev.lessons.blockId')}>
               <input className="input-glass" value={blockId} onChange={e => setBlockId(e.target.value)}
