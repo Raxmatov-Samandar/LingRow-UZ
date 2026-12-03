@@ -595,6 +595,7 @@ export const en = {
       noneYet: 'No books uploaded yet.',
       parse: 'Parse',
       reparse: 'Re-parse',
+      downloadText: 'Text (.txt)',
       parsing: 'Parsing…',
       parts: 'parts',
       questions: 'questions',

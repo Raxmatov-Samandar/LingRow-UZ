@@ -713,6 +713,12 @@ function BookCard({ book, onRemove, onReparse, busy, ocrProgress, showAudio }: {
            className="px-2.5 py-1 rounded-md border border-white/15 text-slate-200 hover:bg-white/[0.05]">
           PDF ↗
         </a>
+        {book.rawText && (
+          <button onClick={() => downloadText(book.rawText, `${book.title}${book.testNumber != null ? `-test${book.testNumber}` : ''}-ocr.txt`)}
+                  className="px-2.5 py-1 rounded-md border border-white/15 text-slate-200 hover:bg-white/[0.05]">
+            {t('dev.books.downloadText')}
+          </button>
+        )}
         <button onClick={onRemove}
                 className="ml-auto text-rose-300 hover:text-rose-400 px-2 py-1">
           {t('dev.books.remove')}
@@ -1510,6 +1516,15 @@ function fileToDataUrl(file: File): Promise<string> {
     reader.onerror = () => reject(reader.error ?? new Error('read failed'))
     reader.readAsDataURL(file)
   })
+}
+
+function downloadText(text: string, filename: string) {
+  const url = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' }))
+  const a = document.createElement('a')
+  a.href = url
+  a.download = filename.replace(/[\\/:*?"<>|]+/g, '_')
+  a.click()
+  setTimeout(() => URL.revokeObjectURL(url), 1000)
 }
 
 function formatBytes(b: number): string {

@@ -575,6 +575,7 @@ export const uz: Translation = {
       noneYet: 'Hali kitob yuklanmagan.',
       parse: 'Parse qilish',
       reparse: 'Qayta parse',
+      downloadText: 'Matn (.txt)',
       parsing: "Parse qilinmoqda…",
       parts: 'qism',
       questions: 'savol',

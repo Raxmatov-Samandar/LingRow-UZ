@@ -53,14 +53,17 @@ export type Skill = 'READING' | 'LISTENING'
 
 /** A part heading on a line of its own; OCR may add stray punctuation around it. */
 const RE_PART = /(?:^|\n)[^\S\n]*[^\w\n]{0,3}[^\S\n]*(?:SECTION|PART|READING\s+PASSAGE)\s+(\d+)[^\S\n]*[^\w\n]{0,3}[^\S\n]*(?=\n|$)/gi
+/** The printed capital "READING PASSAGE 3" heading, where OCR may append stray
+ *  marks from a logo or stamp on the same line ("READING PASSAGE 3 Oa 8 - ry"). */
+const RE_PASSAGE_HEAD_LOOSE = /(?:^|\n)[^\S\n]*[^\w\n]{0,3}[^\S\n]*READING\s+PASSAGE\s+(\d+)\b[^\n]{0,20}(?=\n|$)/g
 /** Same, without the global flag — safe for .test() (a /g regex keeps lastIndex). */
 const RE_PART_LINE = new RegExp(RE_PART.source, 'i')
 /** "You should spend about 20 minutes on Questions 1-13" — the part's full range. */
 const RE_PART_RANGE = /on\s+Questions?\s+(\d{1,2})\s*(?:[–—\-]|to)\s*(\d{1,2})/i
 /** A question block header standing at the start of a line: "Questions 14-21". */
-const RE_BLOCK_START = /(?:^|\n)[^\S\n]*Questions?\s+(\d{1,2})\s*(?:[–—\-]|to)\s*(\d{1,2})[^\n]*/gi
+const RE_BLOCK_START = /(?:^|\n)[^\S\n]*Questions?\s+(\d{1,2})\s*(?:[–—\-]|to|and)\s*(\d{1,2})[^\n]*/gi
 /** Any "Questions N-M" (fallback when the part has no "on Questions" instruction). */
-const RE_ANY_RANGE = /Questions?\s+(\d{1,2})\s*(?:[–—\-]|to)\s*(\d{1,2})/i
+const RE_ANY_RANGE = /Questions?\s+(\d{1,2})\s*(?:[–—\-]|to|and)\s*(\d{1,2})/i
 /** A numbered question line: "14 Paragraph A", "7. The…", or a bare "9" on its own line. */
 const RE_QNUM = /^[^\w(]{0,2}(\d{1,2})(?:[.)]\s*|\s+|$)(.*)$/
 /** Lines that are task instructions, not passage prose. */
@@ -76,9 +79,36 @@ const RE_ROMAN = /^[ivx]{1,5}[.)]?\s+\S.{0,55}$/i
 // occurrence of that heading.
 const RE_SKILL_HEADING = /(?:^|\n)\s*(LISTENING|READING|WRITING|SPEAKING)\s*(?:\n|$)/gi
 
+// A real book also prints "Reading" in its contents page and as a running
+// header on every other page, so the first "Reading" line is rarely the test.
+// An Academic reading test always opens with a standalone "READING PASSAGE 1"
+// and ends where Writing starts (or the next test's passage 1).
+const RE_PASSAGE_ONE = /(?:^|\n)[^\S\n]*[^\w\n]{0,3}[^\S\n]*READING\s+PASSAGE\s+1\b[^\n]{0,20}(?=\n|$)/g
+const RE_READING_END = /\n[^\S\n]*(?:WRITING\s+TASK\s+1\b|WRITING|SPEAKING|LISTENING|Audioscripts|Listening\s+and\s+Reading\s+answer\s+keys?)[^\S\n]*(?=\n|$)/g
+
+function isolateReadingByPassage(text: string, testIndex: number): string | null {
+  const starts = [...text.matchAll(RE_PASSAGE_ONE)]
+  const target = starts[testIndex - 1]
+  if (!target || target.index === undefined) return null
+  const from = target.index
+  const nextStart = starts[testIndex]?.index ?? text.length
+  RE_READING_END.lastIndex = from + target[0].length
+  const end = RE_READING_END.exec(text)
+  const to = Math.min(nextStart, end?.index ?? text.length)
+  return text.slice(from, to)
+}
+
 function isolateSkillZone(text: string, skill: Skill, testIndex: number): { zone: string; found: boolean } {
+  if (skill === 'READING') {
+    const zone = isolateReadingByPassage(text, testIndex)
+    if (zone) return { zone, found: true }
+  }
   const matches = [...text.matchAll(RE_SKILL_HEADING)]
-  const headings = matches.filter(m => m[1].toUpperCase() === skill)
+  // Section badges are printed in capitals ("LISTENING"); the contents page
+  // and running headers use "Listening". Prefer the badges when OCR kept them.
+  const all = matches.filter(m => m[1].toUpperCase() === skill)
+  const caps = all.filter(m => m[1] === skill)
+  const headings = caps.length >= testIndex ? caps : all
   const target = headings[testIndex - 1]
   if (!target || target.index === undefined) return { zone: text, found: false }
 
@@ -88,14 +118,39 @@ function isolateSkillZone(text: string, skill: Skill, testIndex: number): { zone
   return { zone: text.slice(start, end), found: true }
 }
 
+// Running headers ("Test 1", "Reading"), page numbers and navigation marks
+// ("->Qp. 120] 19") sit at the top and bottom of every page. A page number
+// inside the question range would otherwise be read as a question and block
+// the real ones that follow it. Pages are separated by form feeds.
+const RE_RUNNING_HEADER = /^(?:Test\s+\d+|Reading|Listening|Writing|Speaking)[^A-Za-z]*$/
+const isFurniture = (line: string) =>
+  line === '' ||
+  // a page number, maybe with a navigation mark: "15", "->Qp. 120] 19"
+  // (not a gap-fill row like "8 ........ | 9 ........")
+  (line.length <= 24 && /\d{1,3}\W{0,2}$/.test(line) && !/[A-Za-z]{3,}/.test(line) && !/[.…_]{3,}/.test(line)) ||
+  /^\W*@?[\w]*_[\w]*\W*$/.test(line) || // a distributor watermark like "@some_library"
+  (line.length <= 40 && /@\w+_\w/.test(line))
+
+function stripPageFurniture(text: string): string {
+  if (!text.includes('\f')) return text
+  return text.split('\f').map(page => {
+    const lines = page.split('\n').map(l => l.trim())
+    let a = 0
+    let b = lines.length
+    while (a < b && (isFurniture(lines[a]) || RE_RUNNING_HEADER.test(lines[a]))) a++
+    while (b > a && isFurniture(lines[b - 1])) b--
+    return lines.slice(a, b).join('\n')
+  }).join('\n\f\n')
+}
+
 /** Shared by Reading and Listening: zone isolation + part splitting.
  *  Listening has no real passage, so `passage` holds the instructions and
  *  `answers` stays empty (no printed answer key to extract). */
 function parseCambridgeSkill(extraction: ParserInput, skill: Skill, testIndex = 1): ParsedTest {
   const warnings: string[] = []
-  const fullText = extraction.fullText
+  const fullText = stripPageFurniture(extraction.fullText
     .replace(/\r\n/g, '\n')
-    .replace(/[ \t]+\n/g, '\n')
+    .replace(/[ \t]+\n/g, '\n'))
 
   const { zone, found } = isolateSkillZone(fullText, skill, testIndex)
   if (!found) {
@@ -130,7 +185,11 @@ export function parseCambridgeListening(extraction: ParserInput, testIndex = 1):
 /** Splits at standalone part headings and merges consecutive chunks that
  *  carry the same part number (a heading repeated on the next page). */
 function splitParts(text: string): { num: number; text: string }[] {
-  const matches = [...text.matchAll(RE_PART)]
+  const byIndex = new Map<number, RegExpMatchArray>()
+  for (const m of [...text.matchAll(RE_PART), ...text.matchAll(RE_PASSAGE_HEAD_LOOSE)]) {
+    if (m.index !== undefined && !byIndex.has(m.index)) byIndex.set(m.index, m)
+  }
+  const matches = [...byIndex.values()].sort((a, b) => (a.index ?? 0) - (b.index ?? 0))
   const out: { num: number; text: string }[] = []
   matches.forEach((m, i) => {
     const start = m.index ?? 0
@@ -170,14 +229,18 @@ function rawPart(partNum: number, chunk: string): ParsedPart {
   }
 }
 
+const isCompletion = (k: QuestionKind) => k === 'note_completion' || k === 'table_completion' || k === 'summary_completion'
+
 function kindFor(line: string, current: QuestionKind): QuestionKind {
   if (/true\s*\/?\s*false\s*\/?\s*not\s*given|yes\s*\/?\s*no\s*\/?\s*not\s*given|statements\s+agree\s+with|views\s+of\s+the\s+writer|claims\s+of\s+the\s+writer|^TRUE\s+if\b/i.test(line)) return 'tfng'
-  if (/choose\s+the\s+correct\s+letter/i.test(line)) return 'mcq'
+  if (/choose\s+the\s+correct\s+letter|choose\s+(?:TWO|THREE)\s+letters/i.test(line)) return 'mcq'
   if (/list\s+of\s+headings|correct\s+heading/i.test(line)) return 'heading_match'
-  if (/which\s+paragraph\s+contains|match\s+each/i.test(line)) return 'paragraph_match'
+  if (/which\s+(?:paragraph|section)\s+contains|match\s+each/i.test(line)) return 'paragraph_match'
   if (/complete\s+the\s+table/i.test(line)) return 'table_completion'
   if (/complete\s+the\s+summary/i.test(line)) return 'summary_completion'
-  if (/complete\s+the\s+(notes|sentences|flow|diagram)|no\s+more\s+than\s+\w+\s+words?|one\s+word\s+only/i.test(line)) return 'note_completion'
+  if (/complete\s+the\s+(notes|sentences|flow|diagram)/i.test(line)) return 'note_completion'
+  // "Choose ONE WORD ONLY…" follows "Complete the summary/table" — keep that kind.
+  if (/no\s+more\s+than\s+\w+\s+words?|one\s+word\s+only/i.test(line) && !isCompletion(current)) return 'note_completion'
   return current
 }
 
@@ -201,7 +264,7 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
   // A question block runs from its "Questions N-M" header until the next header
   // or until passage prose starts (a heading-list task sits before the passage).
   // The "…on Questions" instruction line itself is not a block.
-  const lineIsBlockStart = lines.map(l => /^Questions?\s+\d{1,2}\s*(?:[–—\-]|to)\s*\d{1,2}/i.test(l))
+  const lineIsBlockStart = lines.map(l => /^Questions?\s+\d{1,2}\s*(?:[–—\-]|to|and)\s*\d{1,2}/i.test(l))
   const isNumbered = (i: number) => i < lines.length && RE_QNUM.test(lines[i])
   const isParagraph = (i: number) => i < lines.length && /^[A-I]\s+[A-Z]\S*\s/.test(lines[i]) && lines[i].length > 40
   const isLongProse = (i: number) => i < lines.length && lines[i].length > 60 && !isNumbered(i) && !RE_INSTRUCTION.test(lines[i])
@@ -215,6 +278,7 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
   let kind: QuestionKind = 'unknown'
   let current: ParsedQuestion | null = null
   let open = false
+  let blockEnd = 0
   const lastNum = () => current?.num ?? questions[questions.length - 1]?.num ?? (questionRange ? questionRange[0] - 1 : 0)
   const inRange = (n: number) => !questionRange || (n >= questionRange[0] && n <= questionRange[1])
   const accepts = (n: number) => inRange(n) && n > lastNum() && n - lastNum() <= 6
@@ -223,14 +287,19 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
     current = { num, kind: k, prompt }
     questionLine.add(i)
   }
-  const isCompletion = (k: QuestionKind) => k === 'note_completion' || k === 'table_completion' || k === 'summary_completion'
 
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i]
     const m = line.match(RE_QNUM)
     const num = m ? Number(m[1]) : NaN
-    if (lineIsBlockStart[i]) open = true
-    else if (open && startsPassage(i)) {
+    if (lineIsBlockStart[i]) {
+      open = true
+      const r = line.match(RE_ANY_RANGE)
+      blockEnd = r ? Number(r[2]) : 0
+    }
+    // A summary or notes task is itself prose, so a completion block stays
+    // open until its last number has been found.
+    else if (open && startsPassage(i) && !(isCompletion(kind) && lastNum() < blockEnd)) {
       open = false
       if (current) questions.push(current)
       current = null
@@ -249,18 +318,26 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
     }
     if (m && accepts(num)) {
       start(num, kind, m[2].trim(), i)
+      // A summary line can carry the next gap too: "33 … his 34 …… of 52 hours".
+      for (const x of m[2].matchAll(/(?:^|[\s|(])(\d{1,2})\s*[.…_·]{2,}/g)) {
+        const n = Number(x[1])
+        if (n === lastNum() + 1 && inRange(n)) start(n, isCompletion(kind) ? kind : 'note_completion', line, i)
+      }
       continue
     }
     // Gap-fill items numbered inside the line (notes, tables, summaries):
     // "used for 9 ………… and 10 ……", or a bare "12" in a table cell. Only the
-    // exact next numbers are taken, so years and quantities are ignored.
+    // exact next numbers are taken, so years and quantities are ignored. A
+    // number followed by an answer blank is a strong signal, so it may skip
+    // one number that OCR lost in a table cell.
     const k = isCompletion(kind) ? kind : 'note_completion'
-    const dotted = [...line.matchAll(/(?:^|[\s|(])(\d{1,2})\s*[.…_·]{2,}/g)].map(x => Number(x[1]))
+    const dotted = new Set([...line.matchAll(/(?:^|[\s|(])(\d{1,2})\s*[.…_·]{2,}/g)].map(x => Number(x[1])))
     const bare = isCompletion(kind) ? [...line.matchAll(/(?:^|[\s|])(\d{1,2})(?=[\s|]|$)/g)].map(x => Number(x[1])) : []
     const inline = [...new Set([...dotted, ...bare])].sort((a, b) => a - b)
     let took = false
     for (const n of inline) {
-      if (n === lastNum() + 1 && inRange(n)) {
+      const step = n - lastNum()
+      if ((step === 1 || (step === 2 && dotted.has(n))) && inRange(n)) {
         start(n, k, line, i)
         took = true
       }
@@ -275,6 +352,47 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
     }
   }
   if (current) questions.push(current)
+
+  // In tables and notes OCR often drops the small number printed in a cell, or
+  // reads the cells out of order. When a completion block ("Questions 4-7",
+  // "Complete the table below") is missing numbers, they are added as blank
+  // items so the numbering and the answer key still line up.
+  const filled: number[] = []
+  lines.forEach((l, i) => {
+    if (!lineIsBlockStart[i]) return
+    const r = l.match(RE_ANY_RANGE)
+    if (!r) return
+    const [a, b] = [Number(r[1]), Number(r[2])]
+    let blockKind: QuestionKind = 'unknown'
+    for (let j = i + 1; j < Math.min(lines.length, i + 6) && !lineIsBlockStart[j]; j++) blockKind = kindFor(lines[j], blockKind)
+    // "Questions 10 and 11 — Choose TWO letters": one question sentence, two answers.
+    if (/\band\b/i.test(r[0]) || (blockKind === 'mcq' && b - a <= 2 && !questions.some(q => q.num >= a && q.num <= b))) {
+      let ask = ''
+      for (let j = i + 1; j < lines.length && !lineIsBlockStart[j] && !ask; j++) {
+        if (!/\?\s*$/.test(lines[j])) continue
+        // The question may wrap: walk back to where the instructions end.
+        let k = j
+        while (k - 1 > i && !lineIsBlockStart[k - 1] && !RE_INSTRUCTION.test(lines[k - 1]) && !/[.:]\s*$/.test(lines[k - 1])) k--
+        ask = lines.slice(k, j + 1).join(' ')
+      }
+      for (let n = a; n <= b; n++) {
+        if (inRange(n) && !questions.some(q => q.num === n)) questions.push({ num: n, kind: 'mcq', prompt: ask })
+      }
+      questions.sort((x, y) => x.num - y.num)
+      return
+    }
+    if (!isCompletion(blockKind) || b < a || b - a > 12) return
+    for (let n = a; n <= b; n++) {
+      if (inRange(n) && !questions.some(q => q.num === n)) {
+        questions.push({ num: n, kind: blockKind, prompt: '' })
+        filled.push(n)
+      }
+    }
+  })
+  if (filled.length) {
+    questions.sort((x, y) => x.num - y.num)
+    warnings.push(`Part ${partNum}: OCR could not read question ${filled.join(', ')} in a table or notes — added as blank items, check them against the PDF.`)
+  }
 
   if (questionRange) {
     const expected = questionRange[1] - questionRange[0] + 1
@@ -310,7 +428,14 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
   }
   const passageLines = lines.slice(best[0], best[1])
   // The first short line of the passage is usually its title.
-  const titleLine = passageLines[0] && passageLines[0].length <= 70 ? passageLines[0] : undefined
+  // Cambridge prints the title right after "…based on Reading Passage 1 below.";
+  // in two-column pages OCR mixes the columns, so that line is the safer source.
+  const below = lines.findIndex(l => /passage\s+\d+\s+below\.?\s*$/i.test(l))
+  const afterBelow = below >= 0 ? lines[below + 1] : undefined
+  const titleLine =
+    afterBelow && afterBelow.length <= 80 && !RE_INSTRUCTION.test(afterBelow) && !RE_QNUM.test(afterBelow)
+      ? afterBelow
+      : passageLines[0] && passageLines[0].length <= 70 ? passageLines[0] : undefined
   const title = (titleLine ?? `Part ${partNum}`).replace(/^[^\w"'“]+/, '').trim() || `Part ${partNum}`
 
   return {

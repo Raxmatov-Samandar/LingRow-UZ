@@ -114,4 +114,37 @@ assert.ok(tb.warnings.some(w => w.includes('missing 20')), 'missing question is 
 assert.equal(t.parts[0].questions[8].kind, 'table_completion')
 assert.equal(t.parts[0].questions.map(q => q.num).join(','), '1,2,3,4,5,6,7,8,9,10,11,12,13')
 
+// Real scanned-book layout (own text): a contents page that says "Reading",
+// running headers, page numbers and a watermark on every page, a stamp next
+// to the passage 3 heading, a page number inside the question range right
+// before questions 19-21, a summary task written as prose, "Questions 10 and
+// 11" (choose TWO), and a table whose cell numbers OCR lost.
+const P = '\n\f\n'
+const prose = (s) => `${s} is described in this long paragraph so the parser can tell it apart from tasks,\nand it keeps going with more words about the topic for several lines of the page.\nResearchers wrote more about it in later years and many readers found it useful.`
+const book = [
+  'Contents\nIntroduction 4\nTest 1 9\nListening\nReading\nWriting\nSpeaking',
+  'Test 1\nLISTENING\nPART 1 Questions 1-10\n1 the name of the street',
+  'Test 1\nREADING\nREADING PASSAGE 1\nYou should spend about 20 minutes on Questions 1-13, which are based on Reading\nPassage 1 below.\nCity Bees\n' + prose('Keeping bees on roofs') + '\n15',
+  'Reading\nQuestions 1-9\nComplete the table below.\nChoose ONE WORD ONLY from the passage for each answer.\nHive | Place | Note\nRoof | 1 .......... | old\nPark | e 3...... | big\nquiet bees | 4 ........ | 5 ........\n6 ........ near the 7 ......\n8 ........ | 9 ........\n16',
+  'Test 1\nQuestions 10 and 11\nChoose TWO letters, A-E.\nWhich TWO reasons for keeping bees are mentioned in\nthe first paragraph of the passage?\nA honey\nB money\nC flowers\nQuestions 12 and 13\nChoose TWO letters, A-E.\nWhich TWO problems does the writer mention?\nA rain\nB wind\n->Qp. 120] 17\n@some_library',
+  'Reading\nREADING PASSAGE 2\nYou should spend about 20 minutes on Questions 14-26, which are based on Reading\nPassage 2 below.\nOld Maps\n' + prose('Drawing maps by hand'),
+  'Test 1\nQuestions 14-18\nWhich paragraph contains the following information?\n14 a first item\n15 a second item\n16 a third item\n17 a fourth item\n18 a fifth item\n22',
+  'Reading\nQuestions 19-21\nMatch each map with the correct maker, A, B or C.\n19 a map of the coast\n20 a map of the hills\n21 a map of the town\n23',
+  'Test 1\nQuestions 22-26\nComplete the summary below.\nChoose ONE WORD ONLY from the passage for each answer.\nMaking maps\nEarly makers used 22 ........ and walked across the land for many days to measure\neach road and river. Later they relied on 23 ...... from ships, which was faster, and\nthe 24 ...... of the coast became clear. 25 ...... were still drawn by hand, until 26 ......\nmachines arrived in the last century and changed the work.',
+  'Reading\nREADING PASSAGE 3 Oa 8 - ry\nYou should spend about 20 minutes on Questions 27-40, which are based on Reading\nPassage 3 below.\nDeep Sea Light\n' + prose('Animals that glow') + '\nQuestions 27-40\nDo the following statements agree with the information given in Reading Passage 3?\n' + q(27, 40),
+  'Test 1\nWRITING\nWRITING TASK 1',
+].join(P)
+const tr = parseCambridgeReading({ fullText: book }, 1)
+for (const p of tr.parts) console.log(`  real-layout Part ${p.partNum} · ${p.title} · ${p.questions.length}`)
+console.log('  warnings:', tr.warnings)
+assert.deepEqual(tr.parts.map(p => p.title), ['City Bees', 'Old Maps', 'Deep Sea Light'], 'contents page and stamps do not break the parts')
+assert.deepEqual(tr.parts.map(p => p.questions.length), [13, 13, 14], 'every question found')
+assert.deepEqual(tr.parts[1].questions.slice(5, 8).map(x => x.prompt), ['a map of the coast', 'a map of the hills', 'a map of the town'], 'page numbers are not questions')
+assert.ok(tr.parts[0].questions[9].prompt.startsWith('Which TWO reasons') && tr.parts[0].questions[9].prompt.endsWith('passage?'), 'choose-two prompt, wrapped')
+assert.equal(tr.parts[0].questions[10].prompt, tr.parts[0].questions[9].prompt)
+assert.ok(tr.parts[1].questions.slice(8).every(x => x.kind === 'summary_completion'), 'summary kind kept after "ONE WORD ONLY"')
+assert.ok(tr.parts[1].questions[11].prompt.includes('25'), 'two gaps on one line')
+assert.ok(tr.warnings.some(w => /question 2 in a table/.test(w)), 'only the lost table number is flagged')
+assert.ok(!tr.parts[0].questions.some(x => /some_library|Qp\. 120/.test(x.prompt)), 'watermark and page marks stripped')
+
 console.log('OK — all assertions passed')
