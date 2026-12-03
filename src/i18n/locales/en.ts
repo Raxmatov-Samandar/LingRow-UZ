@@ -580,6 +580,7 @@ export const en = {
       skillTarget: 'What to parse',
       skill: { reading: 'Reading', listening: 'Listening' },
       skillTargetHint: 'Reading fills the passage/question preview below. Listening extracts just the question text (no answer key exists for it either way) into its own section, without touching Reading.',
+      nothingFound: 'No Reading or Listening test was found in the extracted pages. Check the test number and the OCR page range.',
       listeningQuestions: 'Listening questions',
       noListeningYet: 'No Listening questions parsed yet.',
     },

@@ -10,7 +10,7 @@ import assert from 'node:assert/strict'
 
 const out = join(tmpdir(), `cambridge-parser-${Date.now()}.mjs`)
 await build({ entryPoints: ['src/lib/cambridgeParser.ts'], bundle: true, format: 'esm', platform: 'node', outfile: out, logLevel: 'error' })
-const { parseCambridgeReading } = await import(pathToFileURL(out).href)
+const { parseCambridgeReading, parseCambridgeListening } = await import(pathToFileURL(out).href)
 
 const q = (from, to, prefix = '') => Array.from({ length: to - from + 1 }, (_, i) => `${from + i} ${prefix}statement number ${from + i} about the text`).join('\n')
 
@@ -163,5 +163,31 @@ assert.equal(t2.parts[1].questions.length, 13, 'two-column items and single ques
 assert.deepEqual(t2.parts[1].questions.slice(0, 8).map(x => x.prompt), ['Paragraph A', 'Paragraph B', 'Paragraph C', 'Paragraph D', 'Paragraph E', 'Paragraph G', 'Paragraph H', 'Paragraph I'])
 assert.equal(t2.parts[1].questions[12].prompt, "What is the writer's main aim? A to warn B to praise C to compare D to explain")
 assert.equal(t2.warnings.length, 0)
+
+// Listening (own text): "PART 1 Questions 1-10" on one line, Speaking "PART 1"
+// headings later in the book, lost first gaps, "Questions 11-12" choose TWO
+// with OCR noise, "Questions 13 and 14", a map with "Label the map", a box
+// task after a choose-two block, and a word ending in "on" before "Questions".
+const lbook = [
+  'Contents\nListening\nReading',
+  'Test 1\nLISTENING\nPART 1 Questions 1-10 : («] @some_library\nComplete the form below.\nWrite ONE WORD AND/OR A NUMBER for each answer.\nGarden Club\nName: Ann Lee\nPostcode: i [PT———\nDay: 3 —\nReason: to see the 3...\nCost of 4... per year\nBring 5 ........\nDislikes 6 ......\nWants 7 ......\nAsk about 8 ......\nNeeds 9 ......\nLack of 10 ......\n10 =>|@p.119',
+  'Test 1\nPART 2 Questions 11-20\nQuestions 11-12\nChoose TWO letters, A-E.\nWhich TWO things does the guide say about the\ngarden?\nA It is old.\nB It is big.\nC It is free.\n12 i\nQuestions 13 and 14\nChoose TWO letters, A-E.\nWhich TWO plants are rare?\nA rose\nB lily\nC fern\nE the main location',
+  'Listening\nQuestions 15-20\nLabel the map below.\nWrite the correct letter, A-I, next to Questions 15-20.\n15 Pond ——\n16 Shop [E—\n17 Cafe S—\n18 Gate JE—\n19 Bench J—\n20 Toilets J—\n>[@ p. 121] [@ p. 105] 35',
+  'Test 1\nPART 3 Questions 21-30\nQuestions 21-24\nChoose the correct letter, A, B or C.\n' + [21, 22, 23, 24].map(n => `${n} What does the student say about point ${n}?\nA one\nB two\nC three`).join('\n') + '\nQuestions 25 and 26\nChoose TWO letters, A-E.\nWhich TWO topics did they enjoy?\nA art\nB music',
+  'Listening\nQuestions 27-30\nChoose FOUR answers from the box and write the correct letter, A-F, next to\nQuestions 27-30.\nA This place had the most visitors in the whole year.\nB The weather here was the worst.\n27 Paris NT\n28 Rome P——\n29 Oslo JS\n30 Cairo JES',
+  'Test 1\nPART 4 Questions 31-40\nComplete the notes below.\nWrite ONE WORD ONLY for each answer.\nCity Birds\n' + Array.from({ length: 10 }, (_, k) => `o birds need ${31 + k} ........ to live`).join('\n'),
+  'Reading\nREADING PASSAGE 1\nYou should spend about 20 minutes on Questions 1-13.',
+  'Test 1\nSPEAKING\nPART 1\nThe examiner asks you about yourself.\nPART 2\nDescribe a garden.',
+].join(P)
+const tl = parseCambridgeListening({ fullText: lbook }, 1)
+console.log('  listening:', tl.parts.map(p => `${p.partNum} ${p.title} ${p.questions.length}`).join(' | '), tl.warnings)
+assert.deepEqual(tl.parts.map(p => p.partNum), [1, 2, 3, 4], 'four listening parts, speaking not included')
+assert.deepEqual(tl.parts.map(p => p.questions.length), [10, 10, 10, 10], 'every listening question numbered')
+assert.deepEqual(tl.parts.map(p => p.title), ['Garden Club', 'Part 2', 'Part 3', 'City Birds'])
+assert.ok(tl.warnings.some(w => /question 1, 2 in a table/.test(w)), 'lost first gaps are flagged, the rest are found')
+assert.ok(tl.parts[1].questions[0].prompt.startsWith('Which TWO things') && tl.parts[1].questions[1].prompt === tl.parts[1].questions[0].prompt, 'choose-TWO noise "12 i" replaced')
+assert.equal(tl.parts[1].questions[4].kind, 'paragraph_match', 'map labelling')
+assert.equal(tl.parts[1].questions[9].prompt, 'Toilets J—', 'page marks stripped')
+assert.equal(tl.parts[2].questions[6].prompt, 'Paris NT', 'box task after a choose-TWO block')
 
 console.log('OK — all assertions passed')

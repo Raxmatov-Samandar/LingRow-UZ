@@ -59,7 +59,7 @@ const RE_PASSAGE_HEAD_LOOSE = /(?:^|\n)[^\S\n]*[^\w\n]{0,3}[^\S\n]*READING\s+PAS
 /** Same, without the global flag — safe for .test() (a /g regex keeps lastIndex). */
 const RE_PART_LINE = new RegExp(RE_PART.source, 'i')
 /** "You should spend about 20 minutes on Questions 1-13" — the part's full range. */
-const RE_PART_RANGE = /on\s+Questions?\s+(\d{1,2})\s*(?:[–—\-]|to)\s*(\d{1,2})/i
+const RE_PART_RANGE = /\bon[^\S\n]*\n?[^\S\n]*Questions?\s+(\d{1,2})\s*(?:[–—\-]|to)\s*(\d{1,2})/i
 /** A question block header standing at the start of a line: "Questions 14-21". */
 const RE_BLOCK_START = /(?:^|\n)[^\S\n]*Questions?\s+(\d{1,2})\s*(?:[–—\-]|to|and)\s*(\d{1,2})[^\n]*/gi
 /** A question block header line: "Questions 14-21", "Questions 10 and 11", "Question 26". */
@@ -103,9 +103,39 @@ function isolateReadingByPassage(text: string, testIndex: number): string | null
   return text.slice(from, to)
 }
 
+// A listening test opens with "SECTION 1 Questions 1-10" (older books) or
+// "PART 1 Questions 1-10" on one line, and ends where Reading starts. Speaking
+// also has "PART 1" headings and the audioscripts repeat "SECTION 1", but
+// neither carries "Questions 1-10".
+const RE_LISTENING_ONE = /(?:^|\n)[^\S\n]*[^\w\n]{0,3}[^\S\n]*(?:SECTION|PART)\s+1\s+Questions?\s+1\s*(?:[–—\-]|to)\s*10\b[^\n]*/g
+const RE_LISTENING_END = /\n[^\S\n]*(?:READING|WRITING|SPEAKING)\b[^\n]{0,20}(?=\n|$)/g
+
+function isolateListeningByPart1(text: string, testIndex: number): string | null {
+  const starts = [...text.matchAll(RE_LISTENING_ONE)]
+  const target = starts[testIndex - 1]
+  if (!target || target.index === undefined) return null
+  const from = target.index
+  const nextStart = starts[testIndex]?.index ?? text.length
+  RE_LISTENING_END.lastIndex = from + target[0].length
+  const end = RE_LISTENING_END.exec(text)
+  return text.slice(from, Math.min(nextStart, end?.index ?? text.length))
+}
+
+/** "SECTION 2 Questions 11-20" → a standalone part heading plus a block header,
+ *  the same shape as a reading test. Stray marks after the range are dropped. */
+function splitInlineSectionHeadings(zone: string): string {
+  return zone.replace(
+    /^([^\S\n]*[^\w\n]{0,3}[^\S\n]*(?:SECTION|PART)\s+\d)\s+(Questions?\s+\d{1,2}\s*(?:[–—\-]|to)\s*\d{1,2})[^\n]*$/gm,
+    '$1\n$2',
+  )
+}
+
 function isolateSkillZone(text: string, skill: Skill, testIndex: number): { zone: string; found: boolean } {
   if (skill === 'READING') {
     const zone = isolateReadingByPassage(text, testIndex)
+    if (zone) return { zone, found: true }
+  } else {
+    const zone = isolateListeningByPart1(text, testIndex)
     if (zone) return { zone, found: true }
   }
   const matches = [...text.matchAll(RE_SKILL_HEADING)]
@@ -132,7 +162,7 @@ const isFurniture = (line: string) =>
   line === '' ||
   // a page number, maybe with a navigation mark: "15", "->Qp. 120] 19"
   // (not a gap-fill row like "8 ........ | 9 ........")
-  (line.length <= 24 && /\d{1,3}\W{0,2}$/.test(line) && !/[A-Za-z]{3,}/.test(line) && !/[.…_]{3,}/.test(line)) ||
+  (line.length <= 32 && /\d{1,3}\W{0,2}$/.test(line) && !/[A-Za-z]{3,}/.test(line) && !/[.…_]{3,}/.test(line)) ||
   /^\W*@?[\w]*_[\w]*\W*$/.test(line) || // a distributor watermark like "@some_library"
   (line.length <= 40 && /@\w+_\w/.test(line)) ||
   (line.length <= 90 && /\bwww\.|https?:\/\//i.test(line)) // a distributor's footer with its site
@@ -164,12 +194,12 @@ function parseCambridgeSkill(extraction: ParserInput, skill: Skill, testIndex = 
   }
 
   const parts: ParsedPart[] = []
-  const chunks = splitParts(zone)
+  const chunks = splitParts(splitInlineSectionHeadings(zone))
   if (chunks.length === 0) {
     warnings.push('No SECTION/PART markers found — falling back to single block.')
     parts.push(rawPart(1, zone))
   } else {
-    for (const { num, text } of chunks) parts.push(parsePart(num, text, warnings))
+    for (const { num, text } of chunks) parts.push(parsePart(num, text, warnings, skill === 'LISTENING'))
   }
 
   return {
@@ -241,16 +271,16 @@ function kindFor(line: string, current: QuestionKind): QuestionKind {
   if (/true\s*\/?\s*false\s*\/?\s*not\s*given|yes\s*\/?\s*no\s*\/?\s*not\s*given|statements\s+agree\s+with|views\s+of\s+the\s+writer|claims\s+of\s+the\s+writer|^TRUE\s+if\b/i.test(line)) return 'tfng'
   if (/choose\s+the\s+correct\s+letter|choose\s+(?:TWO|THREE)\s+letters/i.test(line)) return 'mcq'
   if (/list\s+of\s+headings|correct\s+heading/i.test(line)) return 'heading_match'
-  if (/which\s+(?:paragraph|section)\s+contains|match\s+each/i.test(line)) return 'paragraph_match'
+  if (/which\s+(?:paragraph|section)\s+contains|match\s+each|label\s+the\s+(?:map|plan|diagram)|choose\s+\w+\s+answers\s+from\s+the\s+box/i.test(line)) return 'paragraph_match'
   if (/complete\s+the\s+table/i.test(line)) return 'table_completion'
   if (/complete\s+the\s+summary/i.test(line)) return 'summary_completion'
-  if (/complete\s+the\s+(notes|sentences|flow|diagram)/i.test(line)) return 'note_completion'
+  if (/complete\s+the\s+(notes|sentences|flow|diagram|form)/i.test(line)) return 'note_completion'
   // "Choose ONE WORD ONLY…" follows "Complete the summary/table" — keep that kind.
   if (/no\s+more\s+than\s+\w+\s+words?|one\s+word\s+only/i.test(line) && !isCompletion(current)) return 'note_completion'
   return current
 }
 
-function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPart {
+function parsePart(partNum: number, chunk: string, warnings: string[], listening = false): ParsedPart {
   const lines = chunk.split('\n').map(l => l.trim()).filter(Boolean)
 
   // Full range from "…on Questions 1-13"; otherwise from the first/last block headers.
@@ -286,7 +316,10 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
   let current: ParsedQuestion | null = null
   let open = false
   let blockEnd = 0
-  const lastNum = () => current?.num ?? questions[questions.length - 1]?.num ?? (questionRange ? questionRange[0] - 1 : 0)
+  // A block header also moves the floor: "Questions 25 and 26" has no numbered
+  // lines (its two answers are added after the scan), so 27 is still "next".
+  let blockFloor = 0
+  const lastNum = () => Math.max(current?.num ?? questions[questions.length - 1]?.num ?? (questionRange ? questionRange[0] - 1 : 0), blockFloor)
   const inRange = (n: number) => !questionRange || (n >= questionRange[0] && n <= questionRange[1])
   const accepts = (n: number) => inRange(n) && n > lastNum() && n - lastNum() <= 6
   const start = (num: number, k: QuestionKind, prompt: string, i: number) => {
@@ -303,6 +336,7 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
       open = true
       const r = line.match(RE_LINE_BLOCK)
       blockEnd = r ? Number(r[2] ?? r[1]) : 0
+      if (r) blockFloor = Math.max(blockFloor, Number(r[1]) - 1)
     }
     // A summary or notes task is itself prose, so a completion block stays
     // open until its last number has been found.
@@ -343,7 +377,8 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
     // "used for 9 ………… and 10 ……", or a bare "12" in a table cell. Only the
     // exact next numbers are taken, so years and quantities are ignored. A
     // number followed by an answer blank is a strong signal, so it may skip
-    // one number that OCR lost in a table cell.
+    // up to two numbers OCR lost in a table cell or notes (listening Part 1
+    // often loses its first gaps), as long as it stays inside the block.
     const k = isCompletion(kind) ? kind : 'note_completion'
     const dotted = new Set([...line.matchAll(RE_GAP)].map(x => Number(x[1])))
     const bare = isCompletion(kind) ? [...line.matchAll(/(?:^|[\s|])(\d{1,2})(?=[\s|]|$)/g)].map(x => Number(x[1])) : []
@@ -351,7 +386,8 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
     let took = false
     for (const n of inline) {
       const step = n - lastNum()
-      if ((step === 1 || (step === 2 && dotted.has(n))) && inRange(n)) {
+      const gapSkip = dotted.has(n) && step <= 3 && (!blockEnd || n <= blockEnd)
+      if ((step === 1 || (step >= 2 && gapSkip)) && inRange(n)) {
         start(n, k, line, i)
         took = true
       }
@@ -396,7 +432,14 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
     for (let j = i + 1; j < Math.min(lines.length, i + 6) && !lineIsBlockStart[j]; j++) blockKind = kindFor(lines[j], blockKind)
     // "Questions 10 and 11 — Choose TWO letters": one question sentence, two answers;
     // "Question 26 — Choose the correct letter": one unnumbered question.
-    if (/\band\b/i.test(r[0]) || a === b || (blockKind === 'mcq' && b - a <= 2 && !questions.some(q => q.num >= a && q.num <= b))) {
+    const chooseMany = lines.slice(i + 1, i + 4).some(x => /choose\s+(?:TWO|THREE)\s+letters/i.test(x))
+    if (chooseMany && b - a <= 2) {
+      // OCR noise such as "12 i" must not stand in for a choose-TWO answer.
+      for (let qi = questions.length - 1; qi >= 0; qi--) {
+        if (questions[qi].num >= a && questions[qi].num <= b) questions.splice(qi, 1)
+      }
+    }
+    if (/\band\b/i.test(r[0]) || a === b || chooseMany || (blockKind === 'mcq' && b - a <= 2 && !questions.some(q => q.num >= a && q.num <= b))) {
       let ask = ''
       for (let j = i + 1; j < lines.length && !lineIsBlockStart[j] && !ask; j++) {
         if (!/\?\s*$/.test(lines[j])) continue
@@ -479,8 +522,16 @@ function parsePart(partNum: number, chunk: string, warnings: string[]): ParsedPa
   for (let j = below + 1; below >= 0 && j < Math.min(lines.length, below + 4); j++) {
     if ((lines[j].match(/[A-Za-z]/g) ?? []).length >= 3) { afterBelow = lines[j]; break }
   }
-  const titleLine =
-    afterBelow && afterBelow.length <= 80 && !RE_INSTRUCTION.test(afterBelow) && !RE_QNUM.test(afterBelow)
+  // Listening has no passage: its title is the heading of the first form,
+  // notes or table ("Transport survey"). OCR noise falls back to "Part N".
+  const looksLikeTitle = (l: string) => {
+    const letters = (l.match(/[A-Za-z]/g) ?? []).length
+    return l.length >= 4 && l.length <= 50 && letters >= 4 && letters / l.replace(/\s/g, '').length >= 0.8 &&
+      !/[\d:?|…]|\.{2,}/.test(l) && !RE_INSTRUCTION.test(l) && !/^(?:[A-H]\s|Example\b|(?:Which|What|Why|How|When|Where|Who)\b)/.test(l)
+  }
+  const titleLine = listening
+    ? lines.slice(0, 12).find(looksLikeTitle)
+    : afterBelow && afterBelow.length <= 80 && !RE_INSTRUCTION.test(afterBelow) && !RE_QNUM.test(afterBelow)
       ? afterBelow
       : passageLines[0] && passageLines[0].length <= 70 ? passageLines[0] : undefined
   const title = (titleLine ?? `Part ${partNum}`)

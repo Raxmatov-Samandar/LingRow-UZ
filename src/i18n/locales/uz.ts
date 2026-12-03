@@ -560,6 +560,7 @@ export const uz: Translation = {
       skillTarget: 'Nima parse qilinsin',
       skill: { reading: 'Reading', listening: 'Listening' },
       skillTargetHint: "Reading pastdagi passage/savol ko'rinishini to'ldiradi. Listening esa faqat savol matnini (javob kaliti bari bir yo'q) alohida bo'limga ajratadi, Reading'ga tegmaydi.",
+      nothingFound: "Ajratilgan sahifalarda Reading ham, Listening ham topilmadi. Test raqami va OCR sahifa oralig'ini tekshiring.",
       listeningQuestions: 'Listening savollari',
       noListeningYet: 'Hali Listening savollari parse qilinmagan.',
     },

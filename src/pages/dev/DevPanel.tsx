@@ -376,7 +376,6 @@ function BookManager({ scope }: { scope: 'cambridge' | 'other' }) {
   const [picked, setPicked] = useState<File | null>(null)
   const [kind, setKind] = useState<BookKind>(kindOptions[0])
   const [testNumber, setTestNumber] = useState<number | undefined>(scope === 'cambridge' ? 1 : undefined)
-  const [skillTarget, setSkillTarget] = useState<'reading' | 'listening'>('reading')
   const [title, setTitle] = useState('')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -430,37 +429,47 @@ function BookManager({ scope }: { scope: 'cambridge' | 'other' }) {
     }))
   }
 
+  /** One OCR pass feeds both skills. A skill whose test was not in the
+   *  extracted pages (e.g. OCR limited to the Reading pages) comes back null,
+   *  so it never overwrites what an earlier pass stored. */
+  function parseBothSkills(extraction: PdfExtraction, testNo: number, usedOcr: boolean) {
+    const ocrNote = 'This PDF had no text layer -- OCR was used instead. Double-check the parsed passages/questions for recognition errors.'
+    const run = (fn: typeof parseCambridgeReading) => {
+      const parsed = fn(extraction, testNo)
+      const found = !parsed.warnings.some(w => w.startsWith('Could not find')) &&
+        parsed.parts.some(p => p.questions.length > 0)
+      if (!found) return null
+      return { ...parsed, warnings: usedOcr ? [ocrNote, ...parsed.warnings] : parsed.warnings }
+    }
+    return { reading: run(parseCambridgeReading), listening: run(parseCambridgeListening) }
+  }
+
   async function uploadAndParse() {
     if (!picked || !ok) return
     setBusy(true)
     setError(null)
     try {
       const { extraction, usedOcr } = await resolveExtraction(picked)
-      const parseFn = skillTarget === 'listening' ? parseCambridgeListening : parseCambridgeReading
-      const parsed = kind === 'cambridge_ielts'
-        ? parseFn(extraction, testNumber ?? 1)
-        : { source: '', module: 'unknown' as const, parts: [], warnings: ['Auto-parse skipped for non-Cambridge book.'] }
-      if (usedOcr) {
-        parsed.warnings = [
-          'This PDF had no text layer -- OCR was used instead. Double-check the parsed passages/questions for recognition errors.',
-          ...parsed.warnings,
-        ]
-      }
+      const both = kind === 'cambridge_ielts'
+        ? parseBothSkills(extraction, testNumber ?? 1, usedOcr)
+        : { reading: null, listening: null }
+      const reading = both.reading
+      const readingWarnings = reading?.warnings ??
+        [kind === 'cambridge_ielts' ? 'No Reading test found in the extracted pages.' : 'Auto-parse skipped for non-Cambridge book.']
 
-      const mappedParts = mapParsedParts(parsed.parts)
       await admin.uploadCambridgeBook({
         title: title.trim(),
         kind,
-        module: parsed.module,
-        source: parsed.source || undefined,
+        module: reading?.module ?? both.listening?.module ?? 'unknown',
+        source: (reading?.source || both.listening?.source) || undefined,
         testNumber,
         file: picked,
         numPages: extraction.numPages,
         rawText: extraction.fullText,
-        parts: skillTarget === 'reading' ? mappedParts : [],
-        warnings: skillTarget === 'reading' ? parsed.warnings : [],
-        listeningParts: skillTarget === 'listening' ? mappedParts : undefined,
-        listeningWarnings: skillTarget === 'listening' ? parsed.warnings : undefined,
+        parts: reading ? mapParsedParts(reading.parts) : [],
+        warnings: readingWarnings,
+        listeningParts: both.listening ? mapParsedParts(both.listening.parts) : undefined,
+        listeningWarnings: both.listening?.warnings,
       })
 
       setPicked(null)
@@ -482,22 +491,26 @@ function BookManager({ scope }: { scope: 'cambridge' | 'other' }) {
       const blob = await (await fetch(book.pdfUrl)).blob()
       const file = new File([blob], book.pdfFilename, { type: 'application/pdf' })
       const { extraction, usedOcr } = await resolveExtraction(file)
-      const parseFn = skillTarget === 'listening' ? parseCambridgeListening : parseCambridgeReading
-      const parsed = parseFn(extraction, book.testNumber ?? 1)
-      if (usedOcr) {
-        parsed.warnings = [
-          'This PDF had no text layer -- OCR was used instead. Double-check the parsed passages/questions for recognition errors.',
-          ...parsed.warnings,
-        ]
+      const { reading, listening } = parseBothSkills(extraction, book.testNumber ?? 1, usedOcr)
+      if (!reading && !listening) throw new Error(t('dev.cambridge.nothingFound'))
+      if (reading) {
+        await admin.updateCambridgeBook(book.id, 'reading', {
+          rawText: extraction.fullText,
+          numPages: extraction.numPages,
+          module: reading.module,
+          source: reading.source || undefined,
+          parts: mapParsedParts(reading.parts),
+          warnings: reading.warnings,
+        })
       }
-      await admin.updateCambridgeBook(book.id, skillTarget, {
-        rawText: extraction.fullText,
-        numPages: extraction.numPages,
-        module: parsed.module,
-        source: parsed.source || undefined,
-        parts: mapParsedParts(parsed.parts),
-        warnings: parsed.warnings,
-      })
+      if (listening) {
+        await admin.updateCambridgeBook(book.id, 'listening', {
+          rawText: extraction.fullText,
+          numPages: extraction.numPages,
+          parts: mapParsedParts(listening.parts),
+          warnings: listening.warnings,
+        })
+      }
       refresh()
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e))
@@ -574,23 +587,6 @@ function BookManager({ scope }: { scope: 'cambridge' | 'other' }) {
           </Field>
         )}
 
-        {scope === 'cambridge' && (
-          <Field label={t('dev.cambridge.skillTarget')}>
-            <div className="flex gap-1.5">
-              {(['reading', 'listening'] as const).map(s => (
-                <button key={s} type="button" onClick={() => setSkillTarget(s)}
-                        className={cn('flex-1 py-1.5 rounded-lg text-xs font-bold border transition flex items-center justify-center gap-1.5',
-                          skillTarget === s
-                            ? 'bg-cosmic-mint/15 border-cosmic-mint/45 text-cosmic-mint'
-                            : 'border-white/10 text-slate-400 hover:bg-white/[0.05]')}>
-                  <span>{s === 'reading' ? '📖' : '🎧'}</span>
-                  {t(`dev.cambridge.skill.${s}`)}
-                </button>
-              ))}
-            </div>
-            <p className="text-[10px] text-slate-500 mt-1">{t('dev.cambridge.skillTargetHint')}</p>
-          </Field>
-        )}
 
         <button type="button" onClick={() => fileRef.current?.click()}
                 className="rounded-2xl border-2 border-dashed border-white/15 hover:border-cosmic-mint/50 hover:bg-white/[0.03] transition px-4 py-6 text-center mt-1">
