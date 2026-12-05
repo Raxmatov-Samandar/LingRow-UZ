@@ -16,7 +16,7 @@ import * as pdfjsLib from 'pdfjs-dist'
 // eslint-disable-next-line import/no-unresolved
 import workerSrc from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 
-import { isAnswerKeyPage } from './answerKeyParser'
+import { isAnswerKeyPage, keyPageHeadings, columnSplitX } from './answerKeyParser'
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = workerSrc as string
 
@@ -117,7 +117,11 @@ export async function ocrPdfPages(
       let text = data.text.trim()
       // Answer-key pages are two columns; read whole, Tesseract merges them
       // line by line ("1 Ardleigh 21 C"), so read each column on its own.
-      if (isAnswerKeyPage(text)) text = (await recognizeColumns(worker, canvas)) ?? text
+      if (isAnswerKeyPage(text)) {
+        const cols = await recognizeColumns(worker, canvas)
+        // headings can straddle the gutter -- keep the whole-page reading of them
+        if (cols) text = [cols, ...keyPageHeadings(text)].join('\n')
+      }
       pages.push({ pageNum: i, text })
     }
   } finally {
@@ -133,13 +137,34 @@ export async function ocrPdfPages(
   }
 }
 
-/** OCRs the left and right column of a page separately. The split is the
- *  emptiest vertical strip near the middle (the gutter), so no column text
- *  is cut in half. */
+/** OCRs the left and right column of a page separately. The split comes
+ *  from where the right column's question numbers (21, 22, ...) start in a
+ *  word-level OCR of the page; an empty-strip search near the middle is the
+ *  fallback when too few numbers were read. */
 async function recognizeColumns(
-  worker: { recognize: (c: HTMLCanvasElement) => Promise<{ data: { text: string } }> },
+  worker: Awaited<ReturnType<typeof import('tesseract.js')['createWorker']>>,
   canvas: HTMLCanvasElement,
 ): Promise<string | null> {
+  const { width: w, height: h } = canvas
+  const { data } = await worker.recognize(canvas, {}, { blocks: true })
+  const words = (data.blocks ?? []).flatMap(b => b.paragraphs.flatMap(p => p.lines.flatMap(l => l.words)))
+  const split = columnSplitX(words.map(x => ({ text: x.text, x0: x.bbox.x0 })), w) ?? gutterByInk(canvas)
+  if (split == null) return null
+
+  const texts: string[] = []
+  for (const [x0, x1] of [[0, split], [split, w]]) {
+    const col = document.createElement('canvas')
+    col.width = x1 - x0
+    col.height = h
+    col.getContext('2d')?.drawImage(canvas, x0, 0, x1 - x0, h, 0, 0, x1 - x0, h)
+    const res = await worker.recognize(col)
+    texts.push(res.data.text.trim())
+  }
+  return texts.join('\n')
+}
+
+/** The emptiest vertical strip in the middle of the page. */
+function gutterByInk(canvas: HTMLCanvasElement): number | null {
   const ctx = canvas.getContext('2d')
   if (!ctx) return null
   const { width: w, height: h } = canvas
@@ -162,17 +187,7 @@ async function recognizeColumns(
     const score = sum * w + Math.abs(x - w / 2)
     if (score < bestScore) { bestScore = score; best = x }
   }
-
-  const texts: string[] = []
-  for (const [x0, x1] of [[0, best], [best, w]]) {
-    const col = document.createElement('canvas')
-    col.width = x1 - x0
-    col.height = h
-    col.getContext('2d')?.drawImage(canvas, x0, 0, x1 - x0, h, 0, 0, x1 - x0, h)
-    const { data } = await worker.recognize(col)
-    texts.push(data.text.trim())
-  }
-  return texts.join('\n')
+  return best
 }
 
 // ───────────────────────── heuristic parser ─────────────────────────

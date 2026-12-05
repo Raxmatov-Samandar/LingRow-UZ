@@ -28,13 +28,51 @@ type KeySkill = 'listening' | 'reading' | 'readingGT'
 
 /** A section heading inside a key page: "Part 3, Questions 21-30",
  *  "Reading Passage 2, Questions 14-26", "Section 1, Questions 1-14". */
-const RE_KEY_SECTION = /(?:Part|Section|Passage)\s*\d+\s*[,.]?\s*(?:\n\s*)?Questions?\s+(\d{1,2})\s*[-–—]\s*(\d{1,2})/gi
+const RE_KEY_SECTION = /(?:Reading\s+)?(?:Part|Section|Passage)\s*\d+\s*[,.]?\s*(?:\n\s*)?Questions?\s+(\d{1,2})\s*[-–—]\s*(\d{1,2})/gi
 
 /** "14&15 IN EITHER ORDER" (OCR often reads & as 8). */
 const RE_EITHER = /IN\s+EITHER\s+ORDER/i
 
 /** Score-band table, page furniture and other non-answer lines. */
 const RE_JUNK_LINE = /If you score|you are (?:unlikely|likely)|acceptable|examination|recommend|IELTS\b|answer keys?|Resource Bank|explanations|www\.|@\w/i
+
+/** The headings of a key page: "Listening and Reading answer keys",
+ *  "TEST 2", "READING", "Reading Passage 1, Questions 1-13", one per line.
+ *  Column-by-column OCR cuts headings that span the gutter, so ocrPdfPages
+ *  appends these from the whole-page OCR. */
+export function keyPageHeadings(page: string): string[] {
+  const out: string[] = []
+  for (const raw of page.split('\n')) {
+    const line = raw.trim()
+    if (/answer\s+keys?/i.test(line)) out.push('Listening and Reading answer keys')
+    const test = line.match(/\bTEST\s+(\d|[A-D]\b)/)
+    if (test) out.push(`TEST ${test[1]}`)
+    if (/GENERAL\s+TRAINING/i.test(line)) out.push('GENERAL TRAINING')
+    else if (/^(?:ACADEMIC\s+)?READING$/i.test(line)) out.push('READING')
+    else if (/^LISTENING$/i.test(line)) out.push('LISTENING')
+  }
+  for (const m of page.matchAll(RE_KEY_SECTION)) out.push(m[0].replace(/\s+/g, ' ').trim())
+  return out
+}
+
+/** Where to cut a two-column key page: just left of the right column's
+ *  question numbers. Numbers (1-40) found in the middle half of the page are
+ *  grouped by their left edge; the biggest group (4+ numbers) is the right
+ *  column. Null when there aren't enough numbers to tell. */
+export function columnSplitX(words: { text: string; x0: number }[], pageWidth: number): number | null {
+  const step = pageWidth * 0.02
+  const groups = new Map<number, number[]>()
+  for (const w of words) {
+    const m = w.text.match(/^(\d{1,2})(?:[&8]\d{1,2})?[.,:\])]?$/)
+    if (!m || Number(m[1]) < 1 || Number(m[1]) > 40) continue
+    if (w.x0 < pageWidth * 0.25 || w.x0 > pageWidth * 0.75) continue
+    const k = Math.round(w.x0 / step)
+    groups.set(k, [...(groups.get(k) ?? []), w.x0])
+  }
+  const best = [...groups.values()].sort((a, b) => b.length - a.length)[0]
+  if (!best || best.length < 4) return null
+  return Math.max(1, Math.round(Math.min(...best) - pageWidth * 0.01))
+}
 
 export function isAnswerKeyPage(page: string): boolean {
   return /answer\s+keys?/i.test(page) && /(?:Part|Section|Passage)\s*\d+\s*[,.]?\s*(?:\n\s*)?Questions?\s+\d/i.test(page) &&
@@ -43,7 +81,7 @@ export function isAnswerKeyPage(page: string): boolean {
 
 function pageSkill(page: string, prev: KeySkill | null): KeySkill {
   if (/GENERAL\s+TRAINING/i.test(page)) return 'readingGT'
-  if (/^\s*(?:ACADEMIC\s+)?READING\s*$/im.test(page) || /Reading\s+Passage\s*\d/i.test(page)) return 'reading'
+  if (/^\s*(?:ACADEMIC\s+)?READING?\s*$/im.test(page) || /Reading\s+Passage\s*\d/i.test(page)) return 'reading'
   if (/^\s*LISTENING\s*$/im.test(page)) return 'listening'
   return prev === 'listening' ? 'reading' : 'listening'
 }
@@ -104,7 +142,9 @@ export function parseKeyPage(page: string, into: Record<number, string[]>): void
   }
 
   for (const raw of page.split('\n')) {
-    const line = raw.replace(/[|“”‘’]/g, ' ').replace(/\s+/g, ' ').trim()
+    // "|" at the end of a line is a heading answer "i"; elsewhere it's a rule.
+    // Leading OCR specks (": 13 health problems") are dropped.
+    const line = raw.replace(/[“”‘’]|\|(?=.*[^\s|])/g, ' ').replace(/\s+/g, ' ').trim().replace(/^[^\w(]+(?=\d)/, '')
     if (!line) continue
     if (RE_KEY_SECTION.test(line)) { RE_KEY_SECTION.lastIndex = 0; flushPending(); continue }
     RE_KEY_SECTION.lastIndex = 0
@@ -152,7 +192,7 @@ interface Entry { from: number; to: number; text: string }
  *  question only at the start of the line or after an answer word, so numeric
  *  answers ("7 2020", "2 1,000 kg") stay intact. */
 function splitEntries(line: string): Entry[] {
-  const re = /(?:^|\s)(\d{1,2})(?:\s*[&8]\s*(\d{1,2}))?[.,:]?(?=\s+\S|$)/g
+  const re = /(?:^|\s)(\d{1,2})(?:\s*[&8]\s*(\d{1,2}))?[.,:\])]?(?=\s+\S|$)/g
   const marks: { at: number; end: number; from: number; to: number }[] = []
   for (const m of line.matchAll(re)) {
     const at = m.index! + (m[0].startsWith(' ') ? 1 : 0)
@@ -179,7 +219,8 @@ function splitEntries(line: string): Entry[] {
 }
 
 function cleanAnswer(raw: string): string {
-  let a = raw.replace(/^[\s.,:;•·*-]+/, '').replace(/[\s.,:;•·*_|]+$/, '').trim()
+  let a = raw.replace(/^[\s.,:;•·*-]+/, '').replace(/[\s.,:;•·*_]+$/, '').trim()
+  if (a === '©') a = 'C'
   a = a.replace(/\bNOT\s*GIVEN\b/i, 'NOT GIVEN')
   // "Cc", "c" -> "C" (a lone letter answer)
   const letter = a.match(/^([A-Za-z])\1?$/i)
@@ -229,12 +270,15 @@ export function normalizeForKind(kind: string, answers: string[]): string[] | nu
     }
     if (kind === 'mcq' || kind === 'paragraph_match') {
       // "¢C", "G6" -> "C", "G"
-      const a = answers.map(x => x.replace(/[^A-Za-z]/g, '').toUpperCase())
+      // OCR reads G as 6 and B as 8
+      const a = answers.map(x => x.trim().replace(/^6$/, 'G').replace(/^8$/, 'B').replace(/[^A-Za-z]/g, '').toUpperCase())
       return a.every(x => /^[A-L]$/.test(x)) ? a : null
     }
     return null
   })()
   if (fit) return fit
+  // a lone digit or speck on a letter question is OCR noise, not the key
+  if ((kind === 'mcq' || kind === 'paragraph_match') && answers.every(x => !/[A-Za-z]{3,}/.test(x))) return null
   // The detected question type can be wrong; the printed key wins when the
   // answer is plausible on its own (a TFNG value, a letter, or real words).
   return answers.every(x => TFNG.has(x.toUpperCase()) || /^[A-L]$/.test(x) ||
