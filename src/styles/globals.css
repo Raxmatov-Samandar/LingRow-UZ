@@ -377,6 +377,14 @@
     border: 1px solid rgba(255,255,255,0.10);
     color: #fff;
   }
+  /* Native dropdown lists render on a white popup -- the inherited white
+     text made the options invisible, so give them a dark surface. */
+  select.input-glass { color-scheme: dark; }
+  .input-glass option {
+    background: #0f172a;
+    color: #fff;
+  }
+  .input-glass option:checked { background: #1e3a8a; }
   .input-glass:focus {
     border-color: rgba(126,247,211,0.55);
     box-shadow: 0 0 0 3px rgba(126,247,211,0.15);
