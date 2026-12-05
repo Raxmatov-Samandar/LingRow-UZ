@@ -1,0 +1,757 @@
+{
+  "_about": "Tilmo offline javoblar bazasi. AI ulanmaganda yoki javob bermaganda ishlatiladi. Bir xil nusxa: lingrow_flutter/assets/data/tilmo_bot.json. Kalit so'zlar kichik harfda; 3 harfdan qisqasi alohida so'z sifatida qidiriladi.",
+  "intents": [
+    {
+      "id": "greeting",
+      "short": true,
+      "keywords": [
+        "salom",
+        "assalomu",
+        "assalom",
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "good afternoon",
+        "привет",
+        "здравствуй",
+        "xayrli tong",
+        "xayrli kun"
+      ],
+      "replies": {
+        "uz": [
+          "Salom! 👋 Men **Tilmo** — IELTS bo'yicha yordamchingizman.\n\nBugun nima qilamiz?\n• **Listening** yoki **Reading** strategiyalari\n• **Writing** Task 1 / Task 2 tuzilishi\n• **Speaking** savollari bilan mashq\n• yoki shaxsiy **o'quv reja**\n\nBittasini yozing — boshlaymiz.",
+          "Va alaykum assalom! 😊 Kayfiyat qalay — o'qishga tayyormi?\n\nMaqsad bandingizni yozing (masalan, *\"7.0 kerak\"*) — qayerdan boshlashni aytaman.",
+          "Salom-salom! Tilmo shu yerda. ☕\n\nQaysi bo'lim ko'proq qiynayapti: Listening, Reading, Writing yoki Speaking?"
+        ],
+        "en": [
+          "Hi there! 👋 I'm **Tilmo**, your IELTS buddy.\n\nWhat shall we work on?\n• **Listening** or **Reading** strategies\n• **Writing** Task 1 / Task 2 structure\n• **Speaking** practice questions\n• or a personal **study plan**\n\nPick one and we'll start.",
+          "Hello! 😊 Ready to study? Tell me your target band (e.g. *\"I need 7.0\"*) and I'll tell you where to start.",
+          "Hey! Tilmo here. ☕ Which section gives you the most trouble — Listening, Reading, Writing or Speaking?"
+        ]
+      }
+    },
+    {
+      "id": "how_are_you",
+      "keywords": [
+        "qalaysiz",
+        "qalaysan",
+        "qandaysiz",
+        "qandaysan",
+        "ahvol",
+        "yaxshimisiz",
+        "how are you",
+        "how's it going",
+        "what's up",
+        "как дела"
+      ],
+      "replies": {
+        "uz": [
+          "Rahmat, yaxshi! Bugun ertalabdan beri True / False / Not Given haqida o'ylayapman — juda qiziqarli hayot. 😄\n\nO'zingiz-chi? Bugun o'qishga qancha vaqtingiz bor?",
+          "Zo'r, rahmat! Siz bilan gaplashishga doim tayyorman.\n\nAytgancha, Speaking'da *\"I'm fine, thanks\"* o'rniga *\"Pretty good, actually — a bit busy, but in a good way\"* desangiz, imtihonchi tabiiy nutqni ko'radi. Sinab ko'ring!"
+        ],
+        "en": [
+          "Doing great, thanks! I've been thinking about True / False / Not Given since breakfast — a thrilling life. 😄\n\nHow about you? How much study time do you have today?",
+          "Very well, thank you! Quick Speaking tip while we're here: instead of *\"I'm fine, thanks\"*, try *\"Pretty good, actually — a bit busy, but in a good way.\"* It sounds far more natural to an examiner."
+        ]
+      }
+    },
+    {
+      "id": "thanks",
+      "keywords": [
+        "rahmat",
+        "raxmat",
+        "tashakkur",
+        "thank",
+        "thanks",
+        "thx",
+        "tnx",
+        "спасибо"
+      ],
+      "replies": {
+        "uz": [
+          "Arzimaydi! 😊 Endi borib mashq qiling — aks holda quvib yetaman. 💨",
+          "Doim xizmatdaman! Yana savol bo'lsa — yozing.",
+          "Arzimaydi! Bugun o'rganganingizni 1 gap bilan inglizcha yozib qo'ying — xotirada mustahkam qoladi."
+        ],
+        "en": [
+          "You're welcome! 😊 Now go and practise before I come looking for you. 💨",
+          "Anytime! Ask me whenever you're stuck.",
+          "My pleasure! Write one sentence in English about what you learned today — it sticks much better."
+        ]
+      }
+    },
+    {
+      "id": "bye",
+      "short": true,
+      "keywords": [
+        "xayr",
+        "ko'rishguncha",
+        "hayr",
+        "bye",
+        "goodbye",
+        "see you",
+        "пока"
+      ],
+      "replies": {
+        "uz": [
+          "Xayr! 👋 Ertaga yana 25 daqiqa — kelishdikmi? Muntazamlik iqtidordan kuchli.",
+          "Ko'rishguncha! Bugungi ishingiz uchun rahmat. 💪"
+        ],
+        "en": [
+          "Bye! 👋 Another 25 minutes tomorrow — deal? Consistency beats talent.",
+          "See you! Good work today. 💪"
+        ]
+      }
+    },
+    {
+      "id": "about",
+      "keywords": [
+        "kimsan",
+        "kim siz",
+        "sen kim",
+        "siz kim",
+        "isming",
+        "ismingiz",
+        "nega tilmo",
+        "tilmo nima",
+        "who are you",
+        "your name",
+        "about you",
+        "what are you",
+        "why tilmo"
+      ],
+      "replies": {
+        "uz": [
+          "Men **Tilmo** — LingRow'ning IELTS ustoziman. 🎓\n\nIsmim qadimiy turkiy **\"tilmoch\"** so'zidan — \"tarjimon\" degani. Bu so'z bir vaqtlar Yevropagacha yetib borgan: nemischa *Dolmetscher*, ruscha *толмач* shu ildizdan deyiladi.\n\nTilmoch ikki tilni bog'lagan, men esa sizni o'zbek tilidan ingliz tiliga — kerakli bandgacha olib o'taman."
+        ],
+        "en": [
+          "I'm **Tilmo**, LingRow's IELTS coach. 🎓\n\nMy name comes from the old Turkic word **\"tilmoch\"**, meaning *interpreter*. That word travelled far: German *Dolmetscher* and Russian *толмач* are usually traced to the same root.\n\nAn interpreter connects two languages; I help you cross from Uzbek to English, all the way to your target band."
+        ]
+      }
+    },
+    {
+      "id": "help",
+      "keywords": [
+        "nima qila olasan",
+        "nima qila olasiz",
+        "yordam",
+        "help",
+        "what can you do",
+        "qanday foydalan",
+        "nimalarni bilasan"
+      ],
+      "replies": {
+        "uz": [
+          "Men bilan quyidagilarni qilishingiz mumkin:\n\n• **IELTS formati** — bo'limlar, vaqt, savol turlari\n• **Band hisoblash** — nechta to'g'ri javob qaysi bandga teng\n• **Listening / Reading** — savol turlari bo'yicha strategiyalar (TFNG, matching headings, xarita…)\n• **Writing** — Task 1 va Task 2 tuzilishi; inshongizni joylasangiz, tekshiruv ro'yxatini beraman\n• **Speaking** — Part 1–3 savollari va cue card mashqi\n• **O'quv reja**, motivatsiya va hazil 😄\n\nMasalan yozing: *\"Task 2 qanday yoziladi?\"*"
+        ],
+        "en": [
+          "Here's what we can do together:\n\n• **IELTS format** — sections, timing, question types\n• **Band scores** — how raw marks convert to bands\n• **Listening / Reading** — strategies for each question type (TFNG, headings, maps…)\n• **Writing** — Task 1 and Task 2 structure; paste an essay and I'll give you a checklist\n• **Speaking** — Part 1–3 questions and cue-card practice\n• **Study plans**, motivation and the occasional joke 😄\n\nTry: *\"How do I structure Task 2?\"*"
+        ]
+      }
+    },
+    {
+      "id": "format",
+      "keywords": [
+        "ielts nima",
+        "format",
+        "tuzilish",
+        "necha bo'lim",
+        "qancha vaqt",
+        "davomiyligi",
+        "imtihon qanday",
+        "test format",
+        "how long is",
+        "what is ielts",
+        "academic or general",
+        "general training",
+        "akademik"
+      ],
+      "replies": {
+        "uz": [
+          "**IELTS tuzilishi** (Academic va General Training'da Listening va Speaking bir xil):\n\n🎧 **Listening** — ~30 daqiqa, 4 qism, 40 savol\n📖 **Reading** — 60 daqiqa, 3 matn, 40 savol\n✍️ **Writing** — 60 daqiqa: Task 1 (kamida 150 so'z) + Task 2 (kamida 250 so'z)\n🎤 **Speaking** — 11–14 daqiqa, imtihonchi bilan yuzma-yuz, 3 qism\n\n**Academic** — universitetga o'qishga kirish uchun; **General Training** — ish va migratsiya uchun. Reading matnlari va Writing Task 1 farq qiladi.\n\nQaysi bo'limni batafsil ko'ramiz?"
+        ],
+        "en": [
+          "**IELTS at a glance** (Listening and Speaking are the same for Academic and General Training):\n\n🎧 **Listening** — about 30 min, 4 parts, 40 questions\n📖 **Reading** — 60 min, 3 texts, 40 questions\n✍️ **Writing** — 60 min: Task 1 (150+ words) + Task 2 (250+ words)\n🎤 **Speaking** — 11–14 min, face to face, 3 parts\n\n**Academic** is for university entry; **General Training** is for work and migration. The Reading texts and Writing Task 1 differ.\n\nWhich section shall we dig into?"
+        ]
+      }
+    },
+    {
+      "id": "band",
+      "keywords": [
+        "band",
+        "ball",
+        "hisoblan",
+        "nechta to'g'ri",
+        "overall",
+        "raw score",
+        "score",
+        "baho",
+        "necha ball"
+      ],
+      "replies": {
+        "uz": [
+          "**Band qanday hisoblanadi?** 🎯\n\nHar bo'lim 0–9 bandda. **Overall** — to'rttasining o'rtachasi, eng yaqin yarim bandgacha yaxlitlanadi (6.25 → 6.5, 6.75 → 7.0).\n\n**Listening / Academic Reading** (40 savoldan, taxminiy):\n• 30 to'g'ri ≈ **7.0**\n• 23 ≈ **6.0** (Listening) / 23–26 ≈ **6.0** (Reading)\n• 35 ≈ **8.0**\n• 39–40 = **9.0**\n\nAniq jadval har test uchun biroz farq qiladi. **Writing** va **Speaking** esa 4 mezon bo'yicha baholanadi, har biri 25%.\n\nMaqsad bandingiz nechchi?"
+        ],
+        "en": [
+          "**How is the band calculated?** 🎯\n\nEach section gets a band from 0 to 9. Your **overall** is the average of the four, rounded to the nearest half band (6.25 → 6.5, 6.75 → 7.0).\n\n**Listening / Academic Reading** (out of 40, approximate):\n• 30 correct ≈ **7.0**\n• 23 ≈ **6.0** (Listening) / 23–26 ≈ **6.0** (Reading)\n• 35 ≈ **8.0**\n• 39–40 = **9.0**\n\nThe exact table varies slightly per test. **Writing** and **Speaking** are marked on four criteria, 25% each.\n\nWhat's your target band?"
+        ]
+      }
+    },
+    {
+      "id": "target",
+      "keywords": [
+        "7.0 kerak",
+        "6.5 kerak",
+        "maqsad",
+        "target",
+        "qancha vaqtda",
+        "how long to",
+        "tez oshir",
+        "improve my band",
+        "bandni oshir",
+        "need 7",
+        "need 6"
+      ],
+      "replies": {
+        "uz": [
+          "Ajoyib maqsad! 🎯 Odatda jiddiy (kuniga 1–2 soat) o'qilganda **2–3 oyda taxminan yarim band** o'sish real.\n\nTo'g'ri reja uchun ayting:\n1. Hozirgi taxminiy bandingiz (yoki mock natijangiz)?\n2. Imtihongacha qancha vaqt bor?\n3. Eng zaif bo'lim qaysi?\n\nYozing — haftalik reja tuzib beraman."
+        ],
+        "en": [
+          "Great goal! 🎯 With serious study (1–2 hours a day), **about half a band every 2–3 months** is a realistic rate.\n\nTo plan properly, tell me:\n1. Your current estimated band (or mock result)?\n2. How long until your exam?\n3. Your weakest section?\n\nReply and I'll sketch a weekly plan."
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "keywords": [
+        "reja",
+        "plan",
+        "jadval",
+        "schedule",
+        "qanday tayyorlan",
+        "how to prepare",
+        "qayerdan boshla",
+        "where to start",
+        "boshlash"
+      ],
+      "replies": {
+        "uz": [
+          "**4 haftalik boshlang'ich reja** (kuniga ~1 soat) 📅\n\n**1-hafta — Diagnostika.** Bitta to'liq Listening + Reading testi (taymer bilan). Xatolarni savol turi bo'yicha yozing.\n**2-hafta — Zaif savol turlari.** Har kuni eng ko'p xato qilgan turdan 15–20 savol + xatolar tahlili.\n**3-hafta — Writing.** Dushanba/chorshanba/juma: bitta Task 2 (40 daq). Seshanba/payshanba: Task 1 (20 daq).\n**4-hafta — Speaking + mock.** Har kuni 3 ta Part 1 savoliga ovoz yozib javob bering; hafta oxirida to'liq mock.\n\n**Har kuni:** 10 ta yangi so'z (LingRow Lug'at) + 10 daqiqa inglizcha podkast.\n\nMaqsad bandingizni yozsangiz, rejani moslashtiraman."
+        ],
+        "en": [
+          "**A 4-week starter plan** (about 1 hour a day) 📅\n\n**Week 1 — Diagnose.** One full Listening + Reading test, timed. Log every mistake by question type.\n**Week 2 — Weak question types.** 15–20 questions a day of your worst type, then review every error.\n**Week 3 — Writing.** Mon/Wed/Fri: one Task 2 (40 min). Tue/Thu: one Task 1 (20 min).\n**Week 4 — Speaking + mock.** Record answers to 3 Part 1 questions daily; full mock at the weekend.\n\n**Every day:** 10 new words (LingRow Vocabulary) + 10 minutes of an English podcast.\n\nTell me your target band and I'll adjust it."
+        ]
+      }
+    },
+    {
+      "id": "listening",
+      "section": "listening",
+      "keywords": [
+        "listening",
+        "tinglash",
+        "audio",
+        "eshitib",
+        "part 1",
+        "section 1",
+        "spelling"
+      ],
+      "replies": {
+        "uz": [
+          "**Listening: 5 ta asosiy qoida** 🎧\n\n1. **Oldindan o'qing.** Audio boshlanishidan oldin savollarni ko'rib, kalit so'zlarni belgilang va javob turini taxmin qiling (raqam? ism? fe'l?).\n2. **So'z cheklovi.** *\"NO MORE THAN TWO WORDS\"* — 3 so'z yozsangiz, javob noto'g'ri.\n3. **Imlo muhim.** Part 1 da ismlar va raqamlar harfma-harf aytiladi — diqqat bilan yozing.\n4. **Tuzoqlar.** So'zlovchi fikrini o'zgartiradi: *\"Tuesday… oh no, actually Thursday\"*. Oxirgisini yozing.\n5. **O'tkazib yuborsangiz — davom eting.** Bitta savolga qotib qolib, keyingi 3 tasini yo'qotmang.\n\nQaysi qism qiyin: Part 1 (forma), Part 2 (xarita), Part 3 (muhokama) yoki Part 4 (ma'ruza)?",
+          "**Listening Part 4** — eng qiyini, chunki bitta ma'ruzachi uzluksiz gapiradi. 🎓\n\nAsosiy tuzoq — **paraphrase**: audio *\"researchers discovered\"* deydi, savolda *\"scientists found\"*. So'zni emas, **ma'noni** kuting.\n\n**3 kunlik mashq:** istalgan Part 4 transkriptini oling, savoldagi har kalit so'zning audiodagi sinonimini toping. 20 daqiqada qolipni ko'rasiz."
+        ],
+        "en": [
+          "**Listening: 5 golden rules** 🎧\n\n1. **Read ahead.** Before the audio starts, underline keywords and predict the answer type (number? name? verb?).\n2. **Word limits.** *\"NO MORE THAN TWO WORDS\"* — write three and it's wrong.\n3. **Spelling counts.** In Part 1, names and numbers are spelled out — write carefully.\n4. **Distractors.** Speakers change their minds: *\"Tuesday… oh no, actually Thursday.\"* Write the final one.\n5. **Missed one? Move on.** Don't lose the next three questions chasing one.\n\nWhich part is hardest: Part 1 (form), Part 2 (map), Part 3 (discussion) or Part 4 (lecture)?",
+          "**Listening Part 4** is the hardest because one speaker talks without a break. 🎓\n\nThe main trap is **paraphrase**: the audio says *\"researchers discovered\"*, the question says *\"scientists found\"*. Listen for **meaning**, not matching words.\n\n**3-day drill:** take any Part 4 transcript and find the audio synonym for every keyword in the questions. You'll see the pattern in 20 minutes."
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "keywords": [
+        "xarita",
+        "map",
+        "diagram",
+        "labelling",
+        "labeling",
+        "floor plan",
+        "listening map",
+        "part 2 map",
+        "map question"
+      ],
+      "replies": {
+        "uz": [
+          "**Xarita / reja savollari** 🗺️\n\n1. Audio boshlanishidan oldin **boshlang'ich nuqtani** toping (odatda kirish joyi yoki *\"You are here\"*).\n2. Yo'nalish so'zlarini takrorlang: *opposite, next to, behind, in the corner, at the end of, on your left / right, go past, turn into*.\n3. Savollar xaritada **tartib bilan** keladi — 15 dan keyin 16 yaqin joyda bo'ladi.\n4. Barmog'ingiz bilan so'zlovchi yo'lini kuzating.\n\nMashq: uyingizdan eng yaqin do'kongacha yo'lni inglizcha 4 gap bilan tasvirlab yozing — tekshirib beraman."
+        ],
+        "en": [
+          "**Map / plan questions** 🗺️\n\n1. Before the audio, find the **starting point** (usually the entrance or *\"You are here\"*).\n2. Revise direction language: *opposite, next to, behind, in the corner, at the end of, on your left / right, go past, turn into*.\n3. Questions follow the map **in order** — 16 is near 15.\n4. Trace the speaker's route with your finger.\n\nPractice: describe the route from your home to the nearest shop in 4 English sentences — I'll check it."
+        ]
+      }
+    },
+    {
+      "id": "reading",
+      "section": "reading",
+      "keywords": [
+        "reading",
+        "passage",
+        "matn",
+        "skimming",
+        "scanning",
+        "vaqt yetmay",
+        "run out of time"
+      ],
+      "replies": {
+        "uz": [
+          "**Reading — bu vaqt o'yini** ⏱️\n\n60 daqiqa, 40 savol → har savolga **~1.5 daqiqa**, har matnga **20 daqiqa**.\n\n1. **Avval savollarni o'qing**, keyin matnni — nimani qidirayotganingizni bilasiz.\n2. **Skimming** (2–3 daq): har paragrafning birinchi gapini o'qib, mavzuni tushuning.\n3. **Scanning**: ismlar, raqamlar, sanalarni ko'z bilan tez qidiring.\n4. Javoblar odatda **matn tartibida** keladi (headings va ba'zi matching turlari bundan mustasno).\n5. Qotib qoldingizmi? **Belgilang, o'ting, oxirida qayting.**\n\nQaysi savol turi qiyin: True/False/Not Given, Matching Headings yoki Summary completion?",
+          "**Reading uchun so'z boyligi** 📚\n\nIELTS Reading javoblari deyarli hech qachon matndagi so'z bilan bir xil emas — **sinonim** bilan beriladi. Shuning uchun Academic Word List (AWL) eng foydali ro'yxat.\n\nLingRow **Lug'at → AWL / IELTS** filtri va **Paraphrase mashqi** aynan shu uchun. Kuniga 10 ta so'z — 2 oyda 570 ta akademik so'z."
+        ],
+        "en": [
+          "**Reading is a time game** ⏱️\n\n60 minutes, 40 questions → about **1.5 min per question**, **20 min per text**.\n\n1. **Read the questions first**, then the text — you'll know what you're hunting for.\n2. **Skim** (2–3 min): read the first sentence of each paragraph.\n3. **Scan** for names, numbers and dates.\n4. Answers usually come **in text order** (headings and some matching types are exceptions).\n5. Stuck? **Mark it, move on, come back.**\n\nWhich question type hurts most: True/False/Not Given, Matching Headings or Summary completion?",
+          "**Vocabulary for Reading** 📚\n\nIELTS Reading answers almost never repeat the text's words — they use **synonyms**. That's why the Academic Word List (AWL) is the most useful list you can learn.\n\nLingRow's **Vocabulary → AWL / IELTS** filter and the **Paraphrase quiz** are built exactly for this. 10 words a day = 570 academic words in two months."
+        ]
+      }
+    },
+    {
+      "id": "tfng",
+      "keywords": [
+        "true false",
+        "not given",
+        "tfng",
+        "yes no",
+        "yes/no",
+        "true/false"
+      ],
+      "replies": {
+        "uz": [
+          "**True / False / Not Given** — 10 o'quvchidan 9 tasini qoqiltiradi. 🪤\n\n• **TRUE** — matn aynan shu ma'noni aytadi (boshqa so'zlar bilan bo'lishi mumkin)\n• **FALSE** — matn buning **teskarisini** aytadi\n• **NOT GIVEN** — matnda bu haqda **ma'lumot yo'q**\n\n**Oltin qoida:** o'z bilimingizni ishlatmang! Faqat matnga tayaning.\n\n**Tuzoq so'zlar:** *all, always, never, only, most, some* — bitta so'z javobni TRUE dan FALSE ga aylantiradi.\n\n*Matnda:* \"Most students prefer online classes.\"\n*Savol:* \"All students prefer online classes.\" → **FALSE**\n\n**Yes / No / Not Given** ham xuddi shunday, faqat u **muallifning fikri** haqida."
+        ],
+        "en": [
+          "**True / False / Not Given** trips up 9 learners out of 10. 🪤\n\n• **TRUE** — the text says the same thing (possibly in other words)\n• **FALSE** — the text says the **opposite**\n• **NOT GIVEN** — the text says **nothing** about it\n\n**Golden rule:** don't use your own knowledge. Only the text counts.\n\n**Trap words:** *all, always, never, only, most, some* — one word can flip TRUE to FALSE.\n\n*Text:* \"Most students prefer online classes.\"\n*Statement:* \"All students prefer online classes.\" → **FALSE**\n\n**Yes / No / Not Given** works the same way, but it's about the **writer's opinion**."
+        ]
+      }
+    },
+    {
+      "id": "headings",
+      "keywords": [
+        "heading",
+        "headings",
+        "sarlavha",
+        "matching"
+      ],
+      "replies": {
+        "uz": [
+          "**Matching Headings** 🧩\n\n1. Ro'yxatdagi sarlavhalarni emas, avval **paragrafni** o'qing va uning **asosiy g'oyasini** 3–4 so'z bilan o'zingiz yozing.\n2. Keyin ro'yxatdan eng yaqin sarlavhani tanlang.\n3. **Tuzoq:** paragrafda uchragan so'z sarlavhada ham bo'lsa — bu ko'pincha noto'g'ri javob. Sarlavha **butun paragrafning** mazmuni bo'lishi kerak, bitta detal emas.\n4. Ishonchli javoblarni ro'yxatdan o'chiring — qolganlari kamayadi.\n5. Odatda ortiqcha sarlavhalar bor — hammasi ishlatilmaydi."
+        ],
+        "en": [
+          "**Matching Headings** 🧩\n\n1. Read the **paragraph** first, not the list, and write its **main idea** in 3–4 words of your own.\n2. Then pick the closest heading.\n3. **Trap:** a heading that repeats a word from the paragraph is often wrong. The heading must cover the **whole paragraph**, not one detail.\n4. Cross off headings you're sure about.\n5. There are usually extra headings you won't use."
+        ]
+      }
+    },
+    {
+      "id": "writing_task1",
+      "keywords": [
+        "task 1",
+        "task1",
+        "graph",
+        "chart",
+        "grafik",
+        "jadval",
+        "diagramma",
+        "process",
+        "letter",
+        "xat yozish",
+        "writing task 1",
+        "writing task1"
+      ],
+      "replies": {
+        "uz": [
+          "**Writing Task 1 (Academic)** 📊 — 20 daqiqa, kamida **150 so'z**.\n\n**Tuzilish (4 paragraf):**\n1. **Kirish** — savolni o'z so'zlaringiz bilan qayta yozing (*The chart illustrates…*).\n2. **Overview** — 2 ta eng muhim tendensiya, **raqamsiz**. Bu paragraf bo'lmasa, Task Achievement 5 dan oshmaydi!\n3. **Tafsilot 1** — raqamlar bilan solishtirish.\n4. **Tafsilot 2** — qolgan muhim ma'lumotlar.\n\n**Foydali iboralar:** *rose sharply, fell slightly, remained stable, peaked at, accounted for, by contrast, whereas.*\n\n**Xulosa yozmang** va o'z fikringizni bildirmang — faqat ma'lumotni tasvirlang.\n\nGeneral Training'da Task 1 — xat (rasmiy / norasmiy). Kerak bo'lsa, xat tuzilishini ham aytaman."
+        ],
+        "en": [
+          "**Writing Task 1 (Academic)** 📊 — 20 minutes, at least **150 words**.\n\n**Structure (4 paragraphs):**\n1. **Introduction** — paraphrase the question (*The chart illustrates…*).\n2. **Overview** — the 2 main trends, **no numbers**. Without it, Task Achievement is capped around 5!\n3. **Detail 1** — compare with figures.\n4. **Detail 2** — the remaining key data.\n\n**Useful language:** *rose sharply, fell slightly, remained stable, peaked at, accounted for, by contrast, whereas.*\n\n**No conclusion** and no opinions — just describe the data.\n\nIn General Training, Task 1 is a letter (formal or informal). Ask if you want that structure too."
+        ]
+      }
+    },
+    {
+      "id": "writing_task2",
+      "section": "writing",
+      "keywords": [
+        "task 2",
+        "task2",
+        "essay",
+        "insho",
+        "writing",
+        "yozish",
+        "opinion",
+        "agree",
+        "disagree",
+        "discuss",
+        "advantages"
+      ],
+      "replies": {
+        "uz": [
+          "**Writing Task 2** ✍️ — 40 daqiqa, kamida **250 so'z**. Task 1 dan **ikki baravar** ko'p ball beradi!\n\n**Tuzilish (4 paragraf):**\n1. **Kirish** (2–3 gap): mavzuni qayta yozing + **aniq pozitsiya** (*I strongly believe that…*).\n2. **1-asosiy paragraf:** asosiy fikr → tushuntirish → **misol**.\n3. **2-asosiy paragraf:** ikkinchi fikr → tushuntirish → misol.\n4. **Xulosa** (2 gap): pozitsiyani takrorlang, yangi fikr qo'shmang.\n\n**Vaqt:** 5 daq reja, 30 daq yozish, 5 daq tekshirish.\n\n**Baholash mezonlari** (har biri 25%): Task Response, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy.\n\nInshongizni shu yerga joylang — tekshiruv ro'yxatini beraman.",
+          "**Task 2 savol turlari** 🗂️\n\n• **Opinion** (*To what extent do you agree?*) — bitta aniq pozitsiya, oxirigacha shu.\n• **Discussion** (*Discuss both views and give your opinion*) — ikkala tomon + **o'z fikringiz**. Fikr yozilmasa, ball tushadi!\n• **Advantages / Disadvantages** — savolda *\"outweigh\"* bo'lsa, qaysi tomon ustunligini ayting.\n• **Problem / Solution** — sabab(lar) + yechim(lar).\n• **Two-part question** — ikkala savolga ham alohida javob bering.\n\nEng ko'p xato: savolning **bir qismiga** javob berish. Savolni 2 marta o'qing!"
+        ],
+        "en": [
+          "**Writing Task 2** ✍️ — 40 minutes, at least **250 words**, worth **twice as much** as Task 1!\n\n**Structure (4 paragraphs):**\n1. **Introduction** (2–3 sentences): paraphrase + a **clear position** (*I strongly believe that…*).\n2. **Body 1:** main idea → explanation → **example**.\n3. **Body 2:** second idea → explanation → example.\n4. **Conclusion** (2 sentences): restate your position, no new ideas.\n\n**Timing:** 5 min plan, 30 min write, 5 min check.\n\n**Marking criteria** (25% each): Task Response, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy.\n\nPaste your essay here and I'll give you a checklist.",
+          "**Task 2 question types** 🗂️\n\n• **Opinion** (*To what extent do you agree?*) — one clear position, all the way through.\n• **Discussion** (*Discuss both views and give your opinion*) — both sides + **your view**. Skip your view and you lose marks!\n• **Advantages / Disadvantages** — if it says *\"outweigh\"*, say which side wins.\n• **Problem / Solution** — cause(s) + solution(s).\n• **Two-part question** — answer both parts separately.\n\nThe most common mistake: answering only **part** of the question. Read it twice!"
+        ]
+      }
+    },
+    {
+      "id": "speaking",
+      "section": "speaking",
+      "keywords": [
+        "speaking",
+        "gapirish",
+        "talking",
+        "examiner",
+        "imtihonchi",
+        "fluency",
+        "ravon"
+      ],
+      "replies": {
+        "uz": [
+          "**Speaking — 3 qism** 🎤 (11–14 daqiqa)\n\n**Part 1** (4–5 daq): o'zingiz haqida — ish/o'qish, uy, sevimli mashg'ulot. Javob: **2–3 gap** (javob + sabab + misol).\n**Part 2** (3–4 daq): cue card — **1 daqiqa tayyorgarlik**, **1–2 daqiqa** to'xtovsiz gapirish.\n**Part 3** (4–5 daq): Part 2 mavzusi bo'yicha umumiy, abstrakt savollar — fikr, solishtirish, kelajak.\n\n**Mezonlar:** Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation.\n\nCue card bilan mashq qilamizmi? *\"Part 2 savol ber\"* deb yozing.",
+          "**Ravon gapirish uchun 4 hiyla** 🗣️\n\n1. **Vaqt yutuvchi iboralar:** *That's an interesting question… / Let me think… / I've never really thought about that, but…*\n2. **Bilmasangiz ham gapiring:** *I'm not an expert, but I'd say…*\n3. **Yodlangan javob bermang** — imtihonchi darhol sezadi va mavzuni o'zgartiradi.\n4. **Kuniga 5 daqiqa** telefoningizga inglizcha gapirib yozib oling, qayta tinglang. Pauza va *\"eee\"* larni sanang — har hafta kamayishi kerak.\n\nLingRow **Speaking** sahifasida javobingizni yozib, baho olishingiz mumkin."
+        ],
+        "en": [
+          "**Speaking — 3 parts** 🎤 (11–14 minutes)\n\n**Part 1** (4–5 min): about you — work/study, home, hobbies. Answer in **2–3 sentences** (answer + reason + example).\n**Part 2** (3–4 min): cue card — **1 minute to prepare**, then speak for **1–2 minutes**.\n**Part 3** (4–5 min): broader, abstract questions linked to Part 2 — opinions, comparisons, the future.\n\n**Criteria:** Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation.\n\nWant to practise a cue card? Type *\"give me a Part 2 question\"*.",
+          "**4 tricks for fluency** 🗣️\n\n1. **Thinking-time phrases:** *That's an interesting question… / Let me think… / I've never really thought about that, but…*\n2. **Keep talking even if unsure:** *I'm not an expert, but I'd say…*\n3. **Don't recite memorised answers** — examiners spot them instantly and change the topic.\n4. **5 minutes a day:** record yourself speaking English, then listen back. Count pauses and *\"umm\"*s — they should drop every week.\n\nOn LingRow's **Speaking** page you can record an answer and get feedback."
+        ]
+      }
+    },
+    {
+      "id": "cue_card",
+      "keywords": [
+        "cue card",
+        "part 2",
+        "part2",
+        "savol ber",
+        "give me a question",
+        "topic",
+        "mavzu ber",
+        "speaking part 2",
+        "speaking part2"
+      ],
+      "replies": {
+        "uz": [
+          "**Part 2 mashqi** ⏱️ 1 daqiqa tayyorlaning, keyin 1–2 daqiqa gapiring (yoki yozing):\n\n> **Describe a skill you learned that took a long time.**\n> You should say:\n> • what the skill was\n> • when and how you learned it\n> • why it took a long time\n> and explain how you feel about it now.\n\nMaslahat: har bandga 2–3 gap, oxirida his-tuyg'u — shunda 2 daqiqa o'z-o'zidan to'ladi.",
+          "**Part 2 mashqi** ⏱️\n\n> **Describe a place in your town that you like to visit.**\n> You should say:\n> • where it is\n> • what you do there\n> • who you go there with\n> and explain why you like it.\n\nMaslahat: o'tgan zamonda bitta aniq voqeani ham qo'shing (*\"Last summer I…\"*) — grammatik xilma-xillik ko'rinadi.",
+          "**Part 2 mashqi** ⏱️\n\n> **Describe a person who has influenced you.**\n> You should say:\n> • who this person is\n> • how you know them\n> • what they did\n> and explain how they influenced you.\n\nMaslahat: *\"admire\", \"role model\", \"look up to\", \"had a huge impact on\"* iboralarini ishlating."
+        ],
+        "en": [
+          "**Part 2 practice** ⏱️ Prepare for 1 minute, then speak (or write) for 1–2 minutes:\n\n> **Describe a skill you learned that took a long time.**\n> You should say:\n> • what the skill was\n> • when and how you learned it\n> • why it took a long time\n> and explain how you feel about it now.\n\nTip: 2–3 sentences per bullet plus your feelings at the end, and the 2 minutes fill themselves.",
+          "**Part 2 practice** ⏱️\n\n> **Describe a place in your town that you like to visit.**\n> You should say:\n> • where it is\n> • what you do there\n> • who you go there with\n> and explain why you like it.\n\nTip: add one specific past event (*\"Last summer I…\"*) to show a range of tenses.",
+          "**Part 2 practice** ⏱️\n\n> **Describe a person who has influenced you.**\n> You should say:\n> • who this person is\n> • how you know them\n> • what they did\n> and explain how they influenced you.\n\nTip: use *\"admire\", \"role model\", \"look up to\", \"had a huge impact on\"*."
+        ]
+      }
+    },
+    {
+      "id": "pronunciation",
+      "keywords": [
+        "talaffuz",
+        "pronunciation",
+        "pronounce",
+        "accent",
+        "aksent",
+        "th sound",
+        "intonation"
+      ],
+      "replies": {
+        "uz": [
+          "**O'zbek tilida so'zlashuvchilar uchun talaffuz** 🗣️\n\n• **/θ/ va /ð/** (*think, this*): tilni tishlar orasiga qo'ying — \"sink\" yoki \"zis\" emas.\n• **/w/ va /v/**: *west* — lablar yumaloq, *vest* — tish labga tegadi.\n• **Undoshlar to'dasi**: *street, months, texts* — o'rtaga unli qo'shmang (\"sitrit\" emas).\n• **So'z urg'usi**: *PHOtograph — phoTOgraphy — photoGRAPHic*. Lug'atdagi urg'u belgisiga qarang.\n\nPronunciation'da aksent emas, **tushunarlilik** baholanadi. LingRow Lug'atida har so'zning US/UK talaffuzini tinglash mumkin."
+        ],
+        "en": [
+          "**Pronunciation tips for Uzbek speakers** 🗣️\n\n• **/θ/ and /ð/** (*think, this*): put your tongue between your teeth — not \"sink\" or \"zis\".\n• **/w/ vs /v/**: *west* — rounded lips; *vest* — teeth touch the lip.\n• **Consonant clusters**: *street, months, texts* — don't insert a vowel.\n• **Word stress**: *PHOtograph — phoTOgraphy — photoGRAPHic*. Check the stress mark in a dictionary.\n\nExaminers score **clarity**, not accent. LingRow's Vocabulary lets you hear every word in US and UK English."
+        ]
+      }
+    },
+    {
+      "id": "vocabulary",
+      "keywords": [
+        "so'z",
+        "lug'at",
+        "vocabulary",
+        "vocab",
+        "lexical",
+        "synonym",
+        "sinonim",
+        "words",
+        "yodla"
+      ],
+      "replies": {
+        "uz": [
+          "**So'z boyligini oshirish** 📚\n\n1. **Kontekstda o'rganing:** so'zni emas, **iborani** yozing (*make a decision*, *do research* — *make research* emas).\n2. **Takrorlash tizimi:** yangi so'zni 1, 3, 7 kundan keyin qayta ko'ring. LingRow Lug'atidagi kartalar aynan shunday ishlaydi.\n3. **Faol ishlating:** har yangi so'z bilan o'zingiz haqingizda 1 gap yozing.\n4. **Haddan oshmang:** imtihonchi uzun so'zlarni emas, **aniq** so'zlarni qadrlaydi. *\"very important\"* → *crucial / vital*.\n\nAkademik so'zlar uchun: **Lug'at → AWL / IELTS** filtri va **Paraphrase mashqi**."
+        ],
+        "en": [
+          "**Growing your vocabulary** 📚\n\n1. **Learn in context:** write the **collocation**, not just the word (*make a decision*, *do research* — not *make research*).\n2. **Spaced repetition:** review new words after 1, 3 and 7 days. LingRow's vocabulary cards work exactly this way.\n3. **Use it actively:** write one sentence about yourself with each new word.\n4. **Don't overdo it:** examiners reward **precise** words, not long ones. *\"very important\"* → *crucial / vital*.\n\nFor academic words: **Vocabulary → AWL / IELTS** filter and the **Paraphrase quiz**."
+        ]
+      }
+    },
+    {
+      "id": "grammar",
+      "keywords": [
+        "grammatika",
+        "grammar",
+        "article",
+        "artikl",
+        "the a an",
+        "tense",
+        "zamon",
+        "complex sentence",
+        "xato qilaman"
+      ],
+      "replies": {
+        "uz": [
+          "**O'zbek tilida so'zlashuvchilarning eng ko'p grammatik xatolari** ✏️\n\n1. **Artikllar** (o'zbek tilida yo'q!): *I bought **a** book. **The** book is interesting.* Birinchi eslatish — *a/an*, ikkinchisi — *the*.\n2. **-s qo'shimchasi**: *He work~~s~~* ❌ → *He work**s*** ✅ (he/she/it bilan Present Simple).\n3. **Ko'plik**: *many student* ❌ → *many student**s*** ✅.\n4. **Present Perfect**: *I **have lived** here since 2020* — *since/for* bilan.\n5. **So'z tartibi**: *Why **are you** learning English?* (savolda yordamchi fe'l oldinda).\n\nBand 7 uchun **murakkab gaplar** ham kerak: *Although…, which…, If I had…*. LingRow **Darslar** bo'limida har mavzu bo'yicha mashqlar bor."
+        ],
+        "en": [
+          "**The most common grammar errors for Uzbek speakers** ✏️\n\n1. **Articles** (Uzbek has none!): *I bought **a** book. **The** book is interesting.* First mention *a/an*, then *the*.\n2. **Third-person -s**: *He work* ❌ → *He work**s*** ✅.\n3. **Plurals**: *many student* ❌ → *many student**s*** ✅.\n4. **Present Perfect**: *I **have lived** here since 2020* — with *since/for*.\n5. **Question word order**: *Why **are you** learning English?*\n\nFor Band 7 you also need **complex sentences**: *Although…, which…, If I had…*. LingRow's **Lessons** section has practice for each topic."
+        ]
+      }
+    },
+    {
+      "id": "motivation",
+      "keywords": [
+        "charchadim",
+        "charchagan",
+        "zerikdim",
+        "tashlab",
+        "tashladim",
+        "qo'limdan kelmaydi",
+        "uddalay olmayman",
+        "motivatsiya",
+        "motivat",
+        "tired",
+        "give up",
+        "gave up",
+        "can't do",
+        "stressed",
+        "stress",
+        "qo'rqaman",
+        "hayajon",
+        "nervous",
+        "boring"
+      ],
+      "replies": {
+        "uz": [
+          "Tushunaman. 🫶 Band 8 olgan har bir o'quvchida kitobni derazadan otib yuborgisi kelgan hafta bo'lgan.\n\nFarq — iqtidorda emas, **ertaga baribir qaytib kelishda**.\n\nBugun mukammal kun kerak emas. **25 daqiqa** yetarli: bitta passage, taymer, 3 ta yangi sinonim. Shu xolos.\n\nBand siz qanday kayfiyatda ekaningizni emas — **qancha takrorlaganingizni** hisoblaydi. 💪",
+          "Hayajon — bu sizga muhimligini bildiradi, bu yaxshi belgi. 😊\n\n**Imtihon oldidan:**\n• Oldingi kecha yangi narsa o'rganmang — dam oling, yaxshi uxlang.\n• Bitta to'liq mock testni imtihon vaqtida (ertalab) ishlang — miya o'sha ritmga o'rganadi.\n• Speaking'da imtihonchi sizning do'stingiz emas, lekin dushmaningiz ham emas — u shunchaki tinglaydi.\n\nSiz bunga tayyorlanyapsiz — bu allaqachon yarim yo'l."
+        ],
+        "en": [
+          "I get it. 🫶 Every learner who ever hit Band 8 had a week when they wanted to throw their book out of the window.\n\nThe difference isn't talent — it's **coming back tomorrow anyway**.\n\nYou don't need a perfect day. **25 minutes** is enough: one passage, a timer, three new synonyms. That's it.\n\nYour band doesn't care about your mood, only your reps. 💪",
+          "Nerves just mean it matters to you — that's a good sign. 😊\n\n**Before the exam:**\n• Don't learn anything new the night before — rest and sleep well.\n• Do one full mock at the same time of day as your exam, so your brain gets used to the rhythm.\n• In Speaking, the examiner isn't your friend, but isn't your enemy either — they're simply listening.\n\nYou're preparing for this, and that's half the battle."
+        ]
+      }
+    },
+    {
+      "id": "joke",
+      "keywords": [
+        "hazil",
+        "kulgili",
+        "latifa",
+        "joke",
+        "funny",
+        "pun",
+        "kuldir"
+      ],
+      "replies": {
+        "uz": [
+          "Mana, til o'qituvchisi hazili: 😄\n\n> The past, the present and the future walked into a bar.\n> It was **tense**.\n\n(*tense* — \"zamon\" ham, \"taranglik\" ham.) Nega kulgili ekanini inglizcha tushuntira olsangiz — bu allaqachon Band 7 lug'at tafakkuri! 🥁",
+          "Grammatika hazili: 😄\n\n> Why did the comma break up with the apostrophe?\n> It couldn't handle the **possessiveness**.\n\n(Apostrof egalikni bildiradi — *Ali's book*. *Possessive* — \"rashkchi\" ham.) 🥁",
+          "> I told my friend 10 jokes to make him laugh.\n> Sadly, **no pun in ten did**.\n\n(*no pun intended* — \"so'z o'yini niyat qilinmagan\" iborasiga o'xshash eshitiladi.) Kechirasiz, o'zimni tuta olmadim. 🚪"
+        ],
+        "en": [
+          "A language teacher's joke: 😄\n\n> The past, the present and the future walked into a bar.\n> It was **tense**.\n\nIf you can explain why that's funny, that's already Band 7 vocabulary thinking! 🥁",
+          "Grammar humour: 😄\n\n> Why did the comma break up with the apostrophe?\n> It couldn't handle the **possessiveness**. 🥁",
+          "> I told my friend 10 jokes to make him laugh.\n> Sadly, **no pun in ten did**.\n\nI'll see myself out. 🚪"
+        ]
+      }
+    },
+    {
+      "id": "exam_registration",
+      "keywords": [
+        "ro'yxatdan o'tish",
+        "qayerda topshir",
+        "narxi",
+        "imtihon narx",
+        "register",
+        "registration",
+        "test date",
+        "where to take",
+        "british council",
+        "idp",
+        "price",
+        "fee"
+      ],
+      "replies": {
+        "uz": [
+          "IELTS'ni O'zbekistonda **rasmiy markazlar** orqali topshirasiz — **British Council** va **IDP** va ularning hamkor markazlari.\n\n**Aniq sana va narxni** faqat ularning rasmiy saytlaridan oling (ielts.org → *Find a test centre*), chunki ular o'zgarib turadi. Noma'lum vositachilarga to'lamang.\n\nImtihon **kompyuterda** yoki **qog'ozda** bo'lishi mumkin — kompyuterda natija tezroq (odatda bir necha kunda) chiqadi.\n\nTopshirishgacha qancha vaqt bor? Tayyorgarlik rejasini tuzib beraman."
+        ],
+        "en": [
+          "In Uzbekistan you take IELTS through **official centres** — **British Council**, **IDP** and their partner venues.\n\nGet **dates and fees** only from the official sites (ielts.org → *Find a test centre*), since they change. Don't pay unknown middlemen.\n\nYou can choose **computer-delivered** or **paper-based** — computer results usually come back faster (within a few days).\n\nHow long until your test? I can build a prep plan."
+        ]
+      }
+    },
+    {
+      "id": "test_day",
+      "keywords": [
+        "imtihon kuni",
+        "test day",
+        "exam day",
+        "ertaga imtihon",
+        "tomorrow exam",
+        "imtihon ertaga",
+        "exam tomorrow"
+      ],
+      "replies": {
+        "uz": [
+          "**Imtihon kuni uchun ro'yxat** ✅\n\n• **Pasport** (ro'yxatdan o'tgandagi hujjat) — eng muhimi!\n• Kamida **30 daqiqa erta** boring.\n• Yaxshi nonushta, suv.\n• Listening'da: har qism oldidan savollarni o'qishga ulguring.\n• Reading'da: bitta savolga qotib qolmang — har matnga 20 daqiqa.\n• Writing'da: **avval Task 2** ni yozish ham mumkin — u ko'proq ball beradi.\n• Speaking'da: tabassum, ko'z bilan aloqa, tushunmasangiz — *\"Could you repeat the question, please?\"* deyish mumkin.\n\nOmad! Siz tayyorsiz. 🍀"
+        ],
+        "en": [
+          "**Test-day checklist** ✅\n\n• **Passport** (the ID you registered with) — the most important thing!\n• Arrive at least **30 minutes early**.\n• Eat a good breakfast, bring water.\n• Listening: use the gaps to read the next questions.\n• Reading: don't get stuck — 20 minutes per text.\n• Writing: you may write **Task 2 first** — it's worth more.\n• Speaking: smile, keep eye contact, and it's fine to say *\"Could you repeat the question, please?\"*\n\nGood luck — you're ready! 🍀"
+        ]
+      }
+    }
+  ],
+  "essay": {
+    "minWords": 120,
+    "replies": {
+      "uz": "Inshongizni o'qib chiqdim! ✍️ Hozircha to'liq AI baholash ulanmagan, shuning uchun mana **tekshiruv ro'yxati**:\n\n{checks}\n\n**O'zingiz tekshiring:**\n• Kirishda **aniq pozitsiya** bormi?\n• Har asosiy paragrafda **bitta asosiy fikr + misol** bormi?\n• Bog'lovchilar xilma-xilmi (*however, moreover, as a result*) — lekin har gapda emas?\n• Xulosada yangi fikr yo'qmi?\n\nWriting sahifasida (**Writing → Submit**) insho band mezonlari bo'yicha baholanadi.",
+      "en": "I've read your essay! ✍️ Full AI marking isn't connected right now, so here's a **checklist**:\n\n{checks}\n\n**Check yourself:**\n• Is there a **clear position** in the introduction?\n• Does each body paragraph have **one main idea + an example**?\n• Are linking words varied (*however, moreover, as a result*) — but not in every sentence?\n• No new ideas in the conclusion?\n\nOn the Writing page (**Writing → Submit**) your essay is marked against the band descriptors."
+    },
+    "checks": {
+      "uz": {
+        "words": "• **So'zlar soni: {words}** — {wordsVerdict}",
+        "wordsOkTask2": "Task 2 uchun yetarli (250+). ✅",
+        "wordsOkTask1": "Task 1 uchun yetarli (150+), Task 2 uchun kam (250 kerak). ⚠️",
+        "wordsLow": "kam! Task 1 — 150, Task 2 — 250 so'z kerak, aks holda ball tushadi. ❌",
+        "paras": "• **Paragraflar: {paras}** — {parasVerdict}",
+        "parasOk": "yaxshi tuzilish. ✅",
+        "parasLow": "kam. 4 ta paragraf tavsiya qilinadi (kirish, 2 asosiy, xulosa). ⚠️",
+        "repeat": "• **Ko'p takrorlangan:** {repeat} — sinonimlar ishlating (*important → crucial, essential*; *good → beneficial*). ⚠️"
+      },
+      "en": {
+        "words": "• **Word count: {words}** — {wordsVerdict}",
+        "wordsOkTask2": "enough for Task 2 (250+). ✅",
+        "wordsOkTask1": "enough for Task 1 (150+), short for Task 2 (needs 250). ⚠️",
+        "wordsLow": "too short! Task 1 needs 150 words, Task 2 needs 250, or you lose marks. ❌",
+        "paras": "• **Paragraphs: {paras}** — {parasVerdict}",
+        "parasOk": "good structure. ✅",
+        "parasLow": "too few. Aim for 4 (introduction, 2 body, conclusion). ⚠️",
+        "repeat": "• **Overused:** {repeat} — try synonyms (*important → crucial, essential*; *good → beneficial*). ⚠️"
+      }
+    },
+    "overused": [
+      "very",
+      "important",
+      "good",
+      "bad",
+      "thing",
+      "things",
+      "big",
+      "a lot",
+      "people"
+    ]
+  },
+  "fallback": {
+    "uz": [
+      "Hmm, buni tushunishga harakat qilyapman. 🤔 Hozircha men quyidagilar bo'yicha yaxshi javob beraman:\n\n• IELTS formati va **band hisoblash**\n• **Listening / Reading** strategiyalari (TFNG, headings, xarita)\n• **Writing** Task 1 / Task 2 tuzilishi (inshoni joylasangiz — tekshiruv ro'yxati)\n• **Speaking** savollari va talaffuz\n• **O'quv reja** va motivatsiya\n\nSavolingizni boshqacharoq yozib ko'ring — masalan, *\"Reading'da vaqt yetmayapti\"*.",
+      "Yaxshi savol! Uni aniqroq qilib bering-chi: bu **Listening, Reading, Writing** yoki **Speaking** haqidami? 🙂\n\nYoki shunchaki *\"reja tuz\"*, *\"Part 2 savol ber\"*, *\"hazil ayt\"* deb yozing."
+    ],
+    "en": [
+      "Hmm, I'm still figuring that one out. 🤔 Right now I'm best at:\n\n• IELTS format and **band scores**\n• **Listening / Reading** strategies (TFNG, headings, maps)\n• **Writing** Task 1 / Task 2 structure (paste an essay for a checklist)\n• **Speaking** questions and pronunciation\n• **Study plans** and motivation\n\nTry rephrasing — for example, *\"I run out of time in Reading\"*.",
+      "Good question! Can you make it a bit more specific — is it about **Listening, Reading, Writing** or **Speaking**? 🙂\n\nOr just type *\"make me a plan\"*, *\"give me a Part 2 question\"* or *\"tell me a joke\"*."
+    ]
+  },
+  "uzMarkers": [
+    "salom",
+    "rahmat",
+    "raxmat",
+    "qanday",
+    "qalay",
+    "nima",
+    "nega",
+    "qanaqa",
+    "kerak",
+    "uchun",
+    "bilan",
+    "haqida",
+    "yordam",
+    "bering",
+    "qilish",
+    "qilay",
+    "qilib",
+    "o'q",
+    "bo'l",
+    "men ",
+    "menga",
+    "sizga",
+    "yaxshi",
+    "yo'q",
+    "qiyin",
+    "vaqt",
+    "savol",
+    "yoz",
+    "gapir",
+    "tushun",
+    "bilmayman",
+    "ayt",
+    "kim",
+    "qaysi",
+    "qayerda",
+    "necha",
+    "qancha",
+    "mumkin",
+    "emas",
+    "ham",
+    "lekin",
+    "endi",
+    "hozir",
+    "ertaga",
+    "bugun",
+    "reja",
+    "tuz",
+    "ber",
+    "qil",
+    "o'rgat",
+    "tushuntir",
+    "mashq",
+    "so'z",
+    "imtihon",
+    "daraja",
+    "tayyor",
+    "hafta",
+    "isming",
+    "ismingiz",
+    "charcha",
+    "hazil"
+  ],
+  "enMarkers": [
+    "hi",
+    "hello",
+    "hey",
+    "thanks",
+    "thank",
+    "bye",
+    "what",
+    "how",
+    "why",
+    "the",
+    "is",
+    "are",
+    "i",
+    "my",
+    "you",
+    "me",
+    "can",
+    "do",
+    "please",
+    "tips",
+    "help"
+  ]
+}

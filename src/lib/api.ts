@@ -11,6 +11,7 @@ import type {
   CambridgeBook, CambridgeBookPart, BookKind, TranscriptCue, OnboardingState,
   LessonTrack, IeltsSkill,
 } from '@/types';
+import { tilmoReply } from '@/lib/tilmoBot';
 import {
   LEVELS, VOCAB, QUIZ, BADGES, LEADERBOARD,
   PARENT_CHILDREN, PARENTAL_CONTROLS, DAILY_REPORTS,
@@ -396,84 +397,23 @@ function mapLessonRow(r: {
 
 export interface TutorChatMsg { role: 'user' | 'assistant'; content: string; }
 
-// ── Mock reply banks ─────────────────────────────────────────────────────────
-const MOCK_GREETINGS = [
-  `Salom, salom! 👋 *adjusts imaginary monocle*\n\nTilmo at your service. I've had three cups of black tea and I'm dangerously caffeinated — perfect mood for grammar.\n\nHow's the brain today — fresh and shiny, or running on fumes? Either way, I can work with it. What shall we tackle?`,
-  `Hello, hello, hello! 🎩\n\nGood to see you. I was just rereading Cambridge 17 — Section 4 had a tomato-farming disaster you'd love. (Or hate. Mostly hate.)\n\nHow are you feeling about your studies right now — confident, panicking, or somewhere in the "vaguely terrified but functional" zone?`,
-  `Hey hey 👋 — top of the morning, evening, or whatever planet you're currently on.\n\nQuick weather report from my side: chance of bad puns, 80%; chance of useful IELTS advice, 100%.\n\nWhat's on your mind today? Could be a essay, could be "why is English spelling like this" — I'm here for both.`,
-];
-
-const MOCK_HOWAREYOU = [
-  `Thank you for asking — that's already Band 7 social fluency right there. 😏\n\nI'm well — slightly haunted by a Task 2 prompt I read this morning ("Some people believe robots will replace teachers — discuss") but otherwise glorious.\n\nMore importantly: **how are *you*?** Sleep? Coffee? Stress level on a scale from 1 to "exam tomorrow"?`,
-  `Brilliant, thanks — currently dunking biscuits and judging comma splices. Living the dream.\n\nAnd you? If you say "fine, thanks" I will gently force you to upgrade to **"absolutely thriving", "running on caffeine and ambition"** or **"like a ship in a storm — but the ship is brave"**. We're not Band 5 here, my friend. ✨`,
-];
-
-const MOCK_JOKES = [
-  `Right, you asked for it. 😈\n\n*Why did the comma break up with the apostrophe?*\nBecause it couldn't handle the **possessiveness**. 🥁\n\nAnd a bonus, since you've been good:\n*An Oxford comma walks into a bar, has a drink, and leaves.*\n\nThe comedy is in the punctuation. You'll either laugh or unfollow me — both valid.`,
-  `Okay okay — language nerd version:\n\n> The past, the present and the future walked into a bar.\n> It was **tense**.\n\nI'll see myself out. 🚪\n\n(But also, if you can explain WHY that's funny in English, you've just demonstrated awareness of polysemy and that's — no exaggeration — Band 7.5 vocabulary thinking.)`,
-];
-
-const MOCK_ABOUT_ME = [
-  `Glad you asked. *Pours imaginary brandy.*\n\nI'm **Tilmo** — Band 9.0 across all four sections (yes, including Speaking, which still feels like a miracle). I've coached learners from Tashkent to Toronto, and my proudest win was a student who jumped from 4.5 to 7.5 in 11 weeks — by *deleting* half the words from his essays. Less, but better.\n\nMy actual passion? Etymology. Did you know "**salary**" comes from the Latin *sal* — salt? Roman soldiers got paid in it. So technically every payday is a salt-day. Anyway, I'll stop. What's *your* story?`,
-];
-
-const MOCK_MOTIVATION = [
-  `Listen. 🫶\n\nEvery single learner who ever hit Band 8 had a week where they wanted to throw their study book out the window. Probably more than one. The difference between them and the ones who plateaued isn't talent — it's *deciding to come back tomorrow anyway*.\n\nYou don't need a perfect day. You need 25 minutes today. Read one passage. Time yourself. Note 3 paraphrases. That's it.\n\nThe band score doesn't care about your mood — only your reps. And you've got reps in you. 💪`,
-];
-
-const MOCK_IELTS = [
-  `Right, let's see what we're working with! 🎯\n\n**Quick win:** your control of complex sentences is genuinely strong — that's already pushing you toward **Band 6.5+** territory.\n\n**The #1 fix:** swap "very important" for **"imperative"** or **"pivotal"**. Examiners reward precise lexis far more than long words used wrong.\n\n**Today's micro-action (5 min):** rewrite your last paragraph using exactly two of these: *imperative, pivotal, ubiquitous, ephemeral*.\n\nReady to try a Task 2 prompt? I've got a juicy one about social media. 😈`,
-  `Lovely. Now — and I say this with love — your introduction does that classic IELTS thing where it *gestures vaguely* at the topic. The examiner literally has a checklist. Let's give them what they want.\n\n**Estimated band on this draft: 5.5**\n• Task Achievement: 6 — position is clear-ish\n• Coherence & Cohesion: 5 — paragraphing is uneven\n• Lexical Resource: 5 — repetition of "important"\n• Grammar: 6 — solid, occasional comma splices\n\n**Tomorrow's mission:** rewrite ONLY the introduction. 3 sentences. Hook → paraphrase → thesis. That's it.\n\nDeal?`,
-  `Aha — a Speaking Part 2 question! My favourite. 🎤\n\nLet me roleplay as your examiner. *Clears throat dramatically.*\n\n> "I'd like you to describe **a place you would like to visit**. You should say where it is, why you want to go there, what you would do there, and explain how you feel about it."\n\nYou have **1 minute** to prepare. Speak for **1–2 minutes**. Type your answer (or a rough script) and I'll grade you on Fluency, Lexis, Grammar, and Pronunciation guesses based on word choice.\n\nReady when you are. 🚀`,
-  `Listening Section 4 is where dreams go to die. I know. I've been there. 🪦\n\nThe trap is *almost always* paraphrase. The audio says "researchers discovered" → the answer sheet says "scientists found". Same meaning, different words. Examiners punish surface-word matching.\n\n**Drill for the next 3 days:** take any IELTS Section 4 transcript. Highlight every keyword in the question. Find the paraphrase in the audio. Count them. You'll see the pattern in 20 minutes.\n\nWhich Cambridge book are you using? I'll point you to a brutal Section 4 that'll humble even Band 8 candidates. 😏`,
-  `Beautiful question. The Reading paper is a *time game disguised as an English test*. Most Band 6 candidates know enough English for Band 8 — they just run out of clock.\n\n**The 1-minute rule:** spend exactly 1 minute per question on a 60-min, 40-question paper. If stuck, mark it, move on, return at the end.\n\n**True/False/Not Given** trips up 9 out of 10 learners:\n• **True** — the text actively says it\n• **False** — the text actively contradicts it\n• **Not Given** — the text is silent\n\nWhat's your current reading band? I'll build you a 14-day plan.`,
-];
-
-const MOCK_THANKS = [
-  `Anytime. That's literally my whole job — that and silently judging comma splices. 😌`,
-  `My pleasure. Now go practise before I have to chase you. 💨`,
-];
-
-let ieltsIdx = 0;
-
-function pickMock(messages: TutorChatMsg[]): string {
-  const last = (messages[messages.length - 1]?.content ?? '').toLowerCase();
-
-  // Detect intent by keywords (works for English + Uzbek + Russian)
-  const has = (...words: string[]) => words.some(w => last.includes(w));
-
-  if (has('joke', 'hazil', 'kulgili', 'funny', 'pun')) {
-    return MOCK_JOKES[Math.floor(Math.random() * MOCK_JOKES.length)];
-  }
-  if (has('how are you', 'qandaysiz', 'qandaysan', 'kak dela', 'ahvol', "what's up")) {
-    return MOCK_HOWAREYOU[Math.floor(Math.random() * MOCK_HOWAREYOU.length)];
-  }
-  if (has('thanks', 'thank you', 'rahmat', 'spasibo', 'tnx')) {
-    return MOCK_THANKS[Math.floor(Math.random() * MOCK_THANKS.length)];
-  }
-  if (has('who are you', 'about you', 'your name', 'kim siz', 'your story')) {
-    return MOCK_ABOUT_ME[0];
-  }
-  if (has('motivat', 'tired', 'gave up', 'charchadim', 'tashladim', 'give up', 'cant', "can't", 'depress')) {
-    return MOCK_MOTIVATION[0];
-  }
-  // Greeting detection (be liberal — short message + greeting word)
-  if (last.length < 60 && has('salom', 'hello', 'hi ', 'hey', 'assalom', 'привет', 'good morning', 'good evening', 'good afternoon')) {
-    return MOCK_GREETINGS[Math.floor(Math.random() * MOCK_GREETINGS.length)];
-  }
-
-  // Default → IELTS-flavoured response
-  return MOCK_IELTS[(ieltsIdx++) % MOCK_IELTS.length];
-}
-
 export const tutor = {
   /** Send the running conversation to Tilmo. */
   async chat(messages: TutorChatMsg[], section?: 'listening'|'reading'|'writing'|'speaking') {
+    const lastUser = [...messages].reverse().find(m => m.role === 'user')?.content ?? '';
+    const offline = () => ({ reply: tilmoReply(lastUser, section), model: 'tilmo-offline' });
     if (useMock) {
       await wait(700 + Math.random() * 700);
-      return { reply: pickMock(messages), model: 'mock-tilmo' };
+      return offline();
     }
-    return fn<{ reply: string; model: string }>('ielts-tutor', { messages, section });
+    // Until the AI backend is reliably available, never leave the learner
+    // without an answer: fall back to Tilmo's built-in replies.
+    try {
+      const res = await fn<{ reply: string; model: string }>('ielts-tutor', { messages, section });
+      return res?.reply?.trim() ? res : offline();
+    } catch {
+      return offline();
+    }
   },
 };
 
