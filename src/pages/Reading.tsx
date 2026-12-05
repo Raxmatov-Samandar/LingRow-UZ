@@ -32,6 +32,17 @@ const VALID_KINDS = new Set<QuestionKind>([
  * Panel; a question OCR couldn't key has empty `answers` and is rendered but
  * excluded from auto-grading below instead of being marked wrong.
  */
+/** The book a test belongs to, e.g. "Cambridge IELTS 18 — Academic". The
+ *  parser writes 'Unknown source' when the book name isn't in the text
+ *  (OCR'd scans) -- the uploaded title is the better label then. */
+function bookLabel(book: CambridgeBook): string {
+  return book.source && book.source !== 'Unknown source' ? book.source : book.title;
+}
+
+const BUILT_IN_BOOK = 'Cambridge IELTS 18 — General Training';
+
+interface TestEntry { test: ReadingTest; book: string; label: string }
+
 function devBookToReadingTest(book: CambridgeBook): ReadingTest {
   const sections: ReadingSection[] = book.parts.map((p, i) => ({
     num: (Math.min(i + 1, 3) as 1 | 2 | 3),
@@ -51,9 +62,7 @@ function devBookToReadingTest(book: CambridgeBook): ReadingTest {
     }],
   }));
 
-  // The parser writes 'Unknown source' when the book name isn't in the text
-  // (OCR'd scans) -- the uploaded title is the better label then.
-  const baseSource = book.source && book.source !== 'Unknown source' ? book.source : book.title;
+  const baseSource = bookLabel(book);
   return {
     id: book.id,
     source: book.testNumber != null ? `${baseSource} — Test ${book.testNumber}` : baseSource,
@@ -76,13 +85,24 @@ export function Reading() {
     );
   }, []);
 
-  const availableTests = useMemo<ReadingTest[]>(
-    () => [TEST, ...devBooks.map(devBookToReadingTest)],
+  const entries = useMemo<TestEntry[]>(
+    () => [
+      { test: TEST, book: BUILT_IN_BOOK, label: 'Test 1' },
+      ...devBooks.map((b, i) => ({
+        test: devBookToReadingTest(b),
+        book: bookLabel(b),
+        label: `Test ${b.testNumber ?? i + 1}`,
+      })),
+    ],
     [devBooks]
   );
+  const availableTests = useMemo(() => entries.map(e => e.test), [entries]);
+  const books = useMemo(() => [...new Set(entries.map(e => e.book))], [entries]);
 
   const [testId, setTestId] = useState(searchParams.get('test') ?? TEST.id);
   const activeTest = availableTests.find(t => t.id === testId) ?? TEST;
+  const activeBook = entries.find(e => e.test.id === activeTest.id)?.book ?? BUILT_IN_BOOK;
+  const bookTests = entries.filter(e => e.book === activeBook);
 
   const [sectionIdx, setSectionIdx] = useState(0);
   const [partIdx,    setPartIdx]    = useState(0);
@@ -165,19 +185,36 @@ export function Reading() {
       <AppShell>
         <Topbar variant="banner" bannerTitle={activeTest.source} bannerSubtitle={`${activeTest.durationMin}-minute ${activeTest.module === 'AC' ? 'Academic' : 'General Training'} Reading practice`} />
 
-        {/* Test selector — default Cambridge test + any dev-uploaded books */}
+        {/* Test selector — pick a book, then one of its tests */}
         {availableTests.length > 1 && (
           <div className="glass-panel px-4 py-2.5 flex items-center gap-2 flex-wrap">
-            <span className="text-[10px] tracking-[0.2em] text-slate-400">TEST</span>
+            <span className="text-[10px] tracking-[0.2em] text-slate-400">BOOK</span>
             <select
-              value={testId}
-              onChange={e => selectTest(e.target.value)}
+              value={activeBook}
+              onChange={e => {
+                const first = entries.find(x => x.book === e.target.value);
+                if (first) selectTest(first.test.id);
+              }}
               className="input-glass text-xs py-1.5 px-2.5 w-auto"
             >
-              {availableTests.map(t => (
-                <option key={t.id} value={t.id}>{t.source}</option>
+              {books.map(b => (
+                <option key={b} value={b}>{b}</option>
               ))}
             </select>
+            {bookTests.length > 1 && (
+              <div className="flex gap-1.5 flex-wrap">
+                {bookTests.map(e => (
+                  <button key={e.test.id}
+                          onClick={() => selectTest(e.test.id)}
+                          className={`px-3 py-1.5 rounded-full text-xs font-bold transition active:scale-[0.97]
+                                      ${e.test.id === activeTest.id
+                                        ? 'bg-cosmic-mint/15 border border-cosmic-mint/45 text-cosmic-mint'
+                                        : 'border border-white/10 text-slate-300 hover:bg-white/[0.05]'}`}>
+                    {e.label}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
         )}
 
