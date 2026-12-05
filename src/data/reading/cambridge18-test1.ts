@@ -22,6 +22,8 @@ export interface ReadingQuestion {
   answers:    string[];
   /** Max words allowed for fill-in answers, e.g. "ONE WORD ONLY", "NO MORE THAN TWO WORDS" */
   wordLimit?: number;
+  /** Task instructions (and any box/list) shown above this question's group. */
+  instructions?: string;
 }
 
 export interface ReadingPart {

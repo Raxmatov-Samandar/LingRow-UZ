@@ -14,7 +14,7 @@ import { Topbar } from '@/components/layout/Topbar';
 import { useActivity } from '@/store/activity';
 import { useWordNotes } from '@/store/wordNotes';
 import { learning } from '@/lib/api';
-import { bookLabel, sortBooks } from '@/lib/cambridgeBooks';
+import { bookLabel, sortBooks, splitOptions } from '@/lib/cambridgeBooks';
 import type { CambridgeBook } from '@/types';
 import { AnnotatedText } from '@/components/ui/AnnotatedText';
 import {
@@ -39,7 +39,9 @@ interface TestEntry { test: ReadingTest; book: string; label: string }
  * excluded from auto-grading below instead of being marked wrong.
  */
 function devBookToReadingTest(book: CambridgeBook): ReadingTest {
-  const sections: ReadingSection[] = book.parts.map((p, i) => ({
+  const sections: ReadingSection[] = book.parts.map((p, i) => {
+    const yesNo = p.questions.some(q => q.kind === 'tfng' && (q.answers ?? []).some(a => /^(yes|no)$/i.test(a.trim())));
+    return {
     num: (Math.min(i + 1, 3) as 1 | 2 | 3),
     title: `Section ${i + 1}`,
     parts: [{
@@ -47,15 +49,22 @@ function devBookToReadingTest(book: CambridgeBook): ReadingTest {
       title: p.title,
       intro: p.intro,
       passage: p.passage || '(No passage text was extracted from this page range.)',
-      questions: p.questions.map((q): ReadingQuestion => ({
-        num: q.num,
-        kind: VALID_KINDS.has(q.kind as QuestionKind) ? (q.kind as QuestionKind) : 'mcq',
-        prompt: q.prompt,
-        options: q.options,
-        answers: q.answers ?? [],
-      })),
+      questions: p.questions.map((q): ReadingQuestion => {
+        const kind = VALID_KINDS.has(q.kind as QuestionKind) ? (q.kind as QuestionKind) : 'mcq';
+        const split = kind === 'mcq' && !q.options?.length ? splitOptions(q.prompt) : null;
+        return {
+          num: q.num,
+          kind,
+          prompt: split ? split.stem : q.prompt,
+          // Writer's-views passages are keyed YES/NO/NOT GIVEN, not TRUE/FALSE.
+          options: kind === 'tfng' ? (yesNo ? ['Yes', 'No', 'Not Given'] : undefined) : split ? split.options : q.options,
+          answers: q.answers ?? [],
+          instructions: q.instructions,
+        };
+      }),
     }],
-  }));
+  };
+  });
 
   const baseSource = bookLabel(book);
   return {
@@ -297,7 +306,6 @@ export function Reading() {
         <section className="grid lg:grid-cols-2 grid-cols-1 gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
           <article className="paper-panel overflow-auto" ref={passageRef}>
             <p className="text-[10px] tracking-[0.25em] text-slate-500 mb-1">{section.title}</p>
-            {part.intro && <p className="text-xs text-slate-600 italic mb-4">{part.intro}</p>}
             <h2 className="text-xl font-bold text-slate-900 mb-1">{part.title}</h2>
             {part.subtitle && <p className="text-sm text-slate-700 italic mb-3">{part.subtitle}</p>}
 
@@ -323,6 +331,11 @@ export function Reading() {
                 <p className="text-[10px] tracking-[0.25em] text-slate-500">
                   QUESTIONS {part.questions[0].num}–{part.questions[part.questions.length - 1].num}
                 </p>
+                {part.intro && (
+                  <div className="rounded-xl border border-slate-300 bg-white/70 p-3.5 text-[13px] leading-6 text-slate-800 whitespace-pre-line">
+                    {part.intro}
+                  </div>
+                )}
                 {part.questions.map(q => (
                   <QuestionItem key={q.num} q={q}
                                 value={answers[q.num] ?? ''}
@@ -360,6 +373,12 @@ function QuestionItem({
   const right = submitted && gradeState === true;
 
   return (
+    <>
+    {q.instructions && (
+      <div className="rounded-xl border border-slate-300 bg-slate-900/[0.04] p-3.5 text-[13px] leading-6 text-slate-800 whitespace-pre-line">
+        {q.instructions}
+      </div>
+    )}
     <div className={`rounded-xl p-3.5 border transition
                      ${right ? 'border-emerald-500/60 bg-emerald-500/10'
                        : wrong ? 'border-rose-500/60 bg-rose-500/10'
@@ -371,7 +390,7 @@ function QuestionItem({
 
       {q.kind === 'tfng' && (
         <div className="flex gap-1.5 flex-wrap">
-          {['True', 'False', 'Not Given'].map(opt => (
+          {(q.options?.length ? q.options : ['True', 'False', 'Not Given']).map(opt => (
             <Choice key={opt} text={opt}
                     selected={value.toLowerCase() === opt.toLowerCase()}
                     onClick={() => onChange(opt)}
@@ -417,6 +436,7 @@ function QuestionItem({
         </p>
       )}
     </div>
+    </>
   );
 }
 

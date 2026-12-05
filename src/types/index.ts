@@ -250,6 +250,8 @@ export interface CambridgeBookQuestion {
   prompt:   string;
   options?: string[];
   answers?: string[];
+  /** Task instructions (and any box/list) printed above this question's group. */
+  instructions?: string;
 }
 
 export interface CambridgeBookPart {
