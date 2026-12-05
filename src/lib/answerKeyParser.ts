@@ -175,6 +175,7 @@ export function parseKeyPage(page: string, into: Record<number, string[]>): void
         if (pending.length && pendingAnswers.length >= pending.length) flushPending()
         continue
       }
+      if (RE_JUNK_LINE.test(e.text)) continue // "1 acceptable you are likely ..." (score table)
       const q = fix(e.from)
       if (q == null) continue
       const answer = cleanAnswer(e.text)
@@ -271,7 +272,7 @@ export function normalizeForKind(kind: string, answers: string[]): string[] | nu
     if (kind === 'mcq' || kind === 'paragraph_match') {
       // "¢C", "G6" -> "C", "G"
       // OCR reads G as 6 and B as 8
-      const a = answers.map(x => x.trim().replace(/^6$/, 'G').replace(/^8$/, 'B').replace(/[^A-Za-z]/g, '').toUpperCase())
+      const a = answers.map(x => x.trim().replace(/^6$/, 'G').replace(/^8$/, 'B').replace(/^[1l|]$/, 'I').replace(/[^A-Za-z]/g, '').toUpperCase())
       return a.every(x => /^[A-L]$/.test(x)) ? a : null
     }
     return null
