@@ -51,7 +51,9 @@ function devBookToReadingTest(book: CambridgeBook): ReadingTest {
     }],
   }));
 
-  const baseSource = book.source || book.title;
+  // The parser writes 'Unknown source' when the book name isn't in the text
+  // (OCR'd scans) -- the uploaded title is the better label then.
+  const baseSource = book.source && book.source !== 'Unknown source' ? book.source : book.title;
   return {
     id: book.id,
     source: book.testNumber != null ? `${baseSource} — Test ${book.testNumber}` : baseSource,
@@ -68,7 +70,9 @@ export function Reading() {
 
   useEffect(() => {
     learning.getCambridgeBooksList().then(books =>
-      setDevBooks(books.filter(b => b.kind === 'cambridge_ielts' && b.parts.length > 0))
+      setDevBooks(books
+        .filter(b => b.kind === 'cambridge_ielts' && b.parts.length > 0)
+        .sort((a, b) => a.title.localeCompare(b.title, undefined, { numeric: true }) || (a.testNumber ?? 0) - (b.testNumber ?? 0)))
     );
   }, []);
 
