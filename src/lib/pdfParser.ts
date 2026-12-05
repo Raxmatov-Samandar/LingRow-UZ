@@ -16,6 +16,8 @@ import * as pdfjsLib from 'pdfjs-dist'
 // eslint-disable-next-line import/no-unresolved
 import workerSrc from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 
+import { isAnswerKeyPage } from './answerKeyParser'
+
 pdfjsLib.GlobalWorkerOptions.workerSrc = workerSrc as string
 
 // ───────────────────────── extraction ─────────────────────────
@@ -112,7 +114,11 @@ export async function ocrPdfPages(
 
       opts.onProgress?.({ page: i, totalPages: to, status: 'recognizing' })
       const { data } = await worker.recognize(canvas)
-      pages.push({ pageNum: i, text: data.text.trim() })
+      let text = data.text.trim()
+      // Answer-key pages are two columns; read whole, Tesseract merges them
+      // line by line ("1 Ardleigh 21 C"), so read each column on its own.
+      if (isAnswerKeyPage(text)) text = (await recognizeColumns(worker, canvas)) ?? text
+      pages.push({ pageNum: i, text })
     }
   } finally {
     await worker.terminate()
@@ -125,6 +131,48 @@ export async function ocrPdfPages(
     pages,
     fullText: pages.map(p => p.text).join('\n\f\n'),
   }
+}
+
+/** OCRs the left and right column of a page separately. The split is the
+ *  emptiest vertical strip near the middle (the gutter), so no column text
+ *  is cut in half. */
+async function recognizeColumns(
+  worker: { recognize: (c: HTMLCanvasElement) => Promise<{ data: { text: string } }> },
+  canvas: HTMLCanvasElement,
+): Promise<string | null> {
+  const ctx = canvas.getContext('2d')
+  if (!ctx) return null
+  const { width: w, height: h } = canvas
+  const px = ctx.getImageData(0, 0, w, h).data
+  const lo = Math.floor(w * 0.3)
+  const hi = Math.floor(w * 0.7)
+  const win = 12
+  const ink = new Array<number>(w).fill(0)
+  for (let y = Math.floor(h * 0.12); y < Math.floor(h * 0.72); y += 2) {
+    for (let x = lo - win; x < hi + win; x++) {
+      const k = (y * w + x) * 4
+      if (px[k] + px[k + 1] + px[k + 2] < 384) ink[x]++
+    }
+  }
+  let best = Math.floor(w / 2)
+  let bestScore = Infinity
+  for (let x = lo; x < hi; x++) {
+    let sum = 0
+    for (let d = -win; d < win; d++) sum += ink[x + d]
+    const score = sum * w + Math.abs(x - w / 2)
+    if (score < bestScore) { bestScore = score; best = x }
+  }
+
+  const texts: string[] = []
+  for (const [x0, x1] of [[0, best], [best, w]]) {
+    const col = document.createElement('canvas')
+    col.width = x1 - x0
+    col.height = h
+    col.getContext('2d')?.drawImage(canvas, x0, 0, x1 - x0, h, 0, 0, x1 - x0, h)
+    const { data } = await worker.recognize(col)
+    texts.push(data.text.trim())
+  }
+  return texts.join('\n')
 }
 
 // ───────────────────────── heuristic parser ─────────────────────────

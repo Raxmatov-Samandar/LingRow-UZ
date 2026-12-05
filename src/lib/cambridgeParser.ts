@@ -16,6 +16,10 @@
 //     than "everything before the first Questions line".
 // =============================================================================
 
+import { parseAnswerKeys, normalizeForKind, type TestAnswerKey } from './answerKeyParser'
+
+export { parseAnswerKeys, expandAlternatives } from './answerKeyParser'
+
 export interface ParserInput {
   fullText: string
 }
@@ -180,8 +184,8 @@ function stripPageFurniture(text: string): string {
 }
 
 /** Shared by Reading and Listening: zone isolation + part splitting.
- *  Listening has no real passage, so `passage` holds the instructions and
- *  `answers` stays empty (no printed answer key to extract). */
+ *  Listening has no real passage, so `passage` holds the instructions.
+ *  Answers come from the book's answer-key appendix (answerKeyParser.ts). */
 function parseCambridgeSkill(extraction: ParserInput, skill: Skill, testIndex = 1): ParsedTest {
   const warnings: string[] = []
   const fullText = stripPageFurniture(extraction.fullText
@@ -202,12 +206,44 @@ function parseCambridgeSkill(extraction: ParserInput, skill: Skill, testIndex = 
     for (const { num, text } of chunks) parts.push(parsePart(num, text, warnings, skill === 'LISTENING'))
   }
 
+  const module = detectModule(fullText, zone)
+  attachAnswers(parts, parseAnswerKeys(fullText).get(testIndex), skill, module, warnings)
+
   return {
     source: detectSource(fullText),
-    module: detectModule(fullText, zone),
+    module,
     parts,
     warnings,
   }
+}
+
+/** Fills `answers` from the book's answer-key appendix. Answers that don't
+ *  fit the question type (OCR noise) are dropped, so the question stays
+ *  ungraded instead of being graded against a wrong key. */
+function attachAnswers(parts: ParsedPart[], key: TestAnswerKey | undefined, skill: Skill, module: ParsedTest['module'], warnings: string[]) {
+  const total = parts.reduce((n, p) => n + p.questions.length, 0)
+  if (total === 0) return
+  const map = !key ? undefined
+    : skill === 'LISTENING' ? key.listening
+    : module === 'GT' && Object.keys(key.readingGT).length > 0 ? key.readingGT
+    : key.reading
+  if (!map || Object.keys(map).length === 0) {
+    warnings.push('Answer key not found in the extracted pages -- questions stay ungraded. Include the "Listening and Reading answer keys" pages in the OCR page range.')
+    return
+  }
+  const missing: number[] = []
+  const rejected: string[] = []
+  for (const part of parts) {
+    part.questions = part.questions.map(q => {
+      const raw = map[q.num]
+      if (!raw) { missing.push(q.num); return q }
+      const answers = normalizeForKind(q.kind, raw)
+      if (!answers) { rejected.push(`${q.num} "${raw.join(' / ')}"`); return q }
+      return { ...q, answers }
+    })
+  }
+  if (missing.length) warnings.push(`Answer key: no answer for question ${missing.join(', ')} -- ungraded, add it by hand.`)
+  if (rejected.length) warnings.push(`Answer key: unreadable answer for question ${rejected.join(', ')} -- ungraded, check it by hand.`)
 }
 
 export function parseCambridgeReading(extraction: ParserInput, testIndex = 1): ParsedTest {

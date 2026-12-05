@@ -10,7 +10,7 @@ import assert from 'node:assert/strict'
 
 const out = join(tmpdir(), `cambridge-parser-${Date.now()}.mjs`)
 await build({ entryPoints: ['src/lib/cambridgeParser.ts'], bundle: true, format: 'esm', platform: 'node', outfile: out, logLevel: 'error' })
-const { parseCambridgeReading, parseCambridgeListening } = await import(pathToFileURL(out).href)
+const { parseCambridgeReading, parseCambridgeListening, parseAnswerKeys, expandAlternatives } = await import(pathToFileURL(out).href)
 
 const q = (from, to, prefix = '') => Array.from({ length: to - from + 1 }, (_, i) => `${from + i} ${prefix}statement number ${from + i} about the text`).join('\n')
 
@@ -105,7 +105,7 @@ assert.ok(t.parts[0].questions[5].prompt.includes('built near'), 'bare number li
 assert.equal(t.parts[0].questions[0].kind, 'tfng')
 assert.equal(t.parts[1].questions[0].kind, 'heading_match')
 assert.equal(t.parts[1].questions[8].kind, 'mcq')
-assert.equal(t.warnings.length, 0, 'no warnings on a clean sample')
+assert.equal(t.warnings.filter(w => !w.startsWith('Answer key')).length, 0, 'no warnings on a clean sample')
 
 // A missing question is reported instead of silently shrinking the count.
 const broken = sample.replace('20 Paragraph statement number 20 about the text\n', '')
@@ -162,7 +162,7 @@ assert.deepEqual(t2.parts[0].questions.map(x => x.num), [1, 2, 3], 'glued gap nu
 assert.equal(t2.parts[1].questions.length, 13, 'two-column items and single question found')
 assert.deepEqual(t2.parts[1].questions.slice(0, 8).map(x => x.prompt), ['Paragraph A', 'Paragraph B', 'Paragraph C', 'Paragraph D', 'Paragraph E', 'Paragraph G', 'Paragraph H', 'Paragraph I'])
 assert.equal(t2.parts[1].questions[12].prompt, "What is the writer's main aim? A to warn B to praise C to compare D to explain")
-assert.equal(t2.warnings.length, 0)
+assert.equal(t2.warnings.filter(w => !w.startsWith('Answer key')).length, 0)
 
 // Listening (own text): "PART 1 Questions 1-10" on one line, Speaking "PART 1"
 // headings later in the book, lost first gaps, "Questions 11-12" choose TWO
@@ -189,5 +189,40 @@ assert.ok(tl.parts[1].questions[0].prompt.startsWith('Which TWO things') && tl.p
 assert.equal(tl.parts[1].questions[4].kind, 'paragraph_match', 'map labelling')
 assert.equal(tl.parts[1].questions[9].prompt, 'Toilets J—', 'page marks stripped')
 assert.equal(tl.parts[2].questions[6].prompt, 'Paris NT', 'box task after a choose-TWO block')
+
+// Answer keys (own text, same layout as the book's appendix). Column-by-column
+// OCR (the normal case): Listening page, then Reading page with "TEST 1" in
+// the other column; boxed letters OCR'd as "[of"; "Cc", "¢C", lost tens digit.
+const keyCols = [
+  'Listening and Reading answer keys\nLISTENING\nAnswer key with extra explanations\nPart 1, Questions 1-10\n1 Lee\n2. 24(th) May\n3 (garden) club\n4 roses / rose\n5 1,000 kg\n6 pond\n7 seeds\n8 2020\n9 water\n10 storage\nPart 2, Questions 11-20\n1 C\n12 A\n13&14 IN EITHER ORDER\nB\nE\n15 G6\n16 B\n17 ¢C\n18 D\n19 A\n20 F\nIf you score ...\nyou are unlikely to get an',
+  'TEST 1\nPart 3, Questions 21-30\n21 A\n22 B\n23 Cc\n24 C\n25&26 IN EITHER ORDER\nA\n[of\n27 D\n28 A\n29 C\n30 F\nPart 4, Questions 31-40\n' + Array.from({ length: 10 }, (_, k) => `${31 + k} word${31 + k}`).join('\n'),
+].join('\n')
+const keyRead = 'Listening and Reading answer keys\nREADING\nReading Passage 1,\nQuestions 1-13\n1 FALSE\n2 TRUE\n3 NOTGIVEN\n4 wells\nTEST 1\n'
+// Whole-page OCR of an older upload: both columns merged on each line.
+const keyMerged = 'Listening and Reading Answer Keys\nTEST 2\nLISTENING\nSection 1, Questions 1-10 Section 3, Questions 21-30\n1 Ardleigh 21 C\n7 2020 27 model\n9 429 29 grant\n2 1,000 kg 22 A'
+const keys = parseAnswerKeys(['Contents\nListening and Reading answer keys 118', keyCols, keyRead, keyMerged].join(P))
+const k1 = keys.get(1)
+assert.deepEqual(k1.listening[2], ['24th May', '24 May'], 'optional (th)')
+assert.deepEqual(k1.listening[3], ['garden club', 'club'], 'optional word')
+assert.deepEqual(k1.listening[4], ['roses', 'rose'], 'alternatives')
+assert.deepEqual(k1.listening[5], ['1,000 kg'], 'numeric answer kept whole')
+assert.deepEqual(k1.listening[11], ['C'], 'lost tens digit')
+assert.deepEqual([k1.listening[13], k1.listening[14]], [['B', 'E'], ['B', 'E']], 'either order')
+assert.equal(k1.listening[23][0], 'C', '"Cc" is C')
+assert.ok(!k1.listening[25] && !k1.listening[26], 'unreadable boxed letter leaves the pair ungraded')
+assert.equal(Object.keys(k1.listening).length, 38)
+assert.deepEqual([k1.reading[1], k1.reading[3], k1.reading[4]], [['FALSE'], ['NOT GIVEN'], ['wells']])
+assert.deepEqual([keys.get(2).listening[1], keys.get(2).listening[21], keys.get(2).listening[7], keys.get(2).listening[27], keys.get(2).listening[9], keys.get(2).listening[2]],
+  [['Ardleigh'], ['C'], ['2020'], ['model'], ['429'], ['1,000 kg']], 'merged columns')
+assert.deepEqual(expandAlternatives('flavour / flavor'), ['flavour', 'flavor'])
+
+// The Listening parse picks the key up and fits answers to question types.
+const tk = parseCambridgeListening({ fullText: lbook + P + keyCols }, 1)
+const lq = Object.fromEntries(tk.parts.flatMap(p => p.questions).map(q => [q.num, q.answers]))
+assert.deepEqual(lq[1], ['Lee'])
+assert.deepEqual(lq[15], ['G'], '"G6" on a map question is G')
+assert.deepEqual(lq[17], ['C'], '"¢C" is C')
+assert.ok(tk.warnings.some(w => /no answer for question 25, 26/.test(w)), 'missing answers are listed')
+assert.ok(tl.warnings.some(w => /Answer key not found/.test(w)), 'no key pages -> warning')
 
 console.log('OK — all assertions passed')

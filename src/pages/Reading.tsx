@@ -27,11 +27,10 @@ const VALID_KINDS = new Set<QuestionKind>([
 /**
  * Turns a dev-uploaded, heuristically-parsed Cambridge PDF into the same
  * shape Reading.tsx already renders. The parser is a best-effort text
- * extraction (see src/lib/pdfParser.ts) — it does NOT extract an answer key
- * (Cambridge books print those in a separate appendix this parser doesn't
- * read), so `answers` on parsed questions is almost always empty. Those
- * questions are rendered but excluded from auto-grading below instead of
- * being silently — and incorrectly — marked wrong.
+ * extraction (see src/lib/pdfParser.ts). Answers come from the book's
+ * answer-key appendix (src/lib/answerKeyParser.ts) or are typed in the Dev
+ * Panel; a question OCR couldn't key has empty `answers` and is rendered but
+ * excluded from auto-grading below instead of being marked wrong.
  */
 function devBookToReadingTest(book: CambridgeBook): ReadingTest {
   const sections: ReadingSection[] = book.parts.map((p, i) => ({

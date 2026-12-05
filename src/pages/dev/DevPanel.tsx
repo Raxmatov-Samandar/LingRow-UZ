@@ -640,6 +640,7 @@ function BookManager({ scope }: { scope: 'cambridge' | 'other' }) {
               {books.map(b => <BookCard key={b.id} book={b}
                                         onRemove={() => remove(b.id)}
                                         onReparse={() => reparse(b)}
+                                        onChanged={refresh}
                                         busy={busy}
                                         ocrProgress={ocrProgress}
                                         showAudio={scope === 'cambridge'} />)}
@@ -650,10 +651,11 @@ function BookManager({ scope }: { scope: 'cambridge' | 'other' }) {
   )
 }
 
-function BookCard({ book, onRemove, onReparse, busy, ocrProgress, showAudio }: {
+function BookCard({ book, onRemove, onReparse, onChanged, busy, ocrProgress, showAudio }: {
   book: CambridgeBook
   onRemove: () => void
   onReparse: () => void
+  onChanged: () => void
   busy: boolean
   ocrProgress?: OcrProgress | null
   showAudio?: boolean
@@ -661,7 +663,10 @@ function BookCard({ book, onRemove, onReparse, busy, ocrProgress, showAudio }: {
   const { t } = useTranslation()
   const [open, setOpen] = useState(false)
   const [openListening, setOpenListening] = useState(false)
+  const [openKey, setOpenKey] = useState(false)
   const totalQ = book.parts.reduce((s, p) => s + p.questions.length, 0)
+  const keyed = (parts: CambridgeBook['parts']) =>
+    parts.reduce((s, p) => s + p.questions.filter(q => (q.answers ?? []).length > 0).length, 0)
 
   return (
     <div className="rounded-xl p-3 bg-white/[0.03] border border-white/8">
@@ -700,6 +705,12 @@ function BookCard({ book, onRemove, onReparse, busy, ocrProgress, showAudio }: {
             {openListening ? '▼' : '▶'} 🎧 {t('dev.cambridge.listeningQuestions')} ({book.listeningParts.reduce((s, p) => s + p.questions.length, 0)})
           </button>
         )}
+        {showAudio && (
+          <button onClick={() => setOpenKey(o => !o)}
+                  className="px-2.5 py-1 rounded-md border border-white/15 text-slate-200 hover:bg-white/[0.05]">
+            {openKey ? '▼' : '▶'} 🔑 {t('dev.cambridge.answerKey')} (R {keyed(book.parts)}/{totalQ} · L {keyed(book.listeningParts)}/{book.listeningParts.reduce((s, p) => s + p.questions.length, 0)})
+          </button>
+        )}
         <button onClick={onReparse} disabled={busy}
                 className="px-2.5 py-1 rounded-md border border-cosmic-mint/40 text-cosmic-mint hover:bg-cosmic-mint/10 disabled:opacity-40">
           {busy && ocrProgress
@@ -723,6 +734,8 @@ function BookCard({ book, onRemove, onReparse, busy, ocrProgress, showAudio }: {
       </div>
 
       {showAudio && <BookAudioPanel bookId={book.id} />}
+
+      {openKey && <AnswerKeyEditor book={book} onSaved={onChanged} />}
 
       {book.warnings.length > 0 && (
         <details className="mt-2">
@@ -786,6 +799,91 @@ function BookCard({ book, onRemove, onReparse, busy, ocrProgress, showAudio }: {
               ))}
         </div>
       )}
+    </div>
+  )
+}
+
+// Answer-key editor: the parser fills answers from the book's answer-key
+// pages, but OCR can't read some (boxed letters, merged columns). The dev
+// fills or corrects those here; saving writes the parts back unchanged
+// except for `answers`.
+function AnswerKeyEditor({ book, onSaved }: { book: CambridgeBook; onSaved: () => void }) {
+  const { t } = useTranslation()
+  const toText = (parts: CambridgeBook['parts']) => Object.fromEntries(
+    parts.flatMap(p => p.questions.map(q => [q.num, (q.answers ?? []).join(' / ')] as const)))
+  const [values, setValues] = useState({ reading: toText(book.parts), listening: toText(book.listeningParts) })
+  const [saving, setSaving] = useState(false)
+  const [saved, setSaved] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+
+  const withAnswers = (parts: CambridgeBook['parts'], text: Record<number, string>) => parts.map(p => ({
+    ...p,
+    questions: p.questions.map(q => ({
+      ...q,
+      answers: (text[q.num] ?? '').split('/').map(a => a.trim()).filter(Boolean),
+    })),
+  }))
+  // The parser's "Answer key: ..." notes are stale once the dev edits answers.
+  const keepWarnings = (ws: string[]) => ws.filter(w => !w.startsWith('Answer key'))
+
+  async function save() {
+    setSaving(true)
+    setError(null)
+    setSaved(false)
+    try {
+      if (book.parts.length) {
+        await admin.updateCambridgeBook(book.id, 'reading', {
+          numPages: book.numPages, rawText: book.rawText, module: book.module, source: book.source,
+          parts: withAnswers(book.parts, values.reading), warnings: keepWarnings(book.warnings),
+        })
+      }
+      if (book.listeningParts.length) {
+        await admin.updateCambridgeBook(book.id, 'listening', {
+          numPages: book.numPages, rawText: book.rawText,
+          parts: withAnswers(book.listeningParts, values.listening), warnings: keepWarnings(book.listeningWarnings),
+        })
+      }
+      setSaved(true)
+      onSaved()
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e))
+    } finally {
+      setSaving(false)
+    }
+  }
+
+  const column = (skill: 'reading' | 'listening', parts: CambridgeBook['parts']) => (
+    <div className="flex flex-col gap-1">
+      <p className="text-xs font-bold text-cosmic-sky">{skill === 'reading' ? 'Reading' : 'Listening'}</p>
+      {parts.flatMap(p => p.questions).map(q => {
+        const v = values[skill][q.num] ?? ''
+        return (
+          <label key={q.num} className="flex items-center gap-2 text-[11px]">
+            <span className="w-6 text-right text-slate-400">{q.num}</span>
+            <input value={v}
+                   onChange={e => setValues(s => ({ ...s, [skill]: { ...s[skill], [q.num]: e.target.value } }))}
+                   className={`input-glass !py-1 !text-[11px] flex-1 ${v ? '' : 'border-amber-400/50'}`} />
+          </label>
+        )
+      })}
+    </div>
+  )
+
+  return (
+    <div className="mt-3 border-t border-white/8 pt-3 flex flex-col gap-3">
+      <p className="text-[10px] text-slate-400">{t('dev.cambridge.answerKeyHint')}</p>
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        {book.parts.length > 0 && column('reading', book.parts)}
+        {book.listeningParts.length > 0 && column('listening', book.listeningParts)}
+      </div>
+      <div className="flex items-center gap-3">
+        <button onClick={save} disabled={saving}
+                className="px-3 py-1.5 rounded-md border border-cosmic-mint/40 text-cosmic-mint text-[11px] hover:bg-cosmic-mint/10 disabled:opacity-40">
+          {saving ? '…' : t('dev.cambridge.answerKeySave')}
+        </button>
+        {saved && <span className="text-[11px] text-cosmic-mint">{t('dev.cambridge.answerKeySaved')}</span>}
+        {error && <span className="text-[11px] text-rose-300">{error}</span>}
+      </div>
     </div>
   )
 }

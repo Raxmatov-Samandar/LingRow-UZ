@@ -596,6 +596,10 @@ export const en = {
       nothingFound: 'No Reading or Listening test was found in the extracted pages. Check the test number and the OCR page range.',
       listeningQuestions: 'Listening questions',
       noListeningYet: 'No Listening questions parsed yet.',
+      answerKey: 'Answer key',
+      answerKeyHint: 'Answers come from the book\'s answer-key pages. Fill in the empty ones by hand; separate alternatives with " / ". An empty answer leaves the question ungraded.',
+      answerKeySave: 'Save answers',
+      answerKeySaved: 'Saved',
     },
     books: {
       title: 'General book PDFs',

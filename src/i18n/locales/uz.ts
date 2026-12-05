@@ -576,6 +576,10 @@ export const uz: Translation = {
       nothingFound: "Ajratilgan sahifalarda Reading ham, Listening ham topilmadi. Test raqami va OCR sahifa oralig'ini tekshiring.",
       listeningQuestions: 'Listening savollari',
       noListeningYet: 'Hali Listening savollari parse qilinmagan.',
+      answerKey: 'Javoblar kaliti',
+      answerKeyHint: "Javoblar kitobdagi answer key sahifalaridan olinadi. Bo'shlarini qo'lda to'ldiring; muqobil javoblarni \" / \" bilan ajrating. Bo'sh javobli savol baholanmaydi.",
+      answerKeySave: 'Javoblarni saqlash',
+      answerKeySaved: 'Saqlandi',
     },
     books: {
       title: 'Oddiy kitob PDFlari',
