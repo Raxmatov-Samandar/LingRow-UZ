@@ -258,6 +258,8 @@ export interface CambridgeBookPart {
   intro?:         string;
   passage:        string;
   questionRange?: [number, number];
+  /** Public URL of a picture the questions need (map, plan, diagram). */
+  image?:         string;
   questions:      CambridgeBookQuestion[];
 }
 

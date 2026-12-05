@@ -19,7 +19,7 @@ import { LIST_TEST, type ListeningQuestion, type ListeningPart, type ListeningKi
 
 /** A part as this page renders it: the static shape plus, for uploaded
  *  books, the audio slot and the OCR'd question-paper text. */
-type Part = ListeningPart & { audioSlot?: string; paper?: string };
+type Part = ListeningPart & { audioSlot?: string; paper?: string; image?: string };
 interface Test { id: string; source: string; durationMin: number; parts: Part[] }
 interface TestEntry { test: Test; book: string; label: string }
 
@@ -104,6 +104,7 @@ function devBookToTest(book: CambridgeBook): Test {
         intro: p.intro && !/^questions?\s*\d+\s*[-–]\s*\d+$/i.test(p.intro.trim()) ? p.intro : undefined,
         audioSlot: bookAudioSlot(book.id, n),
         paper: p.passage?.trim() || undefined,
+        image: p.image,
         questions: p.questions.map(q => toQuestion(q, p.passage ?? '')),
       };
     }),
@@ -312,6 +313,11 @@ export function Listening() {
               <div className="rounded-xl px-4 py-3 bg-white/70 border border-slate-300 text-[13px] text-slate-800 leading-relaxed">
                 {part.intro}
               </div>
+            )}
+
+            {part.image && (
+              <img src={part.image} alt={part.groupTitle ?? part.title} loading="lazy"
+                   className="w-full rounded-xl border border-slate-300 bg-white" />
             )}
 
             {part.paper && (
