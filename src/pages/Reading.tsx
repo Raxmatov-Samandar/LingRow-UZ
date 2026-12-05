@@ -7,6 +7,7 @@
 // =============================================================================
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
@@ -73,35 +74,39 @@ function devBookToReadingTest(book: CambridgeBook): ReadingTest {
 }
 
 export function Reading() {
+  const { t } = useTranslation();
   const log = useActivity(s => s.log);
   const [searchParams] = useSearchParams();
   const [devBooks, setDevBooks] = useState<CambridgeBook[]>([]);
+  const [booksLoaded, setBooksLoaded] = useState(false);
 
   useEffect(() => {
     learning.getCambridgeBooksList().then(books =>
       setDevBooks(books
         .filter(b => b.kind === 'cambridge_ielts' && b.parts.length > 0)
         .sort((a, b) => a.title.localeCompare(b.title, undefined, { numeric: true }) || (a.testNumber ?? 0) - (b.testNumber ?? 0)))
-    );
+    ).finally(() => setBooksLoaded(true));
   }, []);
 
   const entries = useMemo<TestEntry[]>(
-    () => [
-      { test: TEST, book: BUILT_IN_BOOK, label: 'Test 1' },
-      ...devBooks.map((b, i) => ({
-        test: devBookToReadingTest(b),
-        book: bookLabel(b),
-        label: `Test ${b.testNumber ?? i + 1}`,
-      })),
-    ],
+    // The built-in General Training test is hidden while uploaded books
+    // exist (GT books will be uploaded separately); it stays as the
+    // fallback when there are none (mock mode, offline).
+    () => devBooks.length > 0
+      ? devBooks.map((b, i) => ({
+          test: devBookToReadingTest(b),
+          book: bookLabel(b),
+          label: `Test ${b.testNumber ?? i + 1}`,
+        }))
+      : [{ test: TEST, book: BUILT_IN_BOOK, label: 'Test 1' }],
     [devBooks]
   );
   const availableTests = useMemo(() => entries.map(e => e.test), [entries]);
   const books = useMemo(() => [...new Set(entries.map(e => e.book))], [entries]);
 
-  const [testId, setTestId] = useState(searchParams.get('test') ?? TEST.id);
-  const activeTest = availableTests.find(t => t.id === testId) ?? TEST;
-  const activeBook = entries.find(e => e.test.id === activeTest.id)?.book ?? BUILT_IN_BOOK;
+  const [testId, setTestId] = useState(searchParams.get('test') ?? '');
+  const activeTest = availableTests.find(t => t.id === testId) ?? availableTests[0];
+  const activeBook = entries.find(e => e.test.id === activeTest.id)?.book ?? entries[0].book;
   const bookTests = entries.filter(e => e.book === activeBook);
 
   const [sectionIdx, setSectionIdx] = useState(0);
@@ -146,7 +151,7 @@ export function Reading() {
   }
 
   // log opening on mount
-  useEffect(() => { log('reading_completed', { passage: activeTest.source }); }, [activeTest.id]); // eslint-disable-line
+  useEffect(() => { if (booksLoaded) log('reading_completed', { passage: activeTest.source }); }, [activeTest.id, booksLoaded]); // eslint-disable-line
 
   // Reset scroll on section change
   useEffect(() => { passageRef.current?.scrollTo({ top: 0 }); }, [sectionIdx, partIdx]);
@@ -179,6 +184,18 @@ export function Reading() {
   }
 
   // ── UI ─────────────────────────────────────────────────────────────────
+  // Don't flash the built-in fallback test while the uploaded books load.
+  if (!booksLoaded) {
+    return (
+      <>
+        <Cosmos />
+        <AppShell>
+          <div className="glass-panel px-4 py-6 text-sm text-slate-400">{t('common.loading')}</div>
+        </AppShell>
+      </>
+    );
+  }
+
   return (
     <>
       <Cosmos />
