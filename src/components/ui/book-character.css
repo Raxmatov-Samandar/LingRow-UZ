@@ -1,0 +1,121 @@
+/* One timeline keeps the turn, planted feet and horizontal travel in phase. */
+.book-patrol { --distance: -400%; animation: book-route 20s linear infinite; }
+.book-character { display:block; width:100%; height:100%; overflow:visible; }
+.book-front,.book-profile { transform-origin:110px 230px; }
+.book-front { animation:book-front-turn 20s linear infinite; }
+.book-profile { opacity:0; animation:book-side-turn 20s linear infinite; }
+.book-facing { transform-origin:110px 230px; animation:book-direction 20s steps(1,end) infinite; }
+.book-leg { transform-origin:106px 222px; animation:book-step .8s ease-in-out infinite; }
+.book-leg.far,.book-arm { animation-delay:-.4s; }
+.book-arm { transform-origin:81px 159px; animation:book-step .8s -.4s ease-in-out infinite; }
+.book-torso { animation:book-bob .4s ease-in-out infinite alternate; }
+.book-lids { opacity:0; animation:book-blink 4.1s linear infinite; }
+.book-profile-eye { transform-origin:139px 132px; animation:book-side-blink 4.1s linear infinite; }
+.book-patrol[data-paused=true],.book-patrol[data-paused=true] * { animation-play-state:paused; }
+@keyframes book-route {
+  0%,16%,96%,100% { transform:translateX(0); }
+  48%,64% { transform:translateX(var(--distance)); }
+}
+@keyframes book-front-turn {
+  0%,14%,50%,62%,98%,100% { opacity:1; transform:scaleX(1); }
+  16%,48%,64%,96% { opacity:0; transform:scaleX(.68); }
+}
+@keyframes book-side-turn {
+  0%,14%,50%,62%,98%,100% { opacity:0; transform:scaleX(.7); }
+  16%,48%,64%,96% { opacity:1; transform:scaleX(1); }
+}
+@keyframes book-direction { 0%,100% { transform:scaleX(-1); } 55% { transform:scaleX(1); } }
+@keyframes book-step { 0%,100% { transform:rotate(-20deg); } 50% { transform:rotate(20deg); } }
+@keyframes book-bob { to { transform:translateY(-5px) rotate(.6deg); } }
+@keyframes book-blink { 0%,91%,98%,100% { opacity:0; } 93%,96% { opacity:1; } }
+@keyframes book-side-blink { 0%,91%,98%,100% { transform:scaleY(1); } 94%,96% { transform:scaleY(.09); } }
+@media (max-width:1023px) {
+  .book-tutor-patrol,.book-tutor-patrol .book-front,.book-tutor-patrol .book-profile { animation:none; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .book-patrol,.book-patrol * { animation:none !important; }
+}
+
+/* Four short performances across two 20-second trips. Each finishes before the next turn. */
+.book-standing { transform-origin:110px 296px; animation:book-actor 40s linear infinite; }
+.book-pencil,.book-plane,.book-reading,.book-encore { opacity:0; }
+.book-pencil { animation:book-pencil-toss 40s linear infinite; }
+.book-reading { transform-origin:110px 298px; animation:book-read 40s ease-in-out infinite; }
+.book-page { transform-origin:112px 225px; animation:book-leaf .85s ease-in-out infinite alternate; }
+.book-plane { animation:book-paper-flight 40s ease-in-out infinite; }
+.book-encore { transform-origin:110px 295px; animation:book-curtain-call 40s ease-in-out infinite; }
+@keyframes book-actor {
+  0%,1%,6%,24.8%,31.1%,50%,56%,74.8%,81%,100% { opacity:1; transform:none; }
+  2% { transform:rotate(-5deg) scale(.98,1.02); }
+  4.5% { transform:rotate(4deg); }
+  25.5%,30.4%,75.5%,80.4% { opacity:0; transform:scale(.97); }
+  52% { transform:rotate(6deg); }
+  53.5% { transform:rotate(-7deg); }
+}
+@keyframes book-pencil-toss {
+  0%,.4%,6.6%,100% { opacity:0; transform:translate(28px,194px) rotate(-40deg); }
+  1.1% { opacity:1; transform:translate(26px,180px) rotate(-60deg); }
+  2.3% { opacity:1; transform:translate(52px,28px) rotate(80deg); }
+  3.3% { opacity:1; transform:translate(105px,-14px) rotate(170deg); }
+  4.3% { opacity:1; transform:translate(163px,20px) rotate(255deg); }
+  5.7%,6.1% { opacity:1; transform:translate(196px,186px) rotate(320deg); }
+  6.5% { opacity:0; transform:translate(196px,191px) rotate(320deg); }
+}
+@keyframes book-read {
+  0%,24.8%,31.1%,100% { opacity:0; transform:scale(.97); }
+  25.5%,30.4% { opacity:1; transform:scale(1); }
+  27.6% { opacity:1; transform:rotate(-3deg); }
+}
+@keyframes book-leaf { from { transform:scaleX(.96); } to { transform:scaleX(-.92) skewY(7deg); } }
+@keyframes book-paper-flight {
+  0%,50%,56.6%,100% { opacity:0; transform:translate(188px,196px) rotate(162deg); }
+  51%,52% { opacity:1; transform:translate(186px,178px) rotate(161deg); }
+  53.3% { opacity:1; transform:translate(94px,43px) rotate(204deg); }
+  54.6% { opacity:1; transform:translate(9px,27px) rotate(160deg); }
+  56% { opacity:0; transform:translate(-83px,74px) rotate(155deg); }
+}
+@keyframes book-curtain-call {
+  0%,74.8%,81%,100% { opacity:0; transform:scale(.98); }
+  75.5%,77.3%,79.4%,80.4% { opacity:1; transform:scale(1.04,.94); }
+  76.4% { opacity:1; transform:translateY(-37px) rotate(-10deg); }
+  78.4% { opacity:1; transform:translateY(-50px) rotate(10deg); }
+}
+
+/* The cue runs on patrol time so the first stumble lands mid-stride.
+   Pausing the patrol preserves the exact position and gait for the next step. */
+.book-trip-cue { position:absolute; pointer-events:none; animation:book-trip-clock 80s 7s linear infinite; }
+@keyframes book-trip-clock { from { opacity:0; } to { opacity:0; } }
+.book-patrol:has(.book-recovery),
+.book-patrol:has(.book-recovery) :is(.book-regular *, .book-trip-cue) { animation-play-state:paused; }
+.book-regular { transition:opacity .16s; }
+.book-character:has(.book-recovery) .book-regular { animation:book-yield 6.2s linear both; }
+@keyframes book-yield { 0%,100% { opacity:1; } 4%,94% { opacity:0; } }
+.book-fall { transform-origin:108px 292px; animation:book-fall 6.2s ease-in-out both; }
+.book-fold-leg { transform-origin:85px 232px; animation:book-fold 6.2s ease-in-out both; }
+.book-shoulders { transform-origin:110px 236px; animation:book-sob 6.2s ease-in-out both; }
+.book-sad-face { animation:book-frown 6.2s linear both; }
+.book-tear { animation:book-teardrop .75s ease-in infinite; }
+.book-resolve { animation:book-say 6.2s ease-out both; }
+@keyframes book-fall {
+  0% { opacity:0; transform:scaleX(.68); }
+  4% { opacity:1; transform:rotate(-15deg); }
+  8% { transform:rotate(9deg); }
+  14% { transform:translate(-15px,6px) rotate(-44deg) scaleY(.94); }
+  21%,55% { transform:translate(-9px,27px) rotate(-5deg); }
+  60% { transform:translate(-9px,29px) rotate(5deg) scaleY(.96); }
+  69%,91% { transform:none; opacity:1; }
+  75%,83% { transform:translateY(-5px) rotate(3deg); }
+  79%,87% { transform:rotate(-2deg); }
+  100% { opacity:0; transform:scaleX(.68); }
+}
+@keyframes book-fold {
+  0%,7%,69%,100% { transform:none; }
+  15%,60% { transform:rotate(54deg); }
+}
+@keyframes book-sob {
+  0%,21%,32%,43%,54%,100% { transform:none; }
+  27%,38%,49% { transform:scaleY(.965) rotate(-1.6deg); }
+}
+@keyframes book-frown { 0%,12%,63%,100% { opacity:0; } 20%,55% { opacity:1; } }
+@keyframes book-teardrop { from { opacity:0; transform:scale(.55); } 22% { opacity:1; } to { opacity:0; transform:translateY(43px); } }
+@keyframes book-say { 0%,64%,99%,100% { opacity:0; } 70%,94% { opacity:1; } }

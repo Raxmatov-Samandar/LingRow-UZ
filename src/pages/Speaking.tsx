@@ -9,6 +9,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
+import { SpeakingOrb } from '@/components/ui/SpeakingOrb';
 import { MetricRing } from '@/components/ui/MetricRing';
 import { learning } from '@/lib/api';
 import { useActivity } from '@/store/activity';
@@ -27,45 +28,61 @@ interface PartFeedback {
 // actual voice was ever captured or graded, mock mode or not.
 function useAudioRecorder() {
   const recorderRef = useRef<MediaRecorder | null>(null);
-  const chunksRef   = useRef<Blob[]>([]);
-  const streamRef   = useRef<MediaStream | null>(null);
+  const chunksRef = useRef<Blob[]>([]);
+  const request = useRef(0);
+  const [stream, setStream] = useState<MediaStream | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   async function start(): Promise<boolean> {
+    const attempt = ++request.current;
+    let input: MediaStream | undefined;
     setError(null);
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      streamRef.current = stream;
-      chunksRef.current = [];
-      const recorder = new MediaRecorder(stream);
-      recorder.ondataavailable = e => { if (e.data.size > 0) chunksRef.current.push(e.data); };
+      input = await navigator.mediaDevices.getUserMedia({ audio: true });
+      if (attempt !== request.current) {
+        input.getTracks().forEach(track => track.stop());
+        return false;
+      }
+      const recorder = new MediaRecorder(input);
+      const chunks: Blob[] = [];
+      chunksRef.current = chunks;
+      recorder.ondataavailable = event => { if (event.data.size) chunks.push(event.data); };
       recorder.start();
       recorderRef.current = recorder;
+      setStream(input);
       return true;
     } catch {
-      setError('Microphone access denied — allow it in your browser to record.');
+      input?.getTracks().forEach(track => track.stop());
+      if (attempt === request.current) setError('Microphone unavailable. Allow microphone access to record.');
       return false;
     }
   }
 
   function stop(): Promise<Blob | null> {
+    ++request.current;
+    const recorder = recorderRef.current;
+    recorderRef.current = null;
+    setStream(null);
+    if (!recorder || recorder.state === 'inactive') return Promise.resolve(null);
     return new Promise(resolve => {
-      const recorder = recorderRef.current;
-      if (!recorder || recorder.state === 'inactive') { resolve(null); return; }
+      const chunks = chunksRef.current;
       recorder.onstop = () => {
-        const blob = new Blob(chunksRef.current, { type: 'audio/webm' });
-        streamRef.current?.getTracks().forEach(t => t.stop());
-        streamRef.current = null;
-        resolve(blob);
+        recorder.stream.getTracks().forEach(track => track.stop());
+        resolve(chunks.length ? new Blob(chunks, { type: recorder.mimeType }) : null);
       };
       recorder.stop();
     });
   }
 
-  // Release the mic if the component unmounts mid-recording (e.g. switching parts).
-  useEffect(() => () => { streamRef.current?.getTracks().forEach(t => t.stop()); }, []);
+  useEffect(() => () => {
+    ++request.current;
+    const recorder = recorderRef.current;
+    if (recorder && recorder.state !== 'inactive') recorder.stop();
+    recorder?.stream.getTracks().forEach(track => track.stop());
+    recorderRef.current = null;
+  }, []);
 
-  return { start, stop, error };
+  return { start, stop, error, stream };
 }
 
 export function Speaking() {
@@ -110,11 +127,13 @@ export function Speaking() {
           </span>
         </div>
 
-        <section className="grid lg:grid-cols-[1fr_360px] grid-cols-1 gap-3 lg:gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
-          <div className="glass-panel p-6 overflow-auto">
-            {part === 1 && <Part1 onPractice={submitPart} loading={loading} feedback={feedback[1]} />}
-            {part === 2 && <Part2 onPractice={submitPart} loading={loading} feedback={feedback[2]} />}
-            {part === 3 && <Part3 onPractice={submitPart} loading={loading} feedback={feedback[3]} />}
+        <section className="grid lg:grid-cols-[minmax(0,1fr)_360px] grid-cols-1 gap-3 lg:gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
+          <div className="glass-panel min-w-0 overflow-hidden border-white/30 shadow-none after:hidden">
+            <div className="h-full overflow-auto p-3 sm:p-6">
+              {part === 1 && <Part1 onPractice={submitPart} loading={loading} feedback={feedback[1]} />}
+              {part === 2 && <Part2 onPractice={submitPart} loading={loading} feedback={feedback[2]} />}
+              {part === 3 && <Part3 onPractice={submitPart} loading={loading} feedback={feedback[3]} />}
+            </div>
           </div>
 
           <aside className="glass-panel p-5 flex flex-col gap-4 overflow-auto">
@@ -140,6 +159,7 @@ export function Speaking() {
 function Part1({ onPractice, loading, feedback }: { onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
   const [topicIdx, setTopicIdx] = useState(0);
   const [qIdx, setQIdx] = useState(0);
+  const mic = useAudioRecorder();
   const topic = SPEAKING_TEST.part1[topicIdx];
   const question = topic.questions[qIdx];
 
@@ -158,13 +178,14 @@ function Part1({ onPractice, loading, feedback }: { onPractice(target: string, a
       </div>
 
       <div className="glass-soft rounded-2xl p-6 flex-1 flex flex-col items-center justify-center text-center">
+        <SpeakingOrb stream={mic.stream} />
         <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">QUESTION {qIdx + 1} / {topic.questions.length}</p>
         <p className="text-2xl text-white font-bold leading-snug max-w-xl">{question}</p>
 
-        <div className="flex gap-2 mt-6">
+        <div className="flex max-w-full flex-wrap justify-center gap-2 mt-6">
           <button onClick={() => setQIdx(i => Math.max(0, i - 1))} disabled={qIdx === 0}
                   className="btn-ghost disabled:opacity-40">← Prev</button>
-          <HoldToSpeak onPractice={audio => onPractice(question, audio)} loading={loading} feedback={feedback} />
+          <HoldToSpeak mic={mic} onPractice={audio => onPractice(question, audio)} loading={loading} feedback={feedback} />
           <button onClick={() => setQIdx(i => Math.min(topic.questions.length - 1, i + 1))}
                   disabled={qIdx === topic.questions.length - 1}
                   className="btn-ghost disabled:opacity-40">Next →</button>
@@ -180,7 +201,7 @@ function Part2({ onPractice, loading, feedback }: { onPractice(target: string, a
   const p2 = SPEAKING_TEST.part2;
   const [phase, setPhase] = useState<'idle' | 'prep' | 'speak' | 'done'>('idle');
   const [seconds, setSeconds] = useState(p2.prepSec);
-  const { start: startRecording, stop: stopRecording, error: micError } = useAudioRecorder();
+  const { start: startRecording, stop: stopRecording, error: micError, stream } = useAudioRecorder();
 
   useEffect(() => {
     if (phase === 'idle' || phase === 'done') return;
@@ -238,6 +259,8 @@ function Part2({ onPractice, loading, feedback }: { onPractice(target: string, a
         )}
         {phase === 'speak' && (
           <>
+            <SpeakingOrb stream={stream} />
+            {micError && <p className="text-xs text-rose-300">{micError}</p>}
             <p className="text-[10px] tracking-[0.25em] text-cosmic-mint mb-1">SPEAK NOW</p>
             <p className="text-6xl font-extrabold text-cosmic-mint tabular-nums">{seconds}</p>
             <p className="text-sm text-slate-400 mt-2">Talk continuously, cover every bullet.</p>
@@ -261,19 +284,21 @@ function Part2({ onPractice, loading, feedback }: { onPractice(target: string, a
 
 function Part3({ onPractice, loading, feedback }: { onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
   const [qIdx, setQIdx] = useState(0);
+  const mic = useAudioRecorder();
   const p3 = SPEAKING_TEST.part3;
   const q = p3.questions[qIdx];
   return (
     <div className="flex flex-col gap-4 h-full">
       <p className="text-[10px] tracking-[0.25em] text-slate-400">DISCUSSION · {p3.theme}</p>
       <div className="glass-soft rounded-2xl p-6 flex-1 flex flex-col items-center justify-center text-center">
+        <SpeakingOrb stream={mic.stream} />
         <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">QUESTION {qIdx + 1} / {p3.questions.length}</p>
         <p className="text-xl text-white font-semibold leading-snug max-w-xl">{q}</p>
 
         <div className="flex gap-2 mt-6 flex-wrap justify-center">
           <button onClick={() => setQIdx(i => Math.max(0, i - 1))} disabled={qIdx === 0}
                   className="btn-ghost disabled:opacity-40">← Prev</button>
-          <HoldToSpeak onPractice={audio => onPractice(q, audio)} loading={loading} feedback={feedback} />
+          <HoldToSpeak mic={mic} onPractice={audio => onPractice(q, audio)} loading={loading} feedback={feedback} />
           <button onClick={() => setQIdx(i => Math.min(p3.questions.length - 1, i + 1))} disabled={qIdx === p3.questions.length - 1}
                   className="btn-ghost disabled:opacity-40">Next →</button>
         </div>
@@ -284,18 +309,24 @@ function Part3({ onPractice, loading, feedback }: { onPractice(target: string, a
 
 // ───────────────────────── Hold-to-speak orb ─────────────────────────
 
-function HoldToSpeak({ onPractice, loading }: { onPractice(audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+function HoldToSpeak({ mic, onPractice, loading }: { mic: ReturnType<typeof useAudioRecorder>; onPractice(audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
   const [holding, setHolding] = useState(false);
   const timerRef = useRef<number | null>(null);
-  const { start: startRecording, stop: stopRecording, error: micError } = useAudioRecorder();
+  const { start: startRecording, stop: stopRecording, error: micError } = mic;
+  const pressed = useRef(false);
+  useEffect(() => () => { if (timerRef.current) clearTimeout(timerRef.current); }, []);
 
   async function begin() {
+    if (pressed.current || loading) return;
+    pressed.current = true;
     const ok = await startRecording();
     if (!ok) return;
     setHolding(true);
     timerRef.current = window.setTimeout(() => { finish(); }, 30_000);
   }
   async function finish() {
+    if (!pressed.current) return;
+    pressed.current = false;
     if (timerRef.current) clearTimeout(timerRef.current);
     setHolding(false);
     const audio = await stopRecording();
@@ -304,10 +335,19 @@ function HoldToSpeak({ onPractice, loading }: { onPractice(audio: Blob): void; l
   return (
     <div className="flex flex-col items-center gap-2">
       <button
-        onMouseDown={begin} onMouseUp={finish} onMouseLeave={() => holding && finish()}
-        onTouchStart={begin} onTouchEnd={finish}
+        onPointerDown={event => {
+          if (!event.isPrimary || event.button !== 0) return;
+          event.currentTarget.setPointerCapture(event.pointerId);
+          void begin();
+        }}
+        onPointerUp={finish} onPointerCancel={finish} onLostPointerCapture={finish}
+        onKeyDown={event => {
+          if (event.key === ' ' || event.key === 'Enter') { event.preventDefault(); if (!event.repeat) void begin(); }
+        }}
+        onKeyUp={event => { if (event.key === ' ' || event.key === 'Enter') void finish(); }}
+        onBlur={finish}
         disabled={loading}
-        className={`relative inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full text-white font-bold border transition
+        className={`touch-none select-none relative inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full text-white font-bold border transition
                     ${holding ? 'border-cosmic-mint bg-cosmic-mint/20 scale-105' : 'border-cosmic-mint/50'}
                     shadow-[0_0_20px_rgba(126,247,211,0.3),inset_0_1px_0_rgba(255,255,255,0.18)]
                     hover:shadow-[0_0_30px_rgba(126,247,211,0.5)]`}

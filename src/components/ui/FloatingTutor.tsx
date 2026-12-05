@@ -6,7 +6,7 @@ import { useActivity, computeWeeklyStats } from '@/store/activity';
 import { Mascot } from './Mascot';
 
 /**
- * Floating "Ask Professor Linguo" button — pinned bottom-right on every
+ * Floating "Ask Professor Linguo" button — walks along the lower edge of every
  * authenticated page. Hidden on the tutor page itself (we'd be redundant) and
  * on auth screens.
  */
@@ -32,7 +32,7 @@ export function FloatingTutor() {
   }
 
   return (
-    <>
+    <div className="book-patrol book-tutor-patrol fixed bottom-6 right-6 z-40 pointer-events-none" data-paused={open}>
       {/* Animated mascot */}
       <Mascot active={open} onClick={() => setOpen(o => !o)} />
 
@@ -44,7 +44,7 @@ export function FloatingTutor() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 8, scale: 0.96 }}
             transition={{ duration: 0.18, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed bottom-24 right-3 lg:right-6 z-40 w-[min(280px,calc(100vw-24px))] glass-panel p-4"
+            className="absolute pointer-events-auto bottom-full mb-2 right-0 z-40 w-[min(280px,calc(100vw-24px))] glass-panel p-4"
           >
             <div className="flex items-center gap-2.5 mb-3">
               <div className="w-9 h-9 rounded-xl grid place-items-center text-base
@@ -76,7 +76,7 @@ export function FloatingTutor() {
           </motion.div>
         )}
       </AnimatePresence>
-    </>
+    </div>
   );
 }
 

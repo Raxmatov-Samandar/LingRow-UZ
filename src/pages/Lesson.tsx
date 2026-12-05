@@ -262,7 +262,7 @@ export function Lesson() {
           <ol>{['Intro', 'Lesson', 'Vocabulary', 'Review', 'Quiz'].map((label, index) => <li key={label} className={index < phase ? 'is-done' : index === phase ? 'is-current' : ''} aria-current={index === phase ? 'step' : undefined}>
             <span className="lesson-step-dot">{index < phase && <Check size={16} strokeWidth={3} />}</span><span>{label}</span>
           </li>)}</ol>
-          <div className="lesson-quiz-launch"><img src="/mascot-card.png" alt="" className="lesson-quiz-mascot" />
+          <div className="lesson-quiz-launch">
             <button onClick={() => { setPhase(4); setQuizOpen(true); }}><span className="lesson-source-icon lesson-source-icon--gamepad" aria-hidden="true" />Play Quiz</button>
           </div>
           <p>Earn XP · Beat your high score</p>

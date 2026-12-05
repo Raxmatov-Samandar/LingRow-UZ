@@ -1,3 +1,4 @@
+import { BookOpen, Headphones, Mic, PenLine, Sparkles, type LucideIcon } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Cosmos }   from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
@@ -6,12 +7,12 @@ import { tutor }    from '@/lib/api';
 import { useTutor, type TutorSection } from '@/store/tutor';
 import { useActivity, computeWeeklyStats, summaryForAi as buildSummary } from '@/store/activity';
 
-const SECTIONS: { id: TutorSection; label: string; emoji: string }[] = [
-  { id: 'general',   label: 'General',   emoji: '✨' },
-  { id: 'listening', label: 'Listening', emoji: '🎧' },
-  { id: 'reading',   label: 'Reading',   emoji: '📖' },
-  { id: 'writing',   label: 'Writing',   emoji: '✍️' },
-  { id: 'speaking',  label: 'Speaking',  emoji: '🎤' },
+const SECTIONS: { id: TutorSection; label: string; Icon: LucideIcon }[] = [
+  { id: 'general',   label: 'General',   Icon: Sparkles },
+  { id: 'listening', label: 'Listening', Icon: Headphones },
+  { id: 'reading',   label: 'Reading',   Icon: BookOpen },
+  { id: 'writing',   label: 'Writing',   Icon: PenLine },
+  { id: 'speaking',  label: 'Speaking',  Icon: Mic },
 ];
 
 const QUICK_PROMPTS: Record<TutorSection, string[]> = {
@@ -112,7 +113,7 @@ export function AiTutor() {
                                     ${section === s.id
                                       ? 'bg-cosmic-mint/15 border border-cosmic-mint/40 text-cosmic-mint'
                                       : 'border border-white/5 text-slate-300 hover:bg-white/[0.04]'}`}>
-                  <span className="text-base">{s.emoji}</span> {s.label}
+                  <s.Icon size={17} strokeWidth={1.8} className="shrink-0" aria-hidden="true" /> {s.label}
                 </button>
               ))}
             </div>

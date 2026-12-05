@@ -16,13 +16,11 @@ interface Props {
   bannerSubtitle?: string;
   /** Emoji to show as the banner avatar (preferred). Mutually exclusive with bannerImage. */
   bannerEmoji?: string;
-  /** Custom image URL for the banner avatar. Falls back to a default photo if omitted. */
+  /** Custom image URL for the banner avatar. */
   bannerImage?: string;
   /** Tailwind-friendly background gradient class for the emoji bubble. */
   bannerTint?: string;
 }
-
-const DEFAULT_BANNER_IMAGE = 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&q=80';
 
 export function Topbar({
   variant = 'search', bannerTitle, bannerSubtitle, searchValue, onSearchChange, searchPlaceholder,
@@ -41,16 +39,16 @@ export function Topbar({
           <input aria-label="Search lessons and words" value={searchValue} onChange={e => onSearchChange?.(e.target.value)} className="bg-transparent border-0 outline-none text-white w-full min-w-0 text-sm placeholder:text-slate-400" placeholder={searchPlaceholder ?? t('topbar.searchPlaceholder')} />
         </div>
       ) : (
-        <div className="glass-soft flex-1 min-w-0 max-w-[720px] flex items-center gap-2.5 lg:gap-3.5 pl-2 pr-3 lg:pr-4 py-2 rounded-2xl">
+        <div className="glass-soft flex-1 min-w-0 max-w-[720px] flex items-center gap-2.5 lg:gap-3.5 px-3 lg:px-4 py-2 rounded-2xl">
           {bannerEmoji ? (
             <div className="w-11 h-11 lg:w-14 lg:h-14 rounded-xl grid place-items-center text-2xl lg:text-3xl shrink-0 border border-white/12"
                  style={{ background: bannerTint ?? 'linear-gradient(135deg, rgba(126,247,211,0.18), rgba(90,169,255,0.10))' }}>
               {bannerEmoji}
             </div>
-          ) : (
+          ) : bannerImage ? (
             <img className="w-11 h-11 lg:w-14 lg:h-14 rounded-xl object-cover shrink-0"
-                 src={bannerImage ?? DEFAULT_BANNER_IMAGE} alt="" />
-          )}
+                 src={bannerImage} alt="" />
+          ) : null}
           <div className="text-left min-w-0">
             <h3 className="text-base lg:text-lg font-bold text-white truncate">{bannerTitle ?? t('stats.title')}</h3>
             <p className="text-[11px] lg:text-xs text-slate-400 line-clamp-1 lg:line-clamp-2">{bannerSubtitle ?? t('stats.subtitle')}</p>

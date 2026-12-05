@@ -1,3 +1,4 @@
+import { ClipboardList, PenLine, Timer } from 'lucide-react';
 // =============================================================================
 // Writing test page — Cambridge IELTS 18 GT Test 1.
 // Two tasks: Task 1 (letter, 20 min, ≥150 words) + Task 2 (essay, 40 min, ≥250).
@@ -83,7 +84,7 @@ export function Writing() {
           </div>
           <div className="ml-auto flex items-center gap-2">
             <span className={`text-xs font-mono tabular-nums ${timeLeft < 600 ? 'text-rose-300' : 'text-slate-300'}`}>
-              ⏱ {fmt(timeLeft)}
+              <Timer aria-hidden="true" size={15} className="inline-block align-text-bottom" /> {fmt(timeLeft)}
             </span>
 
             <button
@@ -187,7 +188,7 @@ export function Writing() {
               </>
             ) : (
               <div className="glass-panel p-6 text-center text-slate-300/80">
-                <p className="text-3xl mb-2">✍️</p>
+                <PenLine aria-hidden="true" size={30} className="mx-auto mb-2" />
                 <p className="text-sm">Write your {task.taskNum === 1 ? 'letter' : 'essay'} on the left.</p>
                 <p className="text-xs text-slate-400 mt-2">Hit <b>Submit Task {task.taskNum}</b> when done — Professor Linguo will grade your work using IELTS band descriptors.</p>
               </div>
@@ -195,7 +196,7 @@ export function Writing() {
 
             {!state.result && (
               <div className="glass-panel p-4">
-                <p className="text-xs text-slate-400 mb-2">📝 Quick checklist</p>
+                <p className="text-xs text-slate-400 mb-2"><ClipboardList aria-hidden="true" size={14} className="inline-block align-text-bottom" /> Quick checklist</p>
                 <ul className="text-[12px] text-slate-300 space-y-1">
                   <li>• {task.taskNum === 1 ? 'Address all three bullet points' : 'Take a clear position'}</li>
                   <li>• Use paragraphs (intro / body / conclusion)</li>
