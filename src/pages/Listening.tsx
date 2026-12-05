@@ -79,6 +79,8 @@ function toQuestion(raw: CambridgeBookQuestion, paper: string): ListeningQuestio
   const isLetter = answers.length > 0 && answers.every(a => /^[A-I]$/.test(a));
   if (q.kind === 'mcq' || isLetter) {
     const split = q.options?.length ? { stem: q.prompt, options: q.options } : splitOptions(q.prompt);
+    // bare letters = answer box printed once for the group (matching)
+    if (split && split.options.every(o => /^[A-I]$/.test(o))) return { num: q.num, kind: 'matching' as ListeningKind, prompt: split.stem, options: split.options, answers };
     if (split) return { num: q.num, kind: 'mcq', prompt: split.stem, options: split.options, answers };
     const letters = boxLetters(paper);
     if (letters.length >= 2) return { num: q.num, kind: 'matching' as ListeningKind, prompt: q.prompt, options: letters, answers };
@@ -98,6 +100,8 @@ function devBookToTest(book: CambridgeBook): Test {
         partNum: n as Part['partNum'],
         title: first != null ? `Part ${n} — Questions ${first}–${last}` : `Part ${n}`,
         groupTitle: /^part\s*\d+$/i.test(p.title) ? undefined : p.title,
+        // the parser's intro is often just "Questions 1-10" -- the header says that
+        intro: p.intro && !/^questions?\s*\d+\s*[-–]\s*\d+$/i.test(p.intro.trim()) ? p.intro : undefined,
         audioSlot: bookAudioSlot(book.id, n),
         paper: p.passage?.trim() || undefined,
         questions: p.questions.map(q => toQuestion(q, p.passage ?? '')),
