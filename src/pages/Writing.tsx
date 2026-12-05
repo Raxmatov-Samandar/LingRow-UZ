@@ -190,7 +190,7 @@ export function Writing() {
               <div className="glass-panel p-6 text-center text-slate-300/80">
                 <PenLine aria-hidden="true" size={30} className="mx-auto mb-2" />
                 <p className="text-sm">Write your {task.taskNum === 1 ? 'letter' : 'essay'} on the left.</p>
-                <p className="text-xs text-slate-400 mt-2">Hit <b>Submit Task {task.taskNum}</b> when done — Professor Linguo will grade your work using IELTS band descriptors.</p>
+                <p className="text-xs text-slate-400 mt-2">Hit <b>Submit Task {task.taskNum}</b> when done — Tilmo will grade your work using IELTS band descriptors.</p>
               </div>
             )}
 

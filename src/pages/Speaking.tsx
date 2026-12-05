@@ -139,7 +139,7 @@ export function Speaking() {
           <aside className="glass-panel p-5 flex flex-col gap-4 overflow-auto">
             <header>
               <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-1">AI ASSESSMENT</p>
-              <p className="text-sm text-slate-300">Part {part} feedback from Professor Linguo</p>
+              <p className="text-sm text-slate-300">Part {part} feedback from Tilmo</p>
             </header>
 
             {feedback[part] ? <FeedbackCard fb={feedback[part]!} /> : <Placeholder />}
@@ -390,7 +390,7 @@ function Placeholder() {
     <div className="rounded-2xl p-6 text-center text-slate-300/70 border border-white/8 bg-white/[0.03]">
       <p className="text-3xl mb-2">🎤</p>
       <p className="text-sm">Tap <b>Hold to Speak</b> to record up to 30 seconds.</p>
-      <p className="text-xs text-slate-400 mt-2">Linguo will give per-axis scores and a coaching tip.</p>
+      <p className="text-xs text-slate-400 mt-2">Tilmo will give per-axis scores and a coaching tip.</p>
     </div>
   );
 }

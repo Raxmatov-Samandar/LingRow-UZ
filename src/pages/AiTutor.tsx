@@ -33,19 +33,21 @@ export function AiTutor() {
 
   // Greet on first visit
   useEffect(() => {
-    if (messages.length === 0) {
+    // Read the live store: in dev StrictMode this effect runs twice, and the
+    // closed-over `messages` would still be empty the second time.
+    if (useTutor.getState().messages.length === 0) {
       // Personalised opener if we already have activity data
       const hasActivity =
         stats.lessonsDone + stats.vocabReviewed + stats.quizzesTaken +
         stats.writingsGraded + stats.speakingsPractised > 0;
 
       const greeting = hasActivity
-        ? `G'day! 👋 I'm **Professor Linguo** — and I've already peeked at your activity. *Tut-tut, no privacy in this classroom.* 😏\n\n` +
+        ? `G'day! 👋 I'm **Tilmo** — and I've already peeked at your activity. *Tut-tut, no privacy in this classroom.* 😏\n\n` +
           `**This week so far:** ${stats.lessonsDone} lessons, ${stats.vocabReviewed} vocab reviews, ${stats.quizzesTaken} quizzes` +
           (stats.avgQuizScore != null ? ` (avg **${stats.avgQuizScore}%**)` : '') +
           (stats.bestBand != null ? `, best estimated band **${stats.bestBand.toFixed(1)}**` : '') + `.\n\n` +
           `Want me to **diagnose your weakest area**, **build a 7-day plan**, or just **chat**? Pick a quick prompt on the left or ask me anything.`
-        : `G'day! I'm **Professor Linguo** — your IELTS coach. 👋\n\n` +
+        : `G'day! I'm **Tilmo** — your IELTS coach. 👋\n\n` +
           `I scored Band 9.0 across all four sections (yes, it's annoying, I know).\n\n` +
           `Pick a section above, paste an essay, ask why your last test went sideways, or just say *"surprise me"*. We'll get you to that target band.\n\n` +
           `What are we working on today?`;
@@ -79,7 +81,7 @@ export function AiTutor() {
     setThinking(true);
     try {
       // Inject the latest activity summary as a hidden system-style message so
-      // Prof. Linguo can give personalised, data-aware advice.
+      // Tilmo can give personalised, data-aware advice.
       const summary = buildSummary(useActivity.getState().events);
       const contextMsg = { role: 'user' as const,
         content: `[CONTEXT — not visible to the learner]\n${summary}\n\nUse this when relevant; otherwise ignore.` };
@@ -100,7 +102,7 @@ export function AiTutor() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle="Professor Linguo" bannerSubtitle="Your AI IELTS coach — Band 9.0, all 4 sections" />
+        <Topbar variant="banner" bannerTitle="Tilmo" bannerSubtitle="Your AI IELTS coach — Band 9.0, all 4 sections" />
 
         <section className="flex-1 grid lg:grid-cols-[280px_1fr] grid-cols-1 gap-3 lg:gap-5 min-h-0 lg:overflow-hidden overflow-y-auto">
           {/* Left rail — sections + quick prompts */}
@@ -153,7 +155,7 @@ export function AiTutor() {
                     if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(input); }
                   }}
                   rows={2}
-                  placeholder={`Ask Prof. Linguo about ${section === 'general' ? 'IELTS' : section}…  (Enter to send · Shift+Enter for newline)`}
+                  placeholder={`Ask Tilmo about ${section === 'general' ? 'IELTS' : section}…  (Enter to send · Shift+Enter for newline)`}
                   className="flex-1 resize-none bg-white/[0.04] border border-white/10 rounded-2xl px-4 py-3 text-sm text-white placeholder:text-slate-400 outline-none focus:border-cosmic-mint/50 focus:ring-2 focus:ring-cosmic-mint/20"
                 />
                 <button type="submit"
@@ -203,7 +205,7 @@ function Thinking() {
       <ProfAvatar />
       <div className="rounded-2xl rounded-tl-sm px-4 py-3 bg-white/[0.05] border border-white/10 text-slate-300 text-sm flex items-center gap-1.5">
         <Dot delay="0s" /><Dot delay=".15s" /><Dot delay=".3s" />
-        <span className="ml-1 text-xs text-slate-400 italic">Prof. Linguo is thinking…</span>
+        <span className="ml-1 text-xs text-slate-400 italic">Tilmo is thinking…</span>
       </div>
     </div>
   );

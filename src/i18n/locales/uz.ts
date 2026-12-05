@@ -271,7 +271,7 @@ export const uz: Translation = {
   },
 
   tutor: {
-    title: 'Professor Linguo',
+    title: 'Tilmo',
     subtitle: "Sizning AI IELTS murabbiyingiz — Bal 9.0, barcha 4 bo'limda",
     sections: {
       general: 'Umumiy',
@@ -284,10 +284,10 @@ export const uz: Translation = {
     quickPrompts: 'TEZKOR SAVOLLAR',
     section: "BO'LIM",
     clearChat: '↻ Suhbatni tozalash',
-    inputPlaceholder: 'Prof. Linguo dan so\'rang',
+    inputPlaceholder: "Tilmo'dan so'rang",
     inputHint: '(Enter — yuborish · Shift+Enter — yangi qator)',
     send: 'Yuborish →',
-    thinking: "Prof. Linguo o'ylayapti…",
+    thinking: "Tilmo o'ylayapti…",
     disclaimer: "AI javoblari xato bo'lishi mumkin. Bal bashoratlarini har doim haqiqiy Cambridge mock bilan tekshiring.",
   },
 
@@ -490,7 +490,7 @@ export const uz: Translation = {
   },
 
   floatingTutor: {
-    profName: 'Professor Linguo',
+    profName: 'Tilmo',
     profSub: 'Bal 9.0 IELTS murabbiyi',
     miniLessons: 'Darslar',
     miniVocab: "So'zlar",
@@ -503,7 +503,7 @@ export const uz: Translation = {
   },
 
   topbar: {
-    searchPlaceholder: "Darslar, so'zlar yoki Linguo dan so'rang…",
+    searchPlaceholder: "Darslar, so'zlar yoki Tilmo'dan so'rang…",
     shortcuts: 'TEZKOR HAVOLALAR',
     notifications: 'Bildirishnomalar',
     recent: 'so\'nggi',

@@ -6,7 +6,7 @@ import { useActivity, computeWeeklyStats } from '@/store/activity';
 import { Mascot } from './Mascot';
 
 /**
- * Floating "Ask Professor Linguo" button — walks along the lower edge of every
+ * Floating "Ask Tilmo" button — walks along the lower edge of every
  * authenticated page. Hidden on the tutor page itself (we'd be redundant) and
  * on auth screens.
  */

@@ -173,7 +173,7 @@ export function Mascot({ onClick, active }: Props) {
       {/* The mascot character with full-body animations */}
       <motion.button
         onClick={() => { pulseMood('celebrate', 1100); onClick(); }}
-        aria-label="Ask Professor Linguo"
+        aria-label="Ask Tilmo"
         className="pointer-events-auto cursor-pointer outline-none focus-visible:ring-2 focus-visible:ring-cosmic-mint rounded-full block"
         animate={reduced ? undefined : anim}
         transition={{ duration: dur, repeat: Infinity, ease: 'easeInOut' }}

@@ -197,7 +197,7 @@ function describe(e: ActivityEvent): { icon: string; title: string; sub?: string
     case 'quiz_submitted':     return { icon: '📝', title: 'Quiz submitted',     sub: `Score: ${e.meta?.score}% (${e.meta?.correct}/${e.meta?.total})` };
     case 'writing_submitted':  return { icon: '✍️', title: 'Writing graded',    sub: `Band: ${e.meta?.band} · ${e.meta?.score}%` };
     case 'speaking_practiced': return { icon: '🎤', title: 'Speaking practised', sub: `Band: ${e.meta?.band}` };
-    case 'tutor_message':      return { icon: '🎓', title: 'Asked Prof. Linguo' };
+    case 'tutor_message':      return { icon: '🎓', title: 'Asked Tilmo' };
     default:                   return { icon: '✨', title: 'Activity' };
   }
 }

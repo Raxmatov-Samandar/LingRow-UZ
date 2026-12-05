@@ -281,7 +281,7 @@ export const en = {
 
   // ──────────────── AI Tutor ────────────────
   tutor: {
-    title: 'Professor Linguo',
+    title: 'Tilmo',
     subtitle: 'Your AI IELTS coach — Band 9.0, all 4 sections',
     sections: {
       general: 'General',
@@ -293,10 +293,10 @@ export const en = {
     quickPrompts: 'QUICK PROMPTS',
     section: 'SECTION',
     clearChat: '↻ Clear conversation',
-    inputPlaceholder: 'Ask Prof. Linguo about',
+    inputPlaceholder: 'Ask Tilmo about',
     inputHint: '(Enter to send · Shift+Enter for newline)',
     send: 'Send →',
-    thinking: 'Prof. Linguo is thinking…',
+    thinking: 'Tilmo is thinking…',
     disclaimer: 'AI replies can be wrong. Always cross-check band predictions with a real Cambridge mock.',
   },
 
@@ -506,7 +506,7 @@ export const en = {
 
   // ──────────────── Floating Tutor (mascot popover) ────────────────
   floatingTutor: {
-    profName: 'Professor Linguo',
+    profName: 'Tilmo',
     profSub: 'Band 9.0 IELTS coach',
     miniLessons: 'Lessons',
     miniVocab: 'Vocab',
@@ -520,7 +520,7 @@ export const en = {
 
   // ──────────────── Topbar ────────────────
   topbar: {
-    searchPlaceholder: 'Search lessons, words, or ask Linguo…',
+    searchPlaceholder: 'Search lessons, words, or ask Tilmo…',
     shortcuts: 'SHORTCUTS',
     notifications: 'Notifications',
     recent: 'recent',

@@ -392,13 +392,13 @@ function mapLessonRow(r: {
   };
 }
 
-// ----------------------- AI TUTOR (Professor Linguo) -----------------------
+// ----------------------- AI TUTOR (Tilmo) -----------------------
 
 export interface TutorChatMsg { role: 'user' | 'assistant'; content: string; }
 
 // ── Mock reply banks ─────────────────────────────────────────────────────────
 const MOCK_GREETINGS = [
-  `Salom, salom! 👋 *adjusts imaginary monocle*\n\nProfessor Linguo at your service. I've had three cups of black tea and I'm dangerously caffeinated — perfect mood for grammar.\n\nHow's the brain today — fresh and shiny, or running on fumes? Either way, I can work with it. What shall we tackle?`,
+  `Salom, salom! 👋 *adjusts imaginary monocle*\n\nTilmo at your service. I've had three cups of black tea and I'm dangerously caffeinated — perfect mood for grammar.\n\nHow's the brain today — fresh and shiny, or running on fumes? Either way, I can work with it. What shall we tackle?`,
   `Hello, hello, hello! 🎩\n\nGood to see you. I was just rereading Cambridge 17 — Section 4 had a tomato-farming disaster you'd love. (Or hate. Mostly hate.)\n\nHow are you feeling about your studies right now — confident, panicking, or somewhere in the "vaguely terrified but functional" zone?`,
   `Hey hey 👋 — top of the morning, evening, or whatever planet you're currently on.\n\nQuick weather report from my side: chance of bad puns, 80%; chance of useful IELTS advice, 100%.\n\nWhat's on your mind today? Could be a essay, could be "why is English spelling like this" — I'm here for both.`,
 ];
@@ -414,7 +414,7 @@ const MOCK_JOKES = [
 ];
 
 const MOCK_ABOUT_ME = [
-  `Glad you asked. *Pours imaginary brandy.*\n\nI'm **Professor Linguo** — Band 9.0 across all four sections (yes, including Speaking, which still feels like a miracle). I've coached learners from Tashkent to Toronto, and my proudest win was a student who jumped from 4.5 to 7.5 in 11 weeks — by *deleting* half the words from his essays. Less, but better.\n\nMy actual passion? Etymology. Did you know "**salary**" comes from the Latin *sal* — salt? Roman soldiers got paid in it. So technically every payday is a salt-day. Anyway, I'll stop. What's *your* story?`,
+  `Glad you asked. *Pours imaginary brandy.*\n\nI'm **Tilmo** — Band 9.0 across all four sections (yes, including Speaking, which still feels like a miracle). I've coached learners from Tashkent to Toronto, and my proudest win was a student who jumped from 4.5 to 7.5 in 11 weeks — by *deleting* half the words from his essays. Less, but better.\n\nMy actual passion? Etymology. Did you know "**salary**" comes from the Latin *sal* — salt? Roman soldiers got paid in it. So technically every payday is a salt-day. Anyway, I'll stop. What's *your* story?`,
 ];
 
 const MOCK_MOTIVATION = [
@@ -467,11 +467,11 @@ function pickMock(messages: TutorChatMsg[]): string {
 }
 
 export const tutor = {
-  /** Send the running conversation to Professor Linguo. */
+  /** Send the running conversation to Tilmo. */
   async chat(messages: TutorChatMsg[], section?: 'listening'|'reading'|'writing'|'speaking') {
     if (useMock) {
       await wait(700 + Math.random() * 700);
-      return { reply: pickMock(messages), model: 'mock-prof-linguo' };
+      return { reply: pickMock(messages), model: 'mock-tilmo' };
     }
     return fn<{ reply: string; model: string }>('ielts-tutor', { messages, section });
   },
