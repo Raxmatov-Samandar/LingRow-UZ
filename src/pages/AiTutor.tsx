@@ -101,7 +101,7 @@ export function AiTutor() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle="Tilmo" bannerSubtitle={t('tutor.subtitle')} />
+        <Topbar bannerImage="/mascot-reading.png" variant="banner" bannerTitle="Tilmo" bannerSubtitle={t('tutor.subtitle')} />
 
         <section className="flex-1 grid lg:grid-cols-[280px_1fr] grid-cols-1 gap-3 lg:gap-5 min-h-0 lg:overflow-hidden overflow-y-auto">
           {/* Left rail — sections + quick prompts */}
@@ -223,7 +223,7 @@ function ProfAvatar() {
     <div className="w-10 h-10 shrink-0 rounded-2xl grid place-items-center text-base
                     bg-gradient-to-br from-cosmic-mint to-cosmic-sky border border-white/20"
          style={{ boxShadow: '0 6px 16px rgba(126,247,211,0.35), inset 0 1px 0 rgba(255,255,255,0.4)' }}>
-      🎓
+      <img src="/mascot-reading.png" alt="Tilmo" className="w-9 h-9 object-contain" />
     </div>
   );
 }
