@@ -637,5 +637,12 @@ export const RU_TRANSLATIONS: Record<string, string> = {
 
 /** Russian translation for an English headword, if we have one. */
 export function ruFor(en: string): string | undefined {
-  return RU_TRANSLATIONS[en.trim().toLowerCase()]
+  const key = en.trim().toLowerCase()
+  return RU_TRANSLATIONS[key] ?? extraRu.get(key)
+}
+
+/** Translations from the full 6076-word dictionary, registered once it loads. */
+const extraRu = new Map<string, string>()
+export function registerRu(en: string, ru: string): void {
+  extraRu.set(en.trim().toLowerCase(), ru)
 }

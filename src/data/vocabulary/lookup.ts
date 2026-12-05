@@ -14,7 +14,7 @@
 import { CAMBRIDGE_BANK } from './cambridge-bank';
 import { VOCAB_BANK } from './bilingual';
 import { AWL_WORDS } from './awl';
-import { ruFor } from './ru';
+import { registerRu, ruFor } from './ru';
 
 export interface LookupEntry {
   id:         string;
@@ -44,7 +44,7 @@ interface FullWord {
   en: string; uz: string; uzAlt?: string[]; pos?: string;
   ipaUs?: string; ipaUk?: string;
   defEn?: string; defUz?: string; exampleEn?: string; exampleUz?: string;
-  rank?: number; sublist?: number;
+  rank?: number; sublist?: number; ru?: string;
 }
 
 /**
@@ -122,6 +122,7 @@ function mergeFull(words: FullWord[]): LookupEntry[] {
   for (const w of words) {
     const key = w.en.toLowerCase();
     const phonetic = w.ipaUk || w.ipaUs;
+    if (w.ru) registerRu(key, w.ru);
     const have = byWord.get(key);
     if (have) {
       // Keep the richer bank's text; only fill what it lacks.
