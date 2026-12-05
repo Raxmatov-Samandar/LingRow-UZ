@@ -12,11 +12,12 @@ import { cn } from '@/lib/cn'
 const LANGS: { code: Lang; name: string; flag: string }[] = [
   { code: 'uz', name: "O'zbekcha", flag: '🇺🇿' },
   { code: 'en', name: 'English',   flag: '🇬🇧' },
+  { code: 'ru', name: 'Русский',   flag: '🇷🇺' },
 ]
 
 export function LanguageSwitcher() {
   const { i18n } = useTranslation()
-  const current: Lang = (i18n.language as Lang).startsWith('uz') ? 'uz' : 'en'
+  const current = LANGS.find(l => (i18n.language ?? '').startsWith(l.code))?.code ?? 'uz'
   const active = LANGS.find(l => l.code === current) ?? LANGS[0]
 
   const [open, setOpen] = useState(false)

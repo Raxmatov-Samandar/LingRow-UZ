@@ -5,6 +5,7 @@
 // page collects answers, reveals correct/incorrect + a Uzbek explanation
 // after each one (the "aha moment" worth sharing), then submits at the end.
 // =============================================================================
+import { useTranslation } from 'react-i18next';
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Cosmos } from '@/components/layout/Cosmos';
@@ -15,6 +16,7 @@ import { useActivity } from '@/store/activity';
 import type { DiagnosticQuestion, DiagnosticAnswerCheck } from '@/types';
 
 export function ErrorDiagnostic() {
+  const { t } = useTranslation();
   const log = useActivity(s => s.log);
   const navigate = useNavigate();
 
@@ -36,7 +38,7 @@ export function ErrorDiagnostic() {
         <Cosmos />
         <AppShell>
           <Topbar variant="search" />
-          <div className="grid place-items-center flex-1 text-slate-300">Loading…</div>
+          <div className="grid place-items-center flex-1 text-slate-300">{t('common.loading')}</div>
         </AppShell>
       </>
     );
@@ -77,8 +79,8 @@ export function ErrorDiagnostic() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerEmoji="🧬" bannerTitle="Error DNA Diagnostic"
-                bannerSubtitle="20 quick questions — find out exactly where Uzbek→English mistakes hide for you." />
+        <Topbar variant="banner" bannerEmoji="🧬" bannerTitle={t('ui.badge.diagTitle')}
+                bannerSubtitle={t('ui.dna.diagBanner')} />
 
         <section className="glass-panel p-8 max-w-2xl mx-auto w-full flex-1 min-h-0 flex flex-col overflow-auto">
           {/* Progress bar */}
@@ -92,7 +94,7 @@ export function ErrorDiagnostic() {
           {submitting ? (
             <div className="grid place-items-center flex-1 text-slate-200">
               <div className="text-4xl mb-3">🧬</div>
-              <p>Calculating your DNA profile…</p>
+              <p>{t('ui.dna.calculating')}</p>
             </div>
           ) : (
             <>
@@ -121,7 +123,7 @@ export function ErrorDiagnostic() {
                 })}
               </div>
 
-              {checking && <p className="text-xs text-slate-400 mt-4">Tekshirilmoqda…</p>}
+              {checking && <p className="text-xs text-slate-400 mt-4">{t('ui.dna.checking')}</p>}
 
               {check && (
                 <div className={`mt-5 rounded-2xl p-4 border ${check.correct ? 'border-cosmic-mint/30 bg-cosmic-mint/[0.05]' : 'border-amber-300/30 bg-amber-300/[0.05]'}`}>
@@ -131,7 +133,7 @@ export function ErrorDiagnostic() {
                   <p className="text-sm text-slate-200 leading-relaxed">💡 {check.explanation}</p>
                   <button onClick={next}
                           className="mt-4 btn-mint text-sm px-5 py-2">
-                    {isLast ? 'Natijalarni ko\'rish →' : 'Keyingi savol →'}
+                    {isLast ? t('ui.dna.seeResults') : t('ui.dna.nextQuestion')}
                   </button>
                 </div>
               )}

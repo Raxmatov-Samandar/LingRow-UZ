@@ -5,6 +5,7 @@
 // own POS/grammar/CEFR/register, examples (EN+UZ), synonyms, antonyms,
 // collocations, word family, etymology, idioms, topics.
 // =============================================================================
+import { useTranslation } from 'react-i18next';
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Cosmos } from '@/components/layout/Cosmos';
@@ -30,6 +31,7 @@ const CEFR_COLORS: Record<CEFR, string> = {
 };
 
 export function Vocabulary() {
+  const { t } = useTranslation();
   const log = useActivity(s => s.log);
 
   const [query, setQuery]   = useState('');
@@ -101,7 +103,7 @@ export function Vocabulary() {
           <input
             value={query}
             onChange={e => setQuery(e.target.value)}
-            placeholder="Search English or O'zbekcha — try 'procrastinate' or 'qaror'…"
+            placeholder={t('vocab.searchPlaceholder')}
             className="input-glass max-w-xs flex-1"
           />
 
@@ -132,7 +134,7 @@ export function Vocabulary() {
           </div>
 
           <span className="ml-auto text-xs text-slate-400">
-            {results.length} word{results.length === 1 ? '' : 's'} · {saved.size} saved
+            {results.length} {results.length === 1 ? t('vocab.word') : t('vocab.words')} · {saved.size} {t('vocab.savedCount')}
           </span>
         </div>
 
@@ -143,7 +145,7 @@ export function Vocabulary() {
             {/* Word of the day */}
             {!query && cefrFilter.size === 0 && topicFilter.size === 0 && (
               <div className="rounded-2xl p-4 mb-3 border border-cosmic-mint/30 bg-cosmic-mint/[0.05]">
-                <p className="text-[10px] tracking-[0.2em] text-cosmic-mint mb-1">WORD OF THE DAY</p>
+                <p className="text-[10px] tracking-[0.2em] text-cosmic-mint mb-1">{t('vocab.wordOfTheDay')}</p>
                 <button onClick={() => setSelectedId(wordOfTheDay.id)} className="text-left w-full">
                   <p className="text-2xl font-bold text-white">{wordOfTheDay.headword}</p>
                   <p className="text-xs text-slate-300 mt-0.5">{wordOfTheDay.uz}</p>
@@ -152,7 +154,7 @@ export function Vocabulary() {
               </div>
             )}
 
-            <p className="text-[10px] tracking-[0.2em] text-slate-400 px-2 mb-2">RESULTS</p>
+            <p className="text-[10px] tracking-[0.2em] text-slate-400 px-2 mb-2">{t('vocab.results')}</p>
             <div className="flex flex-col gap-1">
               {results.map(e => (
                 <button key={e.id} onClick={() => setSelectedId(e.id)}
@@ -199,7 +201,7 @@ export function Vocabulary() {
           {/* Entry detail */}
           <div className="glass-panel p-7 overflow-auto">
             {entry ? <EntryDetail e={entry} saved={saved.has(entry.id)} onSave={() => toggleSaved(entry.id, entry.headword)} />
-                   : <div className="grid place-items-center h-full text-slate-300">No matches.</div>}
+                   : <div className="grid place-items-center h-full text-slate-300">{t('vocab.noMatches')}</div>}
           </div>
         </section>
       </AppShell>
@@ -210,6 +212,7 @@ export function Vocabulary() {
 // ───────────────────────── Entry detail ─────────────────────────
 
 function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSave(): void }) {
+  const { t } = useTranslation();
   return (
     <article className="flex flex-col gap-6 max-w-3xl">
       {/* Header */}
@@ -222,8 +225,8 @@ function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSav
                               ${saved
                                 ? 'bg-yellow-300/15 border-yellow-300/45 text-yellow-200'
                                 : 'border-white/10 text-slate-300 hover:bg-white/[0.05]'}`}
-                  title={saved ? 'Remove from saved' : 'Save word'}>
-            {saved ? '★ Saved' : '☆ Save'}
+                  title={saved ? t('vocab.removeTitle') : t('vocab.saveTitle')}>
+            {saved ? t('vocab.saved') : t('vocab.save')}
           </button>
         </div>
         <p className="mt-2 text-xl text-cosmic-mint font-semibold">{e.uz}{e.uzAlt && e.uzAlt.length > 0 && <span className="text-slate-400 text-base"> · {e.uzAlt.join(', ')}</span>}</p>
@@ -251,7 +254,7 @@ function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSav
 
       {/* Word family */}
       {e.wordFamily && e.wordFamily.length > 0 && (
-        <Section title="Word family">
+        <Section title={t('vocab.sections.wordFamily')}>
           <div className="flex flex-wrap gap-2">
             {e.wordFamily.map((w, i) => (
               <span key={i} className="px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/10 text-sm">
@@ -265,14 +268,14 @@ function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSav
 
       {/* Etymology */}
       {e.etymology && (
-        <Section title="Etymology">
+        <Section title={t('vocab.sections.etymology')}>
           <p className="text-[13px] text-slate-300 italic leading-relaxed">{e.etymology}</p>
         </Section>
       )}
 
       {/* Idioms */}
       {e.idioms && e.idioms.length > 0 && (
-        <Section title="Idioms">
+        <Section title={t('vocab.sections.idioms')}>
           <div className="flex flex-col gap-3">
             {e.idioms.map((id, i) => (
               <div key={i} className="rounded-xl p-4 border border-white/10 bg-white/[0.03]">
@@ -290,6 +293,7 @@ function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSav
 }
 
 function SenseBlock({ s, idx }: { s: Sense; idx: number }) {
+  const { t } = useTranslation();
   return (
     <div className="rounded-2xl border border-white/10 bg-white/[0.025] p-5">
       {/* tags row */}
@@ -321,9 +325,9 @@ function SenseBlock({ s, idx }: { s: Sense; idx: number }) {
 
       {/* Synonyms / Antonyms / Collocations */}
       <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3 text-[11px]">
-        {s.synonyms     && s.synonyms.length     > 0 && <Chips label="Synonyms"     color="emerald" items={s.synonyms} />}
-        {s.antonyms     && s.antonyms.length     > 0 && <Chips label="Antonyms"     color="rose"    items={s.antonyms} />}
-        {s.collocations && s.collocations.length > 0 && <Chips label="Collocations" color="sky"     items={s.collocations} />}
+        {s.synonyms     && s.synonyms.length     > 0 && <Chips label={t('vocab.chips.synonyms')}     color="emerald" items={s.synonyms} />}
+        {s.antonyms     && s.antonyms.length     > 0 && <Chips label={t('vocab.chips.antonyms')}     color="rose"    items={s.antonyms} />}
+        {s.collocations && s.collocations.length > 0 && <Chips label={t('vocab.chips.collocations')} color="sky"     items={s.collocations} />}
       </div>
     </div>
   );
@@ -380,17 +384,18 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 // ───────────────────────── Memory Lab launcher ─────────────────────────
 
 function ReviewButton() {
+  const { t } = useTranslation();
   const [due, setDue] = useState<number | null>(null);
   useEffect(() => { learning.getDueVocab().then(words => setDue(words.length)); }, []);
 
   return (
     <Link to="/vocabulary/review"
-          title="Spaced-repetition review — words due right now."
+          title={t('ui.voc.dailyReviewHint')}
           className="group relative inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold
                      border border-white/12 text-slate-200
                      hover:bg-white/[0.06] hover:-translate-y-0.5 transition">
       <span className="text-base">📇</span>
-      <span>Daily Review</span>
+      <span>{t('ui.voc.dailyReview')}</span>
       {!!due && (
         <span className="px-1.5 py-0.5 rounded-full bg-cosmic-sky text-slate-900 text-[9px] tabular-nums">
           {due}
@@ -401,10 +406,11 @@ function ReviewButton() {
 }
 
 function MemoryLabButton() {
+  const { t } = useTranslation();
   const mastered = useMemoryLab(s => Object.values(s.mastery).filter(m => m.masteredAt).length);
   return (
     <Link to="/vocabulary/lab"
-          title="Reprogram your memory through a 6-stage word mastery journey."
+          title={t('ui.voc.labHint')}
           className="group relative inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold
                      bg-gradient-to-r from-cosmic-mint/25 to-cosmic-sky/25
                      border border-cosmic-mint/50 text-white

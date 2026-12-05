@@ -7,6 +7,7 @@
 //
 // Tapping a line seeks the player, so the transcript doubles as a scrubber.
 // =============================================================================
+import { useTranslation } from 'react-i18next'
 import { useEffect, useMemo, useRef } from 'react'
 
 export interface Cue { start: number; end: number; text: string }
@@ -40,6 +41,7 @@ export function activeCueIndex(cues: Cue[], t: number): number {
 }
 
 export function SyncedTranscript({ cues, currentTime, onSeek, syncable = true, className }: Props) {
+  const { t } = useTranslation()
   const activeIdx = useMemo(() => activeCueIndex(cues, currentTime), [cues, currentTime])
   const scrollRef = useRef<HTMLDivElement | null>(null)
   const activeRef = useRef<HTMLButtonElement | null>(null)
@@ -66,7 +68,7 @@ export function SyncedTranscript({ cues, currentTime, onSeek, syncable = true, c
     return (
       <div className={className}>
         <p className="text-sm text-slate-400">
-          Bu dars uchun hali transkript yo'q. Dev Panel'da "Transkript yaratish" tugmasini bosing.
+          {t('ui.transcript.none')}
         </p>
       </div>
     )
@@ -76,8 +78,7 @@ export function SyncedTranscript({ cues, currentTime, onSeek, syncable = true, c
     <div className={className}>
       {!syncable && (
         <p className="mb-2 text-xs text-amber-300/80">
-          Bu media uchun vaqt kuzatilmaydi — transkript videoga ergashmaydi, lekin
-          qatorni bosib mavzuni topishingiz mumkin.
+          {t('ui.transcript.noSync')}
         </p>
       )}
       <div ref={scrollRef} className="max-h-[320px] overflow-y-auto pr-1">

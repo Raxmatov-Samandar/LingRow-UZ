@@ -201,7 +201,7 @@ export function Reading() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={activeTest.source} bannerSubtitle={`${activeTest.durationMin}-minute ${activeTest.module === 'AC' ? 'Academic' : 'General Training'} Reading practice`} />
+        <Topbar variant="banner" bannerTitle={activeTest.source} bannerSubtitle={t('ui.tst.readingSub', { min: activeTest.durationMin, module: activeTest.module === 'AC' ? t('ui.tst.academic') : t('ui.tst.general') })} />
 
         {/* Test selector — pick a book, then one of its tests */}
         {availableTests.length > 1 && (
@@ -281,23 +281,23 @@ export function Reading() {
                           ${running
                             ? 'bg-rose-400/15 border border-rose-400/45 text-rose-300 hover:bg-rose-400/25'
                             : 'bg-cosmic-mint/15 border border-cosmic-mint/45 text-cosmic-mint hover:bg-cosmic-mint/25'}`}
-              title={running ? 'Pause timer' : 'Start timer'}>
-              {running ? '❚❚ Pause' : timeLeft < activeTest.durationMin * 60 ? '▶ Resume' : '▶ Start'}
+              title={running ? t('ui.tst.pauseTimer') : t('ui.tst.startTimer')}>
+              {running ? t('test.pause') : timeLeft < activeTest.durationMin * 60 ? t('test.resume') : t('test.start')}
             </button>
             <button onClick={resetTimer}
                     disabled={timeLeft === activeTest.durationMin * 60 || submitted}
-                    title="Reset timer"
+                    title={t('ui.tst.resetTimer')}
                     className="px-2.5 py-1 rounded-full text-[11px] border border-white/10 text-slate-400 hover:bg-white/[0.05] disabled:opacity-40">
               ↻
             </button>
 
             <span className="text-xs text-slate-400 ml-2">
-              Answered: <b className="text-white">{Object.keys(answers).length}</b>/{total}
+              {t('test.answered')} <b className="text-white">{Object.keys(answers).length}</b>/{total}
             </span>
             <button onClick={handleSubmit}
                     disabled={submitted}
                     className="btn-primary text-xs px-4 py-1.5 disabled:opacity-50">
-              {submitted ? (total > 0 ? `Band ${band.toFixed(1)} · ${correct}/${total}` : 'Submitted') : 'Submit'}
+              {submitted ? (total > 0 ? `Band ${band.toFixed(1)} · ${correct}/${total}` : t('test.submitted')) : t('test.submit')}
             </button>
           </div>
         </div>

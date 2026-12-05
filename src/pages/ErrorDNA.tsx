@@ -6,6 +6,8 @@
 // profile rendered as a 9:16 story card via html-to-image + Web Share API.
 // =============================================================================
 import { useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import i18n from '@/i18n';
 import { Link } from 'react-router-dom';
 import { toSvg } from 'html-to-image';
 import { Cosmos } from '@/components/layout/Cosmos';
@@ -23,9 +25,9 @@ function barColor(score: number) {
   return 'from-orange-300 to-orange-400';
 }
 function scoreBadge(score: number): { text: string; cls: string } {
-  if (score >= 70) return { text: 'Kuchli ✅', cls: 'text-cosmic-mint bg-cosmic-mint/10 border-cosmic-mint/30' };
-  if (score >= 40) return { text: 'Yaxshilash mumkin', cls: 'text-amber-300 bg-amber-300/10 border-amber-300/30' };
-  return { text: 'Fokus zonasi 🎯', cls: 'text-orange-300 bg-orange-300/10 border-orange-300/30' };
+  if (score >= 70) return { text: i18n.t('ui.dna.strong'), cls: 'text-cosmic-mint bg-cosmic-mint/10 border-cosmic-mint/30' };
+  if (score >= 40) return { text: i18n.t('ui.dna.improve'), cls: 'text-amber-300 bg-amber-300/10 border-amber-300/30' };
+  return { text: i18n.t('ui.dna.focus'), cls: 'text-orange-300 bg-orange-300/10 border-orange-300/30' };
 }
 function shareBarColor(score: number) {
   if (score >= 70) return 'linear-gradient(90deg,#7ef7d3,#34d399)';
@@ -59,6 +61,7 @@ async function captureCardAsPng(node: HTMLDivElement): Promise<string> {
 }
 
 export function ErrorDNA() {
+  const { t } = useTranslation();
   const [scores, setScores]     = useState<DnaScores | null>(null);
   const [lessons, setLessons]   = useState<Lesson[]>([]);
   const [sharing, setSharing]   = useState(false);
@@ -89,8 +92,8 @@ export function ErrorDNA() {
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
         await navigator.share({
           files: [file],
-          title: 'Mening Error DNA profilim',
-          text: "Men ingliz tilida qayerda xato qilishimni bildim! Sen ham tekshir 👉 lingrow.uz",
+          title: t('ui.dna.shareTitle'),
+          text: t('ui.dna.shareText'),
         });
       } else {
         downloadImage(dataUrl);
@@ -133,44 +136,44 @@ export function ErrorDNA() {
       <Cosmos />
       <AppShell>
         <Topbar variant="banner" bannerEmoji="🧬" bannerTitle="Error DNA"
-                bannerSubtitle="Your personal map of where Uzbek→English mistakes hide." />
+                bannerSubtitle={t('ui.dna.banner')} />
 
         <section className="grid lg:grid-cols-[1fr_320px] grid-cols-1 gap-5 flex-1 min-h-0 overflow-auto">
           {/* Score bars */}
           <div className="glass-panel p-7">
             <div className="flex items-center justify-between mb-6 flex-wrap gap-2">
-              <h2 className="text-lg font-bold text-white">Your DNA profile</h2>
+              <h2 className="text-lg font-bold text-white">{t('ui.dna.yourProfile')}</h2>
               <div className="flex items-center gap-2">
                 {hasScores && (
                   <>
                     <button onClick={downloadResult} disabled={downloading}
                             className="px-4 py-2 rounded-full text-xs font-bold border border-white/15 text-slate-200 hover:bg-white/[0.06] transition disabled:opacity-50">
-                      {downloading ? 'Tayyorlanmoqda…' : 'Yuklab olish'}
+                      {downloading ? t('ui.dna.preparing') : t('ui.dna.download')}
                     </button>
                     <button onClick={shareResult} disabled={sharing}
                             className="px-4 py-2 rounded-full text-xs font-bold bg-cosmic-mint/20 border border-cosmic-mint/50 text-cosmic-mint hover:bg-cosmic-mint/30 transition disabled:opacity-50">
-                      {sharing ? 'Tayyorlanmoqda…' : '📤 Natijani ulashish'}
+                      {sharing ? t('ui.dna.preparing') : t('ui.dna.share')}
                     </button>
                   </>
                 )}
                 <Link to="/dna/diagnostic"
                       className="px-4 py-2 rounded-full text-xs font-bold border border-cosmic-mint/40 text-cosmic-mint hover:bg-cosmic-mint/10 transition">
-                  {hasScores ? 'Retake diagnostic' : 'Start diagnostic'}
+                  {hasScores ? t('ui.dna.retake') : t('ui.dna.start')}
                 </Link>
               </div>
             </div>
 
             {captureError && (
               <p className="text-xs text-rose-300 mb-4 -mt-3">
-                Rasm tayyorlashda xatolik yuz berdi. Qayta urinib ko'ring.
+                {t('ui.dna.shareError')}
               </p>
             )}
 
             {!hasScores ? (
               <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 text-center">
                 <p className="text-4xl mb-3">🧬</p>
-                <p className="text-slate-200 font-semibold mb-1">No diagnostic yet</p>
-                <p className="text-sm text-slate-400">Take the 20-question test to see your Error DNA profile.</p>
+                <p className="text-slate-200 font-semibold mb-1">{t('ui.dna.noDiag')}</p>
+                <p className="text-sm text-slate-400">{t('ui.dna.noDiagHint')}</p>
               </div>
             ) : (
               <div className="flex flex-col gap-5">
@@ -201,16 +204,16 @@ export function ErrorDNA() {
           <aside className="flex flex-col gap-4">
             {weakest && (
               <div className="glass-panel p-5 border border-orange-300/25">
-                <p className="text-[10px] uppercase tracking-widest text-orange-300 mb-1">🎯 Fokus zonasi</p>
+                <p className="text-[10px] uppercase tracking-widest text-orange-300 mb-1">{t('ui.dna.focusLabel')}</p>
                 <p className="text-lg font-bold text-white">{ERROR_CATEGORY_LABELS[weakest]}</p>
-                <p className="text-xs text-slate-400 mt-1">Your biggest opportunity right now — the lessons below target it first.</p>
+                <p className="text-xs text-slate-400 mt-1">{t('ui.dna.focusHint')}</p>
               </div>
             )}
 
             <div className="glass-panel p-5 flex-1">
-              <p className="text-[10px] uppercase tracking-widest text-slate-400 mb-3">Recommended next</p>
+              <p className="text-[10px] uppercase tracking-widest text-slate-400 mb-3">{t('ui.dna.recommended')}</p>
               {lessons.length === 0 ? (
-                <p className="text-sm text-slate-400">Take the diagnostic to unlock personalised recommendations.</p>
+                <p className="text-sm text-slate-400">{t('ui.dna.recommendedEmpty')}</p>
               ) : (
                 <div className="flex flex-col gap-2">
                   {lessons.map(l => (
@@ -237,7 +240,7 @@ export function ErrorDNA() {
             }}>
               <div style={{ textAlign: 'center', marginBottom: 24 }}>
                 <div style={{ fontSize: 40, lineHeight: 1 }}>🧬</div>
-                <div style={{ fontSize: 20, fontWeight: 800, marginTop: 8, letterSpacing: 1 }}>MENING ERROR DNA'M</div>
+                <div style={{ fontSize: 20, fontWeight: 800, marginTop: 8, letterSpacing: 1 }}>{t('ui.dna.cardTitle')}</div>
               </div>
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: 16, flex: 1, justifyContent: 'center' }}>
@@ -259,7 +262,7 @@ export function ErrorDNA() {
 
               {weakest && (
                 <div style={{ marginTop: 16, textAlign: 'center' }}>
-                  <div style={{ fontSize: 12.5, opacity: 0.7 }}>🎯 Fokus zonasi</div>
+                  <div style={{ fontSize: 12.5, opacity: 0.7 }}>{t('ui.dna.focusLabel')}</div>
                   <div style={{ fontSize: 17, fontWeight: 700 }}>{ERROR_CATEGORY_LABELS[weakest]}</div>
                 </div>
               )}

@@ -8,6 +8,7 @@
 // =============================================================================
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
@@ -24,6 +25,8 @@ import {
   type CategoryKind, type LearnerTrack,
 } from '@/data/library/categories';
 
+const catKey = (id: string) => id.replace(/-/g, '_');
+
 const CEFR_COLORS: Record<CEFR, string> = {
   A1: 'bg-emerald-400/15 text-emerald-300 border-emerald-400/40',
   A2: 'bg-emerald-500/15 text-emerald-200 border-emerald-500/40',
@@ -34,6 +37,7 @@ const CEFR_COLORS: Record<CEFR, string> = {
 };
 
 export function Library() {
+  const { t } = useTranslation();
   const user       = useAuth(s => s.user);
   const onboarding = useAuth(s => s.onboarding);
 
@@ -54,16 +58,16 @@ export function Library() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle="Library" bannerSubtitle="Reading & study materials, organised for your track." />
+        <Topbar variant="banner" bannerTitle={t('library.title')} bannerSubtitle={t('library.subtitle')} />
 
         {/* Category tabs + auto-detected track badge */}
         <div className="glass-panel px-3 py-2 flex items-center gap-1.5 flex-wrap overflow-x-auto">
           <Link to="/profile"
-                title="Track is set automatically from your profile. Click to change."
+                title={t('ui.lib.trackHint')}
                 className="flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-bold
                            bg-cosmic-mint/15 border border-cosmic-mint/45 text-cosmic-mint hover:bg-cosmic-mint/25 transition">
             <span>{TRACK_LABELS[track].emoji}</span>
-            <span>{TRACK_LABELS[track].label}</span>
+            <span>{t(`ui.libCat.track_${track}`)}</span>
           </Link>
           <span className="text-slate-600 mx-1">·</span>
           {categories.map(cId => {
@@ -76,7 +80,7 @@ export function Library() {
                                     ? 'bg-white/10 text-white border border-white/15'
                                     : 'text-slate-400 hover:text-white hover:bg-white/[0.04]'}`}>
                 <span>{c.emoji}</span>
-                <span className="font-semibold">{c.label}</span>
+                <span className="font-semibold">{t(`ui.libCat.${catKey(c.id)}`)}</span>
               </button>
             );
           })}
@@ -94,13 +98,14 @@ export function Library() {
 // ───────────────────────── Per-category content ─────────────────────────
 
 function CategorySection({ cat, track }: { cat: CategoryKind; track: LearnerTrack }) {
+  const { t } = useTranslation();
   const meta = ALL_CATEGORIES[cat];
   return (
     <div className="flex flex-col gap-4">
       <header className="px-1">
-        <p className="text-[10px] tracking-[0.25em] text-slate-400">{TRACK_LABELS[track].label.toUpperCase()}</p>
-        <h2 className="text-2xl font-extrabold text-white tracking-tight mt-0.5">{meta.emoji} {meta.label}</h2>
-        <p className="text-sm text-slate-300 mt-1">{meta.description}</p>
+        <p className="text-[10px] tracking-[0.25em] text-slate-400">{t(`ui.libCat.track_${track}`).toUpperCase()}</p>
+        <h2 className="text-2xl font-extrabold text-white tracking-tight mt-0.5">{meta.emoji} {t(`ui.libCat.${catKey(cat)}`)}</h2>
+        <p className="text-sm text-slate-300 mt-1">{t(`ui.libCat.${catKey(cat)}_d`)}</p>
       </header>
 
       {cat === 'articles'        && <ArticlesList />}
@@ -124,6 +129,7 @@ function CategorySection({ cat, track }: { cat: CategoryKind; track: LearnerTrac
 // ───────────────────────── Articles (live data) ─────────────────────────
 
 function ArticlesList() {
+  const { t } = useTranslation();
   const userList = useUserArticles(s => s.list);
   const [query, setQuery] = useState('');
   const [cefrFilter, setCefr] = useState<Set<string>>(new Set());
@@ -152,7 +158,7 @@ function ArticlesList() {
         <Link to="/library/new"
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-bold
                          bg-cosmic-mint/15 border border-cosmic-mint/45 text-cosmic-mint hover:bg-cosmic-mint/25 transition">
-          ＋ New article
+          {t('library.newArticle')}
         </Link>
       </div>
 
@@ -160,7 +166,7 @@ function ArticlesList() {
 
       <div className="glass-panel px-4 py-3 flex items-center gap-3 flex-wrap">
         <input value={query} onChange={e => setQuery(e.target.value)}
-               placeholder="Search articles…"
+               placeholder={t('library.searchPlaceholder')}
                className="input-glass max-w-xs flex-1" />
 
         <div className="flex gap-1.5">
@@ -196,7 +202,7 @@ function ArticlesList() {
         {filtered.length === 0
           ? <div className="col-span-full glass-panel p-8 text-center text-slate-300">
               <p className="text-3xl mb-2">📭</p>
-              <p>No articles match your filters.</p>
+              <p>{t('library.noMatches')}</p>
             </div>
           : filtered.map(a => <ArchiveCard key={a.id} a={a} />)}
       </div>
@@ -205,6 +211,7 @@ function ArticlesList() {
 }
 
 function FeaturedCard({ article }: { article: Article }) {
+  const { t } = useTranslation();
   return (
     <Link to={`/library/${article.id}`}
           className="glass-panel p-0 overflow-hidden block group hover:-translate-y-0.5 transition">
@@ -214,14 +221,14 @@ function FeaturedCard({ article }: { article: Article }) {
             <img src={article.cover} alt="" className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
             <span className="absolute top-3 left-3 px-2 py-1 rounded-full bg-cosmic-mint text-slate-900 text-[10px] font-bold tracking-wider uppercase">
-              📰 Today's read
+              {t('library.todaysRead')}
             </span>
           </div>
         )}
         <div className="p-6 flex flex-col gap-3">
           <div className="flex flex-wrap gap-2">
             <span className={`px-2 py-0.5 rounded text-[10px] font-bold border ${CEFR_COLORS[article.cefr]}`}>{article.cefr}</span>
-            <span className="px-2 py-0.5 rounded-full bg-white/[0.04] border border-white/8 text-[10px] text-slate-300">{article.readingMin} min read</span>
+            <span className="px-2 py-0.5 rounded-full bg-white/[0.04] border border-white/8 text-[10px] text-slate-300">{article.readingMin} {t('library.minRead')}</span>
             {article.topics.map(t => (
               <span key={t} className="px-2 py-0.5 rounded-full text-[10px] uppercase tracking-wide bg-white/[0.04] border border-white/8 text-slate-300">{t}</span>
             ))}
@@ -231,7 +238,7 @@ function FeaturedCard({ article }: { article: Article }) {
           </h2>
           {article.subtitle && <p className="text-sm text-slate-300 leading-relaxed">{article.subtitle}</p>}
           <span className="mt-auto inline-flex items-center gap-1.5 text-cosmic-mint text-sm font-bold">
-            Read now <span aria-hidden>→</span>
+            {t('library.readNow')} <span aria-hidden>→</span>
           </span>
         </div>
       </div>
@@ -240,6 +247,7 @@ function FeaturedCard({ article }: { article: Article }) {
 }
 
 function ArchiveCard({ a }: { a: Article }) {
+  const { t } = useTranslation();
   return (
     <Link to={`/library/${a.id}`}
           className="glass-panel p-0 overflow-hidden block group hover:-translate-y-0.5 transition">
@@ -252,7 +260,7 @@ function ArchiveCard({ a }: { a: Article }) {
       <div className="p-4 flex flex-col gap-2">
         <div className="flex flex-wrap gap-1.5">
           <span className={`px-1.5 py-0.5 rounded text-[9px] font-bold border ${CEFR_COLORS[a.cefr]}`}>{a.cefr}</span>
-          <span className="text-[10px] text-slate-400">{a.readingMin} min</span>
+          <span className="text-[10px] text-slate-400">{a.readingMin} {t('ui.lib.minShort')}</span>
           <span className="text-slate-600">·</span>
           {a.topics.slice(0, 2).map(t => <span key={t} className="text-[10px] text-slate-400 uppercase tracking-wide">{t}</span>)}
         </div>
@@ -266,6 +274,7 @@ function ArchiveCard({ a }: { a: Article }) {
 // ───────────────────────── Cambridge materials (live) ─────────────────────────
 
 function CambridgeMaterials() {
+  const { t } = useTranslation();
   // First 4 cards are the always-on built-in Test 1 content. The rest are
   // real Cambridge Reading PDFs the dev has uploaded + parsed in /dev
   // (Books tab) — read from Supabase so they show up for every real user,
@@ -278,17 +287,17 @@ function CambridgeMaterials() {
   }, []);
 
   const items = [
-    { to: '/listening', emoji: '🎧', title: 'Cambridge IELTS 18 — Listening',  desc: '4 parts · 40 questions · ~30 minutes', badge: 'Test 1 ready' },
-    { to: '/reading',   emoji: '📖', title: 'Cambridge IELTS 18 — Reading',    desc: '3 sections · 40 questions · 60 minutes', badge: 'Test 1 ready' },
-    { to: '/writing',   emoji: '✍️', title: 'Cambridge IELTS 18 — Writing',    desc: 'Task 1 (letter) + Task 2 (essay) · 60 min', badge: 'AI graded' },
-    { to: '/speaking',  emoji: '🎤', title: 'Speaking — full mock',            desc: '3 parts · cue card · AI feedback', badge: 'AI graded' },
+    { to: '/listening', emoji: '🎧', title: 'Cambridge IELTS 18 — Listening',  desc: t('ui.lib.dListening'), badge: t('ui.lib.ready') },
+    { to: '/reading',   emoji: '📖', title: 'Cambridge IELTS 18 — Reading',    desc: t('ui.lib.dReading'), badge: t('ui.lib.ready') },
+    { to: '/writing',   emoji: '✍️', title: 'Cambridge IELTS 18 — Writing',    desc: t('ui.lib.dWriting'), badge: t('ui.lib.aiGraded') },
+    { to: '/speaking',  emoji: '🎤', title: `Speaking — ${t('ui.lib.fullMock')}`, desc: t('ui.lib.dSpeaking'), badge: t('ui.lib.aiGraded') },
     ...books.map(b => {
       const totalQ = b.parts.reduce((s, p) => s + p.questions.length, 0);
       return {
         to: `/reading?test=${b.id}`,
         emoji: '📘',
         title: b.testNumber != null ? `${b.title} — Test ${b.testNumber}` : b.title,
-        desc: `${b.parts.length} section${b.parts.length === 1 ? '' : 's'} · ${totalQ} questions · Reading`,
+        desc: t('ui.lib.dBook', { sections: b.parts.length, questions: totalQ }),
         badge: b.module && b.module !== 'unknown' ? b.module : 'live',
       };
     }),
@@ -297,11 +306,12 @@ function CambridgeMaterials() {
 }
 
 function PracticeTests() {
+  const { t } = useTranslation();
   const items = [
-    { to: '/listening', emoji: '🎧', title: 'Listening — full mock',  desc: '40 questions · timer · band', badge: 'live' },
-    { to: '/reading',   emoji: '📖', title: 'Reading — full mock',    desc: '40 questions · 60 min · band', badge: 'live' },
-    { to: '/writing',   emoji: '✍️', title: 'Writing — full mock',    desc: 'Task 1 + 2 · 60 min · AI', badge: 'live' },
-    { to: '/speaking',  emoji: '🎤', title: 'Speaking — full mock',   desc: '3 parts · AI grading', badge: 'live' },
+    { to: '/listening', emoji: '🎧', title: `Listening — ${t('ui.lib.fullMock')}`, desc: t('ui.lib.pListening'), badge: 'live' },
+    { to: '/reading',   emoji: '📖', title: `Reading — ${t('ui.lib.fullMock')}`, desc: t('ui.lib.pReading'), badge: 'live' },
+    { to: '/writing',   emoji: '✍️', title: `Writing — ${t('ui.lib.fullMock')}`, desc: t('ui.lib.pWriting'), badge: 'live' },
+    { to: '/speaking',  emoji: '🎤', title: `Speaking — ${t('ui.lib.fullMock')}`, desc: t('ui.lib.pSpeaking'), badge: 'live' },
   ];
   return <LinkGrid items={items} />;
 }
@@ -339,6 +349,7 @@ function LinkGrid({ items }: { items: { to: string; emoji: string; title: string
 interface PlaceholderItem { emoji: string; title: string; desc: string; }
 
 function PlaceholderGrid({ items }: { items: PlaceholderItem[] }) {
+  const { t } = useTranslation();
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pb-4">
       {items.map((it, i) => (
@@ -346,7 +357,7 @@ function PlaceholderGrid({ items }: { items: PlaceholderItem[] }) {
              className="glass-panel p-5 opacity-80 flex flex-col gap-2">
           <div className="flex items-center justify-between">
             <span className="text-3xl">{it.emoji}</span>
-            <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white/[0.04] border border-white/10 text-slate-400">soon</span>
+            <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white/[0.04] border border-white/10 text-slate-400">{t('ui.lib.soon')}</span>
           </div>
           <h3 className="text-base font-bold text-white leading-snug">{it.title}</h3>
           <p className="text-xs text-slate-400">{it.desc}</p>
@@ -355,7 +366,7 @@ function PlaceholderGrid({ items }: { items: PlaceholderItem[] }) {
       <div className="glass-panel p-5 border-dashed border-2 border-white/10 grid place-items-center text-center text-slate-400 min-h-[140px]">
         <div>
           <p className="text-2xl mb-1">＋</p>
-          <p className="text-xs">More content coming soon — or upload your own.</p>
+          <p className="text-xs">{t('library.moreSoon')}</p>
         </div>
       </div>
     </div>

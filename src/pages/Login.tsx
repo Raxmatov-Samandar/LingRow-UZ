@@ -1,9 +1,11 @@
+import { useTranslation } from 'react-i18next'
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '@/store/auth';
 import { PasswordField } from '@/components/login/PasswordField';
 
 export function Login() {
+  const { t } = useTranslation()
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
@@ -18,21 +20,21 @@ export function Login() {
       setRole(user.role);
       navigate(user.role === 'parent' ? '/parent' : user.role === 'dtm' ? '/dtm/home' : '/home');
     } catch (error: unknown) {
-      setMessage(error instanceof Error ? error.message : 'Qayta urinib ko‘ring.');
+      setMessage(error instanceof Error ? error.message : t('ui.auth.tryAgain'));
     } finally { setLoading(false); }
   }
 
   return (
         <div className="valley-card">
-          <h1>Kirish</h1>
+          <h1>{t('ui.auth.signInTitle')}</h1>
           <form onSubmit={submit}>
             <label className="valley-field"><span className="sr-only">Email</span><input id="valley-email" type="email" placeholder="Email" autoComplete="email" value={email} onChange={e => setEmail(e.target.value)} required /></label>
-            <PasswordField placeholder="Parol" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required />
+            <PasswordField placeholder={t('ui.auth.password')} autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required />
             {message && <p className="valley-message" role="status">{message}</p>}
-            <button className="valley-submit" disabled={loading}>{loading ? 'Kirilmoqda…' : 'Kirish'}</button>
+            <button className="valley-submit" disabled={loading}>{loading ? t('ui.auth.signingIn') : t('ui.auth.signIn')}</button>
           </form>
-          <div className="valley-divider"><span />yoki<span /></div>
-          <Link className="valley-register" to="/register">Ro‘yxatdan o‘tish</Link>
+          <div className="valley-divider"><span />{t('ui.auth.or')}<span /></div>
+          <Link className="valley-register" to="/register">{t('ui.auth.register')}</Link>
         </div>
   );
 }

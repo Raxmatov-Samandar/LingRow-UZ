@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { ClipboardList, PenLine, Timer } from 'lucide-react';
 // =============================================================================
 // Writing test page — Cambridge IELTS 18 GT Test 1.
@@ -23,6 +24,7 @@ interface TaskState {
 const initial: TaskState = { text: '', submitted: false, result: null, loading: false };
 
 export function Writing() {
+  const { t } = useTranslation();
   const log = useActivity(s => s.log);
 
   const [taskIdx, setTaskIdx] = useState<0 | 1>(0);
@@ -67,7 +69,7 @@ export function Writing() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={WRITING_TEST.source} bannerSubtitle="60-minute Writing test · 2 tasks" />
+        <Topbar variant="banner" bannerTitle={WRITING_TEST.source} bannerSubtitle={t('ui.tst.writingSub')} />
 
         {/* Task tabs + master timer */}
         <div className="glass-panel px-4 py-3 flex items-center gap-3 flex-wrap">
@@ -94,22 +96,22 @@ export function Writing() {
                           ${running
                             ? 'bg-rose-400/15 border border-rose-400/45 text-rose-300 hover:bg-rose-400/25'
                             : 'bg-cosmic-mint/15 border border-cosmic-mint/45 text-cosmic-mint hover:bg-cosmic-mint/25'}`}
-              title={running ? 'Pause timer' : 'Start timer'}
+              title={running ? t('ui.tst.pauseTimer') : t('ui.tst.startTimer')}
             >
-              {running ? '❚❚ Pause' : timeLeft < WRITING_TEST.durationMin * 60 ? '▶ Resume' : '▶ Start'}
+              {running ? t('test.pause') : timeLeft < WRITING_TEST.durationMin * 60 ? t('test.resume') : t('test.start')}
             </button>
 
             <button
               onClick={resetTimer}
               disabled={timeLeft === WRITING_TEST.durationMin * 60}
               className="px-2.5 py-1 rounded-full text-[11px] border border-white/10 text-slate-400 hover:bg-white/[0.05] disabled:opacity-40"
-              title="Reset timer"
+              title={t('ui.tst.resetTimer')}
             >
               ↻
             </button>
 
             <span className="text-xs text-slate-400 ml-2">
-              Words: <b className={meetsMin ? 'text-cosmic-mint' : 'text-rose-300'}>{wordCount}</b> / {task.minWords}
+              {t('test.words')} <b className={meetsMin ? 'text-cosmic-mint' : 'text-rose-300'}>{wordCount}</b> / {task.minWords}
             </span>
           </div>
         </div>
@@ -147,7 +149,7 @@ export function Writing() {
               value={state.text}
               onChange={e => setState({ ...state, text: e.target.value })}
               disabled={state.submitted}
-              placeholder={task.starter ?? 'Start writing here…'}
+              placeholder={task.starter ?? t('ui.tst.startWriting')}
               className="flex-1 min-h-[220px] bg-transparent border-0 outline-none resize-none text-[15px] leading-7 px-2"
             />
 
@@ -157,7 +159,7 @@ export function Writing() {
                       className="rounded-full px-7 py-3 text-sm font-bold text-white transition-transform hover:-translate-y-0.5 disabled:opacity-50 disabled:cursor-not-allowed"
                       style={{ background: 'linear-gradient(180deg, #2c6cf2, #1f4dc7)',
                                boxShadow: '0 8px 22px rgba(44,108,242,0.4)' }}>
-                {state.loading ? 'Grading…' : state.submitted ? 'Submitted ✓' : `Submit Task ${task.taskNum}`}
+                {state.loading ? t('test.grading') : state.submitted ? t('test.submitted') : t('ui.tst.submitTask', { n: task.taskNum })}
               </button>
             </div>
           </article>
@@ -189,19 +191,19 @@ export function Writing() {
             ) : (
               <div className="glass-panel p-6 text-center text-slate-300/80">
                 <PenLine aria-hidden="true" size={30} className="mx-auto mb-2" />
-                <p className="text-sm">Write your {task.taskNum === 1 ? 'letter' : 'essay'} on the left.</p>
-                <p className="text-xs text-slate-400 mt-2">Hit <b>Submit Task {task.taskNum}</b> when done — Tilmo will grade your work using IELTS band descriptors.</p>
+                <p className="text-sm">{task.taskNum === 1 ? t('ui.tst.writeLetter') : t('ui.tst.writeEssay')}</p>
+                <p className="text-xs text-slate-400 mt-2">{t('ui.tst.hitSubmit', { n: task.taskNum })}</p>
               </div>
             )}
 
             {!state.result && (
               <div className="glass-panel p-4">
-                <p className="text-xs text-slate-400 mb-2"><ClipboardList aria-hidden="true" size={14} className="inline-block align-text-bottom" /> Quick checklist</p>
+                <p className="text-xs text-slate-400 mb-2"><ClipboardList aria-hidden="true" size={14} className="inline-block align-text-bottom" /> {t('test.quickChecklist').replace(/^\S+\s/, '')}</p>
                 <ul className="text-[12px] text-slate-300 space-y-1">
-                  <li>• {task.taskNum === 1 ? 'Address all three bullet points' : 'Take a clear position'}</li>
-                  <li>• Use paragraphs (intro / body / conclusion)</li>
-                  <li>• Mix simple and complex sentences</li>
-                  <li>• Avoid repeating the same word — paraphrase</li>
+                  <li>• {task.taskNum === 1 ? t('ui.tst.ck1a') : t('ui.tst.ck1b')}</li>
+                  <li>• {t('ui.tst.ck2')}</li>
+                  <li>• {t('ui.tst.ck3')}</li>
+                  <li>• {t('ui.tst.ck4')}</li>
                   <li>• Aim for at least <b>{task.minWords}</b> words</li>
                 </ul>
               </div>

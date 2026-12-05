@@ -189,7 +189,7 @@ export function Listening() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={test.source} bannerSubtitle={`Approx. 30 minutes · ${test.parts.length} parts · ${allQuestions.length} questions`} />
+        <Topbar variant="banner" bannerTitle={test.source} bannerSubtitle={t('ui.tst.listeningSub', { parts: test.parts.length, questions: allQuestions.length })} />
 
         {/* Test selector — pick a book, then one of its tests */}
         {entries.length > 1 && (
@@ -249,23 +249,23 @@ export function Listening() {
                           ${running
                             ? 'bg-rose-400/15 border border-rose-400/45 text-rose-300 hover:bg-rose-400/25'
                             : 'bg-cosmic-mint/15 border border-cosmic-mint/45 text-cosmic-mint hover:bg-cosmic-mint/25'}`}
-              title={running ? 'Pause timer' : 'Start timer'}>
-              {running ? '❚❚ Pause' : timeLeft < test.durationMin * 60 ? '▶ Resume' : '▶ Start'}
+              title={running ? t('ui.tst.pauseTimer') : t('ui.tst.startTimer')}>
+              {running ? t('test.pause') : timeLeft < test.durationMin * 60 ? t('test.resume') : t('test.start')}
             </button>
             <button onClick={resetTimer}
                     disabled={timeLeft === test.durationMin * 60 || submitted}
-                    title="Reset timer"
+                    title={t('ui.tst.resetTimer')}
                     className="px-2.5 py-1 rounded-full text-[11px] border border-white/10 text-slate-400 hover:bg-white/[0.05] disabled:opacity-40">
               ↻
             </button>
 
             <span className="text-xs text-slate-400 ml-2">
-              Answered: <b className="text-white">{Object.values(answers).filter(Boolean).length}</b>/{allQuestions.length}
+              {t('test.answered')} <b className="text-white">{Object.values(answers).filter(Boolean).length}</b>/{allQuestions.length}
             </span>
             <button onClick={handleSubmit}
                     disabled={submitted}
                     className="btn-primary text-xs px-4 py-1.5 disabled:opacity-50">
-              {submitted ? `Band ${band.toFixed(1)} · ${correct}/${total}` : 'Submit'}
+              {submitted ? `Band ${band.toFixed(1)} · ${correct}/${total}` : t('test.submit')}
             </button>
           </div>
         </div>
@@ -279,7 +279,7 @@ export function Listening() {
               {part.scenario && <p className="text-sm text-slate-700 italic mt-1">{part.scenario}</p>}
             </header>
 
-            <AudioPlayer key={`${test.id}-${part.partNum}`} src={partAudioSrc} label={`Part ${part.partNum} audio`} />
+            <AudioPlayer key={`${test.id}-${part.partNum}`} src={partAudioSrc} label={t('ui.tst.partAudio', { n: part.partNum })} />
 
             {part.intro && (
               <div className="rounded-xl px-4 py-3 bg-white/70 border border-slate-300 text-[13px] text-slate-800 leading-relaxed">
@@ -300,8 +300,8 @@ export function Listening() {
             )}
 
             <div className="text-[12px] text-slate-600 leading-6">
-              <p className="mb-1"><b className="text-slate-800">Tip:</b> press play, then answer in real-time. Pause if you need a moment.</p>
-              {!partAudioUploaded && <p>No audio for this part yet — answers are still graded.</p>}
+              <p className="mb-1"><b className="text-slate-800">{t('ui.tst.tipLabel')}</b> {t('ui.tst.tipListening')}</p>
+              {!partAudioUploaded && <p>{t('ui.tst.noAudio')}</p>}
             </div>
           </div>
 
@@ -330,6 +330,7 @@ export function Listening() {
 // ───────────────────────── Audio player ─────────────────────────
 
 function AudioPlayer({ src, label }: { src?: string; label: string }) {
+  const { t } = useTranslation();
   const audioRef = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
   const [time,    setTime]    = useState(0);
@@ -345,7 +346,7 @@ function AudioPlayer({ src, label }: { src?: string; label: string }) {
     const onTime   = () => setTime(a.currentTime);
     const onPlay   = () => setPlaying(true);
     const onPause  = () => setPlaying(false);
-    const onError  = () => setErr('Audio file not found. Upload it via Dev Panel → Audio.');
+    const onError  = () => setErr(t('ui.tst.audioNotFound'));
     a.addEventListener('loadedmetadata', onLoaded);
     a.addEventListener('timeupdate',     onTime);
     a.addEventListener('play',           onPlay);
@@ -363,7 +364,7 @@ function AudioPlayer({ src, label }: { src?: string; label: string }) {
   function toggle() {
     const a = audioRef.current;
     if (!a) return;
-    if (a.paused) a.play().catch(() => setErr('Browser blocked autoplay or file missing.'));
+    if (a.paused) a.play().catch(() => setErr(t('ui.tst.autoplayBlocked')));
     else          a.pause();
   }
   function seek(pct: number) {

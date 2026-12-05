@@ -9,6 +9,7 @@
 // Reads the same `dna.getScores()` the full page does rather than duplicating
 // the computation, so the two can't disagree.
 // =============================================================================
+import { useTranslation } from 'react-i18next'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { dna } from '@/lib/api'
@@ -24,6 +25,7 @@ function barColor(score: number) {
 }
 
 export function DnaSummary() {
+  const { t } = useTranslation()
   const [scores, setScores] = useState<DnaScores | null>(null)
   const [failed, setFailed] = useState(false)
 
@@ -43,22 +45,22 @@ export function DnaSummary() {
   if (failed || (scores !== null && !hasScores)) {
     return (
       <section className="glass-panel p-6">
-        <h2 className="text-lg font-bold text-white">Xato DNA</h2>
+        <h2 className="text-lg font-bold text-white">{t('ui.dna.title')}</h2>
         <p className="text-sm text-slate-300 mt-1">
-          Diagnostikani topshirsangiz, qaysi mavzuda ko'proq xato qilishingiz shu yerda chiqadi.
+          {t('ui.dna.emptyHint')}
         </p>
         <Link
           to="/dna/diagnostic"
           className="inline-block mt-3 px-4 py-2 rounded-full text-sm font-bold bg-cosmic-mint/15 border border-cosmic-mint/40 text-cosmic-mint"
         >
-          Diagnostikani boshlash
+          {t('ui.dna.start')}
         </Link>
       </section>
     )
   }
 
   if (!scores) {
-    return <section className="glass-panel p-6 text-sm text-slate-400">Xato DNA yuklanmoqda…</section>
+    return <section className="glass-panel p-6 text-sm text-slate-400">{t('ui.dna.loading')}</section>
   }
 
   const sorted = [...entries].sort((a, b) => a[1] - b[1])
@@ -68,21 +70,21 @@ export function DnaSummary() {
   return (
     <section className="glass-panel p-6">
       <div className="flex items-baseline justify-between gap-3 flex-wrap">
-        <h2 className="text-lg font-bold text-white">Xato DNA</h2>
+        <h2 className="text-lg font-bold text-white">{t('ui.dna.title')}</h2>
         <Link to="/dna" className="text-xs text-cosmic-mint hover:underline">
-          To'liq ko'rish →
+          {t('ui.dna.viewAll')}
         </Link>
       </div>
 
       <div className="flex items-baseline gap-2 mt-3">
         <span className="text-4xl font-extrabold text-white leading-none">{overall}</span>
-        <span className="text-sm text-slate-400">/ 100 umumiy o'zlashtirish</span>
+        <span className="text-sm text-slate-400">{t('ui.dna.overall')}</span>
       </div>
 
       {/* The single most actionable line on the page, so it comes before the
           full breakdown rather than after it. */}
       <p className="text-sm text-slate-300 mt-2">
-        Eng zaif tomon: <span className="text-white font-semibold">
+        {t('ui.dna.weakest')} <span className="text-white font-semibold">
           {ERROR_CATEGORY_LABELS[weakest[0]]}
         </span> — {weakest[1]}/100
       </p>

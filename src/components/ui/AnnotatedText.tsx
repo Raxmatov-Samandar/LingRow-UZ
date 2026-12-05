@@ -3,6 +3,7 @@
 // Click any word → popover lets the learner add a translation + note.
 // Words with notes get a subtle underline so they're easy to spot next time.
 // =============================================================================
+import { useTranslation } from 'react-i18next';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useWordNotes } from '@/store/wordNotes';
@@ -84,6 +85,7 @@ function WordSpan({
 function NotePopover({
   word, anchor, container, onClose,
 }: { word: string; anchor: DOMRect; container: HTMLElement | null; onClose(): void }) {
+  const { t } = useTranslation();
   const upsert = useWordNotes(s => s.upsert);
   const remove = useWordNotes(s => s.remove);
   const existing = useWordNotes(s => s.notes[word.toLowerCase()]);
@@ -164,14 +166,14 @@ function NotePopover({
 
         <label className="block">
           <span className="text-[10px] uppercase tracking-wide text-slate-500 font-semibold">
-            📝 Note / mnemonic
+            {t('ui.note.label')}
           </span>
           <textarea
             value={note}
             onChange={e => setNote(e.target.value)}
             onKeyDown={e => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) save(); }}
             rows={3}
-            placeholder="Esda saqlash uchun belgi, misol gap, yoki kontekst…"
+            placeholder={t('ui.note.placeholder')}
             className="mt-1 w-full px-3 py-2 rounded-lg border border-slate-300 text-sm text-slate-900 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 resize-none"
           />
         </label>

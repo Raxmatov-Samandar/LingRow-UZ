@@ -1,17 +1,19 @@
+import { useTranslation } from 'react-i18next'
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '@/store/auth';
 import { PasswordField } from '@/components/login/PasswordField';
 import type { UserRole } from '@/types';
 
-const ROLES: { id: UserRole; label: string }[] = [
-  { id: 'student', label: 'O‘quvchi' },
-  { id: 'adult', label: 'Kattalar / IELTS' },
-  { id: 'dtm', label: 'DTM' },
-  { id: 'parent', label: 'Ota-ona' },
+const ROLES: { id: UserRole; labelKey: string }[] = [
+  { id: 'student', labelKey: 'ui.auth.roleStudent' },
+  { id: 'adult', labelKey: 'ui.auth.roleAdult' },
+  { id: 'dtm', labelKey: 'role.dtm' },
+  { id: 'parent', labelKey: 'ui.auth.roleParent' },
 ];
 
 export function Register() {
+  const { t } = useTranslation()
   const [name, setName] = useState('');
   const [age, setAge] = useState<number | ''>('');
   const [email, setEmail] = useState('');
@@ -31,34 +33,34 @@ export function Register() {
       navigate('/onboarding');
     } catch (err: unknown) {
       if (err instanceof Error && err.message === 'EMAIL_CONFIRMATION_REQUIRED') setConfirmEmailSent(true);
-      else setError(err instanceof Error ? err.message : 'Qayta urinib ko‘ring.');
+      else setError(err instanceof Error ? err.message : t('ui.auth.tryAgain'));
     } finally { setLoading(false); }
   }
 
   if (confirmEmailSent) return (
     <div className="valley-card valley-confirm">
-      <h1>Emailni tasdiqlang</h1>
-      <p role="status"><strong>{email}</strong> manziliga tasdiqlash havolasi yuborildi. Emailingizni tasdiqlab, akkauntingizga kiring.</p>
-      <Link to="/login" className="valley-register">Kirish</Link>
+      <h1>{t('ui.auth.confirmTitle')}</h1>
+      <p role="status"><strong>{email}</strong> {t('ui.auth.confirmBody')}</p>
+      <Link to="/login" className="valley-register">{t('ui.auth.signIn')}</Link>
     </div>
   );
 
   return (
     <div className="valley-card valley-register-card">
-      <h1>Ro‘yxatdan o‘tish</h1>
+      <h1>{t('ui.auth.register')}</h1>
       <form onSubmit={submit}>
-        <div className="valley-roles" role="group" aria-label="Akkaunt turi">
-          {ROLES.map(item => <button key={item.id} type="button" aria-pressed={role === item.id} onClick={() => setRole(item.id)}>{item.label}</button>)}
+        <div className="valley-roles" role="group" aria-label={t('ui.auth.accountType')}>
+          {ROLES.map(item => <button key={item.id} type="button" aria-pressed={role === item.id} onClick={() => setRole(item.id)}>{t(item.labelKey)}</button>)}
         </div>
-        <label className="valley-field"><span className="sr-only">Ism va familiya</span><input placeholder="Ism va familiya" autoComplete="name" value={name} onChange={e => setName(e.target.value)} required /></label>
-        {role !== 'parent' && <label className="valley-field"><span className="sr-only">Yosh</span><input type="number" placeholder="Yosh" min={6} max={99} value={age} onChange={e => setAge(e.target.value ? Number(e.target.value) : '')} required /></label>}
+        <label className="valley-field"><span className="sr-only">{t('ui.auth.fullName')}</span><input placeholder={t('ui.auth.fullName')} autoComplete="name" value={name} onChange={e => setName(e.target.value)} required /></label>
+        {role !== 'parent' && <label className="valley-field"><span className="sr-only">{t('ui.auth.age')}</span><input type="number" placeholder={t('ui.auth.age')} min={6} max={99} value={age} onChange={e => setAge(e.target.value ? Number(e.target.value) : '')} required /></label>}
         <label className="valley-field"><span className="sr-only">Email</span><input type="email" placeholder="Email" autoComplete="email" value={email} onChange={e => setEmail(e.target.value)} required /></label>
-        <PasswordField placeholder="Parol (kamida 6 belgi)" autoComplete="new-password" value={password} onChange={e => setPassword(e.target.value)} minLength={6} required />
+        <PasswordField placeholder={t('ui.auth.passwordMin')} autoComplete="new-password" value={password} onChange={e => setPassword(e.target.value)} minLength={6} required />
         {error && <p className="valley-message" role="alert">{error}</p>}
-        <button className="valley-submit" disabled={loading}>{loading ? 'Yaratilmoqda…' : 'Ro‘yxatdan o‘tish'}</button>
+        <button className="valley-submit" disabled={loading}>{loading ? t('ui.auth.creating') : t('ui.auth.register')}</button>
       </form>
-      <div className="valley-divider"><span />yoki<span /></div>
-      <Link to="/login" className="valley-register">Kirish</Link>
+      <div className="valley-divider"><span />{t('ui.auth.or')}<span /></div>
+      <Link to="/login" className="valley-register">{t('ui.auth.signIn')}</Link>
     </div>
   );
 }

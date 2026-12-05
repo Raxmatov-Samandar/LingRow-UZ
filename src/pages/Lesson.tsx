@@ -110,9 +110,35 @@ function speak(text: string) {
   window.speechSynthesis.speak(utterance);
 }
 
+/** Russian translations for the demo vocabulary, keyed by the English word. */
+const VOCAB_RU: Record<string, [string, string]> = {
+  'Hello':            ['Привет / Здравствуйте', 'Обычное приветствие при встрече.'],
+  'Hi':               ['Привет (дружески)', 'Неформальное дружеское приветствие.'],
+  'Good morning':     ['Доброе утро', 'Вежливое утреннее приветствие.'],
+  'Good afternoon':   ['Добрый день', 'Вежливое приветствие после полудня.'],
+  'Good evening':     ['Добрый вечер', 'Вежливое вечернее приветствие.'],
+  'How are you?':     ['Как дела?', 'Вежливый вопрос о самочувствии.'],
+  'Nice to meet you': ['Приятно познакомиться', 'Говорят при первом знакомстве.'],
+  'Welcome':          ['Добро пожаловать', 'Приветствие гостя или нового человека.'],
+  'Thank you':        ['Спасибо', 'Выражение благодарности.'],
+  'Please':           ['Пожалуйста', 'Вежливое слово в просьбе.'],
+  'Sorry':            ['Извините', 'Извинение или сожаление.'],
+  'Excuse me':        ['Простите', 'Вежливая фраза, чтобы привлечь внимание или спросить дорогу.'],
+  'Yes':              ['Да', 'Согласие или утвердительный ответ.'],
+  'No':               ['Нет', 'Несогласие или отрицательный ответ.'],
+  'Goodbye':          ['До свидания', 'Слово прощания.'],
+  'See you later':    ['Увидимся', 'Непринуждённое прощание с надеждой на встречу.'],
+  'Take care':        ['Береги себя', 'Прощание с пожеланием здоровья.'],
+  'Have a nice day':  ['Хорошего дня', 'Пожелание хорошего дня.'],
+};
+
 export function Lesson() {
   const { id } = useParams<{ id: string }>();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isRu = i18n.language?.startsWith('ru');
+  const vocabRows = useMemo(() => isRu
+    ? VOCAB_ROWS.map(r => VOCAB_RU[r.word] ? { ...r, uz: VOCAB_RU[r.word][0], defUz: VOCAB_RU[r.word][1] } : r)
+    : VOCAB_ROWS, [isRu]);
   const navigate = useNavigate();
   const userLevel = useAuth(s => s.onboarding.level);
   const [track, setTrack] = useState<LessonTrack>('grammar');
@@ -134,7 +160,7 @@ export function Lesson() {
   useEffect(() => {
     let cancelled = false;
     learning.getLessonsList().then(list => { if (!cancelled) setLessons(list); })
-      .catch(() => { if (!cancelled) setLoadError('Darslarni yuklab bo‘lmadi. Namuna darslarini ko‘ryapsiz.'); });
+      .catch(() => { if (!cancelled) setLoadError('1'); });
     return () => { cancelled = true; };
   }, []);
   const catalog = lessons.length ? lessons : DEMO_LESSONS;
@@ -161,7 +187,7 @@ export function Lesson() {
     setTrack(nextTrack); setSkill(nextSkill);
     if (id) navigate('/lesson');
   }
-  const words = VOCAB_ROWS.filter(v => `${v.word} ${v.uz} ${v.defEn}`.toLowerCase().includes(query.toLowerCase()));
+  const words = vocabRows.filter(v => `${v.word} ${v.uz} ${v.defEn}`.toLowerCase().includes(query.toLowerCase()));
   const card = SUBTITLE_CARDS[activeIdx];
 
   useEffect(() => {
@@ -200,18 +226,18 @@ export function Lesson() {
     <Cosmos />
     <AppShell><div className="lesson-page lesson-page-sidebar">
     <header className="lesson-header">
-      <div className="lesson-topbar"><Topbar searchValue={query} onSearchChange={setQuery} searchPlaceholder="Search lessons, words, or ask Lingrow..." /></div>
+      <div className="lesson-topbar"><Topbar searchValue={query} onSearchChange={setQuery} searchPlaceholder={t('ui.lsn.searchPlaceholder')} /></div>
     </header>
-    {loadError && <p role="status" className="lesson-load-notice">{loadError}</p>}
+    {loadError && <p role="status" className="lesson-load-notice">{t('ui.lesson.loadError')}</p>}
     <main className="lesson-workspace">
       <section className="lesson-main-card lesson-glass" aria-label="Lesson player and vocabulary practice">
         <div className={`lesson-video ${activeLesson.mediaUrl ? 'lesson-video-real' : ''}`}>
           {activeLesson.mediaUrl ? <LessonPlayer ref={playerRef} url={activeLesson.mediaUrl} onTime={setCurrentTime} onSyncableChange={setSyncable} onPlayingChange={setPlaying} />
             : <img className="lesson-video-poster" src="/images/lesson/reading-poster.png" alt="English lesson presenter" />}
-          <div className="lesson-video-heading"><span>VIDEO</span><h1>{title}</h1></div>
+          <div className="lesson-video-heading"><span>{t('ui.lsn.video')}</span><h1>{title}</h1></div>
           {isEmpty && <p className="lesson-empty-hint">{t('lessonPage.emptyHint')}</p>}
           {!activeLesson.mediaUrl && !isEmpty && <>
-            <button className="lesson-play" onClick={toggleDemo} aria-label={playing ? 'Pause demo lesson' : 'Play demo lesson'}>
+            <button className="lesson-play" onClick={toggleDemo} aria-label={playing ? t('ui.lsn.pauseDemo') : t('ui.lsn.playDemo')}>
               {playing ? <Pause fill="currentColor" size={29} /> : <Play fill="currentColor" size={29} />}
             </button>
             <div className="lesson-demo-controls"><div className="lesson-demo-track"><span style={{width: `${demoPosition ? demoPosition * 100 : 69}%`}} /></div><span>Demo</span></div>
@@ -228,7 +254,7 @@ export function Lesson() {
           </div>}
           {userLevel && <span className="lesson-level-chip">{t('lessonPage.yourLevel', { level: t(`onboarding.level.${userLevel}`) })}</span>}
         </div>
-        <nav className="lesson-switcher" aria-label="Choose lesson">
+        <nav className="lesson-switcher" aria-label={t('ui.lsn.chooseLesson')}>
           {filteredLessons.map((lesson, index) => <Link key={lesson.id} to={`/lesson/${lesson.id}`}
             className={`lesson-switch ${activeLesson.id === lesson.id ? 'is-active' : ''}`} aria-current={activeLesson.id === lesson.id ? 'page' : undefined}>
             <span className={`lesson-source-icon lesson-source-icon--${index === 0 ? 'brain' : lesson.kind === 'writing' ? 'arm' : 'book'}`} aria-hidden="true" />
@@ -239,7 +265,7 @@ export function Lesson() {
         {activeLesson.cues?.length ? <div className="lesson-transcript"><SyncedTranscript cues={activeLesson.cues} currentTime={currentTime} syncable={syncable} onSeek={seconds => playerRef.current?.seekTo(seconds)} /></div>
           : <section className="lesson-word-practice" aria-label="Pronunciation practice">
             <span className="lesson-word-count">{String(activeIdx + 1).padStart(2, '0')} / {String(SUBTITLE_CARDS.length).padStart(2, '0')}</span>
-            <button className="lesson-featured-word" onClick={() => speak(card.en)} aria-label={`Hear ${card.en}`}><strong>{card.en}</strong><em>{card.ipa}</em></button>
+            <button className="lesson-featured-word" onClick={() => speak(card.en)} aria-label={t('ui.lsn.hear', { w: card.en })}><strong>{card.en}</strong><em>{card.ipa}</em></button>
             <div className="lesson-word-choices">{SUBTITLE_CARDS.map((item, index) => <button key={item.num} onClick={() => choose(index)} className={index === activeIdx ? 'is-active' : ''} aria-pressed={index === activeIdx}>
               <strong>{item.en}</strong><em>{item.ipa}</em>
             </button>)}</div>
@@ -247,29 +273,29 @@ export function Lesson() {
       </section>
       <aside className="lesson-rail">
         <section className="lesson-vocabulary lesson-glass" aria-labelledby="lesson-vocabulary-title">
-          <div className="lesson-vocabulary-heading"><h2 id="lesson-vocabulary-title">Lesson Vocabulary</h2><span>{VOCAB_ROWS.length} words</span></div>
-          <div className="lesson-vocabulary-list" tabIndex={0} aria-label="Lesson vocabulary words">
+          <div className="lesson-vocabulary-heading"><h2 id="lesson-vocabulary-title">{t('ui.lsn.vocabTitle')}</h2><span>{t('ui.lsn.wordsCount', { n: vocabRows.length })}</span></div>
+          <div className="lesson-vocabulary-list" tabIndex={0} aria-label={t('ui.lsn.vocabTitle')}>
             {words.map(word => <button key={word.word} className={`lesson-vocab-word ${word.word === activeWord ? 'is-active' : ''}`} onClick={() => { setActiveWord(word.word); setPhase(2); const index = SUBTITLE_CARDS.findIndex(item => item.en === word.word); if (index >= 0) setActiveIdx(index); speak(word.word); }}>
               <span className="lesson-vocab-title"><i /><strong>{word.word}</strong><em>{word.ipa}</em><b>{word.uz}</b></span>
               <span className="lesson-definition"><small>EN</small><span>{word.defEn}</span></span>
-              <span className="lesson-definition"><small>UZ</small><span>{word.defUz}</span></span>
+              <span className="lesson-definition"><small>{isRu ? 'RU' : 'UZ'}</small><span>{word.defUz}</span></span>
             </button>)}
-            {!words.length && <p className="lesson-empty">No matching words.</p>}
+            {!words.length && <p className="lesson-empty">{t('ui.lsn.noWords')}</p>}
           </div>
         </section>
         <section className="lesson-progress lesson-glass" aria-labelledby="lesson-progress-title">
-          <h2 id="lesson-progress-title"><ChartNoAxesColumnIncreasing size={26} fill="currentColor" />Progress Tracker</h2>
-          <ol>{['Intro', 'Lesson', 'Vocabulary', 'Review', 'Quiz'].map((label, index) => <li key={label} className={index < phase ? 'is-done' : index === phase ? 'is-current' : ''} aria-current={index === phase ? 'step' : undefined}>
+          <h2 id="lesson-progress-title"><ChartNoAxesColumnIncreasing size={26} fill="currentColor" />{t('ui.lsn.progress')}</h2>
+          <ol>{[t('ui.lsn.stepIntro'), t('ui.lsn.stepLesson'), t('ui.lsn.stepVocab'), t('ui.lsn.stepReview'), t('ui.lsn.stepQuiz')].map((label, index) => <li key={label} className={index < phase ? 'is-done' : index === phase ? 'is-current' : ''} aria-current={index === phase ? 'step' : undefined}>
             <span className="lesson-step-dot">{index < phase && <Check size={16} strokeWidth={3} />}</span><span>{label}</span>
           </li>)}</ol>
           <div className="lesson-quiz-launch">
-            <button onClick={() => { setPhase(4); setQuizOpen(true); }}><span className="lesson-source-icon lesson-source-icon--gamepad" aria-hidden="true" />Play Quiz</button>
+            <button onClick={() => { setPhase(4); setQuizOpen(true); }}><span className="lesson-source-icon lesson-source-icon--gamepad" aria-hidden="true" />{t('ui.lsn.playQuiz')}</button>
           </div>
-          <p>Earn XP · Beat your high score</p>
+          <p>{t('ui.lsn.earnXp')}</p>
         </section>
       </aside>
     </main>
-    <LessonQuiz open={quizOpen} onClose={() => { setQuizOpen(false); setPhase(3); }} vocab={VOCAB_ROWS} count={8} title="Greetings · Vocabulary Quiz" />
+    <LessonQuiz open={quizOpen} onClose={() => { setQuizOpen(false); setPhase(3); }} vocab={vocabRows} count={8} title={t('ui.lsn.quizTitle')} />
     </div></AppShell>
   </>;
 }

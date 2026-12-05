@@ -6,6 +6,7 @@
 // AI feedback per part via /functions/v1/grade-speaking (mock fallback).
 // =============================================================================
 import { useEffect, useRef, useState } from 'react';
+import { Trans, useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
@@ -27,6 +28,7 @@ interface PartFeedback {
 // Blob([], {type:'audio/webm'}) to grade-speaking on every submission, so no
 // actual voice was ever captured or graded, mock mode or not.
 function useAudioRecorder() {
+  const { t } = useTranslation();
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
   const request = useRef(0);
@@ -53,7 +55,7 @@ function useAudioRecorder() {
       return true;
     } catch {
       input?.getTracks().forEach(track => track.stop());
-      if (attempt === request.current) setError('Microphone unavailable. Allow microphone access to record.');
+      if (attempt === request.current) setError(t('ui.tst.micUnavailable'));
       return false;
     }
   }
@@ -86,6 +88,7 @@ function useAudioRecorder() {
 }
 
 export function Speaking() {
+  const { t } = useTranslation();
   const log = useActivity(s => s.log);
 
   const [part, setPart] = useState<Part>(1);
@@ -105,7 +108,7 @@ export function Speaking() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={SPEAKING_TEST.source} bannerSubtitle={`${SPEAKING_TEST.durationMin[0]}–${SPEAKING_TEST.durationMin[1]} minutes · 3 parts`} />
+        <Topbar variant="banner" bannerTitle={SPEAKING_TEST.source} bannerSubtitle={t('ui.tst.speakingSub', { a: SPEAKING_TEST.durationMin[0], b: SPEAKING_TEST.durationMin[1] })} />
 
         {/* Part nav */}
         <div className="glass-panel px-4 py-3 flex items-center gap-3 flex-wrap">
@@ -121,9 +124,9 @@ export function Speaking() {
             ))}
           </div>
           <span className="ml-auto text-xs text-slate-400">
-            {part === 1 && 'Introduction & familiar topics · ~4–5 min'}
-            {part === 2 && 'Cue-card monologue · 1 min prep + 2 min talk'}
-            {part === 3 && 'Discussion · ~4–5 min'}
+            {part === 1 && t('ui.tst.p1Desc')}
+            {part === 2 && t('ui.tst.p2Desc')}
+            {part === 3 && t('ui.tst.p3Desc')}
           </span>
         </div>
 
@@ -138,14 +141,14 @@ export function Speaking() {
 
           <aside className="glass-panel p-5 flex flex-col gap-4 overflow-auto">
             <header>
-              <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-1">AI ASSESSMENT</p>
-              <p className="text-sm text-slate-300">Part {part} feedback from Tilmo</p>
+              <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-1">{t('test.aiAssessment')}</p>
+              <p className="text-sm text-slate-300">{t('ui.tst.feedbackFrom', { n: part })}</p>
             </header>
 
             {feedback[part] ? <FeedbackCard fb={feedback[part]!} /> : <Placeholder />}
 
             <div className="glass-soft rounded-2xl p-3 text-[11px] text-slate-400 mt-auto">
-              💡 Your microphone records real audio here — grant permission when prompted. The AI grades your delivery + word choice. With Anthropic + Whisper API keys set up, you'll get live, personalised feedback.
+              {t('ui.tst.micNote')}
             </div>
           </aside>
         </section>
@@ -157,6 +160,7 @@ export function Speaking() {
 // ───────────────────────── Part 1 ─────────────────────────
 
 function Part1({ onPractice, loading, feedback }: { onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+  const { t } = useTranslation();
   const [topicIdx, setTopicIdx] = useState(0);
   const [qIdx, setQIdx] = useState(0);
   const mic = useAudioRecorder();
@@ -184,11 +188,11 @@ function Part1({ onPractice, loading, feedback }: { onPractice(target: string, a
 
         <div className="flex max-w-full flex-wrap justify-center gap-2 mt-6">
           <button onClick={() => setQIdx(i => Math.max(0, i - 1))} disabled={qIdx === 0}
-                  className="btn-ghost disabled:opacity-40">← Prev</button>
+                  className="btn-ghost disabled:opacity-40">{t('ui.tst.prev')}</button>
           <HoldToSpeak mic={mic} onPractice={audio => onPractice(question, audio)} loading={loading} feedback={feedback} />
           <button onClick={() => setQIdx(i => Math.min(topic.questions.length - 1, i + 1))}
                   disabled={qIdx === topic.questions.length - 1}
-                  className="btn-ghost disabled:opacity-40">Next →</button>
+                  className="btn-ghost disabled:opacity-40">{t('ui.tst.next')}</button>
         </div>
       </div>
     </div>
@@ -198,6 +202,7 @@ function Part1({ onPractice, loading, feedback }: { onPractice(target: string, a
 // ───────────────────────── Part 2 ─────────────────────────
 
 function Part2({ onPractice, loading, feedback }: { onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+  const { t } = useTranslation();
   const p2 = SPEAKING_TEST.part2;
   const [phase, setPhase] = useState<'idle' | 'prep' | 'speak' | 'done'>('idle');
   const [seconds, setSeconds] = useState(p2.prepSec);
@@ -245,8 +250,8 @@ function Part2({ onPractice, loading, feedback }: { onPractice(target: string, a
       <div className="flex-1 flex flex-col items-center justify-center text-center">
         {phase === 'idle' && (
           <>
-            <p className="text-slate-300 mb-4">You'll have <b>1 minute</b> to prepare, then <b>1–2 minutes</b> to speak.</p>
-            <button className="btn-mint" onClick={start}>Start Part 2</button>
+            <p className="text-slate-300 mb-4"><Trans i18nKey="ui.tst.prepare" components={{ b: <b /> }} /></p>
+            <button className="btn-mint" onClick={start}>{t('ui.tst.startPart2')}</button>
             {micError && <p className="mt-3 text-xs text-rose-300">{micError}</p>}
           </>
         )}
@@ -283,6 +288,7 @@ function Part2({ onPractice, loading, feedback }: { onPractice(target: string, a
 // ───────────────────────── Part 3 ─────────────────────────
 
 function Part3({ onPractice, loading, feedback }: { onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+  const { t } = useTranslation();
   const [qIdx, setQIdx] = useState(0);
   const mic = useAudioRecorder();
   const p3 = SPEAKING_TEST.part3;
@@ -297,10 +303,10 @@ function Part3({ onPractice, loading, feedback }: { onPractice(target: string, a
 
         <div className="flex gap-2 mt-6 flex-wrap justify-center">
           <button onClick={() => setQIdx(i => Math.max(0, i - 1))} disabled={qIdx === 0}
-                  className="btn-ghost disabled:opacity-40">← Prev</button>
+                  className="btn-ghost disabled:opacity-40">{t('ui.tst.prev')}</button>
           <HoldToSpeak mic={mic} onPractice={audio => onPractice(q, audio)} loading={loading} feedback={feedback} />
           <button onClick={() => setQIdx(i => Math.min(p3.questions.length - 1, i + 1))} disabled={qIdx === p3.questions.length - 1}
-                  className="btn-ghost disabled:opacity-40">Next →</button>
+                  className="btn-ghost disabled:opacity-40">{t('ui.tst.next')}</button>
         </div>
       </div>
     </div>
@@ -310,6 +316,7 @@ function Part3({ onPractice, loading, feedback }: { onPractice(target: string, a
 // ───────────────────────── Hold-to-speak orb ─────────────────────────
 
 function HoldToSpeak({ mic, onPractice, loading }: { mic: ReturnType<typeof useAudioRecorder>; onPractice(audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+  const { t } = useTranslation();
   const [holding, setHolding] = useState(false);
   const timerRef = useRef<number | null>(null);
   const { start: startRecording, stop: stopRecording, error: micError } = mic;
@@ -355,7 +362,7 @@ function HoldToSpeak({ mic, onPractice, loading }: { mic: ReturnType<typeof useA
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0"/><path d="M12 18v3"/>
         </svg>
-        {loading ? 'Analysing…' : holding ? 'Recording…' : 'Hold to Speak'}
+        {loading ? t('test.analysing') : holding ? t('test.recording') : t('test.holdToSpeak')}
       </button>
       {micError && <p className="text-xs text-rose-300">{micError}</p>}
     </div>
@@ -365,20 +372,21 @@ function HoldToSpeak({ mic, onPractice, loading }: { mic: ReturnType<typeof useA
 // ───────────────────────── Feedback card ─────────────────────────
 
 function FeedbackCard({ fb }: { fb: PartFeedback }) {
+  const { t } = useTranslation();
   const band = +((fb.accuracy + fb.fluency + fb.pronunciation) / 300 * 9).toFixed(1);
   return (
     <>
       <div className="rounded-2xl p-4 border border-cosmic-mint/40 bg-cosmic-mint/10">
-        <p className="text-xs text-slate-300/80">Estimated band</p>
+        <p className="text-xs text-slate-300/80">{t('test.estimatedBandLabel')}</p>
         <p className="text-3xl font-extrabold text-white">{band.toFixed(1)}</p>
       </div>
       <div className="flex gap-2 flex-wrap">
-        <MetricRing value={fb.accuracy} label="Accuracy" color="blue" />
-        <MetricRing value={fb.fluency} label="Fluency" color="green" />
-        <MetricRing value={fb.pronunciation} label="Pronunciation" color="green" />
+        <MetricRing value={fb.accuracy} label={t('test.accuracy')} color="blue" />
+        <MetricRing value={fb.fluency} label={t('test.fluency')} color="green" />
+        <MetricRing value={fb.pronunciation} label={t('test.pronunciation')} color="green" />
       </div>
       <div className="glass-soft rounded-2xl p-3 text-sm text-slate-200">
-        <p className="font-bold text-white mb-1">Tip</p>
+        <p className="font-bold text-white mb-1">{t('test.feedbackTip')}</p>
         {fb.tip}
       </div>
     </>
@@ -386,11 +394,12 @@ function FeedbackCard({ fb }: { fb: PartFeedback }) {
 }
 
 function Placeholder() {
+  const { t } = useTranslation();
   return (
     <div className="rounded-2xl p-6 text-center text-slate-300/70 border border-white/8 bg-white/[0.03]">
       <p className="text-3xl mb-2">🎤</p>
-      <p className="text-sm">Tap <b>Hold to Speak</b> to record up to 30 seconds.</p>
-      <p className="text-xs text-slate-400 mt-2">Tilmo will give per-axis scores and a coaching tip.</p>
+      <p className="text-sm">{t('ui.tst.tapHold')}</p>
+      <p className="text-xs text-slate-400 mt-2">{t('ui.tst.perAxis')}</p>
     </div>
   );
 }

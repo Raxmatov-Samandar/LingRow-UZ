@@ -1,5 +1,6 @@
 import { BookOpen, Headphones, Mic, PenLine, Sparkles, type LucideIcon } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Cosmos }   from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar }   from '@/components/layout/Topbar';
@@ -7,12 +8,12 @@ import { tutor }    from '@/lib/api';
 import { useTutor, type TutorSection } from '@/store/tutor';
 import { useActivity, computeWeeklyStats, summaryForAi as buildSummary } from '@/store/activity';
 
-const SECTIONS: { id: TutorSection; label: string; Icon: LucideIcon }[] = [
-  { id: 'general',   label: 'General',   Icon: Sparkles },
-  { id: 'listening', label: 'Listening', Icon: Headphones },
-  { id: 'reading',   label: 'Reading',   Icon: BookOpen },
-  { id: 'writing',   label: 'Writing',   Icon: PenLine },
-  { id: 'speaking',  label: 'Speaking',  Icon: Mic },
+const SECTIONS: { id: TutorSection; Icon: LucideIcon }[] = [
+  { id: 'general',   Icon: Sparkles },
+  { id: 'listening', Icon: Headphones },
+  { id: 'reading',   Icon: BookOpen },
+  { id: 'writing',   Icon: PenLine },
+  { id: 'speaking',  Icon: Mic },
 ];
 
 const QUICK_PROMPTS: Record<TutorSection, string[]> = {
@@ -24,6 +25,7 @@ const QUICK_PROMPTS: Record<TutorSection, string[]> = {
 };
 
 export function AiTutor() {
+  const { t } = useTranslation();
   const { messages, section, isThinking, setSection, addMessage, setThinking, reset } = useTutor();
   const [input, setInput] = useState('');
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -42,15 +44,12 @@ export function AiTutor() {
         stats.writingsGraded + stats.speakingsPractised > 0;
 
       const greeting = hasActivity
-        ? `G'day! 👋 I'm **Tilmo** — and I've already peeked at your activity. *Tut-tut, no privacy in this classroom.* 😏\n\n` +
-          `**This week so far:** ${stats.lessonsDone} lessons, ${stats.vocabReviewed} vocab reviews, ${stats.quizzesTaken} quizzes` +
-          (stats.avgQuizScore != null ? ` (avg **${stats.avgQuizScore}%**)` : '') +
-          (stats.bestBand != null ? `, best estimated band **${stats.bestBand.toFixed(1)}**` : '') + `.\n\n` +
-          `Want me to **diagnose your weakest area**, **build a 7-day plan**, or just **chat**? Pick a quick prompt on the left or ask me anything.`
-        : `G'day! I'm **Tilmo** — your IELTS coach. 👋\n\n` +
-          `I scored Band 9.0 across all four sections (yes, it's annoying, I know).\n\n` +
-          `Pick a section above, paste an essay, ask why your last test went sideways, or just say *"surprise me"*. We'll get you to that target band.\n\n` +
-          `What are we working on today?`;
+        ? t('ui.tutor.greetActiveIntro') + '\n\n' +
+          t('ui.tutor.weekSummary', { lessons: stats.lessonsDone, vocab: stats.vocabReviewed, quizzes: stats.quizzesTaken }) +
+          (stats.avgQuizScore != null ? t('ui.tutor.weekAvg', { avg: stats.avgQuizScore }) : '') +
+          (stats.bestBand != null ? t('ui.tutor.weekBest', { band: stats.bestBand.toFixed(1) }) : '') + '.\n\n' +
+          t('ui.tutor.greetActiveOutro')
+        : t('ui.tutor.greetNew');
 
       addMessage({ role: 'assistant', content: greeting });
     }
@@ -92,7 +91,7 @@ export function AiTutor() {
       const res = await tutor.chat(history, section === 'general' ? undefined : section);
       addMessage({ role: 'assistant', content: res.reply });
     } catch (e) {
-      addMessage({ role: 'assistant', content: `Hmm, I lost my train of thought (${(e as Error).message}). Try again in a moment.` });
+      addMessage({ role: 'assistant', content: t('ui.tutor.lostThought', { msg: (e as Error).message }) });
     } finally {
       setThinking(false);
     }
@@ -102,12 +101,12 @@ export function AiTutor() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle="Tilmo" bannerSubtitle="Your AI IELTS coach — Band 9.0, all 4 sections" />
+        <Topbar variant="banner" bannerTitle="Tilmo" bannerSubtitle={t('tutor.subtitle')} />
 
         <section className="flex-1 grid lg:grid-cols-[280px_1fr] grid-cols-1 gap-3 lg:gap-5 min-h-0 lg:overflow-hidden overflow-y-auto">
           {/* Left rail — sections + quick prompts */}
           <aside className="glass-panel p-4 flex flex-col gap-3 overflow-auto">
-            <p className="text-[11px] tracking-[0.2em] text-slate-400 px-1">SECTION</p>
+            <p className="text-[11px] tracking-[0.2em] text-slate-400 px-1">{t('tutor.section')}</p>
             <div className="flex flex-col gap-1.5">
               {SECTIONS.map(s => (
                 <button key={s.id} onClick={() => setSection(s.id)}
@@ -115,12 +114,12 @@ export function AiTutor() {
                                     ${section === s.id
                                       ? 'bg-cosmic-mint/15 border border-cosmic-mint/40 text-cosmic-mint'
                                       : 'border border-white/5 text-slate-300 hover:bg-white/[0.04]'}`}>
-                  <s.Icon size={17} strokeWidth={1.8} className="shrink-0" aria-hidden="true" /> {s.label}
+                  <s.Icon size={17} strokeWidth={1.8} className="shrink-0" aria-hidden="true" /> {t(`tutor.sections.${s.id}`)}
                 </button>
               ))}
             </div>
 
-            <p className="text-[11px] tracking-[0.2em] text-slate-400 px-1 mt-2">QUICK PROMPTS</p>
+            <p className="text-[11px] tracking-[0.2em] text-slate-400 px-1 mt-2">{t('tutor.quickPrompts')}</p>
             <div className="flex flex-col gap-1.5">
               {QUICK_PROMPTS[section].map(q => (
                 <button key={q} onClick={() => send(q)}
@@ -132,7 +131,7 @@ export function AiTutor() {
 
             <button onClick={reset}
                     className="mt-auto text-xs text-slate-400 hover:text-rose-300 transition">
-              ↻ Clear conversation
+              {t('tutor.clearChat')}
             </button>
           </aside>
 
@@ -155,17 +154,17 @@ export function AiTutor() {
                     if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(input); }
                   }}
                   rows={2}
-                  placeholder={`Ask Tilmo about ${section === 'general' ? 'IELTS' : section}…  (Enter to send · Shift+Enter for newline)`}
+                  placeholder={`${t('tutor.inputPlaceholder')} ${section === 'general' ? 'IELTS' : t(`tutor.sections.${section}`)}…  ${t('tutor.inputHint')}`}
                   className="flex-1 resize-none bg-white/[0.04] border border-white/10 rounded-2xl px-4 py-3 text-sm text-white placeholder:text-slate-400 outline-none focus:border-cosmic-mint/50 focus:ring-2 focus:ring-cosmic-mint/20"
                 />
                 <button type="submit"
                         disabled={!input.trim() || isThinking}
                         className="btn-mint h-12 px-6 shrink-0 disabled:opacity-40 disabled:cursor-not-allowed">
-                  {isThinking ? '…' : 'Send →'}
+                  {isThinking ? '…' : t('tutor.send')}
                 </button>
               </div>
               <p className="mt-2 text-[10px] text-slate-500 text-center">
-                AI replies can be wrong. Always cross-check band predictions with a real Cambridge mock.
+                {t('tutor.disclaimer')}
               </p>
             </form>
           </div>
@@ -200,12 +199,13 @@ function Bubble({ role, content }: { role: 'user' | 'assistant'; content: string
 }
 
 function Thinking() {
+  const { t } = useTranslation();
   return (
     <div className="flex gap-3">
       <ProfAvatar />
       <div className="rounded-2xl rounded-tl-sm px-4 py-3 bg-white/[0.05] border border-white/10 text-slate-300 text-sm flex items-center gap-1.5">
         <Dot delay="0s" /><Dot delay=".15s" /><Dot delay=".3s" />
-        <span className="ml-1 text-xs text-slate-400 italic">Tilmo is thinking…</span>
+        <span className="ml-1 text-xs text-slate-400 italic">{t('tutor.thinking')}</span>
       </div>
     </div>
   );

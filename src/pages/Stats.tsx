@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
+import { getLang } from '@/i18n';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
@@ -11,14 +12,13 @@ import { BarChart, Bar, ResponsiveContainer, XAxis, YAxis, AreaChart, Area } fro
 import { useActivity, computeWeeklyStats, type ActivityEvent, type ActivityKind } from '@/store/activity';
 import { useProgress } from '@/store/progress';
 
-const DAY_LABELS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const ANY_ACTIVITY: ActivityKind[] = ['lesson_completed', 'quiz_submitted', 'writing_submitted', 'speaking_practiced', 'vocab_reviewed'];
 
 /** Real per-day counts for the given event kinds, oldest → newest, `days` long. */
 function dayBuckets(events: ActivityEvent[], kinds: ActivityKind[], days: number) {
   const buckets = Array.from({ length: days }, (_, i) => {
     const d = new Date(Date.now() - (days - 1 - i) * 86_400_000);
-    return { key: d.toISOString().slice(0, 10), day: DAY_LABELS[d.getDay()], v: 0 };
+    return { key: d.toISOString().slice(0, 10), day: new Intl.DateTimeFormat(getLang(), { weekday: 'short' }).format(d), v: 0 };
   });
   const byKey = new Map(buckets.map(b => [b.key, b]));
   for (const e of events) {
@@ -176,8 +176,8 @@ export function Stats() {
                            border: '1px solid rgba(255,215,120,0.45)',
                            boxShadow: 'inset 0 2px 0 rgba(255,255,255,0.3), 0 8px 22px rgba(0,0,0,0.35)',
                          }}>{b.icon}</div>
-                    <p className="text-xs font-bold text-white">{b.name}</p>
-                    <p className="text-[10px] text-slate-400">{b.description}</p>
+                    <p className="text-xs font-bold text-white">{t(`ui.badge.${b.id}`, { defaultValue: b.name })}</p>
+                    <p className="text-[10px] text-slate-400">{t(`ui.badge.${b.id}_d`, { defaultValue: b.description })}</p>
                   </div>
                 ))}
               </div>
