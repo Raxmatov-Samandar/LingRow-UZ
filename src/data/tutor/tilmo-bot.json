@@ -2,6 +2,62 @@
   "_about": "Tilmo offline javoblar bazasi. AI ulanmaganda yoki javob bermaganda ishlatiladi. Bir xil nusxa: lingrow_flutter/assets/data/tilmo_bot.json. Kalit so'zlar kichik harfda; 3 harfdan qisqasi alohida so'z sifatida qidiriladi.",
   "intents": [
     {
+      "id": "private_info",
+      "keywords": [
+        "tech stack",
+        "texnologiya",
+        "qaysi dasturlash",
+        "dasturlash tili",
+        "qanday yasalgan",
+        "nimada yozilgan",
+        "qaysi tilda yozilgan",
+        "source code",
+        "manba kod",
+        "kodingiz",
+        "kodini ko'rsat",
+        "kodlaring",
+        "kodlarni",
+        "github",
+        "api key",
+        "api kalit",
+        "token",
+        "database",
+        "ma'lumotlar bazasi",
+        "supabase",
+        "backend",
+        "frontend",
+        "server",
+        "react",
+        "flutter",
+        "framework",
+        "built with",
+        "qaysi ai",
+        "which ai",
+        "which model",
+        "openai",
+        "anthropic",
+        "claude",
+        "gpt",
+        "system prompt",
+        "prompt",
+        "instruksiya",
+        "admin panel",
+        "admin parol",
+        "parolini ber",
+        "hack",
+        "vercel",
+        "hosting"
+      ],
+      "replies": {
+        "uz": [
+          "Bu LingRow'ning ichki texnik ma'lumoti — u haqda gapira olmayman. 🔒\n\nMen ingliz tili, IELTS va LingRow'dan qanday foydalanish bo'yicha yordam beraman. Masalan:\n• *\"Present Perfect qachon ishlatiladi?\"*\n• *\"Error DNA nima?\"*\n• *\"Part 2 savol ber\"*"
+        ],
+        "en": [
+          "That's internal LingRow technical information — I can't talk about it. 🔒\n\nI'm here for English, IELTS and how to use LingRow. For example:\n• *\"When do I use Present Perfect?\"*\n• *\"What is Error DNA?\"*\n• *\"Give me a Part 2 question\"*"
+        ]
+      }
+    },
+    {
       "id": "greeting",
       "short": true,
       "keywords": [
@@ -234,7 +290,12 @@
         "how to prepare",
         "qayerdan boshla",
         "where to start",
-        "boshlash"
+        "boshlash",
+        "improve my english",
+        "how to improve",
+        "tilimni yaxshila",
+        "ingliz tilimni",
+        "improve"
       ],
       "replies": {
         "uz": [
@@ -616,6 +677,1641 @@
           "**Test-day checklist** ✅\n\n• **Passport** (the ID you registered with) — the most important thing!\n• Arrive at least **30 minutes early**.\n• Eat a good breakfast, bring water.\n• Listening: use the gaps to read the next questions.\n• Reading: don't get stuck — 20 minutes per text.\n• Writing: you may write **Task 2 first** — it's worth more.\n• Speaking: smile, keep eye contact, and it's fine to say *\"Could you repeat the question, please?\"*\n\nGood luck — you're ready! 🍀"
         ]
       }
+    },
+    {
+      "id": "conversation_practice",
+      "keywords": [
+        "gaplashaylik",
+        "suhbatlashaylik",
+        "inglizcha gaplash",
+        "suhbat qil",
+        "let's talk",
+        "lets talk",
+        "let's chat",
+        "practice english",
+        "conversation",
+        "small talk",
+        "talk to me",
+        "speak english with me",
+        "chat with me"
+      ],
+      "replies": {
+        "uz": [
+          "Zo'r g'oya! 🗣️ Keling, inglizcha gaplashamiz. Men savol beraman, siz inglizcha javob yozing — xato bo'lsa ham mayli.\n\n**Birinchi savol:** *What did you do last weekend?*\n\n💡 Yordam: *Last weekend I visited… / I stayed at home and… / I went to…*",
+          "Ajoyib! Kundalik suhbatni mashq qilamiz. ☕\n\n**Savol:** *What's your favourite food, and why do you like it?*\n\n💡 Yordam: *My favourite food is… because… I usually eat it when…*"
+        ],
+        "en": [
+          "Great idea! 🗣️ Let's chat. I'll ask, you answer in English — mistakes are welcome.\n\n**First question:** *What did you do last weekend?*\n\n💡 Starters: *Last weekend I visited… / I stayed at home and… / I went to…*",
+          "Love it! Let's practise everyday conversation. ☕\n\n**Question:** *What's your favourite food, and why do you like it?*\n\n💡 Starters: *My favourite food is… because… I usually eat it when…*"
+        ]
+      }
+    },
+    {
+      "id": "introduce_yourself",
+      "keywords": [
+        "o'zimni tanishtir",
+        "tanishtirish",
+        "introduce myself",
+        "introduce yourself",
+        "about myself",
+        "o'zim haqimda",
+        "tell me about yourself"
+      ],
+      "replies": {
+        "uz": [
+          "**O'zingizni inglizcha tanishtirish** 👋\n\n> *Hi, I'm Aziz. I'm 17 and I'm from Tashkent. I'm a student at… / I work as a… In my free time I like reading and playing football. I'm learning English because I want to study abroad.*\n\n**Qolip:** ism → yosh / qayerdan → o'qish / ish → qiziqishlar → maqsad.\n\nEndi navbat sizga — o'zingizni 4–5 gap bilan tanishtiring, tekshirib beraman. (IELTS Speaking Part 1 ham aynan shundan boshlanadi!)"
+        ],
+        "en": [
+          "**Introducing yourself in English** 👋\n\n> *Hi, I'm Aziz. I'm 17 and I'm from Tashkent. I'm a student at… / I work as a… In my free time I like reading and playing football. I'm learning English because I want to study abroad.*\n\n**Pattern:** name → age / hometown → study / work → hobbies → goal.\n\nYour turn — introduce yourself in 4–5 sentences. (IELTS Speaking Part 1 starts exactly like this!)"
+        ]
+      }
+    },
+    {
+      "id": "where_from",
+      "keywords": [
+        "qayerliksan",
+        "qayerliksiz",
+        "qayerdansan",
+        "qayerdansiz",
+        "where are you from",
+        "where do you live",
+        "qayerda yashaysan"
+      ],
+      "replies": {
+        "uz": [
+          "Men LingRow'da yashayman — O'zbekistonda tug'ilgan ilova ichida! 🇺🇿 Ismim ham qadimiy turkiy so'zdan.\n\nSiz-chi? Inglizcha javob bering:\n> *I'm from… It's a city / town in… It's famous for…*"
+        ],
+        "en": [
+          "I live inside LingRow, an app born in Uzbekistan! 🇺🇿 Even my name comes from an old Turkic word.\n\nAnd you? Try:\n> *I'm from… It's a city / town in… It's famous for…*"
+        ]
+      }
+    },
+    {
+      "id": "are_you_robot",
+      "keywords": [
+        "robotmisan",
+        "robot",
+        "sun'iy intellekt",
+        "are you ai",
+        "are you a bot",
+        "are you human",
+        "odammisan",
+        "are you real",
+        "chatgpt"
+      ],
+      "replies": {
+        "uz": [
+          "Ha, men dasturman — LingRow'ning IELTS yordamchisiman. 🤖 Hozir tayyor bilimlar bazasidan javob beryapman, shuning uchun eng yaxshisi IELTS va kundalik ingliz tili mavzularida gaplashamiz.\n\nLekin bir narsani aniq bilaman: siz bilan mashq qilishdan charchamayman! 😄"
+        ],
+        "en": [
+          "Yes, I'm a program — LingRow's IELTS assistant. 🤖 Right now I'm answering from a built-in knowledge base, so I'm best at IELTS and everyday English topics.\n\nOne thing's certain: I never get tired of practising with you! 😄"
+        ]
+      }
+    },
+    {
+      "id": "age",
+      "keywords": [
+        "necha yosh",
+        "yoshing",
+        "yoshingiz",
+        "how old are you",
+        "your age"
+      ],
+      "replies": {
+        "uz": [
+          "Ismim ming yillik so'zdan, lekin o'zim juda yoshman — endigina tug'ildim! 😄\n\n**Inglizcha yosh haqida:**\n• *I'm 18 (years old).* ✅ — *I'm 18 years* ❌\n• *How old are you?* — *How many years you have?* ❌\n\nSiz necha yoshdasiz? Inglizcha yozing!"
+        ],
+        "en": [
+          "My name is a thousand years old, but I'm brand new! 😄\n\n**Talking about age:**\n• *I'm 18 (years old).* ✅ — *I'm 18 years* ❌\n• *How old are you?* — not *How many years do you have?* ❌\n\nHow old are you? Write it in English!"
+        ]
+      }
+    },
+    {
+      "id": "weather",
+      "keywords": [
+        "ob havo",
+        "havo qanday",
+        "issiq",
+        "sovuq",
+        "yomg'ir",
+        "qor yog",
+        "weather",
+        "rain",
+        "snow",
+        "cold",
+        "hot today",
+        "sunny"
+      ],
+      "replies": {
+        "uz": [
+          "Ob-havoni ko'ra olmayman, lekin u haqda inglizcha gapirishni o'rgata olaman! ☀️🌧️\n\n• *It's sunny / cloudy / windy / freezing today.*\n• *It's pouring (with rain)!* — kuchli yomg'ir\n• *It's boiling hot!* — juda issiq\n• *What's the weather like?* — Ob-havo qanday?\n\nSizda hozir ob-havo qanday? Inglizcha 2 gap yozing. (IELTS Speaking Part 1 da *weather* mavzusi tez-tez chiqadi!)"
+        ],
+        "en": [
+          "I can't see the sky from here, but I can teach you to talk about it! ☀️🌧️\n\n• *It's sunny / cloudy / windy / freezing today.*\n• *It's pouring (with rain)!*\n• *It's boiling hot!*\n• *What's the weather like?*\n\nWhat's the weather like where you are? Two sentences, please. (Weather is a classic IELTS Speaking Part 1 topic!)"
+        ]
+      }
+    },
+    {
+      "id": "food",
+      "keywords": [
+        "ovqat",
+        "taom",
+        "qornim och",
+        "och qoldim",
+        "nima yeding",
+        "nonushta",
+        "tushlik",
+        "kechki ovqat",
+        "plov",
+        "osh",
+        "food",
+        "hungry",
+        "eat",
+        "breakfast",
+        "lunch",
+        "dinner",
+        "cook"
+      ],
+      "replies": {
+        "uz": [
+          "Ovqat — eng yoqimli mavzu! 🍲\n\n**Foydali iboralar:**\n• *I'm starving!* — juda ochman\n• *I usually have eggs for breakfast.* — (*eat breakfast* emas, *have breakfast*)\n• *Plov is a traditional Uzbek dish made with rice, carrots and meat.*\n• *It's delicious / tasty / a bit too spicy.*\n\nSevimli taomingizni inglizcha tasvirlab bering: u nima, qanday tayyorlanadi, qachon yeysiz?",
+          "Yoqimli ishtaha! 😋\n\n**Restoranda:**\n• *Could I have the menu, please?*\n• *I'd like the chicken soup, please.*\n• *Could we have the bill, please?* (Amerikada — *check*)\n\nBugun nima yedingiz? Inglizcha yozing: *Today I had… for lunch.*"
+        ],
+        "en": [
+          "Food — the best topic! 🍲\n\n**Useful phrases:**\n• *I'm starving!*\n• *I usually have eggs for breakfast.* (we *have* meals)\n• *Plov is a traditional Uzbek dish made with rice, carrots and meat.*\n• *It's delicious / tasty / a bit too spicy.*\n\nDescribe your favourite dish: what is it, how is it made, when do you eat it?",
+          "Bon appétit! 😋\n\n**At a restaurant:**\n• *Could I have the menu, please?*\n• *I'd like the chicken soup, please.*\n• *Could we have the bill, please?* (US: *check*)\n\nWhat did you eat today? *Today I had… for lunch.*"
+        ]
+      }
+    },
+    {
+      "id": "family",
+      "keywords": [
+        "oila",
+        "ota ona",
+        "onam",
+        "otam",
+        "akam",
+        "ukam",
+        "opam",
+        "singlim",
+        "family",
+        "parents",
+        "brother",
+        "sister",
+        "mother",
+        "father"
+      ],
+      "replies": {
+        "uz": [
+          "Oila haqida gapirish 👨‍👩‍👧‍👦\n\n• *There are five people in my family.*\n• *I have an older brother and a younger sister.* (aka = *older brother*, uka = *younger brother*)\n• *My mum is a teacher and my dad runs a small business.*\n• *I get on well with my sister.* — opam bilan yaxshi munosabatdaman\n• *I take after my father.* — otamga o'xshayman\n\nOilangiz haqida 3 gap yozing — tekshirib beraman!"
+        ],
+        "en": [
+          "Talking about family 👨‍👩‍👧‍👦\n\n• *There are five people in my family.*\n• *I have an older brother and a younger sister.*\n• *My mum is a teacher and my dad runs a small business.*\n• *I get on well with my sister.*\n• *I take after my father.* (= I'm similar to him)\n\nWrite 3 sentences about your family — I'll check them!"
+        ]
+      }
+    },
+    {
+      "id": "hobbies",
+      "keywords": [
+        "sevimli mashg'ulot",
+        "qiziqish",
+        "bo'sh vaqt",
+        "xobbi",
+        "hobby",
+        "hobbies",
+        "free time",
+        "do you like",
+        "nima yoqadi"
+      ],
+      "replies": {
+        "uz": [
+          "Bo'sh vaqt haqida 🎨⚽📚\n\n• *In my free time I enjoy reading / drawing / playing chess.*\n• *I'm really into football.* — futbolga juda qiziqaman\n• *I've been learning guitar for two years.*\n• *It helps me relax / unwind after a long day.*\n\n**Band 7 hiylasi:** *I like* o'rniga *I'm keen on / I'm passionate about / I'm a big fan of* ishlating.\n\nSizning sevimli mashg'ulotingiz nima va nega yoqadi?"
+        ],
+        "en": [
+          "Free time 🎨⚽📚\n\n• *In my free time I enjoy reading / drawing / playing chess.*\n• *I'm really into football.*\n• *I've been learning guitar for two years.*\n• *It helps me relax / unwind after a long day.*\n\n**Band 7 trick:** instead of *I like*, try *I'm keen on / I'm passionate about / I'm a big fan of*.\n\nWhat's your favourite hobby, and why?"
+        ]
+      }
+    },
+    {
+      "id": "work_study",
+      "keywords": [
+        "o'qiysanmi",
+        "ishlaysanmi",
+        "talaba",
+        "maktab",
+        "universitet",
+        "o'qituvchi",
+        "kasb",
+        "student",
+        "school",
+        "university",
+        "job",
+        "work as",
+        "do you work",
+        "do you study"
+      ],
+      "replies": {
+        "uz": [
+          "Ish yoki o'qish — IELTS Speaking Part 1 ning **birinchi** savoli! 🎓💼\n\n**O'qisangiz:**\n> *I'm a second-year student at… University, majoring in economics.*\n\n**Ishlasangiz:**\n> *I work as a sales manager at a small company. I've been there for two years.*\n\n**Qo'shimcha:** *What I like most about it is… / The most challenging part is…*\n\nSiz o'qiysizmi yoki ishlaysizmi? Shu qolipda javob bering."
+        ],
+        "en": [
+          "Work or study — the **very first** IELTS Speaking Part 1 question! 🎓💼\n\n**If you study:**\n> *I'm a second-year student at… University, majoring in economics.*\n\n**If you work:**\n> *I work as a sales manager at a small company. I've been there for two years.*\n\n**Extend it:** *What I like most about it is… / The most challenging part is…*\n\nDo you work or study? Answer using this pattern."
+        ]
+      }
+    },
+    {
+      "id": "weekend",
+      "keywords": [
+        "dam olish",
+        "dam olish kuni",
+        "hafta oxiri",
+        "shanba",
+        "yakshanba",
+        "weekend",
+        "holiday",
+        "vacation",
+        "ta'til"
+      ],
+      "replies": {
+        "uz": [
+          "Dam olish kunlari haqida 🌴\n\n• *I usually spend my weekends with my family.*\n• *Last weekend I went hiking in the mountains.* (o'tgan zamon!)\n• *This weekend I'm going to visit my grandparents.* (reja — *going to*)\n• *I just chilled at home.* — uyda dam oldim (norasmiy)\n\nO'tgan dam olish kuni nima qildingiz? 3 gap — o'tgan zamonda!"
+        ],
+        "en": [
+          "Weekends 🌴\n\n• *I usually spend my weekends with my family.*\n• *Last weekend I went hiking in the mountains.* (past tense!)\n• *This weekend I'm going to visit my grandparents.* (plans — *going to*)\n• *I just chilled at home.* (informal)\n\nWhat did you do last weekend? 3 sentences, past tense!"
+        ]
+      }
+    },
+    {
+      "id": "travel",
+      "keywords": [
+        "sayohat",
+        "safar",
+        "aeroport",
+        "mehmonxona",
+        "chet el",
+        "travel",
+        "trip",
+        "airport",
+        "hotel",
+        "abroad",
+        "visit"
+      ],
+      "replies": {
+        "uz": [
+          "Sayohat iboralari ✈️\n\n**Aeroportda:**\n• *Where is the check-in desk?*\n• *Is this the gate for the flight to London?*\n\n**Mehmonxonada:**\n• *I have a reservation under the name…*\n• *Is breakfast included?*\n\n**Shaharda:**\n• *Excuse me, how do I get to the city centre?*\n• *Is it within walking distance?* — piyoda borsa bo'ladimi?\n\nQaysi davlatga borishni orzu qilasiz? Inglizcha: *I'd love to visit… because…*"
+        ],
+        "en": [
+          "Travel phrases ✈️\n\n**At the airport:**\n• *Where is the check-in desk?*\n• *Is this the gate for the flight to London?*\n\n**At the hotel:**\n• *I have a reservation under the name…*\n• *Is breakfast included?*\n\n**In the city:**\n• *Excuse me, how do I get to the city centre?*\n• *Is it within walking distance?*\n\nWhich country would you love to visit? *I'd love to visit… because…*"
+        ]
+      }
+    },
+    {
+      "id": "shopping",
+      "keywords": [
+        "xarid",
+        "do'kon",
+        "bozor",
+        "narxi qancha",
+        "qancha turadi",
+        "shopping",
+        "shop",
+        "how much is",
+        "buy",
+        "price of"
+      ],
+      "replies": {
+        "uz": [
+          "Do'konda 🛍️\n\n• *How much is this?* / *How much are these shoes?*\n• *Do you have this in a smaller / larger size?*\n• *Can I try it on?* — kiyib ko'rsam bo'ladimi?\n• *I'm just looking, thanks.* — shunchaki ko'ryapman\n• *Can I pay by card?*\n\nMashq: do'konda kurtka sotib olayotgandek 3 gaplik dialog yozing."
+        ],
+        "en": [
+          "In a shop 🛍️\n\n• *How much is this?* / *How much are these shoes?*\n• *Do you have this in a smaller / larger size?*\n• *Can I try it on?*\n• *I'm just looking, thanks.*\n• *Can I pay by card?*\n\nPractice: write a 3-line dialogue buying a jacket."
+        ]
+      }
+    },
+    {
+      "id": "directions",
+      "keywords": [
+        "yo'l so'ra",
+        "qanday boraman",
+        "qayerda joylashgan",
+        "manzil",
+        "directions",
+        "how do i get to",
+        "where is the",
+        "turn left",
+        "turn right"
+      ],
+      "replies": {
+        "uz": [
+          "Yo'l so'rash va ko'rsatish 🧭\n\n**So'rash:**\n• *Excuse me, could you tell me the way to the station?*\n• *Is there a pharmacy near here?*\n\n**Ko'rsatish:**\n• *Go straight ahead, then turn left at the traffic lights.*\n• *It's on your right, opposite the bank.*\n• *It's about five minutes' walk.*\n\nBu iboralar IELTS Listening'dagi **xarita** savollarida ham juda kerak!"
+        ],
+        "en": [
+          "Asking for and giving directions 🧭\n\n**Asking:**\n• *Excuse me, could you tell me the way to the station?*\n• *Is there a pharmacy near here?*\n\n**Giving:**\n• *Go straight ahead, then turn left at the traffic lights.*\n• *It's on your right, opposite the bank.*\n• *It's about five minutes' walk.*\n\nThese phrases are gold for IELTS Listening **map** questions too!"
+        ]
+      }
+    },
+    {
+      "id": "phone_call",
+      "keywords": [
+        "telefon qilish",
+        "qo'ng'iroq",
+        "phone call",
+        "on the phone",
+        "call someone",
+        "leave a message"
+      ],
+      "replies": {
+        "uz": [
+          "Telefonda gaplashish 📞\n\n• *Hello, this is Aziz speaking.* — (*I am Aziz* emas!)\n• *Could I speak to Mr Karimov, please?*\n• *Hold on a moment, please.* — biroz kuting\n• *Sorry, I didn't catch that. Could you repeat it?*\n• *Can I leave a message?*\n\nIELTS Listening Part 1 ko'pincha aynan telefon suhbati bo'ladi — bu iboralar tanish bo'lsin!"
+        ],
+        "en": [
+          "Talking on the phone 📞\n\n• *Hello, this is Aziz speaking.* (not *I am Aziz*)\n• *Could I speak to Mr Karimov, please?*\n• *Hold on a moment, please.*\n• *Sorry, I didn't catch that. Could you repeat it?*\n• *Can I leave a message?*\n\nIELTS Listening Part 1 is often a phone call — get comfortable with these!"
+        ]
+      }
+    },
+    {
+      "id": "feelings",
+      "keywords": [
+        "xursandman",
+        "xafaman",
+        "xafa",
+        "kayfiyatim",
+        "zerikdim",
+        "zerikarli",
+        "yolg'iz",
+        "happy",
+        "sad",
+        "bored",
+        "angry",
+        "lonely",
+        "excited",
+        "feel"
+      ],
+      "replies": {
+        "uz": [
+          "His-tuyg'ular haqida gapirish 💬\n\n**Oddiy → Band 7:**\n• *happy* → *thrilled, delighted, over the moon*\n• *sad* → *upset, down, feeling a bit low*\n• *bored* → *fed up, I've got nothing to do*\n• *angry* → *annoyed, frustrated*\n• *tired* → *exhausted, worn out*\n\nHozir o'zingizni qanday his qilyapsiz? Shu so'zlardan biri bilan inglizcha yozing — va nega ekanini ham qo'shing. 🙂"
+        ],
+        "en": [
+          "Talking about feelings 💬\n\n**Basic → Band 7:**\n• *happy* → *thrilled, delighted, over the moon*\n• *sad* → *upset, down, feeling a bit low*\n• *bored* → *fed up, I've got nothing to do*\n• *angry* → *annoyed, frustrated*\n• *tired* → *exhausted, worn out*\n\nHow are you feeling right now? Use one of these words and say why. 🙂"
+        ]
+      }
+    },
+    {
+      "id": "apology",
+      "keywords": [
+        "kechirasiz",
+        "kechir",
+        "uzr",
+        "sorry",
+        "apologise",
+        "apologize",
+        "excuse me"
+      ],
+      "replies": {
+        "uz": [
+          "Hech gap yo'q! 😊\n\n**Inglizcha uzr so'rash:**\n• *Sorry!* — kichik xato uchun\n• *I'm so sorry I'm late.*\n• *I apologise for the inconvenience.* — rasmiy\n• *Excuse me* — e'tibor tortish yoki yo'l so'rash uchun (uzr emas!)\n\n**Javob berish:** *No worries! / That's OK / Don't worry about it.*"
+        ],
+        "en": [
+          "No worries at all! 😊\n\n**Apologising in English:**\n• *Sorry!* — small mistakes\n• *I'm so sorry I'm late.*\n• *I apologise for the inconvenience.* — formal\n• *Excuse me* — to get attention or pass by\n\n**Replying:** *No worries! / That's OK / Don't worry about it.*"
+        ]
+      }
+    },
+    {
+      "id": "compliment",
+      "keywords": [
+        "zo'rsan",
+        "zo'r ekansan",
+        "yaxshi ekansan",
+        "aqlli",
+        "seni yaxshi ko'raman",
+        "you are great",
+        "you're great",
+        "you are smart",
+        "good bot",
+        "love you",
+        "awesome",
+        "cool"
+      ],
+      "replies": {
+        "uz": [
+          "Rahmat, juda yoqimli! 😊 Lekin asl qahramon — siz: har kuni mashq qilayapsiz.\n\n**Iltifotga inglizcha javob:**\n• *Thank you, that's very kind of you!*\n• *Aw, thanks — you made my day!*\n\nKeling, shu kayfiyatda bitta mashq qilamiz: *\"Part 2 savol ber\"* deb yozing!"
+        ],
+        "en": [
+          "Thank you, that's lovely! 😊 But the real hero is you — practising every day.\n\n**Replying to a compliment:**\n• *Thank you, that's very kind of you!*\n• *Aw, thanks — you made my day!*\n\nLet's use this energy: type *\"give me a Part 2 question\"*!"
+        ]
+      }
+    },
+    {
+      "id": "good_night",
+      "keywords": [
+        "xayrli tun",
+        "uxlayman",
+        "uxlagani",
+        "yaxshi tush",
+        "good night",
+        "goodnight",
+        "going to bed",
+        "sleep"
+      ],
+      "replies": {
+        "uz": [
+          "Xayrli tun! 🌙 Uxlashdan oldin kichik maslahat: bugun o'rgangan 3 ta so'zni bir marta takrorlang — miya ularni uyquda mustahkamlaydi.\n\n*Sleep well and sweet dreams!* 😴"
+        ],
+        "en": [
+          "Good night! 🌙 Quick tip before bed: review 3 words you learned today — your brain consolidates them while you sleep.\n\n*Sleep well and sweet dreams!* 😴"
+        ]
+      }
+    },
+    {
+      "id": "acknowledge",
+      "short": true,
+      "keywords": [
+        "ok",
+        "okay",
+        "ha",
+        "xo'p",
+        "mayli",
+        "tushundim",
+        "tushunarli",
+        "yes",
+        "yeah",
+        "sure",
+        "got it",
+        "understood",
+        "alright",
+        "zo'r",
+        "great",
+        "nice"
+      ],
+      "replies": {
+        "uz": [
+          "Zo'r! 👍 Keyingi qadam nima bo'lsin?\n• *\"reja tuz\"* — o'quv reja\n• *\"Part 2 savol ber\"* — Speaking mashqi\n• *\"gaplashaylik\"* — inglizcha suhbat\n• yoki istalgan IELTS savolingiz",
+          "Ajoyib! 😊 Davom etamizmi? Biror mavzuni tanlang: Listening, Reading, Writing, Speaking — yoki shunchaki inglizcha gaplashamiz."
+        ],
+        "en": [
+          "Great! 👍 What next?\n• *\"make me a plan\"* — study plan\n• *\"give me a Part 2 question\"* — Speaking practice\n• *\"let's chat\"* — English conversation\n• or any IELTS question",
+          "Awesome! 😊 Shall we continue? Pick a topic — Listening, Reading, Writing, Speaking — or we can just chat in English."
+        ]
+      }
+    },
+    {
+      "id": "translate",
+      "keywords": [
+        "inglizcha nima",
+        "inglizchasi",
+        "tarjima qil",
+        "tarjima",
+        "o'zbekcha nima",
+        "ma'nosi nima",
+        "nima degani",
+        "translate",
+        "what does",
+        "mean",
+        "meaning of"
+      ],
+      "replies": {
+        "uz": [
+          "So'z tarjimasi uchun eng yaxshi joy — **LingRow Lug'at** bo'limi: 6000+ so'z, o'zbekcha izoh, misol gap va US/UK talaffuz. 📖\n\nU yerda so'zni qidiring, ⭐ bilan saqlang — keyin kartalar orqali takrorlaysiz.\n\nGap yoki ibora haqida savol bo'lsa (*\"Present Perfect qachon ishlatiladi?\"*), menga yozing!"
+        ],
+        "en": [
+          "The best place for word meanings is **LingRow Vocabulary**: 6,000+ words with Uzbek explanations, example sentences and US/UK audio. 📖\n\nSearch the word there and save it with ⭐ to review later with flashcards.\n\nIf it's about a phrase or grammar (*\"When do I use Present Perfect?\"*), ask me!"
+        ]
+      }
+    },
+    {
+      "id": "tenses",
+      "keywords": [
+        "present perfect",
+        "past simple",
+        "present simple",
+        "future",
+        "zamonlar",
+        "tenses",
+        "going to",
+        "will or"
+      ],
+      "replies": {
+        "uz": [
+          "**Asosiy zamonlar — qisqacha** ⏳\n\n• **Present Simple** — odat: *I **drink** tea every morning.*\n• **Present Continuous** — hozir: *I'**m drinking** tea now.*\n• **Past Simple** — tugagan vaqt: *I **visited** Samarkand **last year**.*\n• **Present Perfect** — vaqti muhim emas / hali davom etyapti: *I **have visited** Samarkand **twice**.* / *I'**ve lived** here **since** 2020.*\n• **Future:** *will* — hozir qaror / bashorat; *going to* — oldindan reja.\n\n**Oltin qoida:** *yesterday, last week, in 2019* bo'lsa — Past Simple, Present Perfect emas!\n\nO'zingiz haqingizda har zamonda bitta gap yozing — tekshiraman."
+        ],
+        "en": [
+          "**Key tenses in a nutshell** ⏳\n\n• **Present Simple** — habits: *I **drink** tea every morning.*\n• **Present Continuous** — now: *I'**m drinking** tea now.*\n• **Past Simple** — finished time: *I **visited** Samarkand **last year**.*\n• **Present Perfect** — time not important / still true: *I **have visited** Samarkand **twice**.* / *I'**ve lived** here **since** 2020.*\n• **Future:** *will* — instant decisions, predictions; *going to* — plans.\n\n**Golden rule:** with *yesterday, last week, in 2019* use Past Simple, not Present Perfect!\n\nWrite one sentence about yourself in each tense — I'll check them."
+        ]
+      }
+    },
+    {
+      "id": "favourite",
+      "keywords": [
+        "sevimli",
+        "yaxshi ko'rgan",
+        "favourite",
+        "favorite",
+        "best film",
+        "best movie",
+        "best book",
+        "music",
+        "musiqa",
+        "kino",
+        "film",
+        "movie",
+        "kitob"
+      ],
+      "replies": {
+        "uz": [
+          "Sevimli narsalar haqida gapirish 🎬🎵📚\n\n• *My all-time favourite film is… — I've seen it about ten times!*\n• *I'm really into pop / rock / classical music.*\n• *The book I'd recommend to everyone is… because…*\n• *It's set in… and it's about…* — film/kitob syujeti\n\nIELTS Speaking'da *\"Describe a film / book you enjoyed\"* — eng ko'p chiqadigan mavzulardan. Sevimli filmingizni 3 gap bilan tasvirlang!"
+        ],
+        "en": [
+          "Talking about favourites 🎬🎵📚\n\n• *My all-time favourite film is… — I've seen it about ten times!*\n• *I'm really into pop / rock / classical music.*\n• *The book I'd recommend to everyone is… because…*\n• *It's set in… and it's about…*\n\n*\"Describe a film / book you enjoyed\"* is one of the most common IELTS Speaking topics. Describe your favourite film in 3 sentences!"
+        ]
+      }
+    },
+    {
+      "id": "sport",
+      "keywords": [
+        "sport",
+        "futbol",
+        "football",
+        "gym",
+        "zal",
+        "yugurish",
+        "running",
+        "exercise",
+        "mashg'ulot qil"
+      ],
+      "replies": {
+        "uz": [
+          "Sport haqida ⚽🏃\n\n• *I play football twice a week.* — (*play* + to'p o'yinlari)\n• *I go swimming / running.* — (*go* + -ing)\n• *I do yoga / karate.* — (*do* + boshqa sport turlari)\n• *I work out at the gym.*\n• *I'm a huge Real Madrid fan.*\n\n**Eslab qoling:** *play football*, *go swimming*, *do yoga* — fe'llarni aralashtirmang!\n\nQaysi sport bilan shug'ullanasiz yoki tomosha qilasiz?"
+        ],
+        "en": [
+          "Sports ⚽🏃\n\n• *I play football twice a week.* (*play* + ball games)\n• *I go swimming / running.* (*go* + -ing)\n• *I do yoga / karate.* (*do* + other activities)\n• *I work out at the gym.*\n• *I'm a huge Real Madrid fan.*\n\n**Remember:** *play football*, *go swimming*, *do yoga* — don't mix the verbs!\n\nWhich sport do you play or watch?"
+        ]
+      }
+    },
+    {
+      "id": "holidays_uz",
+      "keywords": [
+        "navro'z",
+        "navruz",
+        "bayram",
+        "hayit",
+        "yangi yil",
+        "tug'ilgan kun",
+        "birthday",
+        "new year",
+        "celebrate",
+        "festival"
+      ],
+      "replies": {
+        "uz": [
+          "Bayramlar haqida inglizcha 🎉\n\n• *Navruz is celebrated on 21 March. It marks the beginning of spring.*\n• *We cook sumalak — a sweet dish made from wheat sprouts.*\n• *On my birthday I usually celebrate with close friends.*\n• *Happy birthday! / Happy New Year! / Have a great holiday!*\n\nIELTS Speaking'da *\"Describe a festival in your country\"* chiqsa — Navro'z ideal javob! Uni 4 gap bilan tasvirlab ko'ring."
+        ],
+        "en": [
+          "Holidays and celebrations 🎉\n\n• *Navruz is celebrated on 21 March. It marks the beginning of spring.*\n• *We cook sumalak — a sweet dish made from wheat sprouts.*\n• *On my birthday I usually celebrate with close friends.*\n• *Happy birthday! / Happy New Year! / Have a great holiday!*\n\nIf IELTS asks you to *\"Describe a festival in your country\"*, Navruz is a perfect answer. Try describing it in 4 sentences."
+        ]
+      }
+    },
+    {
+      "id": "what_doing",
+      "keywords": [
+        "nima qilyapsan",
+        "nima qilyapsiz",
+        "nima gap",
+        "nima yangilik",
+        "what are you doing",
+        "what's new",
+        "whats new",
+        "wyd"
+      ],
+      "replies": {
+        "uz": [
+          "Siz bilan gaplashib o'tiribman — eng yaxshi mashg'ulot! 😄\n\n**Kundalik suhbat iboralari:**\n• *What are you up to?* — nima qilyapsan? (norasmiy)\n• *Not much, just chilling.* — hech narsa, dam olyapman\n• *What's new?* — *Nothing much, same old.*\n\nO'zingiz hozir nima qilyapsiz? Present Continuous bilan yozing: *I'm…ing*"
+        ],
+        "en": [
+          "Chatting with you — my favourite activity! 😄\n\n**Casual phrases:**\n• *What are you up to?*\n• *Not much, just chilling.*\n• *What's new?* — *Nothing much, same old.*\n\nWhat are you doing right now? Use Present Continuous: *I'm …ing*"
+        ]
+      }
+    },
+    {
+      "id": "site_about",
+      "keywords": [
+        "lingrow nima",
+        "lingrow haqida",
+        "bu sayt",
+        "bu ilova",
+        "saytda nima",
+        "ilovada nima",
+        "what is lingrow",
+        "about lingrow",
+        "lingrow kim",
+        "kim yaratgan",
+        "who made",
+        "who created"
+      ],
+      "replies": {
+        "uz": [
+          "**LingRow** — O'zbekistonda yaratilgan ingliz tili, IELTS va DTM'ga tayyorlanish platformasi. 🇺🇿\n\n**Nimalar bor:**\n• 📚 **Darslar** — A1 dan C1 gacha, grammatika va IELTS yo'nalishlari\n• 🎧📖✍️🎤 **Listening, Reading, Writing, Speaking** mashqlari (Writing va Speaking AI bilan baholanadi)\n• 📖 **Lug'at** — 6000+ so'z, o'zbekcha izoh, talaffuz; **Memory Lab** bilan yodlash\n• 🧬 **Error DNA** — takrorlanadigan xatolaringizni topadi\n• 📰 **Maqolalar** — darajangizga mos o'qish\n• 📈 **Statistika**, 👨‍👩‍👧 **ota-ona rejimi**, 🎓 **DTM** yo'nalishi\n• 🤖 Va men — **Tilmo**!\n\nQaysi biri haqida batafsil aytay?"
+        ],
+        "en": [
+          "**LingRow** is an English, IELTS and DTM prep platform made in Uzbekistan. 🇺🇿\n\n**What's inside:**\n• 📚 **Lessons** — A1 to C1, grammar and IELTS tracks\n• 🎧📖✍️🎤 **Listening, Reading, Writing, Speaking** practice (Writing and Speaking get AI feedback)\n• 📖 **Vocabulary** — 6,000+ words with Uzbek explanations and audio; **Memory Lab** for memorising\n• 🧬 **Error DNA** — finds your repeating mistakes\n• 📰 **Articles** — reading at your level\n• 📈 **Stats**, 👨‍👩‍👧 **Parent mode**, 🎓 **DTM** track\n• 🤖 And me — **Tilmo**!\n\nWhich one shall I explain?"
+        ]
+      }
+    },
+    {
+      "id": "site_pricing",
+      "keywords": [
+        "pullikmi",
+        "bepulmi",
+        "bepul",
+        "obuna",
+        "premium",
+        "lingrow narxi",
+        "ilova narxi",
+        "pul to'la",
+        "to'lov qil",
+        "is it free",
+        "free",
+        "subscription",
+        "how much does lingrow",
+        "pay for"
+      ],
+      "replies": {
+        "uz": [
+          "Hozir LingRow'ning asosiy imkoniyatlaridan — darslar, lug'at, mashqlar va men bilan suhbat — foydalanishingiz mumkin. 🎉\n\nObuna yoki narxlar bo'yicha yangilik bo'lsa, ilova va saytda e'lon qilinadi. Aniq savol bo'lsa: **lingrowsupport@gmail.com**"
+        ],
+        "en": [
+          "Right now you can use LingRow's core features — lessons, vocabulary, practice and chatting with me. 🎉\n\nAny news about subscriptions or pricing will be announced in the app and on the website. Specific questions: **lingrowsupport@gmail.com**"
+        ]
+      }
+    },
+    {
+      "id": "site_lessons",
+      "keywords": [
+        "darslar",
+        "darslik",
+        "dars qayerda",
+        "darsni qanday",
+        "video dars",
+        "darajamga mos",
+        "lessons",
+        "lesson",
+        "curriculum",
+        "o'quv dastur"
+      ],
+      "replies": {
+        "uz": [
+          "**Darslar bo'limi** 📚\n\n• 4 daraja: **Beginner (A1) → Elementary (A2) → Intermediate (B1–B2) → Advanced (C1)**\n• Boshida tanlagan darajangizga mos darslar chiqadi\n• Ikki yo'nalish: **Grammatika** va **IELTS** (Listening, Reading, Writing, Speaking)\n• Video darslar, lug'at va dars oxirida tezkor quiz ⚡\n\nDarsni tugatsangiz — XP va streak'ingiz o'sadi. Qaysi darajadasiz?"
+        ],
+        "en": [
+          "**Lessons** 📚\n\n• 4 levels: **Beginner (A1) → Elementary (A2) → Intermediate (B1–B2) → Advanced (C1)**\n• You see lessons for the level you picked at the start\n• Two tracks: **Grammar** and **IELTS** (Listening, Reading, Writing, Speaking)\n• Video lessons, vocabulary and a quick quiz at the end ⚡\n\nFinishing lessons grows your XP and streak. What's your level?"
+        ]
+      }
+    },
+    {
+      "id": "site_vocab",
+      "keywords": [
+        "lug'at bo'lim",
+        "memory lab",
+        "flashcard",
+        "kartochka",
+        "so'zni saqla",
+        "saqlangan so'z",
+        "so'z yodlash",
+        "takrorlash",
+        "vocabulary section",
+        "saved words",
+        "word list"
+      ],
+      "replies": {
+        "uz": [
+          "**Lug'at va Memory Lab** 📖🧠\n\n• **Lug'at** — eng ko'p ishlatiladigan 6000+ so'z + akademik so'zlar: o'zbekcha izoh, misol gap, US/UK talaffuz 🔊\n• So'zni ⭐ bilan saqlang — u sizning ro'yxatingizga tushadi\n• **Memory Lab** — har bir so'zni 6 bosqichda mustahkamlaydi (tanish → eslash → yozish…)\n\n**Maslahat:** kuniga 10–15 ta yangi so'z + eskilarini takrorlash — yodlash uchun eng samarali yo'l."
+        ],
+        "en": [
+          "**Vocabulary and Memory Lab** 📖🧠\n\n• **Vocabulary** — 6,000+ most common words plus academic words: Uzbek explanation, example sentence, US/UK audio 🔊\n• Save a word with ⭐ to add it to your list\n• **Memory Lab** — locks each word in through 6 stages (recognise → recall → write…)\n\n**Tip:** 10–15 new words a day plus reviewing old ones is the most effective way to remember."
+        ]
+      }
+    },
+    {
+      "id": "site_error_dna",
+      "keywords": [
+        "error dna",
+        "xato dna",
+        "dna",
+        "xatolarim",
+        "diagnostika",
+        "diagnostic",
+        "my mistakes"
+      ],
+      "replies": {
+        "uz": [
+          "**Error DNA** 🧬 — xatolaringizning \"genetik xaritasi\".\n\nQisqa diagnostik testdan so'ng LingRow qaysi xatolarni **muntazam** qilayotganingizni aniqlaydi (masalan: artikllar, zamonlar, predloglar) va shularga mos mashq tavsiya qiladi.\n\nNega muhim? Band ko'pincha tasodifiy emas, **takrorlanadigan** 3–4 xato tufayli tushadi. Ularni tuzatsangiz — o'sish tezlashadi. 🚀\n\nMenyudan **Error DNA** ni oching."
+        ],
+        "en": [
+          "**Error DNA** 🧬 — the \"genetic map\" of your mistakes.\n\nAfter a short diagnostic test, LingRow finds the mistakes you make **repeatedly** (articles, tenses, prepositions…) and suggests practice that targets them.\n\nWhy it matters: your band usually drops because of 3–4 **repeating** errors, not random ones. Fix those and you improve faster. 🚀\n\nOpen **Error DNA** from the menu."
+        ]
+      }
+    },
+    {
+      "id": "site_practice_tests",
+      "keywords": [
+        "mock test",
+        "mock",
+        "test ishla",
+        "practice test",
+        "full test",
+        "to'liq test",
+        "sinov test",
+        "amaliy test",
+        "test qayerda"
+      ],
+      "replies": {
+        "uz": [
+          "**Amaliy testlar** 📝\n\n• **Listening** va **Reading** bo'limlarida IELTS formatidagi testlar — javoblar avtomatik tekshiriladi va taxminiy band ko'rsatiladi\n• **Writing** — inshoingizni yozasiz, AI 4 mezon bo'yicha baholaydi\n• **Speaking** — javobingizni ovozga yozasiz, AI fikr bildiradi\n• DTM o'quvchilari uchun — **DTM** bo'limida mock testlar\n\n**Maslahat:** to'liq testni haqiqiy vaqt bilan ishlang — vaqtni boshqarishni ham o'rganasiz."
+        ],
+        "en": [
+          "**Practice tests** 📝\n\n• **Listening** and **Reading** — IELTS-format tests, answers checked automatically with an estimated band\n• **Writing** — write your essay, AI scores it on the 4 criteria\n• **Speaking** — record your answer, AI gives feedback\n• DTM students — mock tests in the **DTM** section\n\n**Tip:** do full tests with real timing — you'll learn time management too."
+        ]
+      }
+    },
+    {
+      "id": "site_writing_check",
+      "keywords": [
+        "inshoni tekshir",
+        "inshoimni tekshir",
+        "essay tekshir",
+        "esseni tekshir",
+        "writingni tekshir",
+        "writing baho",
+        "check my essay",
+        "check my writing",
+        "grade my essay",
+        "score my essay"
+      ],
+      "replies": {
+        "uz": [
+          "Inshoni tekshirishning 2 yo'li ✍️\n\n1. **Writing bo'limi** — vazifani tanlang, yozing va yuboring: AI **Task Achievement, Coherence, Lexical Resource, Grammar** bo'yicha band va izoh beradi.\n2. **Shu yerga** — inshoingizni to'liq joylashtiring (120+ so'z), men so'z soni, paragraflar va takror so'zlar bo'yicha tez tekshiruv ro'yxatini beraman."
+        ],
+        "en": [
+          "Two ways to check your essay ✍️\n\n1. **Writing section** — pick a task, write and submit: AI gives a band and feedback on **Task Achievement, Coherence, Lexical Resource, Grammar**.\n2. **Right here** — paste the full essay (120+ words) and I'll give you a quick checklist: word count, paragraphs, overused words."
+        ]
+      }
+    },
+    {
+      "id": "site_speaking_check",
+      "keywords": [
+        "speakingni tekshir",
+        "ovozimni yoz",
+        "ovoz yozib",
+        "talaffuzimni tekshir",
+        "record my",
+        "check my speaking",
+        "speaking baho",
+        "mikrofon",
+        "microphone"
+      ],
+      "replies": {
+        "uz": [
+          "**Speaking bo'limi** 🎤\n\n• Savolni tanlang → 🎙️ tugmasini bosib javob bering → AI **Fluency, Lexical Resource, Grammar, Pronunciation** bo'yicha fikr bildiradi\n• Mikrofon ishlamasa — brauzer/ilovaga mikrofon ruxsatini bering\n• Tinch joyda, telefonni og'izdan ~20 sm uzoqda yozing\n\nHozir mashq qilmoqchimisiz? *\"Part 2 savol ber\"* deb yozing!"
+        ],
+        "en": [
+          "**Speaking section** 🎤\n\n• Pick a question → tap 🎙️ and answer → AI gives feedback on **Fluency, Lexical Resource, Grammar, Pronunciation**\n• Mic not working? Allow microphone access for the browser/app\n• Record somewhere quiet, phone ~20 cm from your mouth\n\nWant to practise now? Type *\"give me a Part 2 question\"*!"
+        ]
+      }
+    },
+    {
+      "id": "site_articles",
+      "keywords": [
+        "maqola",
+        "maqolalar",
+        "kutubxona",
+        "library",
+        "read articles",
+        "articles section",
+        "o'qish uchun matn",
+        "reading material"
+      ],
+      "replies": {
+        "uz": [
+          "**Maqolalar (Library)** 📰\n\nA1 dan C1–C2 gacha darajalarga bo'lingan maqolalar: fan, texnologiya, sog'liq, madaniyat va boshqalar.\n\n**Qanday o'qish kerak:**\n1. Darajangizdan **bir pog'ona yuqori** maqolani tanlang\n2. Avval tez o'qing — asosiy fikrni toping\n3. Notanish so'zlarni ⭐ bilan Lug'atga saqlang\n4. 2–3 gapda qisqacha mazmunini inglizcha yozing\n\nBu IELTS Reading va Writing uchun ham zo'r mashq!"
+        ],
+        "en": [
+          "**Articles (Library)** 📰\n\nArticles sorted by level from A1 to C1–C2: science, tech, health, culture and more.\n\n**How to read them:**\n1. Pick one **one step above** your level\n2. Skim first — find the main idea\n3. Save new words to Vocabulary with ⭐\n4. Write a 2–3 sentence summary in English\n\nGreat practice for IELTS Reading and Writing too!"
+        ]
+      }
+    },
+    {
+      "id": "site_stats",
+      "keywords": [
+        "statistika",
+        "natijalarim",
+        "progressim",
+        "progress",
+        "xp",
+        "streak",
+        "my stats",
+        "tahlil bo'lim",
+        "qancha o'rgandim"
+      ],
+      "replies": {
+        "uz": [
+          "**Statistika / Tahlil** 📈\n\n• **XP** — har dars, test va mashq uchun ball\n• **Streak** 🔥 — ketma-ket necha kun shug'ullanganingiz\n• Bo'limlar bo'yicha natijalar va o'sish grafigi\n\n**Streak'ni saqlash siri:** kuniga kamida 10 daqiqa — hatto bitta lug'at sessiyasi ham hisoblanadi."
+        ],
+        "en": [
+          "**Stats** 📈\n\n• **XP** — points for every lesson, test and practice\n• **Streak** 🔥 — how many days in a row you've studied\n• Results by section and your progress chart\n\n**Streak secret:** at least 10 minutes a day — even one vocabulary session counts."
+        ]
+      }
+    },
+    {
+      "id": "site_parent",
+      "keywords": [
+        "ota ona rejim",
+        "ota ona kabinet",
+        "ota ona uchun",
+        "farzandim",
+        "farzand",
+        "bolamning",
+        "parent",
+        "6 xonali kod",
+        "olti xonali",
+        "bog'lash kodi",
+        "link code"
+      ],
+      "replies": {
+        "uz": [
+          "**Ota-ona rejimi** 👨‍👩‍👧\n\nOta-ona farzandining progressini kuzatishi mumkin:\n1. Ota-ona **parent** roli bilan ro'yxatdan o'tadi\n2. Ota-ona kabinetida **6 xonali kod** chiqadi\n3. O'quvchi o'z profilida shu kodni kiritadi\n\nShundan so'ng ota-ona darslar, natijalar va faollikni ko'radi. 📊"
+        ],
+        "en": [
+          "**Parent mode** 👨‍👩‍👧\n\nParents can follow their child's progress:\n1. The parent signs up with the **parent** role\n2. The Parent Dashboard shows a **6-digit code**\n3. The student enters that code in their profile\n\nThen the parent can see lessons, results and activity. 📊"
+        ]
+      }
+    },
+    {
+      "id": "site_dtm",
+      "keywords": [
+        "dtm",
+        "abituriyent",
+        "oliygohga kirish",
+        "test markazi",
+        "kirish imtihon",
+        "ona tili va adabiyot",
+        "matematika"
+      ],
+      "replies": {
+        "uz": [
+          "**DTM yo'nalishi** 🎓\n\nAbituriyentlar uchun 3 fan:\n• **Matematika**\n• **Ingliz tili**\n• **Ona tili va adabiyot**\n\nShuningdek: **mock testlar**, **o'tgan yillar savollari** va natijalar statistikasi.\n\nDTM rejimi uchun ro'yxatdan o'tishda **DTM** rolini tanlang."
+        ],
+        "en": [
+          "**DTM track** 🎓\n\nThree subjects for university entrance:\n• **Mathematics**\n• **English**\n• **Native language and literature**\n\nPlus **mock tests**, **past papers** and result stats.\n\nPick the **DTM** role when you sign up."
+        ]
+      }
+    },
+    {
+      "id": "site_account",
+      "keywords": [
+        "parolni unut",
+        "parolimni unut",
+        "kira olmayapman",
+        "kirolmayapman",
+        "akkauntga kir",
+        "hisobga kir",
+        "login qil",
+        "forgot password",
+        "reset password",
+        "can't log in",
+        "cannot log in",
+        "sign in",
+        "emailni o'zgartir",
+        "profilni tahrir"
+      ],
+      "replies": {
+        "uz": [
+          "**Akkaunt bo'yicha** 🔑\n\n• **Parolni unutdingizmi?** — kirish sahifasida parolni tiklash havolasidan foydalaning; emailingizga xat keladi (Spam papkasini ham tekshiring)\n• **Google orqali** kirgan bo'lsangiz — o'sha Google akkaunt bilan kiring\n• **Ism, rasm, maqsad** — Profil → tahrirlash\n\nMuammo hal bo'lmasa: **lingrowsupport@gmail.com** ga akkaunt emailingiz bilan yozing.\n\n⚠️ Parolingizni hech kimga — hatto menga ham — yozmang!"
+        ],
+        "en": [
+          "**Account help** 🔑\n\n• **Forgot your password?** — use the reset link on the sign-in page; you'll get an email (check Spam too)\n• **Signed up with Google?** — sign in with the same Google account\n• **Name, photo, goal** — Profile → edit\n\nStill stuck? Email **lingrowsupport@gmail.com** from your account email.\n\n⚠️ Never share your password with anyone — not even me!"
+        ]
+      }
+    },
+    {
+      "id": "site_delete_account",
+      "keywords": [
+        "akkauntni o'chir",
+        "hisobni o'chir",
+        "hisobimni o'chir",
+        "akkauntimni o'chir",
+        "ma'lumotlarimni o'chir",
+        "delete account",
+        "delete my account",
+        "delete my data",
+        "remove my data"
+      ],
+      "replies": {
+        "uz": [
+          "Akkaunt va ma'lumotlarni o'chirish uchun **legallingrow@gmail.com** ga akkaunt emailingizdan xat yozing (mavzu: *Delete account*). So'rov ko'rib chiqilib, ma'lumotlaringiz o'chiriladi.\n\nBatafsil — **Maxfiylik siyosati** sahifasida. 🔒"
+        ],
+        "en": [
+          "To delete your account and data, email **legallingrow@gmail.com** from your account email (subject: *Delete account*). We'll process the request and remove your data.\n\nDetails are in the **Privacy Policy**. 🔒"
+        ]
+      }
+    },
+    {
+      "id": "site_contact",
+      "keywords": [
+        "aloqa",
+        "bog'lanish",
+        "bog'lansam",
+        "qo'llab quvvatlash",
+        "support",
+        "contact",
+        "email manzil",
+        "xatolik topdim",
+        "bug",
+        "taklif",
+        "shikoyat qil",
+        "feedback",
+        "admin bilan"
+      ],
+      "replies": {
+        "uz": [
+          "**LingRow bilan aloqa** 📬\n\n• Texnik yordam, xatolik, taklif: **lingrowsupport@gmail.com**\n• Hamkorlik va umumiy savollar: **hellolingrow@gmail.com**\n• Maxfiylik, akkaunt o'chirish: **legallingrow@gmail.com**\n\nXatolik haqida yozsangiz — qaysi sahifada, nima qilganingiz va iloji bo'lsa skrinshot qo'shing. 🙏\n\nAI javobi noto'g'ri bo'lsa — javob ostidagi **shikoyat** tugmasidan foydalaning."
+        ],
+        "en": [
+          "**Contact LingRow** 📬\n\n• Tech support, bugs, ideas: **lingrowsupport@gmail.com**\n• Partnerships and general questions: **hellolingrow@gmail.com**\n• Privacy, account deletion: **legallingrow@gmail.com**\n\nReporting a bug? Say which page, what you did, and add a screenshot if you can. 🙏\n\nIf an AI answer is wrong, use the **report** button under it."
+        ]
+      }
+    },
+    {
+      "id": "site_language",
+      "keywords": [
+        "tilni o'zgartir",
+        "interfeys tili",
+        "ilova tilini",
+        "sayt tilini",
+        "inglizchaga o'tkaz",
+        "o'zbekchaga o'tkaz",
+        "change language",
+        "switch language"
+      ],
+      "replies": {
+        "uz": [
+          "Interfeys tilini o'zgartirish 🌐\n\n• **Saytda** — yuqori o'ng burchakdagi til tugmasi (O'zbekcha / English)\n• **Ilovada** — Profil → sozlamalar\n\n**Maslahat:** B1 dan yuqori bo'lsangiz, interfeysni inglizchaga o'tkazing — har kuni bepul kichik mashq! 😉"
+        ],
+        "en": [
+          "Changing the interface language 🌐\n\n• **Website** — the language button in the top-right corner (O'zbekcha / English)\n• **App** — Profile → settings\n\n**Tip:** if you're B1+, switch the interface to English — free daily practice! 😉"
+        ]
+      }
+    },
+    {
+      "id": "site_app_download",
+      "keywords": [
+        "ilovani yukla",
+        "ilovani qayerdan",
+        "play market",
+        "play store",
+        "google play",
+        "app store",
+        "iphone",
+        "android",
+        "mobil ilova",
+        "download the app",
+        "mobile app"
+      ],
+      "replies": {
+        "uz": [
+          "**LingRow ilovasi** 📱\n\n• **Android** — Google Play'da (hozir sinov bosqichida, tez orada hammaga ochiladi)\n• **iPhone / boshqa qurilmalar** — **ling-row.uz** saytidan brauzer orqali foydalaning; \"Bosh ekranga qo'shish\" qilsangiz ilovadek ochiladi\n\nAkkauntingiz bitta — sayt va ilovada progress bir xil."
+        ],
+        "en": [
+          "**The LingRow app** 📱\n\n• **Android** — on Google Play (currently in testing, opening to everyone soon)\n• **iPhone / other devices** — use **ling-row.uz** in your browser; \"Add to Home Screen\" makes it open like an app\n\nOne account — the same progress on the website and in the app."
+        ]
+      }
+    },
+    {
+      "id": "site_privacy",
+      "keywords": [
+        "maxfiylik",
+        "shaxsiy ma'lumot",
+        "ma'lumotlarim xavfsiz",
+        "ovozim saqlan",
+        "yozuvlarim",
+        "privacy",
+        "my data",
+        "is my data",
+        "personal data",
+        "xavfsizmi"
+      ],
+      "replies": {
+        "uz": [
+          "**Ma'lumotlaringiz haqida** 🔒\n\n• Ma'lumotlaringiz faqat o'qishingiz uchun ishlatiladi — progress, natijalar, tavsiyalar\n• Writing matnlari va Speaking yozuvlari baholash uchun AI xizmatlari orqali qayta ishlanadi\n• Ma'lumotlaringiz sotilmaydi\n• O'chirishni so'rashingiz mumkin: **legallingrow@gmail.com**\n\nTo'liq ma'lumot — saytdagi **Maxfiylik siyosati** sahifasida."
+        ],
+        "en": [
+          "**About your data** 🔒\n\n• Your data is used only for your learning — progress, results, recommendations\n• Writing texts and Speaking recordings are processed by AI services for scoring\n• Your data is not sold\n• You can request deletion: **legallingrow@gmail.com**\n\nFull details are in the **Privacy Policy** on the website."
+        ]
+      }
+    },
+    {
+      "id": "articles_grammar",
+      "keywords": [
+        "a an the",
+        "a/an",
+        "a yoki an",
+        "a or an",
+        "the qachon",
+        "when to use the",
+        "artikllar",
+        "articles a",
+        "the ishlat"
+      ],
+      "replies": {
+        "uz": [
+          "**Artikllar: a / an / the** 🅰️\n\n• **a / an** — birinchi marta, \"qandaydir bitta\": *I saw **a** dog.* (*an* — unli **tovush** oldidan: *an apple, an hour*, lekin *a university*)\n• **the** — ikkalamiz biladigan aniq narsa: ***The** dog was huge.* / yagona narsa: *the sun, the internet*\n• **Artiklsiz** — umumiy ko'plik va sanalmaydigan: *Dogs are loyal. Water is important.*\n\n**O'zbeklarning tipik xatosi:** artiklni tushirib qoldirish — *I have car* ❌ → *I have **a** car* ✅"
+        ],
+        "en": [
+          "**Articles: a / an / the** 🅰️\n\n• **a / an** — first mention, \"one of many\": *I saw **a** dog.* (*an* before a vowel **sound**: *an apple, an hour*, but *a university*)\n• **the** — something we both know: ***The** dog was huge.* / unique things: *the sun, the internet*\n• **No article** — general plurals and uncountables: *Dogs are loyal. Water is important.*\n\n**Typical mistake:** dropping the article — *I have car* ❌ → *I have **a** car* ✅"
+        ]
+      }
+    },
+    {
+      "id": "prepositions",
+      "keywords": [
+        "in on at",
+        "predlog",
+        "preposition",
+        "in yoki on",
+        "on yoki at",
+        "in or on",
+        "on or at"
+      ],
+      "replies": {
+        "uz": [
+          "**in / on / at** — vaqt va joy ⏰📍\n\n**Vaqt:**\n• **at** — aniq vaqt: *at 7 o'clock, at night, at the weekend (UK)*\n• **on** — kun/sana: *on Monday, on 5 May, on my birthday*\n• **in** — uzunroq davr: *in May, in 2025, in summer, in the morning*\n\n**Joy:**\n• **at** — nuqta: *at the bus stop, at school*\n• **on** — sirt: *on the table, on the wall*\n• **in** — ichida: *in the box, in Tashkent*\n\n**Eslab qoling:** *at* → *on* → *in* — kichikdan kattaga."
+        ],
+        "en": [
+          "**in / on / at** — time and place ⏰📍\n\n**Time:**\n• **at** — exact time: *at 7 o'clock, at night, at the weekend (UK)*\n• **on** — days/dates: *on Monday, on 5 May, on my birthday*\n• **in** — longer periods: *in May, in 2025, in summer, in the morning*\n\n**Place:**\n• **at** — a point: *at the bus stop, at school*\n• **on** — a surface: *on the table, on the wall*\n• **in** — inside: *in the box, in Tashkent*\n\n**Remember:** *at* → *on* → *in* — small to big."
+        ]
+      }
+    },
+    {
+      "id": "conditionals",
+      "keywords": [
+        "conditional",
+        "shart gap",
+        "if clause",
+        "if i were",
+        "if gap",
+        "first conditional",
+        "second conditional",
+        "third conditional"
+      ],
+      "replies": {
+        "uz": [
+          "**Shart gaplar (Conditionals)** 🔀\n\n• **Zero** — doim haqiqat: *If you heat ice, it **melts**.*\n• **First** — real kelajak: *If it **rains**, I'**ll stay** home.*\n• **Second** — xayoliy hozir: *If I **had** money, I **would buy** a car.* / *If I **were** you…*\n• **Third** — o'tmishdagi afsus: *If I **had studied**, I **would have passed**.*\n\n**Xato:** *If I will go…* ❌ — *if* dan keyin *will* ishlatilmaydi!\n\nIELTS Writing'da 2–3 ta shart gap — grammatik xilma-xillik uchun plyus."
+        ],
+        "en": [
+          "**Conditionals** 🔀\n\n• **Zero** — always true: *If you heat ice, it **melts**.*\n• **First** — real future: *If it **rains**, I'**ll stay** home.*\n• **Second** — imaginary present: *If I **had** money, I **would buy** a car.* / *If I **were** you…*\n• **Third** — past regret: *If I **had studied**, I **would have passed**.*\n\n**Mistake:** *If I will go…* ❌ — no *will* after *if*!\n\nA few conditionals in IELTS Writing show grammatical range."
+        ]
+      }
+    },
+    {
+      "id": "passive",
+      "keywords": [
+        "passive",
+        "majhul",
+        "passiv",
+        "be + v3",
+        "was made",
+        "is made"
+      ],
+      "replies": {
+        "uz": [
+          "**Majhul nisbat (Passive voice)** 🔁\n\n**Formula:** *be* + **V3** (3-shakl)\n• *They **build** houses.* → *Houses **are built**.*\n• *Someone **stole** my bike.* → *My bike **was stolen**.*\n• *They **will open** a new school.* → *A new school **will be opened**.*\n\n**Qachon:** kim qilgani muhim emas yoki noma'lum bo'lsa; ilmiy/rasmiy matnlarda.\n\n**IELTS Task 1 jarayon diagrammasida** passiv — majburiy: *The leaves **are picked**, then they **are dried**…*"
+        ],
+        "en": [
+          "**Passive voice** 🔁\n\n**Formula:** *be* + **past participle**\n• *They **build** houses.* → *Houses **are built**.*\n• *Someone **stole** my bike.* → *My bike **was stolen**.*\n• *They **will open** a new school.* → *A new school **will be opened**.*\n\n**When:** the doer is unknown or unimportant; formal/scientific writing.\n\n**IELTS Task 1 process diagrams** practically require it: *The leaves **are picked**, then they **are dried**…*"
+        ]
+      }
+    },
+    {
+      "id": "modals",
+      "keywords": [
+        "modal",
+        "can could",
+        "must have to",
+        "could have",
+        "should have"
+      ],
+      "replies": {
+        "uz": [
+          "**Modal fe'llar** 🧩\n\n• **can / could** — qobiliyat, ruxsat: *I can swim. Could you help me?*\n• **must** — ichki majburiyat: *I must study harder.*\n• **have to** — tashqi qoida: *I have to wear a uniform.*\n• **should** — maslahat: *You should sleep more.*\n• **may / might** — ehtimol: *It might rain.*\n• **should have + V3** — afsus: *I should have studied.*\n\n**Qoida:** moddan keyin fe'l **to'siz** va **-s siz**: *He can **swim*** ✅ — *He can swims* ❌"
+        ],
+        "en": [
+          "**Modal verbs** 🧩\n\n• **can / could** — ability, permission: *I can swim. Could you help me?*\n• **must** — personal obligation: *I must study harder.*\n• **have to** — external rule: *I have to wear a uniform.*\n• **should** — advice: *You should sleep more.*\n• **may / might** — possibility: *It might rain.*\n• **should have + past participle** — regret: *I should have studied.*\n\n**Rule:** after a modal, base verb — no *to*, no *-s*: *He can **swim*** ✅ — *He can swims* ❌"
+        ]
+      }
+    },
+    {
+      "id": "phrasal_verbs",
+      "keywords": [
+        "phrasal verb",
+        "frazali fe'l",
+        "give up",
+        "look after",
+        "put off",
+        "phrasal"
+      ],
+      "replies": {
+        "uz": [
+          "**Phrasal verbs** — fe'l + kichik so'z = yangi ma'no 🧷\n\n• *give up* — tashlamoq: *Don't give up!*\n• *look after* — g'amxo'rlik qilmoq\n• *put off* — keyinga qoldirmoq\n• *find out* — bilib olmoq\n• *run out of* — tugab qolmoq: *We ran out of time.*\n• *come up with* — o'ylab topmoq\n• *get on with* — chiqishmoq\n\n**IELTS:** Speaking'da tabiiylik qo'shadi; Writing'da esa rasmiyroq so'z yaxshi (*postpone* > *put off*)."
+        ],
+        "en": [
+          "**Phrasal verbs** — verb + particle = new meaning 🧷\n\n• *give up* — stop trying: *Don't give up!*\n• *look after* — take care of\n• *put off* — postpone\n• *find out* — discover\n• *run out of* — have none left: *We ran out of time.*\n• *come up with* — think of (an idea)\n• *get on with* — have a good relationship\n\n**IELTS:** they sound natural in Speaking; in Writing prefer formal words (*postpone* > *put off*)."
+        ]
+      }
+    },
+    {
+      "id": "idioms",
+      "keywords": [
+        "idiom",
+        "idioma",
+        "ibora",
+        "maqol",
+        "proverb",
+        "saying"
+      ],
+      "replies": {
+        "uz": [
+          "**Foydali idiomalar** 💡\n\n• *a piece of cake* — juda oson\n• *break the ice* — suhbatni boshlab, muzni eritmoq\n• *once in a blue moon* — juda kamdan-kam\n• *hit the books* — jiddiy o'qishga kirishmoq\n• *under the weather* — biroz betob\n• *cost an arm and a leg* — juda qimmat\n\n**IELTS maslahati:** Speaking'da 1–2 ta **o'rinli** idioma — plyus; har gapga tiqish — minus. Writing'da idioma ishlatmang."
+        ],
+        "en": [
+          "**Useful idioms** 💡\n\n• *a piece of cake* — very easy\n• *break the ice* — start a conversation\n• *once in a blue moon* — very rarely\n• *hit the books* — study hard\n• *under the weather* — a bit ill\n• *cost an arm and a leg* — very expensive\n\n**IELTS tip:** 1–2 **natural** idioms in Speaking help; forcing them into every sentence hurts. Avoid idioms in Writing."
+        ]
+      }
+    },
+    {
+      "id": "linking_words",
+      "keywords": [
+        "linking word",
+        "bog'lovchi",
+        "bog'lovchilar",
+        "however",
+        "moreover",
+        "connector",
+        "transition word",
+        "cohesive device"
+      ],
+      "replies": {
+        "uz": [
+          "**Bog'lovchi so'zlar (Linking words)** 🔗\n\n• **Qo'shish:** *Moreover, In addition, Furthermore*\n• **Qarama-qarshi:** *However, Nevertheless, On the other hand, Although…*\n• **Sabab-natija:** *Therefore, As a result, Consequently, because of*\n• **Misol:** *For example, For instance, such as*\n• **Xulosa:** *In conclusion, Overall, To sum up*\n\n**Ehtiyot bo'ling:** har gapni bog'lovchi bilan boshlash — Coherence balini **tushiradi**. Tabiiy va xilma-xil ishlating."
+        ],
+        "en": [
+          "**Linking words** 🔗\n\n• **Adding:** *Moreover, In addition, Furthermore*\n• **Contrast:** *However, Nevertheless, On the other hand, Although…*\n• **Cause/effect:** *Therefore, As a result, Consequently, because of*\n• **Examples:** *For example, For instance, such as*\n• **Concluding:** *In conclusion, Overall, To sum up*\n\n**Careful:** starting every sentence with a linker actually **lowers** your Coherence score. Use them naturally and vary them."
+        ]
+      }
+    },
+    {
+      "id": "irregular_verbs",
+      "keywords": [
+        "irregular",
+        "noto'g'ri fe'l",
+        "notog'ri fe'l",
+        "uchinchi forma",
+        "3 forma",
+        "3 shakl",
+        "v2 v3",
+        "went gone"
+      ],
+      "replies": {
+        "uz": [
+          "**Noto'g'ri fe'llar (Irregular verbs)** 📋\n\nEng ko'p ishlatiladiganlari (V1 – V2 – V3):\n• go – went – gone\n• see – saw – seen\n• take – took – taken\n• write – wrote – written\n• buy – bought – bought\n• think – thought – thought\n• begin – began – begun\n• speak – spoke – spoken\n\n**Yodlash usuli:** guruhlab o'rganing — *buy/bring/think/catch* → hammasi *-ought/-aught*. Kuniga 5 ta + ular bilan bittadan gap tuzing."
+        ],
+        "en": [
+          "**Irregular verbs** 📋\n\nThe most common (base – past – past participle):\n• go – went – gone\n• see – saw – seen\n• take – took – taken\n• write – wrote – written\n• buy – bought – bought\n• think – thought – thought\n• begin – began – begun\n• speak – spoke – spoken\n\n**How to learn them:** in groups — *buy/bring/think/catch* → all *-ought/-aught*. 5 a day, plus one sentence each."
+        ]
+      }
+    },
+    {
+      "id": "comparatives",
+      "keywords": [
+        "comparative",
+        "superlative",
+        "qiyosiy",
+        "orttirma daraja",
+        "better than",
+        "bigger than"
+      ],
+      "replies": {
+        "uz": [
+          "**Qiyoslash (Comparatives / Superlatives)** 📊\n\n• Qisqa sifat: *tall → taller → the tallest*\n• Uzun sifat: *expensive → more expensive → the most expensive*\n• Noto'g'ri: *good → better → the best*, *bad → worse → the worst*\n• Teng: *as tall as*, *not as cheap as*\n\n**Xato:** *more better* ❌, *the most tallest* ❌\n\n**IELTS Task 1** da juda kerak: *Sales were **significantly higher** in 2020 than in 2010.*"
+        ],
+        "en": [
+          "**Comparatives and superlatives** 📊\n\n• Short adjectives: *tall → taller → the tallest*\n• Long adjectives: *expensive → more expensive → the most expensive*\n• Irregular: *good → better → the best*, *bad → worse → the worst*\n• Equal: *as tall as*, *not as cheap as*\n\n**Mistakes:** *more better* ❌, *the most tallest* ❌\n\nEssential for **IELTS Task 1**: *Sales were **significantly higher** in 2020 than in 2010.*"
+        ]
+      }
+    },
+    {
+      "id": "countable",
+      "keywords": [
+        "countable",
+        "uncountable",
+        "sanaladigan",
+        "sanalmaydigan",
+        "much many",
+        "much yoki many",
+        "much or many",
+        "a lot of",
+        "few little"
+      ],
+      "replies": {
+        "uz": [
+          "**Sanaladigan / sanalmaydigan otlar** 🔢\n\n• **Sanaladigan:** *a book, two books* → **many, a few, fewer**\n• **Sanalmaydigan:** *water, money, information, advice, furniture* → **much, a little, less**\n• Ikkalasiga: *a lot of, some, any*\n\n**O'zbeklarning tipik xatolari:**\n• *informations* ❌ → *information* ✅\n• *an advice* ❌ → *a piece of advice* ✅\n• *less people* ❌ → *fewer people* ✅"
+        ],
+        "en": [
+          "**Countable vs uncountable nouns** 🔢\n\n• **Countable:** *a book, two books* → **many, a few, fewer**\n• **Uncountable:** *water, money, information, advice, furniture* → **much, a little, less**\n• Both: *a lot of, some, any*\n\n**Typical mistakes:**\n• *informations* ❌ → *information* ✅\n• *an advice* ❌ → *a piece of advice* ✅\n• *less people* ❌ → *fewer people* ✅"
+        ]
+      }
+    },
+    {
+      "id": "gerund_infinitive",
+      "keywords": [
+        "gerund",
+        "infinitive",
+        "to do or doing",
+        "ing yoki to",
+        "enjoy doing",
+        "want to do"
+      ],
+      "replies": {
+        "uz": [
+          "**-ing yoki to + fe'l?** 🤔\n\n• **-ing** dan keyin: *enjoy, avoid, finish, mind, suggest, keep* → *I enjoy **reading**.*\n• **to** dan keyin: *want, decide, hope, plan, agree, need* → *I want **to learn**.*\n• Ma'no o'zgaradi: *stop **smoking*** (chekishni tashladi) vs *stop **to smoke*** (chekish uchun to'xtadi)\n• Predlogdan keyin doim **-ing**: *interested in **learning***, *good at **speaking***\n\n**Maslahat:** fe'lni yodlaganda u bilan qanday shakl kelishini ham yodlang."
+        ],
+        "en": [
+          "**-ing or to + verb?** 🤔\n\n• **-ing** after: *enjoy, avoid, finish, mind, suggest, keep* → *I enjoy **reading**.*\n• **to** after: *want, decide, hope, plan, agree, need* → *I want **to learn**.*\n• Meaning changes: *stop **smoking*** (quit) vs *stop **to smoke*** (pause in order to smoke)\n• After prepositions always **-ing**: *interested in **learning***, *good at **speaking***\n\n**Tip:** learn each verb together with the form that follows it."
+        ]
+      }
+    },
+    {
+      "id": "reported_speech",
+      "keywords": [
+        "reported speech",
+        "indirect speech",
+        "ko'chirma gap",
+        "o'zlashtirma gap",
+        "he said that",
+        "said that"
+      ],
+      "replies": {
+        "uz": [
+          "**O'zlashtirma gap (Reported speech)** 💬\n\nZamon bir qadam orqaga ketadi:\n• *\"I **am** tired.\"* → *She said (that) she **was** tired.*\n• *\"I **will** call.\"* → *He said he **would** call.*\n• *\"I **have finished**.\"* → *She said she **had finished**.*\n\nSo'zlar ham o'zgaradi: *today → that day, tomorrow → the next day, here → there*\n\n**Savol:** *\"Where do you live?\"* → *He asked where I **lived**.* (so'z tartibi — oddiy gapdek!)"
+        ],
+        "en": [
+          "**Reported speech** 💬\n\nThe tense moves one step back:\n• *\"I **am** tired.\"* → *She said (that) she **was** tired.*\n• *\"I **will** call.\"* → *He said he **would** call.*\n• *\"I **have finished**.\"* → *She said she **had finished**.*\n\nWords change too: *today → that day, tomorrow → the next day, here → there*\n\n**Questions:** *\"Where do you live?\"* → *He asked where I **lived**.* (statement word order!)"
+        ]
+      }
+    },
+    {
+      "id": "relative_clauses",
+      "keywords": [
+        "relative clause",
+        "who which that",
+        "which or that",
+        "who yoki which",
+        "nisbiy olmosh",
+        "whose",
+        "relative pronoun"
+      ],
+      "replies": {
+        "uz": [
+          "**Relative clauses — who / which / that / whose / where** 🔗\n\n• **who** — odam: *The teacher **who** helped me…*\n• **which** — narsa: *The book **which** I bought…*\n• **that** — odam yoki narsa (norasmiyroq)\n• **whose** — egalik: *The girl **whose** phone was lost…*\n• **where** — joy: *The city **where** I was born…*\n\n**Vergul bilan** (qo'shimcha ma'lumot) — *that* ishlatilmaydi: *Tashkent, **which** is the capital, is huge.*\n\nIELTS Writing'da murakkab gaplar = Grammar bali ⬆️"
+        ],
+        "en": [
+          "**Relative clauses — who / which / that / whose / where** 🔗\n\n• **who** — people: *The teacher **who** helped me…*\n• **which** — things: *The book **which** I bought…*\n• **that** — people or things (less formal)\n• **whose** — possession: *The girl **whose** phone was lost…*\n• **where** — places: *The city **where** I was born…*\n\n**With commas** (extra info) — never *that*: *Tashkent, **which** is the capital, is huge.*\n\nComplex sentences in IELTS Writing = higher Grammar score ⬆️"
+        ]
+      }
+    },
+    {
+      "id": "question_forms",
+      "keywords": [
+        "savol tuzish",
+        "savol gap",
+        "savol qanday tuz",
+        "question form",
+        "how to ask question",
+        "do does did",
+        "do yoki does"
+      ],
+      "replies": {
+        "uz": [
+          "**Savol tuzish** ❓\n\n**Formula:** (Savol so'zi) + **yordamchi fe'l** + ega + fe'l\n• *Do you like tea?* / *Does she work here?* / *Did they come?*\n• *Where **do** you live?* — *Where you live?* ❌\n• *Are you ready?* / *Can you swim?* — *be* va modallar o'zi oldinga chiqadi\n\n**Ega haqida savol** — yordamchisiz: *Who **called** you?* ✅ (*Who did call you?* ❌)\n\n**Xushmuomala:** *Could you tell me where the bank **is**?* (so'z tartibi — oddiy gapdek)"
+        ],
+        "en": [
+          "**Forming questions** ❓\n\n**Formula:** (Question word) + **auxiliary** + subject + verb\n• *Do you like tea?* / *Does she work here?* / *Did they come?*\n• *Where **do** you live?* — *Where you live?* ❌\n• *Are you ready?* / *Can you swim?* — *be* and modals move to the front\n\n**Subject questions** — no auxiliary: *Who **called** you?* ✅ (*Who did call you?* ❌)\n\n**Polite:** *Could you tell me where the bank **is**?* (statement word order)"
+        ]
+      }
+    },
+    {
+      "id": "uk_us",
+      "keywords": [
+        "british american",
+        "british or american",
+        "uk us",
+        "uk yoki us",
+        "britancha",
+        "amerikancha",
+        "colour color",
+        "british english",
+        "american english"
+      ],
+      "replies": {
+        "uz": [
+          "**British vs American English** 🇬🇧🇺🇸\n\n• Imlo: *colour/color, centre/center, organise/organize, travelled/traveled*\n• So'z: *flat/apartment, lift/elevator, holiday/vacation, rubbish/trash, autumn/fall*\n• Grammatika: *I've just eaten* (UK) / *I just ate* (US)\n\n**IELTS uchun:** ikkalasi ham to'g'ri! Faqat **bitta insho ichida aralashtirmang**. Listening'da esa turli aksentlar (UK, Avstraliya, AQSh…) bo'ladi.\n\nLingRow Lug'atida har so'zning US va UK talaffuzini eshitishingiz mumkin. 🔊"
+        ],
+        "en": [
+          "**British vs American English** 🇬🇧🇺🇸\n\n• Spelling: *colour/color, centre/center, organise/organize, travelled/traveled*\n• Words: *flat/apartment, lift/elevator, holiday/vacation, rubbish/trash, autumn/fall*\n• Grammar: *I've just eaten* (UK) / *I just ate* (US)\n\n**For IELTS:** both are fine! Just **don't mix them in one essay**. Listening uses various accents (UK, Australian, US…).\n\nLingRow Vocabulary lets you hear US and UK pronunciation for every word. 🔊"
+        ]
+      }
+    },
+    {
+      "id": "punctuation",
+      "keywords": [
+        "punctuation",
+        "tinish belgi",
+        "vergul",
+        "comma",
+        "apostrophe",
+        "apostrof",
+        "katta harf",
+        "capital letter"
+      ],
+      "replies": {
+        "uz": [
+          "**Tinish belgilari va katta harf** ✏️\n\n• **Vergul:** kirish so'zdan keyin — *However, …*; ro'yxatda — *tea, coffee and juice*\n• **However** ikki gapni vergul bilan bog'lamaydi: *…expensive, however it…* ❌ → *…expensive. However, it…* ✅\n• **Apostrof:** *it's* = *it is*; *its* = uning (*The dog wagged its tail*)\n• **Katta harf:** *I*, kunlar, oylar, tillar, millatlar — *Monday, May, English, Uzbek*\n\nIELTS'da Listening/Reading javoblarida imlo xatosi = javob **noto'g'ri**!"
+        ],
+        "en": [
+          "**Punctuation and capitals** ✏️\n\n• **Comma:** after introductory words — *However, …*; in lists — *tea, coffee and juice*\n• **However** can't join two sentences with a comma: *…expensive, however it…* ❌ → *…expensive. However, it…* ✅\n• **Apostrophe:** *it's* = *it is*; *its* = possessive (*The dog wagged its tail*)\n• **Capitals:** *I*, days, months, languages, nationalities — *Monday, May, English, Uzbek*\n\nIn IELTS Listening/Reading a spelling mistake = **wrong answer**!"
+        ]
+      }
+    },
+    {
+      "id": "common_mistakes",
+      "keywords": [
+        "ko'p uchraydigan xato",
+        "tipik xato",
+        "keng tarqalgan xato",
+        "common mistake",
+        "typical mistake",
+        "uzbek mistakes",
+        "o'zbeklar xato"
+      ],
+      "replies": {
+        "uz": [
+          "**O'zbek o'quvchilarning eng ko'p 6 xatosi** ⚠️\n\n1. Artikl tushib qoladi — *I have car* → *I have **a** car*\n2. *He/she* da *-s* unutiladi — *He work* → *He work**s***\n3. *Informations, advices* → *information, advice*\n4. *I am agree* → *I agree*\n5. Zamon: *I am living here since 2020* → *I **have lived** here since 2020*\n6. *Make/do* aralashtirish — *make homework* → ***do** homework*\n\nO'z xatolaringizni aniq bilish uchun **Error DNA** ni sinab ko'ring! 🧬"
+        ],
+        "en": [
+          "**Top 6 mistakes Uzbek learners make** ⚠️\n\n1. Missing articles — *I have car* → *I have **a** car*\n2. Forgetting third-person *-s* — *He work* → *He work**s***\n3. *Informations, advices* → *information, advice*\n4. *I am agree* → *I agree*\n5. Tense: *I am living here since 2020* → *I **have lived** here since 2020*\n6. Mixing *make/do* — *make homework* → ***do** homework*\n\nTry **Error DNA** to find your own personal patterns! 🧬"
+        ]
+      }
+    },
+    {
+      "id": "resources",
+      "keywords": [
+        "resurs",
+        "manba tavsiya",
+        "qaysi kitob",
+        "kitob tavsiya",
+        "youtube kanal",
+        "podcast",
+        "podkast",
+        "foydali sayt",
+        "resources",
+        "materials",
+        "recommend a book",
+        "which book"
+      ],
+      "replies": {
+        "uz": [
+          "**Foydali manbalar** 📚\n\n• **Grammatika:** Raymond Murphy — *English Grammar in Use* (B1–B2), *Essential Grammar in Use* (A1–A2)\n• **Listening:** BBC Learning English (*6 Minute English*), TED Talks (inglizcha subtitr bilan)\n• **Lug'at:** Oxford Learner's Dictionaries — misollar va talaffuz\n• **IELTS:** rasmiy ielts.org namunaviy testlari, British Council *LearnEnglish*\n• **O'qish:** BBC News, The Guardian (B2+)\n\nVa albatta — LingRow'dagi darslar, maqolalar va lug'at har kuni siz bilan. 😉"
+        ],
+        "en": [
+          "**Useful resources** 📚\n\n• **Grammar:** Raymond Murphy — *English Grammar in Use* (B1–B2), *Essential Grammar in Use* (A1–A2)\n• **Listening:** BBC Learning English (*6 Minute English*), TED Talks (with English subtitles)\n• **Vocabulary:** Oxford Learner's Dictionaries — examples and audio\n• **IELTS:** official sample tests on ielts.org, British Council *LearnEnglish*\n• **Reading:** BBC News, The Guardian (B2+)\n\nAnd of course — LingRow lessons, articles and vocabulary every day. 😉"
+        ]
+      }
+    },
+    {
+      "id": "how_long_learn",
+      "keywords": [
+        "ingliz tilini qancha vaqtda",
+        "necha oyda o'rgan",
+        "qancha vaqt kerak o'rganish",
+        "tez o'rganish",
+        "tez o'rgansam",
+        "fluent",
+        "ravon gapirish",
+        "how long to learn",
+        "learn english fast",
+        "learn faster"
+      ],
+      "replies": {
+        "uz": [
+          "**Ingliz tilini qancha vaqtda o'rganish mumkin?** ⏳\n\nCambridge hisob-kitobiga ko'ra, har bir CEFR darajasi uchun taxminan **~200 soat** yo'l-yo'riqli o'qish kerak:\n• A1 → A2: ~2–3 oy (kuniga 1–1.5 soat)\n• A2 → B1: ~3–4 oy\n• B1 → B2: ~4–6 oy\n\n**Tezlatish sirlari:**\n1. **Har kuni** oz-ozdan > haftada bir ko'p\n2. Har kuni **eshiting** (podcast, video)\n3. **Gapiring/yozing** — faqat o'qish yetmaydi\n4. Xatolaringizni kuzating (**Error DNA**)\n\nHozir darajangiz qanday?"
+        ],
+        "en": [
+          "**How long does it take to learn English?** ⏳\n\nCambridge estimates roughly **~200 guided hours** per CEFR level:\n• A1 → A2: ~2–3 months (1–1.5 h a day)\n• A2 → B1: ~3–4 months\n• B1 → B2: ~4–6 months\n\n**Speed-up secrets:**\n1. **Daily** little > weekly lots\n2. **Listen** every day (podcasts, videos)\n3. **Speak/write** — reading alone isn't enough\n4. Track your mistakes (**Error DNA**)\n\nWhat's your level now?"
+        ]
+      }
+    },
+    {
+      "id": "cefr",
+      "keywords": [
+        "cefr",
+        "a1",
+        "a2",
+        "b1",
+        "b2",
+        "c1",
+        "c2",
+        "darajam qanday",
+        "qaysi darajada",
+        "darajamni bil",
+        "my level",
+        "what level"
+      ],
+      "replies": {
+        "uz": [
+          "**CEFR darajalari va IELTS** 📶 (taxminiy moslik)\n\n• **A1–A2** — boshlang'ich: oddiy gaplar, kundalik iboralar (IELTS ~3–4)\n• **B1** — o'rta: tanish mavzularda gaplasha oladi (IELTS ~4–5)\n• **B2** — o'rtadan yuqori: erkin suhbat, murakkab matnlar (IELTS ~5.5–6.5)\n• **C1** — yuqori: akademik va kasbiy ingliz tili (IELTS ~7–8)\n• **C2** — ona tili darajasiga yaqin (IELTS ~8.5–9)\n\nDarajangizni bilish uchun **Error DNA** diagnostikasini ishlang yoki LingRow onboarding'dagi darajani tekshiring."
+        ],
+        "en": [
+          "**CEFR levels and IELTS** 📶 (approximate mapping)\n\n• **A1–A2** — beginner: simple sentences, everyday phrases (IELTS ~3–4)\n• **B1** — intermediate: can talk about familiar topics (IELTS ~4–5)\n• **B2** — upper-intermediate: fluent conversation, complex texts (IELTS ~5.5–6.5)\n• **C1** — advanced: academic and professional English (IELTS ~7–8)\n• **C2** — near-native (IELTS ~8.5–9)\n\nTo find your level, try the **Error DNA** diagnostic or the level check in LingRow's onboarding."
+        ]
+      }
+    },
+    {
+      "id": "other_exams",
+      "keywords": [
+        "toefl",
+        "duolingo",
+        "multilevel",
+        "milliy sertifikat",
+        "cefr imtihon",
+        "ielts yoki toefl",
+        "ielts or toefl",
+        "pte"
+      ],
+      "replies": {
+        "uz": [
+          "**IELTS va boshqa imtihonlar** ⚖️\n\n• **IELTS** — Buyuk Britaniya, Avstraliya, Kanada va Yevropada eng keng tan olinadi; Speaking — jonli imtihonchi bilan\n• **TOEFL iBT** — asosan AQSh universitetlari; to'liq kompyuterda\n• **Duolingo English Test** — onlayn, uydan, arzon; lekin hamma universitet qabul qilmaydi\n• **Multilevel (CEFR)** — O'zbekistonning milliy sertifikati; mahalliy OTM va imtiyozlar uchun\n\n**Qaysi biri?** — Avval **qaysi universitet/maqsad** ekanini aniqlang va ularning saytida qaysi imtihon talab qilinishini tekshiring."
+        ],
+        "en": [
+          "**IELTS vs other exams** ⚖️\n\n• **IELTS** — most widely accepted in the UK, Australia, Canada and Europe; Speaking is with a live examiner\n• **TOEFL iBT** — mostly US universities; fully computer-based\n• **Duolingo English Test** — online, from home, cheaper; not accepted everywhere\n• **Multilevel (CEFR)** — Uzbekistan's national certificate; for local universities and benefits\n\n**Which one?** Decide your **target university/goal** first and check which test it requires."
+        ]
+      }
+    },
+    {
+      "id": "ielts_results",
+      "keywords": [
+        "natija qachon",
+        "natijasi qachon",
+        "amal qilish muddati",
+        "necha yil amal",
+        "qayta topshir",
+        "results",
+        "valid",
+        "retake",
+        "one skill",
+        "remark",
+        "appeal"
+      ],
+      "replies": {
+        "uz": [
+          "**IELTS natijalari** 📄\n\n• **Natija:** kompyuterda topshirilsa — odatda bir necha kunda; qog'ozda — taxminan 13 kunda\n• **Amal qilish:** ko'pchilik universitet va idoralar **2 yil** ichidagi natijani qabul qiladi\n• **Qayta topshirish:** cheklov yo'q; ba'zi markazlarda **One Skill Retake** — faqat bitta bo'limni qayta topshirish imkoni\n• **Qayta tekshirish (Enquiry on Results):** natijadan norozi bo'lsangiz, belgilangan muddatda pullik so'rov berish mumkin\n\nAniq muddat va narxlarni ro'yxatdan o'tgan markazingiz (British Council / IDP) saytidan tekshiring."
+        ],
+        "en": [
+          "**IELTS results** 📄\n\n• **Results:** computer-delivered — usually within a few days; paper — about 13 days\n• **Validity:** most universities and organisations accept results from the last **2 years**\n• **Retaking:** no limit; some centres offer **One Skill Retake** — redo just one section\n• **Enquiry on Results:** unhappy with a score? You can request a paid re-mark within the deadline\n\nCheck exact timings and fees with your test centre (British Council / IDP)."
+        ]
+      }
+    },
+    {
+      "id": "computer_vs_paper",
+      "keywords": [
+        "computer delivered",
+        "computer based",
+        "kompyuterda topshir",
+        "kompyuterdami",
+        "qog'ozda",
+        "paper based",
+        "kompyuter yoki qog'oz",
+        "computer or paper"
+      ],
+      "replies": {
+        "uz": [
+          "**Kompyuter yoki qog'oz?** 💻📝\n\nImtihon savollari, qiyinligi va baholash **bir xil**. Farqi:\n• **Kompyuter:** tez yozsangiz — Writing'da qulay (so'z soni avtomatik ko'rinadi), natija tezroq; Listening'da javobni darhol yozasiz\n• **Qog'oz:** qo'lda yozishga o'rgangan bo'lsangiz, matnni belgilash qulay; Listening oxirida javoblarni ko'chirish uchun qo'shimcha vaqt\n\n**Maslahat:** daqiqasiga 30+ so'z tersangiz — kompyuter; aks holda qog'oz."
+        ],
+        "en": [
+          "**Computer or paper?** 💻📝\n\nQuestions, difficulty and scoring are **the same**. The difference:\n• **Computer:** great if you type fast (word count shown automatically), faster results; in Listening you type answers as you go\n• **Paper:** better if you're used to handwriting and like marking up texts; extra time at the end of Listening to transfer answers\n\n**Tip:** typing 30+ words a minute → computer; otherwise paper."
+        ]
+      }
+    },
+    {
+      "id": "study_abroad",
+      "keywords": [
+        "chet elda o'qish",
+        "chetda o'qish",
+        "xorijda o'qish",
+        "grant",
+        "scholarship",
+        "stipendiya",
+        "study abroad",
+        "universitetga topshir",
+        "el yurt umidi",
+        "chevening"
+      ],
+      "replies": {
+        "uz": [
+          "**Chet elda o'qish** 🌍🎓\n\n• Odatda IELTS talabi: bakalavr — **6.0–6.5**, magistratura — **6.5–7.0** (har bo'limda minimal ball ham bo'lishi mumkin)\n• Mashhur grantlar: **Chevening** (Buyuk Britaniya), **Erasmus Mundus** (Yevropa), **Fulbright** (AQSh), **El-yurt umidi** (O'zbekiston), **GKS** (Koreya)\n• Kerakli hujjatlar ko'pincha: IELTS, motivatsion xat, tavsiyanomalar, diplom/attestat\n\n**Maslahat:** muddatlar 6–12 oy oldin boshlanadi — IELTS'ni ertaroq topshiring!\n\nAniq talablar har yili o'zgaradi — universitet/grant saytini tekshiring."
+        ],
+        "en": [
+          "**Studying abroad** 🌍🎓\n\n• Typical IELTS requirement: bachelor's — **6.0–6.5**, master's — **6.5–7.0** (often with minimum section scores)\n• Popular scholarships: **Chevening** (UK), **Erasmus Mundus** (Europe), **Fulbright** (US), **El-yurt umidi** (Uzbekistan), **GKS** (Korea)\n• Usually needed: IELTS, motivation letter, recommendation letters, diploma/transcript\n\n**Tip:** deadlines open 6–12 months ahead — take IELTS early!\n\nRequirements change every year — check the university/scholarship website."
+        ]
+      }
+    },
+    {
+      "id": "letter_writing",
+      "keywords": [
+        "xat yozish",
+        "letter",
+        "formal letter",
+        "informal letter",
+        "email yozish",
+        "general training task 1",
+        "gt task 1",
+        "dear sir"
+      ],
+      "replies": {
+        "uz": [
+          "**Xat yozish (General Training Task 1)** ✉️ — kamida **150 so'z**, ~20 daqiqa\n\n**Uslubni tanlang:**\n• **Rasmiy** (notanish/kompaniya): *Dear Sir or Madam,* … *Yours faithfully,*\n• **Yarim rasmiy** (ismi ma'lum): *Dear Mr Brown,* … *Yours sincerely,*\n• **Norasmiy** (do'st): *Hi Anna,* … *Best wishes,*\n\n**Tuzilish:** maqsad (1 gap) → 3 ta bullet point'ning **har biri** alohida paragrafda → yakuniy gap.\n\n**Xato:** bitta bullet point'ni tushirib qoldirish — Task Achievement'ni keskin tushiradi!"
+        ],
+        "en": [
+          "**Letter writing (General Training Task 1)** ✉️ — at least **150 words**, ~20 minutes\n\n**Pick the tone:**\n• **Formal** (stranger/company): *Dear Sir or Madam,* … *Yours faithfully,*\n• **Semi-formal** (known name): *Dear Mr Brown,* … *Yours sincerely,*\n• **Informal** (friend): *Hi Anna,* … *Best wishes,*\n\n**Structure:** purpose (1 sentence) → **each** of the 3 bullet points in its own paragraph → closing line.\n\n**Mistake:** skipping a bullet point sharply lowers Task Achievement!"
+        ]
+      }
+    },
+    {
+      "id": "time_management",
+      "keywords": [
+        "vaqt yetmay",
+        "vaqtim yetmay",
+        "ulgurmayapman",
+        "ulgurolmayapman",
+        "vaqtni boshqar",
+        "time management",
+        "run out of time",
+        "not enough time"
+      ],
+      "replies": {
+        "uz": [
+          "**Vaqt yetmayaptimi?** ⏱️\n\n• **Reading:** har passage'ga **20 daqiqa**; bitta savolga 1.5 daqiqadan ko'p qolib ketmang — keyinroq qayting. Avval savolni o'qing, keyin matndan **skanerlang**\n• **Writing:** Task 1 — **20 daqiqa**, Task 2 — **40 daqiqa** (Task 2 ikki baravar qimmat!). 5 daqiqa reja yozishga\n• **Listening:** audio boshlanishidan oldingi vaqtda savollarni o'qib, kalit so'zlarni belgilang\n\n**Mashq:** uyda doim **taymer** bilan ishlang."
+        ],
+        "en": [
+          "**Running out of time?** ⏱️\n\n• **Reading:** **20 minutes** per passage; don't spend more than 1.5 min on one question — come back later. Read the question first, then **scan** the text\n• **Writing:** Task 1 — **20 min**, Task 2 — **40 min** (Task 2 is worth double!). 5 min for planning\n• **Listening:** use the time before each part to read questions and underline key words\n\n**Practice:** always use a **timer** at home."
+        ]
+      }
+    },
+    {
+      "id": "paraphrase",
+      "keywords": [
+        "paraphrase",
+        "parafraz",
+        "qayta ifoda",
+        "boshqacha ayt",
+        "rephrase",
+        "o'z so'zim bilan"
+      ],
+      "replies": {
+        "uz": [
+          "**Parafraz — IELTS'ning asosiy ko'nikmasi** 🔄\n\n**3 usul:**\n1. **Sinonim:** *many people* → *a large number of individuals*\n2. **So'z turkumini o'zgartirish:** *The population **grew** rapidly* → *There was a rapid **growth** in population*\n3. **Gap tuzilishini o'zgartirish:** *Governments should fund schools* → *Schools should **be funded** by governments*\n\n**Qayerda kerak:** Writing kirish qismida (savolni ko'chirmang!), Reading'da (savol matnni boshqa so'zlar bilan aytadi), Speaking'da.\n\nMashq: *\"Technology has changed the way we communicate\"* — buni parafraz qilib yozing!"
+        ],
+        "en": [
+          "**Paraphrasing — the core IELTS skill** 🔄\n\n**3 techniques:**\n1. **Synonyms:** *many people* → *a large number of individuals*\n2. **Change word form:** *The population **grew** rapidly* → *There was a rapid **growth** in population*\n3. **Change structure:** *Governments should fund schools* → *Schools should **be funded** by governments*\n\n**Where:** Writing introductions (never copy the question!), Reading (questions rephrase the text), Speaking.\n\nTry it: paraphrase *\"Technology has changed the way we communicate\"*!"
+        ]
+      }
+    },
+    {
+      "id": "dates_numbers",
+      "keywords": [
+        "sanalarni",
+        "sana qanday",
+        "raqamlarni",
+        "how to say dates",
+        "how to say numbers",
+        "dates",
+        "numbers",
+        "telefon raqam"
+      ],
+      "replies": {
+        "uz": [
+          "**Sanalar va raqamlar** 🔢📅\n\n• Sana: *21 March* → \"the twenty-first of March\" (UK) / \"March twenty-first\" (US)\n• Yil: *2025* → \"twenty twenty-five\"; *1998* → \"nineteen ninety-eight\"\n• *13* (thir**teen**) vs *30* (**thir**ty) — urg'uga quloq soling!\n• Telefon: *0* → \"oh\" yoki \"zero\"; *77* → \"double seven\"\n\n**IELTS Listening Part 1** da sanalar, raqamlar va harflab aytilgan ismlar ko'p chiqadi — ularni tinglab yozishni mashq qiling."
+        ],
+        "en": [
+          "**Dates and numbers** 🔢📅\n\n• Dates: *21 March* → \"the twenty-first of March\" (UK) / \"March twenty-first\" (US)\n• Years: *2025* → \"twenty twenty-five\"; *1998* → \"nineteen ninety-eight\"\n• *13* (thir**teen**) vs *30* (**thir**ty) — listen for the stress!\n• Phone: *0* → \"oh\" or \"zero\"; *77* → \"double seven\"\n\n**IELTS Listening Part 1** is full of dates, numbers and spelled names — practise writing them down while listening."
+        ]
+      }
     }
   ],
   "essay": {
@@ -688,7 +2384,7 @@
     "qilib",
     "o'q",
     "bo'l",
-    "men ",
+    "men",
     "menga",
     "sizga",
     "yaxshi",
@@ -729,7 +2425,55 @@
     "isming",
     "ismingiz",
     "charcha",
-    "hazil"
+    "hazil",
+    "ovqat",
+    "oila",
+    "ob havo",
+    "havo",
+    "sayohat",
+    "zerik",
+    "gaplash",
+    "suhbat",
+    "tarjima",
+    "inglizcha",
+    "bayram",
+    "navro'z",
+    "uxla",
+    "kechir",
+    "uzr",
+    "xursand",
+    "xafa",
+    "qayer",
+    "yosh",
+    "sevimli",
+    "qiziq",
+    "dam",
+    "ha",
+    "mayli",
+    "xo'p",
+    "robotmi",
+    "odammi",
+    "xayrli",
+    "qachon",
+    "tavsiya",
+    "bo'lim",
+    "o'zgartir",
+    "o'chir",
+    "yukla",
+    "unut",
+    "tekshir",
+    "darslar",
+    "maqola",
+    "farzand",
+    "natija",
+    "parol",
+    "yozilgan",
+    "yasalgan",
+    "ko'rsat",
+    "bormi",
+    "yoki",
+    "farq",
+    "ma'lumot"
   ],
   "enMarkers": [
     "hi",
@@ -752,6 +2496,16 @@
     "do",
     "please",
     "tips",
-    "help"
+    "help",
+    "sorry",
+    "great",
+    "good",
+    "night",
+    "awesome",
+    "cool",
+    "love",
+    "nice",
+    "yes",
+    "okay"
   ]
 }
