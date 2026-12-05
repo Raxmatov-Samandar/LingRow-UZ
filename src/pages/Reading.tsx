@@ -14,6 +14,7 @@ import { Topbar } from '@/components/layout/Topbar';
 import { useActivity } from '@/store/activity';
 import { useWordNotes } from '@/store/wordNotes';
 import { learning } from '@/lib/api';
+import { bookLabel, sortBooks } from '@/lib/cambridgeBooks';
 import type { CambridgeBook } from '@/types';
 import { AnnotatedText } from '@/components/ui/AnnotatedText';
 import {
@@ -25,6 +26,10 @@ const VALID_KINDS = new Set<QuestionKind>([
   'tfng', 'paragraph_match', 'note_completion', 'table_completion', 'heading_match', 'summary_completion', 'mcq',
 ]);
 
+const BUILT_IN_BOOK = 'Cambridge IELTS 18 — General Training';
+
+interface TestEntry { test: ReadingTest; book: string; label: string }
+
 /**
  * Turns a dev-uploaded, heuristically-parsed Cambridge PDF into the same
  * shape Reading.tsx already renders. The parser is a best-effort text
@@ -33,17 +38,6 @@ const VALID_KINDS = new Set<QuestionKind>([
  * Panel; a question OCR couldn't key has empty `answers` and is rendered but
  * excluded from auto-grading below instead of being marked wrong.
  */
-/** The book a test belongs to, e.g. "Cambridge IELTS 18 — Academic". The
- *  parser writes 'Unknown source' when the book name isn't in the text
- *  (OCR'd scans) -- the uploaded title is the better label then. */
-function bookLabel(book: CambridgeBook): string {
-  return book.source && book.source !== 'Unknown source' ? book.source : book.title;
-}
-
-const BUILT_IN_BOOK = 'Cambridge IELTS 18 — General Training';
-
-interface TestEntry { test: ReadingTest; book: string; label: string }
-
 function devBookToReadingTest(book: CambridgeBook): ReadingTest {
   const sections: ReadingSection[] = book.parts.map((p, i) => ({
     num: (Math.min(i + 1, 3) as 1 | 2 | 3),
@@ -82,9 +76,7 @@ export function Reading() {
 
   useEffect(() => {
     learning.getCambridgeBooksList().then(books =>
-      setDevBooks(books
-        .filter(b => b.kind === 'cambridge_ielts' && b.parts.length > 0)
-        .sort((a, b) => a.title.localeCompare(b.title, undefined, { numeric: true }) || (a.testNumber ?? 0) - (b.testNumber ?? 0)))
+      setDevBooks(sortBooks(books.filter(b => b.kind === 'cambridge_ielts' && b.parts.length > 0)))
     ).finally(() => setBooksLoaded(true));
   }, []);
 

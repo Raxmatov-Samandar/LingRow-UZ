@@ -1,36 +1,168 @@
 // =============================================================================
-// Listening test page — Cambridge IELTS 18 GT Test 1.
-// Layout: audio player on top, scenario + group title, then question form.
-// 4 parts × 10 questions, 40 total. ~30 min audio + 10 min transfer in real test.
+// Listening test page — Cambridge books uploaded + parsed in the Dev Panel
+// (cambridge_books.listening_parts), pick a book then one of its tests.
+// Each part's audio is the Dev Panel upload for slot `${bookId}-p${n}`.
+// The built-in Cambridge IELTS 18 GT Test 1 is only the fallback when no
+// books are available (mock mode, offline).
 // =============================================================================
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useState, useRef } from 'react';
+import { useSearchParams } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { useActivity } from '@/store/activity';
 import { learning } from '@/lib/api';
-import { LIST_TEST, type ListeningQuestion, type ListeningPart } from '@/data/listening/cambridge18-test1';
+import { bookAudioSlot, bookLabel, sortBooks } from '@/lib/cambridgeBooks';
+import type { CambridgeBook, CambridgeBookQuestion } from '@/types';
+import { LIST_TEST, type ListeningQuestion, type ListeningPart, type ListeningKind } from '@/data/listening/cambridge18-test1';
+
+/** A part as this page renders it: the static shape plus, for uploaded
+ *  books, the audio slot and the OCR'd question-paper text. */
+type Part = ListeningPart & { audioSlot?: string; paper?: string };
+interface Test { id: string; source: string; durationMin: number; parts: Part[] }
+interface TestEntry { test: Test; book: string; label: string }
+
+const BUILT_IN_BOOK = 'Cambridge IELTS 18 — General Training';
+
+function staticTest(): Test {
+  return {
+    ...LIST_TEST,
+    parts: LIST_TEST.parts.map(p => ({
+      ...p,
+      // 'audio/c18-t1-p1.mp3' -> slot 'c18-t1-p1'
+      audioSlot: p.audioSrc?.split('/').pop()?.replace(/\.mp3$/i, ''),
+    })),
+  };
+}
+
+/** Options printed inline after the question ("... A camping B climbing C
+ *  collecting"). Letters must appear in order, so a stray capital "A"
+ *  inside the stem doesn't start the list. */
+function splitOptions(prompt: string): { stem: string; options: string[] } | null {
+  const starts: number[] = [];
+  let from = 0;
+  for (const letter of 'ABCDEFGHI') {
+    const m = new RegExp(`(?:^|\\s)${letter}[\\s.)]+(?=\\S)`).exec(prompt.slice(from));
+    if (!m) break;
+    const at = from + m.index + (m[0].startsWith(letter) ? 0 : 1);
+    starts.push(at);
+    from = at + 1;
+  }
+  if (starts.length < 2) return null;
+  const options = starts.map((at, i) => prompt.slice(at, starts[i + 1] ?? prompt.length).trim());
+  return { stem: prompt.slice(0, starts[0]).trim(), options };
+}
+
+/** Letters listed in a matching box ("A ancient forts", "B waterways", ...). */
+function boxLetters(paper: string): string[] {
+  const seen = new Set<string>();
+  // OCR reads a box's "I" as "|"
+  for (const m of paper.matchAll(/^\s*([A-I|])\s+\S/gm)) seen.add(m[1] === '|' ? 'I' : m[1]);
+  const letters: string[] = [];
+  for (const l of 'ABCDEFGHI') { if (seen.has(l)) letters.push(l); else break; }
+  return letters;
+}
+
+/** OCR'd answer gaps ("32...........ccccn.con..", "Europe ——") -> "____". */
+function cleanPrompt(prompt: string): string {
+  return prompt
+    .replace(/\d{0,2}\s*(?:[.…_]{3,}[\w.…]*|[—–-]{2,}|\s—\s*$)/g, ' ____ ')
+    .replace(/^[*®•·]\s*/, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
+function toQuestion(raw: CambridgeBookQuestion, paper: string): ListeningQuestion {
+  const q = { ...raw, prompt: cleanPrompt(raw.prompt) };
+  const answers = q.answers ?? [];
+  const isLetter = answers.length > 0 && answers.every(a => /^[A-I]$/.test(a));
+  if (q.kind === 'mcq' || isLetter) {
+    const split = q.options?.length ? { stem: q.prompt, options: q.options } : splitOptions(q.prompt);
+    if (split) return { num: q.num, kind: 'mcq', prompt: split.stem, options: split.options, answers };
+    const letters = boxLetters(paper);
+    if (letters.length >= 2) return { num: q.num, kind: 'matching' as ListeningKind, prompt: q.prompt, options: letters, answers };
+  }
+  return { num: q.num, kind: 'fill_in', prompt: q.prompt, answers };
+}
+
+function devBookToTest(book: CambridgeBook): Test {
+  return {
+    id: book.id,
+    source: `${bookLabel(book)} — Test ${book.testNumber ?? 1} — Listening`,
+    durationMin: 30,
+    parts: book.listeningParts.map((p, i) => {
+      const n = p.partNum || i + 1;
+      const first = p.questions[0]?.num, last = p.questions[p.questions.length - 1]?.num;
+      return {
+        partNum: n as Part['partNum'],
+        title: first != null ? `Part ${n} — Questions ${first}–${last}` : `Part ${n}`,
+        groupTitle: /^part\s*\d+$/i.test(p.title) ? undefined : p.title,
+        audioSlot: bookAudioSlot(book.id, n),
+        paper: p.passage?.trim() || undefined,
+        questions: p.questions.map(q => toQuestion(q, p.passage ?? '')),
+      };
+    }),
+  };
+}
+
+const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, ' ');
+
+function isCorrect(q: ListeningQuestion, given: string) {
+  if (!given || q.answers.length === 0) return false;
+  return q.answers.some(a => norm(a) === norm(given));
+}
 
 export function Listening() {
+  const { t } = useTranslation();
   const log = useActivity(s => s.log);
+  const [searchParams] = useSearchParams();
+
+  const [devBooks,    setDevBooks]    = useState<CambridgeBook[]>([]);
+  const [booksLoaded, setBooksLoaded] = useState(false);
+  const [audioMap,    setAudioMap]    = useState<Record<string, string>>({});
+
+  useEffect(() => {
+    learning.getCambridgeBooksList()
+      .then(books => setDevBooks(sortBooks(books.filter(b => b.kind === 'cambridge_ielts' && b.listeningParts.length > 0))))
+      .finally(() => setBooksLoaded(true));
+    learning.getListeningAudioMap().then(setAudioMap);
+  }, []);
+
+  const entries = useMemo<TestEntry[]>(
+    () => devBooks.length > 0
+      ? devBooks.map((b, i) => ({ test: devBookToTest(b), book: bookLabel(b), label: `Test ${b.testNumber ?? i + 1}` }))
+      : [{ test: staticTest(), book: BUILT_IN_BOOK, label: 'Test 1' }],
+    [devBooks]
+  );
+  const books = useMemo(() => [...new Set(entries.map(e => e.book))], [entries]);
+
+  const [testId,    setTestId]    = useState(searchParams.get('test') ?? '');
+  const activeEntry = entries.find(e => e.test.id === testId) ?? entries[0];
+  const test        = activeEntry.test;
+  const bookTests   = entries.filter(e => e.book === activeEntry.book);
 
   const [partIdx,   setPartIdx]   = useState(0);
   const [answers,   setAnswers]   = useState<Record<number, string>>({});
   const [submitted, setSubmitted] = useState(false);
-  const [timeLeft,  setTimeLeft]  = useState(LIST_TEST.durationMin * 60);
+  const [timeLeft,  setTimeLeft]  = useState(30 * 60);
   const [running,   setRunning]   = useState(false);                  // manual start
-  const [audioMap,  setAudioMap]  = useState<Record<string, string>>({});
 
-  useEffect(() => { learning.getListeningAudioMap().then(setAudioMap); }, []);
+  function selectTest(id: string) {
+    setTestId(id);
+    setPartIdx(0);
+    setAnswers({});
+    setSubmitted(false);
+    setRunning(false);
+    setTimeLeft((entries.find(e => e.test.id === id)?.test.durationMin ?? 30) * 60);
+  }
 
-  const part = LIST_TEST.parts[partIdx];
-  // part.audioSrc is like 'audio/c18-t1-p1.mp3' — the slot key the Dev Panel
-  // audio uploader asks for is the basename without extension. Prefer a
-  // Supabase-hosted upload for that slot; fall back to the static
-  // /public/audio/... path (works pre-upload / in mock mode).
-  const partSlot = part.audioSrc?.split('/').pop()?.replace(/\.mp3$/i, '') ?? '';
+  const part = test.parts[Math.min(partIdx, test.parts.length - 1)];
+  // Prefer the Supabase upload for the part's slot; the built-in test
+  // falls back to its static /public/audio path.
+  const partSlot = part?.audioSlot ?? '';
+  const partAudioSrc = audioMap[partSlot] ?? (part?.audioSrc ? `/${part.audioSrc}` : undefined);
   const partAudioUploaded = !!audioMap[partSlot];
-  const partAudioSrc = audioMap[partSlot] ?? (part.audioSrc ? `/${part.audioSrc}` : undefined);
 
   // Countdown — only when running
   useEffect(() => {
@@ -47,37 +179,76 @@ export function Listening() {
 
   function resetTimer() {
     setRunning(false);
-    setTimeLeft(LIST_TEST.durationMin * 60);
+    setTimeLeft(test.durationMin * 60);
   }
 
-  const allQuestions = useMemo(() => LIST_TEST.parts.flatMap(p => p.questions), []);
-  function isCorrect(q: ListeningQuestion, given: string) {
-    if (!given) return false;
-    const norm = given.trim().toLowerCase();
-    return q.answers.some(a => a.toLowerCase() === norm);
-  }
+  // Questions with no answer key are shown but left out of grading.
+  const allQuestions = useMemo(() => test.parts.flatMap(p => p.questions), [test]);
+  const gradable = useMemo(() => allQuestions.filter(q => q.answers.length > 0), [allQuestions]);
   const correct = useMemo(
-    () => allQuestions.filter(q => isCorrect(q, answers[q.num] ?? '')).length,
-    [allQuestions, answers]
+    () => gradable.filter(q => isCorrect(q, answers[q.num] ?? '')).length,
+    [gradable, answers]
   );
-  const total = allQuestions.length;
+  const total = gradable.length;
   const band  = bandFromScore(correct);
 
   function handleSubmit() {
     setSubmitted(true);
-    log('quiz_submitted', { lesson: 'cambridge-18-listening-test1', score: Math.round((correct / total) * 100), correct, total });
+    log('quiz_submitted', { lesson: `${test.id}-listening`, score: total ? Math.round((correct / total) * 100) : 0, correct, total });
+  }
+
+  if (!booksLoaded || !part) {
+    return (
+      <>
+        <Cosmos />
+        <AppShell>
+          <div className="glass-panel px-4 py-6 text-sm text-slate-400">{t('common.loading')}</div>
+        </AppShell>
+      </>
+    );
   }
 
   return (
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={LIST_TEST.source} bannerSubtitle="Approx. 30 minutes · 4 parts · 40 questions" />
+        <Topbar variant="banner" bannerTitle={test.source} bannerSubtitle={`Approx. 30 minutes · ${test.parts.length} parts · ${allQuestions.length} questions`} />
+
+        {/* Test selector — pick a book, then one of its tests */}
+        {entries.length > 1 && (
+          <div className="glass-panel px-4 py-2.5 flex items-center gap-2 flex-wrap">
+            <span className="text-[10px] tracking-[0.2em] text-slate-400">BOOK</span>
+            <select
+              value={activeEntry.book}
+              onChange={e => {
+                const first = entries.find(x => x.book === e.target.value);
+                if (first) selectTest(first.test.id);
+              }}
+              className="input-glass text-xs py-1.5 px-2.5 w-auto"
+            >
+              {books.map(b => <option key={b} value={b}>{b}</option>)}
+            </select>
+            {bookTests.length > 1 && (
+              <div className="flex gap-1.5 flex-wrap">
+                {bookTests.map(e => (
+                  <button key={e.test.id}
+                          onClick={() => selectTest(e.test.id)}
+                          className={`px-3 py-1.5 rounded-full text-xs font-bold transition active:scale-[0.97]
+                                      ${e.test.id === test.id
+                                        ? 'bg-cosmic-mint/15 border border-cosmic-mint/45 text-cosmic-mint'
+                                        : 'border border-white/10 text-slate-300 hover:bg-white/[0.05]'}`}>
+                    {e.label}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Part nav + timer */}
         <div className="glass-panel px-4 py-3 flex items-center gap-3 flex-wrap">
           <div className="flex gap-1.5">
-            {LIST_TEST.parts.map((p, i) => (
+            {test.parts.map((p, i) => (
               <button key={p.partNum}
                       onClick={() => setPartIdx(i)}
                       className={`px-3 py-1.5 rounded-full text-xs font-bold transition
@@ -102,17 +273,17 @@ export function Listening() {
                             ? 'bg-rose-400/15 border border-rose-400/45 text-rose-300 hover:bg-rose-400/25'
                             : 'bg-cosmic-mint/15 border border-cosmic-mint/45 text-cosmic-mint hover:bg-cosmic-mint/25'}`}
               title={running ? 'Pause timer' : 'Start timer'}>
-              {running ? '❚❚ Pause' : timeLeft < LIST_TEST.durationMin * 60 ? '▶ Resume' : '▶ Start'}
+              {running ? '❚❚ Pause' : timeLeft < test.durationMin * 60 ? '▶ Resume' : '▶ Start'}
             </button>
             <button onClick={resetTimer}
-                    disabled={timeLeft === LIST_TEST.durationMin * 60 || submitted}
+                    disabled={timeLeft === test.durationMin * 60 || submitted}
                     title="Reset timer"
                     className="px-2.5 py-1 rounded-full text-[11px] border border-white/10 text-slate-400 hover:bg-white/[0.05] disabled:opacity-40">
               ↻
             </button>
 
             <span className="text-xs text-slate-400 ml-2">
-              Answered: <b className="text-white">{Object.keys(answers).length}</b>/{total}
+              Answered: <b className="text-white">{Object.values(answers).filter(Boolean).length}</b>/{allQuestions.length}
             </span>
             <button onClick={handleSubmit}
                     disabled={submitted}
@@ -127,11 +298,11 @@ export function Listening() {
           <div className="paper-panel flex flex-col gap-5 overflow-auto">
             <header>
               <p className="text-[10px] tracking-[0.25em] text-slate-500 mb-1">{part.title}</p>
-              <h2 className="text-xl font-bold text-slate-900">{part.groupTitle}</h2>
+              {part.groupTitle && <h2 className="text-xl font-bold text-slate-900">{part.groupTitle}</h2>}
               {part.scenario && <p className="text-sm text-slate-700 italic mt-1">{part.scenario}</p>}
             </header>
 
-            <AudioPlayer src={partAudioSrc} label={`Part ${part.partNum} audio`} />
+            <AudioPlayer key={`${test.id}-${part.partNum}`} src={partAudioSrc} label={`Part ${part.partNum} audio`} />
 
             {part.intro && (
               <div className="rounded-xl px-4 py-3 bg-white/70 border border-slate-300 text-[13px] text-slate-800 leading-relaxed">
@@ -139,20 +310,25 @@ export function Listening() {
               </div>
             )}
 
+            {part.paper && (
+              <div className="rounded-xl px-4 py-3 bg-white/70 border border-slate-300">
+                <p className="text-[10px] tracking-[0.2em] text-slate-500 mb-2">QUESTION PAPER</p>
+                <p className="text-[12.5px] text-slate-800 leading-relaxed whitespace-pre-wrap">{part.paper}</p>
+              </div>
+            )}
+
             <div className="text-[12px] text-slate-600 leading-6">
               <p className="mb-1"><b className="text-slate-800">Tip:</b> press play, then answer in real-time. Pause if you need a moment.</p>
-              <p>
-                {partAudioUploaded
-                  ? 'Audio uploaded via Dev Panel.'
-                  : <>No audio uploaded for this part yet (Dev Panel → Audio → slot <code className="text-blue-700 bg-white/60 px-1 rounded">{partSlot}</code>). The player will be silent — answers are still graded.</>}
-              </p>
+              {!partAudioUploaded && <p>No audio for this part yet — answers are still graded.</p>}
             </div>
           </div>
 
           <aside className="paper-panel overflow-auto flex flex-col gap-3">
-            <p className="text-[10px] tracking-[0.25em] text-slate-500">
-              QUESTIONS {part.questions[0].num}–{part.questions[part.questions.length - 1].num}
-            </p>
+            {part.questions.length > 0 && (
+              <p className="text-[10px] tracking-[0.25em] text-slate-500">
+                QUESTIONS {part.questions[0].num}–{part.questions[part.questions.length - 1].num}
+              </p>
+            )}
             {part.questions.map(q => (
               <QItem key={q.num} q={q}
                      value={answers[q.num] ?? ''}
@@ -292,7 +468,7 @@ function QItem({
         <PickTwo options={q.options} value={value} onChange={onChange} disabled={submitted} />
       )}
 
-      {submitted && !correct && (
+      {submitted && !correct && q.answers.length > 0 && (
         <p className="text-[11px] text-rose-700 mt-2">Correct: <b>{q.answers.join(' / ')}</b></p>
       )}
     </div>
@@ -330,8 +506,7 @@ function PickTwo({ options, value, onChange, disabled }: { options: string[]; va
 // ───────────────────────── Score box ─────────────────────────
 
 function ScoreBox({ part, correct, total, band, answers }: { part: ListeningPart; correct: number; total: number; band: number; answers: Record<number, string> }) {
-  const partRight = part.questions.filter(q =>
-    q.answers.some(a => a.toLowerCase() === (answers[q.num] ?? '').toLowerCase())).length;
+  const partRight = part.questions.filter(q => isCorrect(q, answers[q.num] ?? '')).length;
   return (
     <div className="rounded-2xl p-4 border-2 border-emerald-500/50 bg-emerald-500/10 mt-1">
       <p className="text-sm font-bold text-emerald-700 mb-1">Test complete</p>
