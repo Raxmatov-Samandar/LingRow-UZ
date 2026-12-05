@@ -583,6 +583,8 @@ export const en = {
       pauseDemo: "Pause demo lesson",
     },
     voc: {
+      moreResults: "+{{count}} more — type more letters to narrow it down",
+      fromDict: "FROM DICTIONARY",
       dailyReview: "Daily Review",
       dailyReviewHint: "Spaced-repetition review — words due right now.",
       labHint: "Reprogram your memory through a 6-stage word mastery journey.",

@@ -9,6 +9,8 @@
 //  • Topics
 // =============================================================================
 
+import { ruFor } from './ru';
+
 export type CEFR  = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
 export type POS   = 'noun' | 'verb' | 'adj' | 'adv' | 'phrase' | 'idiom' | 'phrasal verb' | 'preposition' | 'conjunction';
 export type Register = 'formal' | 'informal' | 'literary' | 'old-fashioned' | 'humorous' | 'specialized' | 'disapproving';
@@ -761,7 +763,7 @@ export function searchDictionary(query: string): DictEntry[] {
     const fam = (e.wordFamily ?? []).map(w => w.word);
     const idi = (e.idioms ?? []).flatMap(i => [i.phrase, i.meaningEn, i.meaningUz]);
     const haystack = [
-      e.headword, e.uz, ...(e.uzAlt ?? []),
+      e.headword, e.uz, ...(e.uzAlt ?? []), ruFor(e.headword) ?? '',
       e.pron.uk, e.pron.us, e.cefr,
       ...(e.topics ?? []),
       ...senses, ...fam, ...idi,

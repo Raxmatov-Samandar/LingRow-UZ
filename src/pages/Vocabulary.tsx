@@ -19,7 +19,17 @@ import {
   type DictEntry, type CEFR, type Sense,
 } from '@/data/vocabulary/cambridge-bank';
 // Every bank in one list, so a search here can find the academic words too.
-import { lookupWord } from '@/data/vocabulary/lookup';
+import { lookupWord, loadFullDictionary } from '@/data/vocabulary/lookup';
+
+/** Compact rows shown at once; the rest are counted, not rendered. */
+const EXTRAS_LIMIT = 60;
+import { ruFor } from '@/data/vocabulary/ru';
+
+/** In Russian UI show the Russian gloss first, Uzbek after it. */
+function gloss(en: string, uz: string, ru: boolean): string {
+  const r = ru ? ruFor(en) : undefined;
+  return r ? `${r} · ${uz}` : uz;
+}
 
 const CEFR_COLORS: Record<CEFR, string> = {
   A1: 'bg-emerald-400/15 text-emerald-300 border-emerald-400/40',
@@ -31,7 +41,8 @@ const CEFR_COLORS: Record<CEFR, string> = {
 };
 
 export function Vocabulary() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isRu = i18n.language?.startsWith('ru') ?? false;
   const log = useActivity(s => s.log);
 
   const [query, setQuery]   = useState('');
@@ -61,10 +72,17 @@ export function Vocabulary() {
   // pane, because there is no detail to show — the CEFR and topic filters are
   // Cambridge-only metadata, so an active filter hides them rather than
   // pretending they were considered.
+  const [dictLoaded, setDictLoaded] = useState(false);
+  useEffect(() => {
+    let alive = true;
+    loadFullDictionary().then(() => { if (alive) setDictLoaded(true); }).catch(() => {});
+    return () => { alive = false; };
+  }, []);
+
   const extras = useMemo(() => {
     if (!query.trim() || cefrFilter.size > 0 || topicFilter.size > 0) return [];
     return lookupWord(query).filter(e => !e.dictId);
-  }, [query, cefrFilter, topicFilter]);
+  }, [query, cefrFilter, topicFilter, dictLoaded]);
 
   // Auto-select first result if current selection no longer matches
   useEffect(() => {
@@ -148,7 +166,7 @@ export function Vocabulary() {
                 <p className="text-[10px] tracking-[0.2em] text-cosmic-mint mb-1">{t('vocab.wordOfTheDay')}</p>
                 <button onClick={() => setSelectedId(wordOfTheDay.id)} className="text-left w-full">
                   <p className="text-2xl font-bold text-white">{wordOfTheDay.headword}</p>
-                  <p className="text-xs text-slate-300 mt-0.5">{wordOfTheDay.uz}</p>
+                  <p className="text-xs text-slate-300 mt-0.5">{gloss(wordOfTheDay.headword, wordOfTheDay.uz, isRu)}</p>
                   <p className="text-[10px] text-slate-400 mt-2 line-clamp-2">{wordOfTheDay.senses[0].defEn}</p>
                 </button>
               </div>
@@ -167,7 +185,7 @@ export function Vocabulary() {
                     <span className="text-sm font-bold text-white truncate">{e.headword}</span>
                     {saved.has(e.id) && <span className="ml-auto text-yellow-300 text-xs">★</span>}
                   </div>
-                  <p className="text-[11px] text-cosmic-mint truncate">{e.uz}</p>
+                  <p className="text-[11px] text-cosmic-mint truncate">{gloss(e.headword, e.uz, isRu)}</p>
                   <p className="text-[10px] text-slate-500 italic">{e.pron.uk}</p>
                 </button>
               ))}
@@ -176,10 +194,10 @@ export function Vocabulary() {
             {extras.length > 0 && (
               <>
                 <p className="text-[10px] tracking-[0.2em] text-slate-400 px-2 mb-2 mt-4">
-                  LUG'ATDAN — {extras.length}
+                  {t('ui.voc.fromDict')} — {extras.length}
                 </p>
                 <div className="flex flex-col gap-1">
-                  {extras.map(e => (
+                  {extras.slice(0, EXTRAS_LIMIT).map(e => (
                     <div key={e.id} className="rounded-xl p-2.5 border border-transparent">
                       <div className="flex items-center gap-2 mb-0.5">
                         <span className="text-sm font-bold text-white truncate">{e.en}</span>
@@ -189,10 +207,15 @@ export function Vocabulary() {
                           </span>
                         )}
                       </div>
-                      <p className="text-[11px] text-cosmic-mint truncate">{e.uz}</p>
+                      <p className="text-[11px] text-cosmic-mint truncate">{gloss(e.en, e.uz, isRu)}</p>
+                      {e.phonetic && <p className="text-[10px] text-slate-500 italic">{e.pos ? `${e.pos} · ` : ''}{e.phonetic}</p>}
                       {e.defUz && <p className="text-[10px] text-slate-400 mt-1 leading-snug">{e.defUz}</p>}
+                      {e.exampleEn && <p className="text-[10px] text-slate-300 italic mt-1 leading-snug">"{e.exampleEn}"</p>}
                     </div>
                   ))}
+                  {extras.length > EXTRAS_LIMIT && (
+                    <p className="text-[10px] text-slate-500 px-2.5 py-1">{t('ui.voc.moreResults', { count: extras.length - EXTRAS_LIMIT })}</p>
+                  )}
                 </div>
               </>
             )}
@@ -212,7 +235,8 @@ export function Vocabulary() {
 // ───────────────────────── Entry detail ─────────────────────────
 
 function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSave(): void }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const ru = i18n.language?.startsWith('ru') ? ruFor(e.headword) : undefined;
   return (
     <article className="flex flex-col gap-6 max-w-3xl">
       {/* Header */}
@@ -229,7 +253,8 @@ function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSav
             {saved ? t('vocab.saved') : t('vocab.save')}
           </button>
         </div>
-        <p className="mt-2 text-xl text-cosmic-mint font-semibold">{e.uz}{e.uzAlt && e.uzAlt.length > 0 && <span className="text-slate-400 text-base"> · {e.uzAlt.join(', ')}</span>}</p>
+        {ru && <p className="mt-2 text-xl text-cosmic-mint font-semibold"><span className="text-slate-500 font-mono text-[10px] mr-2">RU</span>{ru}</p>}
+        <p className={ru ? "mt-1 text-base text-slate-200" : "mt-2 text-xl text-cosmic-mint font-semibold"}>{ru && <span className="text-slate-500 font-mono text-[10px] mr-2">UZ</span>}{e.uz}{e.uzAlt && e.uzAlt.length > 0 && <span className="text-slate-400 text-base"> · {e.uzAlt.join(', ')}</span>}</p>
 
         {/* Pronunciation */}
         <div className="mt-4 flex gap-4 flex-wrap">

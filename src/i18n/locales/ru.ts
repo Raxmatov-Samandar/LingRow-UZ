@@ -289,7 +289,7 @@ export const ru: Translation = {
   },
 
   vocab: {
-    searchPlaceholder: "Ищите по-английски или по-узбекски — например, 'procrastinate' или 'qaror'…",
+    searchPlaceholder: "Ищите по-английски, по-русски или по-узбекски — например, 'решение' или 'qaror'…",
     memoryLab: 'Memory Lab',
     wordOfTheDay: 'СЛОВО ДНЯ',
     results: 'РЕЗУЛЬТАТЫ',
@@ -562,6 +562,8 @@ export const ru: Translation = {
       pauseDemo: "Пауза демо-урока",
     },
     voc: {
+      moreResults: "ещё {{count}} — уточните запрос",
+      fromDict: "ИЗ СЛОВАРЯ",
       dailyReview: "Ежедневное повторение",
       dailyReviewHint: "Интервальное повторение — слова, которые пора повторить.",
       labHint: "Перепрограммируйте память: 6 этапов освоения каждого слова.",

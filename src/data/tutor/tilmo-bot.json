@@ -46,7 +46,34 @@
         "parolini ber",
         "hack",
         "vercel",
-        "hosting"
+        "hosting",
+        "стек",
+        "технологи",
+        "на чем написан",
+        "как сделан",
+        "исходный код",
+        "исходник",
+        "ваш код",
+        "покажи код",
+        "гитхаб",
+        "апи ключ",
+        "ключ api",
+        "база данных",
+        "бэкенд",
+        "фронтенд",
+        "сервер",
+        "фреймворк",
+        "какой ии",
+        "какая модель",
+        "какую модель",
+        "нейросеть",
+        "системный промпт",
+        "промпт",
+        "инструкци",
+        "админ",
+        "пароль",
+        "взлом",
+        "хостинг"
       ],
       "replies": {
         "uz": [
@@ -54,6 +81,9 @@
         ],
         "en": [
           "That's internal LingRow technical information — I can't talk about it. 🔒\n\nI'm here for English, IELTS and how to use LingRow. For example:\n• *\"When do I use Present Perfect?\"*\n• *\"What is Error DNA?\"*\n• *\"Give me a Part 2 question\"*"
+        ],
+        "ru": [
+          "Это внутренняя техническая информация LingRow — об этом я рассказать не могу. 🔒\n\nЯ помогаю с английским, IELTS и с тем, как пользоваться LingRow. Например:\n• *\"Когда используется Present Perfect?\"*\n• *\"Что такое Error DNA?\"*\n• *\"Дай вопрос для Part 2\"*"
         ]
       }
     },
@@ -73,7 +103,16 @@
         "привет",
         "здравствуй",
         "xayrli tong",
-        "xayrli kun"
+        "xayrli kun",
+        "здравствуйте",
+        "добрый день",
+        "доброе утро",
+        "добрый вечер",
+        "приветствую",
+        "салют",
+        "хай",
+        "салом",
+        "ассалому алейкум"
       ],
       "replies": {
         "uz": [
@@ -85,6 +124,11 @@
           "Hi there! 👋 I'm **Tilmo**, your IELTS buddy.\n\nWhat shall we work on?\n• **Listening** or **Reading** strategies\n• **Writing** Task 1 / Task 2 structure\n• **Speaking** practice questions\n• or a personal **study plan**\n\nPick one and we'll start.",
           "Hello! 😊 Ready to study? Tell me your target band (e.g. *\"I need 7.0\"*) and I'll tell you where to start.",
           "Hey! Tilmo here. ☕ Which section gives you the most trouble — Listening, Reading, Writing or Speaking?"
+        ],
+        "ru": [
+          "Привет! 👋 Я **Tilmo**, твой помощник по IELTS.\n\nЧем займёмся?\n• Стратегии **Listening** или **Reading**\n• Структура **Writing** Task 1 / Task 2\n• Вопросы для практики **Speaking**\n• или личный **план подготовки**\n\nВыбери — и начнём.",
+          "Здравствуйте! 😊 Готовы заниматься? Напишите целевой балл (например, *\"мне нужно 7.0\"*), и я подскажу, с чего начать.",
+          "Привет! Это Tilmo. ☕ Какая часть даётся труднее всего — Listening, Reading, Writing или Speaking?"
         ]
       }
     },
@@ -100,7 +144,16 @@
         "how are you",
         "how's it going",
         "what's up",
-        "как дела"
+        "как дела",
+        "как ты",
+        "как вы",
+        "как поживаешь",
+        "как жизнь",
+        "как настроение",
+        "что нового",
+        "қандайсиз",
+        "қалайсиз",
+        "яхшимисиз"
       ],
       "replies": {
         "uz": [
@@ -110,6 +163,10 @@
         "en": [
           "Doing great, thanks! I've been thinking about True / False / Not Given since breakfast — a thrilling life. 😄\n\nHow about you? How much study time do you have today?",
           "Very well, thank you! Quick Speaking tip while we're here: instead of *\"I'm fine, thanks\"*, try *\"Pretty good, actually — a bit busy, but in a good way.\"* It sounds far more natural to an examiner."
+        ],
+        "ru": [
+          "Отлично, спасибо! С самого завтрака думаю о True / False / Not Given — захватывающая жизнь. 😄\n\nА у вас как? Сколько времени на учёбу сегодня?",
+          "Очень хорошо, спасибо! Совет для Speaking: вместо *\"I'm fine, thanks\"* попробуйте *\"Pretty good, actually — a bit busy, but in a good way.\"* Для экзаменатора это звучит гораздо естественнее."
         ]
       }
     },
@@ -123,7 +180,12 @@
         "thanks",
         "thx",
         "tnx",
-        "спасибо"
+        "спасибо",
+        "благодарю",
+        "спс",
+        "сенкс",
+        "рахмат",
+        "раҳмат"
       ],
       "replies": {
         "uz": [
@@ -135,6 +197,11 @@
           "You're welcome! 😊 Now go and practise before I come looking for you. 💨",
           "Anytime! Ask me whenever you're stuck.",
           "My pleasure! Write one sentence in English about what you learned today — it sticks much better."
+        ],
+        "ru": [
+          "Пожалуйста! 😊 А теперь практикуйтесь, пока я вас не нашёл. 💨",
+          "Всегда рад! Пишите, когда застрянете.",
+          "С удовольствием! Напишите одно предложение по-английски о том, что вы сегодня узнали, — так запоминается намного лучше."
         ]
       }
     },
@@ -148,7 +215,12 @@
         "bye",
         "goodbye",
         "see you",
-        "пока"
+        "пока",
+        "до свидания",
+        "до встречи",
+        "увидимся",
+        "всего доброго",
+        "до завтра"
       ],
       "replies": {
         "uz": [
@@ -158,6 +230,10 @@
         "en": [
           "Bye! 👋 Another 25 minutes tomorrow — deal? Consistency beats talent.",
           "See you! Good work today. 💪"
+        ],
+        "ru": [
+          "Пока! 👋 Завтра ещё 25 минут — договорились? Регулярность важнее таланта.",
+          "До встречи! Сегодня вы хорошо поработали. 💪"
         ]
       }
     },
@@ -176,7 +252,16 @@
         "your name",
         "about you",
         "what are you",
-        "why tilmo"
+        "why tilmo",
+        "кто ты",
+        "кто вы",
+        "как тебя зовут",
+        "как вас зовут",
+        "твое имя",
+        "что такое tilmo",
+        "почему tilmo",
+        "о тебе",
+        "что ты такое"
       ],
       "replies": {
         "uz": [
@@ -184,6 +269,9 @@
         ],
         "en": [
           "I'm **Tilmo**, LingRow's IELTS coach. 🎓\n\nMy name comes from the old Turkic word **\"tilmoch\"**, meaning *interpreter*. That word travelled far: German *Dolmetscher* and Russian *толмач* are usually traced to the same root.\n\nAn interpreter connects two languages; I help you cross from Uzbek to English, all the way to your target band."
+        ],
+        "ru": [
+          "Я **Tilmo**, IELTS-тренер LingRow. 🎓\n\nМоё имя происходит от древнетюркского слова **«tilmoch»** — *переводчик*. Это слово ушло далеко: немецкое *Dolmetscher* и русское *толмач* обычно возводят к тому же корню.\n\nПереводчик соединяет два языка, а я помогаю вам перейти от родного языка к английскому — до вашего целевого балла."
         ]
       }
     },
@@ -196,7 +284,14 @@
         "help",
         "what can you do",
         "qanday foydalan",
-        "nimalarni bilasan"
+        "nimalarni bilasan",
+        "что ты умеешь",
+        "что умеешь",
+        "что можешь",
+        "помоги",
+        "помощь",
+        "как пользоваться",
+        "что ты знаешь"
       ],
       "replies": {
         "uz": [
@@ -204,6 +299,9 @@
         ],
         "en": [
           "Here's what we can do together:\n\n• **IELTS format** — sections, timing, question types\n• **Band scores** — how raw marks convert to bands\n• **Listening / Reading** — strategies for each question type (TFNG, headings, maps…)\n• **Writing** — Task 1 and Task 2 structure; paste an essay and I'll give you a checklist\n• **Speaking** — Part 1–3 questions and cue-card practice\n• **Study plans**, motivation and the occasional joke 😄\n\nTry: *\"How do I structure Task 2?\"*"
+        ],
+        "ru": [
+          "Вот чем мы можем заняться:\n\n• **Формат IELTS** — части, время, типы вопросов\n• **Баллы** — как сырые баллы переводятся в band\n• **Listening / Reading** — стратегии для каждого типа вопросов (TFNG, headings, карты…)\n• **Writing** — структура Task 1 и Task 2; вставьте эссе, и я дам чек-лист\n• **Speaking** — вопросы Part 1–3 и практика cue card\n• **Планы подготовки**, мотивация и иногда шутка 😄\n\nПопробуйте: *\"Как построить Task 2?\"*"
         ]
       }
     },
@@ -222,7 +320,16 @@
         "what is ielts",
         "academic or general",
         "general training",
-        "akademik"
+        "akademik",
+        "что такое ielts",
+        "формат",
+        "структура экзамена",
+        "сколько частей",
+        "сколько длится",
+        "сколько времени",
+        "как проходит экзамен",
+        "academic или general",
+        "академический"
       ],
       "replies": {
         "uz": [
@@ -230,6 +337,9 @@
         ],
         "en": [
           "**IELTS at a glance** (Listening and Speaking are the same for Academic and General Training):\n\n🎧 **Listening** — about 30 min, 4 parts, 40 questions\n📖 **Reading** — 60 min, 3 texts, 40 questions\n✍️ **Writing** — 60 min: Task 1 (150+ words) + Task 2 (250+ words)\n🎤 **Speaking** — 11–14 min, face to face, 3 parts\n\n**Academic** is for university entry; **General Training** is for work and migration. The Reading texts and Writing Task 1 differ.\n\nWhich section shall we dig into?"
+        ],
+        "ru": [
+          "**IELTS вкратце** (Listening и Speaking одинаковые для Academic и General Training):\n\n🎧 **Listening** — около 30 мин, 4 части, 40 вопросов\n📖 **Reading** — 60 мин, 3 текста, 40 вопросов\n✍️ **Writing** — 60 мин: Task 1 (150+ слов) + Task 2 (250+ слов)\n🎤 **Speaking** — 11–14 мин, лицом к лицу, 3 части\n\n**Academic** — для поступления в университет; **General Training** — для работы и иммиграции. Отличаются тексты Reading и Writing Task 1.\n\nС какой части начнём?"
         ]
       }
     },
@@ -244,7 +354,14 @@
         "raw score",
         "score",
         "baho",
-        "necha ball"
+        "necha ball",
+        "балл",
+        "баллы",
+        "как считается",
+        "сколько правильных",
+        "общий балл",
+        "оценка",
+        "сколько нужно правильных"
       ],
       "replies": {
         "uz": [
@@ -252,6 +369,9 @@
         ],
         "en": [
           "**How is the band calculated?** 🎯\n\nEach section gets a band from 0 to 9. Your **overall** is the average of the four, rounded to the nearest half band (6.25 → 6.5, 6.75 → 7.0).\n\n**Listening / Academic Reading** (out of 40, approximate):\n• 30 correct ≈ **7.0**\n• 23 ≈ **6.0** (Listening) / 23–26 ≈ **6.0** (Reading)\n• 35 ≈ **8.0**\n• 39–40 = **9.0**\n\nThe exact table varies slightly per test. **Writing** and **Speaking** are marked on four criteria, 25% each.\n\nWhat's your target band?"
+        ],
+        "ru": [
+          "**Как считается band?** 🎯\n\nКаждая часть оценивается от 0 до 9. **Общий балл** — среднее четырёх, округлённое до ближайшей половины (6.25 → 6.5, 6.75 → 7.0).\n\n**Listening / Academic Reading** (из 40, примерно):\n• 30 правильных ≈ **7.0**\n• 23 ≈ **6.0** (Listening) / 23–26 ≈ **6.0** (Reading)\n• 35 ≈ **8.0**\n• 39–40 = **9.0**\n\nТочная таблица немного меняется от теста к тесту. **Writing** и **Speaking** оцениваются по четырём критериям, по 25% каждый.\n\nКакой у вас целевой балл?"
         ]
       }
     },
@@ -268,7 +388,17 @@
         "improve my band",
         "bandni oshir",
         "need 7",
-        "need 6"
+        "need 6",
+        "нужно 7",
+        "нужно 6",
+        "нужен 7",
+        "цель",
+        "целевой",
+        "как быстро",
+        "за сколько",
+        "повысить балл",
+        "поднять балл",
+        "улучшить балл"
       ],
       "replies": {
         "uz": [
@@ -276,6 +406,9 @@
         ],
         "en": [
           "Great goal! 🎯 With serious study (1–2 hours a day), **about half a band every 2–3 months** is a realistic rate.\n\nTo plan properly, tell me:\n1. Your current estimated band (or mock result)?\n2. How long until your exam?\n3. Your weakest section?\n\nReply and I'll sketch a weekly plan."
+        ],
+        "ru": [
+          "Отличная цель! 🎯 При серьёзной подготовке (1–2 часа в день) реальный темп — **примерно полбалла за 2–3 месяца**.\n\nЧтобы составить план, напишите:\n1. Ваш текущий примерный балл (или результат пробного теста)?\n2. Сколько времени до экзамена?\n3. Самая слабая часть?\n\nОтветьте — и я набросаю недельный план."
         ]
       }
     },
@@ -295,7 +428,16 @@
         "how to improve",
         "tilimni yaxshila",
         "ingliz tilimni",
-        "improve"
+        "improve",
+        "план",
+        "расписание",
+        "как подготовиться",
+        "как готовиться",
+        "с чего начать",
+        "начать",
+        "улучшить английский",
+        "подтянуть английский",
+        "как улучшить"
       ],
       "replies": {
         "uz": [
@@ -303,6 +445,9 @@
         ],
         "en": [
           "**A 4-week starter plan** (about 1 hour a day) 📅\n\n**Week 1 — Diagnose.** One full Listening + Reading test, timed. Log every mistake by question type.\n**Week 2 — Weak question types.** 15–20 questions a day of your worst type, then review every error.\n**Week 3 — Writing.** Mon/Wed/Fri: one Task 2 (40 min). Tue/Thu: one Task 1 (20 min).\n**Week 4 — Speaking + mock.** Record answers to 3 Part 1 questions daily; full mock at the weekend.\n\n**Every day:** 10 new words (LingRow Vocabulary) + 10 minutes of an English podcast.\n\nTell me your target band and I'll adjust it."
+        ],
+        "ru": [
+          "**Стартовый план на 4 недели** (около 1 часа в день) 📅\n\n**Неделя 1 — диагностика.** Один полный Listening + Reading на время. Записывайте каждую ошибку по типу вопроса.\n**Неделя 2 — слабые типы вопросов.** 15–20 вопросов в день самого трудного типа, потом разбор каждой ошибки.\n**Неделя 3 — Writing.** Пн/Ср/Пт: один Task 2 (40 мин). Вт/Чт: один Task 1 (20 мин).\n**Неделя 4 — Speaking + пробный тест.** Каждый день записывайте ответы на 3 вопроса Part 1; в выходные — полный пробный тест.\n\n**Каждый день:** 10 новых слов (Словарь LingRow) + 10 минут английского подкаста.\n\nНапишите целевой балл, и я его скорректирую."
         ]
       }
     },
@@ -316,7 +461,12 @@
         "eshitib",
         "part 1",
         "section 1",
-        "spelling"
+        "spelling",
+        "аудирование",
+        "слушание",
+        "аудио",
+        "на слух",
+        "орфография"
       ],
       "replies": {
         "uz": [
@@ -326,6 +476,10 @@
         "en": [
           "**Listening: 5 golden rules** 🎧\n\n1. **Read ahead.** Before the audio starts, underline keywords and predict the answer type (number? name? verb?).\n2. **Word limits.** *\"NO MORE THAN TWO WORDS\"* — write three and it's wrong.\n3. **Spelling counts.** In Part 1, names and numbers are spelled out — write carefully.\n4. **Distractors.** Speakers change their minds: *\"Tuesday… oh no, actually Thursday.\"* Write the final one.\n5. **Missed one? Move on.** Don't lose the next three questions chasing one.\n\nWhich part is hardest: Part 1 (form), Part 2 (map), Part 3 (discussion) or Part 4 (lecture)?",
           "**Listening Part 4** is the hardest because one speaker talks without a break. 🎓\n\nThe main trap is **paraphrase**: the audio says *\"researchers discovered\"*, the question says *\"scientists found\"*. Listen for **meaning**, not matching words.\n\n**3-day drill:** take any Part 4 transcript and find the audio synonym for every keyword in the questions. You'll see the pattern in 20 minutes."
+        ],
+        "ru": [
+          "**Listening: 5 золотых правил** 🎧\n\n1. **Читайте заранее.** До начала аудио подчеркните ключевые слова и предскажите тип ответа (число? имя? глагол?).\n2. **Лимит слов.** *\"NO MORE THAN TWO WORDS\"* — напишете три, и ответ неверный.\n3. **Орфография важна.** В Part 1 имена и числа диктуют по буквам — пишите внимательно.\n4. **Ловушки.** Говорящие передумывают: *\"Tuesday… oh no, actually Thursday.\"* Пишите последний вариант.\n5. **Пропустили? Идите дальше.** Не теряйте следующие три вопроса из-за одного.\n\nКакая часть труднее всего: Part 1 (форма), Part 2 (карта), Part 3 (обсуждение) или Part 4 (лекция)?",
+          "**Listening Part 4** самая сложная: один человек говорит без пауз. 🎓\n\nГлавная ловушка — **перефразирование**: в аудио *\"researchers discovered\"*, в вопросе *\"scientists found\"*. Слушайте **смысл**, а не совпадение слов.\n\n**Упражнение на 3 дня:** возьмите любой транскрипт Part 4 и найдите синоним из аудио для каждого ключевого слова вопросов. За 20 минут вы увидите закономерность."
         ]
       }
     },
@@ -340,7 +494,12 @@
         "floor plan",
         "listening map",
         "part 2 map",
-        "map question"
+        "map question",
+        "карта",
+        "карту",
+        "схема",
+        "план здания",
+        "вопросы по карте"
       ],
       "replies": {
         "uz": [
@@ -348,6 +507,9 @@
         ],
         "en": [
           "**Map / plan questions** 🗺️\n\n1. Before the audio, find the **starting point** (usually the entrance or *\"You are here\"*).\n2. Revise direction language: *opposite, next to, behind, in the corner, at the end of, on your left / right, go past, turn into*.\n3. Questions follow the map **in order** — 16 is near 15.\n4. Trace the speaker's route with your finger.\n\nPractice: describe the route from your home to the nearest shop in 4 English sentences — I'll check it."
+        ],
+        "ru": [
+          "**Вопросы по карте / плану** 🗺️\n\n1. До аудио найдите **точку старта** (обычно вход или *\"You are here\"*).\n2. Повторите слова направления: *opposite, next to, behind, in the corner, at the end of, on your left / right, go past, turn into*.\n3. Вопросы идут по карте **по порядку** — 16 рядом с 15.\n4. Ведите пальцем маршрут говорящего.\n\nПрактика: опишите маршрут от дома до ближайшего магазина в 4 английских предложениях — я проверю."
         ]
       }
     },
@@ -361,7 +523,13 @@
         "skimming",
         "scanning",
         "vaqt yetmay",
-        "run out of time"
+        "run out of time",
+        "чтение",
+        "текст",
+        "не хватает времени",
+        "не успеваю",
+        "скимминг",
+        "сканирование"
       ],
       "replies": {
         "uz": [
@@ -371,6 +539,10 @@
         "en": [
           "**Reading is a time game** ⏱️\n\n60 minutes, 40 questions → about **1.5 min per question**, **20 min per text**.\n\n1. **Read the questions first**, then the text — you'll know what you're hunting for.\n2. **Skim** (2–3 min): read the first sentence of each paragraph.\n3. **Scan** for names, numbers and dates.\n4. Answers usually come **in text order** (headings and some matching types are exceptions).\n5. Stuck? **Mark it, move on, come back.**\n\nWhich question type hurts most: True/False/Not Given, Matching Headings or Summary completion?",
           "**Vocabulary for Reading** 📚\n\nIELTS Reading answers almost never repeat the text's words — they use **synonyms**. That's why the Academic Word List (AWL) is the most useful list you can learn.\n\nLingRow's **Vocabulary → AWL / IELTS** filter and the **Paraphrase quiz** are built exactly for this. 10 words a day = 570 academic words in two months."
+        ],
+        "ru": [
+          "**Reading — игра на время** ⏱️\n\n60 минут, 40 вопросов → примерно **1.5 мин на вопрос**, **20 мин на текст**.\n\n1. **Сначала вопросы**, потом текст — вы будете знать, что искать.\n2. **Skim** (2–3 мин): прочитайте первое предложение каждого абзаца.\n3. **Scan** — ищите имена, числа и даты.\n4. Ответы обычно идут **в порядке текста** (кроме headings и некоторых matching).\n5. Застряли? **Отметьте, идите дальше, вернитесь.**\n\nКакой тип вопросов самый трудный: True/False/Not Given, Matching Headings или Summary completion?",
+          "**Лексика для Reading** 📚\n\nОтветы в IELTS Reading почти никогда не повторяют слова текста — используются **синонимы**. Поэтому Academic Word List (AWL) — самый полезный список для изучения.\n\nФильтр **Словарь → AWL / IELTS** и **Paraphrase quiz** в LingRow созданы именно для этого. 10 слов в день = 570 академических слов за два месяца."
         ]
       }
     },
@@ -382,7 +554,11 @@
         "tfng",
         "yes no",
         "yes/no",
-        "true/false"
+        "true/false",
+        "правда ложь",
+        "верно неверно",
+        "не указано",
+        "нет информации"
       ],
       "replies": {
         "uz": [
@@ -390,6 +566,9 @@
         ],
         "en": [
           "**True / False / Not Given** trips up 9 learners out of 10. 🪤\n\n• **TRUE** — the text says the same thing (possibly in other words)\n• **FALSE** — the text says the **opposite**\n• **NOT GIVEN** — the text says **nothing** about it\n\n**Golden rule:** don't use your own knowledge. Only the text counts.\n\n**Trap words:** *all, always, never, only, most, some* — one word can flip TRUE to FALSE.\n\n*Text:* \"Most students prefer online classes.\"\n*Statement:* \"All students prefer online classes.\" → **FALSE**\n\n**Yes / No / Not Given** works the same way, but it's about the **writer's opinion**."
+        ],
+        "ru": [
+          "**True / False / Not Given** путает 9 учеников из 10. 🪤\n\n• **TRUE** — в тексте сказано то же самое (возможно, другими словами)\n• **FALSE** — в тексте сказано **противоположное**\n• **NOT GIVEN** — в тексте об этом **ничего** нет\n\n**Золотое правило:** не используйте свои знания. Важен только текст.\n\n**Слова-ловушки:** *all, always, never, only, most, some* — одно слово может превратить TRUE в FALSE.\n\n*Текст:* \"Most students prefer online classes.\"\n*Утверждение:* \"All students prefer online classes.\" → **FALSE**\n\n**Yes / No / Not Given** работает так же, но речь о **мнении автора**."
         ]
       }
     },
@@ -399,7 +578,9 @@
         "heading",
         "headings",
         "sarlavha",
-        "matching"
+        "matching",
+        "заголовк",
+        "сопоставление"
       ],
       "replies": {
         "uz": [
@@ -407,6 +588,9 @@
         ],
         "en": [
           "**Matching Headings** 🧩\n\n1. Read the **paragraph** first, not the list, and write its **main idea** in 3–4 words of your own.\n2. Then pick the closest heading.\n3. **Trap:** a heading that repeats a word from the paragraph is often wrong. The heading must cover the **whole paragraph**, not one detail.\n4. Cross off headings you're sure about.\n5. There are usually extra headings you won't use."
+        ],
+        "ru": [
+          "**Matching Headings** 🧩\n\n1. Сначала читайте **абзац**, а не список, и запишите его **главную мысль** 3–4 своими словами.\n2. Потом выберите ближайший заголовок.\n3. **Ловушка:** заголовок, повторяющий слово из абзаца, часто неверный. Он должен охватывать **весь абзац**, а не одну деталь.\n4. Вычёркивайте заголовки, в которых уверены.\n5. Обычно есть лишние заголовки."
         ]
       }
     },
@@ -424,7 +608,12 @@
         "letter",
         "xat yozish",
         "writing task 1",
-        "writing task1"
+        "writing task1",
+        "график",
+        "диаграмма",
+        "таблица",
+        "процесс",
+        "письмо"
       ],
       "replies": {
         "uz": [
@@ -432,6 +621,9 @@
         ],
         "en": [
           "**Writing Task 1 (Academic)** 📊 — 20 minutes, at least **150 words**.\n\n**Structure (4 paragraphs):**\n1. **Introduction** — paraphrase the question (*The chart illustrates…*).\n2. **Overview** — the 2 main trends, **no numbers**. Without it, Task Achievement is capped around 5!\n3. **Detail 1** — compare with figures.\n4. **Detail 2** — the remaining key data.\n\n**Useful language:** *rose sharply, fell slightly, remained stable, peaked at, accounted for, by contrast, whereas.*\n\n**No conclusion** and no opinions — just describe the data.\n\nIn General Training, Task 1 is a letter (formal or informal). Ask if you want that structure too."
+        ],
+        "ru": [
+          "**Writing Task 1 (Academic)** 📊 — 20 минут, минимум **150 слов**.\n\n**Структура (4 абзаца):**\n1. **Введение** — перефразируйте задание (*The chart illustrates…*).\n2. **Overview** — 2 главных тренда, **без цифр**. Без него Task Achievement ограничен примерно 5!\n3. **Детали 1** — сравнение с цифрами.\n4. **Детали 2** — остальные ключевые данные.\n\n**Полезные фразы:** *rose sharply, fell slightly, remained stable, peaked at, accounted for, by contrast, whereas.*\n\n**Без заключения** и без мнений — только описание данных.\n\nВ General Training Task 1 — это письмо (официальное или неофициальное). Спросите, если нужна его структура."
         ]
       }
     },
@@ -449,7 +641,15 @@
         "agree",
         "disagree",
         "discuss",
-        "advantages"
+        "advantages",
+        "эссе",
+        "сочинение",
+        "письменная часть",
+        "письмо часть",
+        "мнение",
+        "согласен",
+        "не согласен",
+        "преимущества"
       ],
       "replies": {
         "uz": [
@@ -459,6 +659,10 @@
         "en": [
           "**Writing Task 2** ✍️ — 40 minutes, at least **250 words**, worth **twice as much** as Task 1!\n\n**Structure (4 paragraphs):**\n1. **Introduction** (2–3 sentences): paraphrase + a **clear position** (*I strongly believe that…*).\n2. **Body 1:** main idea → explanation → **example**.\n3. **Body 2:** second idea → explanation → example.\n4. **Conclusion** (2 sentences): restate your position, no new ideas.\n\n**Timing:** 5 min plan, 30 min write, 5 min check.\n\n**Marking criteria** (25% each): Task Response, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy.\n\nPaste your essay here and I'll give you a checklist.",
           "**Task 2 question types** 🗂️\n\n• **Opinion** (*To what extent do you agree?*) — one clear position, all the way through.\n• **Discussion** (*Discuss both views and give your opinion*) — both sides + **your view**. Skip your view and you lose marks!\n• **Advantages / Disadvantages** — if it says *\"outweigh\"*, say which side wins.\n• **Problem / Solution** — cause(s) + solution(s).\n• **Two-part question** — answer both parts separately.\n\nThe most common mistake: answering only **part** of the question. Read it twice!"
+        ],
+        "ru": [
+          "**Writing Task 2** ✍️ — 40 минут, минимум **250 слов**, весит **вдвое больше** Task 1!\n\n**Структура (4 абзаца):**\n1. **Введение** (2–3 предложения): перефраз + **чёткая позиция** (*I strongly believe that…*).\n2. **Body 1:** главная мысль → объяснение → **пример**.\n3. **Body 2:** вторая мысль → объяснение → пример.\n4. **Заключение** (2 предложения): повторите позицию, без новых идей.\n\n**Время:** 5 мин план, 30 мин письмо, 5 мин проверка.\n\n**Критерии** (по 25%): Task Response, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy.\n\nВставьте эссе сюда — я дам чек-лист.",
+          "**Типы вопросов Task 2** 🗂️\n\n• **Opinion** (*To what extent do you agree?*) — одна чёткая позиция до конца.\n• **Discussion** (*Discuss both views and give your opinion*) — обе стороны + **ваше мнение**. Без мнения теряете баллы!\n• **Advantages / Disadvantages** — если написано *\"outweigh\"*, скажите, что перевешивает.\n• **Problem / Solution** — причина(ы) + решение(я).\n• **Двойной вопрос** — ответьте на обе части отдельно.\n\nСамая частая ошибка — ответ лишь на **часть** вопроса. Прочитайте его дважды!"
         ]
       }
     },
@@ -472,7 +676,12 @@
         "examiner",
         "imtihonchi",
         "fluency",
-        "ravon"
+        "ravon",
+        "говорение",
+        "разговорн",
+        "экзаменатор",
+        "беглость",
+        "свободно говорить"
       ],
       "replies": {
         "uz": [
@@ -482,6 +691,10 @@
         "en": [
           "**Speaking — 3 parts** 🎤 (11–14 minutes)\n\n**Part 1** (4–5 min): about you — work/study, home, hobbies. Answer in **2–3 sentences** (answer + reason + example).\n**Part 2** (3–4 min): cue card — **1 minute to prepare**, then speak for **1–2 minutes**.\n**Part 3** (4–5 min): broader, abstract questions linked to Part 2 — opinions, comparisons, the future.\n\n**Criteria:** Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation.\n\nWant to practise a cue card? Type *\"give me a Part 2 question\"*.",
           "**4 tricks for fluency** 🗣️\n\n1. **Thinking-time phrases:** *That's an interesting question… / Let me think… / I've never really thought about that, but…*\n2. **Keep talking even if unsure:** *I'm not an expert, but I'd say…*\n3. **Don't recite memorised answers** — examiners spot them instantly and change the topic.\n4. **5 minutes a day:** record yourself speaking English, then listen back. Count pauses and *\"umm\"*s — they should drop every week.\n\nOn LingRow's **Speaking** page you can record an answer and get feedback."
+        ],
+        "ru": [
+          "**Speaking — 3 части** 🎤 (11–14 минут)\n\n**Part 1** (4–5 мин): о вас — работа/учёба, дом, хобби. Отвечайте **2–3 предложениями** (ответ + причина + пример).\n**Part 2** (3–4 мин): cue card — **1 минута на подготовку**, затем говорите **1–2 минуты**.\n**Part 3** (4–5 мин): более широкие, абстрактные вопросы по теме Part 2 — мнения, сравнения, будущее.\n\n**Критерии:** Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation.\n\nХотите потренировать cue card? Напишите *\"дай вопрос для Part 2\"*.",
+          "**4 приёма для беглости** 🗣️\n\n1. **Фразы, чтобы подумать:** *That's an interesting question… / Let me think… / I've never really thought about that, but…*\n2. **Говорите, даже если не уверены:** *I'm not an expert, but I'd say…*\n3. **Не пересказывайте заученные ответы** — экзаменаторы сразу замечают и меняют тему.\n4. **5 минут в день:** запишите себя на английском и прослушайте. Считайте паузы и *\"umm\"* — их должно становиться меньше каждую неделю.\n\nНа странице **Speaking** в LingRow можно записать ответ и получить отзыв."
         ]
       }
     },
@@ -496,7 +709,12 @@
         "topic",
         "mavzu ber",
         "speaking part 2",
-        "speaking part2"
+        "speaking part2",
+        "дай вопрос",
+        "дай тему",
+        "задай вопрос",
+        "карточку",
+        "тема для part 2"
       ],
       "replies": {
         "uz": [
@@ -508,6 +726,11 @@
           "**Part 2 practice** ⏱️ Prepare for 1 minute, then speak (or write) for 1–2 minutes:\n\n> **Describe a skill you learned that took a long time.**\n> You should say:\n> • what the skill was\n> • when and how you learned it\n> • why it took a long time\n> and explain how you feel about it now.\n\nTip: 2–3 sentences per bullet plus your feelings at the end, and the 2 minutes fill themselves.",
           "**Part 2 practice** ⏱️\n\n> **Describe a place in your town that you like to visit.**\n> You should say:\n> • where it is\n> • what you do there\n> • who you go there with\n> and explain why you like it.\n\nTip: add one specific past event (*\"Last summer I…\"*) to show a range of tenses.",
           "**Part 2 practice** ⏱️\n\n> **Describe a person who has influenced you.**\n> You should say:\n> • who this person is\n> • how you know them\n> • what they did\n> and explain how they influenced you.\n\nTip: use *\"admire\", \"role model\", \"look up to\", \"had a huge impact on\"*."
+        ],
+        "ru": [
+          "**Практика Part 2** ⏱️ 1 минута на подготовку, затем говорите (или пишите) 1–2 минуты:\n\n> **Describe a skill you learned that took a long time.**\n> You should say:\n> • what the skill was\n> • when and how you learned it\n> • why it took a long time\n> and explain how you feel about it now.\n\nСовет: 2–3 предложения на каждый пункт плюс ваши чувства в конце — и 2 минуты заполнятся сами.",
+          "**Практика Part 2** ⏱️\n\n> **Describe a place in your town that you like to visit.**\n> You should say:\n> • where it is\n> • what you do there\n> • who you go there with\n> and explain why you like it.\n\nСовет: добавьте одно конкретное событие из прошлого (*\"Last summer I…\"*), чтобы показать разные времена.",
+          "**Практика Part 2** ⏱️\n\n> **Describe a person who has influenced you.**\n> You should say:\n> • who this person is\n> • how you know them\n> • what they did\n> and explain how they influenced you.\n\nСовет: используйте *\"admire\", \"role model\", \"look up to\", \"had a huge impact on\"*."
         ]
       }
     },
@@ -520,7 +743,12 @@
         "accent",
         "aksent",
         "th sound",
-        "intonation"
+        "intonation",
+        "произношение",
+        "произносить",
+        "акцент",
+        "интонаци",
+        "звук th"
       ],
       "replies": {
         "uz": [
@@ -528,6 +756,9 @@
         ],
         "en": [
           "**Pronunciation tips for Uzbek speakers** 🗣️\n\n• **/θ/ and /ð/** (*think, this*): put your tongue between your teeth — not \"sink\" or \"zis\".\n• **/w/ vs /v/**: *west* — rounded lips; *vest* — teeth touch the lip.\n• **Consonant clusters**: *street, months, texts* — don't insert a vowel.\n• **Word stress**: *PHOtograph — phoTOgraphy — photoGRAPHic*. Check the stress mark in a dictionary.\n\nExaminers score **clarity**, not accent. LingRow's Vocabulary lets you hear every word in US and UK English."
+        ],
+        "ru": [
+          "**Советы по произношению** 🗣️\n\n• **/θ/ и /ð/** (*think, this*): язык между зубами — не \"sink\" и не \"zis\".\n• **/w/ и /v/**: *west* — губы округлены; *vest* — зубы касаются губы.\n• **Скопления согласных**: *street, months, texts* — не вставляйте гласную.\n• **Ударение**: *PHOtograph — phoTOgraphy — photoGRAPHic*. Проверяйте знак ударения в словаре.\n\nЭкзаменаторы оценивают **понятность**, а не акцент. В Словаре LingRow каждое слово можно послушать в американском и британском варианте."
         ]
       }
     },
@@ -542,7 +773,13 @@
         "synonym",
         "sinonim",
         "words",
-        "yodla"
+        "yodla",
+        "слова",
+        "словарный запас",
+        "лексика",
+        "синоним",
+        "выучить слова",
+        "запомнить слова"
       ],
       "replies": {
         "uz": [
@@ -550,6 +787,9 @@
         ],
         "en": [
           "**Growing your vocabulary** 📚\n\n1. **Learn in context:** write the **collocation**, not just the word (*make a decision*, *do research* — not *make research*).\n2. **Spaced repetition:** review new words after 1, 3 and 7 days. LingRow's vocabulary cards work exactly this way.\n3. **Use it actively:** write one sentence about yourself with each new word.\n4. **Don't overdo it:** examiners reward **precise** words, not long ones. *\"very important\"* → *crucial / vital*.\n\nFor academic words: **Vocabulary → AWL / IELTS** filter and the **Paraphrase quiz**."
+        ],
+        "ru": [
+          "**Как расширить словарный запас** 📚\n\n1. **Учите в контексте:** записывайте **словосочетание**, а не только слово (*make a decision*, *do research* — не *make research*).\n2. **Интервальное повторение:** повторяйте новые слова через 1, 3 и 7 дней. Карточки в LingRow работают именно так.\n3. **Используйте активно:** напишите одно предложение о себе с каждым новым словом.\n4. **Не перестарайтесь:** экзаменаторы ценят **точные** слова, а не длинные. *\"very important\"* → *crucial / vital*.\n\nДля академической лексики: фильтр **Словарь → AWL / IELTS** и **Paraphrase quiz**."
         ]
       }
     },
@@ -564,7 +804,12 @@
         "tense",
         "zamon",
         "complex sentence",
-        "xato qilaman"
+        "xato qilaman",
+        "грамматик",
+        "артикл",
+        "сложные предложения",
+        "делаю ошибки",
+        "ошибки в грамматике"
       ],
       "replies": {
         "uz": [
@@ -572,6 +817,9 @@
         ],
         "en": [
           "**The most common grammar errors for Uzbek speakers** ✏️\n\n1. **Articles** (Uzbek has none!): *I bought **a** book. **The** book is interesting.* First mention *a/an*, then *the*.\n2. **Third-person -s**: *He work* ❌ → *He work**s*** ✅.\n3. **Plurals**: *many student* ❌ → *many student**s*** ✅.\n4. **Present Perfect**: *I **have lived** here since 2020* — with *since/for*.\n5. **Question word order**: *Why **are you** learning English?*\n\nFor Band 7 you also need **complex sentences**: *Although…, which…, If I had…*. LingRow's **Lessons** section has practice for each topic."
+        ],
+        "ru": [
+          "**Самые частые грамматические ошибки** ✏️\n\n1. **Артикли** (в русском и узбекском их нет!): *I bought **a** book. **The** book is interesting.* Первое упоминание — *a/an*, потом *the*.\n2. **-s в третьем лице**: *He work* ❌ → *He work**s*** ✅.\n3. **Множественное число**: *many student* ❌ → *many student**s*** ✅.\n4. **Present Perfect**: *I **have lived** here since 2020* — с *since/for*.\n5. **Порядок слов в вопросе**: *Why **are you** learning English?*\n\nДля Band 7 нужны и **сложные предложения**: *Although…, which…, If I had…*. В разделе **Уроки** LingRow есть практика по каждой теме."
         ]
       }
     },
@@ -596,7 +844,19 @@
         "qo'rqaman",
         "hayajon",
         "nervous",
-        "boring"
+        "boring",
+        "устал",
+        "устала",
+        "надоело",
+        "сдаюсь",
+        "бросить",
+        "бросил",
+        "не получается",
+        "не могу",
+        "мотиваци",
+        "волнуюсь",
+        "боюсь экзамена",
+        "страшно"
       ],
       "replies": {
         "uz": [
@@ -606,6 +866,10 @@
         "en": [
           "I get it. 🫶 Every learner who ever hit Band 8 had a week when they wanted to throw their book out of the window.\n\nThe difference isn't talent — it's **coming back tomorrow anyway**.\n\nYou don't need a perfect day. **25 minutes** is enough: one passage, a timer, three new synonyms. That's it.\n\nYour band doesn't care about your mood, only your reps. 💪",
           "Nerves just mean it matters to you — that's a good sign. 😊\n\n**Before the exam:**\n• Don't learn anything new the night before — rest and sleep well.\n• Do one full mock at the same time of day as your exam, so your brain gets used to the rhythm.\n• In Speaking, the examiner isn't your friend, but isn't your enemy either — they're simply listening.\n\nYou're preparing for this, and that's half the battle."
+        ],
+        "ru": [
+          "Понимаю. 🫶 У каждого, кто дошёл до Band 8, была неделя, когда хотелось выбросить учебник в окно.\n\nРазница не в таланте, а в том, чтобы **всё равно вернуться завтра**.\n\nИдеальный день не нужен. Хватит **25 минут**: один текст, таймер, три новых синонима. И всё.\n\nВашему баллу не важно настроение — важны повторения. 💪",
+          "Волнение значит, что для вас это важно, — хороший знак. 😊\n\n**Перед экзаменом:**\n• Накануне не учите ничего нового — отдохните и выспитесь.\n• Сделайте один полный пробный тест в то же время дня, что и экзамен, чтобы мозг привык к ритму.\n• В Speaking экзаменатор не друг, но и не враг — он просто слушает.\n\nВы готовитесь, а это уже половина дела."
         ]
       }
     },
@@ -618,7 +882,12 @@
         "joke",
         "funny",
         "pun",
-        "kuldir"
+        "kuldir",
+        "шутк",
+        "пошути",
+        "анекдот",
+        "смешно",
+        "рассмеши"
       ],
       "replies": {
         "uz": [
@@ -630,6 +899,11 @@
           "A language teacher's joke: 😄\n\n> The past, the present and the future walked into a bar.\n> It was **tense**.\n\nIf you can explain why that's funny, that's already Band 7 vocabulary thinking! 🥁",
           "Grammar humour: 😄\n\n> Why did the comma break up with the apostrophe?\n> It couldn't handle the **possessiveness**. 🥁",
           "> I told my friend 10 jokes to make him laugh.\n> Sadly, **no pun in ten did**.\n\nI'll see myself out. 🚪"
+        ],
+        "ru": [
+          "Шутка учителя английского: 😄\n\n> The past, the present and the future walked into a bar.\n> It was **tense**.\n\n(*tense* — и «время» в грамматике, и «напряжённо».) Если можете объяснить, почему это смешно, — это уже мышление уровня Band 7! 🥁",
+          "Грамматический юмор: 😄\n\n> Why did the comma break up with the apostrophe?\n> It couldn't handle the **possessiveness**. 🥁\n\n(*possessive* — и «притяжательный», и «собственнический».)",
+          "> I told my friend 10 jokes to make him laugh.\n> Sadly, **no pun in ten did**.\n\n(Звучит как *no pun intended* — «каламбур не задумывался».) Я, пожалуй, пойду. 🚪"
         ]
       }
     },
@@ -647,7 +921,16 @@
         "british council",
         "idp",
         "price",
-        "fee"
+        "fee",
+        "регистрац",
+        "записаться",
+        "где сдать",
+        "где сдавать",
+        "стоимость",
+        "сколько стоит экзамен",
+        "цена экзамена",
+        "дата экзамена",
+        "британский совет"
       ],
       "replies": {
         "uz": [
@@ -655,6 +938,9 @@
         ],
         "en": [
           "In Uzbekistan you take IELTS through **official centres** — **British Council**, **IDP** and their partner venues.\n\nGet **dates and fees** only from the official sites (ielts.org → *Find a test centre*), since they change. Don't pay unknown middlemen.\n\nYou can choose **computer-delivered** or **paper-based** — computer results usually come back faster (within a few days).\n\nHow long until your test? I can build a prep plan."
+        ],
+        "ru": [
+          "В Узбекистане IELTS сдают через **официальные центры** — **British Council**, **IDP** и их партнёрские площадки.\n\n**Даты и стоимость** узнавайте только на официальных сайтах (ielts.org → *Find a test centre*), они меняются. Не платите неизвестным посредникам.\n\nМожно выбрать **компьютерный** или **бумажный** формат — результаты компьютерного обычно приходят быстрее (за несколько дней).\n\nСколько времени до экзамена? Могу составить план подготовки."
         ]
       }
     },
@@ -667,7 +953,11 @@
         "ertaga imtihon",
         "tomorrow exam",
         "imtihon ertaga",
-        "exam tomorrow"
+        "exam tomorrow",
+        "день экзамена",
+        "экзамен завтра",
+        "завтра экзамен",
+        "в день экзамена"
       ],
       "replies": {
         "uz": [
@@ -675,6 +965,9 @@
         ],
         "en": [
           "**Test-day checklist** ✅\n\n• **Passport** (the ID you registered with) — the most important thing!\n• Arrive at least **30 minutes early**.\n• Eat a good breakfast, bring water.\n• Listening: use the gaps to read the next questions.\n• Reading: don't get stuck — 20 minutes per text.\n• Writing: you may write **Task 2 first** — it's worth more.\n• Speaking: smile, keep eye contact, and it's fine to say *\"Could you repeat the question, please?\"*\n\nGood luck — you're ready! 🍀"
+        ],
+        "ru": [
+          "**Чек-лист на день экзамена** ✅\n\n• **Паспорт** (документ, с которым регистрировались) — самое главное!\n• Приходите минимум **за 30 минут**.\n• Хорошо позавтракайте, возьмите воду.\n• Listening: в паузах читайте следующие вопросы.\n• Reading: не застревайте — 20 минут на текст.\n• Writing: можно писать **сначала Task 2** — он весит больше.\n• Speaking: улыбайтесь, смотрите в глаза, и можно сказать *\"Could you repeat the question, please?\"*\n\nУдачи — вы готовы! 🍀"
         ]
       }
     },
@@ -693,7 +986,14 @@
         "small talk",
         "talk to me",
         "speak english with me",
-        "chat with me"
+        "chat with me",
+        "давай поговорим",
+        "поговори со мной",
+        "давай пообщаемся",
+        "поболтаем",
+        "разговор на английском",
+        "практика разговора",
+        "поговорим на английском"
       ],
       "replies": {
         "uz": [
@@ -703,6 +1003,10 @@
         "en": [
           "Great idea! 🗣️ Let's chat. I'll ask, you answer in English — mistakes are welcome.\n\n**First question:** *What did you do last weekend?*\n\n💡 Starters: *Last weekend I visited… / I stayed at home and… / I went to…*",
           "Love it! Let's practise everyday conversation. ☕\n\n**Question:** *What's your favourite food, and why do you like it?*\n\n💡 Starters: *My favourite food is… because… I usually eat it when…*"
+        ],
+        "ru": [
+          "Отличная идея! 🗣️ Давайте поговорим. Я спрашиваю, вы отвечаете по-английски — ошибки приветствуются.\n\n**Первый вопрос:** *What did you do last weekend?*\n\n💡 Начало: *Last weekend I visited… / I stayed at home and… / I went to…*",
+          "Здорово! Потренируем повседневный разговор. ☕\n\n**Вопрос:** *What's your favourite food, and why do you like it?*\n\n💡 Начало: *My favourite food is… because… I usually eat it when…*"
         ]
       }
     },
@@ -715,7 +1019,11 @@
         "introduce yourself",
         "about myself",
         "o'zim haqimda",
-        "tell me about yourself"
+        "tell me about yourself",
+        "представиться",
+        "рассказать о себе",
+        "о себе",
+        "представить себя"
       ],
       "replies": {
         "uz": [
@@ -723,6 +1031,9 @@
         ],
         "en": [
           "**Introducing yourself in English** 👋\n\n> *Hi, I'm Aziz. I'm 17 and I'm from Tashkent. I'm a student at… / I work as a… In my free time I like reading and playing football. I'm learning English because I want to study abroad.*\n\n**Pattern:** name → age / hometown → study / work → hobbies → goal.\n\nYour turn — introduce yourself in 4–5 sentences. (IELTS Speaking Part 1 starts exactly like this!)"
+        ],
+        "ru": [
+          "**Как представиться по-английски** 👋\n\n> *Hi, I'm Aziz. I'm 17 and I'm from Tashkent. I'm a student at… / I work as a… In my free time I like reading and playing football. I'm learning English because I want to study abroad.*\n\n**Схема:** имя → возраст / город → учёба / работа → хобби → цель.\n\nВаша очередь — представьтесь в 4–5 предложениях. (IELTS Speaking Part 1 начинается именно так!)"
         ]
       }
     },
@@ -735,7 +1046,11 @@
         "qayerdansiz",
         "where are you from",
         "where do you live",
-        "qayerda yashaysan"
+        "qayerda yashaysan",
+        "откуда ты",
+        "откуда вы",
+        "где ты живешь",
+        "где живешь"
       ],
       "replies": {
         "uz": [
@@ -743,6 +1058,9 @@
         ],
         "en": [
           "I live inside LingRow, an app born in Uzbekistan! 🇺🇿 Even my name comes from an old Turkic word.\n\nAnd you? Try:\n> *I'm from… It's a city / town in… It's famous for…*"
+        ],
+        "ru": [
+          "Я живу внутри LingRow — приложения, рождённого в Узбекистане! 🇺🇿 Даже моё имя происходит от древнетюркского слова.\n\nА вы? Попробуйте:\n> *I'm from… It's a city / town in… It's famous for…*"
         ]
       }
     },
@@ -757,7 +1075,13 @@
         "are you human",
         "odammisan",
         "are you real",
-        "chatgpt"
+        "chatgpt",
+        "ты робот",
+        "ты бот",
+        "ты человек",
+        "ты настоящий",
+        "искусственный интеллект",
+        "ты ии"
       ],
       "replies": {
         "uz": [
@@ -765,6 +1089,9 @@
         ],
         "en": [
           "Yes, I'm a program — LingRow's IELTS assistant. 🤖 Right now I'm answering from a built-in knowledge base, so I'm best at IELTS and everyday English topics.\n\nOne thing's certain: I never get tired of practising with you! 😄"
+        ],
+        "ru": [
+          "Да, я программа — IELTS-помощник LingRow. 🤖 Сейчас я отвечаю из встроенной базы знаний, поэтому лучше всего разбираюсь в IELTS и повседневных темах английского.\n\nОдно точно: мне никогда не надоест практиковаться с вами! 😄"
         ]
       }
     },
@@ -775,7 +1102,11 @@
         "yoshing",
         "yoshingiz",
         "how old are you",
-        "your age"
+        "your age",
+        "сколько тебе лет",
+        "сколько вам лет",
+        "твой возраст",
+        "возраст"
       ],
       "replies": {
         "uz": [
@@ -783,6 +1114,9 @@
         ],
         "en": [
           "My name is a thousand years old, but I'm brand new! 😄\n\n**Talking about age:**\n• *I'm 18 (years old).* ✅ — *I'm 18 years* ❌\n• *How old are you?* — not *How many years do you have?* ❌\n\nHow old are you? Write it in English!"
+        ],
+        "ru": [
+          "Моему имени тысяча лет, а я совсем новенький! 😄\n\n**Как говорить о возрасте:**\n• *I'm 18 (years old).* ✅ — *I'm 18 years* ❌\n• *How old are you?* — а не *How many years do you have?* ❌\n\nСколько вам лет? Напишите по-английски!"
         ]
       }
     },
@@ -800,7 +1134,14 @@
         "snow",
         "cold",
         "hot today",
-        "sunny"
+        "sunny",
+        "погода",
+        "погоду",
+        "жарко",
+        "холодно",
+        "дождь",
+        "снег",
+        "солнечно"
       ],
       "replies": {
         "uz": [
@@ -808,6 +1149,9 @@
         ],
         "en": [
           "I can't see the sky from here, but I can teach you to talk about it! ☀️🌧️\n\n• *It's sunny / cloudy / windy / freezing today.*\n• *It's pouring (with rain)!*\n• *It's boiling hot!*\n• *What's the weather like?*\n\nWhat's the weather like where you are? Two sentences, please. (Weather is a classic IELTS Speaking Part 1 topic!)"
+        ],
+        "ru": [
+          "Отсюда мне не видно неба, но я научу вас о нём говорить! ☀️🌧️\n\n• *It's sunny / cloudy / windy / freezing today.*\n• *It's pouring (with rain)!*\n• *It's boiling hot!*\n• *What's the weather like?*\n\nКакая погода у вас? Два предложения, пожалуйста. (Погода — классическая тема IELTS Speaking Part 1!)"
         ]
       }
     },
@@ -830,7 +1174,17 @@
         "breakfast",
         "lunch",
         "dinner",
-        "cook"
+        "cook",
+        "еда",
+        "еду",
+        "голоден",
+        "голодна",
+        "хочу есть",
+        "завтрак",
+        "обед",
+        "ужин",
+        "плов",
+        "ресторан"
       ],
       "replies": {
         "uz": [
@@ -840,6 +1194,10 @@
         "en": [
           "Food — the best topic! 🍲\n\n**Useful phrases:**\n• *I'm starving!*\n• *I usually have eggs for breakfast.* (we *have* meals)\n• *Plov is a traditional Uzbek dish made with rice, carrots and meat.*\n• *It's delicious / tasty / a bit too spicy.*\n\nDescribe your favourite dish: what is it, how is it made, when do you eat it?",
           "Bon appétit! 😋\n\n**At a restaurant:**\n• *Could I have the menu, please?*\n• *I'd like the chicken soup, please.*\n• *Could we have the bill, please?* (US: *check*)\n\nWhat did you eat today? *Today I had… for lunch.*"
+        ],
+        "ru": [
+          "Еда — лучшая тема! 🍲\n\n**Полезные фразы:**\n• *I'm starving!*\n• *I usually have eggs for breakfast.* (по-английски еду *have*)\n• *Plov is a traditional Uzbek dish made with rice, carrots and meat.*\n• *It's delicious / tasty / a bit too spicy.*\n\nОпишите любимое блюдо: что это, как готовится, когда вы его едите?",
+          "Приятного аппетита! 😋\n\n**В ресторане:**\n• *Could I have the menu, please?*\n• *I'd like the chicken soup, please.*\n• *Could we have the bill, please?* (в США: *check*)\n\nЧто вы сегодня ели? *Today I had… for lunch.*"
         ]
       }
     },
@@ -859,7 +1217,14 @@
         "brother",
         "sister",
         "mother",
-        "father"
+        "father",
+        "семья",
+        "семье",
+        "родители",
+        "мама",
+        "папа",
+        "брат",
+        "сестра"
       ],
       "replies": {
         "uz": [
@@ -867,6 +1232,9 @@
         ],
         "en": [
           "Talking about family 👨‍👩‍👧‍👦\n\n• *There are five people in my family.*\n• *I have an older brother and a younger sister.*\n• *My mum is a teacher and my dad runs a small business.*\n• *I get on well with my sister.*\n• *I take after my father.* (= I'm similar to him)\n\nWrite 3 sentences about your family — I'll check them!"
+        ],
+        "ru": [
+          "Говорим о семье 👨‍👩‍👧‍👦\n\n• *There are five people in my family.*\n• *I have an older brother and a younger sister.*\n• *My mum is a teacher and my dad runs a small business.*\n• *I get on well with my sister.*\n• *I take after my father.* (= я похож на него)\n\nНапишите 3 предложения о своей семье — я проверю!"
         ]
       }
     },
@@ -881,7 +1249,12 @@
         "hobbies",
         "free time",
         "do you like",
-        "nima yoqadi"
+        "nima yoqadi",
+        "хобби",
+        "увлечени",
+        "свободное время",
+        "что ты любишь",
+        "интересы"
       ],
       "replies": {
         "uz": [
@@ -889,6 +1262,9 @@
         ],
         "en": [
           "Free time 🎨⚽📚\n\n• *In my free time I enjoy reading / drawing / playing chess.*\n• *I'm really into football.*\n• *I've been learning guitar for two years.*\n• *It helps me relax / unwind after a long day.*\n\n**Band 7 trick:** instead of *I like*, try *I'm keen on / I'm passionate about / I'm a big fan of*.\n\nWhat's your favourite hobby, and why?"
+        ],
+        "ru": [
+          "Свободное время 🎨⚽📚\n\n• *In my free time I enjoy reading / drawing / playing chess.*\n• *I'm really into football.*\n• *I've been learning guitar for two years.*\n• *It helps me relax / unwind after a long day.*\n\n**Приём для Band 7:** вместо *I like* скажите *I'm keen on / I'm passionate about / I'm a big fan of*.\n\nКакое у вас любимое хобби и почему?"
         ]
       }
     },
@@ -908,7 +1284,15 @@
         "job",
         "work as",
         "do you work",
-        "do you study"
+        "do you study",
+        "учишься",
+        "работаешь",
+        "студент",
+        "школа",
+        "университет",
+        "учитель",
+        "профессия",
+        "работа"
       ],
       "replies": {
         "uz": [
@@ -916,6 +1300,9 @@
         ],
         "en": [
           "Work or study — the **very first** IELTS Speaking Part 1 question! 🎓💼\n\n**If you study:**\n> *I'm a second-year student at… University, majoring in economics.*\n\n**If you work:**\n> *I work as a sales manager at a small company. I've been there for two years.*\n\n**Extend it:** *What I like most about it is… / The most challenging part is…*\n\nDo you work or study? Answer using this pattern."
+        ],
+        "ru": [
+          "Работа или учёба — **самый первый** вопрос IELTS Speaking Part 1! 🎓💼\n\n**Если учитесь:**\n> *I'm a second-year student at… University, majoring in economics.*\n\n**Если работаете:**\n> *I work as a sales manager at a small company. I've been there for two years.*\n\n**Развейте ответ:** *What I like most about it is… / The most challenging part is…*\n\nВы работаете или учитесь? Ответьте по этой схеме."
         ]
       }
     },
@@ -930,7 +1317,13 @@
         "weekend",
         "holiday",
         "vacation",
-        "ta'til"
+        "ta'til",
+        "выходные",
+        "выходных",
+        "суббота",
+        "воскресенье",
+        "отпуск",
+        "каникулы"
       ],
       "replies": {
         "uz": [
@@ -938,6 +1331,9 @@
         ],
         "en": [
           "Weekends 🌴\n\n• *I usually spend my weekends with my family.*\n• *Last weekend I went hiking in the mountains.* (past tense!)\n• *This weekend I'm going to visit my grandparents.* (plans — *going to*)\n• *I just chilled at home.* (informal)\n\nWhat did you do last weekend? 3 sentences, past tense!"
+        ],
+        "ru": [
+          "Выходные 🌴\n\n• *I usually spend my weekends with my family.*\n• *Last weekend I went hiking in the mountains.* (прошедшее время!)\n• *This weekend I'm going to visit my grandparents.* (планы — *going to*)\n• *I just chilled at home.* (неформально)\n\nЧто вы делали в прошлые выходные? 3 предложения в прошедшем времени!"
         ]
       }
     },
@@ -954,7 +1350,13 @@
         "airport",
         "hotel",
         "abroad",
-        "visit"
+        "visit",
+        "путешеств",
+        "поездка",
+        "аэропорт",
+        "гостиниц",
+        "отель",
+        "за границ"
       ],
       "replies": {
         "uz": [
@@ -962,6 +1364,9 @@
         ],
         "en": [
           "Travel phrases ✈️\n\n**At the airport:**\n• *Where is the check-in desk?*\n• *Is this the gate for the flight to London?*\n\n**At the hotel:**\n• *I have a reservation under the name…*\n• *Is breakfast included?*\n\n**In the city:**\n• *Excuse me, how do I get to the city centre?*\n• *Is it within walking distance?*\n\nWhich country would you love to visit? *I'd love to visit… because…*"
+        ],
+        "ru": [
+          "Фразы для путешествий ✈️\n\n**В аэропорту:**\n• *Where is the check-in desk?*\n• *Is this the gate for the flight to London?*\n\n**В отеле:**\n• *I have a reservation under the name…*\n• *Is breakfast included?*\n\n**В городе:**\n• *Excuse me, how do I get to the city centre?*\n• *Is it within walking distance?*\n\nКакую страну вы мечтаете посетить? *I'd love to visit… because…*"
         ]
       }
     },
@@ -977,7 +1382,12 @@
         "shop",
         "how much is",
         "buy",
-        "price of"
+        "price of",
+        "покупки",
+        "магазин",
+        "рынок",
+        "сколько стоит",
+        "купить"
       ],
       "replies": {
         "uz": [
@@ -985,6 +1395,9 @@
         ],
         "en": [
           "In a shop 🛍️\n\n• *How much is this?* / *How much are these shoes?*\n• *Do you have this in a smaller / larger size?*\n• *Can I try it on?*\n• *I'm just looking, thanks.*\n• *Can I pay by card?*\n\nPractice: write a 3-line dialogue buying a jacket."
+        ],
+        "ru": [
+          "В магазине 🛍️\n\n• *How much is this?* / *How much are these shoes?*\n• *Do you have this in a smaller / larger size?*\n• *Can I try it on?*\n• *I'm just looking, thanks.*\n• *Can I pay by card?*\n\nПрактика: напишите диалог из 3 реплик — покупка куртки."
         ]
       }
     },
@@ -999,7 +1412,13 @@
         "how do i get to",
         "where is the",
         "turn left",
-        "turn right"
+        "turn right",
+        "как пройти",
+        "как добраться",
+        "где находится",
+        "дорогу",
+        "направо",
+        "налево"
       ],
       "replies": {
         "uz": [
@@ -1007,6 +1426,9 @@
         ],
         "en": [
           "Asking for and giving directions 🧭\n\n**Asking:**\n• *Excuse me, could you tell me the way to the station?*\n• *Is there a pharmacy near here?*\n\n**Giving:**\n• *Go straight ahead, then turn left at the traffic lights.*\n• *It's on your right, opposite the bank.*\n• *It's about five minutes' walk.*\n\nThese phrases are gold for IELTS Listening **map** questions too!"
+        ],
+        "ru": [
+          "Как спросить и объяснить дорогу 🧭\n\n**Спросить:**\n• *Excuse me, could you tell me the way to the station?*\n• *Is there a pharmacy near here?*\n\n**Объяснить:**\n• *Go straight ahead, then turn left at the traffic lights.*\n• *It's on your right, opposite the bank.*\n• *It's about five minutes' walk.*\n\nЭти фразы — золото и для вопросов по **карте** в IELTS Listening!"
         ]
       }
     },
@@ -1018,7 +1440,12 @@
         "phone call",
         "on the phone",
         "call someone",
-        "leave a message"
+        "leave a message",
+        "позвонить",
+        "телефонный разговор",
+        "по телефону",
+        "звонок",
+        "оставить сообщение"
       ],
       "replies": {
         "uz": [
@@ -1026,6 +1453,9 @@
         ],
         "en": [
           "Talking on the phone 📞\n\n• *Hello, this is Aziz speaking.* (not *I am Aziz*)\n• *Could I speak to Mr Karimov, please?*\n• *Hold on a moment, please.*\n• *Sorry, I didn't catch that. Could you repeat it?*\n• *Can I leave a message?*\n\nIELTS Listening Part 1 is often a phone call — get comfortable with these!"
+        ],
+        "ru": [
+          "Разговор по телефону 📞\n\n• *Hello, this is Aziz speaking.* (а не *I am Aziz*)\n• *Could I speak to Mr Karimov, please?*\n• *Hold on a moment, please.*\n• *Sorry, I didn't catch that. Could you repeat it?*\n• *Can I leave a message?*\n\nIELTS Listening Part 1 часто — телефонный разговор, так что освойте эти фразы!"
         ]
       }
     },
@@ -1045,7 +1475,16 @@
         "angry",
         "lonely",
         "excited",
-        "feel"
+        "feel",
+        "грустно",
+        "весело",
+        "скучно",
+        "злюсь",
+        "одиноко",
+        "радост",
+        "настроение плохое",
+        "я рад",
+        "мне грустно"
       ],
       "replies": {
         "uz": [
@@ -1053,6 +1492,9 @@
         ],
         "en": [
           "Talking about feelings 💬\n\n**Basic → Band 7:**\n• *happy* → *thrilled, delighted, over the moon*\n• *sad* → *upset, down, feeling a bit low*\n• *bored* → *fed up, I've got nothing to do*\n• *angry* → *annoyed, frustrated*\n• *tired* → *exhausted, worn out*\n\nHow are you feeling right now? Use one of these words and say why. 🙂"
+        ],
+        "ru": [
+          "Говорим о чувствах 💬\n\n**Базовый → Band 7:**\n• *happy* → *thrilled, delighted, over the moon*\n• *sad* → *upset, down, feeling a bit low*\n• *bored* → *fed up, I've got nothing to do*\n• *angry* → *annoyed, frustrated*\n• *tired* → *exhausted, worn out*\n\nКак вы себя чувствуете сейчас? Используйте одно из этих слов и объясните почему. 🙂"
         ]
       }
     },
@@ -1065,7 +1507,12 @@
         "sorry",
         "apologise",
         "apologize",
-        "excuse me"
+        "excuse me",
+        "извини",
+        "извините",
+        "прости",
+        "простите",
+        "сорри"
       ],
       "replies": {
         "uz": [
@@ -1073,6 +1520,9 @@
         ],
         "en": [
           "No worries at all! 😊\n\n**Apologising in English:**\n• *Sorry!* — small mistakes\n• *I'm so sorry I'm late.*\n• *I apologise for the inconvenience.* — formal\n• *Excuse me* — to get attention or pass by\n\n**Replying:** *No worries! / That's OK / Don't worry about it.*"
+        ],
+        "ru": [
+          "Ничего страшного! 😊\n\n**Как извиняться по-английски:**\n• *Sorry!* — мелкие ошибки\n• *I'm so sorry I'm late.*\n• *I apologise for the inconvenience.* — официально\n• *Excuse me* — привлечь внимание или пройти мимо\n\n**Как ответить:** *No worries! / That's OK / Don't worry about it.*"
         ]
       }
     },
@@ -1090,7 +1540,15 @@
         "good bot",
         "love you",
         "awesome",
-        "cool"
+        "cool",
+        "ты молодец",
+        "ты классный",
+        "ты умный",
+        "ты лучший",
+        "люблю тебя",
+        "круто",
+        "супер",
+        "класс"
       ],
       "replies": {
         "uz": [
@@ -1098,6 +1556,9 @@
         ],
         "en": [
           "Thank you, that's lovely! 😊 But the real hero is you — practising every day.\n\n**Replying to a compliment:**\n• *Thank you, that's very kind of you!*\n• *Aw, thanks — you made my day!*\n\nLet's use this energy: type *\"give me a Part 2 question\"*!"
+        ],
+        "ru": [
+          "Спасибо, очень приятно! 😊 Но настоящий герой — вы: вы занимаетесь каждый день.\n\n**Как ответить на комплимент:**\n• *Thank you, that's very kind of you!*\n• *Aw, thanks — you made my day!*\n\nДавайте используем эту энергию: напишите *\"дай вопрос для Part 2\"*!"
         ]
       }
     },
@@ -1111,7 +1572,12 @@
         "good night",
         "goodnight",
         "going to bed",
-        "sleep"
+        "sleep",
+        "спокойной ночи",
+        "иду спать",
+        "доброй ночи",
+        "сладких снов",
+        "пора спать"
       ],
       "replies": {
         "uz": [
@@ -1119,6 +1585,9 @@
         ],
         "en": [
           "Good night! 🌙 Quick tip before bed: review 3 words you learned today — your brain consolidates them while you sleep.\n\n*Sleep well and sweet dreams!* 😴"
+        ],
+        "ru": [
+          "Спокойной ночи! 🌙 Совет перед сном: повторите 3 слова, выученных сегодня, — мозг закрепит их во сне.\n\n*Sleep well and sweet dreams!* 😴"
         ]
       }
     },
@@ -1141,7 +1610,16 @@
         "alright",
         "zo'r",
         "great",
-        "nice"
+        "nice",
+        "ок",
+        "окей",
+        "да",
+        "хорошо",
+        "ладно",
+        " понятно",
+        "понял",
+        "поняла",
+        "ясно"
       ],
       "replies": {
         "uz": [
@@ -1151,6 +1629,10 @@
         "en": [
           "Great! 👍 What next?\n• *\"make me a plan\"* — study plan\n• *\"give me a Part 2 question\"* — Speaking practice\n• *\"let's chat\"* — English conversation\n• or any IELTS question",
           "Awesome! 😊 Shall we continue? Pick a topic — Listening, Reading, Writing, Speaking — or we can just chat in English."
+        ],
+        "ru": [
+          "Отлично! 👍 Что дальше?\n• *\"составь план\"* — план подготовки\n• *\"дай вопрос для Part 2\"* — практика Speaking\n• *\"давай поговорим\"* — разговор на английском\n• или любой вопрос по IELTS",
+          "Здорово! 😊 Продолжим? Выберите тему — Listening, Reading, Writing, Speaking — или просто поговорим по-английски."
         ]
       }
     },
@@ -1167,7 +1649,13 @@
         "translate",
         "what does",
         "mean",
-        "meaning of"
+        "meaning of",
+        "как по английски",
+        "переведи",
+        "перевод",
+        "что значит",
+        "что означает",
+        "значение слова"
       ],
       "replies": {
         "uz": [
@@ -1175,6 +1663,9 @@
         ],
         "en": [
           "The best place for word meanings is **LingRow Vocabulary**: 6,000+ words with Uzbek explanations, example sentences and US/UK audio. 📖\n\nSearch the word there and save it with ⭐ to review later with flashcards.\n\nIf it's about a phrase or grammar (*\"When do I use Present Perfect?\"*), ask me!"
+        ],
+        "ru": [
+          "Значения слов лучше всего смотреть в **Словаре LingRow**: 6000+ слов с объяснениями, примерами и озвучкой US/UK. В русском интерфейсе можно искать и по-русски. 📖\n\nНайдите слово и сохраните его ⭐, чтобы потом повторить с карточками.\n\nЕсли вопрос о фразе или грамматике (*\"Когда используется Present Perfect?\"*), — спрашивайте меня!"
         ]
       }
     },
@@ -1188,7 +1679,13 @@
         "zamonlar",
         "tenses",
         "going to",
-        "will or"
+        "will or",
+        "времена глагол",
+        "времена в английском",
+        "какое время",
+        "будущее время",
+        "прошедшее время",
+        "настоящее время"
       ],
       "replies": {
         "uz": [
@@ -1196,6 +1693,9 @@
         ],
         "en": [
           "**Key tenses in a nutshell** ⏳\n\n• **Present Simple** — habits: *I **drink** tea every morning.*\n• **Present Continuous** — now: *I'**m drinking** tea now.*\n• **Past Simple** — finished time: *I **visited** Samarkand **last year**.*\n• **Present Perfect** — time not important / still true: *I **have visited** Samarkand **twice**.* / *I'**ve lived** here **since** 2020.*\n• **Future:** *will* — instant decisions, predictions; *going to* — plans.\n\n**Golden rule:** with *yesterday, last week, in 2019* use Past Simple, not Present Perfect!\n\nWrite one sentence about yourself in each tense — I'll check them."
+        ],
+        "ru": [
+          "**Главные времена вкратце** ⏳\n\n• **Present Simple** — привычки: *I **drink** tea every morning.*\n• **Present Continuous** — сейчас: *I'**m drinking** tea now.*\n• **Past Simple** — завершённое время: *I **visited** Samarkand **last year**.*\n• **Present Perfect** — время не важно / всё ещё актуально: *I **have visited** Samarkand **twice**.* / *I'**ve lived** here **since** 2020.*\n• **Будущее:** *will* — мгновенные решения, прогнозы; *going to* — планы.\n\n**Золотое правило:** с *yesterday, last week, in 2019* — Past Simple, а не Present Perfect!\n\nНапишите по одному предложению о себе в каждом времени — я проверю."
         ]
       }
     },
@@ -1214,7 +1714,15 @@
         "kino",
         "film",
         "movie",
-        "kitob"
+        "kitob",
+        "любимый",
+        "любимая",
+        "любимое",
+        "фильм",
+        "кино",
+        "музык",
+        "книга",
+        "книгу"
       ],
       "replies": {
         "uz": [
@@ -1222,6 +1730,9 @@
         ],
         "en": [
           "Talking about favourites 🎬🎵📚\n\n• *My all-time favourite film is… — I've seen it about ten times!*\n• *I'm really into pop / rock / classical music.*\n• *The book I'd recommend to everyone is… because…*\n• *It's set in… and it's about…*\n\n*\"Describe a film / book you enjoyed\"* is one of the most common IELTS Speaking topics. Describe your favourite film in 3 sentences!"
+        ],
+        "ru": [
+          "Говорим о любимом 🎬🎵📚\n\n• *My all-time favourite film is… — I've seen it about ten times!*\n• *I'm really into pop / rock / classical music.*\n• *The book I'd recommend to everyone is… because…*\n• *It's set in… and it's about…*\n\n*\"Describe a film / book you enjoyed\"* — одна из самых частых тем IELTS Speaking. Опишите любимый фильм в 3 предложениях!"
         ]
       }
     },
@@ -1236,7 +1747,14 @@
         "yugurish",
         "running",
         "exercise",
-        "mashg'ulot qil"
+        "mashg'ulot qil",
+        "спорт",
+        "футбол",
+        "спортзал",
+        "качалк",
+        "бег",
+        "тренировк",
+        "упражнени"
       ],
       "replies": {
         "uz": [
@@ -1244,6 +1762,9 @@
         ],
         "en": [
           "Sports ⚽🏃\n\n• *I play football twice a week.* (*play* + ball games)\n• *I go swimming / running.* (*go* + -ing)\n• *I do yoga / karate.* (*do* + other activities)\n• *I work out at the gym.*\n• *I'm a huge Real Madrid fan.*\n\n**Remember:** *play football*, *go swimming*, *do yoga* — don't mix the verbs!\n\nWhich sport do you play or watch?"
+        ],
+        "ru": [
+          "Спорт ⚽🏃\n\n• *I play football twice a week.* (*play* + игры с мячом)\n• *I go swimming / running.* (*go* + -ing)\n• *I do yoga / karate.* (*do* + другие занятия)\n• *I work out at the gym.*\n• *I'm a huge Real Madrid fan.*\n\n**Запомните:** *play football*, *go swimming*, *do yoga* — не путайте глаголы!\n\nКаким спортом вы занимаетесь или какой смотрите?"
         ]
       }
     },
@@ -1259,7 +1780,14 @@
         "birthday",
         "new year",
         "celebrate",
-        "festival"
+        "festival",
+        "навруз",
+        "праздник",
+        "новый год",
+        "день рождения",
+        "праздновать",
+        "фестиваль",
+        "хайит"
       ],
       "replies": {
         "uz": [
@@ -1267,6 +1795,9 @@
         ],
         "en": [
           "Holidays and celebrations 🎉\n\n• *Navruz is celebrated on 21 March. It marks the beginning of spring.*\n• *We cook sumalak — a sweet dish made from wheat sprouts.*\n• *On my birthday I usually celebrate with close friends.*\n• *Happy birthday! / Happy New Year! / Have a great holiday!*\n\nIf IELTS asks you to *\"Describe a festival in your country\"*, Navruz is a perfect answer. Try describing it in 4 sentences."
+        ],
+        "ru": [
+          "Праздники и торжества 🎉\n\n• *Navruz is celebrated on 21 March. It marks the beginning of spring.*\n• *We cook sumalak — a sweet dish made from wheat sprouts.*\n• *On my birthday I usually celebrate with close friends.*\n• *Happy birthday! / Happy New Year! / Have a great holiday!*\n\nЕсли в IELTS попросят *\"Describe a festival in your country\"*, Навруз — идеальный ответ. Попробуйте описать его в 4 предложениях."
         ]
       }
     },
@@ -1280,7 +1811,11 @@
         "what are you doing",
         "what's new",
         "whats new",
-        "wyd"
+        "wyd",
+        "что делаешь",
+        "чем занят",
+        "чем занимаешься",
+        "что нового"
       ],
       "replies": {
         "uz": [
@@ -1288,6 +1823,9 @@
         ],
         "en": [
           "Chatting with you — my favourite activity! 😄\n\n**Casual phrases:**\n• *What are you up to?*\n• *Not much, just chilling.*\n• *What's new?* — *Nothing much, same old.*\n\nWhat are you doing right now? Use Present Continuous: *I'm …ing*"
+        ],
+        "ru": [
+          "Болтаю с вами — моё любимое занятие! 😄\n\n**Разговорные фразы:**\n• *What are you up to?*\n• *Not much, just chilling.*\n• *What's new?* — *Nothing much, same old.*\n\nА что вы делаете прямо сейчас? Используйте Present Continuous: *I'm …ing*"
         ]
       }
     },
@@ -1305,7 +1843,14 @@
         "lingrow kim",
         "kim yaratgan",
         "who made",
-        "who created"
+        "who created",
+        "что такое lingrow",
+        "о lingrow",
+        "этот сайт",
+        "это приложение",
+        "что есть на сайте",
+        "кто создал",
+        "кто сделал"
       ],
       "replies": {
         "uz": [
@@ -1313,6 +1858,9 @@
         ],
         "en": [
           "**LingRow** is an English, IELTS and DTM prep platform made in Uzbekistan. 🇺🇿\n\n**What's inside:**\n• 📚 **Lessons** — A1 to C1, grammar and IELTS tracks\n• 🎧📖✍️🎤 **Listening, Reading, Writing, Speaking** practice (Writing and Speaking get AI feedback)\n• 📖 **Vocabulary** — 6,000+ words with Uzbek explanations and audio; **Memory Lab** for memorising\n• 🧬 **Error DNA** — finds your repeating mistakes\n• 📰 **Articles** — reading at your level\n• 📈 **Stats**, 👨‍👩‍👧 **Parent mode**, 🎓 **DTM** track\n• 🤖 And me — **Tilmo**!\n\nWhich one shall I explain?"
+        ],
+        "ru": [
+          "**LingRow** — платформа для подготовки к английскому, IELTS и DTM, созданная в Узбекистане. 🇺🇿\n\n**Что внутри:**\n• 📚 **Уроки** — от A1 до C1, грамматика и IELTS\n• 🎧📖✍️🎤 Практика **Listening, Reading, Writing, Speaking** (Writing и Speaking — с отзывом ИИ)\n• 📖 **Словарь** — 6000+ слов с объяснениями и озвучкой; **Memory Lab** для запоминания\n• 🧬 **Error DNA** — находит ваши повторяющиеся ошибки\n• 📰 **Статьи** — чтение по уровню\n• 📈 **Статистика**, 👨‍👩‍👧 **Режим родителя**, 🎓 трек **DTM**\n• 🤖 И я — **Tilmo**!\n\nО чём рассказать подробнее?"
         ]
       }
     },
@@ -1332,7 +1880,14 @@
         "free",
         "subscription",
         "how much does lingrow",
-        "pay for"
+        "pay for",
+        "платно",
+        "бесплатно",
+        "подписка",
+        "премиум",
+        "сколько стоит lingrow",
+        "оплата",
+        "платить"
       ],
       "replies": {
         "uz": [
@@ -1340,6 +1895,9 @@
         ],
         "en": [
           "Right now you can use LingRow's core features — lessons, vocabulary, practice and chatting with me. 🎉\n\nAny news about subscriptions or pricing will be announced in the app and on the website. Specific questions: **lingrowsupport@gmail.com**"
+        ],
+        "ru": [
+          "Сейчас основные функции LingRow — уроки, словарь, практика и общение со мной — доступны. 🎉\n\nНовости о подписке и ценах будут объявлены в приложении и на сайте. Конкретные вопросы: **lingrowsupport@gmail.com**"
         ]
       }
     },
@@ -1355,7 +1913,13 @@
         "lessons",
         "lesson",
         "curriculum",
-        "o'quv dastur"
+        "o'quv dastur",
+        "уроки",
+        "урок",
+        "видеоурок",
+        "учебная программа",
+        "где уроки",
+        "по моему уровню"
       ],
       "replies": {
         "uz": [
@@ -1363,6 +1927,9 @@
         ],
         "en": [
           "**Lessons** 📚\n\n• 4 levels: **Beginner (A1) → Elementary (A2) → Intermediate (B1–B2) → Advanced (C1)**\n• You see lessons for the level you picked at the start\n• Two tracks: **Grammar** and **IELTS** (Listening, Reading, Writing, Speaking)\n• Video lessons, vocabulary and a quick quiz at the end ⚡\n\nFinishing lessons grows your XP and streak. What's your level?"
+        ],
+        "ru": [
+          "**Уроки** 📚\n\n• 4 уровня: **Beginner (A1) → Elementary (A2) → Intermediate (B1–B2) → Advanced (C1)**\n• Вы видите уроки уровня, выбранного в начале\n• Два трека: **Грамматика** и **IELTS** (Listening, Reading, Writing, Speaking)\n• Видеоуроки, слова и короткий квиз в конце ⚡\n\nЗа уроки растут XP и серия дней. Какой у вас уровень?"
         ]
       }
     },
@@ -1379,7 +1946,14 @@
         "takrorlash",
         "vocabulary section",
         "saved words",
-        "word list"
+        "word list",
+        "раздел словаря",
+        "словарь",
+        "карточки",
+        "сохранить слово",
+        "сохраненные слова",
+        "повторение слов",
+        "список слов"
       ],
       "replies": {
         "uz": [
@@ -1387,6 +1961,9 @@
         ],
         "en": [
           "**Vocabulary and Memory Lab** 📖🧠\n\n• **Vocabulary** — 6,000+ most common words plus academic words: Uzbek explanation, example sentence, US/UK audio 🔊\n• Save a word with ⭐ to add it to your list\n• **Memory Lab** — locks each word in through 6 stages (recognise → recall → write…)\n\n**Tip:** 10–15 new words a day plus reviewing old ones is the most effective way to remember."
+        ],
+        "ru": [
+          "**Словарь и Memory Lab** 📖🧠\n\n• **Словарь** — 6000+ самых частых слов плюс академическая лексика: перевод, пример, озвучка US/UK 🔊. В русском интерфейсе показывается русский перевод, и искать можно по-русски\n• Сохраните слово ⭐, чтобы добавить в свой список\n• **Memory Lab** — закрепляет каждое слово в 6 этапов (узнать → вспомнить → написать…)\n\n**Совет:** 10–15 новых слов в день плюс повторение старых — самый эффективный способ запоминать."
         ]
       }
     },
@@ -1399,7 +1976,11 @@
         "xatolarim",
         "diagnostika",
         "diagnostic",
-        "my mistakes"
+        "my mistakes",
+        "мои ошибки",
+        "диагностик",
+        "днк ошибок",
+        "анализ ошибок"
       ],
       "replies": {
         "uz": [
@@ -1407,6 +1988,9 @@
         ],
         "en": [
           "**Error DNA** 🧬 — the \"genetic map\" of your mistakes.\n\nAfter a short diagnostic test, LingRow finds the mistakes you make **repeatedly** (articles, tenses, prepositions…) and suggests practice that targets them.\n\nWhy it matters: your band usually drops because of 3–4 **repeating** errors, not random ones. Fix those and you improve faster. 🚀\n\nOpen **Error DNA** from the menu."
+        ],
+        "ru": [
+          "**Error DNA** 🧬 — «генетическая карта» ваших ошибок.\n\nПосле короткого диагностического теста LingRow находит ошибки, которые вы делаете **постоянно** (артикли, времена, предлоги…), и предлагает практику именно по ним.\n\nПочему это важно: балл обычно падает из-за 3–4 **повторяющихся** ошибок, а не случайных. Исправьте их — и прогресс пойдёт быстрее. 🚀\n\nОткройте **Error DNA** в меню."
         ]
       }
     },
@@ -1421,7 +2005,13 @@
         "to'liq test",
         "sinov test",
         "amaliy test",
-        "test qayerda"
+        "test qayerda",
+        "пробный тест",
+        "пробник",
+        "полный тест",
+        "тренировочный тест",
+        "где тесты",
+        "пройти тест"
       ],
       "replies": {
         "uz": [
@@ -1429,6 +2019,9 @@
         ],
         "en": [
           "**Practice tests** 📝\n\n• **Listening** and **Reading** — IELTS-format tests, answers checked automatically with an estimated band\n• **Writing** — write your essay, AI scores it on the 4 criteria\n• **Speaking** — record your answer, AI gives feedback\n• DTM students — mock tests in the **DTM** section\n\n**Tip:** do full tests with real timing — you'll learn time management too."
+        ],
+        "ru": [
+          "**Пробные тесты** 📝\n\n• **Listening** и **Reading** — тесты в формате IELTS, ответы проверяются автоматически с примерным баллом\n• **Writing** — напишите эссе, ИИ оценит по 4 критериям\n• **Speaking** — запишите ответ, ИИ даст отзыв\n• Для DTM — пробные тесты в разделе **DTM**\n\n**Совет:** делайте полные тесты с реальным временем — заодно научитесь распределять время."
         ]
       }
     },
@@ -1444,7 +2037,13 @@
         "check my essay",
         "check my writing",
         "grade my essay",
-        "score my essay"
+        "score my essay",
+        "проверь эссе",
+        "проверь мое эссе",
+        "проверить эссе",
+        "оцени эссе",
+        "проверь сочинение",
+        "проверить writing"
       ],
       "replies": {
         "uz": [
@@ -1452,6 +2051,9 @@
         ],
         "en": [
           "Two ways to check your essay ✍️\n\n1. **Writing section** — pick a task, write and submit: AI gives a band and feedback on **Task Achievement, Coherence, Lexical Resource, Grammar**.\n2. **Right here** — paste the full essay (120+ words) and I'll give you a quick checklist: word count, paragraphs, overused words."
+        ],
+        "ru": [
+          "Два способа проверить эссе ✍️\n\n1. **Раздел Writing** — выберите задание, напишите и отправьте: ИИ поставит балл и даст отзыв по **Task Achievement, Coherence, Lexical Resource, Grammar**.\n2. **Прямо здесь** — вставьте эссе целиком (120+ слов), и я дам быстрый чек-лист: количество слов, абзацы, повторы."
         ]
       }
     },
@@ -1466,7 +2068,13 @@
         "check my speaking",
         "speaking baho",
         "mikrofon",
-        "microphone"
+        "microphone",
+        "проверь произношение",
+        "записать голос",
+        "запись голоса",
+        "проверить speaking",
+        "микрофон",
+        "оценить речь"
       ],
       "replies": {
         "uz": [
@@ -1474,6 +2082,9 @@
         ],
         "en": [
           "**Speaking section** 🎤\n\n• Pick a question → tap 🎙️ and answer → AI gives feedback on **Fluency, Lexical Resource, Grammar, Pronunciation**\n• Mic not working? Allow microphone access for the browser/app\n• Record somewhere quiet, phone ~20 cm from your mouth\n\nWant to practise now? Type *\"give me a Part 2 question\"*!"
+        ],
+        "ru": [
+          "**Раздел Speaking** 🎤\n\n• Выберите вопрос → нажмите 🎙️ и ответьте → ИИ даст отзыв по **Fluency, Lexical Resource, Grammar, Pronunciation**\n• Микрофон не работает? Разрешите доступ к микрофону в браузере/приложении\n• Записывайте в тихом месте, телефон ~20 см ото рта\n\nХотите потренироваться сейчас? Напишите *\"дай вопрос для Part 2\"*!"
         ]
       }
     },
@@ -1487,7 +2098,12 @@
         "read articles",
         "articles section",
         "o'qish uchun matn",
-        "reading material"
+        "reading material",
+        "статьи",
+        "статья",
+        "библиотека",
+        "тексты для чтения",
+        "что почитать"
       ],
       "replies": {
         "uz": [
@@ -1495,6 +2111,9 @@
         ],
         "en": [
           "**Articles (Library)** 📰\n\nArticles sorted by level from A1 to C1–C2: science, tech, health, culture and more.\n\n**How to read them:**\n1. Pick one **one step above** your level\n2. Skim first — find the main idea\n3. Save new words to Vocabulary with ⭐\n4. Write a 2–3 sentence summary in English\n\nGreat practice for IELTS Reading and Writing too!"
+        ],
+        "ru": [
+          "**Статьи (Библиотека)** 📰\n\nСтатьи по уровням от A1 до C1–C2: наука, технологии, здоровье, культура и другое.\n\n**Как читать:**\n1. Выберите статью **на шаг выше** своего уровня\n2. Сначала просмотрите — найдите главную мысль\n3. Сохраняйте новые слова в Словарь ⭐\n4. Напишите краткое содержание в 2–3 предложениях по-английски\n\nОтличная практика и для IELTS Reading и Writing!"
         ]
       }
     },
@@ -1509,7 +2128,13 @@
         "streak",
         "my stats",
         "tahlil bo'lim",
-        "qancha o'rgandim"
+        "qancha o'rgandim",
+        "статистика",
+        "мои результаты",
+        "мой прогресс",
+        "прогресс",
+        "серия дней",
+        "сколько я выучил"
       ],
       "replies": {
         "uz": [
@@ -1517,6 +2142,9 @@
         ],
         "en": [
           "**Stats** 📈\n\n• **XP** — points for every lesson, test and practice\n• **Streak** 🔥 — how many days in a row you've studied\n• Results by section and your progress chart\n\n**Streak secret:** at least 10 minutes a day — even one vocabulary session counts."
+        ],
+        "ru": [
+          "**Статистика** 📈\n\n• **XP** — очки за каждый урок, тест и практику\n• **Серия** 🔥 — сколько дней подряд вы занимаетесь\n• Результаты по разделам и график прогресса\n\n**Секрет серии:** минимум 10 минут в день — даже одна сессия со словами засчитывается."
         ]
       }
     },
@@ -1533,7 +2161,14 @@
         "6 xonali kod",
         "olti xonali",
         "bog'lash kodi",
-        "link code"
+        "link code",
+        "режим родителя",
+        "для родителей",
+        "родительский",
+        "мой ребенок",
+        "ребенка",
+        "шестизначный код",
+        "код привязки"
       ],
       "replies": {
         "uz": [
@@ -1541,6 +2176,9 @@
         ],
         "en": [
           "**Parent mode** 👨‍👩‍👧\n\nParents can follow their child's progress:\n1. The parent signs up with the **parent** role\n2. The Parent Dashboard shows a **6-digit code**\n3. The student enters that code in their profile\n\nThen the parent can see lessons, results and activity. 📊"
+        ],
+        "ru": [
+          "**Режим родителя** 👨‍👩‍👧\n\nРодители могут следить за прогрессом ребёнка:\n1. Родитель регистрируется с ролью **parent**\n2. В Parent Dashboard появляется **6-значный код**\n3. Ученик вводит этот код в своём профиле\n\nПосле этого родитель видит уроки, результаты и активность. 📊"
         ]
       }
     },
@@ -1553,7 +2191,12 @@
         "test markazi",
         "kirish imtihon",
         "ona tili va adabiyot",
-        "matematika"
+        "matematika",
+        "абитуриент",
+        "поступление",
+        "вступительн",
+        "родной язык и литература",
+        "математика"
       ],
       "replies": {
         "uz": [
@@ -1561,6 +2204,9 @@
         ],
         "en": [
           "**DTM track** 🎓\n\nThree subjects for university entrance:\n• **Mathematics**\n• **English**\n• **Native language and literature**\n\nPlus **mock tests**, **past papers** and result stats.\n\nPick the **DTM** role when you sign up."
+        ],
+        "ru": [
+          "**Трек DTM** 🎓\n\nТри предмета для поступления в вуз:\n• **Математика**\n• **Английский язык**\n• **Родной язык и литература**\n\nПлюс **пробные тесты**, **прошлые варианты** и статистика результатов.\n\nВыберите роль **DTM** при регистрации."
         ]
       }
     },
@@ -1580,7 +2226,14 @@
         "cannot log in",
         "sign in",
         "emailni o'zgartir",
-        "profilni tahrir"
+        "profilni tahrir",
+        "забыл пароль",
+        "забыла пароль",
+        "не могу войти",
+        "не получается войти",
+        "войти в аккаунт",
+        "сбросить пароль",
+        "вход в аккаунт"
       ],
       "replies": {
         "uz": [
@@ -1588,6 +2241,9 @@
         ],
         "en": [
           "**Account help** 🔑\n\n• **Forgot your password?** — use the reset link on the sign-in page; you'll get an email (check Spam too)\n• **Signed up with Google?** — sign in with the same Google account\n• **Name, photo, goal** — Profile → edit\n\nStill stuck? Email **lingrowsupport@gmail.com** from your account email.\n\n⚠️ Never share your password with anyone — not even me!"
+        ],
+        "ru": [
+          "**Помощь с аккаунтом** 🔑\n\n• **Забыли пароль?** — нажмите ссылку сброса на странице входа; придёт письмо (проверьте и Спам)\n• **Регистрировались через Google?** — входите тем же Google-аккаунтом\n• **Имя, фото, цель** — Профиль → редактировать\n\nНе получается? Напишите на **lingrowsupport@gmail.com** с почты вашего аккаунта.\n\n⚠️ Никому не сообщайте пароль — даже мне!"
         ]
       }
     },
@@ -1602,7 +2258,11 @@
         "delete account",
         "delete my account",
         "delete my data",
-        "remove my data"
+        "remove my data",
+        "удалить аккаунт",
+        "удалить мой аккаунт",
+        "удалить мои данные",
+        "удаление аккаунта"
       ],
       "replies": {
         "uz": [
@@ -1610,6 +2270,9 @@
         ],
         "en": [
           "To delete your account and data, email **legallingrow@gmail.com** from your account email (subject: *Delete account*). We'll process the request and remove your data.\n\nDetails are in the **Privacy Policy**. 🔒"
+        ],
+        "ru": [
+          "Чтобы удалить аккаунт и данные, напишите на **legallingrow@gmail.com** с почты вашего аккаунта (тема: *Delete account*). Мы обработаем запрос и удалим ваши данные.\n\nПодробности — в **Политике конфиденциальности**. 🔒"
         ]
       }
     },
@@ -1628,7 +2291,16 @@
         "taklif",
         "shikoyat qil",
         "feedback",
-        "admin bilan"
+        "admin bilan",
+        "связаться",
+        "контакты",
+        "поддержка",
+        "техподдержка",
+        "почта",
+        "нашел ошибку",
+        "предложение",
+        "жалоба",
+        "отзыв"
       ],
       "replies": {
         "uz": [
@@ -1636,6 +2308,9 @@
         ],
         "en": [
           "**Contact LingRow** 📬\n\n• Tech support, bugs, ideas: **lingrowsupport@gmail.com**\n• Partnerships and general questions: **hellolingrow@gmail.com**\n• Privacy, account deletion: **legallingrow@gmail.com**\n\nReporting a bug? Say which page, what you did, and add a screenshot if you can. 🙏\n\nIf an AI answer is wrong, use the **report** button under it."
+        ],
+        "ru": [
+          "**Связь с LingRow** 📬\n\n• Техподдержка, ошибки, идеи: **lingrowsupport@gmail.com**\n• Партнёрство и общие вопросы: **hellolingrow@gmail.com**\n• Конфиденциальность, удаление аккаунта: **legallingrow@gmail.com**\n\nСообщаете об ошибке? Укажите страницу, что вы делали, и приложите скриншот, если можно. 🙏\n\nЕсли ответ ИИ неверный, используйте кнопку **пожаловаться** под ним."
         ]
       }
     },
@@ -1649,7 +2324,13 @@
         "inglizchaga o'tkaz",
         "o'zbekchaga o'tkaz",
         "change language",
-        "switch language"
+        "switch language",
+        "сменить язык",
+        "поменять язык",
+        "язык интерфейса",
+        "русский язык",
+        "на русском",
+        "переключить язык"
       ],
       "replies": {
         "uz": [
@@ -1657,6 +2338,9 @@
         ],
         "en": [
           "Changing the interface language 🌐\n\n• **Website** — the language button in the top-right corner (O'zbekcha / English)\n• **App** — Profile → settings\n\n**Tip:** if you're B1+, switch the interface to English — free daily practice! 😉"
+        ],
+        "ru": [
+          "Смена языка интерфейса 🌐\n\n• **Сайт** — кнопка языка в правом верхнем углу (O'zbekcha / English / Русский)\n• **Приложение** — Профиль → настройки\n\n**Совет:** если у вас B1+, переключите интерфейс на английский — бесплатная ежедневная практика! 😉"
         ]
       }
     },
@@ -1673,7 +2357,13 @@
         "android",
         "mobil ilova",
         "download the app",
-        "mobile app"
+        "mobile app",
+        "скачать приложение",
+        "где приложение",
+        "мобильное приложение",
+        "плей маркет",
+        "айфон",
+        "андроид"
       ],
       "replies": {
         "uz": [
@@ -1681,6 +2371,9 @@
         ],
         "en": [
           "**The LingRow app** 📱\n\n• **Android** — on Google Play (currently in testing, opening to everyone soon)\n• **iPhone / other devices** — use **ling-row.uz** in your browser; \"Add to Home Screen\" makes it open like an app\n\nOne account — the same progress on the website and in the app."
+        ],
+        "ru": [
+          "**Приложение LingRow** 📱\n\n• **Android** — в Google Play (сейчас в тестировании, скоро откроется для всех)\n• **iPhone / другие устройства** — откройте **ling-row.uz** в браузере; «На экран Домой» — и он будет открываться как приложение\n\nОдин аккаунт — одинаковый прогресс на сайте и в приложении."
         ]
       }
     },
@@ -1696,7 +2389,13 @@
         "my data",
         "is my data",
         "personal data",
-        "xavfsizmi"
+        "xavfsizmi",
+        "конфиденциальн",
+        "личные данные",
+        "мои данные",
+        "безопасно ли",
+        "хранится ли голос",
+        "мои записи"
       ],
       "replies": {
         "uz": [
@@ -1704,6 +2403,9 @@
         ],
         "en": [
           "**About your data** 🔒\n\n• Your data is used only for your learning — progress, results, recommendations\n• Writing texts and Speaking recordings are processed by AI services for scoring\n• Your data is not sold\n• You can request deletion: **legallingrow@gmail.com**\n\nFull details are in the **Privacy Policy** on the website."
+        ],
+        "ru": [
+          "**О ваших данных** 🔒\n\n• Данные используются только для вашего обучения — прогресс, результаты, рекомендации\n• Тексты Writing и записи Speaking обрабатываются ИИ-сервисами для оценки\n• Ваши данные не продаются\n• Можно запросить удаление: **legallingrow@gmail.com**\n\nПодробности — в **Политике конфиденциальности** на сайте."
         ]
       }
     },
@@ -1718,7 +2420,12 @@
         "when to use the",
         "artikllar",
         "articles a",
-        "the ishlat"
+        "the ishlat",
+        "артикли",
+        "артикль",
+        "a или an",
+        "когда the",
+        "когда ставить the"
       ],
       "replies": {
         "uz": [
@@ -1726,6 +2433,9 @@
         ],
         "en": [
           "**Articles: a / an / the** 🅰️\n\n• **a / an** — first mention, \"one of many\": *I saw **a** dog.* (*an* before a vowel **sound**: *an apple, an hour*, but *a university*)\n• **the** — something we both know: ***The** dog was huge.* / unique things: *the sun, the internet*\n• **No article** — general plurals and uncountables: *Dogs are loyal. Water is important.*\n\n**Typical mistake:** dropping the article — *I have car* ❌ → *I have **a** car* ✅"
+        ],
+        "ru": [
+          "**Артикли: a / an / the** 🅰️\n\n• **a / an** — первое упоминание, «один из многих»: *I saw **a** dog.* (*an* перед гласным **звуком**: *an apple, an hour*, но *a university*)\n• **the** — то, что знаем оба: ***The** dog was huge.* / уникальное: *the sun, the internet*\n• **Без артикля** — общие понятия во множественном числе и неисчисляемые: *Dogs are loyal. Water is important.*\n\n**Типичная ошибка:** пропуск артикля — *I have car* ❌ → *I have **a** car* ✅"
         ]
       }
     },
@@ -1738,7 +2448,12 @@
         "in yoki on",
         "on yoki at",
         "in or on",
-        "on or at"
+        "on or at",
+        "предлог",
+        "in или on",
+        "on или at",
+        "предлоги времени",
+        "предлоги места"
       ],
       "replies": {
         "uz": [
@@ -1746,6 +2461,9 @@
         ],
         "en": [
           "**in / on / at** — time and place ⏰📍\n\n**Time:**\n• **at** — exact time: *at 7 o'clock, at night, at the weekend (UK)*\n• **on** — days/dates: *on Monday, on 5 May, on my birthday*\n• **in** — longer periods: *in May, in 2025, in summer, in the morning*\n\n**Place:**\n• **at** — a point: *at the bus stop, at school*\n• **on** — a surface: *on the table, on the wall*\n• **in** — inside: *in the box, in Tashkent*\n\n**Remember:** *at* → *on* → *in* — small to big."
+        ],
+        "ru": [
+          "**in / on / at** — время и место ⏰📍\n\n**Время:**\n• **at** — точное время: *at 7 o'clock, at night, at the weekend (UK)*\n• **on** — дни/даты: *on Monday, on 5 May, on my birthday*\n• **in** — длинные периоды: *in May, in 2025, in summer, in the morning*\n\n**Место:**\n• **at** — точка: *at the bus stop, at school*\n• **on** — поверхность: *on the table, on the wall*\n• **in** — внутри: *in the box, in Tashkent*\n\n**Запомните:** *at* → *on* → *in* — от малого к большому."
         ]
       }
     },
@@ -1759,7 +2477,11 @@
         "if gap",
         "first conditional",
         "second conditional",
-        "third conditional"
+        "third conditional",
+        "условные предложения",
+        "условное",
+        "кондиционал",
+        "если бы"
       ],
       "replies": {
         "uz": [
@@ -1767,6 +2489,9 @@
         ],
         "en": [
           "**Conditionals** 🔀\n\n• **Zero** — always true: *If you heat ice, it **melts**.*\n• **First** — real future: *If it **rains**, I'**ll stay** home.*\n• **Second** — imaginary present: *If I **had** money, I **would buy** a car.* / *If I **were** you…*\n• **Third** — past regret: *If I **had studied**, I **would have passed**.*\n\n**Mistake:** *If I will go…* ❌ — no *will* after *if*!\n\nA few conditionals in IELTS Writing show grammatical range."
+        ],
+        "ru": [
+          "**Условные предложения (Conditionals)** 🔀\n\n• **Zero** — всегда правда: *If you heat ice, it **melts**.*\n• **First** — реальное будущее: *If it **rains**, I'**ll stay** home.*\n• **Second** — воображаемое настоящее: *If I **had** money, I **would buy** a car.* / *If I **were** you…*\n• **Third** — сожаление о прошлом: *If I **had studied**, I **would have passed**.*\n\n**Ошибка:** *If I will go…* ❌ — после *if* нет *will*!\n\nНесколько conditionals в IELTS Writing показывают грамматическое разнообразие."
         ]
       }
     },
@@ -1778,7 +2503,10 @@
         "passiv",
         "be + v3",
         "was made",
-        "is made"
+        "is made",
+        "пассив",
+        "страдательный залог",
+        "пассивный залог"
       ],
       "replies": {
         "uz": [
@@ -1786,6 +2514,9 @@
         ],
         "en": [
           "**Passive voice** 🔁\n\n**Formula:** *be* + **past participle**\n• *They **build** houses.* → *Houses **are built**.*\n• *Someone **stole** my bike.* → *My bike **was stolen**.*\n• *They **will open** a new school.* → *A new school **will be opened**.*\n\n**When:** the doer is unknown or unimportant; formal/scientific writing.\n\n**IELTS Task 1 process diagrams** practically require it: *The leaves **are picked**, then they **are dried**…*"
+        ],
+        "ru": [
+          "**Пассивный залог (Passive voice)** 🔁\n\n**Формула:** *be* + **третья форма (V3)**\n• *They **build** houses.* → *Houses **are built**.*\n• *Someone **stole** my bike.* → *My bike **was stolen**.*\n• *They **will open** a new school.* → *A new school **will be opened**.*\n\n**Когда:** исполнитель неизвестен или не важен; официальный/научный стиль.\n\n**Диаграммы процессов в IELTS Task 1** практически требуют его: *The leaves **are picked**, then they **are dried**…*"
         ]
       }
     },
@@ -1796,7 +2527,10 @@
         "can could",
         "must have to",
         "could have",
-        "should have"
+        "should have",
+        "модальн",
+        "can или could",
+        "must или have to"
       ],
       "replies": {
         "uz": [
@@ -1804,6 +2538,9 @@
         ],
         "en": [
           "**Modal verbs** 🧩\n\n• **can / could** — ability, permission: *I can swim. Could you help me?*\n• **must** — personal obligation: *I must study harder.*\n• **have to** — external rule: *I have to wear a uniform.*\n• **should** — advice: *You should sleep more.*\n• **may / might** — possibility: *It might rain.*\n• **should have + past participle** — regret: *I should have studied.*\n\n**Rule:** after a modal, base verb — no *to*, no *-s*: *He can **swim*** ✅ — *He can swims* ❌"
+        ],
+        "ru": [
+          "**Модальные глаголы** 🧩\n\n• **can / could** — умение, разрешение: *I can swim. Could you help me?*\n• **must** — личная обязанность: *I must study harder.*\n• **have to** — внешнее правило: *I have to wear a uniform.*\n• **should** — совет: *You should sleep more.*\n• **may / might** — возможность: *It might rain.*\n• **should have + V3** — сожаление: *I should have studied.*\n\n**Правило:** после модального — глагол без *to* и без *-s*: *He can **swim*** ✅ — *He can swims* ❌"
         ]
       }
     },
@@ -1815,7 +2552,10 @@
         "give up",
         "look after",
         "put off",
-        "phrasal"
+        "phrasal",
+        "фразовые глаголы",
+        "фразовый глагол",
+        "фразовые"
       ],
       "replies": {
         "uz": [
@@ -1823,6 +2563,9 @@
         ],
         "en": [
           "**Phrasal verbs** — verb + particle = new meaning 🧷\n\n• *give up* — stop trying: *Don't give up!*\n• *look after* — take care of\n• *put off* — postpone\n• *find out* — discover\n• *run out of* — have none left: *We ran out of time.*\n• *come up with* — think of (an idea)\n• *get on with* — have a good relationship\n\n**IELTS:** they sound natural in Speaking; in Writing prefer formal words (*postpone* > *put off*)."
+        ],
+        "ru": [
+          "**Фразовые глаголы** — глагол + частица = новое значение 🧷\n\n• *give up* — перестать пытаться: *Don't give up!*\n• *look after* — заботиться\n• *put off* — откладывать\n• *find out* — узнавать\n• *run out of* — закончиться: *We ran out of time.*\n• *come up with* — придумать (идею)\n• *get on with* — ладить\n\n**IELTS:** в Speaking они звучат естественно; в Writing лучше официальные слова (*postpone* > *put off*)."
         ]
       }
     },
@@ -1834,7 +2577,11 @@
         "ibora",
         "maqol",
         "proverb",
-        "saying"
+        "saying",
+        "идиом",
+        "пословиц",
+        "поговорк",
+        "устойчивые выражения"
       ],
       "replies": {
         "uz": [
@@ -1842,6 +2589,9 @@
         ],
         "en": [
           "**Useful idioms** 💡\n\n• *a piece of cake* — very easy\n• *break the ice* — start a conversation\n• *once in a blue moon* — very rarely\n• *hit the books* — study hard\n• *under the weather* — a bit ill\n• *cost an arm and a leg* — very expensive\n\n**IELTS tip:** 1–2 **natural** idioms in Speaking help; forcing them into every sentence hurts. Avoid idioms in Writing."
+        ],
+        "ru": [
+          "**Полезные идиомы** 💡\n\n• *a piece of cake* — очень легко\n• *break the ice* — начать разговор\n• *once in a blue moon* — очень редко\n• *hit the books* — усердно учиться\n• *under the weather* — немного нездоровится\n• *cost an arm and a leg* — очень дорого\n\n**Совет для IELTS:** 1–2 **уместные** идиомы в Speaking помогают; втискивать их в каждое предложение — вредит. В Writing идиом избегайте."
         ]
       }
     },
@@ -1855,7 +2605,12 @@
         "moreover",
         "connector",
         "transition word",
-        "cohesive device"
+        "cohesive device",
+        "связующие слова",
+        "слова связки",
+        "связки",
+        "союзы",
+        "вводные слова"
       ],
       "replies": {
         "uz": [
@@ -1863,6 +2618,9 @@
         ],
         "en": [
           "**Linking words** 🔗\n\n• **Adding:** *Moreover, In addition, Furthermore*\n• **Contrast:** *However, Nevertheless, On the other hand, Although…*\n• **Cause/effect:** *Therefore, As a result, Consequently, because of*\n• **Examples:** *For example, For instance, such as*\n• **Concluding:** *In conclusion, Overall, To sum up*\n\n**Careful:** starting every sentence with a linker actually **lowers** your Coherence score. Use them naturally and vary them."
+        ],
+        "ru": [
+          "**Слова-связки** 🔗\n\n• **Добавление:** *Moreover, In addition, Furthermore*\n• **Контраст:** *However, Nevertheless, On the other hand, Although…*\n• **Причина/следствие:** *Therefore, As a result, Consequently, because of*\n• **Примеры:** *For example, For instance, such as*\n• **Вывод:** *In conclusion, Overall, To sum up*\n\n**Осторожно:** связка в начале каждого предложения **снижает** балл за Coherence. Используйте их естественно и разнообразно."
         ]
       }
     },
@@ -1876,7 +2634,11 @@
         "3 forma",
         "3 shakl",
         "v2 v3",
-        "went gone"
+        "went gone",
+        "неправильные глаголы",
+        "неправильный глагол",
+        "три формы",
+        "третья форма"
       ],
       "replies": {
         "uz": [
@@ -1884,6 +2646,9 @@
         ],
         "en": [
           "**Irregular verbs** 📋\n\nThe most common (base – past – past participle):\n• go – went – gone\n• see – saw – seen\n• take – took – taken\n• write – wrote – written\n• buy – bought – bought\n• think – thought – thought\n• begin – began – begun\n• speak – spoke – spoken\n\n**How to learn them:** in groups — *buy/bring/think/catch* → all *-ought/-aught*. 5 a day, plus one sentence each."
+        ],
+        "ru": [
+          "**Неправильные глаголы** 📋\n\nСамые частые (V1 – V2 – V3):\n• go – went – gone\n• see – saw – seen\n• take – took – taken\n• write – wrote – written\n• buy – bought – bought\n• think – thought – thought\n• begin – began – begun\n• speak – spoke – spoken\n\n**Как учить:** группами — *buy/bring/think/catch* → все на *-ought/-aught*. По 5 в день плюс по одному предложению с каждым."
         ]
       }
     },
@@ -1895,7 +2660,11 @@
         "qiyosiy",
         "orttirma daraja",
         "better than",
-        "bigger than"
+        "bigger than",
+        "степени сравнения",
+        "сравнительная степень",
+        "превосходная степень",
+        "сравнение прилагательных"
       ],
       "replies": {
         "uz": [
@@ -1903,6 +2672,9 @@
         ],
         "en": [
           "**Comparatives and superlatives** 📊\n\n• Short adjectives: *tall → taller → the tallest*\n• Long adjectives: *expensive → more expensive → the most expensive*\n• Irregular: *good → better → the best*, *bad → worse → the worst*\n• Equal: *as tall as*, *not as cheap as*\n\n**Mistakes:** *more better* ❌, *the most tallest* ❌\n\nEssential for **IELTS Task 1**: *Sales were **significantly higher** in 2020 than in 2010.*"
+        ],
+        "ru": [
+          "**Степени сравнения** 📊\n\n• Короткие прилагательные: *tall → taller → the tallest*\n• Длинные: *expensive → more expensive → the most expensive*\n• Исключения: *good → better → the best*, *bad → worse → the worst*\n• Равенство: *as tall as*, *not as cheap as*\n\n**Ошибки:** *more better* ❌, *the most tallest* ❌\n\nНезаменимо для **IELTS Task 1**: *Sales were **significantly higher** in 2020 than in 2010.*"
         ]
       }
     },
@@ -1917,7 +2689,11 @@
         "much yoki many",
         "much or many",
         "a lot of",
-        "few little"
+        "few little",
+        "исчисляемые",
+        "неисчисляемые",
+        "much или many",
+        "few или little"
       ],
       "replies": {
         "uz": [
@@ -1925,6 +2701,9 @@
         ],
         "en": [
           "**Countable vs uncountable nouns** 🔢\n\n• **Countable:** *a book, two books* → **many, a few, fewer**\n• **Uncountable:** *water, money, information, advice, furniture* → **much, a little, less**\n• Both: *a lot of, some, any*\n\n**Typical mistakes:**\n• *informations* ❌ → *information* ✅\n• *an advice* ❌ → *a piece of advice* ✅\n• *less people* ❌ → *fewer people* ✅"
+        ],
+        "ru": [
+          "**Исчисляемые и неисчисляемые существительные** 🔢\n\n• **Исчисляемые:** *a book, two books* → **many, a few, fewer**\n• **Неисчисляемые:** *water, money, information, advice, furniture* → **much, a little, less**\n• С обоими: *a lot of, some, any*\n\n**Типичные ошибки:**\n• *informations* ❌ → *information* ✅\n• *an advice* ❌ → *a piece of advice* ✅\n• *less people* ❌ → *fewer people* ✅"
         ]
       }
     },
@@ -1936,7 +2715,10 @@
         "to do or doing",
         "ing yoki to",
         "enjoy doing",
-        "want to do"
+        "want to do",
+        "герундий",
+        "инфинитив",
+        "ing или to"
       ],
       "replies": {
         "uz": [
@@ -1944,6 +2726,9 @@
         ],
         "en": [
           "**-ing or to + verb?** 🤔\n\n• **-ing** after: *enjoy, avoid, finish, mind, suggest, keep* → *I enjoy **reading**.*\n• **to** after: *want, decide, hope, plan, agree, need* → *I want **to learn**.*\n• Meaning changes: *stop **smoking*** (quit) vs *stop **to smoke*** (pause in order to smoke)\n• After prepositions always **-ing**: *interested in **learning***, *good at **speaking***\n\n**Tip:** learn each verb together with the form that follows it."
+        ],
+        "ru": [
+          "**-ing или to + глагол?** 🤔\n\n• **-ing** после: *enjoy, avoid, finish, mind, suggest, keep* → *I enjoy **reading**.*\n• **to** после: *want, decide, hope, plan, agree, need* → *I want **to learn**.*\n• Смысл меняется: *stop **smoking*** (бросить) vs *stop **to smoke*** (остановиться, чтобы закурить)\n• После предлогов всегда **-ing**: *interested in **learning***, *good at **speaking***\n\n**Совет:** учите каждый глагол вместе с формой, которая за ним следует."
         ]
       }
     },
@@ -1955,7 +2740,10 @@
         "ko'chirma gap",
         "o'zlashtirma gap",
         "he said that",
-        "said that"
+        "said that",
+        "косвенная речь",
+        "прямая речь",
+        "передать слова"
       ],
       "replies": {
         "uz": [
@@ -1963,6 +2751,9 @@
         ],
         "en": [
           "**Reported speech** 💬\n\nThe tense moves one step back:\n• *\"I **am** tired.\"* → *She said (that) she **was** tired.*\n• *\"I **will** call.\"* → *He said he **would** call.*\n• *\"I **have finished**.\"* → *She said she **had finished**.*\n\nWords change too: *today → that day, tomorrow → the next day, here → there*\n\n**Questions:** *\"Where do you live?\"* → *He asked where I **lived**.* (statement word order!)"
+        ],
+        "ru": [
+          "**Косвенная речь (Reported speech)** 💬\n\nВремя сдвигается на шаг назад:\n• *\"I **am** tired.\"* → *She said (that) she **was** tired.*\n• *\"I **will** call.\"* → *He said he **would** call.*\n• *\"I **have finished**.\"* → *She said she **had finished**.*\n\nМеняются и слова: *today → that day, tomorrow → the next day, here → there*\n\n**Вопросы:** *\"Where do you live?\"* → *He asked where I **lived**.* (прямой порядок слов!)"
         ]
       }
     },
@@ -1975,7 +2766,11 @@
         "who yoki which",
         "nisbiy olmosh",
         "whose",
-        "relative pronoun"
+        "relative pronoun",
+        "придаточные",
+        "относительные местоимения",
+        "who или which",
+        "which или that"
       ],
       "replies": {
         "uz": [
@@ -1983,6 +2778,9 @@
         ],
         "en": [
           "**Relative clauses — who / which / that / whose / where** 🔗\n\n• **who** — people: *The teacher **who** helped me…*\n• **which** — things: *The book **which** I bought…*\n• **that** — people or things (less formal)\n• **whose** — possession: *The girl **whose** phone was lost…*\n• **where** — places: *The city **where** I was born…*\n\n**With commas** (extra info) — never *that*: *Tashkent, **which** is the capital, is huge.*\n\nComplex sentences in IELTS Writing = higher Grammar score ⬆️"
+        ],
+        "ru": [
+          "**Придаточные — who / which / that / whose / where** 🔗\n\n• **who** — люди: *The teacher **who** helped me…*\n• **which** — вещи: *The book **which** I bought…*\n• **that** — люди или вещи (менее формально)\n• **whose** — принадлежность: *The girl **whose** phone was lost…*\n• **where** — места: *The city **where** I was born…*\n\n**С запятыми** (доп. информация) — никогда не *that*: *Tashkent, **which** is the capital, is huge.*\n\nСложные предложения в IELTS Writing = выше балл за Grammar ⬆️"
         ]
       }
     },
@@ -1995,7 +2793,12 @@
         "question form",
         "how to ask question",
         "do does did",
-        "do yoki does"
+        "do yoki does",
+        "как задать вопрос",
+        "построить вопрос",
+        "вопросительные предложения",
+        "do или does",
+        "порядок слов в вопросе"
       ],
       "replies": {
         "uz": [
@@ -2003,6 +2806,9 @@
         ],
         "en": [
           "**Forming questions** ❓\n\n**Formula:** (Question word) + **auxiliary** + subject + verb\n• *Do you like tea?* / *Does she work here?* / *Did they come?*\n• *Where **do** you live?* — *Where you live?* ❌\n• *Are you ready?* / *Can you swim?* — *be* and modals move to the front\n\n**Subject questions** — no auxiliary: *Who **called** you?* ✅ (*Who did call you?* ❌)\n\n**Polite:** *Could you tell me where the bank **is**?* (statement word order)"
+        ],
+        "ru": [
+          "**Как строить вопросы** ❓\n\n**Формула:** (вопросительное слово) + **вспомогательный глагол** + подлежащее + глагол\n• *Do you like tea?* / *Does she work here?* / *Did they come?*\n• *Where **do** you live?* — *Where you live?* ❌\n• *Are you ready?* / *Can you swim?* — *be* и модальные выходят вперёд\n\n**Вопросы к подлежащему** — без вспомогательного: *Who **called** you?* ✅ (*Who did call you?* ❌)\n\n**Вежливо:** *Could you tell me where the bank **is**?* (прямой порядок слов)"
         ]
       }
     },
@@ -2017,7 +2823,11 @@
         "amerikancha",
         "colour color",
         "british english",
-        "american english"
+        "american english",
+        "британский или американский",
+        "британский английский",
+        "американский английский",
+        "британский и американский"
       ],
       "replies": {
         "uz": [
@@ -2025,6 +2835,9 @@
         ],
         "en": [
           "**British vs American English** 🇬🇧🇺🇸\n\n• Spelling: *colour/color, centre/center, organise/organize, travelled/traveled*\n• Words: *flat/apartment, lift/elevator, holiday/vacation, rubbish/trash, autumn/fall*\n• Grammar: *I've just eaten* (UK) / *I just ate* (US)\n\n**For IELTS:** both are fine! Just **don't mix them in one essay**. Listening uses various accents (UK, Australian, US…).\n\nLingRow Vocabulary lets you hear US and UK pronunciation for every word. 🔊"
+        ],
+        "ru": [
+          "**Британский и американский английский** 🇬🇧🇺🇸\n\n• Написание: *colour/color, centre/center, organise/organize, travelled/traveled*\n• Слова: *flat/apartment, lift/elevator, holiday/vacation, rubbish/trash, autumn/fall*\n• Грамматика: *I've just eaten* (UK) / *I just ate* (US)\n\n**Для IELTS:** подходят оба! Только **не смешивайте их в одном эссе**. В Listening звучат разные акценты (британский, австралийский, американский…).\n\nВ Словаре LingRow у каждого слова есть US и UK произношение. 🔊"
         ]
       }
     },
@@ -2038,7 +2851,13 @@
         "apostrophe",
         "apostrof",
         "katta harf",
-        "capital letter"
+        "capital letter",
+        "пунктуаци",
+        "запятая",
+        "запятые",
+        "апостроф",
+        "заглавная буква",
+        "большая буква"
       ],
       "replies": {
         "uz": [
@@ -2046,6 +2865,9 @@
         ],
         "en": [
           "**Punctuation and capitals** ✏️\n\n• **Comma:** after introductory words — *However, …*; in lists — *tea, coffee and juice*\n• **However** can't join two sentences with a comma: *…expensive, however it…* ❌ → *…expensive. However, it…* ✅\n• **Apostrophe:** *it's* = *it is*; *its* = possessive (*The dog wagged its tail*)\n• **Capitals:** *I*, days, months, languages, nationalities — *Monday, May, English, Uzbek*\n\nIn IELTS Listening/Reading a spelling mistake = **wrong answer**!"
+        ],
+        "ru": [
+          "**Пунктуация и заглавные буквы** ✏️\n\n• **Запятая:** после вводных слов — *However, …*; в перечислениях — *tea, coffee and juice*\n• **However** не соединяет два предложения через запятую: *…expensive, however it…* ❌ → *…expensive. However, it…* ✅\n• **Апостроф:** *it's* = *it is*; *its* = притяжательное (*The dog wagged its tail*)\n• **Заглавные:** *I*, дни, месяцы, языки, национальности — *Monday, May, English, Uzbek*\n\nВ IELTS Listening/Reading орфографическая ошибка = **неверный ответ**!"
         ]
       }
     },
@@ -2058,7 +2880,10 @@
         "common mistake",
         "typical mistake",
         "uzbek mistakes",
-        "o'zbeklar xato"
+        "o'zbeklar xato",
+        "частые ошибки",
+        "типичные ошибки",
+        "распространенные ошибки"
       ],
       "replies": {
         "uz": [
@@ -2066,6 +2891,9 @@
         ],
         "en": [
           "**Top 6 mistakes Uzbek learners make** ⚠️\n\n1. Missing articles — *I have car* → *I have **a** car*\n2. Forgetting third-person *-s* — *He work* → *He work**s***\n3. *Informations, advices* → *information, advice*\n4. *I am agree* → *I agree*\n5. Tense: *I am living here since 2020* → *I **have lived** here since 2020*\n6. Mixing *make/do* — *make homework* → ***do** homework*\n\nTry **Error DNA** to find your own personal patterns! 🧬"
+        ],
+        "ru": [
+          "**Топ-6 типичных ошибок** ⚠️\n\n1. Пропуск артиклей — *I have car* → *I have **a** car*\n2. Забытое *-s* в третьем лице — *He work* → *He work**s***\n3. *Informations, advices* → *information, advice*\n4. *I am agree* → *I agree*\n5. Время: *I am living here since 2020* → *I **have lived** here since 2020*\n6. Путаница *make/do* — *make homework* → ***do** homework*\n\nПопробуйте **Error DNA**, чтобы найти свои личные закономерности! 🧬"
         ]
       }
     },
@@ -2083,7 +2911,15 @@
         "resources",
         "materials",
         "recommend a book",
-        "which book"
+        "which book",
+        "ресурсы",
+        "какую книгу",
+        "посоветуй книгу",
+        "посоветуйте",
+        "ютуб канал",
+        "подкаст",
+        "полезные сайты",
+        "материалы"
       ],
       "replies": {
         "uz": [
@@ -2091,6 +2927,9 @@
         ],
         "en": [
           "**Useful resources** 📚\n\n• **Grammar:** Raymond Murphy — *English Grammar in Use* (B1–B2), *Essential Grammar in Use* (A1–A2)\n• **Listening:** BBC Learning English (*6 Minute English*), TED Talks (with English subtitles)\n• **Vocabulary:** Oxford Learner's Dictionaries — examples and audio\n• **IELTS:** official sample tests on ielts.org, British Council *LearnEnglish*\n• **Reading:** BBC News, The Guardian (B2+)\n\nAnd of course — LingRow lessons, articles and vocabulary every day. 😉"
+        ],
+        "ru": [
+          "**Полезные ресурсы** 📚\n\n• **Грамматика:** Raymond Murphy — *English Grammar in Use* (B1–B2), *Essential Grammar in Use* (A1–A2)\n• **Listening:** BBC Learning English (*6 Minute English*), TED Talks (с английскими субтитрами)\n• **Лексика:** Oxford Learner's Dictionaries — примеры и озвучка\n• **IELTS:** официальные примеры тестов на ielts.org, British Council *LearnEnglish*\n• **Reading:** BBC News, The Guardian (B2+)\n\nИ конечно — уроки, статьи и словарь LingRow каждый день. 😉"
         ]
       }
     },
@@ -2106,7 +2945,13 @@
         "ravon gapirish",
         "how long to learn",
         "learn english fast",
-        "learn faster"
+        "learn faster",
+        "сколько времени нужно",
+        "как быстро выучить",
+        "выучить английский",
+        "быстро выучить",
+        "свободно говорить",
+        "за сколько месяцев"
       ],
       "replies": {
         "uz": [
@@ -2114,6 +2959,9 @@
         ],
         "en": [
           "**How long does it take to learn English?** ⏳\n\nCambridge estimates roughly **~200 guided hours** per CEFR level:\n• A1 → A2: ~2–3 months (1–1.5 h a day)\n• A2 → B1: ~3–4 months\n• B1 → B2: ~4–6 months\n\n**Speed-up secrets:**\n1. **Daily** little > weekly lots\n2. **Listen** every day (podcasts, videos)\n3. **Speak/write** — reading alone isn't enough\n4. Track your mistakes (**Error DNA**)\n\nWhat's your level now?"
+        ],
+        "ru": [
+          "**Сколько времени нужно на английский?** ⏳\n\nCambridge оценивает примерно **~200 часов с преподавателем** на один уровень CEFR:\n• A1 → A2: ~2–3 месяца (1–1.5 ч в день)\n• A2 → B1: ~3–4 месяца\n• B1 → B2: ~4–6 месяцев\n\n**Секреты ускорения:**\n1. **Каждый день** понемногу > раз в неделю много\n2. **Слушайте** каждый день (подкасты, видео)\n3. **Говорите/пишите** — одного чтения мало\n4. Отслеживайте ошибки (**Error DNA**)\n\nКакой у вас уровень сейчас?"
         ]
       }
     },
@@ -2131,7 +2979,14 @@
         "qaysi darajada",
         "darajamni bil",
         "my level",
-        "what level"
+        "what level",
+        "мой уровень",
+        "какой уровень",
+        "уровень английского",
+        "узнать уровень",
+        "определить уровень",
+        "уровень",
+        "у меня уровень"
       ],
       "replies": {
         "uz": [
@@ -2139,6 +2994,9 @@
         ],
         "en": [
           "**CEFR levels and IELTS** 📶 (approximate mapping)\n\n• **A1–A2** — beginner: simple sentences, everyday phrases (IELTS ~3–4)\n• **B1** — intermediate: can talk about familiar topics (IELTS ~4–5)\n• **B2** — upper-intermediate: fluent conversation, complex texts (IELTS ~5.5–6.5)\n• **C1** — advanced: academic and professional English (IELTS ~7–8)\n• **C2** — near-native (IELTS ~8.5–9)\n\nTo find your level, try the **Error DNA** diagnostic or the level check in LingRow's onboarding."
+        ],
+        "ru": [
+          "**Уровни CEFR и IELTS** 📶 (примерное соответствие)\n\n• **A1–A2** — начальный: простые предложения, бытовые фразы (IELTS ~3–4)\n• **B1** — средний: может говорить на знакомые темы (IELTS ~4–5)\n• **B2** — выше среднего: беглый разговор, сложные тексты (IELTS ~5.5–6.5)\n• **C1** — продвинутый: академический и профессиональный английский (IELTS ~7–8)\n• **C2** — почти как носитель (IELTS ~8.5–9)\n\nЧтобы узнать свой уровень, пройдите диагностику **Error DNA** или проверку уровня при регистрации в LingRow."
         ]
       }
     },
@@ -2152,7 +3010,12 @@
         "cefr imtihon",
         "ielts yoki toefl",
         "ielts or toefl",
-        "pte"
+        "pte",
+        "ielts или toefl",
+        "тойфл",
+        "мультилевел",
+        "национальный сертификат",
+        "другие экзамены"
       ],
       "replies": {
         "uz": [
@@ -2160,6 +3023,9 @@
         ],
         "en": [
           "**IELTS vs other exams** ⚖️\n\n• **IELTS** — most widely accepted in the UK, Australia, Canada and Europe; Speaking is with a live examiner\n• **TOEFL iBT** — mostly US universities; fully computer-based\n• **Duolingo English Test** — online, from home, cheaper; not accepted everywhere\n• **Multilevel (CEFR)** — Uzbekistan's national certificate; for local universities and benefits\n\n**Which one?** Decide your **target university/goal** first and check which test it requires."
+        ],
+        "ru": [
+          "**IELTS и другие экзамены** ⚖️\n\n• **IELTS** — шире всего признаётся в Великобритании, Австралии, Канаде и Европе; Speaking с живым экзаменатором\n• **TOEFL iBT** — в основном университеты США; полностью на компьютере\n• **Duolingo English Test** — онлайн, из дома, дешевле; принимают не везде\n• **Multilevel (CEFR)** — национальный сертификат Узбекистана; для местных вузов и льгот\n\n**Какой выбрать?** Сначала определите **целевой вуз/цель** и проверьте, какой тест там требуется."
         ]
       }
     },
@@ -2176,7 +3042,14 @@
         "retake",
         "one skill",
         "remark",
-        "appeal"
+        "appeal",
+        "когда результаты",
+        "результаты ielts",
+        "срок действия",
+        "сколько действует",
+        "пересдать",
+        "пересдача",
+        "апелляци"
       ],
       "replies": {
         "uz": [
@@ -2184,6 +3057,9 @@
         ],
         "en": [
           "**IELTS results** 📄\n\n• **Results:** computer-delivered — usually within a few days; paper — about 13 days\n• **Validity:** most universities and organisations accept results from the last **2 years**\n• **Retaking:** no limit; some centres offer **One Skill Retake** — redo just one section\n• **Enquiry on Results:** unhappy with a score? You can request a paid re-mark within the deadline\n\nCheck exact timings and fees with your test centre (British Council / IDP)."
+        ],
+        "ru": [
+          "**Результаты IELTS** 📄\n\n• **Результаты:** компьютерный — обычно за несколько дней; бумажный — около 13 дней\n• **Срок действия:** большинство вузов и организаций принимают результаты за последние **2 года**\n• **Пересдача:** без ограничений; некоторые центры предлагают **One Skill Retake** — пересдать только одну часть\n• **Enquiry on Results:** не согласны с баллом? Можно заказать платную перепроверку в установленный срок\n\nТочные сроки и стоимость уточняйте в своём центре (British Council / IDP)."
         ]
       }
     },
@@ -2197,7 +3073,12 @@
         "qog'ozda",
         "paper based",
         "kompyuter yoki qog'oz",
-        "computer or paper"
+        "computer or paper",
+        "на компьютере",
+        "компьютерный",
+        "бумажный",
+        "компьютер или бумага",
+        "на бумаге"
       ],
       "replies": {
         "uz": [
@@ -2205,6 +3086,9 @@
         ],
         "en": [
           "**Computer or paper?** 💻📝\n\nQuestions, difficulty and scoring are **the same**. The difference:\n• **Computer:** great if you type fast (word count shown automatically), faster results; in Listening you type answers as you go\n• **Paper:** better if you're used to handwriting and like marking up texts; extra time at the end of Listening to transfer answers\n\n**Tip:** typing 30+ words a minute → computer; otherwise paper."
+        ],
+        "ru": [
+          "**Компьютер или бумага?** 💻📝\n\nВопросы, сложность и оценка **одинаковые**. Разница:\n• **Компьютер:** удобно, если быстро печатаете (счётчик слов виден автоматически), результаты быстрее; в Listening ответы вводятся по ходу\n• **Бумага:** лучше, если привыкли писать от руки и любите делать пометки в тексте; в конце Listening есть время перенести ответы\n\n**Совет:** печатаете 30+ слов в минуту → компьютер; иначе — бумага."
         ]
       }
     },
@@ -2220,7 +3104,13 @@
         "study abroad",
         "universitetga topshir",
         "el yurt umidi",
-        "chevening"
+        "chevening",
+        "учеба за границей",
+        "учиться за границей",
+        "грант",
+        "стипенди",
+        "поступить в университет",
+        "магистратур"
       ],
       "replies": {
         "uz": [
@@ -2228,6 +3118,9 @@
         ],
         "en": [
           "**Studying abroad** 🌍🎓\n\n• Typical IELTS requirement: bachelor's — **6.0–6.5**, master's — **6.5–7.0** (often with minimum section scores)\n• Popular scholarships: **Chevening** (UK), **Erasmus Mundus** (Europe), **Fulbright** (US), **El-yurt umidi** (Uzbekistan), **GKS** (Korea)\n• Usually needed: IELTS, motivation letter, recommendation letters, diploma/transcript\n\n**Tip:** deadlines open 6–12 months ahead — take IELTS early!\n\nRequirements change every year — check the university/scholarship website."
+        ],
+        "ru": [
+          "**Учёба за границей** 🌍🎓\n\n• Типичные требования IELTS: бакалавриат — **6.0–6.5**, магистратура — **6.5–7.0** (часто с минимумом по каждой части)\n• Популярные стипендии: **Chevening** (Великобритания), **Erasmus Mundus** (Европа), **Fulbright** (США), **El-yurt umidi** (Узбекистан), **GKS** (Корея)\n• Обычно нужны: IELTS, мотивационное письмо, рекомендации, диплом/выписка оценок\n\n**Совет:** приём открывается за 6–12 месяцев — сдавайте IELTS заранее!\n\nТребования меняются каждый год — проверяйте сайт вуза/стипендии."
         ]
       }
     },
@@ -2241,7 +3134,12 @@
         "email yozish",
         "general training task 1",
         "gt task 1",
-        "dear sir"
+        "dear sir",
+        "написать письмо",
+        "официальное письмо",
+        "неофициальное письмо",
+        "деловое письмо",
+        "письмо другу"
       ],
       "replies": {
         "uz": [
@@ -2249,6 +3147,9 @@
         ],
         "en": [
           "**Letter writing (General Training Task 1)** ✉️ — at least **150 words**, ~20 minutes\n\n**Pick the tone:**\n• **Formal** (stranger/company): *Dear Sir or Madam,* … *Yours faithfully,*\n• **Semi-formal** (known name): *Dear Mr Brown,* … *Yours sincerely,*\n• **Informal** (friend): *Hi Anna,* … *Best wishes,*\n\n**Structure:** purpose (1 sentence) → **each** of the 3 bullet points in its own paragraph → closing line.\n\n**Mistake:** skipping a bullet point sharply lowers Task Achievement!"
+        ],
+        "ru": [
+          "**Письмо (General Training Task 1)** ✉️ — минимум **150 слов**, ~20 минут\n\n**Выберите тон:**\n• **Официальный** (незнакомец/компания): *Dear Sir or Madam,* … *Yours faithfully,*\n• **Полуофициальный** (известно имя): *Dear Mr Brown,* … *Yours sincerely,*\n• **Неофициальный** (друг): *Hi Anna,* … *Best wishes,*\n\n**Структура:** цель (1 предложение) → **каждый** из 3 пунктов в отдельном абзаце → завершающая фраза.\n\n**Ошибка:** пропуск пункта резко снижает Task Achievement!"
         ]
       }
     },
@@ -2262,7 +3163,12 @@
         "vaqtni boshqar",
         "time management",
         "run out of time",
-        "not enough time"
+        "not enough time",
+        "не хватает времени",
+        "не успеваю",
+        "нехватка времени",
+        "распределять время",
+        "тайм менеджмент"
       ],
       "replies": {
         "uz": [
@@ -2270,6 +3176,9 @@
         ],
         "en": [
           "**Running out of time?** ⏱️\n\n• **Reading:** **20 minutes** per passage; don't spend more than 1.5 min on one question — come back later. Read the question first, then **scan** the text\n• **Writing:** Task 1 — **20 min**, Task 2 — **40 min** (Task 2 is worth double!). 5 min for planning\n• **Listening:** use the time before each part to read questions and underline key words\n\n**Practice:** always use a **timer** at home."
+        ],
+        "ru": [
+          "**Не хватает времени?** ⏱️\n\n• **Reading:** **20 минут** на текст; не тратьте больше 1.5 мин на один вопрос — вернитесь позже. Сначала читайте вопрос, потом **сканируйте** текст\n• **Writing:** Task 1 — **20 мин**, Task 2 — **40 мин** (Task 2 весит вдвое больше!). 5 мин на план\n• **Listening:** перед каждой частью читайте вопросы и подчёркивайте ключевые слова\n\n**Практика:** дома всегда используйте **таймер**."
         ]
       }
     },
@@ -2281,7 +3190,11 @@
         "qayta ifoda",
         "boshqacha ayt",
         "rephrase",
-        "o'z so'zim bilan"
+        "o'z so'zim bilan",
+        "перефраз",
+        "своими словами",
+        "сказать по другому",
+        "сказать иначе"
       ],
       "replies": {
         "uz": [
@@ -2289,6 +3202,9 @@
         ],
         "en": [
           "**Paraphrasing — the core IELTS skill** 🔄\n\n**3 techniques:**\n1. **Synonyms:** *many people* → *a large number of individuals*\n2. **Change word form:** *The population **grew** rapidly* → *There was a rapid **growth** in population*\n3. **Change structure:** *Governments should fund schools* → *Schools should **be funded** by governments*\n\n**Where:** Writing introductions (never copy the question!), Reading (questions rephrase the text), Speaking.\n\nTry it: paraphrase *\"Technology has changed the way we communicate\"*!"
+        ],
+        "ru": [
+          "**Перефразирование — ключевой навык IELTS** 🔄\n\n**3 приёма:**\n1. **Синонимы:** *many people* → *a large number of individuals*\n2. **Смена части речи:** *The population **grew** rapidly* → *There was a rapid **growth** in population*\n3. **Смена структуры:** *Governments should fund schools* → *Schools should **be funded** by governments*\n\n**Где:** введения в Writing (никогда не копируйте задание!), Reading (вопросы перефразируют текст), Speaking.\n\nПопробуйте: перефразируйте *\"Technology has changed the way we communicate\"*!"
         ]
       }
     },
@@ -2302,7 +3218,12 @@
         "how to say numbers",
         "dates",
         "numbers",
-        "telefon raqam"
+        "telefon raqam",
+        "как читать даты",
+        "даты",
+        "числа",
+        "как произносить числа",
+        "номер телефона"
       ],
       "replies": {
         "uz": [
@@ -2310,6 +3231,9 @@
         ],
         "en": [
           "**Dates and numbers** 🔢📅\n\n• Dates: *21 March* → \"the twenty-first of March\" (UK) / \"March twenty-first\" (US)\n• Years: *2025* → \"twenty twenty-five\"; *1998* → \"nineteen ninety-eight\"\n• *13* (thir**teen**) vs *30* (**thir**ty) — listen for the stress!\n• Phone: *0* → \"oh\" or \"zero\"; *77* → \"double seven\"\n\n**IELTS Listening Part 1** is full of dates, numbers and spelled names — practise writing them down while listening."
+        ],
+        "ru": [
+          "**Даты и числа** 🔢📅\n\n• Даты: *21 March* → \"the twenty-first of March\" (UK) / \"March twenty-first\" (US)\n• Годы: *2025* → \"twenty twenty-five\"; *1998* → \"nineteen ninety-eight\"\n• *13* (thir**teen**) и *30* (**thir**ty) — слушайте ударение!\n• Телефон: *0* → \"oh\" или \"zero\"; *77* → \"double seven\"\n\n**IELTS Listening Part 1** полон дат, чисел и имён по буквам — тренируйтесь записывать их на слух."
         ]
       }
     }
@@ -2318,7 +3242,8 @@
     "minWords": 120,
     "replies": {
       "uz": "Inshongizni o'qib chiqdim! ✍️ Hozircha to'liq AI baholash ulanmagan, shuning uchun mana **tekshiruv ro'yxati**:\n\n{checks}\n\n**O'zingiz tekshiring:**\n• Kirishda **aniq pozitsiya** bormi?\n• Har asosiy paragrafda **bitta asosiy fikr + misol** bormi?\n• Bog'lovchilar xilma-xilmi (*however, moreover, as a result*) — lekin har gapda emas?\n• Xulosada yangi fikr yo'qmi?\n\nWriting sahifasida (**Writing → Submit**) insho band mezonlari bo'yicha baholanadi.",
-      "en": "I've read your essay! ✍️ Full AI marking isn't connected right now, so here's a **checklist**:\n\n{checks}\n\n**Check yourself:**\n• Is there a **clear position** in the introduction?\n• Does each body paragraph have **one main idea + an example**?\n• Are linking words varied (*however, moreover, as a result*) — but not in every sentence?\n• No new ideas in the conclusion?\n\nOn the Writing page (**Writing → Submit**) your essay is marked against the band descriptors."
+      "en": "I've read your essay! ✍️ Full AI marking isn't connected right now, so here's a **checklist**:\n\n{checks}\n\n**Check yourself:**\n• Is there a **clear position** in the introduction?\n• Does each body paragraph have **one main idea + an example**?\n• Are linking words varied (*however, moreover, as a result*) — but not in every sentence?\n• No new ideas in the conclusion?\n\nOn the Writing page (**Writing → Submit**) your essay is marked against the band descriptors.",
+      "ru": "Я прочитал ваше эссе! ✍️ Полная проверка ИИ сейчас не подключена, поэтому вот **чек-лист**:\n\n{checks}\n\n**Проверьте себя:**\n• Есть ли во введении **чёткая позиция**?\n• В каждом абзаце основной части — **одна главная мысль + пример**?\n• Связки разнообразны (*however, moreover, as a result*) — но не в каждом предложении?\n• В заключении нет новых идей?\n\nНа странице Writing (**Writing → Submit**) эссе оценивается по критериям band."
     },
     "checks": {
       "uz": {
@@ -2340,6 +3265,16 @@
         "parasOk": "good structure. ✅",
         "parasLow": "too few. Aim for 4 (introduction, 2 body, conclusion). ⚠️",
         "repeat": "• **Overused:** {repeat} — try synonyms (*important → crucial, essential*; *good → beneficial*). ⚠️"
+      },
+      "ru": {
+        "words": "• **Количество слов: {words}** — {wordsVerdict}",
+        "wordsOkTask2": "достаточно для Task 2 (250+). ✅",
+        "wordsOkTask1": "достаточно для Task 1 (150+), мало для Task 2 (нужно 250). ⚠️",
+        "wordsLow": "мало! Task 1 — 150 слов, Task 2 — 250, иначе баллы снижаются. ❌",
+        "paras": "• **Абзацы: {paras}** — {parasVerdict}",
+        "parasOk": "хорошая структура. ✅",
+        "parasLow": "мало. Рекомендуется 4 (введение, 2 основных, заключение). ⚠️",
+        "repeat": "• **Частые повторы:** {repeat} — используйте синонимы (*important → crucial, essential*; *good → beneficial*). ⚠️"
       }
     },
     "overused": [
@@ -2362,6 +3297,10 @@
     "en": [
       "Hmm, I'm still figuring that one out. 🤔 Right now I'm best at:\n\n• IELTS format and **band scores**\n• **Listening / Reading** strategies (TFNG, headings, maps)\n• **Writing** Task 1 / Task 2 structure (paste an essay for a checklist)\n• **Speaking** questions and pronunciation\n• **Study plans** and motivation\n\nTry rephrasing — for example, *\"I run out of time in Reading\"*.",
       "Good question! Can you make it a bit more specific — is it about **Listening, Reading, Writing** or **Speaking**? 🙂\n\nOr just type *\"make me a plan\"*, *\"give me a Part 2 question\"* or *\"tell me a joke\"*."
+    ],
+    "ru": [
+      "Хм, пока не совсем понимаю. 🤔 Сейчас я лучше всего отвечаю про:\n\n• Формат IELTS и **баллы**\n• Стратегии **Listening / Reading** (TFNG, headings, карты)\n• Структуру **Writing** Task 1 / Task 2 (вставьте эссе — дам чек-лист)\n• Вопросы **Speaking** и произношение\n• **Планы подготовки** и мотивацию\n\nПопробуйте переформулировать — например, *\"не успеваю в Reading\"*.",
+      "Хороший вопрос! Уточните, пожалуйста: это про **Listening, Reading, Writing** или **Speaking**? 🙂\n\nИли просто напишите *\"составь план\"*, *\"дай вопрос для Part 2\"* или *\"расскажи шутку\"*."
     ]
   },
   "uzMarkers": [
@@ -2507,5 +3446,22 @@
     "nice",
     "yes",
     "okay"
+  ],
+  "uzCyrMarkers": [
+    "салом",
+    "ассалому",
+    "рахмат",
+    "раҳмат",
+    "қандай",
+    "нима",
+    "қалай",
+    "яхши",
+    "мен ",
+    "сиз ",
+    "керак",
+    "йўқ",
+    "ҳа ",
+    "бўлади",
+    "ўзбек"
   ]
 }

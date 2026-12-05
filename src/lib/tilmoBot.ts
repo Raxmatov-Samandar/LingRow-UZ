@@ -4,7 +4,7 @@
 // (lib/data/tilmo_bot.dart) over a copy of the same JSON.
 import bank from '@/data/tutor/tilmo-bot.json';
 
-type Lang = 'uz' | 'en';
+type Lang = 'uz' | 'en' | 'ru';
 type Section = 'listening' | 'reading' | 'writing' | 'speaking';
 
 interface Intent {
@@ -12,7 +12,7 @@ interface Intent {
   short?: boolean;
   section?: string;
   keywords: string[];
-  replies: Record<Lang, string[]>;
+  replies: Partial<Record<Lang, string[]>> & { en: string[] };
 }
 
 const INTENTS = bank.intents as Intent[];
@@ -21,6 +21,7 @@ const turns: Record<string, number> = {};
 function normalize(text: string): string {
   const t = text.toLowerCase()
     .replace(/[‘’ʻʼ`´]/g, "'")
+    .replace(/ё/g, 'е')
     .replace(/[^\p{L}\p{N}'./ ]+/gu, ' ')
     .replace(/\s+/g, ' ');
   return ` ${t.trim()} `;
@@ -34,7 +35,11 @@ function hasKeyword(text: string, kw: string): boolean {
 export function detectLang(raw: string): Lang {
   const text = normalize(raw);
   if (bank.uzMarkers.some(m => text.includes(` ${m}`))) return 'uz';
-  if (/[Ѐ-ӿ]/.test(raw)) return 'uz';
+  if (/[Ѐ-ӿ]/.test(raw)) {
+    // Uzbek Cyrillic has its own letters (ў қ ғ ҳ) and common words; the rest is Russian.
+    if (/[ўқғҳ]/i.test(raw) || bank.uzCyrMarkers.some(m => text.includes(` ${m}`))) return 'uz';
+    return 'ru';
+  }
   if (bank.enMarkers.some(m => text.includes(` ${m} `))) return 'en';
   const latinWords = text.trim().split(' ').filter(w => /^[a-z']+$/.test(w));
   return latinWords.length >= 2 ? 'en' : 'uz';
@@ -84,6 +89,6 @@ export function tilmoReply(lastUserMessage: string, section?: Section): string {
     if (score > bestScore) { best = intent; bestScore = score; }
   }
   best ??= section ? INTENTS.find(i => i.section === section) : undefined;
-  if (best) return pick(`${best.id}:${lang}`, best.replies[lang]);
+  if (best) return pick(`${best.id}:${lang}`, best.replies[lang] ?? best.replies.en);
   return pick(`fallback:${lang}`, bank.fallback[lang]);
 }

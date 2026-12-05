@@ -565,6 +565,8 @@ export const uz: Translation = {
       pauseDemo: "Demo darsni to'xtatish",
     },
     voc: {
+      moreResults: "yana {{count}} ta — aniqroq yozing",
+      fromDict: "LUG'ATDAN",
       dailyReview: "Kunlik takrorlash",
       dailyReviewHint: "Interval takrorlash — hozir takrorlanishi kerak bo'lgan so'zlar.",
       labHint: "Xotirangizni 6 bosqichli so'z o'zlashtirish yo'li bilan qayta dasturlang.",
