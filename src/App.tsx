@@ -2,6 +2,8 @@ import { lazy, Suspense, type ComponentType } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { ProtectedRoute } from '@/components/layout/ProtectedRoute';
 import { canShowPayments } from '@/lib/platform';
+import { useAuth } from '@/store/auth';
+import { useOnlineHeartbeat } from '@/lib/presence';
 
 // Eager — these sit on the first-paint path. Anyone opening the app lands on one
 // of them, so splitting them would only add a round trip before anything shows.
@@ -78,6 +80,8 @@ function RouteFallback() {
 }
 
 export default function App() {
+  // Dev Panel "onlayn" holati uchun: kirgan foydalanuvchi har daqiqada ping yuboradi.
+  useOnlineHeartbeat(useAuth(s => s.user?.id));
   return (
     <Suspense fallback={<RouteFallback />}>
       <Routes>

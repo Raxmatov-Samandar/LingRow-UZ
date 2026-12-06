@@ -1416,21 +1416,50 @@ function StatsTab() {
 const ROLE_FILTERS: (UserRole | 'all')[] = ['dtm', 'all', 'student', 'adult', 'parent']
 const MATURE_DAYS = 14
 const RECENT_WINDOW_DAYS = 2 // "still coming back" = active within the last 2 days
+const RETENTION_REFRESH_MS = 30_000
 
 function RetentionTab() {
   const { t } = useTranslation()
   const [rows, setRows] = useState<RetentionRow[] | null>(null)
   const [roleFilter, setRoleFilter] = useState<UserRole | 'all'>('dtm')
   const [loading, setLoading] = useState(false)
+  const [onlineOnly, setOnlineOnly] = useState(false)
 
+  // Rol o'zgarganda to'liq yuklash; keyin har 30 soniyada jim yangilash —
+  // "Onlayn" holati heartbeat'dan (ping_online, har ~60 s) keladi.
   useEffect(() => {
     let cancelled = false
+    const role = roleFilter === 'all' ? undefined : roleFilter
     setLoading(true)
-    admin.getRetentionSummary(roleFilter === 'all' ? undefined : roleFilter)
+    admin.getRetentionSummary(role)
       .then(r => { if (!cancelled) setRows(r) })
       .finally(() => { if (!cancelled) setLoading(false) })
-    return () => { cancelled = true }
+    const id = window.setInterval(() => {
+      if (document.visibilityState !== 'visible') return
+      admin.getRetentionSummary(role)
+        .then(r => { if (!cancelled) setRows(r) })
+        .catch(() => {})
+    }, RETENTION_REFRESH_MS)
+    return () => { cancelled = true; window.clearInterval(id) }
   }, [roleFilter])
+
+  const onlineCount = useMemo(() => (rows ?? []).filter(r => r.online).length, [rows])
+  const visibleRows = useMemo(
+    () => (onlineOnly ? (rows ?? []).filter(r => r.online) : rows ?? []),
+    [rows, onlineOnly],
+  )
+
+  const statusOf = (r: RetentionRow): { label: string; tone: 'online' | 'today' | 'off' } => {
+    if (r.online) return { label: t('dev.retention.online'), tone: 'online' }
+    if (r.lastSeenAt) {
+      const min = Math.floor((Date.now() - new Date(r.lastSeenAt).getTime()) / 60_000)
+      if (min < 60) return { label: t('dev.retention.minutesAgo', { n: Math.max(min, 1) }), tone: 'today' }
+      if (min < 24 * 60) return { label: t('dev.retention.hoursAgo', { n: Math.floor(min / 60) }), tone: r.activeToday ? 'today' : 'off' }
+    }
+    return r.activeToday
+      ? { label: t('dev.retention.activeToday'), tone: 'today' }
+      : { label: t('dev.retention.inactive'), tone: 'off' }
+  }
 
   const { matureCohort, stillActive, retentionPct } = useMemo(() => {
     const mature = (rows ?? []).filter(r => r.daysSinceSignup >= MATURE_DAYS)
@@ -1462,6 +1491,18 @@ function RetentionTab() {
               {r === 'all' ? t('dev.retention.filterAll') : r}
             </button>
           ))}
+          <span className="w-px h-5 bg-white/10 mx-1" aria-hidden />
+          <button onClick={() => setOnlineOnly(v => !v)} aria-pressed={onlineOnly}
+                  className={cn('flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border transition',
+                    onlineOnly
+                      ? 'bg-emerald-500/15 border-emerald-400/50 text-emerald-300'
+                      : 'border-white/10 text-slate-300 hover:bg-white/[0.05]')}>
+            <span className="relative flex h-2 w-2">
+              {onlineCount > 0 && <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60 animate-ping" />}
+              <span className={cn('relative inline-flex h-2 w-2 rounded-full', onlineCount > 0 ? 'bg-emerald-400' : 'bg-slate-500')} />
+            </span>
+            {t('dev.retention.onlineOnly')} · {onlineCount}
+          </button>
         </div>
 
         {isMockMode && (
@@ -1487,6 +1528,8 @@ function RetentionTab() {
           <p className="text-xs text-slate-400 italic">…</p>
         ) : !rows || rows.length === 0 ? (
           <p className="text-xs text-slate-400 italic">{t('dev.retention.noUsers')}</p>
+        ) : visibleRows.length === 0 ? (
+          <p className="text-xs text-slate-400 italic">{t('dev.retention.noOnline')}</p>
         ) : (
           <div className="overflow-x-auto">
             <div className="flex flex-col gap-1.5 max-h-[560px] overflow-y-auto pr-1 min-w-[640px]">
@@ -1500,7 +1543,9 @@ function RetentionTab() {
                 <span>{t('dev.retention.table.streak')}</span>
                 <span>{t('dev.retention.table.status')}</span>
               </div>
-              {rows.map(r => (
+              {visibleRows.map(r => {
+                const st = statusOf(r)
+                return (
                 <div key={r.userId}
                      className="grid items-center gap-2 px-2 py-2 text-[12px] rounded-lg hover:bg-white/[0.04]"
                      style={{ gridTemplateColumns: '1.6fr 80px 90px 60px 100px 60px 100px' }}>
@@ -1513,14 +1558,18 @@ function RetentionTab() {
                   <span className="text-slate-300 tabular-nums">{r.daysSinceSignup}</span>
                   <span className="text-slate-400">{r.lastActiveDate ? new Date(r.lastActiveDate).toLocaleDateString() : '—'}</span>
                   <span className="text-slate-300 tabular-nums">{r.streak}</span>
-                  <span className={cn('text-[10px] px-2 py-0.5 rounded-full border font-bold w-fit',
-                    r.activeToday
-                      ? 'bg-cosmic-mint/15 text-cosmic-mint border-cosmic-mint/40'
-                      : 'bg-white/[0.04] text-slate-400 border-white/10')}>
-                    {r.activeToday ? t('dev.retention.activeToday') : t('dev.retention.inactive')}
+                  <span className={cn('flex items-center gap-1.5 text-[10px] px-2 py-0.5 rounded-full border font-bold w-fit whitespace-nowrap',
+                    st.tone === 'online'
+                      ? 'bg-emerald-500/15 text-emerald-300 border-emerald-400/45'
+                      : st.tone === 'today'
+                        ? 'bg-cosmic-mint/10 text-cosmic-mint border-cosmic-mint/30'
+                        : 'bg-white/[0.04] text-slate-400 border-white/10')}>
+                    {st.tone === 'online' && <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" aria-hidden />}
+                    {st.label}
                   </span>
                 </div>
-              ))}
+                )
+              })}
             </div>
           </div>
         )}

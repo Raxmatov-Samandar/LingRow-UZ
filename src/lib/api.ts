@@ -677,11 +677,13 @@ export const admin = {
       user_id: string; name: string; email: string | null; role: UserRole;
       signed_up_at: string; days_since_signup: number; last_active_date: string | null;
       active_today: boolean; streak: number; xp: number;
+      last_seen_at?: string | null; online?: boolean;
     }) => ({
       userId: r.user_id, name: r.name, email: r.email, role: r.role,
       signedUpAt: r.signed_up_at, daysSinceSignup: r.days_since_signup,
       lastActiveDate: r.last_active_date, activeToday: r.active_today,
       streak: r.streak, xp: r.xp,
+      lastSeenAt: r.last_seen_at ?? null, online: r.online ?? false,
     }));
   },
 

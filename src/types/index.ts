@@ -229,6 +229,10 @@ export interface RetentionRow {
   activeToday:     boolean;
   streak:          number;
   xp:              number;
+  /** Oxirgi heartbeat (migratsiya 0024); null — hali ko'rilmagan yoki migratsiya yo'q. */
+  lastSeenAt:      string | null;
+  /** Oxirgi 2 daqiqada ko'ringan. */
+  online:          boolean;
 }
 
 /** One uploaded Listening audio file — stored in Supabase Storage + the
