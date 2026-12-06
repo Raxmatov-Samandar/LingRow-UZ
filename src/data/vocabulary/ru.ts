@@ -641,7 +641,7 @@ export function ruFor(en: string): string | undefined {
   return RU_TRANSLATIONS[key] ?? extraRu.get(key)
 }
 
-/** Translations from the full 6076-word dictionary, registered once it loads. */
+/** Translations from the full dictionary (6131 words), registered once it loads. */
 const extraRu = new Map<string, string>()
 export function registerRu(en: string, ru: string): void {
   extraRu.set(en.trim().toLowerCase(), ru)
