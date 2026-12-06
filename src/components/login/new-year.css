@@ -1,0 +1,10 @@
+.new-year-landscape,.new-year-effects{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+.new-year-landscape{background:#10264e url('/images/new-year/scene.png') center/cover no-repeat}
+[data-season="new-year"] .valley-card{border:2px solid #ffdfa6;border-radius:32px;background:linear-gradient(135deg,#233e7880,#2c387b66);box-shadow:0 0 13px #ffb75d88,inset 0 0 16px #ffbd6277;backdrop-filter:blur(13px);padding-top:clamp(58px,16vw,76px)}
+[data-season="new-year"].valley-window {padding-top:90px;padding-bottom:40px}
+[data-season="new-year"] .valley-card::before {content:"";position:absolute;left:-3%;width:106%;height:auto;aspect-ratio:3;top:0;transform:translateY(-48%);background:url('/images/new-year/garland.webp') center/contain no-repeat;pointer-events:none}
+[data-season="new-year"] .valley-card h1::after {content:"─  ❄  ─";display:block;font-size:16px;letter-spacing:3px;margin-top:8px;color:#dceaff}
+@media(max-width:699px){.new-year-landscape{background-position:84% center}}
+[data-season="new-year"] .valley-submit{border-radius:28px;background:linear-gradient(#f52331,#c10013);border-top:5px solid #fff6e7;box-shadow:0 3px 14px #97000a77,inset 0 1px 6px #ffb191}
+[data-season="new-year"] .valley-card h1{color:#fff9ef;text-shadow:0 2px 16px #dbe9ff44}
+

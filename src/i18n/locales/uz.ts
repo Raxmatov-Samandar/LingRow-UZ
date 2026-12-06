@@ -537,6 +537,8 @@ export const uz: Translation = {
   },
   ui: {
     season: {
+      auto: "Avtomatik",
+      newYear: "Yangi yil",
       spring: "Bahor",
       summer: "Yoz",
       autumn: "Kuz",
@@ -762,8 +764,17 @@ export const uz: Translation = {
     panel: 'Dev Panel',
     panelSub: 'Audio, maqolalar va darslar yuklash. Faqat dev akkaunti uchun ko\'rinadi.',
     badge: 'DEV',
+    scene: {
+      title: "Kirish sahifasi manzarasi",
+      desc: "Barcha foydalanuvchilar kirish sahifasida shu manzarani ko'radi. «Avtomatik» joriy oyga qarab faslni tanlaydi; Yangi yil faqat shu yerdan qo'lda yoqiladi.",
+      now: "Hozir ko'rinmoqda: {{scene}}",
+      autoNote: "Yangi yil avtomatik yoqilmaydi",
+      saved: "Saqlandi: {{scene}}",
+      error: "Saqlab bo'lmadi.",
+    },
     tabs: {
       panels: 'Panellar',
+      scene: "Login manzarasi",
       audio: 'Audio',
       articles: 'Maqolalar',
       cambridge: 'Cambridge materiallari',

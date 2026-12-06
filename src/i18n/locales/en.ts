@@ -555,6 +555,8 @@ export const en = {
   },
   ui: {
     season: {
+      auto: "Automatic",
+      newYear: "New Year",
       spring: "Spring",
       summer: "Summer",
       autumn: "Autumn",
@@ -782,8 +784,17 @@ export const en = {
     panel: 'Dev Panel',
     panelSub: 'Upload audio, articles and lessons. Visible only to the dev account.',
     badge: 'DEV',
+    scene: {
+      title: "Login page scene",
+      desc: "Every user sees this scene on the login page. “Automatic” picks the season from the current month; New Year is only switched on manually here.",
+      now: "Showing now: {{scene}}",
+      autoNote: "New Year is never switched on automatically",
+      saved: "Saved: {{scene}}",
+      error: "Could not save.",
+    },
     tabs: {
       panels: 'Panels',
+      scene: "Login scene",
       audio: 'Audio',
       articles: 'Articles',
       cambridge: 'Cambridge Materials',

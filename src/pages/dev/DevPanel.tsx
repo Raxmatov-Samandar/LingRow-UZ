@@ -19,12 +19,13 @@ import { isDevUser, DEV_EMAIL } from '@/lib/dev'
 import { cn } from '@/lib/cn'
 import { extractPdfText, parseCambridgeReading, parseCambridgeListening, looksScanned, ocrPdfPages, type OcrProgress, type PdfExtraction, type ParsedPart } from '@/lib/pdfParser'
 import { MediaPlayer } from '@/components/ui/MediaPlayer'
-import { admin, learning, isMockMode } from '@/lib/api'
+import { admin, learning, isMockMode, siteSettings } from '@/lib/api'
+import { LOGIN_SCENES, isLoginScene, resolveScene, type LoginScene } from '@/components/login/seasons'
 import { detectMedia } from '@/lib/media'
 import type { RetentionRow, UserRole, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind, CambridgeBook, BookKind, TranscriptCue, LessonTrack, IeltsSkill } from '@/types'
 import { IELTS_SKILLS, LESSON_TRACKS } from '@/lib/lessonTracks'
 
-type Tab = 'panels' | 'audio' | 'articles' | 'cambridge' | 'books' | 'dtm' | 'lessons' | 'stats' | 'retention'
+type Tab = 'panels' | 'scene' | 'audio' | 'articles' | 'cambridge' | 'books' | 'dtm' | 'lessons' | 'stats' | 'retention'
 
 export function DevPanel() {
   const { t } = useTranslation()
@@ -47,6 +48,7 @@ export function DevPanel() {
           <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-cosmic-mint/20 text-cosmic-mint border border-cosmic-mint/40 mr-2">{t('dev.badge')}</span>
           {([
             ['panels',   '🧭', t('dev.tabs.panels')],
+            ['scene',    '🎄', t('dev.tabs.scene')],
             ['audio',    '🎧', t('dev.tabs.audio')],
             ['articles', '📰', t('dev.tabs.articles')],
             ['cambridge', '📘', t('dev.tabs.cambridge')],
@@ -71,6 +73,7 @@ export function DevPanel() {
 
         <section className="flex-1 min-h-0 overflow-auto">
           {tab === 'panels'   && <PanelsTab />}
+          {tab === 'scene'    && <LoginSceneTab />}
           {tab === 'audio'    && <AudioTab />}
           {tab === 'articles' && <ArticlesTab />}
           {tab === 'cambridge' && <CambridgeTab />}
@@ -1692,4 +1695,69 @@ function formatBytes(b: number): string {
   if (b < 1024)        return `${b} B`
   if (b < 1024 * 1024) return `${(b / 1024).toFixed(1)} KB`
   return `${(b / 1024 / 1024).toFixed(1)} MB`
+}
+
+// =============================================================================
+// Login manzarasi — kirish sahifasi uchun fasl. "Avtomatik" joriy oyga qarab
+// (Yangi yil avtomatik yoqilmaydi); Yangi yilni egasi shu yerdan qo'lda yoqadi.
+// Hammaga ta'sir qiladi: site_settings.login_scene (migratsiya 0023).
+// =============================================================================
+const SCENE_EMOJI: Record<LoginScene, string> = {
+  auto: '🔄', spring: '🌸', summer: '☀️', autumn: '🍂', winter: '❄️', 'new-year': '🎄',
+}
+
+function LoginSceneTab() {
+  const { t } = useTranslation()
+  const [current, setCurrent] = useState<LoginScene | null>(null)
+  const [busy, setBusy] = useState(false)
+  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null)
+
+  useEffect(() => {
+    siteSettings.getLoginScene().then(v => setCurrent(isLoginScene(v) ? v : 'auto'))
+  }, [])
+
+  const label = (s: LoginScene) =>
+    s === 'auto' ? t('ui.season.auto') : s === 'new-year' ? t('ui.season.newYear') : t(`ui.season.${s}`)
+
+  async function pick(scene: LoginScene) {
+    setBusy(true); setMsg(null)
+    try {
+      await siteSettings.setLoginScene(scene)
+      localStorage.setItem('lr-login-scene-cache', scene)
+      setCurrent(scene)
+      setMsg({ ok: true, text: t('dev.scene.saved', { scene: label(scene) }) })
+    } catch (e) {
+      setMsg({ ok: false, text: `${t('dev.scene.error')} ${(e as Error)?.message ?? ''}` })
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  return (
+    <div className="glass-panel p-5 space-y-4 max-w-2xl">
+      <div>
+        <h2 className="text-lg font-bold text-white">{t('dev.scene.title')}</h2>
+        <p className="text-sm text-slate-400 mt-1">{t('dev.scene.desc')}</p>
+      </div>
+      <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+        {LOGIN_SCENES.map(s => (
+          <button key={s} type="button" disabled={busy || current === null} onClick={() => pick(s)}
+                  aria-pressed={current === s}
+                  className={cn('px-3 py-3 rounded-xl text-sm font-semibold border transition flex items-center gap-2 disabled:opacity-60',
+                    current === s
+                      ? 'bg-cosmic-mint/15 border-cosmic-mint/50 text-cosmic-mint'
+                      : 'border-white/10 text-slate-200 hover:bg-white/[0.05]')}>
+            <span>{SCENE_EMOJI[s]}</span>{label(s)}
+          </button>
+        ))}
+      </div>
+      {current && (
+        <p className="text-xs text-slate-400">
+          {t('dev.scene.now', { scene: label(resolveScene(current)) })}
+          {current === 'auto' && ` · ${t('dev.scene.autoNote')}`}
+        </p>
+      )}
+      {msg && <p className={cn('text-sm', msg.ok ? 'text-emerald-300' : 'text-rose-300')}>{msg.text}</p>}
+    </div>
+  )
 }

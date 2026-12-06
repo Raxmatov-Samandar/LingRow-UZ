@@ -534,6 +534,8 @@ export const ru: Translation = {
   },
   ui: {
     season: {
+      auto: "Автоматически",
+      newYear: "Новый год",
       spring: "Весна",
       summer: "Лето",
       autumn: "Осень",

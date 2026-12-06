@@ -830,3 +830,27 @@ export const admin = {
     if (error) throw error;
   },
 };
+
+// ── Sayt sozlamalari (site_settings, migratsiya 0023) ───────────────────────
+// Mock rejimda (yoki jadval hali yo'q bo'lsa) localStorage ishlatiladi.
+const LOGIN_SCENE_KEY = 'lr-login-scene';
+
+export const siteSettings = {
+  /** Kirish sahifasi manzarasi: "auto" yoki aniq fasl / "new-year". Xatoda null. */
+  async getLoginScene(): Promise<string | null> {
+    if (useMock) return localStorage.getItem(LOGIN_SCENE_KEY);
+    const { data, error } = await supabase!
+      .from('site_settings').select('value').eq('key', 'login_scene').maybeSingle();
+    if (error) return null;
+    return typeof data?.value === 'string' ? data.value : null;
+  },
+
+  /** Faqat Dev Panel (is_dev_admin) — server RLS bilan tekshiriladi. */
+  async setLoginScene(scene: string): Promise<void> {
+    if (useMock) { localStorage.setItem(LOGIN_SCENE_KEY, scene); return; }
+    const { error } = await supabase!
+      .from('site_settings')
+      .upsert({ key: 'login_scene', value: scene, updated_at: new Date().toISOString() });
+    if (error) throw error;
+  },
+};
