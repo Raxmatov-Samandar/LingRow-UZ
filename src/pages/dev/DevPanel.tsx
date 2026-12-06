@@ -1,3 +1,4 @@
+import { BookOpen, ChartColumn, Clapperboard, Compass, Flower2, GraduationCap, HardDrive, Headphones, KeyRound, Leaf, Library, Newspaper, RefreshCw, Repeat, Snowflake, Sun, Target, TreePine, TrendingUp, TriangleAlert, UserRound, Users, Wrench, type LucideIcon } from 'lucide-react'
 // =============================================================================
 // Dev Panel — single-account content admin.
 // Tabs:
@@ -41,29 +42,30 @@ export function DevPanel() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerEmoji="🛠️" bannerTitle={t('dev.panel')} bannerSubtitle={t('dev.panelSub')} />
+        <div className="dev-panel contents text-white">
+        <Topbar variant="banner" bannerEmoji={<Wrench size={24} aria-hidden="true" />} bannerTitle={t('dev.panel')} bannerSubtitle={t('dev.panelSub')} />
 
         {/* Tabs */}
         <div className="glass-panel px-4 py-3 flex items-center gap-2 flex-wrap">
           <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-cosmic-mint/20 text-cosmic-mint border border-cosmic-mint/40 mr-2">{t('dev.badge')}</span>
           {([
-            ['panels',   '🧭', t('dev.tabs.panels')],
-            ['scene',    '🎄', t('dev.tabs.scene')],
-            ['audio',    '🎧', t('dev.tabs.audio')],
-            ['articles', '📰', t('dev.tabs.articles')],
-            ['cambridge', '📘', t('dev.tabs.cambridge')],
-            ['books',    '📚', t('dev.tabs.books')],
-            ['dtm',      '🎓', t('dev.tabs.dtm')],
-            ['lessons',  '🎬', t('dev.tabs.lessons')],
-            ['stats',    '📊', t('dev.tabs.stats')],
-            ['retention', '📈', t('dev.tabs.retention')],
-          ] as const).map(([id, emoji, label]) => (
+            ['panels',   Compass, t('dev.tabs.panels')],
+            ['scene',    TreePine, t('dev.tabs.scene')],
+            ['audio',    Headphones, t('dev.tabs.audio')],
+            ['articles', Newspaper, t('dev.tabs.articles')],
+            ['cambridge', BookOpen, t('dev.tabs.cambridge')],
+            ['books',    Library, t('dev.tabs.books')],
+            ['dtm',      GraduationCap, t('dev.tabs.dtm')],
+            ['lessons',  Clapperboard, t('dev.tabs.lessons')],
+            ['stats',    ChartColumn, t('dev.tabs.stats')],
+            ['retention', TrendingUp, t('dev.tabs.retention')],
+          ] as const).map(([id, Icon, label]) => (
             <button key={id} onClick={() => setTab(id as Tab)}
                     className={cn('px-3 py-1.5 rounded-full text-xs font-bold transition flex items-center gap-1.5',
                       tab === id
                         ? 'bg-cosmic-mint/15 border border-cosmic-mint/45 text-cosmic-mint'
                         : 'border border-white/10 text-slate-300 hover:bg-white/[0.05]')}>
-              <span>{emoji}</span>{label}
+              <Icon size={15} aria-hidden />{label}
             </button>
           ))}
           <span className="ml-auto text-[11px] text-slate-500 font-mono">
@@ -83,6 +85,7 @@ export function DevPanel() {
           {tab === 'stats'    && <StatsTab />}
           {tab === 'retention' && <RetentionTab />}
         </section>
+        </div>
       </AppShell>
     </>
   )
@@ -95,7 +98,7 @@ export function DevPanel() {
 
 const PANEL_ROLES: {
   role: UserRole
-  emoji: string
+  Icon: LucideIcon
   name: string
   desc: string
   home: string
@@ -103,25 +106,25 @@ const PANEL_ROLES: {
   accent: string
 }[] = [
   {
-    role: 'student', emoji: '👦', name: 'Student panel', home: '/home',
+    role: 'student', Icon: UserRound, name: 'Student panel', home: '/home',
     desc: 'Umumiy ingliz tili — darslar, lug‘at, Error DNA, statistika.',
     nav: ['Dashboard', 'AI Tutor', 'Lesson', 'Listening', 'Reading', 'Speaking', 'Writing', 'Vocabulary', 'Error DNA', 'Stats'],
     accent: 'from-cosmic-mint/20 to-cosmic-sky/10 border-cosmic-mint/40',
   },
   {
-    role: 'adult', emoji: '🎓', name: 'Adult / IELTS panel', home: '/home',
+    role: 'adult', Icon: GraduationCap, name: 'Adult / IELTS panel', home: '/home',
     desc: 'Kattalar / IELTS yo‘nalishi — bir xil o‘quv oqimi, IELTS urg‘usi bilan.',
     nav: ['Dashboard', 'AI Tutor', 'Lesson', 'Listening', 'Reading', 'Speaking', 'Writing', 'Vocabulary', 'Error DNA', 'Stats'],
     accent: 'from-violet-400/20 to-blue-500/10 border-violet-300/40',
   },
   {
-    role: 'dtm', emoji: '🎯', name: 'DTM panel', home: '/dtm/home',
+    role: 'dtm', Icon: Target, name: 'DTM panel', home: '/dtm/home',
     desc: 'O‘zbekiston DTM tayyorgarligi — Matematika, Ingliz tili, Ona tili, Mock, Past Papers.',
     nav: ['DTM Home', 'Mathematics', 'English', 'Native language', 'Mock Tests', 'Past Papers', 'My Progress'],
     accent: 'from-emerald-400/20 to-teal-500/10 border-emerald-300/40',
   },
   {
-    role: 'parent', emoji: '👨‍👩‍👧', name: 'Parent panel', home: '/parent',
+    role: 'parent', Icon: Users, name: 'Parent panel', home: '/parent',
     desc: 'Ota-ona nazorati — farzand progressi, hisobotlar, nazorat sozlamalari, billing.',
     nav: ['Dashboard', 'Reports', 'Controls', 'Billing'],
     accent: 'from-amber-300/20 to-orange-500/10 border-amber-300/40',
@@ -159,7 +162,7 @@ function PanelsTab() {
                    isActive ? p.accent : 'from-white/[0.02] to-white/[0.01] border-white/10')}>
               <div className="flex items-center gap-3">
                 <div className="w-11 h-11 rounded-xl grid place-items-center text-2xl border border-white/12 bg-white/[0.04] shrink-0">
-                  {p.emoji}
+                  <p.Icon size={26} aria-hidden />
                 </div>
                 <div className="min-w-0">
                   <p className="text-base font-bold text-white truncate">{p.name}</p>
@@ -271,7 +274,7 @@ function AudioTab() {
         </label>
         <button type="button" onClick={() => fileRef.current?.click()}
                 className="rounded-2xl border-2 border-dashed border-white/15 hover:border-cosmic-mint/50 hover:bg-white/[0.03] transition px-4 py-6 text-center">
-          <p className="text-2xl mb-1">🎧</p>
+          <p className="text-2xl mb-1"><Headphones aria-hidden className="inline-block align-middle" size="1em" /></p>
           {picked
             ? <p className="text-sm text-cosmic-mint font-semibold truncate">{picked.name}</p>
             : <p className="text-xs text-slate-400">{t('dev.audio.drop')}</p>}
@@ -594,7 +597,7 @@ function BookManager({ scope }: { scope: 'cambridge' | 'other' }) {
 
         <button type="button" onClick={() => fileRef.current?.click()}
                 className="rounded-2xl border-2 border-dashed border-white/15 hover:border-cosmic-mint/50 hover:bg-white/[0.03] transition px-4 py-6 text-center mt-1">
-          <p className="text-2xl mb-1">{scope === 'cambridge' ? '📘' : '📚'}</p>
+          <p className="text-2xl mb-1">{scope === 'cambridge' ? <BookOpen aria-hidden /> : <Library aria-hidden />}</p>
           {picked
             ? <p className="text-sm text-cosmic-mint font-semibold truncate">{picked.name}</p>
             : <p className="text-xs text-slate-400">{t('dev.books.drop')}</p>}
@@ -705,13 +708,13 @@ function BookCard({ book, onRemove, onReparse, onChanged, busy, ocrProgress, sho
         {showAudio && (
           <button onClick={() => setOpenListening(o => !o)}
                   className="px-2.5 py-1 rounded-md border border-white/15 text-slate-200 hover:bg-white/[0.05]">
-            {openListening ? '▼' : '▶'} 🎧 {t('dev.cambridge.listeningQuestions')} ({book.listeningParts.reduce((s, p) => s + p.questions.length, 0)})
+            {openListening ? '▼' : '▶'} <Headphones aria-hidden className="inline-block align-middle" size="1em" /> {t('dev.cambridge.listeningQuestions')} ({book.listeningParts.reduce((s, p) => s + p.questions.length, 0)})
           </button>
         )}
         {showAudio && (
           <button onClick={() => setOpenKey(o => !o)}
                   className="px-2.5 py-1 rounded-md border border-white/15 text-slate-200 hover:bg-white/[0.05]">
-            {openKey ? '▼' : '▶'} 🔑 {t('dev.cambridge.answerKey')} (R {keyed(book.parts)}/{totalQ} · L {keyed(book.listeningParts)}/{book.listeningParts.reduce((s, p) => s + p.questions.length, 0)})
+            {openKey ? '▼' : '▶'} <KeyRound aria-hidden className="inline-block align-middle" size="1em" /> {t('dev.cambridge.answerKey')} (R {keyed(book.parts)}/{totalQ} · L {keyed(book.listeningParts)}/{book.listeningParts.reduce((s, p) => s + p.questions.length, 0)})
           </button>
         )}
         <button onClick={onReparse} disabled={busy}
@@ -743,7 +746,7 @@ function BookCard({ book, onRemove, onReparse, onChanged, busy, ocrProgress, sho
       {book.warnings.length > 0 && (
         <details className="mt-2">
           <summary className="text-[10px] text-amber-300 cursor-pointer">
-            ⚠ {t('dev.books.warnings')} ({book.warnings.length})
+            <TriangleAlert aria-hidden className="inline-block align-middle" size="1em" /> {t('dev.books.warnings')} ({book.warnings.length})
           </summary>
           <ul className="text-[10px] text-amber-200/80 mt-1 list-disc list-inside">
             {book.warnings.map((w, i) => <li key={i}>{w}</li>)}
@@ -784,7 +787,7 @@ function BookCard({ book, onRemove, onReparse, onChanged, busy, ocrProgress, sho
       {openListening && (
         <div className="mt-3 border-t border-white/8 pt-3 flex flex-col gap-3">
           {book.listeningWarnings.length > 0 && (
-            <p className="text-[10px] text-amber-300">⚠ {book.listeningWarnings.join(' ')}</p>
+            <p className="text-[10px] text-amber-300"><TriangleAlert aria-hidden className="inline-block align-middle" size="1em" /> {book.listeningWarnings.join(' ')}</p>
           )}
           {book.listeningParts.length === 0
             ? <p className="text-[11px] text-slate-400 italic">{t('dev.cambridge.noListeningYet')}</p>
@@ -943,7 +946,7 @@ function BookAudioPanel({ bookId }: { bookId: string }) {
   return (
     <div className="mt-3 border-t border-white/8 pt-3">
       <p className="text-[10px] uppercase tracking-wider text-slate-400 font-semibold mb-2">
-        🎧 {t('dev.cambridge.audioTitle')}
+        <Headphones aria-hidden className="inline-block align-middle" size="1em" /> {t('dev.cambridge.audioTitle')}
       </p>
       {loading ? (
         <p className="text-[11px] text-slate-500 italic">…</p>
@@ -1064,7 +1067,7 @@ function DtmTab() {
 
         <button type="button" onClick={() => fileRef.current?.click()}
                 className="rounded-2xl border-2 border-dashed border-white/15 hover:border-cosmic-mint/50 hover:bg-white/[0.03] transition px-4 py-6 text-center mt-1">
-          <p className="text-2xl mb-1">🎓</p>
+          <p className="text-2xl mb-1"><GraduationCap aria-hidden className="inline-block align-middle" size="1em" /></p>
           {picked
             ? <p className="text-sm text-cosmic-mint font-semibold truncate">{picked.name}</p>
             : <p className="text-xs text-slate-400">{t('dev.dtm.drop')}</p>}
@@ -1361,7 +1364,7 @@ function LessonsTab() {
       </div>
 
       <div className="glass-panel p-5 h-fit">
-        <h4 className="text-sm font-bold text-white mb-2">📘 Quick reference</h4>
+        <h4 className="text-sm font-bold text-white mb-2"><BookOpen aria-hidden className="inline-block align-middle" size="1em" /> Quick reference</h4>
         <ul className="text-[11px] text-slate-300 space-y-1.5 leading-relaxed">
           <li>• <b className="text-white">video</b> — paste mediaUrl + transcript in body</li>
           <li>• <b className="text-white">reading</b> — passage text in body, mediaUrl optional</li>
@@ -1400,13 +1403,13 @@ function StatsTab() {
 
   return (
     <div className="grid grid-cols-2 lg:grid-cols-7 gap-5 p-1">
-      <StatCard label={t('dev.stats.audio')}    value={audio.length}    emoji="🎧" />
-      <StatCard label={t('dev.tabs.cambridge')} value={cambridgeCount}  emoji="📘" />
-      <StatCard label={t('dev.tabs.books')}     value={otherBookCount}  emoji="📚" />
-      <StatCard label={t('dev.tabs.dtm')}       value={dtm.length}      emoji="🎓" />
-      <StatCard label={t('dev.stats.articles')} value={articles.length} emoji="📰" />
-      <StatCard label={t('dev.stats.lessons')}  value={lessons.length}  emoji="🎬" />
-      <StatCard label={t('dev.stats.sizeUsed')} value={formatBytes(totalSize)} emoji="💾" />
+      <StatCard label={t('dev.stats.audio')}    value={audio.length}    Icon={Headphones} />
+      <StatCard label={t('dev.tabs.cambridge')} value={cambridgeCount}  Icon={BookOpen} />
+      <StatCard label={t('dev.tabs.books')}     value={otherBookCount}  Icon={Library} />
+      <StatCard label={t('dev.tabs.dtm')}       value={dtm.length}      Icon={GraduationCap} />
+      <StatCard label={t('dev.stats.articles')} value={articles.length} Icon={Newspaper} />
+      <StatCard label={t('dev.stats.lessons')}  value={lessons.length}  Icon={Clapperboard} />
+      <StatCard label={t('dev.stats.sizeUsed')} value={formatBytes(totalSize)} Icon={HardDrive} />
     </div>
   )
 }
@@ -1417,6 +1420,8 @@ const ROLE_FILTERS: (UserRole | 'all')[] = ['dtm', 'all', 'student', 'adult', 'p
 const MATURE_DAYS = 14
 const RECENT_WINDOW_DAYS = 2 // "still coming back" = active within the last 2 days
 const RETENTION_REFRESH_MS = 30_000
+
+const retentionColumns = 'minmax(125px,1fr) minmax(200px,1.4fr) 80px 90px 60px 100px 60px 100px'
 
 function RetentionTab() {
   const { t } = useTranslation()
@@ -1513,10 +1518,10 @@ function RetentionTab() {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
-        <StatCard label={t('dev.retention.matureCohort')} value={matureCohort.length} emoji="👥" />
-        <StatCard label={t('dev.retention.stillActive')} value={stillActive.length} emoji="🔁" />
+        <StatCard label={t('dev.retention.matureCohort')} value={matureCohort.length} Icon={Users} />
+        <StatCard label={t('dev.retention.stillActive')} value={stillActive.length} Icon={Repeat} />
         <StatCard label={t('dev.retention.retentionRate')}
-                  value={retentionPct === null ? '—' : `${retentionPct}%`} emoji="📈" />
+                  value={retentionPct === null ? '—' : `${retentionPct}%`} Icon={TrendingUp} />
       </div>
 
       {matureCohort.length === 0 && !loading && (
@@ -1532,10 +1537,11 @@ function RetentionTab() {
           <p className="text-xs text-slate-400 italic">{t('dev.retention.noOnline')}</p>
         ) : (
           <div className="overflow-x-auto">
-            <div className="flex flex-col gap-1.5 max-h-[560px] overflow-y-auto pr-1 min-w-[640px]">
-              <div className="grid text-[10px] uppercase tracking-wide text-slate-500 px-2 pb-2 border-b border-white/5"
-                   style={{ gridTemplateColumns: '1.6fr 80px 90px 60px 100px 60px 100px' }}>
+            <div className="flex flex-col gap-1.5 max-h-[560px] overflow-y-auto pr-1 min-w-[920px]">
+              <div className="grid gap-2 text-[10px] uppercase tracking-wide text-slate-500 px-2 pb-2 border-b border-white/5"
+                   style={{ gridTemplateColumns: retentionColumns }}>
                 <span>{t('dev.retention.table.name')}</span>
+                <span>Email</span>
                 <span>{t('dev.retention.table.role')}</span>
                 <span>{t('dev.retention.table.signedUp')}</span>
                 <span>{t('dev.retention.table.days')}</span>
@@ -1548,11 +1554,9 @@ function RetentionTab() {
                 return (
                 <div key={r.userId}
                      className="grid items-center gap-2 px-2 py-2 text-[12px] rounded-lg hover:bg-white/[0.04]"
-                     style={{ gridTemplateColumns: '1.6fr 80px 90px 60px 100px 60px 100px' }}>
-                  <span className="text-slate-100 truncate">
-                    {r.name}
-                    {r.email && <span className="block text-[10px] text-slate-500 truncate">{r.email}</span>}
-                  </span>
+                     style={{ gridTemplateColumns: retentionColumns }}>
+                  <span className="text-white break-words">{r.name}</span>
+                  <span className="text-white break-all">{r.email || '—'}</span>
                   <span className="text-slate-300 capitalize">{r.role}</span>
                   <span className="text-slate-400">{new Date(r.signedUpAt).toLocaleDateString()}</span>
                   <span className="text-slate-300 tabular-nums">{r.daysSinceSignup}</span>
@@ -1580,10 +1584,10 @@ function RetentionTab() {
 
 // ───────────────────────── helpers ─────────────────────────
 
-function StatCard({ label, value, emoji }: { label: string; value: string | number; emoji: string }) {
+function StatCard({ label, value, Icon }: { label: string; value: string | number; Icon: LucideIcon }) {
   return (
     <div className="glass-panel p-5">
-      <div className="text-3xl mb-1.5">{emoji}</div>
+      <div className="text-3xl mb-1.5"><Icon size={28} aria-hidden /></div>
       <p className="text-3xl font-extrabold text-white">{value}</p>
       <p className="text-xs text-slate-400 mt-0.5">{label}</p>
     </div>
@@ -1751,8 +1755,13 @@ function formatBytes(b: number): string {
 // (Yangi yil avtomatik yoqilmaydi); Yangi yilni egasi shu yerdan qo'lda yoqadi.
 // Hammaga ta'sir qiladi: site_settings.login_scene (migratsiya 0023).
 // =============================================================================
-const SCENE_EMOJI: Record<LoginScene, string> = {
-  auto: '🔄', spring: '🌸', summer: '☀️', autumn: '🍂', winter: '❄️', 'new-year': '🎄',
+const SCENE_ICONS: Record<LoginScene, LucideIcon> = {
+  auto: RefreshCw, spring: Flower2, summer: Sun, autumn: Leaf, winter: Snowflake, 'new-year': TreePine,
+}
+
+function SceneIcon({ scene }: { scene: LoginScene }) {
+  const Icon = SCENE_ICONS[scene]
+  return <Icon size={16} aria-hidden />
 }
 
 function LoginSceneTab() {
@@ -1796,7 +1805,7 @@ function LoginSceneTab() {
                     current === s
                       ? 'bg-cosmic-mint/15 border-cosmic-mint/50 text-cosmic-mint'
                       : 'border-white/10 text-slate-200 hover:bg-white/[0.05]')}>
-            <span>{SCENE_EMOJI[s]}</span>{label(s)}
+            <SceneIcon scene={s} />{label(s)}
           </button>
         ))}
       </div>

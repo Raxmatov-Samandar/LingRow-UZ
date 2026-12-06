@@ -15,7 +15,7 @@ interface Props {
   bannerTitle?: string;
   bannerSubtitle?: string;
   /** Emoji to show as the banner avatar (preferred). Mutually exclusive with bannerImage. */
-  bannerEmoji?: string;
+  bannerEmoji?: React.ReactNode;
   /** Custom image URL for the banner avatar. */
   bannerImage?: string;
   /** Tailwind-friendly background gradient class for the emoji bubble. */
