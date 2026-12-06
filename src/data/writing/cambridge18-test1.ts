@@ -11,6 +11,8 @@ export interface WritingTask {
   starter?:    string;
   /** Notes shown to the candidate. */
   hints?:      string[];
+  /** Academic Task 1: chart / map / diagram image (public URL). */
+  image?:      string;
 }
 
 export interface WritingTest {

@@ -25,7 +25,7 @@ export interface SpeakingTest {
   durationMin:  [number, number];        // 11..14
   part1:        SpeakingPart1Topic[];
   part2:        SpeakingPart2;
-  part3:        SpeakingPart3;
+  part3:        SpeakingPart3[];        // one or more discussion themes
 }
 
 export const SPEAKING_TEST: SpeakingTest = {
@@ -72,7 +72,7 @@ export const SPEAKING_TEST: SpeakingTest = {
     prepSec:   60,
     speakSec:  120,
   },
-  part3: {
+  part3: [{
     theme: 'Travel & cultural exchange',
     questions: [
       'Why do people enjoy travelling to new places?',
@@ -82,5 +82,5 @@ export const SPEAKING_TEST: SpeakingTest = {
       'How do you think travel will change in the future?',
       'Should governments invest more in tourism than in other industries?',
     ],
-  },
+  }],
 };

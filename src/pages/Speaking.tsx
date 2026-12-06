@@ -1,11 +1,13 @@
 // =============================================================================
 // Speaking test page — full IELTS format with three parts.
+// Tests: Cambridge IELTS 10–19 (4 each, from the books) + the LingRow mock.
 //   Part 1 (4-5 min): Personal interview, multiple topics
 //   Part 2 (3-4 min): 1-min prep + 2-min monologue from a cue card
 //   Part 3 (4-5 min): Discussion related to Part 2 topic
 // AI feedback per part via /functions/v1/grade-speaking (mock fallback).
 // =============================================================================
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { Trans, useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
@@ -14,7 +16,9 @@ import { SpeakingOrb } from '@/components/ui/SpeakingOrb';
 import { MetricRing } from '@/components/ui/MetricRing';
 import { learning } from '@/lib/api';
 import { useActivity } from '@/store/activity';
-import { SPEAKING_TEST } from '@/data/speaking/test1';
+import type { SpeakingTest } from '@/data/speaking/test1';
+import { SPEAKING_TESTS } from '@/data/cambridge/writingSpeaking';
+import { CambridgeTestPicker, pickEntry } from '@/components/ui/CambridgeTestPicker';
 
 type Part = 1 | 2 | 3;
 
@@ -88,6 +92,17 @@ function useAudioRecorder() {
 }
 
 export function Speaking() {
+  const [params, setParams] = useSearchParams();
+  const entry = pickEntry(SPEAKING_TESTS, params.get('test'));
+  const picker = (
+    <CambridgeTestPicker entries={SPEAKING_TESTS} activeId={entry.test.id}
+                         onSelect={id => setParams({ test: id }, { replace: true })} />
+  );
+  // keyed: switching tests resets parts, recordings and feedback
+  return <SpeakingTestView key={entry.test.id} test={entry.test} picker={picker} />;
+}
+
+function SpeakingTestView({ test: SPEAKING_TEST, picker }: { test: SpeakingTest; picker: ReactNode }) {
   const { t } = useTranslation();
   const log = useActivity(s => s.log);
 
@@ -109,6 +124,7 @@ export function Speaking() {
       <Cosmos />
       <AppShell>
         <Topbar variant="banner" bannerTitle={SPEAKING_TEST.source} bannerSubtitle={t('ui.tst.speakingSub', { a: SPEAKING_TEST.durationMin[0], b: SPEAKING_TEST.durationMin[1] })} />
+        {picker}
 
         {/* Part nav */}
         <div className="glass-panel px-4 py-3 flex items-center gap-3 flex-wrap">
@@ -133,9 +149,9 @@ export function Speaking() {
         <section className="grid lg:grid-cols-[minmax(0,1fr)_360px] grid-cols-1 gap-3 lg:gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
           <div className="glass-panel min-w-0 overflow-hidden border-white/30 shadow-none after:hidden">
             <div className="h-full overflow-auto p-3 sm:p-6">
-              {part === 1 && <Part1 onPractice={submitPart} loading={loading} feedback={feedback[1]} />}
-              {part === 2 && <Part2 onPractice={submitPart} loading={loading} feedback={feedback[2]} />}
-              {part === 3 && <Part3 onPractice={submitPart} loading={loading} feedback={feedback[3]} />}
+              {part === 1 && <Part1 test={SPEAKING_TEST} onPractice={submitPart} loading={loading} feedback={feedback[1]} />}
+              {part === 2 && <Part2 test={SPEAKING_TEST} onPractice={submitPart} loading={loading} feedback={feedback[2]} />}
+              {part === 3 && <Part3 test={SPEAKING_TEST} onPractice={submitPart} loading={loading} feedback={feedback[3]} />}
             </div>
           </div>
 
@@ -159,7 +175,7 @@ export function Speaking() {
 
 // ───────────────────────── Part 1 ─────────────────────────
 
-function Part1({ onPractice, loading, feedback }: { onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+function Part1({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: SpeakingTest;  onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
   const { t } = useTranslation();
   const [topicIdx, setTopicIdx] = useState(0);
   const [qIdx, setQIdx] = useState(0);
@@ -201,7 +217,7 @@ function Part1({ onPractice, loading, feedback }: { onPractice(target: string, a
 
 // ───────────────────────── Part 2 ─────────────────────────
 
-function Part2({ onPractice, loading, feedback }: { onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+function Part2({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: SpeakingTest;  onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
   const { t } = useTranslation();
   const p2 = SPEAKING_TEST.part2;
   const [phase, setPhase] = useState<'idle' | 'prep' | 'speak' | 'done'>('idle');
@@ -287,25 +303,26 @@ function Part2({ onPractice, loading, feedback }: { onPractice(target: string, a
 
 // ───────────────────────── Part 3 ─────────────────────────
 
-function Part3({ onPractice, loading, feedback }: { onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+function Part3({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: SpeakingTest;  onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
   const { t } = useTranslation();
   const [qIdx, setQIdx] = useState(0);
   const mic = useAudioRecorder();
-  const p3 = SPEAKING_TEST.part3;
-  const q = p3.questions[qIdx];
+  // all discussion themes as one question list; the current theme is shown above
+  const qs = SPEAKING_TEST.part3.flatMap(g => g.questions.map(q => ({ theme: g.theme, q })));
+  const { theme, q } = qs[qIdx];
   return (
     <div className="flex flex-col gap-4 h-full">
-      <p className="text-[10px] tracking-[0.25em] text-slate-400">DISCUSSION · {p3.theme}</p>
+      <p className="text-[10px] tracking-[0.25em] text-slate-400">DISCUSSION · {theme}</p>
       <div className="glass-soft rounded-2xl p-6 flex-1 flex flex-col items-center justify-center text-center">
         <SpeakingOrb stream={mic.stream} />
-        <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">QUESTION {qIdx + 1} / {p3.questions.length}</p>
+        <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">QUESTION {qIdx + 1} / {qs.length}</p>
         <p className="text-xl text-white font-semibold leading-snug max-w-xl">{q}</p>
 
         <div className="flex gap-2 mt-6 flex-wrap justify-center">
           <button onClick={() => setQIdx(i => Math.max(0, i - 1))} disabled={qIdx === 0}
                   className="btn-ghost disabled:opacity-40">{t('ui.tst.prev')}</button>
           <HoldToSpeak mic={mic} onPractice={audio => onPractice(q, audio)} loading={loading} feedback={feedback} />
-          <button onClick={() => setQIdx(i => Math.min(p3.questions.length - 1, i + 1))} disabled={qIdx === p3.questions.length - 1}
+          <button onClick={() => setQIdx(i => Math.min(qs.length - 1, i + 1))} disabled={qIdx === qs.length - 1}
                   className="btn-ghost disabled:opacity-40">{t('ui.tst.next')}</button>
         </div>
       </div>

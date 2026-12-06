@@ -1,18 +1,21 @@
 import { useTranslation } from 'react-i18next';
 import { ClipboardList, PenLine, Timer } from 'lucide-react';
 // =============================================================================
-// Writing test page — Cambridge IELTS 18 GT Test 1.
-// Two tasks: Task 1 (letter, 20 min, ≥150 words) + Task 2 (essay, 40 min, ≥250).
+// Writing test page — Cambridge IELTS 10–19 Academic (4 tests each) + C18 GT Test 1.
+// Two tasks: Task 1 (chart/letter, 20 min, ≥150 words) + Task 2 (essay, 40 min, ≥250).
 // AI feedback per task via /functions/v1/grade-writing (mock fallback).
 // =============================================================================
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { MetricRing } from '@/components/ui/MetricRing';
 import { learning } from '@/lib/api';
 import { useActivity } from '@/store/activity';
-import { WRITING_TEST, type WritingTask } from '@/data/writing/cambridge18-test1';
+import type { WritingTest } from '@/data/writing/cambridge18-test1';
+import { WRITING_TESTS } from '@/data/cambridge/writingSpeaking';
+import { CambridgeTestPicker, pickEntry } from '@/components/ui/CambridgeTestPicker';
 
 interface TaskState {
   text:       string;
@@ -24,6 +27,17 @@ interface TaskState {
 const initial: TaskState = { text: '', submitted: false, result: null, loading: false };
 
 export function Writing() {
+  const [params, setParams] = useSearchParams();
+  const entry = pickEntry(WRITING_TESTS, params.get('test'));
+  const picker = (
+    <CambridgeTestPicker entries={WRITING_TESTS} activeId={entry.test.id}
+                         onSelect={id => setParams({ test: id }, { replace: true })} />
+  );
+  // keyed: switching tests resets answers, results and the timer
+  return <WritingTestView key={entry.test.id} test={entry.test} picker={picker} />;
+}
+
+function WritingTestView({ test: WRITING_TEST, picker }: { test: WritingTest; picker: ReactNode }) {
   const { t } = useTranslation();
   const log = useActivity(s => s.log);
 
@@ -70,6 +84,7 @@ export function Writing() {
       <Cosmos />
       <AppShell>
         <Topbar variant="banner" bannerTitle={WRITING_TEST.source} bannerSubtitle={t('ui.tst.writingSub')} />
+        {picker}
 
         {/* Task tabs + master timer */}
         <div className="glass-panel px-4 py-3 flex items-center gap-3 flex-wrap">
@@ -129,6 +144,12 @@ export function Writing() {
               <div className="rounded-xl p-4 bg-white/70 border border-black/5 mb-4">
                 <h3 className="font-bold text-slate-900 mb-2">{task.title}</h3>
                 <p className="text-sm whitespace-pre-line leading-relaxed">{task.prompt}</p>
+                {task.image && (
+                  <a href={task.image} target="_blank" rel="noreferrer" className="block mt-3">
+                    <img src={task.image} alt={task.title} loading="lazy"
+                         className="w-full max-h-[520px] object-contain rounded-lg bg-white border border-black/10" />
+                  </a>
+                )}
                 {task.bullets && task.bullets.length > 0 && (
                   <>
                     <p className="mt-3 text-xs font-bold text-slate-700">In your letter:</p>
@@ -191,7 +212,7 @@ export function Writing() {
             ) : (
               <div className="glass-panel p-6 text-center text-slate-300/80">
                 <PenLine aria-hidden="true" size={30} className="mx-auto mb-2" />
-                <p className="text-sm">{task.taskNum === 1 ? t('ui.tst.writeLetter') : t('ui.tst.writeEssay')}</p>
+                <p className="text-sm">{task.taskNum === 2 ? t('ui.tst.writeEssay') : task.image ? t('ui.tst.writeReport') : t('ui.tst.writeLetter')}</p>
                 <p className="text-xs text-slate-400 mt-2">{t('ui.tst.hitSubmit', { n: task.taskNum })}</p>
               </div>
             )}
@@ -200,7 +221,7 @@ export function Writing() {
               <div className="glass-panel p-4">
                 <p className="text-xs text-slate-400 mb-2"><ClipboardList aria-hidden="true" size={14} className="inline-block align-text-bottom" /> {t('test.quickChecklist').replace(/^\S+\s/, '')}</p>
                 <ul className="text-[12px] text-slate-300 space-y-1">
-                  <li>• {task.taskNum === 1 ? t('ui.tst.ck1a') : t('ui.tst.ck1b')}</li>
+                  <li>• {task.taskNum === 2 ? t('ui.tst.ck1b') : task.image ? t('ui.tst.ck1c') : t('ui.tst.ck1a')}</li>
                   <li>• {t('ui.tst.ck2')}</li>
                   <li>• {t('ui.tst.ck3')}</li>
                   <li>• {t('ui.tst.ck4')}</li>
