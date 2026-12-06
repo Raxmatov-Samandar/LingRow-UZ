@@ -215,6 +215,17 @@ export const en = {
   },
 
   // ──────────────── Profile ────────────────
+  // Akkauntni o'chirishdan oldingi xayrlashuv sahifasi (FarewellOverlay).
+  farewell: {
+    line1: "We met in this big, wide world",
+    line2: "And learned every new word together",
+    line3: "Time flies by so fast",
+    line4: "We can't wait to see you again",
+    note: "If you delete your account, all your progress, saved words and results will be gone for good.",
+    stay: "I'll stay",
+    leave: "Delete anyway",
+  },
+
   profile: {
     free: 'Free',
     help: 'Need help? Email support',

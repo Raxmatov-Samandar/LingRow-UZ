@@ -7,13 +7,16 @@ import { useAuth } from '@/store/auth';
 import { isDevUser } from '@/lib/dev';
 import { EMAIL_SUPPORT, mailto } from '@/lib/contacts';
 import { parentApi } from '@/lib/api';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
+import { FarewellOverlay } from '@/components/FarewellOverlay';
 
 export function Profile() {
   const { t } = useTranslation();
   const { user, onboarding, signOut } = useAuth();
   const dash = (v: string | number | undefined): string => (v == null || v === '' ? t('profile.fields.none') : String(v));
   const isDev = isDevUser(user);
+  const navigate = useNavigate();
+  const [farewell, setFarewell] = useState(false);
 
   return (
     <>
@@ -49,10 +52,10 @@ export function Profile() {
               {/* Points at the page rather than straight at a mail client: the
                   page says what actually gets deleted and how long it takes, and
                   it is the URL Play's data-deletion declaration refers to. */}
-              <Link to="/legal/delete-account"
-                    className="text-slate-500 hover:text-rose-300 text-[11px] mt-1">
+              <button type="button" onClick={() => setFarewell(true)}
+                      className="text-slate-500 hover:text-rose-300 text-[11px] mt-1">
                 {t('profile.deleteAccount')}
-              </Link>
+              </button>
             </div>
           </aside>
 
@@ -68,6 +71,9 @@ export function Profile() {
 
             {user?.role !== 'parent' && <ParentLinkCard />}
           </div>
+          {farewell && (
+            <FarewellOverlay onStay={() => setFarewell(false)} onLeave={() => navigate('/legal/delete-account')} />
+          )}
         </section>
       </AppShell>
     </>

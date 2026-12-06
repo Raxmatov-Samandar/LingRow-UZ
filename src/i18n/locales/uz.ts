@@ -208,6 +208,17 @@ export const uz: Translation = {
     },
   },
 
+  // Akkauntni o'chirishdan oldingi xayrlashuv sahifasi (FarewellOverlay).
+  farewell: {
+    line1: "Shu keng dunyoda biz uchrashdik",
+    line2: "Har bir yangi so'zni birga o'rgandik",
+    line3: "Vaqt shunchalik tez o'tadi",
+    line4: "Sizni yana ko'rishni intiq kutamiz",
+    note: "Akkaunt o'chirilsa, barcha yutuqlaringiz, saqlangan so'zlaringiz va natijalaringiz butunlay yo'qoladi.",
+    stay: "Qolaman",
+    leave: "Baribir o'chirish",
+  },
+
   profile: {
     free: 'Bepul',
     help: "Yordam kerakmi? Support'ga yozing",
