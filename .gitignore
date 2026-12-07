@@ -20,3 +20,9 @@ supabase/.temp
 # Play release binaries — 20 MB each and rebuildable from source
 store/play/*.aab
 store/play/*.apk
+
+# Lokal manba fayllar (repoga kirmaydi)
+# OCR uchun Tesseract ingliz tili modeli (Cambridge kitoblari)
+eng.traineddata
+# Speaking shari animatsiyasining asl videosi (saytda .webp ishlatiladi)
+public/speaking-orb.mp4
