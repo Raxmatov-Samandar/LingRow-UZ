@@ -11,6 +11,7 @@ const STUDENT_NAV = [
   { to: '/home',       labelKey: 'nav.dashboard',  icon: 'home'    },
   { to: '/tutor',      labelKey: 'nav.aiTutor',    icon: 'sparkle' },
   { to: '/lesson',     labelKey: 'nav.lesson',     icon: 'play'    },
+  { to: '/blocks',     labelKey: 'nav.blocks',     icon: 'target'  },
   { to: '/listening',  labelKey: 'nav.listening',  icon: 'headphones' },
   { to: '/reading',    labelKey: 'nav.reading',    icon: 'book'    },
   { to: '/library',    labelKey: 'nav.library',    icon: 'news'    },

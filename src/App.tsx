@@ -30,6 +30,7 @@ const Dashboard  = named(() => import('@/pages/Dashboard'), 'Dashboard');
 const Lesson     = named(() => import('@/pages/Lesson'), 'Lesson');
 const Listening  = named(() => import('@/pages/Listening'), 'Listening');
 const Reading    = named(() => import('@/pages/Reading'), 'Reading');
+const BlockPractice = named(() => import('@/pages/BlockPractice'), 'BlockPractice');
 const Speaking   = named(() => import('@/pages/Speaking'), 'Speaking');
 const Writing    = named(() => import('@/pages/Writing'), 'Writing');
 const Stats      = named(() => import('@/pages/Stats'), 'Stats');
@@ -110,6 +111,8 @@ export default function App() {
           <Route path="/lesson/:id"  element={<Lesson />} />
           <Route path="/listening"   element={<Listening />} />
           <Route path="/reading"     element={<Reading />} />
+          <Route path="/blocks"      element={<BlockPractice />} />
+          <Route path="/blocks/:blockId/:part" element={<BlockPractice />} />
           <Route path="/speaking"    element={<Speaking />} />
           <Route path="/writing"     element={<Writing />} />
           <Route path="/vocabulary"      element={<Vocabulary />} />

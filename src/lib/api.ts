@@ -881,3 +881,47 @@ export const siteSettings = {
     if (error) throw error;
   },
 };
+
+// ----------------------- CURRICULUM BLOCK PRACTICE -----------------------
+// Reading/Listening for curriculum blocks is taken on the website only; the
+// Flutter app reads block_progress to mark the block done (same account).
+
+export type BlockPart = 'reading' | 'listening';
+export interface BlockResult { blockId: string; part: BlockPart; correct: number; total: number; passed: boolean; updatedAt: string; }
+
+const MOCK_BLOCK_KEY = 'lingrow-block-progress';
+const readMockBlocks = (): BlockResult[] => {
+  try { return JSON.parse(localStorage.getItem(MOCK_BLOCK_KEY) ?? '[]') as BlockResult[]; } catch { return []; }
+};
+
+export const blockPractice = {
+  async getResults(): Promise<BlockResult[]> {
+    if (useMock) return readMockBlocks();
+    const { data, error } = await supabase!.from('block_progress').select('block_id, part, correct, total, passed, updated_at');
+    if (error) throw error;
+    return (data ?? []).map(r => ({
+      blockId: r.block_id, part: r.part as BlockPart, correct: r.correct, total: r.total,
+      passed: r.passed, updatedAt: r.updated_at,
+    }));
+  },
+
+  /** Keeps the best score; a passed part stays passed. */
+  async submit(blockId: string, part: BlockPart, correct: number, total: number, passed: boolean): Promise<void> {
+    if (useMock) {
+      const rows = readMockBlocks();
+      const prev = rows.find(r => r.blockId === blockId && r.part === part);
+      const next: BlockResult = {
+        blockId, part, total,
+        correct: Math.max(prev?.correct ?? 0, correct),
+        passed: (prev?.passed ?? false) || passed,
+        updatedAt: new Date().toISOString(),
+      };
+      localStorage.setItem(MOCK_BLOCK_KEY, JSON.stringify([...rows.filter(r => r !== prev), next]));
+      return;
+    }
+    const { error } = await supabase!.rpc('submit_block_result', {
+      p_block: blockId, p_part: part, p_correct: correct, p_total: total, p_passed: passed,
+    });
+    if (error) throw error;
+  },
+};
