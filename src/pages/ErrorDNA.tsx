@@ -138,12 +138,12 @@ export function ErrorDNA() {
         <Topbar variant="banner" bannerEmoji="🧬" bannerTitle="Error DNA"
                 bannerSubtitle={t('ui.dna.banner')} />
 
-        <section className="grid lg:grid-cols-[1fr_320px] grid-cols-1 gap-5 flex-1 min-h-0 overflow-auto">
+        <section className="grid lg:grid-cols-[1fr_320px] grid-cols-1 auto-rows-max lg:auto-rows-auto gap-5 flex-1 min-h-0 overflow-auto">
           {/* Score bars */}
           <div className="glass-panel p-7">
             <div className="flex items-center justify-between mb-6 flex-wrap gap-2">
               <h2 className="text-lg font-bold text-white">{t('ui.dna.yourProfile')}</h2>
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-2 flex-wrap">
                 {hasScores && (
                   <>
                     <button onClick={downloadResult} disabled={downloading}

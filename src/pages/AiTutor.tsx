@@ -103,14 +103,14 @@ export function AiTutor() {
       <AppShell>
         <Topbar bannerImage="/mascot-reading.png" variant="banner" bannerTitle="Tilmo" bannerSubtitle={t('tutor.subtitle')} />
 
-        <section className="flex-1 grid lg:grid-cols-[280px_1fr] grid-cols-1 gap-3 lg:gap-5 min-h-0 lg:overflow-hidden overflow-y-auto">
+        <section className="flex-1 flex flex-col lg:grid lg:grid-cols-[280px_1fr] gap-3 lg:gap-5 min-h-0 overflow-hidden">
           {/* Left rail — sections + quick prompts */}
-          <aside className="glass-panel p-4 flex flex-col gap-3 overflow-auto">
-            <p className="text-[11px] tracking-[0.2em] text-slate-400 px-1">{t('tutor.section')}</p>
-            <div className="flex flex-col gap-1.5">
+          <aside className="glass-panel p-3 lg:p-4 flex flex-col gap-2 lg:gap-3 shrink-0 lg:overflow-auto">
+            <p className="hidden lg:block text-[11px] tracking-[0.2em] text-slate-400 px-1">{t('tutor.section')}</p>
+            <div className="flex lg:flex-col gap-1.5 overflow-x-auto lg:overflow-visible -mx-1 px-1 lg:mx-0 lg:px-0">
               {SECTIONS.map(s => (
                 <button key={s.id} onClick={() => setSection(s.id)}
-                        className={`flex items-center gap-3 px-3 py-2 rounded-xl text-sm transition
+                        className={`shrink-0 whitespace-nowrap flex items-center gap-2 lg:gap-3 px-3 py-2 rounded-xl text-sm transition
                                     ${section === s.id
                                       ? 'bg-cosmic-mint/15 border border-cosmic-mint/40 text-cosmic-mint'
                                       : 'border border-white/5 text-slate-300 hover:bg-white/[0.04]'}`}>
@@ -119,25 +119,25 @@ export function AiTutor() {
               ))}
             </div>
 
-            <p className="text-[11px] tracking-[0.2em] text-slate-400 px-1 mt-2">{t('tutor.quickPrompts')}</p>
-            <div className="flex flex-col gap-1.5">
+            <p className="hidden lg:block text-[11px] tracking-[0.2em] text-slate-400 px-1 mt-2">{t('tutor.quickPrompts')}</p>
+            <div className="flex lg:flex-col gap-1.5 overflow-x-auto lg:overflow-visible -mx-1 px-1 lg:mx-0 lg:px-0">
               {QUICK_PROMPTS[section].map(q => (
                 <button key={q} onClick={() => send(q)}
-                        className="text-left text-xs text-slate-300 px-3 py-2 rounded-xl bg-white/[0.03] border border-white/8 hover:bg-white/[0.06] hover:text-white transition">
+                        className="shrink-0 max-w-[75vw] lg:max-w-none truncate lg:whitespace-normal text-left text-xs text-slate-300 px-3 py-2 rounded-xl bg-white/[0.03] border border-white/8 hover:bg-white/[0.06] hover:text-white transition">
                   {q}
                 </button>
               ))}
             </div>
 
             <button onClick={reset}
-                    className="mt-auto text-xs text-slate-400 hover:text-rose-300 transition">
+                    className="self-end lg:self-auto lg:mt-auto text-xs text-slate-400 hover:text-rose-300 transition">
               {t('tutor.clearChat')}
             </button>
           </aside>
 
           {/* Chat column */}
-          <div className="glass-panel flex flex-col min-h-0 overflow-hidden">
-            <div ref={scrollRef} className="flex-1 overflow-auto p-6 flex flex-col gap-4">
+          <div className="glass-panel flex-1 lg:flex-none flex flex-col min-h-0 overflow-hidden">
+            <div ref={scrollRef} className="flex-1 overflow-auto p-4 lg:p-6 flex flex-col gap-4">
               {messages.map(m => <Bubble key={m.id} role={m.role} content={m.content} />)}
               {isThinking && <Thinking />}
             </div>

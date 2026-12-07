@@ -53,6 +53,8 @@ export function Dashboard() {
   );
 }
 
+const CEFR: Record<string, string> = { beginner: 'A1', elementary: 'A2', intermediate: 'B1–B2', advanced: 'C1' };
+
 function LevelCard({ l }: { l: Lesson }) {
   const { t } = useTranslation();
   function onMove(e: React.MouseEvent<HTMLDivElement>) {
@@ -83,7 +85,7 @@ function LevelCard({ l }: { l: Lesson }) {
 
         <div>
           <h3 className="text-2xl font-bold text-white">{t(`dashboard.${l.level}`)}</h3>
-          <p className="text-xs text-slate-400 mt-1">{t('dashboard.levelDescription')}</p>
+          {CEFR[l.level] && <p className="text-xs text-slate-400 mt-1">CEFR {CEFR[l.level]}</p>}
         </div>
 
         <div className="flex items-center justify-between mt-3 relative z-10">
