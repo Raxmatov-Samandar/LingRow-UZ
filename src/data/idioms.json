@@ -1,0 +1,2107 @@
+{
+ "version": 1,
+ "topics": [
+  {
+   "id": "happy",
+   "uz": "Xursandchilik va kayfiyat",
+   "en": "Happiness and mood"
+  },
+  {
+   "id": "anger",
+   "uz": "Jahl va asabiylik",
+   "en": "Anger and annoyance"
+  },
+  {
+   "id": "fear",
+   "uz": "Qo'rquv va hayajon",
+   "en": "Fear and nerves"
+  },
+  {
+   "id": "work",
+   "uz": "Ish va martaba",
+   "en": "Work and career"
+  },
+  {
+   "id": "money",
+   "uz": "Pul",
+   "en": "Money"
+  },
+  {
+   "id": "time",
+   "uz": "Vaqt",
+   "en": "Time"
+  },
+  {
+   "id": "study",
+   "uz": "O'qish va bilim",
+   "en": "Study and learning"
+  },
+  {
+   "id": "success",
+   "uz": "Muvaffaqiyat va omadsizlik",
+   "en": "Success and failure"
+  },
+  {
+   "id": "problems",
+   "uz": "Muammo va qiyinchilik",
+   "en": "Problems and trouble"
+  },
+  {
+   "id": "decisions",
+   "uz": "Qaror qabul qilish",
+   "en": "Making decisions"
+  },
+  {
+   "id": "talk",
+   "uz": "Gaplashish va muloqot",
+   "en": "Talking and communication"
+  },
+  {
+   "id": "relations",
+   "uz": "Do'stlik va munosabatlar",
+   "en": "Friends and relationships"
+  },
+  {
+   "id": "health",
+   "uz": "Salomatlik va charchoq",
+   "en": "Health and tiredness"
+  },
+  {
+   "id": "effort",
+   "uz": "Mehnat va harakat",
+   "en": "Effort and hard work"
+  },
+  {
+   "id": "risk",
+   "uz": "Tavakkal va imkoniyat",
+   "en": "Risk and opportunity"
+  },
+  {
+   "id": "honesty",
+   "uz": "Rostgo'ylik va sir",
+   "en": "Honesty and secrets"
+  },
+  {
+   "id": "mind",
+   "uz": "Tushunish va fikrlash",
+   "en": "Understanding and thinking"
+  },
+  {
+   "id": "agree",
+   "uz": "Rozilik va kelishmovchilik",
+   "en": "Agreeing and disagreeing"
+  },
+  {
+   "id": "easy",
+   "uz": "Oson va qiyin",
+   "en": "Easy and difficult"
+  },
+  {
+   "id": "change",
+   "uz": "O'zgarish va yangilik",
+   "en": "Change and new things"
+  }
+ ],
+ "idioms": [
+  {
+   "id": "over-the-moon",
+   "topic": "happy",
+   "idiom": "over the moon",
+   "level": "B1",
+   "en": "extremely pleased and happy",
+   "uz": "juda xursand, boshi osmonga yetgan",
+   "ru": "на седьмом небе от счастья",
+   "ex": "She was [over the moon] when she got her IELTS result."
+  },
+  {
+   "id": "on-cloud-nine",
+   "topic": "happy",
+   "idiom": "on cloud nine",
+   "level": "B2",
+   "en": "very happy, especially for a period of time",
+   "uz": "baxtdan uchib yurgan, behad xursand",
+   "ru": "на седьмом небе",
+   "ex": "After the wedding, they were [on cloud nine] for weeks."
+  },
+  {
+   "id": "in-high-spirits",
+   "topic": "happy",
+   "idiom": "in high spirits",
+   "level": "B2",
+   "en": "cheerful, lively and full of energy",
+   "uz": "kayfiyati a'lo, ruhi ko'tarinki",
+   "ru": "в приподнятом настроении",
+   "ex": "The team was [in high spirits] after the win."
+  },
+  {
+   "id": "down-in-the-dumps",
+   "topic": "happy",
+   "idiom": "down in the dumps",
+   "level": "B2",
+   "en": "sad and without hope",
+   "uz": "ma'yus, kayfiyati tushgan",
+   "ru": "в унынии, хандрит",
+   "ex": "He has been [down in the dumps] since he lost his job."
+  },
+  {
+   "id": "feel-blue",
+   "topic": "happy",
+   "idiom": "feel blue",
+   "level": "B1",
+   "en": "feel sad",
+   "uz": "g'amgin bo'lmoq, ko'ngli cho'kmoq",
+   "ru": "грустить, тосковать",
+   "ex": "I always [feel blue] on rainy Sundays."
+  },
+  {
+   "id": "grin-from-ear-to-ear",
+   "topic": "happy",
+   "idiom": "grin from ear to ear",
+   "level": "B2",
+   "en": "smile very widely because you are happy",
+   "uz": "og'zi qulog'iga yetib jilmaymoq",
+   "ru": "улыбаться до ушей",
+   "ex": "When he saw the cake, he began to [grin from ear to ear]."
+  },
+  {
+   "id": "make-someones-day",
+   "topic": "happy",
+   "idiom": "make someone's day",
+   "level": "B1",
+   "en": "make someone feel very happy",
+   "uz": "kimningdir kunini yorug' qilmoq, xursand qilmoq",
+   "ru": "очень обрадовать кого-то",
+   "ex": "Your kind message really [made my day]."
+  },
+  {
+   "id": "in-a-good-mood",
+   "topic": "happy",
+   "idiom": "in a good mood",
+   "level": "B1",
+   "en": "feeling happy and friendly",
+   "uz": "kayfiyati yaxshi",
+   "ru": "в хорошем настроении",
+   "ex": "Dad is [in a good mood] today, so ask him now."
+  },
+  {
+   "id": "a-weight-off-someones-mind",
+   "topic": "happy",
+   "idiom": "a weight off someone's mind",
+   "level": "B2",
+   "en": "a feeling of relief because a worry has gone",
+   "uz": "yelkadan tog' ag'darilgandek yengillik",
+   "ru": "камень с души",
+   "ex": "Passing the driving test was [a weight off my mind]."
+  },
+  {
+   "id": "on-top-of-the-world",
+   "topic": "happy",
+   "idiom": "on top of the world",
+   "level": "B2",
+   "en": "very happy and confident",
+   "uz": "o'zini dunyoning egasidek his qilgan, juda baxtiyor",
+   "ru": "на вершине счастья",
+   "ex": "After the interview, I felt [on top of the world]."
+  },
+  {
+   "id": "lose-your-temper",
+   "topic": "anger",
+   "idiom": "lose your temper",
+   "level": "B1",
+   "en": "suddenly become angry",
+   "uz": "jahli chiqmoq, o'zini tutolmay qolmoq",
+   "ru": "выйти из себя",
+   "ex": "Try not to [lose your temper] with the children."
+  },
+  {
+   "id": "drive-someone-crazy",
+   "topic": "anger",
+   "idiom": "drive someone crazy",
+   "level": "B1",
+   "en": "annoy someone very much",
+   "uz": "kimnidir jinni qilmoq, juda bezor qilmoq",
+   "ru": "сводить с ума, бесить",
+   "ex": "This noise from the street is [driving me crazy]."
+  },
+  {
+   "id": "get-on-someones-nerves",
+   "topic": "anger",
+   "idiom": "get on someone's nerves",
+   "level": "B1",
+   "en": "annoy someone, especially by doing something again and again",
+   "uz": "asabiga tegmoq",
+   "ru": "действовать на нервы",
+   "ex": "His constant complaining [gets on my nerves]."
+  },
+  {
+   "id": "see-red",
+   "topic": "anger",
+   "idiom": "see red",
+   "level": "B2",
+   "en": "become very angry",
+   "uz": "qoni qaynab ketmoq, g'azabdan ko'zi qonga to'lmoq",
+   "ru": "прийти в ярость",
+   "ex": "When he lied to me again, I [saw red]."
+  },
+  {
+   "id": "fly-off-the-handle",
+   "topic": "anger",
+   "idiom": "fly off the handle",
+   "level": "C1",
+   "en": "suddenly become very angry, often for a small reason",
+   "uz": "arzimas narsaga portlab ketmoq",
+   "ru": "вспылить, сорваться",
+   "ex": "There's no need to [fly off the handle] - it was only a small mistake."
+  },
+  {
+   "id": "hit-the-roof",
+   "topic": "anger",
+   "idiom": "hit the roof",
+   "level": "B2",
+   "en": "become extremely angry",
+   "uz": "g'azabdan tutoqib ketmoq",
+   "ru": "рвать и метать",
+   "ex": "Mum will [hit the roof] when she sees this mess."
+  },
+  {
+   "id": "the-last-straw",
+   "topic": "anger",
+   "idiom": "the last straw",
+   "level": "B2",
+   "en": "the final annoying thing that makes you lose patience",
+   "uz": "sabr kosasini to'ldirgan oxirgi tomchi",
+   "ru": "последняя капля",
+   "ex": "Being late again was [the last straw], so she left without him."
+  },
+  {
+   "id": "in-a-bad-mood",
+   "topic": "anger",
+   "idiom": "in a bad mood",
+   "level": "B1",
+   "en": "feeling unhappy and easily annoyed",
+   "uz": "kayfiyati yomon",
+   "ru": "в плохом настроении",
+   "ex": "Don't talk to the manager now - he's [in a bad mood]."
+  },
+  {
+   "id": "bite-someones-head-off",
+   "topic": "anger",
+   "idiom": "bite someone's head off",
+   "level": "C1",
+   "en": "answer someone in a very angry way for no good reason",
+   "uz": "kimgadir sababsiz o'shqirib bermoq",
+   "ru": "наброситься на кого-то, нагрубить",
+   "ex": "I only asked a question - you don't have to [bite my head off]!"
+  },
+  {
+   "id": "let-off-steam",
+   "topic": "anger",
+   "idiom": "let off steam",
+   "level": "B2",
+   "en": "do something to get rid of anger or extra energy",
+   "uz": "ichidagi g'azabni (energiyani) chiqarib yubormoq",
+   "ru": "выпустить пар",
+   "ex": "After work I go running to [let off steam]."
+  },
+  {
+   "id": "have-butterflies-in-your-stomach",
+   "topic": "fear",
+   "idiom": "have butterflies in your stomach",
+   "level": "B1",
+   "en": "feel very nervous before something",
+   "uz": "yuragi hapqirmoq, hayajondan ichi titramoq",
+   "ru": "сосёт под ложечкой от волнения",
+   "ex": "Before the speaking test, I [had butterflies in my stomach]."
+  },
+  {
+   "id": "scared-stiff",
+   "topic": "fear",
+   "idiom": "scared stiff",
+   "level": "B2",
+   "en": "extremely frightened",
+   "uz": "qo'rquvdan qotib qolgan",
+   "ru": "до смерти напуган",
+   "ex": "I was [scared stiff] when the plane started shaking."
+  },
+  {
+   "id": "get-cold-feet",
+   "topic": "fear",
+   "idiom": "get cold feet",
+   "level": "B2",
+   "en": "suddenly feel too nervous to do something you planned",
+   "uz": "so'nggi daqiqada qo'rqib, aytganidan qaytmoq",
+   "ru": "струсить в последний момент",
+   "ex": "He wanted to propose, but he [got cold feet] at the last minute."
+  },
+  {
+   "id": "on-edge",
+   "topic": "fear",
+   "idiom": "on edge",
+   "level": "B2",
+   "en": "nervous and unable to relax",
+   "uz": "asabi tarang, xavotirda",
+   "ru": "на взводе, как на иголках",
+   "ex": "Everyone was [on edge] while we waited for the results."
+  },
+  {
+   "id": "a-bag-of-nerves",
+   "topic": "fear",
+   "idiom": "a bag of nerves",
+   "level": "C1",
+   "en": "a very nervous person",
+   "uz": "hayajondan o'zini qo'yishga joy topolmagan odam",
+   "ru": "комок нервов",
+   "ex": "On my first day at work, I was [a bag of nerves]."
+  },
+  {
+   "id": "jump-out-of-your-skin",
+   "topic": "fear",
+   "idiom": "jump out of your skin",
+   "level": "C1",
+   "en": "be very surprised or frightened suddenly",
+   "uz": "qo'rqib, joyidan sakrab tushmoq",
+   "ru": "чуть не выпрыгнуть из кожи от испуга",
+   "ex": "The phone rang so loudly that I nearly [jumped out of my skin]."
+  },
+  {
+   "id": "keep-your-cool",
+   "topic": "fear",
+   "idiom": "keep your cool",
+   "level": "B2",
+   "en": "stay calm in a difficult situation",
+   "uz": "o'zini bosiq tutmoq, xotirjamlikni yo'qotmaslik",
+   "ru": "сохранять хладнокровие",
+   "ex": "It's hard to [keep your cool] when the examiner looks so serious."
+  },
+  {
+   "id": "break-out-in-a-cold-sweat",
+   "topic": "fear",
+   "idiom": "break out in a cold sweat",
+   "level": "C1",
+   "en": "suddenly start sweating because you are afraid",
+   "uz": "qo'rquvdan sovuq ter bosmoq",
+   "ru": "покрыться холодным потом",
+   "ex": "I [broke out in a cold sweat] when I couldn't find my passport."
+  },
+  {
+   "id": "have-your-heart-in-your-mouth",
+   "topic": "fear",
+   "idiom": "have your heart in your mouth",
+   "level": "C1",
+   "en": "feel very nervous or frightened",
+   "uz": "yuragi og'ziga kelmoq, yuragi shuvillamoq",
+   "ru": "сердце в пятки ушло",
+   "ex": "I [had my heart in my mouth] as I opened the envelope."
+  },
+  {
+   "id": "pluck-up-the-courage",
+   "topic": "fear",
+   "idiom": "pluck up the courage",
+   "level": "B2",
+   "en": "make yourself brave enough to do something",
+   "uz": "jur'atini yig'moq, yuragini qo'liga olmoq",
+   "ru": "набраться смелости",
+   "ex": "She finally [plucked up the courage] to ask the teacher a question."
+  },
+  {
+   "id": "call-it-a-day",
+   "topic": "work",
+   "idiom": "call it a day",
+   "level": "B1",
+   "en": "stop working for the day",
+   "uz": "bugungi ishni tugatmoq, yetar demoq",
+   "ru": "закончить на сегодня",
+   "ex": "We've done enough - let's [call it a day]."
+  },
+  {
+   "id": "learn-the-ropes",
+   "topic": "work",
+   "idiom": "learn the ropes",
+   "level": "B2",
+   "en": "learn how to do a new job",
+   "uz": "ishning ko'zini o'rganmoq",
+   "ru": "освоиться, войти в курс дела",
+   "ex": "It took me a month to [learn the ropes] at my new job."
+  },
+  {
+   "id": "snowed-under",
+   "topic": "work",
+   "idiom": "snowed under",
+   "level": "B2",
+   "en": "having too much work to do",
+   "uz": "ishga ko'milib ketgan",
+   "ru": "завален работой",
+   "ex": "I'm [snowed under] with homework this week."
+  },
+  {
+   "id": "climb-the-career-ladder",
+   "topic": "work",
+   "idiom": "climb the career ladder",
+   "level": "B2",
+   "en": "move to higher positions in your job",
+   "uz": "martaba zinapoyasidan ko'tarilmoq",
+   "ru": "подниматься по карьерной лестнице",
+   "ex": "She wants to [climb the career ladder] as quickly as possible."
+  },
+  {
+   "id": "get-the-sack",
+   "topic": "work",
+   "idiom": "get the sack",
+   "level": "B1",
+   "en": "lose your job because of something you did",
+   "uz": "ishdan haydalmoq",
+   "ru": "быть уволенным",
+   "ex": "He [got the sack] for being late every day."
+  },
+  {
+   "id": "a-nine-to-five-job",
+   "topic": "work",
+   "idiom": "a nine-to-five job",
+   "level": "B1",
+   "en": "an ordinary office job with normal hours",
+   "uz": "soat to'qqizdan beshgacha oddiy ish",
+   "ru": "работа с девяти до пяти",
+   "ex": "He left [a nine-to-five job] to start his own business."
+  },
+  {
+   "id": "pull-your-weight",
+   "topic": "work",
+   "idiom": "pull your weight",
+   "level": "B2",
+   "en": "do your fair share of the work",
+   "uz": "o'z hissasini qo'shmoq, ishni teng ko'tarmoq",
+   "ru": "вносить свою долю труда",
+   "ex": "In a group project, everyone must [pull their weight]."
+  },
+  {
+   "id": "get-down-to-business",
+   "topic": "work",
+   "idiom": "get down to business",
+   "level": "B2",
+   "en": "start working on the important thing",
+   "uz": "asosiy ishga kirishmoq",
+   "ru": "перейти к делу",
+   "ex": "Let's stop chatting and [get down to business]."
+  },
+  {
+   "id": "talk-shop",
+   "topic": "work",
+   "idiom": "talk shop",
+   "level": "C1",
+   "en": "talk about work when you are not at work",
+   "uz": "ishdan tashqarida ham ish haqida gapirmoq",
+   "ru": "говорить о работе в нерабочее время",
+   "ex": "Please don't [talk shop] at dinner."
+  },
+  {
+   "id": "a-dead-end-job",
+   "topic": "work",
+   "idiom": "a dead-end job",
+   "level": "B2",
+   "en": "a job with no chance of progress",
+   "uz": "kelajagi yo'q, o'sish imkoni yo'q ish",
+   "ru": "бесперспективная работа",
+   "ex": "He felt stuck in [a dead-end job]."
+  },
+  {
+   "id": "cost-an-arm-and-a-leg",
+   "topic": "money",
+   "idiom": "cost an arm and a leg",
+   "level": "B1",
+   "en": "be very expensive",
+   "uz": "juda qimmat turmoq, cho'ntakni qoqib ketmoq",
+   "ru": "стоить целое состояние",
+   "ex": "A new phone can [cost an arm and a leg]."
+  },
+  {
+   "id": "make-ends-meet",
+   "topic": "money",
+   "idiom": "make ends meet",
+   "level": "B2",
+   "en": "have just enough money to live",
+   "uz": "kunini zo'rg'a o'tkazmoq, tirikchilikni eplamoq",
+   "ru": "сводить концы с концами",
+   "ex": "Many students work part-time to [make ends meet]."
+  },
+  {
+   "id": "tighten-your-belt",
+   "topic": "money",
+   "idiom": "tighten your belt",
+   "level": "B2",
+   "en": "spend less money than before",
+   "uz": "belni mahkam bog'lamoq, xarajatni kamaytirmoq",
+   "ru": "затянуть пояс",
+   "ex": "After prices went up, we had to [tighten our belts]."
+  },
+  {
+   "id": "save-for-a-rainy-day",
+   "topic": "money",
+   "idiom": "save for a rainy day",
+   "level": "B1",
+   "en": "save money for a time when you might need it",
+   "uz": "qora kun uchun pul yig'moq",
+   "ru": "откладывать на чёрный день",
+   "ex": "It's wise to [save for a rainy day]."
+  },
+  {
+   "id": "break-the-bank",
+   "topic": "money",
+   "idiom": "break the bank",
+   "level": "B2",
+   "en": "cost more than you can afford",
+   "uz": "byudjetga og'ir tushmoq",
+   "ru": "разорить, ударить по карману",
+   "ex": "A short trip to Bukhara won't [break the bank]."
+  },
+  {
+   "id": "a-rip-off",
+   "topic": "money",
+   "idiom": "a rip-off",
+   "level": "B1",
+   "en": "something that costs much more than it should",
+   "uz": "talonchilik narx, aldov",
+   "ru": "грабёж, обдираловка",
+   "ex": "Ten dollars for a coffee? That's [a rip-off]!"
+  },
+  {
+   "id": "money-doesnt-grow-on-trees",
+   "topic": "money",
+   "idiom": "money doesn't grow on trees",
+   "level": "B1",
+   "en": "money is limited, so don't waste it",
+   "uz": "pul daraxtda o'smaydi, pulni isrof qilma",
+   "ru": "деньги на деревьях не растут",
+   "ex": "Turn off the lights - [money doesn't grow on trees]!"
+  },
+  {
+   "id": "live-from-hand-to-mouth",
+   "topic": "money",
+   "idiom": "live from hand to mouth",
+   "level": "C1",
+   "en": "have only enough money for basic needs",
+   "uz": "kunlik topganini kunlik yemoq",
+   "ru": "еле сводить концы с концами, жить впроголодь",
+   "ex": "For years, the family [lived from hand to mouth]."
+  },
+  {
+   "id": "be-rolling-in-it",
+   "topic": "money",
+   "idiom": "be rolling in it",
+   "level": "C1",
+   "en": "be very rich",
+   "uz": "pulga ko'milib yotmoq, juda boy bo'lmoq",
+   "ru": "купаться в деньгах",
+   "ex": "Her uncle owns three hotels - he's [rolling in it]."
+  },
+  {
+   "id": "a-nest-egg",
+   "topic": "money",
+   "idiom": "a nest egg",
+   "level": "C1",
+   "en": "money saved for the future",
+   "uz": "kelajak uchun yig'ilgan jamg'arma",
+   "ru": "сбережения на будущее",
+   "ex": "They have [a nest egg] for their children's education."
+  },
+  {
+   "id": "in-the-nick-of-time",
+   "topic": "time",
+   "idiom": "in the nick of time",
+   "level": "B2",
+   "en": "just in time, at the last possible moment",
+   "uz": "aynan o'z vaqtida, so'nggi lahzada",
+   "ru": "в самый последний момент",
+   "ex": "We reached the station [in the nick of time]."
+  },
+  {
+   "id": "once-in-a-blue-moon",
+   "topic": "time",
+   "idiom": "once in a blue moon",
+   "level": "B2",
+   "en": "very rarely",
+   "uz": "juda kamdan-kam, yilda bir marta",
+   "ru": "очень редко, раз в сто лет",
+   "ex": "I eat fast food only [once in a blue moon]."
+  },
+  {
+   "id": "kill-time",
+   "topic": "time",
+   "idiom": "kill time",
+   "level": "B1",
+   "en": "do something unimportant while you wait",
+   "uz": "vaqt o'tkazmoq (kutayotganda)",
+   "ru": "убить время",
+   "ex": "I read a book to [kill time] at the airport."
+  },
+  {
+   "id": "against-the-clock",
+   "topic": "time",
+   "idiom": "against the clock",
+   "level": "B2",
+   "en": "trying to finish before a time limit",
+   "uz": "vaqt bilan poyga qilib",
+   "ru": "в условиях нехватки времени",
+   "ex": "In the exam, you are working [against the clock]."
+  },
+  {
+   "id": "in-the-long-run",
+   "topic": "time",
+   "idiom": "in the long run",
+   "level": "B2",
+   "en": "after a long period, in the end",
+   "uz": "uzoq muddatda, oxir-oqibat",
+   "ru": "в долгосрочной перспективе",
+   "ex": "Reading every day will help you [in the long run]."
+  },
+  {
+   "id": "time-flies",
+   "topic": "time",
+   "idiom": "time flies",
+   "level": "B1",
+   "en": "time passes very quickly",
+   "uz": "vaqt uchqur, vaqt tez o'tadi",
+   "ru": "время летит",
+   "ex": "[Time flies] when you're having fun."
+  },
+  {
+   "id": "run-out-of-time",
+   "topic": "time",
+   "idiom": "run out of time",
+   "level": "B1",
+   "en": "have no time left",
+   "uz": "vaqt yetmay qolmoq",
+   "ru": "не хватить времени",
+   "ex": "I [ran out of time] and couldn't finish Task 2."
+  },
+  {
+   "id": "at-the-eleventh-hour",
+   "topic": "time",
+   "idiom": "at the eleventh hour",
+   "level": "C1",
+   "en": "at the last possible moment",
+   "uz": "eng so'nggi daqiqada",
+   "ru": "в последнюю минуту",
+   "ex": "He submitted the essay [at the eleventh hour]."
+  },
+  {
+   "id": "around-the-corner",
+   "topic": "time",
+   "idiom": "around the corner",
+   "level": "B2",
+   "en": "going to happen very soon",
+   "uz": "yaqin orada, ostonada",
+   "ru": "не за горами",
+   "ex": "The exam is just [around the corner], so start revising."
+  },
+  {
+   "id": "from-time-to-time",
+   "topic": "time",
+   "idiom": "from time to time",
+   "level": "B1",
+   "en": "sometimes, not often",
+   "uz": "vaqti-vaqti bilan, ba'zan",
+   "ru": "время от времени",
+   "ex": "I still visit my old school [from time to time]."
+  },
+  {
+   "id": "hit-the-books",
+   "topic": "study",
+   "idiom": "hit the books",
+   "level": "B1",
+   "en": "start studying hard",
+   "uz": "o'qishga jiddiy kirishmoq",
+   "ru": "засесть за учебники",
+   "ex": "Exams start next week, so I need to [hit the books]."
+  },
+  {
+   "id": "learn-something-by-heart",
+   "topic": "study",
+   "idiom": "learn something by heart",
+   "level": "B1",
+   "en": "learn something so that you can say it from memory",
+   "uz": "yod olmoq",
+   "ru": "выучить наизусть",
+   "ex": "We had to [learn the poem by heart]."
+  },
+  {
+   "id": "pass-with-flying-colours",
+   "topic": "study",
+   "idiom": "pass with flying colours",
+   "level": "B2",
+   "en": "pass an exam very successfully",
+   "uz": "imtihondan a'lo natija bilan o'tmoq",
+   "ru": "сдать блестяще",
+   "ex": "She [passed with flying colours] and got Band 8."
+  },
+  {
+   "id": "a-quick-learner",
+   "topic": "study",
+   "idiom": "a quick learner",
+   "level": "B1",
+   "en": "a person who learns new things fast",
+   "uz": "tez o'rganadigan odam",
+   "ru": "человек, который быстро учится",
+   "ex": "Don't worry about the new software - he's [a quick learner]."
+  },
+  {
+   "id": "brush-up-on-something",
+   "topic": "study",
+   "idiom": "brush up on something",
+   "level": "B2",
+   "en": "improve a skill you learned before but have partly forgotten",
+   "uz": "unutilayotgan bilimni yangilamoq",
+   "ru": "освежить знания",
+   "ex": "I need to [brush up on] my grammar before the test."
+  },
+  {
+   "id": "know-something-inside-out",
+   "topic": "study",
+   "idiom": "know something inside out",
+   "level": "B2",
+   "en": "know something completely",
+   "uz": "nimanidir besh qo'ldek bilmoq",
+   "ru": "знать вдоль и поперёк",
+   "ex": "Our teacher [knows the IELTS format inside out]."
+  },
+  {
+   "id": "a-bookworm",
+   "topic": "study",
+   "idiom": "a bookworm",
+   "level": "B1",
+   "en": "a person who loves reading",
+   "uz": "kitobxon, kitobga mukkasidan ketgan odam",
+   "ru": "книжный червь",
+   "ex": "My sister is [a bookworm] - she reads every evening."
+  },
+  {
+   "id": "teachers-pet",
+   "topic": "study",
+   "idiom": "teacher's pet",
+   "level": "B2",
+   "en": "the student the teacher likes most",
+   "uz": "o'qituvchining erkatoyi",
+   "ru": "любимчик учителя",
+   "ex": "Nobody wants to be called [the teacher's pet]."
+  },
+  {
+   "id": "rack-your-brains",
+   "topic": "study",
+   "idiom": "rack your brains",
+   "level": "C1",
+   "en": "think very hard to remember or solve something",
+   "uz": "boshini qotirmoq, miyasini ishlatmoq",
+   "ru": "ломать голову",
+   "ex": "I [racked my brains], but I couldn't remember the word."
+  },
+  {
+   "id": "learn-the-hard-way",
+   "topic": "study",
+   "idiom": "learn the hard way",
+   "level": "B2",
+   "en": "learn something from a bad experience",
+   "uz": "achchiq tajribadan saboq olmoq",
+   "ru": "учиться на собственных ошибках",
+   "ex": "I [learnt the hard way] that you must plan your essay first."
+  },
+  {
+   "id": "hit-the-jackpot",
+   "topic": "success",
+   "idiom": "hit the jackpot",
+   "level": "B2",
+   "en": "have great success or luck, often suddenly",
+   "uz": "omadi chopmoq, katta yutuqqa erishmoq",
+   "ru": "сорвать куш",
+   "ex": "With this new job, she really [hit the jackpot]."
+  },
+  {
+   "id": "go-down-the-drain",
+   "topic": "success",
+   "idiom": "go down the drain",
+   "level": "B2",
+   "en": "be wasted or lost",
+   "uz": "havoga uchmoq, behuda ketmoq",
+   "ru": "пойти насмарку",
+   "ex": "All my work [went down the drain] when the computer crashed."
+  },
+  {
+   "id": "make-it-big",
+   "topic": "success",
+   "idiom": "make it big",
+   "level": "B2",
+   "en": "become very successful or famous",
+   "uz": "katta muvaffaqiyatga erishmoq, mashhur bo'lmoq",
+   "ru": "добиться большого успеха",
+   "ex": "He moved to London hoping to [make it big] as a singer."
+  },
+  {
+   "id": "back-to-square-one",
+   "topic": "success",
+   "idiom": "back to square one",
+   "level": "B2",
+   "en": "back at the start after a failure",
+   "uz": "yana boshlang'ich nuqtaga qaytish",
+   "ru": "вернуться к исходной точке",
+   "ex": "The plan failed, so we're [back to square one]."
+  },
+  {
+   "id": "fall-flat",
+   "topic": "success",
+   "idiom": "fall flat",
+   "level": "C1",
+   "en": "fail to have the effect you wanted",
+   "uz": "kutilgan natijani bermaslik, puchga chiqmoq",
+   "ru": "провалиться, не произвести впечатления",
+   "ex": "His joke [fell flat] - nobody laughed."
+  },
+  {
+   "id": "the-skys-the-limit",
+   "topic": "success",
+   "idiom": "the sky's the limit",
+   "level": "B2",
+   "en": "there is no limit to what you can achieve",
+   "uz": "imkoniyat cheksiz",
+   "ru": "нет предела возможностям",
+   "ex": "With your talent, [the sky's the limit]."
+  },
+  {
+   "id": "go-from-strength-to-strength",
+   "topic": "success",
+   "idiom": "go from strength to strength",
+   "level": "C1",
+   "en": "become more and more successful",
+   "uz": "tobora yuksalib bormoq",
+   "ru": "добиваться всё больших успехов",
+   "ex": "Since 2020 the company has [gone from strength to strength]."
+  },
+  {
+   "id": "miss-the-boat",
+   "topic": "success",
+   "idiom": "miss the boat",
+   "level": "B2",
+   "en": "lose a chance because you were too slow",
+   "uz": "imkoniyatni boy bermoq, poyezddan qolmoq",
+   "ru": "упустить шанс",
+   "ex": "Registration closed yesterday - I've [missed the boat]."
+  },
+  {
+   "id": "bite-the-dust",
+   "topic": "success",
+   "idiom": "bite the dust",
+   "level": "C1",
+   "en": "fail, stop working or stop existing",
+   "uz": "barbod bo'lmoq, ishdan chiqmoq",
+   "ru": "потерпеть крах, выйти из строя",
+   "ex": "Many small shops [bit the dust] during the crisis."
+  },
+  {
+   "id": "win-hands-down",
+   "topic": "success",
+   "idiom": "win hands down",
+   "level": "B2",
+   "en": "win very easily",
+   "uz": "osonlik bilan, bemalol yutmoq",
+   "ru": "победить с лёгкостью",
+   "ex": "Our team [won hands down]."
+  },
+  {
+   "id": "in-hot-water",
+   "topic": "problems",
+   "idiom": "in hot water",
+   "level": "B2",
+   "en": "in trouble",
+   "uz": "boshi baloda, muammoga duch kelgan",
+   "ru": "в беде, в неприятностях",
+   "ex": "He's [in hot water] for missing the meeting."
+  },
+  {
+   "id": "a-blessing-in-disguise",
+   "topic": "problems",
+   "idiom": "a blessing in disguise",
+   "level": "B2",
+   "en": "something bad that later brings something good",
+   "uz": "yomonlikda yaxshilik, \"har ishda bir hikmat\"",
+   "ru": "не было бы счастья, да несчастье помогло",
+   "ex": "Losing that job was [a blessing in disguise]."
+  },
+  {
+   "id": "the-tip-of-the-iceberg",
+   "topic": "problems",
+   "idiom": "the tip of the iceberg",
+   "level": "B2",
+   "en": "a small part of a much bigger problem",
+   "uz": "muammoning ko'rinib turgan kichik qismi",
+   "ru": "верхушка айсберга",
+   "ex": "These complaints are just [the tip of the iceberg]."
+  },
+  {
+   "id": "get-out-of-hand",
+   "topic": "problems",
+   "idiom": "get out of hand",
+   "level": "B2",
+   "en": "become impossible to control",
+   "uz": "nazoratdan chiqib ketmoq",
+   "ru": "выйти из-под контроля",
+   "ex": "The party [got out of hand] after midnight."
+  },
+  {
+   "id": "a-vicious-circle",
+   "topic": "problems",
+   "idiom": "a vicious circle",
+   "level": "C1",
+   "en": "a situation where one problem causes another, which makes the first worse",
+   "uz": "berk aylana, yomonlikdan yomonlik tug'iladigan holat",
+   "ru": "порочный круг",
+   "ex": "Stress causes bad sleep, and bad sleep causes stress - it's [a vicious circle]."
+  },
+  {
+   "id": "in-the-same-boat",
+   "topic": "problems",
+   "idiom": "in the same boat",
+   "level": "B2",
+   "en": "in the same difficult situation as others",
+   "uz": "bir xil (og'ir) ahvolda",
+   "ru": "в одной лодке",
+   "ex": "Don't worry - we're all [in the same boat]."
+  },
+  {
+   "id": "at-a-loss",
+   "topic": "problems",
+   "idiom": "at a loss",
+   "level": "C1",
+   "en": "not knowing what to do or say",
+   "uz": "nima qilishini bilmay qolgan, gangigan",
+   "ru": "в растерянности",
+   "ex": "She was completely [at a loss] about what to do next."
+  },
+  {
+   "id": "face-the-music",
+   "topic": "problems",
+   "idiom": "face the music",
+   "level": "C1",
+   "en": "accept the bad results of something you did",
+   "uz": "qilmishiga yarasha javob bermoq",
+   "ru": "держать ответ",
+   "ex": "He broke the window, so now he must [face the music]."
+  },
+  {
+   "id": "open-a-can-of-worms",
+   "topic": "problems",
+   "idiom": "open a can of worms",
+   "level": "C1",
+   "en": "start something that causes many new problems",
+   "uz": "o'rgimchak uyasiga tegmoq, ko'p muammo chiqarmoq",
+   "ru": "разворошить осиное гнездо",
+   "ex": "Changing the rules now would [open a can of worms]."
+  },
+  {
+   "id": "out-of-the-frying-pan-into-the-fire",
+   "topic": "problems",
+   "idiom": "out of the frying pan into the fire",
+   "level": "C1",
+   "en": "from a bad situation into a worse one",
+   "uz": "yomg'irdan qochib, do'lga tutilmoq",
+   "ru": "из огня да в полымя",
+   "ex": "He left a bad job for a worse one - [out of the frying pan into the fire]."
+  },
+  {
+   "id": "sit-on-the-fence",
+   "topic": "decisions",
+   "idiom": "sit on the fence",
+   "level": "B2",
+   "en": "avoid choosing between two sides",
+   "uz": "ikki o'rtada qolmoq, tanlov qilmaslik",
+   "ru": "занимать выжидательную позицию",
+   "ex": "You can't [sit on the fence] forever - choose a university."
+  },
+  {
+   "id": "make-up-your-mind",
+   "topic": "decisions",
+   "idiom": "make up your mind",
+   "level": "B1",
+   "en": "decide",
+   "uz": "qarorga kelmoq, bir to'xtamga kelmoq",
+   "ru": "решиться, принять решение",
+   "ex": "Have you [made up your mind] about the course?"
+  },
+  {
+   "id": "have-second-thoughts",
+   "topic": "decisions",
+   "idiom": "have second thoughts",
+   "level": "B2",
+   "en": "start to doubt a decision",
+   "uz": "qaroriga shubha qila boshlamoq",
+   "ru": "засомневаться",
+   "ex": "I'm [having second thoughts] about moving abroad."
+  },
+  {
+   "id": "weigh-up-the-pros-and-cons",
+   "topic": "decisions",
+   "idiom": "weigh up the pros and cons",
+   "level": "B2",
+   "en": "think about the good and bad sides before deciding",
+   "uz": "yaxshi va yomon tomonlarini tarozuga solmoq",
+   "ru": "взвесить все за и против",
+   "ex": "Before you sign the contract, [weigh up the pros and cons]."
+  },
+  {
+   "id": "sleep-on-it",
+   "topic": "decisions",
+   "idiom": "sleep on it",
+   "level": "B2",
+   "en": "wait until the next day before deciding",
+   "uz": "bir kecha o'ylab ko'rmoq",
+   "ru": "отложить решение до утра",
+   "ex": "Don't answer now - [sleep on it] and tell me tomorrow."
+  },
+  {
+   "id": "on-the-spur-of-the-moment",
+   "topic": "decisions",
+   "idiom": "on the spur of the moment",
+   "level": "C1",
+   "en": "suddenly, without planning",
+   "uz": "o'ylamasdan, birdaniga",
+   "ru": "под влиянием момента, спонтанно",
+   "ex": "We decided to go to Samarkand [on the spur of the moment]."
+  },
+  {
+   "id": "go-with-the-flow",
+   "topic": "decisions",
+   "idiom": "go with the flow",
+   "level": "B2",
+   "en": "accept things as they happen without trying to control them",
+   "uz": "oqimga qarab yurmoq",
+   "ru": "плыть по течению",
+   "ex": "I don't plan much on holiday - I just [go with the flow]."
+  },
+  {
+   "id": "the-ball-is-in-your-court",
+   "topic": "decisions",
+   "idiom": "the ball is in your court",
+   "level": "B2",
+   "en": "it is your turn to decide or act",
+   "uz": "endi navbat sizda, qaror sizga bog'liq",
+   "ru": "мяч на вашей стороне",
+   "ex": "I've made my offer - [the ball is in your court] now."
+  },
+  {
+   "id": "cross-that-bridge-when-you-come-to-it",
+   "topic": "decisions",
+   "idiom": "cross that bridge when you come to it",
+   "level": "C1",
+   "en": "deal with a problem only when it happens",
+   "uz": "muammoni kelganda hal qilmoq",
+   "ru": "решать проблемы по мере их поступления",
+   "ex": "What if it rains? We'll [cross that bridge when we come to it]."
+  },
+  {
+   "id": "flip-a-coin",
+   "topic": "decisions",
+   "idiom": "flip a coin",
+   "level": "B1",
+   "en": "decide something by chance",
+   "uz": "tanga tashlab hal qilmoq",
+   "ru": "подбросить монетку",
+   "ex": "We couldn't agree, so we [flipped a coin]."
+  },
+  {
+   "id": "break-the-ice",
+   "topic": "talk",
+   "idiom": "break the ice",
+   "level": "B1",
+   "en": "make people feel relaxed at the start of a meeting",
+   "uz": "tortinchoqlikni yo'qotmoq, suhbatni boshlab yubormoq",
+   "ru": "растопить лёд",
+   "ex": "The teacher told a joke to [break the ice]."
+  },
+  {
+   "id": "beat-around-the-bush",
+   "topic": "talk",
+   "idiom": "beat around the bush",
+   "level": "B2",
+   "en": "avoid talking about the main point",
+   "uz": "gapni aylantirmoq, asosiy gapga o'tmaslik",
+   "ru": "ходить вокруг да около",
+   "ex": "Stop [beating around the bush] and tell me what happened."
+  },
+  {
+   "id": "get-to-the-point",
+   "topic": "talk",
+   "idiom": "get to the point",
+   "level": "B1",
+   "en": "talk about the most important thing",
+   "uz": "gapning indallosiga o'tmoq",
+   "ru": "перейти к сути",
+   "ex": "Please [get to the point] - we don't have much time."
+  },
+  {
+   "id": "speak-your-mind",
+   "topic": "talk",
+   "idiom": "speak your mind",
+   "level": "B2",
+   "en": "say honestly what you think",
+   "uz": "fikrini ochiq aytmoq",
+   "ru": "высказываться откровенно",
+   "ex": "She always [speaks her mind], even to her boss."
+  },
+  {
+   "id": "talk-someones-ear-off",
+   "topic": "talk",
+   "idiom": "talk someone's ear off",
+   "level": "C1",
+   "en": "talk to someone for too long",
+   "uz": "birovning qulog'ini qoqib, to'xtovsiz gapirmoq",
+   "ru": "заговорить кого-то до смерти",
+   "ex": "My neighbour can [talk your ear off] about football."
+  },
+  {
+   "id": "keep-someone-posted",
+   "topic": "talk",
+   "idiom": "keep someone posted",
+   "level": "B2",
+   "en": "keep giving someone the latest news",
+   "uz": "kimnidir xabardor qilib turmoq",
+   "ru": "держать в курсе",
+   "ex": "Please [keep me posted] about your exam results."
+  },
+  {
+   "id": "word-of-mouth",
+   "topic": "talk",
+   "idiom": "word of mouth",
+   "level": "B2",
+   "en": "people telling each other about something",
+   "uz": "og'izdan-og'izga, odamlar orasida tarqalgan gap",
+   "ru": "сарафанное радио",
+   "ex": "The cafe became popular through [word of mouth]."
+  },
+  {
+   "id": "small-talk",
+   "topic": "talk",
+   "idiom": "small talk",
+   "level": "B1",
+   "en": "polite conversation about unimportant things",
+   "uz": "yengil suhbat (ob-havo va h.k. haqida)",
+   "ru": "светская беседа",
+   "ex": "I'm not very good at [small talk] with strangers."
+  },
+  {
+   "id": "hear-it-on-the-grapevine",
+   "topic": "talk",
+   "idiom": "hear it on the grapevine",
+   "level": "C1",
+   "en": "hear news from other people, unofficially",
+   "uz": "mish-mish orqali eshitmoq",
+   "ru": "услышать по сарафанному радио",
+   "ex": "I [heard it on the grapevine] that you're getting married."
+  },
+  {
+   "id": "the-gift-of-the-gab",
+   "topic": "talk",
+   "idiom": "the gift of the gab",
+   "level": "C1",
+   "en": "the ability to speak easily and persuasively",
+   "uz": "notiqlik qobiliyati, so'zamollik",
+   "ru": "хорошо подвешенный язык",
+   "ex": "He has [the gift of the gab] - he could sell anything."
+  },
+  {
+   "id": "get-on-like-a-house-on-fire",
+   "topic": "relations",
+   "idiom": "get on like a house on fire",
+   "level": "B2",
+   "en": "like each other and become friends very quickly",
+   "uz": "juda tez til topishib ketmoq",
+   "ru": "быстро подружиться, найти общий язык",
+   "ex": "My roommate and I [get on like a house on fire]."
+  },
+  {
+   "id": "hit-it-off",
+   "topic": "relations",
+   "idiom": "hit it off",
+   "level": "B2",
+   "en": "like each other from the first meeting",
+   "uz": "birinchi uchrashuvdayoq chiqishib ketmoq",
+   "ru": "сразу поладить",
+   "ex": "We [hit it off] on the first day of the course."
+  },
+  {
+   "id": "a-shoulder-to-cry-on",
+   "topic": "relations",
+   "idiom": "a shoulder to cry on",
+   "level": "B2",
+   "en": "a person who listens and supports you when you are sad",
+   "uz": "dardini aytadigan, suyanadigan odam",
+   "ru": "жилетка, в которую можно поплакаться",
+   "ex": "Every student needs [a shoulder to cry on] sometimes."
+  },
+  {
+   "id": "keep-in-touch",
+   "topic": "relations",
+   "idiom": "keep in touch",
+   "level": "B1",
+   "en": "continue to communicate with someone",
+   "uz": "aloqani uzmaslik, bog'lanib turmoq",
+   "ru": "поддерживать связь",
+   "ex": "Let's [keep in touch] after graduation."
+  },
+  {
+   "id": "tie-the-knot",
+   "topic": "relations",
+   "idiom": "tie the knot",
+   "level": "B2",
+   "en": "get married",
+   "uz": "turmush qurmoq",
+   "ru": "пожениться",
+   "ex": "They're going to [tie the knot] next summer."
+  },
+  {
+   "id": "fall-out-with-someone",
+   "topic": "relations",
+   "idiom": "fall out with someone",
+   "level": "B2",
+   "en": "argue with someone and stop being friendly",
+   "uz": "kim bilandir urishib qolmoq, aloqani uzmoq",
+   "ru": "поссориться с кем-то",
+   "ex": "I [fell out with] my best friend over something silly."
+  },
+  {
+   "id": "bury-the-hatchet",
+   "topic": "relations",
+   "idiom": "bury the hatchet",
+   "level": "C1",
+   "en": "stop arguing and become friends again",
+   "uz": "adovatni unutib, yarashmoq",
+   "ru": "зарыть топор войны",
+   "ex": "After years of arguing, the brothers decided to [bury the hatchet]."
+  },
+  {
+   "id": "a-fair-weather-friend",
+   "topic": "relations",
+   "idiom": "a fair-weather friend",
+   "level": "C1",
+   "en": "a friend who disappears when you have problems",
+   "uz": "faqat yaxshi kunda do'st bo'ladigan odam",
+   "ru": "друг до первой беды",
+   "ex": "He disappeared when I had problems - just [a fair-weather friend]."
+  },
+  {
+   "id": "two-peas-in-a-pod",
+   "topic": "relations",
+   "idiom": "two peas in a pod",
+   "level": "B2",
+   "en": "two people who are very similar",
+   "uz": "bir olmaning ikki pallasi",
+   "ru": "как две капли воды",
+   "ex": "The twins are like [two peas in a pod]."
+  },
+  {
+   "id": "take-someone-for-granted",
+   "topic": "relations",
+   "idiom": "take someone for granted",
+   "level": "B2",
+   "en": "not value someone because they are always there",
+   "uz": "kimningdir qadriga yetmaslik",
+   "ru": "не ценить кого-то, принимать как должное",
+   "ex": "Don't [take your parents for granted]."
+  },
+  {
+   "id": "under-the-weather",
+   "topic": "health",
+   "idiom": "under the weather",
+   "level": "B1",
+   "en": "slightly ill",
+   "uz": "biroz betob, tobi yo'q",
+   "ru": "нездоровится",
+   "ex": "I'm feeling a bit [under the weather] today."
+  },
+  {
+   "id": "as-fit-as-a-fiddle",
+   "topic": "health",
+   "idiom": "as fit as a fiddle",
+   "level": "B2",
+   "en": "very healthy and strong",
+   "uz": "sog'-salomat, tetik",
+   "ru": "здоров как бык",
+   "ex": "My grandfather is 80, but he's [as fit as a fiddle]."
+  },
+  {
+   "id": "back-on-your-feet",
+   "topic": "health",
+   "idiom": "back on your feet",
+   "level": "B2",
+   "en": "healthy again after an illness or problem",
+   "uz": "oyoqqa turib ketgan, tuzalgan",
+   "ru": "снова на ногах",
+   "ex": "After the operation, she was [back on her feet] in a week."
+  },
+  {
+   "id": "run-out-of-steam",
+   "topic": "health",
+   "idiom": "run out of steam",
+   "level": "B2",
+   "en": "lose energy and stop",
+   "uz": "holdan toymoq, kuchi tugamoq",
+   "ru": "выдохнуться",
+   "ex": "I usually [run out of steam] by Friday afternoon."
+  },
+  {
+   "id": "dog-tired",
+   "topic": "health",
+   "idiom": "dog-tired",
+   "level": "B2",
+   "en": "extremely tired",
+   "uz": "o'lguday charchagan",
+   "ru": "смертельно уставший",
+   "ex": "After the long trip, we were [dog-tired]."
+  },
+  {
+   "id": "get-some-shut-eye",
+   "topic": "health",
+   "idiom": "get some shut-eye",
+   "level": "C1",
+   "en": "get some sleep",
+   "uz": "biroz mizg'ib olmoq",
+   "ru": "немного вздремнуть",
+   "ex": "Try to [get some shut-eye] before the exam."
+  },
+  {
+   "id": "sleep-like-a-log",
+   "topic": "health",
+   "idiom": "sleep like a log",
+   "level": "B2",
+   "en": "sleep very deeply",
+   "uz": "o'likday qattiq uxlamoq",
+   "ru": "спать как убитый",
+   "ex": "After the hike, I [slept like a log]."
+  },
+  {
+   "id": "a-clean-bill-of-health",
+   "topic": "health",
+   "idiom": "a clean bill of health",
+   "level": "C1",
+   "en": "a report that you are completely healthy",
+   "uz": "sog'lig'i joyida degan xulosa",
+   "ru": "заключение о полном здоровье",
+   "ex": "The doctor gave him [a clean bill of health]."
+  },
+  {
+   "id": "on-the-mend",
+   "topic": "health",
+   "idiom": "on the mend",
+   "level": "C1",
+   "en": "getting better after an illness or injury",
+   "uz": "tuzalib kelayotgan",
+   "ru": "идёт на поправку",
+   "ex": "My broken leg is [on the mend] now."
+  },
+  {
+   "id": "burn-the-candle-at-both-ends",
+   "topic": "health",
+   "idiom": "burn the candle at both ends",
+   "level": "C1",
+   "en": "work or stay up very late and get up early, so you get tired",
+   "uz": "o'zini ayamay, kecha-kunduz ishlamoq",
+   "ru": "работать на износ",
+   "ex": "If you [burn the candle at both ends], you'll get ill."
+  },
+  {
+   "id": "go-the-extra-mile",
+   "topic": "effort",
+   "idiom": "go the extra mile",
+   "level": "B2",
+   "en": "do more than people expect",
+   "uz": "kutilganidan ko'proq harakat qilmoq",
+   "ru": "сделать больше, чем требуется",
+   "ex": "Good teachers always [go the extra mile] for their students."
+  },
+  {
+   "id": "give-it-your-best-shot",
+   "topic": "effort",
+   "idiom": "give it your best shot",
+   "level": "B2",
+   "en": "try as hard as you can",
+   "uz": "qo'lidan kelganini qilmoq",
+   "ru": "сделать всё возможное",
+   "ex": "The test is hard, but [give it your best shot]."
+  },
+  {
+   "id": "burn-the-midnight-oil",
+   "topic": "effort",
+   "idiom": "burn the midnight oil",
+   "level": "B2",
+   "en": "study or work late into the night",
+   "uz": "tun yarmigacha o'qimoq (ishlamoq)",
+   "ru": "засиживаться допоздна за работой",
+   "ex": "I [burned the midnight oil] to finish my project."
+  },
+  {
+   "id": "leave-no-stone-unturned",
+   "topic": "effort",
+   "idiom": "leave no stone unturned",
+   "level": "C1",
+   "en": "try every possible way to find or achieve something",
+   "uz": "hech bir imkoniyatni qoldirmaslik, hamma yoqni titkilamoq",
+   "ru": "перевернуть всё вверх дном, испробовать всё",
+   "ex": "The police [left no stone unturned] in their search."
+  },
+  {
+   "id": "pull-out-all-the-stops",
+   "topic": "effort",
+   "idiom": "pull out all the stops",
+   "level": "C1",
+   "en": "do everything you can to make something succeed",
+   "uz": "bor kuchini ishga solmoq",
+   "ru": "приложить все усилия",
+   "ex": "They [pulled out all the stops] to make the festival a success."
+  },
+  {
+   "id": "work-your-fingers-to-the-bone",
+   "topic": "effort",
+   "idiom": "work your fingers to the bone",
+   "level": "C1",
+   "en": "work extremely hard for a long time",
+   "uz": "tinmay, qora terga botib ishlamoq",
+   "ru": "работать не покладая рук",
+   "ex": "Her parents [worked their fingers to the bone] to pay for her studies."
+  },
+  {
+   "id": "bend-over-backwards",
+   "topic": "effort",
+   "idiom": "bend over backwards",
+   "level": "C1",
+   "en": "try very hard to help or please someone",
+   "uz": "yordam berish uchun jonini jabborga bermoq",
+   "ru": "из кожи вон лезть",
+   "ex": "The hotel staff [bent over backwards] to help us."
+  },
+  {
+   "id": "keep-your-nose-to-the-grindstone",
+   "topic": "effort",
+   "idiom": "keep your nose to the grindstone",
+   "level": "C1",
+   "en": "keep working hard for a long time",
+   "uz": "boshini ko'tarmay ishlamoq",
+   "ru": "трудиться без отдыха",
+   "ex": "If you [keep your nose to the grindstone], you'll reach Band 7."
+  },
+  {
+   "id": "cut-corners",
+   "topic": "effort",
+   "idiom": "cut corners",
+   "level": "B2",
+   "en": "do something quickly and cheaply but badly",
+   "uz": "ishni chala-chulpa qilmoq",
+   "ru": "халтурить, делать кое-как",
+   "ex": "Don't [cut corners] when you check your essay."
+  },
+  {
+   "id": "do-things-by-halves",
+   "topic": "effort",
+   "idiom": "do things by halves",
+   "level": "C1",
+   "en": "do something only partly or carelessly (usually used with 'never')",
+   "uz": "ishni yarim-yorti qilmoq",
+   "ru": "делать что-то наполовину",
+   "ex": "She never [does things by halves]."
+  },
+  {
+   "id": "take-the-plunge",
+   "topic": "risk",
+   "idiom": "take the plunge",
+   "level": "B2",
+   "en": "finally decide to do something risky or important",
+   "uz": "tavakkal qilib, qat'iy qadam tashlamoq",
+   "ru": "решиться на смелый шаг",
+   "ex": "After years of thinking, he [took the plunge] and opened a cafe."
+  },
+  {
+   "id": "play-it-safe",
+   "topic": "risk",
+   "idiom": "play it safe",
+   "level": "B2",
+   "en": "avoid risks",
+   "uz": "ehtiyot yo'lini tutmoq, tavakkal qilmaslik",
+   "ru": "не рисковать, перестраховаться",
+   "ex": "In the exam, [play it safe] and use grammar you know well."
+  },
+  {
+   "id": "a-golden-opportunity",
+   "topic": "risk",
+   "idiom": "a golden opportunity",
+   "level": "B2",
+   "en": "a very good chance",
+   "uz": "oltin imkoniyat",
+   "ru": "золотая возможность",
+   "ex": "This scholarship is [a golden opportunity]."
+  },
+  {
+   "id": "put-all-your-eggs-in-one-basket",
+   "topic": "risk",
+   "idiom": "put all your eggs in one basket",
+   "level": "B2",
+   "en": "depend on only one plan",
+   "uz": "hamma umidni bitta narsaga bog'lamoq",
+   "ru": "ставить всё на одну карту",
+   "ex": "Apply to several universities - don't [put all your eggs in one basket]."
+  },
+  {
+   "id": "skate-on-thin-ice",
+   "topic": "risk",
+   "idiom": "skate on thin ice",
+   "level": "C1",
+   "en": "be in a risky situation that could cause trouble",
+   "uz": "xavfli yo'ldan yurmoq, qil ustida turmoq",
+   "ru": "ходить по тонкому льду",
+   "ex": "You're [skating on thin ice] - one more missed lesson and you'll fail."
+  },
+  {
+   "id": "strike-while-the-iron-is-hot",
+   "topic": "risk",
+   "idiom": "strike while the iron is hot",
+   "level": "C1",
+   "en": "act quickly while you have a good chance",
+   "uz": "temirni qizig'ida bosmoq",
+   "ru": "куй железо, пока горячо",
+   "ex": "The company is hiring now, so [strike while the iron is hot]."
+  },
+  {
+   "id": "a-long-shot",
+   "topic": "risk",
+   "idiom": "a long shot",
+   "level": "B2",
+   "en": "something with only a small chance of success",
+   "uz": "ilinji kam urinish",
+   "ru": "дело с малыми шансами",
+   "ex": "It's [a long shot], but I'll apply anyway."
+  },
+  {
+   "id": "now-or-never",
+   "topic": "risk",
+   "idiom": "now or never",
+   "level": "B1",
+   "en": "you must do it now or you will lose the chance",
+   "uz": "hozir bo'lmasa, hech qachon",
+   "ru": "сейчас или никогда",
+   "ex": "It's [now or never] - the deadline is today."
+  },
+  {
+   "id": "jump-at-the-chance",
+   "topic": "risk",
+   "idiom": "jump at the chance",
+   "level": "B2",
+   "en": "accept an opportunity eagerly",
+   "uz": "imkoniyatni darhol ilib olmoq",
+   "ru": "ухватиться за возможность",
+   "ex": "I would [jump at the chance] to study in the UK."
+  },
+  {
+   "id": "push-your-luck",
+   "topic": "risk",
+   "idiom": "push your luck",
+   "level": "B2",
+   "en": "risk losing what you have by asking for too much",
+   "uz": "omadini haddan tashqari sinamoq",
+   "ru": "испытывать судьбу",
+   "ex": "You've been late twice already - don't [push your luck]."
+  },
+  {
+   "id": "let-the-cat-out-of-the-bag",
+   "topic": "honesty",
+   "idiom": "let the cat out of the bag",
+   "level": "B2",
+   "en": "tell a secret by mistake",
+   "uz": "sirni bilmasdan oshkor qilib qo'ymoq",
+   "ru": "проболтаться",
+   "ex": "Who [let the cat out of the bag] about the surprise party?"
+  },
+  {
+   "id": "spill-the-beans",
+   "topic": "honesty",
+   "idiom": "spill the beans",
+   "level": "B2",
+   "en": "tell secret information",
+   "uz": "sirni ochib tashlamoq, bor gapni aytmoq",
+   "ru": "выболтать секрет",
+   "ex": "Come on, [spill the beans] - what did he say?"
+  },
+  {
+   "id": "keep-it-under-your-hat",
+   "topic": "honesty",
+   "idiom": "keep it under your hat",
+   "level": "C1",
+   "en": "keep something secret",
+   "uz": "sir saqlamoq, hech kimga aytmaslik",
+   "ru": "держать в секрете",
+   "ex": "I'm leaving my job, but [keep it under your hat]."
+  },
+  {
+   "id": "tell-a-white-lie",
+   "topic": "honesty",
+   "idiom": "tell a white lie",
+   "level": "B2",
+   "en": "tell a small lie to be polite or kind",
+   "uz": "ko'ngil uchun kichik yolg'on gapirmoq",
+   "ru": "солгать во благо",
+   "ex": "I [told a white lie] and said I loved the gift."
+  },
+  {
+   "id": "come-clean",
+   "topic": "honesty",
+   "idiom": "come clean",
+   "level": "B2",
+   "en": "tell the truth about something you hid",
+   "uz": "bor haqiqatni tan olmoq",
+   "ru": "признаться, выложить правду",
+   "ex": "He finally [came clean] about breaking the vase."
+  },
+  {
+   "id": "take-something-with-a-pinch-of-salt",
+   "topic": "honesty",
+   "idiom": "take something with a pinch of salt",
+   "level": "C1",
+   "en": "not completely believe something",
+   "uz": "nimagadir shubha bilan qaramoq, to'liq ishonmaslik",
+   "ru": "относиться скептически",
+   "ex": "[Take his stories with a pinch of salt] - he likes to exaggerate."
+  },
+  {
+   "id": "behind-someones-back",
+   "topic": "honesty",
+   "idiom": "behind someone's back",
+   "level": "B2",
+   "en": "without someone knowing, in an unfair way",
+   "uz": "birovning orqasidan",
+   "ru": "за спиной у кого-то",
+   "ex": "It's not nice to talk about people [behind their backs]."
+  },
+  {
+   "id": "straight-from-the-horses-mouth",
+   "topic": "honesty",
+   "idiom": "straight from the horse's mouth",
+   "level": "C1",
+   "en": "directly from the person who knows",
+   "uz": "birinchi manbadan, o'z og'zidan",
+   "ru": "из первых уст",
+   "ex": "I heard it [straight from the horse's mouth] - the director told me."
+  },
+  {
+   "id": "an-open-secret",
+   "topic": "honesty",
+   "idiom": "an open secret",
+   "level": "C1",
+   "en": "a secret that almost everyone knows",
+   "uz": "hamma biladigan sir",
+   "ru": "секрет Полишинеля, всем известная тайна",
+   "ex": "It's [an open secret] that they're planning to marry."
+  },
+  {
+   "id": "pull-someones-leg",
+   "topic": "honesty",
+   "idiom": "pull someone's leg",
+   "level": "B2",
+   "en": "joke with someone by telling them something untrue",
+   "uz": "hazillashmoq, birovni laqillatmoq",
+   "ru": "разыгрывать, подшучивать",
+   "ex": "Relax, I'm just [pulling your leg]!"
+  },
+  {
+   "id": "ring-a-bell",
+   "topic": "mind",
+   "idiom": "ring a bell",
+   "level": "B1",
+   "en": "sound familiar",
+   "uz": "tanish tuyulmoq",
+   "ru": "звучит знакомо, о чём-то напоминает",
+   "ex": "His name [rings a bell], but I can't remember his face."
+  },
+  {
+   "id": "on-the-tip-of-your-tongue",
+   "topic": "mind",
+   "idiom": "on the tip of your tongue",
+   "level": "B2",
+   "en": "almost remembered but not quite",
+   "uz": "tilining uchida turibdi (eslay olmayapti)",
+   "ru": "вертится на языке",
+   "ex": "The word is [on the tip of my tongue]!"
+  },
+  {
+   "id": "all-greek-to-me",
+   "topic": "mind",
+   "idiom": "all Greek to me",
+   "level": "B2",
+   "en": "impossible for me to understand",
+   "uz": "men uchun qorong'i o'rmon, hech narsa tushunmayman",
+   "ru": "китайская грамота",
+   "ex": "This physics book is [all Greek to me]."
+  },
+  {
+   "id": "get-the-hang-of-something",
+   "topic": "mind",
+   "idiom": "get the hang of something",
+   "level": "B2",
+   "en": "learn how to do something",
+   "uz": "nimaningdir ko'zini topmoq, uddasidan chiqishni o'rganmoq",
+   "ru": "наловчиться, освоить",
+   "ex": "It took me a week to [get the hang of] the new app."
+  },
+  {
+   "id": "think-outside-the-box",
+   "topic": "mind",
+   "idiom": "think outside the box",
+   "level": "B2",
+   "en": "think in a new, creative way",
+   "uz": "andozadan tashqari fikrlamoq",
+   "ru": "мыслить нестандартно",
+   "ex": "To solve this problem, we need to [think outside the box]."
+  },
+  {
+   "id": "put-two-and-two-together",
+   "topic": "mind",
+   "idiom": "put two and two together",
+   "level": "B2",
+   "en": "guess the truth from what you have seen or heard",
+   "uz": "bor dalillardan xulosa chiqarmoq",
+   "ru": "сложить два и два",
+   "ex": "When I saw the ring, I [put two and two together]."
+  },
+  {
+   "id": "the-penny-dropped",
+   "topic": "mind",
+   "idiom": "the penny dropped",
+   "level": "C1",
+   "en": "someone finally understood something",
+   "uz": "nihoyat miyasiga yetib bordi, tushundi",
+   "ru": "наконец дошло",
+   "ex": "After a minute, [the penny dropped] and I understood the joke."
+  },
+  {
+   "id": "read-between-the-lines",
+   "topic": "mind",
+   "idiom": "read between the lines",
+   "level": "B2",
+   "en": "understand a meaning that is not said directly",
+   "uz": "satrlar orasini o'qimoq, yashirin ma'noni tushunmoq",
+   "ru": "читать между строк",
+   "ex": "In Reading Passage 3, you often need to [read between the lines]."
+  },
+  {
+   "id": "lose-your-train-of-thought",
+   "topic": "mind",
+   "idiom": "lose your train of thought",
+   "level": "C1",
+   "en": "forget what you were saying or thinking",
+   "uz": "fikr ipini yo'qotmoq",
+   "ru": "потерять нить мысли",
+   "ex": "Sorry, I've [lost my train of thought]. What was the question?"
+  },
+  {
+   "id": "miss-the-point",
+   "topic": "mind",
+   "idiom": "miss the point",
+   "level": "B2",
+   "en": "not understand the most important part",
+   "uz": "asosiy gapni tushunmaslik",
+   "ru": "не понять сути",
+   "ex": "You've [missed the point] of the question."
+  },
+  {
+   "id": "see-eye-to-eye",
+   "topic": "agree",
+   "idiom": "see eye to eye",
+   "level": "B2",
+   "en": "agree with someone",
+   "uz": "fikri bir joydan chiqmoq",
+   "ru": "сходиться во мнениях",
+   "ex": "My father and I don't always [see eye to eye]."
+  },
+  {
+   "id": "on-the-same-page",
+   "topic": "agree",
+   "idiom": "on the same page",
+   "level": "B2",
+   "en": "having the same understanding or plan",
+   "uz": "bir xil fikrda, bir xil tushunchada",
+   "ru": "на одной волне",
+   "ex": "Before we start, let's make sure we're [on the same page]."
+  },
+  {
+   "id": "agree-to-disagree",
+   "topic": "agree",
+   "idiom": "agree to disagree",
+   "level": "B2",
+   "en": "accept that you have different opinions and stop arguing",
+   "uz": "har kim o'z fikrida qolishga kelishmoq",
+   "ru": "остаться каждый при своём мнении",
+   "ex": "We'll never agree on this, so let's [agree to disagree]."
+  },
+  {
+   "id": "at-loggerheads",
+   "topic": "agree",
+   "idiom": "at loggerheads",
+   "level": "C1",
+   "en": "strongly disagreeing",
+   "uz": "o'zaro qattiq kelishmovchilikda",
+   "ru": "на ножах, в конфликте",
+   "ex": "The two neighbours have been [at loggerheads] for years."
+  },
+  {
+   "id": "hit-the-nail-on-the-head",
+   "topic": "agree",
+   "idiom": "hit the nail on the head",
+   "level": "B2",
+   "en": "describe exactly what is causing a problem",
+   "uz": "gapni nishonga urmoq, aynan to'g'ri aytmoq",
+   "ru": "попасть в точку",
+   "ex": "You've [hit the nail on the head] - that's exactly the problem."
+  },
+  {
+   "id": "you-can-say-that-again",
+   "topic": "agree",
+   "idiom": "you can say that again",
+   "level": "B1",
+   "en": "I completely agree with you",
+   "uz": "to'ppa-to'g'ri aytdingiz",
+   "ru": "это уж точно",
+   "ex": "\"It's so hot today.\" \"[You can say that again]!\""
+  },
+  {
+   "id": "a-bone-of-contention",
+   "topic": "agree",
+   "idiom": "a bone of contention",
+   "level": "C1",
+   "en": "a subject that causes arguments",
+   "uz": "nizo sababi, talash-tortish mavzusi",
+   "ru": "яблоко раздора",
+   "ex": "Money has always been [a bone of contention] between them."
+  },
+  {
+   "id": "split-hairs",
+   "topic": "agree",
+   "idiom": "split hairs",
+   "level": "C1",
+   "en": "argue about very small, unimportant details",
+   "uz": "mayda-chuydaga osilib olmoq",
+   "ru": "придираться к мелочам",
+   "ex": "Let's not [split hairs] - your answer is basically right."
+  },
+  {
+   "id": "have-a-bone-to-pick-with-someone",
+   "topic": "agree",
+   "idiom": "have a bone to pick with someone",
+   "level": "C1",
+   "en": "want to complain to someone about something they did",
+   "uz": "kim bilandir hisob-kitobi bor bo'lmoq",
+   "ru": "иметь претензию к кому-то",
+   "ex": "I [have a bone to pick with you] - you ate my lunch!"
+  },
+  {
+   "id": "meet-someone-halfway",
+   "topic": "agree",
+   "idiom": "meet someone halfway",
+   "level": "B2",
+   "en": "agree to a compromise",
+   "uz": "yon bermoq, murosaga kelmoq",
+   "ru": "пойти навстречу",
+   "ex": "I can't pay the full price, but I'll [meet you halfway]."
+  },
+  {
+   "id": "a-piece-of-cake",
+   "topic": "easy",
+   "idiom": "a piece of cake",
+   "level": "B1",
+   "en": "something very easy",
+   "uz": "juda oson ish, cho'tdek",
+   "ru": "проще простого",
+   "ex": "The listening test was [a piece of cake]."
+  },
+  {
+   "id": "easier-said-than-done",
+   "topic": "easy",
+   "idiom": "easier said than done",
+   "level": "B1",
+   "en": "easy to talk about but difficult to do",
+   "uz": "aytish oson, qilish qiyin",
+   "ru": "легче сказать, чем сделать",
+   "ex": "Getting Band 8 is [easier said than done]."
+  },
+  {
+   "id": "a-walk-in-the-park",
+   "topic": "easy",
+   "idiom": "a walk in the park",
+   "level": "B2",
+   "en": "something easy and pleasant (often used with 'not')",
+   "uz": "oson va yoqimli ish",
+   "ru": "лёгкая прогулка",
+   "ex": "Learning a new language isn't [a walk in the park]."
+  },
+  {
+   "id": "no-sweat",
+   "topic": "easy",
+   "idiom": "no sweat",
+   "level": "B1",
+   "en": "no problem, it's easy (informal)",
+   "uz": "hech gap emas, oson",
+   "ru": "без проблем",
+   "ex": "\"Can you help me with this?\" \"[No sweat]!\""
+  },
+  {
+   "id": "an-uphill-battle",
+   "topic": "easy",
+   "idiom": "an uphill battle",
+   "level": "B2",
+   "en": "a struggle that is very difficult",
+   "uz": "og'ir kurash, mashaqqatli yo'l",
+   "ru": "тяжёлая борьба",
+   "ex": "Learning to swim at fifty was [an uphill battle]."
+  },
+  {
+   "id": "a-tough-nut-to-crack",
+   "topic": "easy",
+   "idiom": "a tough nut to crack",
+   "level": "C1",
+   "en": "a problem or person that is difficult to deal with",
+   "uz": "qattiq yong'oq, yechilishi qiyin masala",
+   "ru": "крепкий орешек",
+   "ex": "This maths problem is [a tough nut to crack]."
+  },
+  {
+   "id": "childs-play",
+   "topic": "easy",
+   "idiom": "child's play",
+   "level": "B2",
+   "en": "something very easy",
+   "uz": "bolalar o'yinidek oson",
+   "ru": "детская игра, пустяк",
+   "ex": "For an expert, this task is [child's play]."
+  },
+  {
+   "id": "plain-sailing",
+   "topic": "easy",
+   "idiom": "plain sailing",
+   "level": "C1",
+   "en": "easy and without problems",
+   "uz": "silliq, muammosiz kechadigan",
+   "ru": "как по маслу",
+   "ex": "After the first week, the course was [plain sailing]."
+  },
+  {
+   "id": "bite-off-more-than-you-can-chew",
+   "topic": "easy",
+   "idiom": "bite off more than you can chew",
+   "level": "B2",
+   "en": "try to do more than you are able to",
+   "uz": "kuchi yetmaydigan ishga qo'l urmoq",
+   "ru": "взвалить на себя слишком много",
+   "ex": "Take two courses, not five - don't [bite off more than you can chew]."
+  },
+  {
+   "id": "by-the-skin-of-your-teeth",
+   "topic": "easy",
+   "idiom": "by the skin of your teeth",
+   "level": "C1",
+   "en": "only just, with great difficulty",
+   "uz": "zo'rg'a, arang",
+   "ru": "еле-еле, чудом",
+   "ex": "I passed the exam [by the skin of my teeth]."
+  },
+  {
+   "id": "turn-over-a-new-leaf",
+   "topic": "change",
+   "idiom": "turn over a new leaf",
+   "level": "B2",
+   "en": "start behaving in a better way",
+   "uz": "hayotni yangi sahifadan boshlamoq",
+   "ru": "начать новую жизнь",
+   "ex": "This year I'm going to [turn over a new leaf] and study every day."
+  },
+  {
+   "id": "a-change-of-heart",
+   "topic": "change",
+   "idiom": "a change of heart",
+   "level": "B2",
+   "en": "a change in your opinion or feelings",
+   "uz": "fikridan qaytish, ko'ngli o'zgarishi",
+   "ru": "перемена решения",
+   "ex": "He had [a change of heart] and decided to stay."
+  },
+  {
+   "id": "move-with-the-times",
+   "topic": "change",
+   "idiom": "move with the times",
+   "level": "C1",
+   "en": "change to stay modern",
+   "uz": "zamon bilan hamnafas bo'lmoq",
+   "ru": "идти в ногу со временем",
+   "ex": "Schools must [move with the times] and use technology."
+  },
+  {
+   "id": "the-new-kid-on-the-block",
+   "topic": "change",
+   "idiom": "the new kid on the block",
+   "level": "C1",
+   "en": "a person or thing that has just arrived in a place or field",
+   "uz": "maydondagi yangi o'yinchi, yangi kelgan",
+   "ru": "новичок",
+   "ex": "The app is [the new kid on the block], but it's already popular."
+  },
+  {
+   "id": "break-new-ground",
+   "topic": "change",
+   "idiom": "break new ground",
+   "level": "C1",
+   "en": "do something nobody has done before",
+   "uz": "yangi yo'l ochmoq, kashfiyot qilmoq",
+   "ru": "открыть новые горизонты",
+   "ex": "The scientists [broke new ground] in cancer research."
+  },
+  {
+   "id": "out-with-the-old-in-with-the-new",
+   "topic": "change",
+   "idiom": "out with the old, in with the new",
+   "level": "B2",
+   "en": "replace old things with new ones",
+   "uz": "eskisi ketsin, yangisi kelsin",
+   "ru": "долой старое, да здравствует новое",
+   "ex": "We threw away our old furniture - [out with the old, in with the new]!"
+  },
+  {
+   "id": "a-breath-of-fresh-air",
+   "topic": "change",
+   "idiom": "a breath of fresh air",
+   "level": "B2",
+   "en": "something new, different and pleasant",
+   "uz": "toza havodek yangilik",
+   "ru": "глоток свежего воздуха",
+   "ex": "The new teacher is [a breath of fresh air]."
+  },
+  {
+   "id": "old-habits-die-hard",
+   "topic": "change",
+   "idiom": "old habits die hard",
+   "level": "B2",
+   "en": "it is difficult to stop doing things you have always done",
+   "uz": "eski odatdan qutulish qiyin",
+   "ru": "старые привычки трудно искоренить",
+   "ex": "I still write everything by hand - [old habits die hard]."
+  },
+  {
+   "id": "turn-the-tables",
+   "topic": "change",
+   "idiom": "turn the tables",
+   "level": "C1",
+   "en": "change a situation so you now have the advantage",
+   "uz": "vaziyatni o'z foydasiga o'zgartirmoq",
+   "ru": "поменяться ролями, переломить ситуацию",
+   "ex": "In the second half, our team [turned the tables] and won."
+  },
+  {
+   "id": "start-from-scratch",
+   "topic": "change",
+   "idiom": "start from scratch",
+   "level": "B2",
+   "en": "start again from the very beginning",
+   "uz": "noldan boshlamoq",
+   "ru": "начать с нуля",
+   "ex": "I lost my notes and had to [start from scratch]."
+  }
+ ]
+}

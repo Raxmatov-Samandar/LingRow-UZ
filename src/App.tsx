@@ -37,6 +37,7 @@ const Stats      = named(() => import('@/pages/Stats'), 'Stats');
 const Vocabulary  = named(() => import('@/pages/Vocabulary'), 'Vocabulary');
 const VocabReview = named(() => import('@/pages/VocabReview'), 'VocabReview');
 const MemoryLab   = named(() => import('@/pages/MemoryLab'), 'MemoryLab');
+const Idioms      = named(() => import('@/pages/Idioms'), 'Idioms');
 const ErrorDNA        = named(() => import('@/pages/ErrorDNA'), 'ErrorDNA');
 const ErrorDiagnostic = named(() => import('@/pages/ErrorDiagnostic'), 'ErrorDiagnostic');
 const Profile    = named(() => import('@/pages/Profile'), 'Profile');
@@ -117,6 +118,7 @@ export default function App() {
           <Route path="/writing"     element={<Writing />} />
           <Route path="/vocabulary"      element={<Vocabulary />} />
           <Route path="/vocabulary/lab"    element={<MemoryLab />} />
+          <Route path="/vocabulary/idioms" element={<Idioms />} />
           <Route path="/vocabulary/review" element={<VocabReview />} />
           <Route path="/dna"             element={<ErrorDNA />} />
           <Route path="/dna/diagnostic"  element={<ErrorDiagnostic />} />

@@ -127,6 +127,11 @@ export function Vocabulary() {
 
           <MemoryLabButton />
           <ReviewButton />
+          <Link to="/vocabulary/idioms"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold border border-white/12 text-slate-200 hover:bg-white/[0.06] hover:-translate-y-0.5 transition">
+            <span className="text-base">💬</span>
+            <span>{t('idioms.title')}</span>
+          </Link>
           <span className="text-slate-600 mx-1">·</span>
 
           <div className="flex gap-1.5">
