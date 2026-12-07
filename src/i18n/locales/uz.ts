@@ -501,6 +501,8 @@ export const uz: Translation = {
   },
 
   floatingTutor: {
+    hide: "Tilmo'ni yashirish",
+    show: "Tilmo'ni qayta ko'rsatish",
     profName: 'Tilmo',
     profSub: 'Bal 9.0 IELTS murabbiyi',
     miniLessons: 'Darslar',

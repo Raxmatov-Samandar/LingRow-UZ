@@ -3,6 +3,7 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { useActivity, computeWeeklyStats } from '@/store/activity';
+import { useUi } from '@/store/ui';
 import { Mascot } from './Mascot';
 
 /**
@@ -18,9 +19,11 @@ export function FloatingTutor() {
   const events = useActivity(s => s.events);
   const log    = useActivity(s => s.log);
   const stats  = useMemo(() => computeWeeklyStats(events), [events]);
+  const hidden = useUi(s => s.tutorHidden);
+  const setHidden = useUi(s => s.setTutorHidden);
 
   // Hide on the tutor page + public/auth routes (those don't render AppShell anyway)
-  if (pathname.startsWith('/tutor')) return null;
+  if (pathname.startsWith('/tutor') || hidden) return null;
 
   function go(path: string, prompt?: string) {
     if (prompt) {
@@ -35,6 +38,22 @@ export function FloatingTutor() {
     <div className="book-patrol book-tutor-patrol fixed bottom-6 right-6 z-40 pointer-events-none" data-paused={open}>
       {/* Animated mascot */}
       <Mascot active={open} onClick={() => setOpen(o => !o)} />
+
+      {/* Dismiss: some users find the walking mascot distracting. Restorable from Profile. */}
+      <button
+        type="button"
+        onClick={(e) => { e.stopPropagation(); setOpen(false); setHidden(true); }}
+        aria-label={t('floatingTutor.hide')}
+        title={t('floatingTutor.hide')}
+        className="absolute -top-1 -right-1 lg:top-0 lg:right-0 z-10 pointer-events-auto w-6 h-6 rounded-full grid place-items-center
+                   bg-slate-900/85 border border-white/20 text-slate-300 shadow-md
+                   hover:text-white hover:bg-slate-800 transition active:scale-[0.92]
+                   focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cosmic-mint"
+      >
+        <svg viewBox="0 0 12 12" className="w-2.5 h-2.5" aria-hidden="true">
+          <path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+        </svg>
+      </button>
 
       {/* Quick-actions popover */}
       <AnimatePresence>

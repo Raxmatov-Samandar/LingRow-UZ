@@ -517,6 +517,8 @@ export const en = {
 
   // ──────────────── Floating Tutor (mascot popover) ────────────────
   floatingTutor: {
+    hide: "Hide Tilmo",
+    show: "Show Tilmo again",
     profName: 'Tilmo',
     profSub: 'Band 9.0 IELTS coach',
     miniLessons: 'Lessons',

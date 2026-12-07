@@ -4,6 +4,7 @@ import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { useAuth } from '@/store/auth';
+import { useUi } from '@/store/ui';
 import { isDevUser } from '@/lib/dev';
 import { EMAIL_SUPPORT, mailto } from '@/lib/contacts';
 import { parentApi } from '@/lib/api';
@@ -17,6 +18,8 @@ export function Profile() {
   const isDev = isDevUser(user);
   const navigate = useNavigate();
   const [farewell, setFarewell] = useState(false);
+  const tutorHidden = useUi(s => s.tutorHidden);
+  const setTutorHidden = useUi(s => s.setTutorHidden);
 
   return (
     <>
@@ -42,6 +45,11 @@ export function Profile() {
               {user?.role ? t(`role.${user.role}`) : ''} · {user?.plan ?? t('profile.free')}
             </p>
             <button className="mt-5 btn-ghost w-full" onClick={signOut}>{t('common.signOut')}</button>
+            {tutorHidden && (
+              <button className="mt-2 btn-ghost w-full text-xs" onClick={() => setTutorHidden(false)}>
+                {t('floatingTutor.show')}
+              </button>
+            )}
 
             {/* Help & legal links */}
             <div className="mt-5 pt-4 border-t border-white/8 flex flex-col gap-2 text-[12px]">

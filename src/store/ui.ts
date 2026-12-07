@@ -9,6 +9,9 @@ interface UiState {
   mobileNavOpen: boolean;
   toggleMobileNav: () => void;
   setMobileNav: (v: boolean) => void;
+  /** Floating Tilmo mascot dismissed with its X. Persisted; restored from Profile. */
+  tutorHidden: boolean;
+  setTutorHidden: (v: boolean) => void;
 }
 
 export const useUi = create<UiState>()(
@@ -21,10 +24,13 @@ export const useUi = create<UiState>()(
       mobileNavOpen: false,
       toggleMobileNav: () => set({ mobileNavOpen: !get().mobileNavOpen }),
       setMobileNav:    (v) => set({ mobileNavOpen: v }),
+
+      tutorHidden: false,
+      setTutorHidden: (v) => set({ tutorHidden: v }),
     }),
     {
       name: 'lr-ui',
-      partialize: (s) => ({ sidebarCollapsed: s.sidebarCollapsed }), // don't persist drawer
+      partialize: (s) => ({ sidebarCollapsed: s.sidebarCollapsed, tutorHidden: s.tutorHidden }), // don't persist drawer
     }
   )
 );

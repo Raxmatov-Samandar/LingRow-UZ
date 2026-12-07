@@ -498,6 +498,8 @@ export const ru: Translation = {
   },
 
   floatingTutor: {
+    hide: "Скрыть Тилмо",
+    show: "Снова показать Тилмо",
     profName: 'Tilmo',
     profSub: 'Тренер IELTS, Band 9.0',
     miniLessons: 'Уроки',
