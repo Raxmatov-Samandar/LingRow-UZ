@@ -235,6 +235,27 @@ export interface RetentionRow {
   online:          boolean;
 }
 
+/** One day of the pilot activity history (migration 0026, Asia/Tashkent days). */
+export interface PresenceDaySummary {
+  day:      string;   // YYYY-MM-DD
+  users:    number;
+  appUsers: number;
+  webUsers: number;
+}
+
+/** Who was active on a given day — first/last seen, ~minutes (heartbeats), platforms. */
+export interface PresenceDayRow {
+  userId:    string;
+  name:      string;
+  email:     string | null;
+  role:      UserRole | null;
+  firstSeen: string;
+  lastSeen:  string;
+  pings:     number;
+  platforms: string[];
+  online:    boolean;
+}
+
 /** One uploaded Listening audio file — stored in Supabase Storage + the
  *  listening_audio table, keyed by slot (matches the static /public/audio
  *  naming, e.g. 'c18-t1-p1') so real users on any device can hear it. */

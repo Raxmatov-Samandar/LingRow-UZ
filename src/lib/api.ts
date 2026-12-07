@@ -7,7 +7,7 @@ import type {
   User, Lesson, VocabWord, QuizQuestion, Badge, LeaderboardEntry,
   ParentChild, ParentalControls, DailyReport, UserRole,
   DiagnosticQuestion, DiagnosticAnswerCheck, DnaScores, ErrorCategory, ErrorCatalogEntry,
-  Subscription, Invoice, RetentionRow, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind,
+  Subscription, Invoice, RetentionRow, PresenceDaySummary, PresenceDayRow, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind,
   CambridgeBook, CambridgeBookPart, BookKind, TranscriptCue, OnboardingState,
   LessonTrack, IeltsSkill,
 } from '@/types';
@@ -684,6 +684,31 @@ export const admin = {
       lastActiveDate: r.last_active_date, activeToday: r.active_today,
       streak: r.streak, xp: r.xp,
       lastSeenAt: r.last_seen_at ?? null, online: r.online ?? false,
+    }));
+  },
+
+  /** Users per day for the last N days (migration 0026; admin-only on the server). */
+  async getPresenceHistory(days = 14): Promise<PresenceDaySummary[]> {
+    if (useMock) { await wait(); return []; }
+    const { data, error } = await supabase!.rpc('admin_presence_history', { p_days: days });
+    if (error) throw error;
+    return (data ?? []).map((r: { day: string; users: number; app_users: number; web_users: number }) => ({
+      day: r.day, users: r.users, appUsers: r.app_users, webUsers: r.web_users,
+    }));
+  },
+
+  /** Everyone active on one day (YYYY-MM-DD, Tashkent), latest first. */
+  async getPresenceDay(day: string): Promise<PresenceDayRow[]> {
+    if (useMock) { await wait(); return []; }
+    const { data, error } = await supabase!.rpc('admin_presence_day', { p_day: day });
+    if (error) throw error;
+    return (data ?? []).map((r: {
+      user_id: string; name: string; email: string | null; role: UserRole | null;
+      first_seen: string; last_seen: string; pings: number; platforms: string[] | null; online: boolean;
+    }) => ({
+      userId: r.user_id, name: r.name, email: r.email, role: r.role,
+      firstSeen: r.first_seen, lastSeen: r.last_seen, pings: r.pings,
+      platforms: r.platforms ?? [], online: r.online,
     }));
   },
 

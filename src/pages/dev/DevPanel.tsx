@@ -23,7 +23,7 @@ import { MediaPlayer } from '@/components/ui/MediaPlayer'
 import { admin, learning, isMockMode, siteSettings } from '@/lib/api'
 import { LOGIN_SCENES, isLoginScene, resolveScene, type LoginScene } from '@/components/login/seasons'
 import { detectMedia } from '@/lib/media'
-import type { RetentionRow, UserRole, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind, CambridgeBook, BookKind, TranscriptCue, LessonTrack, IeltsSkill } from '@/types'
+import type { RetentionRow, PresenceDaySummary, PresenceDayRow, UserRole, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind, CambridgeBook, BookKind, TranscriptCue, LessonTrack, IeltsSkill } from '@/types'
 import { IELTS_SKILLS, LESSON_TRACKS } from '@/lib/lessonTracks'
 
 type Tab = 'panels' | 'scene' | 'audio' | 'articles' | 'cambridge' | 'books' | 'dtm' | 'lessons' | 'stats' | 'retention'
@@ -1578,6 +1578,118 @@ function RetentionTab() {
           </div>
         )}
       </div>
+
+      <PresenceHistory />
+    </div>
+  )
+}
+
+// Kunlik tarix (migratsiya 0026): kim qaysi kuni kirgan — onlayndan chiqib ketganlar ham qoladi.
+const TZ = 'Asia/Tashkent'
+const historyColumns = 'minmax(125px,1fr) minmax(200px,1.4fr) 80px 70px 70px 70px 110px'
+const tashkentDay = (d: Date) => d.toLocaleDateString('en-CA', { timeZone: TZ })   // YYYY-MM-DD
+const tashkentTime = (iso: string) =>
+  new Date(iso).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' })
+
+function PresenceHistory() {
+  const { t, i18n } = useTranslation()
+  const [days, setDays] = useState<PresenceDaySummary[] | null>(null)
+  const [failed, setFailed] = useState(false)
+  const [day, setDay] = useState(() => tashkentDay(new Date()))
+  const [rows, setRows] = useState<PresenceDayRow[] | null>(null)
+  const today = tashkentDay(new Date())
+
+  // Kunlar ro'yxati va tanlangan kun; bugun tanlangan bo'lsa har 30 s jim yangilanadi.
+  useEffect(() => {
+    let cancelled = false
+    const load = () => Promise.all([admin.getPresenceHistory(14), admin.getPresenceDay(day)])
+      .then(([d, r]) => { if (!cancelled) { setDays(d); setRows(r); setFailed(false) } })
+      .catch(() => { if (!cancelled) setFailed(true) })
+    setRows(null)
+    load()
+    const id = window.setInterval(() => {
+      if (document.visibilityState === 'visible' && day === tashkentDay(new Date())) load()
+    }, RETENTION_REFRESH_MS)
+    return () => { cancelled = true; window.clearInterval(id) }
+  }, [day])
+
+  const dayLabel = (d: string) => d === today
+    ? t('dev.retention.history.today')
+    : new Date(`${d}T12:00:00`).toLocaleDateString(i18n.language, { day: 'numeric', month: 'short' })
+
+  return (
+    <div className="glass-panel p-5">
+      <h3 className="text-lg font-bold text-white">{t('dev.retention.history.title')}</h3>
+      <p className="text-xs text-slate-400 mt-1 leading-relaxed">{t('dev.retention.history.sub')}</p>
+
+      {failed ? (
+        <p className="text-xs text-amber-300 bg-amber-500/10 border border-amber-500/30 rounded-lg p-2.5 mt-3">
+          {t('dev.retention.history.notReady')}
+        </p>
+      ) : (
+        <>
+          <div className="flex gap-1.5 flex-wrap mt-3">
+            {(days ?? []).map(d => (
+              <button key={d.day} onClick={() => setDay(d.day)}
+                      title={`${t('dev.retention.history.app')} ${d.appUsers} · ${t('dev.retention.history.web')} ${d.webUsers}`}
+                      className={cn('px-3 py-1.5 rounded-full text-xs font-bold border transition active:scale-[0.97]',
+                        d.day === day
+                          ? 'bg-cosmic-mint/15 border-cosmic-mint/45 text-cosmic-mint'
+                          : d.users > 0
+                            ? 'border-white/15 text-slate-200 hover:bg-white/[0.05]'
+                            : 'border-white/5 text-slate-500 hover:bg-white/[0.03]')}>
+                {dayLabel(d.day)} · {d.users}
+              </button>
+            ))}
+          </div>
+
+          <div className="mt-4">
+            {rows === null ? (
+              <p className="text-xs text-slate-400 italic">…</p>
+            ) : rows.length === 0 ? (
+              <p className="text-xs text-slate-400 italic">{t('dev.retention.history.empty')}</p>
+            ) : (
+              <div className="overflow-x-auto">
+                <div className="flex flex-col gap-1.5 max-h-[480px] overflow-y-auto pr-1 min-w-[820px]">
+                  <div className="grid gap-2 text-[10px] uppercase tracking-wide text-slate-500 px-2 pb-2 border-b border-white/5"
+                       style={{ gridTemplateColumns: historyColumns }}>
+                    <span>{t('dev.retention.table.name')}</span>
+                    <span>Email</span>
+                    <span>{t('dev.retention.table.role')}</span>
+                    <span>{t('dev.retention.history.first')}</span>
+                    <span>{t('dev.retention.history.last')}</span>
+                    <span>{t('dev.retention.history.minutes')}</span>
+                    <span>{t('dev.retention.history.platform')}</span>
+                  </div>
+                  {rows.map(r => (
+                    <div key={r.userId}
+                         className="grid items-center gap-2 px-2 py-2 text-[12px] rounded-lg hover:bg-white/[0.04]"
+                         style={{ gridTemplateColumns: historyColumns }}>
+                      <span className="text-white break-words flex items-center gap-1.5">
+                        {r.online && day === today && <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0" aria-label={t('dev.retention.online')} />}
+                        {r.name}
+                      </span>
+                      <span className="text-white break-all">{r.email || '—'}</span>
+                      <span className="text-slate-300 capitalize">{r.role ?? '—'}</span>
+                      <span className="text-slate-300 tabular-nums">{tashkentTime(r.firstSeen)}</span>
+                      <span className="text-slate-300 tabular-nums">{tashkentTime(r.lastSeen)}</span>
+                      <span className="text-slate-300 tabular-nums">{r.pings > 0 ? `~${r.pings}` : '—'}</span>
+                      <span className="flex gap-1 flex-wrap">
+                        {r.platforms.length === 0 ? <span className="text-slate-500">—</span> : r.platforms.map(pl => (
+                          <span key={pl} className={cn('text-[10px] px-2 py-0.5 rounded-full border font-bold',
+                            pl === 'app' ? 'bg-sky-500/10 text-sky-300 border-sky-400/30' : 'bg-violet-500/10 text-violet-300 border-violet-400/30')}>
+                            {pl === 'app' ? t('dev.retention.history.app') : t('dev.retention.history.web')}
+                          </span>
+                        ))}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </>
+      )}
     </div>
   )
 }
