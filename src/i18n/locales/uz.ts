@@ -983,6 +983,7 @@ export const uz: Translation = {
         users: '{{n}} kishi',
         empty: "Bu kuni hech kim kirmagan.",
         notReady: "Tarix hali yo'q — 0026 migratsiyasini Supabase SQL Editor'da ishga tushiring.",
+        noAccess: "Tarixni yuklab bo'lmadi — ruxsat yo'q yoki sessiya eskirgan. Chiqib, admin akkaunt bilan qayta kiring.",
         first: 'Birinchi',
         last: 'Oxirgi',
         minutes: 'Daqiqa',

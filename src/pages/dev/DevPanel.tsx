@@ -1594,7 +1594,8 @@ const tashkentTime = (iso: string) =>
 function PresenceHistory() {
   const { t, i18n } = useTranslation()
   const [days, setDays] = useState<PresenceDaySummary[] | null>(null)
-  const [failed, setFailed] = useState(false)
+  // null — xato yo'q; aks holda serverning xato matni (migratsiya yo'qmi yoki ruxsat/sessiya muammosi).
+  const [failed, setFailed] = useState<string | null>(null)
   const [day, setDay] = useState(() => tashkentDay(new Date()))
   const [rows, setRows] = useState<PresenceDayRow[] | null>(null)
   const today = tashkentDay(new Date())
@@ -1603,8 +1604,10 @@ function PresenceHistory() {
   useEffect(() => {
     let cancelled = false
     const load = () => Promise.all([admin.getPresenceHistory(14), admin.getPresenceDay(day)])
-      .then(([d, r]) => { if (!cancelled) { setDays(d); setRows(r); setFailed(false) } })
-      .catch(() => { if (!cancelled) setFailed(true) })
+      .then(([d, r]) => { if (!cancelled) { setDays(d); setRows(r); setFailed(null) } })
+      .catch((e: { code?: string; message?: string }) => {
+        if (!cancelled) setFailed(`${e?.code ?? ''} ${e?.message ?? String(e)}`.trim())
+      })
     setRows(null)
     load()
     const id = window.setInterval(() => {
@@ -1624,7 +1627,10 @@ function PresenceHistory() {
 
       {failed ? (
         <p className="text-xs text-amber-300 bg-amber-500/10 border border-amber-500/30 rounded-lg p-2.5 mt-3">
-          {t('dev.retention.history.notReady')}
+          {/PGRST202|could not find the function|does not exist/i.test(failed)
+            ? t('dev.retention.history.notReady')
+            : t('dev.retention.history.noAccess')}
+          <span className="block mt-1 font-mono text-[11px] text-amber-200/70 break-all">{failed}</span>
         </p>
       ) : (
         <>

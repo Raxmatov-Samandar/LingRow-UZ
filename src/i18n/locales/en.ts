@@ -1003,6 +1003,7 @@ export const en = {
         users: '{{n}} users',
         empty: 'Nobody came in on this day.',
         notReady: 'No history yet — run migration 0026 in the Supabase SQL Editor.',
+        noAccess: "Couldn't load the history — no permission or the session has expired. Sign out and sign in again with the admin account.",
         first: 'First',
         last: 'Last',
         minutes: 'Minutes',
