@@ -84,7 +84,7 @@ export const en = {
   blocks: {
     title: 'Block practice',
     subtitle: 'Reading and Listening for curriculum blocks — taken on the website only.',
-    levelBeginner: 'Beginner (A1) — 12 blocks',
+    levelTitle: '{{level}} — {{n}} blocks',
     appNote: 'Each part has 5 questions; you need at least {{n}} correct to pass. Results are saved to your account and close the block in the mobile app.',
     doneCount: '{{done}} / {{total}} blocks done',
     loadError: 'Could not load your results. Check your connection.',

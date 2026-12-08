@@ -6,12 +6,13 @@
 // (generator: scripts/blocks/make_block_practice.py).
 // =============================================================================
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { useActivity } from '@/store/activity';
+import { useAuth } from '@/store/auth';
 import { useProgress } from '@/store/progress';
 import { blockPractice, type BlockPart, type BlockResult } from '@/lib/api';
 import { cn } from '@/lib/cn';
@@ -28,6 +29,9 @@ interface BlockData {
 
 const DATA = practice as { passMark: number; blocks: Record<string, BlockData> };
 const BLOCK_IDS = Object.keys(DATA.blocks).sort();
+/** Levels that have website practice, in curriculum order. */
+const LEVELS = (['beginner', 'elementary', 'intermediate', 'advanced'] as const)
+  .filter(l => BLOCK_IDS.some(id => DATA.blocks[id].level === l));
 const PARTS: BlockPart[] = ['reading', 'listening'];
 const PASS_XP = 20;
 
@@ -76,7 +80,12 @@ function BlockList() {
   const { t } = useTranslation();
   const { results, error } = useResults();
   const byKey = useMemo(() => new Map((results ?? []).map(r => [`${r.blockId}:${r.part}`, r])), [results]);
-  const doneBlocks = BLOCK_IDS.filter(id => PARTS.every(p => byKey.get(`${id}:${p}`)?.passed)).length;
+  const [params, setParams] = useSearchParams();
+  const userLevel = useAuth(s => s.onboarding.level);
+  // ?level= survives going into a block and back; otherwise open the learner's own level.
+  const level = LEVELS.find(l => l === params.get('level')) ?? LEVELS.find(l => l === userLevel) ?? LEVELS[0];
+  const ids = BLOCK_IDS.filter(id => DATA.blocks[id].level === level);
+  const doneBlocks = ids.filter(id => PARTS.every(p => byKey.get(`${id}:${p}`)?.passed)).length;
 
   return (
     <>
@@ -84,18 +93,28 @@ function BlockList() {
       <AppShell>
         <Topbar variant="banner" bannerEmoji="🧩" bannerTitle={t('blocks.title')} bannerSubtitle={t('blocks.subtitle')} />
         <section className="glass-panel p-5 sm:p-6 flex-1 min-h-0 overflow-auto">
+          <div className="flex flex-wrap gap-2 mb-4">
+            {LEVELS.map(l => (
+              <button key={l} type="button" aria-pressed={l === level}
+                onClick={() => setParams({ level: l }, { replace: true })}
+                className={cn('rounded-full px-4 py-1.5 text-sm border transition active:scale-[0.97]',
+                  l === level ? 'border-sky-400 bg-sky-400/20 text-white' : 'border-white/15 bg-white/5 text-slate-200 hover:bg-white/10')}>
+                {t(`onboarding.level.${l}`)}
+              </button>
+            ))}
+          </div>
           <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
             <div>
-              <h2 className="text-lg font-semibold text-white">{t('blocks.levelBeginner')}</h2>
+              <h2 className="text-lg font-semibold text-white">{t('blocks.levelTitle', { level: t(`onboarding.level.${level}`), n: ids.length })}</h2>
               <p className="text-sm text-slate-300">{t('blocks.appNote', { n: correctNeeded(5) })}</p>
             </div>
             <span className="text-sm text-slate-200 rounded-full bg-white/10 px-3 py-1">
-              {t('blocks.doneCount', { done: doneBlocks, total: BLOCK_IDS.length })}
+              {t('blocks.doneCount', { done: doneBlocks, total: ids.length })}
             </span>
           </div>
           {error && <p className="text-sm text-amber-300 mb-3">{t('blocks.loadError')}</p>}
           <div className="grid gap-3 grid-cols-1 lg:grid-cols-2">
-            {BLOCK_IDS.map(id => {
+            {ids.map(id => {
               const b = DATA.blocks[id];
               return (
                 <div key={id} className="crystal-card p-4 flex flex-col gap-3" data-testid={`block-${id}`}>
@@ -266,6 +285,7 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
   const log = useActivity(s => s.log);
   const addXp = useProgress(s => s.addXp);
   const block = DATA.blocks[blockId];
+  const listUrl = `/blocks?level=${block.level}`;
   const content = part === 'reading' ? block.reading : block.listening;
   const [questions] = useState(() => shuffledQuestions(content.questions));
   const [answers, setAnswers] = useState<(number | null)[]>(() => questions.map(() => null));
@@ -304,7 +324,7 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
                 bannerTitle={`${t('blocks.blockN', { n: blockNumber(blockId) })} · ${partLabel}`}
                 bannerSubtitle={block.topic} />
         <section className="glass-panel p-5 sm:p-6 flex-1 min-h-0 overflow-auto">
-          <button type="button" onClick={() => navigate('/blocks')}
+          <button type="button" onClick={() => navigate(listUrl)}
                   className="text-sm text-slate-300 hover:text-white mb-4">← {t('blocks.back')}</button>
 
           <div className="grid gap-5 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
@@ -384,7 +404,7 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
                       <button type="button" onClick={() => { setAnswers(questions.map(() => null)); setSubmitted(false); setSave('idle'); dialogue.stop(); }}
                         className="rounded-lg px-3 py-1.5 text-sm bg-white/10 hover:bg-white/15 text-white">{t('blocks.again')}</button>
                     )}
-                    <Link to="/blocks" className="rounded-lg px-3 py-1.5 text-sm bg-white/10 hover:bg-white/15 text-white">{t('blocks.back')}</Link>
+                    <Link to={listUrl} className="rounded-lg px-3 py-1.5 text-sm bg-white/10 hover:bg-white/15 text-white">{t('blocks.back')}</Link>
                   </div>
                 </div>
               )}

@@ -82,7 +82,7 @@ export const uz: Translation = {
   blocks: {
     title: 'Blok mashqlari',
     subtitle: "O'quv dasturi bloklari bo'yicha Reading va Listening — faqat saytda topshiriladi.",
-    levelBeginner: 'Beginner (A1) — 12 blok',
+    levelTitle: '{{level}} — {{n}} blok',
     appNote: "Har qismda 5 savol, o'tish uchun kamida {{n}} ta to'g'ri. Natija akkauntingizga yoziladi: mobil ilovada blok shu bilan yopiladi.",
     doneCount: '{{done}} / {{total}} blok tayyor',
     loadError: "Natijalarni yuklab bo'lmadi. Internetni tekshiring.",

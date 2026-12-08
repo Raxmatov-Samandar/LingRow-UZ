@@ -801,7 +801,7 @@
        "Salad"
       ],
       "correctIndex": 0,
-      "explanation": "\"...she wants to cook plov.\""
+      "explanation": "\"Malika wants to cook plov\""
      },
      {
       "id": "beg-06-r2",
@@ -1871,6 +1871,1966 @@
       ],
       "correctIndex": 0,
       "explanation": "\"My sister learned to cook a local dish...\""
+     }
+    ]
+   }
+  },
+  "ele-01": {
+   "level": "elementary",
+   "topic": "Odamlarni tasvirlash",
+   "reading": {
+    "title": "My two best friends",
+    "text": "I have two best friends, Kamila and Jamshid. They are very different. Kamila is tall and slim, and she has long, curly hair. She is friendly and funny, and she talks to everybody. She usually wears jeans, but today she is wearing a beautiful blue dress because it is her sister's wedding.\n\nJamshid is short and has straight black hair. He is quite shy, so he doesn't talk much, but he is very clever. He always helps me with my maths homework. He lives in Bukhara, but this month he is staying with his uncle in Tashkent.\n\nRight now we are all sitting at the same table. Kamila is telling a funny story, and Jamshid is smiling. I love my friends!",
+    "questions": [
+     {
+      "id": "ele-01-r1",
+      "prompt": "What is Kamila's hair like?",
+      "options": [
+       "Long and curly",
+       "Long and straight",
+       "Short and black"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"she has long, curly hair\""
+     },
+     {
+      "id": "ele-01-r2",
+      "prompt": "Why is Kamila wearing a dress today?",
+      "options": [
+       "It is her sister's wedding",
+       "It is her birthday",
+       "She wears dresses every day"
+      ],
+      "correctIndex": 0,
+      "explanation": "Odatda jinsi kiyadi, bugun esa \"it is her sister's wedding\"."
+     },
+     {
+      "id": "ele-01-r3",
+      "prompt": "What does Jamshid help the writer with?",
+      "options": [
+       "Maths homework",
+       "English homework",
+       "Cooking"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"He always helps me with my maths homework.\""
+     },
+     {
+      "id": "ele-01-r4",
+      "prompt": "Jamshid talks to everybody.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hammaga gapiradigan — Kamila. Jamshid uyatchan: \"he doesn't talk much\"."
+     },
+     {
+      "id": "ele-01-r5",
+      "prompt": "Jamshid is staying in Tashkent this month.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"this month he is staying with his uncle in Tashkent\" — vaqtinchalik holat, shuning uchun present continuous."
+     }
+    ]
+   },
+   "listening": {
+    "title": "Who is that man?",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "This is a great party! Who is that man near the window?"
+     },
+     {
+      "speaker": "B",
+      "text": "The tall man with the beard? That's Farrukh, my cousin."
+     },
+     {
+      "speaker": "A",
+      "text": "No, not him. The man in the white shirt. He's talking to your mother."
+     },
+     {
+      "speaker": "B",
+      "text": "Oh, that's Mr Aliev. He's our new neighbour."
+     },
+     {
+      "speaker": "A",
+      "text": "He looks very serious."
+     },
+     {
+      "speaker": "B",
+      "text": "He isn't really. He's very kind and he tells great jokes."
+     },
+     {
+      "speaker": "A",
+      "text": "What does he do?"
+     },
+     {
+      "speaker": "B",
+      "text": "He usually works in a bank, but this month he isn't working. He's writing a book."
+     },
+     {
+      "speaker": "A",
+      "text": "That's interesting! What is it about?"
+     },
+     {
+      "speaker": "B",
+      "text": "It's about the history of our city. Come on, let's talk to him."
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-01-l1",
+      "prompt": "Who is Farrukh?",
+      "options": [
+       "Her cousin",
+       "Her neighbour",
+       "Her brother"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"That's Farrukh, my cousin.\""
+     },
+     {
+      "id": "ele-01-l2",
+      "prompt": "What is Mr Aliev wearing?",
+      "options": [
+       "A white shirt",
+       "A black jacket",
+       "A blue shirt"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The man in the white shirt.\""
+     },
+     {
+      "id": "ele-01-l3",
+      "prompt": "What is Mr Aliev like?",
+      "options": [
+       "Kind and funny",
+       "Serious and quiet",
+       "Shy and lazy"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"He's very kind and he tells great jokes.\" Jiddiy — faqat ko'rinishi."
+     },
+     {
+      "id": "ele-01-l4",
+      "prompt": "Mr Aliev is working in the bank this month.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"this month he isn't working. He's writing a book.\""
+     },
+     {
+      "id": "ele-01-l5",
+      "prompt": "What is the book about?",
+      "options": [
+       "The history of the city",
+       "Banks and money",
+       "Great jokes"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It's about the history of our city.\""
+     }
+    ]
+   }
+  },
+  "ele-02": {
+   "level": "elementary",
+   "topic": "Sayohat va ta'til",
+   "reading": {
+    "title": "A holiday by the sea",
+    "text": "Last July my family and I went to Turkey. We flew from Tashkent to Antalya. The flight took about five hours, and I slept on the plane. When we got to the airport, we had a problem: my father's suitcase wasn't there! We waited for an hour, but it didn't come, so we took a taxi to the hotel.\n\nThe hotel was small, but it was very near the beach. Every morning we swam in the sea and ate fresh fruit for breakfast. On the third day the hotel receptionist phoned our room. She had good news: my father's suitcase was at reception!\n\nWe also went sightseeing in the old town with a guide, and I bought some presents for my friends. We came home after ten days. It was a wonderful holiday.",
+    "questions": [
+     {
+      "id": "ele-02-r1",
+      "prompt": "How did the family travel to Turkey?",
+      "options": [
+       "By plane",
+       "By train",
+       "By ferry"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"We flew from Tashkent to Antalya.\" — flew = fly fe'lining o'tgan zamoni."
+     },
+     {
+      "id": "ele-02-r2",
+      "prompt": "What was the problem at the airport?",
+      "options": [
+       "A suitcase wasn't there",
+       "The flight was late",
+       "There weren't any taxis"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"my father's suitcase wasn't there\""
+     },
+     {
+      "id": "ele-02-r3",
+      "prompt": "When did they get the suitcase back?",
+      "options": [
+       "On the third day",
+       "After an hour",
+       "After ten days"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"On the third day the hotel receptionist phoned our room.\""
+     },
+     {
+      "id": "ele-02-r4",
+      "prompt": "The hotel was far from the beach.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"it was very near the beach\""
+     },
+     {
+      "id": "ele-02-r5",
+      "prompt": "The writer bought presents for friends.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I bought some presents for my friends\" — bought = buy."
+     }
+    ]
+   },
+   "listening": {
+    "title": "At the hotel reception",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Good evening. Welcome to the Silk Road Hotel."
+     },
+     {
+      "speaker": "B",
+      "text": "Good evening. I have a reservation. My name is David Clark."
+     },
+     {
+      "speaker": "A",
+      "text": "Thank you, Mr Clark. Yes, a single room for three nights. Did you have a good journey?"
+     },
+     {
+      "speaker": "B",
+      "text": "Not really. I missed the morning train, so I came by bus."
+     },
+     {
+      "speaker": "A",
+      "text": "Oh dear. How long did it take?"
+     },
+     {
+      "speaker": "B",
+      "text": "Six hours! And the bus was full of passengers."
+     },
+     {
+      "speaker": "A",
+      "text": "I'm sorry to hear that. Can I see your passport, please?"
+     },
+     {
+      "speaker": "B",
+      "text": "Of course. Here you are. What time is breakfast?"
+     },
+     {
+      "speaker": "A",
+      "text": "From seven to ten, on the first floor. Your room is number 214."
+     },
+     {
+      "speaker": "B",
+      "text": "Thank you. Good night."
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-02-l1",
+      "prompt": "How many nights is Mr Clark staying?",
+      "options": [
+       "Three",
+       "Six",
+       "Two"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"a single room for three nights\""
+     },
+     {
+      "id": "ele-02-l2",
+      "prompt": "How did he travel?",
+      "options": [
+       "By bus",
+       "By train",
+       "By taxi"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I missed the morning train, so I came by bus.\""
+     },
+     {
+      "id": "ele-02-l3",
+      "prompt": "How long was the journey?",
+      "options": [
+       "Six hours",
+       "Seven hours",
+       "Three hours"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Six hours!\""
+     },
+     {
+      "id": "ele-02-l4",
+      "prompt": "Breakfast starts at seven.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"From seven to ten, on the first floor.\""
+     },
+     {
+      "id": "ele-02-l5",
+      "prompt": "Mr Clark had a good journey.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Not really.\" — poyezdga kechikkan, avtobus esa to'la edi."
+     }
+    ]
+   }
+  },
+  "ele-03": {
+   "level": "elementary",
+   "topic": "Hayot yo'li",
+   "reading": {
+    "title": "My grandmother's life",
+    "text": "My grandmother, Zulfiya, was born in a small village near Fergana in 1950. She had four brothers and no sisters. When she was a child, she walked three kilometres to school every day.\n\nIn 1968 she moved to Tashkent and studied at university. She wanted to be a doctor, and she graduated six years later. She met my grandfather at the hospital. He wasn't a doctor — he was her patient! They got married in 1976 and had three children.\n\nMy grandmother worked at the same hospital for more than thirty years. She retired a long time ago, but people in our street still ask her for help. Two months ago we had a big party for my grandparents' wedding anniversary. My grandmother told us stories about her childhood, and everybody listened.",
+    "questions": [
+     {
+      "id": "ele-03-r1",
+      "prompt": "Where was Zulfiya born?",
+      "options": [
+       "In a village near Fergana",
+       "In Tashkent",
+       "In a hospital in Fergana"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"was born in a small village near Fergana\""
+     },
+     {
+      "id": "ele-03-r2",
+      "prompt": "When did she graduate from university?",
+      "options": [
+       "In 1974",
+       "In 1968",
+       "In 1976"
+      ],
+      "correctIndex": 0,
+      "explanation": "1968-yilda boshladi va \"she graduated six years later\": 1968 + 6 = 1974."
+     },
+     {
+      "id": "ele-03-r3",
+      "prompt": "Who was her husband when they met?",
+      "options": [
+       "A patient",
+       "A doctor",
+       "A student"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"he was her patient\""
+     },
+     {
+      "id": "ele-03-r4",
+      "prompt": "Zulfiya had three sisters.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"She had four brothers and no sisters.\" Uchta — farzandlari."
+     },
+     {
+      "id": "ele-03-r5",
+      "prompt": "The family had a party two months ago.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Two months ago we had a big party\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "An interview with a chef",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Today we are talking to the chef Oliver Reed. Oliver, where were you born?"
+     },
+     {
+      "speaker": "B",
+      "text": "I was born in London, but I grew up in Scotland."
+     },
+     {
+      "speaker": "A",
+      "text": "When did you move there?"
+     },
+     {
+      "speaker": "B",
+      "text": "We moved when I was five. My father got a new job there."
+     },
+     {
+      "speaker": "A",
+      "text": "Did you go to university?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, I did, but I didn't finish. I studied law for one year and I hated it."
+     },
+     {
+      "speaker": "A",
+      "text": "So what did you do?"
+     },
+     {
+      "speaker": "B",
+      "text": "I got a job in a small restaurant. I washed the dishes!"
+     },
+     {
+      "speaker": "A",
+      "text": "And when did you open your own restaurant?"
+     },
+     {
+      "speaker": "B",
+      "text": "Eight years ago. My wife and I opened it together."
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-03-l1",
+      "prompt": "Where did Oliver grow up?",
+      "options": [
+       "In Scotland",
+       "In London",
+       "In Ireland"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I was born in London, but I grew up in Scotland.\""
+     },
+     {
+      "id": "ele-03-l2",
+      "prompt": "Why did the family move?",
+      "options": [
+       "His father got a new job",
+       "Oliver started university",
+       "They opened a restaurant"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"My father got a new job there.\""
+     },
+     {
+      "id": "ele-03-l3",
+      "prompt": "What did Oliver study at university?",
+      "options": [
+       "Law",
+       "Cooking",
+       "History"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I studied law for one year and I hated it.\""
+     },
+     {
+      "id": "ele-03-l4",
+      "prompt": "Oliver finished university.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Yes, I did, but I didn't finish.\""
+     },
+     {
+      "id": "ele-03-l5",
+      "prompt": "When did he open his restaurant?",
+      "options": [
+       "Eight years ago",
+       "Five years ago",
+       "One year ago"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Eight years ago.\""
+     }
+    ]
+   }
+  },
+  "ele-04": {
+   "level": "elementary",
+   "topic": "Oshxona va retseptlar",
+   "reading": {
+    "title": "Easy apple pancakes",
+    "text": "These pancakes are quick and easy, and you don't need many ingredients. For four people you need two eggs, a glass of milk, a cup of flour, one big apple, a little sugar and a little butter. You don't need much time: about twenty minutes.\n\nFirst, mix the eggs, milk and sugar in a bowl. Add the flour slowly and stir well. Next, chop the apple and put it in the bowl. Then put a little butter in a hot pan and pour in some of the mixture. Fry each pancake for two minutes on one side and one minute on the other side.\n\nEat the pancakes hot with a few nuts or some honey. Don't use a lot of sugar, because the apple is sweet. My children love them for breakfast on Sundays!",
+    "questions": [
+     {
+      "id": "ele-04-r1",
+      "prompt": "How many eggs do you need?",
+      "options": [
+       "Two",
+       "Four",
+       "One"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"two eggs\" — to'rt raqami odamlar soni: \"For four people\"."
+     },
+     {
+      "id": "ele-04-r2",
+      "prompt": "What do you do after you add the flour and stir?",
+      "options": [
+       "Chop the apple",
+       "Mix the eggs and milk",
+       "Eat the pancakes"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Next, chop the apple and put it in the bowl.\""
+     },
+     {
+      "id": "ele-04-r3",
+      "prompt": "How long do you fry one pancake?",
+      "options": [
+       "Three minutes",
+       "Two minutes",
+       "Twenty minutes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bir tomoni \"two minutes\", ikkinchi tomoni \"one minute\" — jami uch daqiqa."
+     },
+     {
+      "id": "ele-04-r4",
+      "prompt": "You need a lot of sugar for this recipe.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Don't use a lot of sugar, because the apple is sweet.\""
+     },
+     {
+      "id": "ele-04-r5",
+      "prompt": "You can eat the pancakes with honey.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"with a few nuts or some honey\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "Making soup together",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "I'm hungry. Let's make some vegetable soup."
+     },
+     {
+      "speaker": "B",
+      "text": "Good idea. How many potatoes have we got?"
+     },
+     {
+      "speaker": "A",
+      "text": "Only a few. Three, I think. But we've got a lot of carrots."
+     },
+     {
+      "speaker": "B",
+      "text": "That's fine. How much water do we need?"
+     },
+     {
+      "speaker": "A",
+      "text": "Two litres. Can you boil it in the big pan, please?"
+     },
+     {
+      "speaker": "B",
+      "text": "OK. And can I chop the onion?"
+     },
+     {
+      "speaker": "A",
+      "text": "No, I can do that. You can slice the carrots."
+     },
+     {
+      "speaker": "B",
+      "text": "Sure. Do we need any salt?"
+     },
+     {
+      "speaker": "A",
+      "text": "Yes, but only a little. And there isn't much pepper, so we need to buy some."
+     },
+     {
+      "speaker": "B",
+      "text": "I can go to the shop after lunch."
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-04-l1",
+      "prompt": "How many potatoes have they got?",
+      "options": [
+       "Three",
+       "Two",
+       "A lot"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Only a few. Three, I think.\""
+     },
+     {
+      "id": "ele-04-l2",
+      "prompt": "How much water do they need?",
+      "options": [
+       "Two litres",
+       "Three litres",
+       "One litre"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Two litres.\""
+     },
+     {
+      "id": "ele-04-l3",
+      "prompt": "What does the second speaker do with the carrots?",
+      "options": [
+       "Slices them",
+       "Boils them",
+       "Buys them"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"You can slice the carrots.\""
+     },
+     {
+      "id": "ele-04-l4",
+      "prompt": "They need a lot of salt.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Yes, but only a little.\""
+     },
+     {
+      "id": "ele-04-l5",
+      "prompt": "What do they need to buy?",
+      "options": [
+       "Pepper",
+       "Carrots",
+       "Salt"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"there isn't much pepper, so we need to buy some\""
+     }
+    ]
+   }
+  },
+  "ele-05": {
+   "level": "elementary",
+   "topic": "Shahar va qishloq",
+   "reading": {
+    "title": "City or village?",
+    "text": "Two years ago Sevara and her family moved from Tashkent to a village near the mountains. Her life is very different now.\n\n\"Our house here is bigger than our old flat, and it was cheaper,\" she says. \"The air is cleaner, and the nights are quieter. In the city I woke up at five because of the traffic. Here I wake up because of the birds!\"\n\nBut not everything is better. The village school is smaller, and the hospital is farther away. The buses are slower too, so the family needed a car. Sevara's son Aziz is fifteen. He thinks the city is more interesting than the village. \"There are more things to do in Tashkent,\" he says. \"But people here are friendlier. In the city I didn't know my neighbours. Here I know everybody.\"",
+    "questions": [
+     {
+      "id": "ele-05-r1",
+      "prompt": "What does Sevara say about the house in the village?",
+      "options": [
+       "It is bigger than the flat",
+       "It is smaller than the flat",
+       "It was more expensive than the flat"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Our house here is bigger than our old flat, and it was cheaper\""
+     },
+     {
+      "id": "ele-05-r2",
+      "prompt": "Why did Sevara wake up early in the city?",
+      "options": [
+       "Because of the traffic",
+       "Because of the birds",
+       "Because of her job"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"In the city I woke up at five because of the traffic.\" Qushlar — qishloqda."
+     },
+     {
+      "id": "ele-05-r3",
+      "prompt": "Why did the family need a car?",
+      "options": [
+       "The buses were slow",
+       "The school was small",
+       "The city was noisy"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The buses are slower too, so the family needed a car.\""
+     },
+     {
+      "id": "ele-05-r4",
+      "prompt": "Aziz thinks the village is more interesting than the city.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"He thinks the city is more interesting than the village.\""
+     },
+     {
+      "id": "ele-05-r5",
+      "prompt": "Aziz says people in the village are friendlier.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"But people here are friendlier.\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "Choosing a place for the weekend",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Let's go away this weekend. The lake or the mountains?"
+     },
+     {
+      "speaker": "B",
+      "text": "I like the lake. It's closer than the mountains."
+     },
+     {
+      "speaker": "A",
+      "text": "Yes, but it's more crowded. Last summer there were hundreds of people."
+     },
+     {
+      "speaker": "B",
+      "text": "That's true. Are the mountains more expensive?"
+     },
+     {
+      "speaker": "A",
+      "text": "No, the hotel there is cheaper. It's thirty dollars a night. The lake hotel is fifty."
+     },
+     {
+      "speaker": "B",
+      "text": "Really? And what about the weather?"
+     },
+     {
+      "speaker": "A",
+      "text": "It's colder in the mountains, so take a warm jacket."
+     },
+     {
+      "speaker": "B",
+      "text": "How long is the drive?"
+     },
+     {
+      "speaker": "A",
+      "text": "About two hours. The lake is only one hour away."
+     },
+     {
+      "speaker": "B",
+      "text": "OK, let's go to the mountains. I want a quieter place."
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-05-l1",
+      "prompt": "What is the problem with the lake?",
+      "options": [
+       "It is crowded",
+       "It is cold",
+       "It is far"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Yes, but it's more crowded.\""
+     },
+     {
+      "id": "ele-05-l2",
+      "prompt": "How much is the hotel in the mountains?",
+      "options": [
+       "$30 a night",
+       "$50 a night",
+       "$13 a night"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It's thirty dollars a night. The lake hotel is fifty.\""
+     },
+     {
+      "id": "ele-05-l3",
+      "prompt": "The mountains are closer than the lake.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ko'l yaqinroq: \"It's closer than the mountains.\""
+     },
+     {
+      "id": "ele-05-l4",
+      "prompt": "How long is the drive to the mountains?",
+      "options": [
+       "Two hours",
+       "One hour",
+       "Three hours"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"About two hours. The lake is only one hour away.\""
+     },
+     {
+      "id": "ele-05-l5",
+      "prompt": "Why do they choose the mountains?",
+      "options": [
+       "They want a quieter place",
+       "They want warmer weather",
+       "They want a shorter drive"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I want a quieter place.\""
+     }
+    ]
+   }
+  },
+  "ele-06": {
+   "level": "elementary",
+   "topic": "Dunyo rekordlari",
+   "reading": {
+    "title": "Amazing places on Earth",
+    "text": "Our planet is full of records. The highest mountain in the world is Mount Everest. It is about 8,849 metres high, and it is on the border between Nepal and China. The largest ocean is the Pacific. It is bigger than all the continents together!\n\nThe biggest hot desert is the Sahara in North Africa. Many people think it is the driest place on Earth, but that is not true. Parts of Antarctica are drier, and Antarctica is also the coldest and the windiest continent.\n\nThe smallest country in the world is Vatican City. It is inside Rome, the capital of Italy, and fewer than a thousand people live there. The deepest lake is Lake Baikal in Russia. It is more than 1,600 metres deep, and it is one of the oldest lakes in the world too.",
+    "questions": [
+     {
+      "id": "ele-06-r1",
+      "prompt": "Where is Mount Everest?",
+      "options": [
+       "On the border of Nepal and China",
+       "In the north of Africa",
+       "On an island in the Pacific"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"it is on the border between Nepal and China\""
+     },
+     {
+      "id": "ele-06-r2",
+      "prompt": "What is the largest ocean?",
+      "options": [
+       "The Pacific",
+       "The Atlantic",
+       "The Indian Ocean"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The largest ocean is the Pacific.\""
+     },
+     {
+      "id": "ele-06-r3",
+      "prompt": "Which continent is the windiest?",
+      "options": [
+       "Antarctica",
+       "Africa",
+       "Asia"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Antarctica is also the coldest and the windiest continent\""
+     },
+     {
+      "id": "ele-06-r4",
+      "prompt": "The Sahara is the driest place on Earth.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"that is not true\" — \"Parts of Antarctica are drier\"."
+     },
+     {
+      "id": "ele-06-r5",
+      "prompt": "Lake Baikal is the deepest lake in the world.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The deepest lake is Lake Baikal in Russia.\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "A geography quiz",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Are you ready for the quiz? Question one. What is the largest country in the world?"
+     },
+     {
+      "speaker": "B",
+      "text": "That's easy. It's Russia."
+     },
+     {
+      "speaker": "A",
+      "text": "Correct! Question two. What is the biggest island in the world?"
+     },
+     {
+      "speaker": "B",
+      "text": "Is it Australia?"
+     },
+     {
+      "speaker": "A",
+      "text": "No, sorry. Australia is a continent. The answer is Greenland."
+     },
+     {
+      "speaker": "B",
+      "text": "Oh no! OK, next question, please."
+     },
+     {
+      "speaker": "A",
+      "text": "Question three. What is the tallest animal in the world?"
+     },
+     {
+      "speaker": "B",
+      "text": "The giraffe! I saw one at the zoo last week."
+     },
+     {
+      "speaker": "A",
+      "text": "Well done! Last question. Which planet is the nearest to the Sun?"
+     },
+     {
+      "speaker": "B",
+      "text": "Mercury. That was the easiest question!"
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-06-l1",
+      "prompt": "What is the largest country?",
+      "options": [
+       "Russia",
+       "Australia",
+       "China"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It's Russia.\" — \"Correct!\""
+     },
+     {
+      "id": "ele-06-l2",
+      "prompt": "What is the biggest island?",
+      "options": [
+       "Greenland",
+       "Australia",
+       "Madagascar"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The answer is Greenland.\""
+     },
+     {
+      "id": "ele-06-l3",
+      "prompt": "Which question did the second speaker get wrong?",
+      "options": [
+       "Question two",
+       "Question one",
+       "Question three"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ikkinchi savolga Australia deb javob berdi: \"No, sorry.\""
+     },
+     {
+      "id": "ele-06-l4",
+      "prompt": "The second speaker saw a giraffe last week.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I saw one at the zoo last week.\""
+     },
+     {
+      "id": "ele-06-l5",
+      "prompt": "The second speaker thinks the last question was difficult.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"That was the easiest question!\""
+     }
+    ]
+   }
+  },
+  "ele-07": {
+   "level": "elementary",
+   "topic": "Rejalar",
+   "reading": {
+    "title": "Plans for Navruz",
+    "text": "Hi Emma,\n\nHow are you? I'm writing because I want to invite you to our Navruz celebration! Navruz is a traditional spring festival, and it is on the 21st of March.\n\nWe are going to have a big party in our garden. My aunts are coming on the 20th, and they are going to cook sumalak all night. It is a sweet dish, and it takes about twenty-four hours to make! My brother is going to play the guitar, and my little sisters are going to dance in national costumes. I'm not going to dance, because I'm terrible at it!\n\nIn the afternoon we are going to a concert in the park. It's free, so you don't need a ticket. Are you doing anything on that day? My father can meet you at the station.\n\nPlease don't bring a present. Just bring your camera!\n\nLove,\nShahnoza",
+    "questions": [
+     {
+      "id": "ele-07-r1",
+      "prompt": "Why is Shahnoza writing to Emma?",
+      "options": [
+       "To invite her to a celebration",
+       "To thank her for a present",
+       "To ask for a ticket"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I want to invite you to our Navruz celebration\""
+     },
+     {
+      "id": "ele-07-r2",
+      "prompt": "Who is going to cook sumalak?",
+      "options": [
+       "Shahnoza's aunts",
+       "Shahnoza's sisters",
+       "Shahnoza and Emma"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"My aunts are coming on the 20th, and they are going to cook sumalak all night.\""
+     },
+     {
+      "id": "ele-07-r3",
+      "prompt": "What is Shahnoza's brother going to do?",
+      "options": [
+       "Play the guitar",
+       "Dance in a costume",
+       "Meet Emma at the station"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"My brother is going to play the guitar\""
+     },
+     {
+      "id": "ele-07-r4",
+      "prompt": "Shahnoza is going to dance at the party.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'm not going to dance, because I'm terrible at it!\""
+     },
+     {
+      "id": "ele-07-r5",
+      "prompt": "The concert in the park is free.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It's free, so you don't need a ticket.\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "Are you free on Saturday?",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Hi, Rustam. What are you doing on Saturday?"
+     },
+     {
+      "speaker": "B",
+      "text": "In the morning I'm playing football. Why?"
+     },
+     {
+      "speaker": "A",
+      "text": "It's Lena's birthday. We're going to have a surprise party for her."
+     },
+     {
+      "speaker": "B",
+      "text": "Great! What time does it start?"
+     },
+     {
+      "speaker": "A",
+      "text": "At six o'clock, at my flat. Lena is coming at half past six, so don't be late!"
+     },
+     {
+      "speaker": "B",
+      "text": "OK. Are you going to make a cake?"
+     },
+     {
+      "speaker": "A",
+      "text": "No, I'm going to buy one. But can you bring some drinks?"
+     },
+     {
+      "speaker": "B",
+      "text": "Sure. And what about a present?"
+     },
+     {
+      "speaker": "A",
+      "text": "We're all going to give her one big present. It's a new bike."
+     },
+     {
+      "speaker": "B",
+      "text": "Wow! She's going to love it."
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-07-l1",
+      "prompt": "What is Rustam doing on Saturday morning?",
+      "options": [
+       "Playing football",
+       "Buying a cake",
+       "Riding a bike"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"In the morning I'm playing football.\""
+     },
+     {
+      "id": "ele-07-l2",
+      "prompt": "What time is Lena coming?",
+      "options": [
+       "At 6:30",
+       "At 6:00",
+       "At 7:30"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Lena is coming at half past six\" — mehmonlar esa soat 6 da."
+     },
+     {
+      "id": "ele-07-l3",
+      "prompt": "What is Rustam going to bring?",
+      "options": [
+       "Drinks",
+       "A cake",
+       "A bike"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"can you bring some drinks?\" — \"Sure.\""
+     },
+     {
+      "id": "ele-07-l4",
+      "prompt": "The first speaker is going to make a cake.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"No, I'm going to buy one.\""
+     },
+     {
+      "id": "ele-07-l5",
+      "prompt": "Lena knows about the party.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bu kutilmagan bazm: \"a surprise party for her\"."
+     }
+    ]
+   }
+  },
+  "ele-08": {
+   "level": "elementary",
+   "topic": "Bashorat va va'dalar",
+   "reading": {
+    "title": "Life in 2050",
+    "text": "What will life be like in 2050? We asked three students.\n\nMalika, 14: \"I think robots will do all the boring jobs at home. They will clean, cook and wash the dishes. But they won't be our friends, because machines don't have feelings.\"\n\nSardor, 15: \"All cars will be electric, and they will drive without people. The air in our cities will be cleaner, and there will probably be fewer accidents. I don't think people will live on other planets. It will be too expensive.\"\n\nDiana, 13: \"Students won't carry heavy books. Everybody will have a small smart device. But I don't think computers will take the place of teachers. A good teacher understands you, and a computer doesn't. And I will definitely still read paper books. I promise!\"",
+    "questions": [
+     {
+      "id": "ele-08-r1",
+      "prompt": "What does Malika think robots will do?",
+      "options": [
+       "Clean and cook",
+       "Be our friends",
+       "Teach students"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"They will clean, cook and wash the dishes.\""
+     },
+     {
+      "id": "ele-08-r2",
+      "prompt": "What does Sardor say about cities?",
+      "options": [
+       "The air will be cleaner",
+       "There will be more accidents",
+       "There won't be any cars"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The air in our cities will be cleaner\""
+     },
+     {
+      "id": "ele-08-r3",
+      "prompt": "Why won't people live on other planets, in Sardor's opinion?",
+      "options": [
+       "It will be too expensive",
+       "It will be too dangerous",
+       "It will be too far"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It will be too expensive.\""
+     },
+     {
+      "id": "ele-08-r4",
+      "prompt": "Diana thinks computers will take the place of teachers.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I don't think computers will take the place of teachers.\""
+     },
+     {
+      "id": "ele-08-r5",
+      "prompt": "Diana will still read paper books in the future.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I will definitely still read paper books\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "A problem with a laptop",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Hello, Computer Centre. How can I help you?"
+     },
+     {
+      "speaker": "B",
+      "text": "Hi. My laptop is very slow, and the internet doesn't work."
+     },
+     {
+      "speaker": "A",
+      "text": "How old is it?"
+     },
+     {
+      "speaker": "B",
+      "text": "It's about four years old."
+     },
+     {
+      "speaker": "A",
+      "text": "OK. Bring it here and I'll look at it today."
+     },
+     {
+      "speaker": "B",
+      "text": "Great. Will it be expensive?"
+     },
+     {
+      "speaker": "A",
+      "text": "No, it won't. It'll probably be about twenty dollars."
+     },
+     {
+      "speaker": "B",
+      "text": "And when will it be ready? I have an online exam on Friday."
+     },
+     {
+      "speaker": "A",
+      "text": "Don't worry. It'll be ready on Thursday afternoon. I promise."
+     },
+     {
+      "speaker": "B",
+      "text": "Thank you! I'll be there in half an hour."
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-08-l1",
+      "prompt": "What is the problem?",
+      "options": [
+       "The laptop is slow",
+       "The laptop is lost",
+       "The phone doesn't work"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"My laptop is very slow, and the internet doesn't work.\""
+     },
+     {
+      "id": "ele-08-l2",
+      "prompt": "How old is the laptop?",
+      "options": [
+       "About four years old",
+       "About two years old",
+       "About twenty years old"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It's about four years old.\""
+     },
+     {
+      "id": "ele-08-l3",
+      "prompt": "The repair will be expensive.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"No, it won't. It'll probably be about twenty dollars.\""
+     },
+     {
+      "id": "ele-08-l4",
+      "prompt": "When will the laptop be ready?",
+      "options": [
+       "On Thursday",
+       "On Friday",
+       "Today"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It'll be ready on Thursday afternoon.\" Juma kuni — imtihon."
+     },
+     {
+      "id": "ele-08-l5",
+      "prompt": "The customer has an exam on Friday.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I have an online exam on Friday.\""
+     }
+    ]
+   }
+  },
+  "ele-09": {
+   "level": "elementary",
+   "topic": "Sog'liq",
+   "reading": {
+    "title": "Ask Doctor Karim",
+    "text": "Dear Doctor Karim,\nI am a student and I work on my computer for eight hours a day. In the evening I always have a headache, and my neck and back hurt. I also sleep badly. What should I do?\nBobur, 19\n\nDear Bobur,\nYou should take a break every hour. Stand up, walk around the room and move your shoulders. You shouldn't look at a screen before bed, because it is bad for your sleep. Read a book instead. You should also drink more water: many headaches start because people don't drink enough.\n\nYou don't have to go to the gym, but you should walk for thirty minutes every day. Don't take medicine for your headache every day. If you still have pain after two weeks, you have to see a doctor. Perhaps you need glasses!\nDoctor Karim",
+    "questions": [
+     {
+      "id": "ele-09-r1",
+      "prompt": "What is Bobur's problem?",
+      "options": [
+       "His head, neck and back hurt",
+       "He has a fever and a cough",
+       "His knee and foot hurt"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I always have a headache, and my neck and back hurt\""
+     },
+     {
+      "id": "ele-09-r2",
+      "prompt": "What should Bobur do every hour?",
+      "options": [
+       "Take a break",
+       "Take some medicine",
+       "Read a book"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"You should take a break every hour.\""
+     },
+     {
+      "id": "ele-09-r3",
+      "prompt": "What shouldn't he do before bed?",
+      "options": [
+       "Look at a screen",
+       "Drink water",
+       "Read a book"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"You shouldn't look at a screen before bed\""
+     },
+     {
+      "id": "ele-09-r4",
+      "prompt": "Bobur has to go to the gym.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"You don't have to go to the gym\" — don't have to = shart emas."
+     },
+     {
+      "id": "ele-09-r5",
+      "prompt": "He has to see a doctor if he still has pain after two weeks.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"If you still have pain after two weeks, you have to see a doctor.\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "At the doctor's",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Good morning. What's the matter?"
+     },
+     {
+      "speaker": "B",
+      "text": "I feel terrible, doctor. I have a cough and a fever."
+     },
+     {
+      "speaker": "A",
+      "text": "When did it start?"
+     },
+     {
+      "speaker": "B",
+      "text": "On Monday. At first I only had a headache."
+     },
+     {
+      "speaker": "A",
+      "text": "Does your stomach hurt?"
+     },
+     {
+      "speaker": "B",
+      "text": "No, it doesn't. But I'm very tired."
+     },
+     {
+      "speaker": "A",
+      "text": "I see. You have a bad cold. You should stay in bed and drink hot tea."
+     },
+     {
+      "speaker": "B",
+      "text": "Do I have to take any medicine?"
+     },
+     {
+      "speaker": "A",
+      "text": "Yes. Take this medicine twice a day, after meals. And you shouldn't go to work for three days."
+     },
+     {
+      "speaker": "B",
+      "text": "All right. Thank you, doctor."
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-09-l1",
+      "prompt": "What is wrong with the patient?",
+      "options": [
+       "A bad cold",
+       "A stomach problem",
+       "A broken arm"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"You have a bad cold.\""
+     },
+     {
+      "id": "ele-09-l2",
+      "prompt": "When did the problem start?",
+      "options": [
+       "On Monday",
+       "Three days ago",
+       "This morning"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"On Monday. At first I only had a headache.\""
+     },
+     {
+      "id": "ele-09-l3",
+      "prompt": "The patient's stomach hurts.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Does your stomach hurt?\" — \"No, it doesn't.\""
+     },
+     {
+      "id": "ele-09-l4",
+      "prompt": "How often should the patient take the medicine?",
+      "options": [
+       "Twice a day",
+       "Once a day",
+       "Three times a day"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Take this medicine twice a day, after meals.\""
+     },
+     {
+      "id": "ele-09-l5",
+      "prompt": "The patient should stay at home for three days.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"you shouldn't go to work for three days\""
+     }
+    ]
+   }
+  },
+  "ele-10": {
+   "level": "elementary",
+   "topic": "Tajribalar",
+   "reading": {
+    "title": "The woman who loves adventure",
+    "text": "Nargiza Yusupova is only twenty-eight, but she has already had a very exciting life. She has visited thirty-two countries, and she has climbed mountains on four continents. She has slept in a tent in the jungle, and she has swum with sharks!\n\n\"People ask me, 'Have you ever been afraid?'\" she says. \"Of course I have! Two years ago I was in a cave in Mexico, and my light stopped working. I sat in the dark for three hours before my friends found me. I was very scared, but I survived.\"\n\nThere are some things Nargiza has never done. \"I've never been to Australia,\" she says, \"and I've never learned to drive! My mother thinks I'm crazy. She has never left Uzbekistan, but she has read all my travel stories.\"",
+    "questions": [
+     {
+      "id": "ele-10-r1",
+      "prompt": "How many countries has Nargiza visited?",
+      "options": [
+       "Thirty-two",
+       "Twenty-eight",
+       "Four"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"She has visited thirty-two countries\" — 28 uning yoshi."
+     },
+     {
+      "id": "ele-10-r2",
+      "prompt": "What happened in the cave in Mexico?",
+      "options": [
+       "Her light stopped working",
+       "She saw a shark",
+       "She lost her tent"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"my light stopped working\""
+     },
+     {
+      "id": "ele-10-r3",
+      "prompt": "What has Nargiza never done?",
+      "options": [
+       "Learned to drive",
+       "Slept in the jungle",
+       "Climbed a mountain"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I've never learned to drive\""
+     },
+     {
+      "id": "ele-10-r4",
+      "prompt": "Nargiza has been to Australia.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I've never been to Australia\""
+     },
+     {
+      "id": "ele-10-r5",
+      "prompt": "Her mother has read all her travel stories.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"she has read all my travel stories\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "Have you ever...?",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Have you ever slept in a tent, Tom?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, I have. Many times. I love camping. Have you?"
+     },
+     {
+      "speaker": "A",
+      "text": "No, never. I'm afraid of wild animals."
+     },
+     {
+      "speaker": "B",
+      "text": "I've camped in the mountains ten times, and I've never seen a dangerous animal!"
+     },
+     {
+      "speaker": "A",
+      "text": "Really? What's the most exciting thing you've ever done?"
+     },
+     {
+      "speaker": "B",
+      "text": "I climbed a volcano in Italy last year. It was amazing."
+     },
+     {
+      "speaker": "A",
+      "text": "Wow! Was it difficult?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, it took seven hours. Listen, we're going hiking on Sunday. Do you want to come?"
+     },
+     {
+      "speaker": "A",
+      "text": "Do I have to sleep in a tent?"
+     },
+     {
+      "speaker": "B",
+      "text": "No, don't worry. We're coming home in the evening."
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-10-l1",
+      "prompt": "Why has the first speaker never slept in a tent?",
+      "options": [
+       "She is afraid of wild animals",
+       "She doesn't have a tent",
+       "She doesn't like mountains"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"No, never. I'm afraid of wild animals.\""
+     },
+     {
+      "id": "ele-10-l2",
+      "prompt": "Tom has seen dangerous animals in the mountains.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I've never seen a dangerous animal\""
+     },
+     {
+      "id": "ele-10-l3",
+      "prompt": "What did Tom do in Italy?",
+      "options": [
+       "He climbed a volcano",
+       "He camped in a forest",
+       "He explored a cave"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I climbed a volcano in Italy last year.\""
+     },
+     {
+      "id": "ele-10-l4",
+      "prompt": "How long did it take?",
+      "options": [
+       "Seven hours",
+       "Ten hours",
+       "Two days"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Yes, it took seven hours.\""
+     },
+     {
+      "id": "ele-10-l5",
+      "prompt": "They are coming home on Sunday evening.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yakshanba kungi sayr: \"We're coming home in the evening.\""
+     }
+    ]
+   }
+  },
+  "ele-11": {
+   "level": "elementary",
+   "topic": "Ish va kasblar",
+   "reading": {
+    "title": "From bank to kitchen",
+    "text": "Timur Saidov is the chef at a popular restaurant in Samarkand, but he hasn't always worked in a kitchen. After university he got a job as an accountant in a bank. The salary was good and his colleagues were nice, but he didn't enjoy sitting at a desk all day.\n\n\"I wanted to do something with my hands,\" he says. \"I've always loved cooking. So in 2019 I left the bank and started work as a waiter. My parents weren't happy!\"\n\nTimur learned quickly, and after two years he became a chef. He has worked at the same restaurant since then. \"I earn less money than before, and I have to work at weekends,\" he says, \"but I've never wanted to go back. Now I'd like to open my own cafe. I've already found the perfect place.\"",
+    "questions": [
+     {
+      "id": "ele-11-r1",
+      "prompt": "What was Timur's first job after university?",
+      "options": [
+       "Accountant",
+       "Waiter",
+       "Chef"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"he got a job as an accountant in a bank\""
+     },
+     {
+      "id": "ele-11-r2",
+      "prompt": "Why did he leave the bank?",
+      "options": [
+       "He didn't enjoy sitting at a desk",
+       "His salary was too low",
+       "His colleagues weren't nice"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"he didn't enjoy sitting at a desk all day\" — maosh va hamkasblar yaxshi edi."
+     },
+     {
+      "id": "ele-11-r3",
+      "prompt": "What does Timur want to do now?",
+      "options": [
+       "Open his own cafe",
+       "Go back to the bank",
+       "Study at university"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Now I'd like to open my own cafe.\""
+     },
+     {
+      "id": "ele-11-r4",
+      "prompt": "Timur earns more money now than at the bank.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I earn less money than before\""
+     },
+     {
+      "id": "ele-11-r5",
+      "prompt": "Timur has to work at weekends.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I have to work at weekends\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "A job at a hotel",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Good morning, Ms Karimova. Why do you want to work at our hotel?"
+     },
+     {
+      "speaker": "B",
+      "text": "I like meeting people, and I want to use my English."
+     },
+     {
+      "speaker": "A",
+      "text": "Have you ever worked as a receptionist?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, I have. I worked at a small hotel in Khiva last summer."
+     },
+     {
+      "speaker": "A",
+      "text": "Did you like it?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, very much. But I didn't like working at night."
+     },
+     {
+      "speaker": "A",
+      "text": "Don't worry. Here the shift is from eight to four. Do you speak any other languages?"
+     },
+     {
+      "speaker": "B",
+      "text": "I speak Russian, and I've started learning French."
+     },
+     {
+      "speaker": "A",
+      "text": "Excellent. Our staff have to wear a uniform. Is that all right?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, of course. When can I start?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-11-l1",
+      "prompt": "What job does Ms Karimova want?",
+      "options": [
+       "Receptionist",
+       "Waiter",
+       "Teacher"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Have you ever worked as a receptionist?\" — suhbat mehmonxona qabulxonasidagi ish haqida."
+     },
+     {
+      "id": "ele-11-l2",
+      "prompt": "When did she work in Khiva?",
+      "options": [
+       "Last summer",
+       "Last winter",
+       "Two years ago"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I worked at a small hotel in Khiva last summer.\""
+     },
+     {
+      "id": "ele-11-l3",
+      "prompt": "What didn't she like?",
+      "options": [
+       "Working at night",
+       "Meeting people",
+       "Wearing a uniform"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I didn't like working at night\""
+     },
+     {
+      "id": "ele-11-l4",
+      "prompt": "The shift at this hotel finishes at four.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Here the shift is from eight to four.\""
+     },
+     {
+      "id": "ele-11-l5",
+      "prompt": "The staff at this hotel can wear any clothes.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Our staff have to wear a uniform.\""
+     }
+    ]
+   }
+  },
+  "ele-12": {
+   "level": "elementary",
+   "topic": "Email va telefon",
+   "reading": {
+    "title": "An email to a teacher",
+    "text": "To: Ms Wilson\nSubject: Saturday's class\n\nDear Ms Wilson,\n\nI am sorry, but I can't come to class this Saturday. My sister is getting married, and I have to help her and my parents.\n\nI would like to do the homework before Monday. Could you send it to me by email, please? I have finished my essay about my city, and I have attached it to this message. My friend Laylo read it and helped me with the spelling, but I would like to know your opinion too.\n\nI would also like to ask you about the speaking exam. Is it on the 15th or the 16th? My classmates and I aren't sure. You can reply to this email or call me on my mobile after five o'clock.\n\nThank you for your help.\n\nYours sincerely,\nMadina Tosheva",
+    "questions": [
+     {
+      "id": "ele-12-r1",
+      "prompt": "Why can't Madina come to class?",
+      "options": [
+       "Her sister is getting married",
+       "She is ill",
+       "She has an exam"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"My sister is getting married\""
+     },
+     {
+      "id": "ele-12-r2",
+      "prompt": "What has Madina attached to the email?",
+      "options": [
+       "Her essay",
+       "Her homework for Monday",
+       "A photo of her city"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I have finished my essay about my city, and I have attached it to this message.\""
+     },
+     {
+      "id": "ele-12-r3",
+      "prompt": "Who helped Madina with the spelling?",
+      "options": [
+       "Laylo",
+       "Ms Wilson",
+       "Her sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"My friend Laylo read it and helped me with the spelling\""
+     },
+     {
+      "id": "ele-12-r4",
+      "prompt": "Madina knows the date of the speaking exam.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Is it on the 15th or the 16th? My classmates and I aren't sure.\""
+     },
+     {
+      "id": "ele-12-r5",
+      "prompt": "Ms Wilson can call Madina after five o'clock.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"call me on my mobile after five o'clock\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "Can I leave a message?",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Good afternoon, Star Travel. How can I help you?"
+     },
+     {
+      "speaker": "B",
+      "text": "Hello. I'd like to speak to Mr Brown, please."
+     },
+     {
+      "speaker": "A",
+      "text": "I'm sorry, he's in a meeting. Would you like to leave a message?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, please. This is Anna Petrova. He sent me an email yesterday, but I can't open the attachment."
+     },
+     {
+      "speaker": "A",
+      "text": "OK, I'll tell him. Would you like him to call you?"
+     },
+     {
+      "speaker": "B",
+      "text": "No, thank you. I'd like him to send me the tickets again. It's urgent."
+     },
+     {
+      "speaker": "A",
+      "text": "Of course. Can you give me your email address?"
+     },
+     {
+      "speaker": "B",
+      "text": "He has it, but my phone number is new. It's 555 0182."
+     },
+     {
+      "speaker": "A",
+      "text": "555 0182. Thank you. I'll give him your message at three o'clock."
+     },
+     {
+      "speaker": "B",
+      "text": "Thank you very much. Goodbye."
+     }
+    ],
+    "questions": [
+     {
+      "id": "ele-12-l1",
+      "prompt": "Why can't Mr Brown answer the phone?",
+      "options": [
+       "He is in a meeting",
+       "He is on holiday",
+       "He is at lunch"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'm sorry, he's in a meeting.\""
+     },
+     {
+      "id": "ele-12-l2",
+      "prompt": "What is Anna's problem?",
+      "options": [
+       "She can't open the attachment",
+       "She didn't receive an email",
+       "She lost her phone"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I can't open the attachment\""
+     },
+     {
+      "id": "ele-12-l3",
+      "prompt": "What would Anna like Mr Brown to do?",
+      "options": [
+       "Send the tickets again",
+       "Call her back",
+       "Change the meeting"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'd like him to send me the tickets again.\" Qo'ng'iroq kerak emas: \"No, thank you.\""
+     },
+     {
+      "id": "ele-12-l4",
+      "prompt": "Anna has a new phone number.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"my phone number is new\""
+     },
+     {
+      "id": "ele-12-l5",
+      "prompt": "Mr Brown will get the message at five o'clock.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'll give him your message at three o'clock.\""
      }
     ]
    }

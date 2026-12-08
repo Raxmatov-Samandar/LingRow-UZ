@@ -10,6 +10,8 @@ import json
 import os
 import re
 
+from blocks_elementary import BLOCKS as ELEMENTARY  # Beginner bloklari shu faylning o'zida
+
 TF = ["True", "False"]
 
 # block_id -> reading/listening
@@ -214,7 +216,7 @@ BLOCKS = {
     "She doesn't need any rice. After that she goes to the market."
    ),
    "questions": [
-    ("What does Malika want to cook?", ["Plov", "Soup", "Salad"], "\"...she wants to cook plov.\""),
+    ("What does Malika want to cook?", ["Plov", "Soup", "Salad"], "\"Malika wants to cook plov\""),
     ("What is NOT in the kitchen?", ["Meat", "Rice", "Oil"], "\"...there isn't any meat.\""),
     ("How many kilos of carrots does she need?", ["Two", "One", "Three"], "\"...two kilos of carrots.\""),
     ("She needs to buy rice.", TF[::-1], "\"She doesn't need any rice.\""),
@@ -471,6 +473,11 @@ BLOCKS = {
  },
 }
 
+BLOCKS.update(ELEMENTARY)
+
+# Daraja -> (Reading so'zlari, Listening satrlari) chegaralari.
+LIMITS = {"beginner": ((50, 95), (6, 10)), "elementary": ((105, 160), (9, 12))}
+
 PASS_MARK = 0.7  # o'quv dasturi bloki testi bilan bir xil (curriculum.json passMark)
 
 
@@ -478,11 +485,15 @@ def norm(s):
     return re.sub(r"\W+", " ", s.lower()).strip()
 
 
-def qs(block, part, items):
+def qs(block, part, items, source):
     out = []
     for i, (p, opts, ex) in enumerate(items, 1):
         assert len(opts) >= 2 and len(set(opts)) == len(opts), (block, part, p)
         assert ex.strip(), (block, part, p)
+        # Izohdagi iqtibos matnda aynan bo'lishi kerak ("..." — tushirib qoldirilgan joy).
+        for quote in re.findall(r'"([^"]+)"', ex):
+            for piece in quote.split("..."):
+                assert norm(piece) in norm(source), (block, part, p, piece)
         out.append({"id": f"{block}-{part[0]}{i}", "prompt": p, "options": opts, "correctIndex": 0, "explanation": ex})
     return out
 
@@ -498,26 +509,27 @@ for bid, d in BLOCKS.items():
     r, l = d["reading"], d["listening"]
     assert len(r["questions"]) == 5 and len(l["questions"]) == 5, bid
     words = len(r["text"].split())
-    assert 50 <= words <= 95, (bid, "reading so'zlari", words)
-    assert 6 <= len(l["lines"]) <= 10 and all(s in ("A", "B") for s, _ in l["lines"]), bid
+    (wmin, wmax), (lmin, lmax) = LIMITS[topics[bid][0]]
+    assert wmin <= words <= wmax, (bid, "reading so'zlari", words)
+    assert lmin <= len(l["lines"]) <= lmax and all(s in ("A", "B") for s, _ in l["lines"]), bid
     # To'g'ri/Noto'g'ri savollarda ikkalasi ham uchrasin (hammasi "True" bo'lib qolmasin).
     tf = [q[1][0] for q in r["questions"] + l["questions"] if len(q[1]) == 2]
     assert "True" in tf and "False" in tf, (bid, tf)
     out["blocks"][bid] = {
         "level": topics[bid][0],
         "topic": topics[bid][1],
-        "reading": {"title": r["title"], "text": r["text"], "questions": qs(bid, "reading", r["questions"])},
+        "reading": {"title": r["title"], "text": r["text"], "questions": qs(bid, "reading", r["questions"], r["text"])},
         "listening": {
             "title": l["title"],
             "lines": [{"speaker": s, "text": t} for s, t in l["lines"]],
-            "questions": qs(bid, "listening", l["questions"]),
+            "questions": qs(bid, "listening", l["questions"], " ".join(t for _, t in l["lines"])),
         },
     }
 
 os.makedirs(os.path.join(root, "src", "data", "blocks"), exist_ok=True)
-json.dump(out, open(os.path.join(root, "src", "data", "blocks", "practice.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+json.dump(out, open(os.path.join(root, "src", "data", "blocks", "practice.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 
 # Mobil ilova uchun faqat ro'yxat (matn va savollarsiz).
 manifest = {"passMark": PASS_MARK, "parts": ["reading", "listening"], "blocks": sorted(out["blocks"])}
-json.dump(manifest, open(os.path.join(root, "..", "lingrow_flutter", "assets", "data", "block_practice.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+json.dump(manifest, open(os.path.join(root, "..", "lingrow_flutter", "assets", "data", "block_practice.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 print(len(out["blocks"]), "blok:", ", ".join(sorted(out["blocks"])))
