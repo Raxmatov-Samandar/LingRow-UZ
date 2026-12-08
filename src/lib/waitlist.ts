@@ -1,6 +1,6 @@
 // =============================================================================
 // Android app waitlist — public sign-up (/app) and the Dev Panel list.
-// Table and join_waitlist(): supabase/migrations/0028_app_waitlist.sql
+// Table and join_waitlist(): supabase/migrations/0028_app_waitlist.sql, badge: 0029
 // =============================================================================
 import { supabase } from '@/lib/supabase'
 import { isMockMode } from '@/lib/api'
@@ -17,6 +17,10 @@ export interface WaitlistRow {
   lang: string
   source: string | null
   invited_at: string | null
+  /** One of the first 100 places. */
+  founding: boolean
+  /** When the person got the "Birinchi a'zo" badge in the app. */
+  badge_at: string | null
   created_at: string
 }
 
@@ -36,7 +40,8 @@ export const waitlist = {
         ? rows.map(r => (r === old ? { ...r, wants_test: r.wants_test || v.wantsTest } : r))
         : [{
             id: crypto.randomUUID(), email, name: v.name.trim(), goal: v.goal, wants_test: v.wantsTest,
-            lang: v.lang, source: v.source, invited_at: null, created_at: new Date().toISOString(),
+            lang: v.lang, source: v.source, invited_at: null,
+            founding: rows.filter(r => r.founding).length < 100, badge_at: null, created_at: new Date().toISOString(),
           }, ...rows])
       return
     }

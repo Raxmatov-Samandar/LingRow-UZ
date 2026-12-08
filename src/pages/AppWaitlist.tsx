@@ -48,6 +48,17 @@ export function AppWaitlist() {
                   </li>
                 ))}
               </ul>
+              <section className="mt-6 max-w-xl rounded-2xl border border-cosmic-mint/40 bg-cosmic-mint/10 p-4 flex gap-4">
+                <img src="/images/app/badge.webp" width={192} height={192} alt="" className="h-16 w-16 shrink-0" />
+                <div className="min-w-0 text-sm text-slate-200">
+                  <h2 className="text-base font-extrabold text-white">{t('waitlist.bonus.title')}</h2>
+                  <ul className="mt-1.5 space-y-1 list-disc pl-4">
+                    <li>{t('waitlist.bonus.badge')}</li>
+                    <li>{t('waitlist.bonus.premium')}</li>
+                  </ul>
+                  <p className="mt-2 text-[13px] text-slate-300">{t('waitlist.bonus.note')}</p>
+                </div>
+              </section>
               <div className="mt-8 hidden lg:block"><Phones /></div>
             </div>
 
@@ -120,6 +131,7 @@ function WaitlistForm() {
         <CircleCheck size={44} className="mx-auto text-cosmic-mint" aria-hidden />
         <h2 className="mt-3 text-2xl font-extrabold text-white">{t('waitlist.done.title')}</h2>
         <p className="mt-2 text-sm text-slate-300 leading-relaxed">{t(wantsTest ? 'waitlist.done.test' : 'waitlist.done.wait')}</p>
+        <p className="mt-3 text-sm text-slate-300 leading-relaxed">{t('waitlist.done.bonus')}</p>
       </div>
     )
   }
