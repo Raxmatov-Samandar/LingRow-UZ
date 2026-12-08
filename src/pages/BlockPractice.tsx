@@ -52,8 +52,10 @@ function shuffle<T>(xs: T[]): T[] {
 function shuffledQuestions(qs: PracticeQuestion[]) {
   return qs.map(q => {
     const correct = q.options[q.correctIndex];
-    // True/False keeps its natural order.
-    const options = q.options.length === 2 && q.options.includes('True') ? ['True', 'False'] : shuffle(q.options);
+    // True / False (/ Not given) keeps its natural order.
+    const options = q.options.includes('True')
+      ? ['True', 'False', 'Not given'].filter(o => q.options.includes(o))
+      : shuffle(q.options);
     return { ...q, options, correctIndex: options.indexOf(correct) };
   });
 }

@@ -3834,6 +3834,2876 @@
      }
     ]
    }
+  },
+  "int-01": {
+   "level": "intermediate",
+   "topic": "Shaxsiyat va munosabatlar",
+   "reading": {
+    "title": "Twenty years of friendship",
+    "text": "Dilnoza and Kate have been writing to each other since they were eleven years old. They met online through a school project, when Dilnoza's class in Samarkand was looking for pen friends in England. Most of the other students stopped after a few months, but these two have been sharing their lives for twenty years.\n\nThey are very different people. Kate is confident and ambitious. She runs her own company and loves speaking in public. Dilnoza describes herself as sensitive and a little shy. \"Kate always says what she thinks,\" she explains. \"At first I thought she was rude, but then I understood that she was just being honest. Now that is the thing I respect most about her.\"\n\nKate says that Dilnoza is the most patient person she knows. \"When I argue with someone at work, I write to Dilnoza before I do anything else. She never tells me what I want to hear. She asks questions, and after that I usually see my own mistakes.\"\n\nSurprisingly, they have met only three times. For the last two months they have been planning a fourth meeting: a trip along the Silk Road with their families. \"We trust each other completely,\" says Kate. \"But we have never travelled together, so this will be the real test!\"",
+    "questions": [
+     {
+      "id": "int-01-r1",
+      "prompt": "How did Dilnoza and Kate meet?",
+      "options": [
+       "Through a school project",
+       "On a trip along the Silk Road",
+       "At Kate's company",
+       "At a university in England"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"They met online through a school project\""
+     },
+     {
+      "id": "int-01-r2",
+      "prompt": "What did Dilnoza think of Kate at first?",
+      "options": [
+       "She was rude",
+       "She was shy",
+       "She was selfish",
+       "She was patient"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"At first I thought she was rude\" — keyin buning halollik ekanini tushungan."
+     },
+     {
+      "id": "int-01-r3",
+      "prompt": "What does Kate do when she has an argument at work?",
+      "options": [
+       "She writes to Dilnoza first",
+       "She leaves the office",
+       "She speaks to her family",
+       "She says sorry immediately"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I write to Dilnoza before I do anything else\""
+     },
+     {
+      "id": "int-01-r4",
+      "prompt": "Dilnoza always tells Kate what she wants to hear.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"She never tells me what I want to hear.\" U savollar beradi."
+     },
+     {
+      "id": "int-01-r5",
+      "prompt": "They have already travelled together.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"we have never travelled together\" — sayohat hali rejada."
+     }
+    ]
+   },
+   "listening": {
+    "title": "The new flatmate",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Hi, Jack! How long have you been living in the new flat?"
+     },
+     {
+      "speaker": "B",
+      "text": "Since September, so about three months. I'm sharing it with a guy called Martin."
+     },
+     {
+      "speaker": "A",
+      "text": "And how is he? Do you get on well?"
+     },
+     {
+      "speaker": "B",
+      "text": "Mostly, yes. He's really generous. He cooks for everybody and never asks for money."
+     },
+     {
+      "speaker": "A",
+      "text": "That sounds perfect! So what's the problem?"
+     },
+     {
+      "speaker": "B",
+      "text": "Well, he isn't very reliable. He's been promising to fix the shower for six weeks."
+     },
+     {
+      "speaker": "A",
+      "text": "Six weeks! Have you talked to him about it?"
+     },
+     {
+      "speaker": "B",
+      "text": "I've tried, but he's quite sensitive. Last time he went to his room and didn't speak to me all evening."
+     },
+     {
+      "speaker": "A",
+      "text": "Maybe you should write him a polite message. Some people find that easier."
+     },
+     {
+      "speaker": "B",
+      "text": "That's not a bad idea. I don't want to argue with him. I really like him."
+     },
+     {
+      "speaker": "A",
+      "text": "And if he still does nothing, call a repair company and share the bill."
+     },
+     {
+      "speaker": "B",
+      "text": "Good thinking. I'll send him a message tonight."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-01-l1",
+      "prompt": "How long has Jack been living in the flat?",
+      "options": [
+       "About three months",
+       "Six weeks",
+       "Since the summer",
+       "About a year"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Since September, so about three months.\" Olti hafta — dush haqidagi va'da."
+     },
+     {
+      "id": "int-01-l2",
+      "prompt": "What does Jack like about Martin?",
+      "options": [
+       "He is generous",
+       "He is reliable",
+       "He is quiet",
+       "He is tidy"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"He's really generous.\""
+     },
+     {
+      "id": "int-01-l3",
+      "prompt": "What has Martin been promising to do?",
+      "options": [
+       "Fix the shower",
+       "Pay the rent",
+       "Cook dinner",
+       "Find a new flat"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"He's been promising to fix the shower for six weeks.\""
+     },
+     {
+      "id": "int-01-l4",
+      "prompt": "Martin reacted badly when Jack talked to him.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"he went to his room and didn't speak to me all evening\""
+     },
+     {
+      "id": "int-01-l5",
+      "prompt": "What will Jack do first?",
+      "options": [
+       "Send Martin a message",
+       "Call a repair company",
+       "Move to another flat",
+       "Fix the shower himself"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'll send him a message tonight.\" Usta chaqirish — faqat bu yordam bermasa."
+     }
+    ]
+   }
+  },
+  "int-02": {
+   "level": "intermediate",
+   "topic": "Ta'lim",
+   "reading": {
+    "title": "How to survive exam season",
+    "text": "Every year thousands of students make the same mistake: they start to revise a week before the exam and try to learn everything at once. If you do this, you will probably forget most of it as soon as you leave the exam room. Here is some better advice from university tutors.\n\nFirst, make a realistic plan. Write down all your subjects and decide which ones are the most difficult for you. If you study the hardest subject in the morning, you will have more energy for it. Don't plan more than six hours a day. Unless you rest, your brain won't remember new information.\n\nSecond, test yourself. Many students read their notes again and again, but this is not very effective. Close the book and write down everything you remember. As soon as you finish, check what you missed. It feels harder than reading, and that is exactly why it works.\n\nThird, study with other people, but choose them carefully. If you can explain a topic to a friend, you really understand it. However, a study group won't help you if you spend the whole time chatting.\n\nFinally, sleep well the night before. Students who stay up all night often fail questions that they knew the day before. One bad grade is not the end of the world: most courses let you take the exam again.",
+    "questions": [
+     {
+      "id": "int-02-r1",
+      "prompt": "What common mistake does the writer describe?",
+      "options": [
+       "Starting to revise too late",
+       "Studying too many hours every day",
+       "Choosing the wrong subjects",
+       "Working without a tutor"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"they start to revise a week before the exam and try to learn everything at once\""
+     },
+     {
+      "id": "int-02-r2",
+      "prompt": "When should you study the hardest subject?",
+      "options": [
+       "In the morning",
+       "In the evening",
+       "The night before the exam",
+       "After six hours of work"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"If you study the hardest subject in the morning, you will have more energy for it.\""
+     },
+     {
+      "id": "int-02-r3",
+      "prompt": "What does the writer say about reading notes again and again?",
+      "options": [
+       "It is not very effective",
+       "It is the best way to learn",
+       "It is harder than a test",
+       "It only works in groups"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"this is not very effective\" — yaxshirog'i o'zini sinash."
+     },
+     {
+      "id": "int-02-r4",
+      "prompt": "Your brain will remember new information even if you don't rest.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Unless you rest, your brain won't remember new information.\" — unless = agar ...masa."
+     },
+     {
+      "id": "int-02-r5",
+      "prompt": "Most courses let students take a failed exam again.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"most courses let you take the exam again\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "Talking to a tutor",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Come in, Aziza. You wanted to talk about next year?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes. I'd like to apply for a scholarship to study in Germany."
+     },
+     {
+      "speaker": "A",
+      "text": "Excellent. What do you need for the application?"
+     },
+     {
+      "speaker": "B",
+      "text": "An essay, two letters from my lecturers and a language certificate."
+     },
+     {
+      "speaker": "A",
+      "text": "And when is the deadline?"
+     },
+     {
+      "speaker": "B",
+      "text": "The first of March. But I won't get the certificate unless I take the test in January."
+     },
+     {
+      "speaker": "A",
+      "text": "Then book the test today. If you wait until next week, there won't be any places."
+     },
+     {
+      "speaker": "B",
+      "text": "OK. And could you write one of the letters for me?"
+     },
+     {
+      "speaker": "A",
+      "text": "Of course. As soon as you send me your essay, I'll start the letter. I need to know what you've written."
+     },
+     {
+      "speaker": "B",
+      "text": "I've only written the introduction so far."
+     },
+     {
+      "speaker": "A",
+      "text": "That's fine. Send me the first version by Friday and don't worry if it isn't perfect."
+     },
+     {
+      "speaker": "B",
+      "text": "Thank you so much, Professor."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-02-l1",
+      "prompt": "What does Aziza want to do?",
+      "options": [
+       "Study in Germany",
+       "Teach German",
+       "Change her course",
+       "Become a lecturer"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'd like to apply for a scholarship to study in Germany.\""
+     },
+     {
+      "id": "int-02-l2",
+      "prompt": "When does she have to take the language test?",
+      "options": [
+       "In January",
+       "In March",
+       "On Friday",
+       "Next week"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I won't get the certificate unless I take the test in January\". Mart — ariza muddati."
+     },
+     {
+      "id": "int-02-l3",
+      "prompt": "Why should she book the test today?",
+      "options": [
+       "There won't be any places later",
+       "The price will go up",
+       "The tutor is leaving",
+       "The deadline is tomorrow"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"If you wait until next week, there won't be any places.\""
+     },
+     {
+      "id": "int-02-l4",
+      "prompt": "What does the professor need before he starts the letter?",
+      "options": [
+       "Her essay",
+       "Her certificate",
+       "Her exam results",
+       "A letter from another lecturer"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"As soon as you send me your essay, I'll start the letter.\""
+     },
+     {
+      "id": "int-02-l5",
+      "prompt": "Aziza has already finished her essay.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I've only written the introduction so far.\""
+     }
+    ]
+   }
+  },
+  "int-03": {
+   "level": "intermediate",
+   "topic": "Ish dunyosi",
+   "reading": {
+    "title": "Welcome to BrightStep!",
+    "text": "Dear new team member,\n\nCongratulations on your new position! Please read this information carefully before your first day.\n\nOur working hours are flexible. You don't have to arrive at nine o'clock: you can start at any time between eight and ten, but everyone has to be in the office from ten to three. You may work from home one day a week after your first three months. During those three months you must work in the office so that your manager can support you.\n\nYou don't have to wear formal clothes, except when you meet clients. On those days, please wear a jacket.\n\nYou must wear your ID card at all times inside the building. If you lose it, you have to tell the security desk on the same day. You must not share your password with anyone, even with people in your own department.\n\nIf you are ill, you have to call your manager before nine in the morning. A text message is not enough. You don't have to bring a doctor's note unless you are away for more than three days.\n\nFinally, every new employee has to complete a safety course in the first week. It takes two hours and you can do it online.\n\nWe look forward to working with you!\nThe HR Department",
+    "questions": [
+     {
+      "id": "int-03-r1",
+      "prompt": "When must every employee be in the office?",
+      "options": [
+       "From ten to three",
+       "From eight to ten",
+       "From nine to five",
+       "From nine to three"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"everyone has to be in the office from ten to three\""
+     },
+     {
+      "id": "int-03-r2",
+      "prompt": "When can a new employee start working from home?",
+      "options": [
+       "After three months",
+       "From the first week",
+       "After the safety course",
+       "After three days"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"You may work from home one day a week after your first three months.\""
+     },
+     {
+      "id": "int-03-r3",
+      "prompt": "What should you do if you are ill?",
+      "options": [
+       "Call your manager before nine",
+       "Send a text message",
+       "Visit the security desk",
+       "Bring a doctor's note the same day"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"you have to call your manager before nine in the morning\" — SMS yetarli emas."
+     },
+     {
+      "id": "int-03-r4",
+      "prompt": "You must wear a jacket every day.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"You don't have to wear formal clothes, except when you meet clients.\""
+     },
+     {
+      "id": "int-03-r5",
+      "prompt": "You can tell your password to a colleague in your department.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"You must not share your password with anyone\" — must not = taqiq."
+     }
+    ]
+   },
+   "listening": {
+    "title": "A job interview",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Thank you for coming, Mr Nazarov. Tell me, why did you apply for this position?"
+     },
+     {
+      "speaker": "B",
+      "text": "I've worked as an assistant for three years, and now I'm ready for more responsibility."
+     },
+     {
+      "speaker": "A",
+      "text": "I see. What was the most difficult part of your last job?"
+     },
+     {
+      "speaker": "B",
+      "text": "The deadlines. We often had to finish a report in one day."
+     },
+     {
+      "speaker": "A",
+      "text": "And how did you manage that?"
+     },
+     {
+      "speaker": "B",
+      "text": "I made a list every morning and did the most important task first."
+     },
+     {
+      "speaker": "A",
+      "text": "Good. In this job you'd have to travel twice a month. Is that a problem?"
+     },
+     {
+      "speaker": "B",
+      "text": "Not at all. Do I have to have a driving licence?"
+     },
+     {
+      "speaker": "A",
+      "text": "No, you don't. The team usually travels by train. But you must speak good English, because most of our clients are from abroad."
+     },
+     {
+      "speaker": "B",
+      "text": "That's fine. I used English every day in my last job."
+     },
+     {
+      "speaker": "A",
+      "text": "Great. We'll need a reference from your last manager. Can you send it by Wednesday?"
+     },
+     {
+      "speaker": "B",
+      "text": "Of course. When will I hear from you?"
+     },
+     {
+      "speaker": "A",
+      "text": "We have two more candidates to see, so probably at the end of next week."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-03-l1",
+      "prompt": "Why does Mr Nazarov want this job?",
+      "options": [
+       "He wants more responsibility",
+       "He wants to travel more",
+       "He lost his last job",
+       "He wants to learn English"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"now I'm ready for more responsibility\""
+     },
+     {
+      "id": "int-03-l2",
+      "prompt": "What was difficult in his last job?",
+      "options": [
+       "The deadlines",
+       "The travelling",
+       "The clients",
+       "The language"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The deadlines. We often had to finish a report in one day.\""
+     },
+     {
+      "id": "int-03-l3",
+      "prompt": "What is necessary for the new job?",
+      "options": [
+       "Good English",
+       "A driving licence",
+       "A university degree",
+       "His own car"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"you must speak good English\" — haydovchilik guvohnomasi shart emas."
+     },
+     {
+      "id": "int-03-l4",
+      "prompt": "The team usually travels by train.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The team usually travels by train.\""
+     },
+     {
+      "id": "int-03-l5",
+      "prompt": "What does Mr Nazarov have to send by Wednesday?",
+      "options": [
+       "A reference",
+       "A report",
+       "A list of clients",
+       "A contract"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"We'll need a reference from your last manager.\""
+     }
+    ]
+   }
+  },
+  "int-04": {
+   "level": "intermediate",
+   "topic": "Hikoyalar",
+   "reading": {
+    "title": "The man on the night train",
+    "text": "It was raining when I got on the night train to Bukhara. I had bought my ticket weeks before, so I was surprised when I found an old man in my seat. He was sleeping, and he was holding a small wooden box. I didn't want to wake him, so I sat down opposite him and opened my book.\n\nAt about midnight I woke up. I had fallen asleep while I was reading. The train had stopped in the middle of nowhere, and the old man had gone. But the box was still there, on the seat, with a piece of paper under it. On the paper someone had written my name.\n\nMy hands were shaking when I opened the box. Inside there was a silver watch, and I recognised it immediately. It had belonged to my grandfather. He had lost it on this same train forty years earlier, and he had told us the story many times before he died.\n\nI ran to find the conductor and described the old man to him. He listened carefully and then shook his head. \"Nobody has sat in that seat tonight,\" he said. \"I checked the tickets myself.\"\n\nEventually the train began to move again. I put the watch to my ear. It was working perfectly.",
+    "questions": [
+     {
+      "id": "int-04-r1",
+      "prompt": "Why was the writer surprised at the beginning?",
+      "options": [
+       "Someone was sitting in the writer's seat",
+       "The train was late",
+       "The ticket was very expensive",
+       "The train was empty"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I was surprised when I found an old man in my seat\""
+     },
+     {
+      "id": "int-04-r2",
+      "prompt": "What had happened before the writer woke up at midnight?",
+      "options": [
+       "The old man had gone",
+       "The conductor had taken the box",
+       "The writer had opened the box",
+       "The train had arrived in Bukhara"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The train had stopped in the middle of nowhere, and the old man had gone.\" — past perfect: bundan oldin bo'lgan."
+     },
+     {
+      "id": "int-04-r3",
+      "prompt": "Who had owned the watch?",
+      "options": [
+       "The writer's grandfather",
+       "The conductor",
+       "The old man's father",
+       "The writer"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It had belonged to my grandfather.\""
+     },
+     {
+      "id": "int-04-r4",
+      "prompt": "The grandfather had lost the watch on the same train.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"He had lost it on this same train forty years earlier\""
+     },
+     {
+      "id": "int-04-r5",
+      "prompt": "The conductor remembered the old man.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Nobody has sat in that seat tonight\" — konduktor hech kimni ko'rmagan."
+     }
+    ]
+   },
+   "listening": {
+    "title": "The worst day of the holiday",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "You look tired, Ben. How was Spain?"
+     },
+     {
+      "speaker": "B",
+      "text": "Wonderful, until the last day. You won't believe what happened."
+     },
+     {
+      "speaker": "A",
+      "text": "Go on, tell me!"
+     },
+     {
+      "speaker": "B",
+      "text": "We were having lunch near the beach when my phone rang. It was the airline. They had changed the time of our flight."
+     },
+     {
+      "speaker": "A",
+      "text": "Oh no. To a later time?"
+     },
+     {
+      "speaker": "B",
+      "text": "No, to an earlier one! We had only two hours, and we hadn't packed our suitcases."
+     },
+     {
+      "speaker": "A",
+      "text": "So what did you do?"
+     },
+     {
+      "speaker": "B",
+      "text": "We ran back to the hotel, threw everything into the bags and jumped in a taxi. And while we were driving to the airport, I realised I had left my passport in the hotel room."
+     },
+     {
+      "speaker": "A",
+      "text": "You're joking! Did you go back?"
+     },
+     {
+      "speaker": "B",
+      "text": "We didn't have time. But the receptionist had already found it, and she sent it to the airport with another taxi."
+     },
+     {
+      "speaker": "A",
+      "text": "What a kind woman! So you caught the plane?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, we were the last people on board. I sent her some flowers when I got home."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-04-l1",
+      "prompt": "What were they doing when the phone rang?",
+      "options": [
+       "Having lunch",
+       "Packing their suitcases",
+       "Swimming in the sea",
+       "Driving to the airport"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"We were having lunch near the beach when my phone rang.\""
+     },
+     {
+      "id": "int-04-l2",
+      "prompt": "What had the airline done?",
+      "options": [
+       "Moved the flight to an earlier time",
+       "Moved the flight to a later time",
+       "Cancelled the flight",
+       "Lost their suitcases"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"No, to an earlier one!\""
+     },
+     {
+      "id": "int-04-l3",
+      "prompt": "Where had Ben left his passport?",
+      "options": [
+       "In the hotel room",
+       "In the taxi",
+       "On the beach",
+       "At the airport"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I had left my passport in the hotel room\""
+     },
+     {
+      "id": "int-04-l4",
+      "prompt": "Ben went back to the hotel to get his passport.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"We didn't have time.\" Pasportni qabulxona xodimi taksida yuborgan."
+     },
+     {
+      "id": "int-04-l5",
+      "prompt": "They caught their plane.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Yes, we were the last people on board.\""
+     }
+    ]
+   }
+  },
+  "int-05": {
+   "level": "intermediate",
+   "topic": "Texnologiya",
+   "reading": {
+    "title": "What happens to your old phone?",
+    "text": "Millions of smartphones are sold every year, and most of them are replaced after only two or three years. But what happens to the old ones? Many are simply left in a drawer at home. Some are thrown away with the rubbish, which is dangerous, because batteries can start a fire. Others are sent to a recycling centre.\n\nAt the centre, the phones are first checked by hand. If a phone still works, all the data is deleted, the software is updated, and the phone is sold again at a lower price. Phones that cannot be repaired are taken apart. The battery is removed first, because it needs special care. Then the glass, plastic and metal are separated by machines. Small amounts of gold, silver and copper are found inside every phone, and these metals are used to make new gadgets.\n\nIn the past, very few phones were recycled, because people were worried about their photos and passwords. They did not know how to delete them safely. Today, most phones have a simple option that removes everything in a few minutes.\n\nSo before you buy a new phone, ask yourself a question: do I really need it? A new battery costs much less than a new phone, and it is usually fitted in under an hour. If you do need a new one, don't leave the old one in a drawer.",
+    "questions": [
+     {
+      "id": "int-05-r1",
+      "prompt": "Why is it dangerous to throw phones away with the rubbish?",
+      "options": [
+       "The batteries can start a fire",
+       "The glass can cut people",
+       "Other people can read your messages",
+       "The metals can be stolen"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"batteries can start a fire\""
+     },
+     {
+      "id": "int-05-r2",
+      "prompt": "What is done first when a phone cannot be repaired?",
+      "options": [
+       "The battery is removed",
+       "The software is updated",
+       "The glass is separated",
+       "It is sold at a lower price"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The battery is removed first, because it needs special care.\""
+     },
+     {
+      "id": "int-05-r3",
+      "prompt": "Why were few phones recycled in the past?",
+      "options": [
+       "People were worried about their data",
+       "There were no recycling centres",
+       "Old phones had no valuable metals",
+       "Recycling was too expensive"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"people were worried about their photos and passwords\""
+     },
+     {
+      "id": "int-05-r4",
+      "prompt": "Gold is found inside every phone.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Small amounts of gold, silver and copper are found inside every phone\""
+     },
+     {
+      "id": "int-05-r5",
+      "prompt": "The writer thinks everyone should buy a new phone every two years.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "Muallif so'raydi: \"do I really need it?\" va batareyani almashtirish arzonroq deydi."
+     }
+    ]
+   },
+   "listening": {
+    "title": "A call to technical support",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Technical support, Daniel speaking. How can I help?"
+     },
+     {
+      "speaker": "B",
+      "text": "Hello. I can't open my email account. My password was changed, but not by me."
+     },
+     {
+      "speaker": "A",
+      "text": "I see. When did you notice the problem?"
+     },
+     {
+      "speaker": "B",
+      "text": "This morning. But yesterday I got a strange message. I was asked to click on a link and update my details."
+     },
+     {
+      "speaker": "A",
+      "text": "And did you click on it?"
+     },
+     {
+      "speaker": "B",
+      "text": "I'm afraid so. It looked just like a message from my bank."
+     },
+     {
+      "speaker": "A",
+      "text": "Don't worry, it happens to a lot of people. Were you asked for your card number?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, but I didn't type it. I only wrote my email and password."
+     },
+     {
+      "speaker": "A",
+      "text": "Good. I'm sending a code to your phone now. Use it to create a new password."
+     },
+     {
+      "speaker": "B",
+      "text": "Got it. Should I do anything else?"
+     },
+     {
+      "speaker": "A",
+      "text": "Yes. If the same password is used on other websites, change it there too. And install the latest update on your laptop."
+     },
+     {
+      "speaker": "B",
+      "text": "I'll do that right now. Thank you so much."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-05-l1",
+      "prompt": "What is the caller's problem?",
+      "options": [
+       "She can't open her email",
+       "Her laptop is broken",
+       "She lost her phone",
+       "Her bank card was stolen"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I can't open my email account.\""
+     },
+     {
+      "id": "int-05-l2",
+      "prompt": "What did she do yesterday?",
+      "options": [
+       "She clicked on a link in a message",
+       "She changed her password",
+       "She called her bank",
+       "She installed an update"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I was asked to click on a link\" — \"And did you click on it?\" — \"I'm afraid so.\""
+     },
+     {
+      "id": "int-05-l3",
+      "prompt": "She gave her card number to the website.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Yes, but I didn't type it.\""
+     },
+     {
+      "id": "int-05-l4",
+      "prompt": "What is sent to her phone?",
+      "options": [
+       "A code",
+       "A link",
+       "A new email address",
+       "A bill"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'm sending a code to your phone now.\""
+     },
+     {
+      "id": "int-05-l5",
+      "prompt": "What should she do if she uses the same password on other websites?",
+      "options": [
+       "Change it there too",
+       "Close those websites",
+       "Write it down",
+       "Tell the bank"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"change it there too\""
+     }
+    ]
+   }
+  },
+  "int-06": {
+   "level": "intermediate",
+   "topic": "Pul va iste'mol",
+   "reading": {
+    "title": "What would you do with a million?",
+    "text": "We asked three readers a simple question: what would you do if you won a million dollars?\n\nGulnora, 34, teacher: \"First I would pay back my bank loan, because I hate having debts. If there was enough money left, I would open a free library in my village. I wouldn't stop teaching. If I stayed at home all day, I would be bored after a week.\"\n\nMark, 22, student: \"To be honest, I would probably spend it all! I'd buy a sports car and travel round the world with my friends. My father says that if I had a million dollars, I would have nothing after a year. I think he's right. I can't even save money from my student budget.\"\n\nHelen, 51, accountant: \"I've seen what happens when people suddenly get rich. They buy things they can't afford to keep. A huge house needs huge bills! If I were a winner, I wouldn't tell anybody except my husband. I'd put most of the money in a savings account and live on the interest. I'd give some to charity, too.\"\n\nMoney experts agree with Helen. They say that winners shouldn't make any big decisions for the first six months. If more people followed this advice, there would be fewer sad stories about lottery winners. But let's be realistic: you are much more likely to become rich if you spend a little less than you earn every month.",
+    "questions": [
+     {
+      "id": "int-06-r1",
+      "prompt": "What would Gulnora do first?",
+      "options": [
+       "Pay back her loan",
+       "Open a library",
+       "Stop teaching",
+       "Buy a house"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"First I would pay back my bank loan\""
+     },
+     {
+      "id": "int-06-r2",
+      "prompt": "What does Mark's father think?",
+      "options": [
+       "Mark would spend all the money",
+       "Mark should buy a car",
+       "Mark saves too much",
+       "Mark should travel more"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"if I had a million dollars, I would have nothing after a year\""
+     },
+     {
+      "id": "int-06-r3",
+      "prompt": "Who would Helen tell about the money?",
+      "options": [
+       "Only her husband",
+       "All her friends",
+       "Her colleagues",
+       "Nobody at all"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I wouldn't tell anybody except my husband\""
+     },
+     {
+      "id": "int-06-r4",
+      "prompt": "Gulnora would leave her job.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I wouldn't stop teaching.\""
+     },
+     {
+      "id": "int-06-r5",
+      "prompt": "Experts say winners should wait before they make big decisions.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"winners shouldn't make any big decisions for the first six months\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "I'd like a refund, please",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Good morning. Can I help you?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, I bought these headphones here last Saturday, and they've already stopped working."
+     },
+     {
+      "speaker": "A",
+      "text": "Oh, I'm sorry. Do you have the receipt?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, here it is. I paid sixty dollars."
+     },
+     {
+      "speaker": "A",
+      "text": "Thank you. I could give you a new pair of the same brand. Would that be all right?"
+     },
+     {
+      "speaker": "B",
+      "text": "If I were sure about the quality, I would take them. But I'd prefer a refund."
+     },
+     {
+      "speaker": "A",
+      "text": "I understand. You paid by card, so the money will be back in your account in three to five days."
+     },
+     {
+      "speaker": "B",
+      "text": "That's fine. Actually, what would you buy if you had sixty dollars to spend?"
+     },
+     {
+      "speaker": "A",
+      "text": "Honestly? I'd choose these black ones. They usually cost eighty, but there's a discount this week, so they're fifty-five."
+     },
+     {
+      "speaker": "B",
+      "text": "That's a bargain! And are they reliable?"
+     },
+     {
+      "speaker": "A",
+      "text": "I've been using mine for two years without any problems."
+     },
+     {
+      "speaker": "B",
+      "text": "Then I'll take them. I'll pay in cash this time."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-06-l1",
+      "prompt": "What is wrong with the headphones?",
+      "options": [
+       "They don't work",
+       "They are the wrong colour",
+       "They are too small",
+       "They were too expensive"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"they've already stopped working\""
+     },
+     {
+      "id": "int-06-l2",
+      "prompt": "What does the customer ask for?",
+      "options": [
+       "Her money back",
+       "A new pair of the same brand",
+       "A repair",
+       "A discount card"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"But I'd prefer a refund.\""
+     },
+     {
+      "id": "int-06-l3",
+      "prompt": "The customer paid for the first headphones in cash.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"You paid by card\" — naqd pulni faqat ikkinchi marta beradi."
+     },
+     {
+      "id": "int-06-l4",
+      "prompt": "How much do the black headphones cost this week?",
+      "options": [
+       "$55",
+       "$60",
+       "$80",
+       "$50"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"They usually cost eighty, but there's a discount this week, so they're fifty-five.\""
+     },
+     {
+      "id": "int-06-l5",
+      "prompt": "The assistant uses the same black headphones.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I've been using mine for two years without any problems.\""
+     }
+    ]
+   }
+  },
+  "int-07": {
+   "level": "intermediate",
+   "topic": "Atrof-muhit",
+   "reading": {
+    "title": "The river we used to swim in",
+    "text": "When Karim Ota was a boy, the river behind his village used to be the centre of life. \"We would swim there every day after school,\" he remembers. \"My mother would wash carpets on the stones, and my father used to catch fish for dinner. The water was clean enough to drink.\"\n\nBy the 1990s everything had changed. A factory upstream was putting its waste into the water, and people had started to throw plastic bags and bottles on the banks. The river became too dirty for swimming, and the fish disappeared. \"My grandchildren didn't use to go near it,\" says Karim Ota. \"The smell was too strong.\"\n\nTen years ago a group of teachers and students decided to act. Every Saturday they would collect rubbish from the banks, and they wrote letters to the local government. At first there weren't enough volunteers, and some neighbours laughed at them. But after two years the factory was made to clean its waste water, and more people joined in.\n\nToday wildlife is coming back. Students have counted eleven species of birds, and last spring Karim Ota saw a fish for the first time in thirty years. The water still isn't clean enough to drink, and it probably never will be again. \"But my great-grandson learned to swim there last summer,\" he says. \"That is enough for me.\"",
+    "questions": [
+     {
+      "id": "int-07-r1",
+      "prompt": "What did Karim Ota's father use to do at the river?",
+      "options": [
+       "Catch fish",
+       "Wash carpets",
+       "Teach children to swim",
+       "Collect rubbish"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"my father used to catch fish for dinner\" — gilamni onasi yuvgan."
+     },
+     {
+      "id": "int-07-r2",
+      "prompt": "Why did the river become dirty?",
+      "options": [
+       "Because of factory waste and plastic",
+       "Because of a flood",
+       "Because of too many swimmers",
+       "Because of a long drought"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"A factory upstream was putting its waste into the water\" va odamlar plastik tashlagan."
+     },
+     {
+      "id": "int-07-r3",
+      "prompt": "What problem did the group have at first?",
+      "options": [
+       "There weren't enough volunteers",
+       "The factory closed the river",
+       "They didn't have enough money",
+       "The students were too young"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"At first there weren't enough volunteers\""
+     },
+     {
+      "id": "int-07-r4",
+      "prompt": "The river water is clean enough to drink now.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The water still isn't clean enough to drink\""
+     },
+     {
+      "id": "int-07-r5",
+      "prompt": "Karim Ota has seen a fish in the river again.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"last spring Karim Ota saw a fish for the first time in thirty years\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "A greener office",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Laura, you're in charge of the green project at work, aren't you?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, I started it last year. We used to throw away two hundred plastic cups every day!"
+     },
+     {
+      "speaker": "A",
+      "text": "Two hundred? That's terrible. What do you do now?"
+     },
+     {
+      "speaker": "B",
+      "text": "Everybody brings their own cup. It was the easiest change."
+     },
+     {
+      "speaker": "A",
+      "text": "And what was the hardest?"
+     },
+     {
+      "speaker": "B",
+      "text": "The lights. People would go home and leave them on all night."
+     },
+     {
+      "speaker": "A",
+      "text": "Did you put up signs?"
+     },
+     {
+      "speaker": "B",
+      "text": "We did, but they didn't work. So now the lights turn off automatically at eight."
+     },
+     {
+      "speaker": "A",
+      "text": "Clever. Have you thought about solar panels?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, but our roof isn't big enough. And they're too expensive for a small company."
+     },
+     {
+      "speaker": "A",
+      "text": "I'd like to start something like this in my office, but I'm too busy to organise it."
+     },
+     {
+      "speaker": "B",
+      "text": "Start with one small thing. I only spend about an hour a week on it."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-07-l1",
+      "prompt": "What did the office use to throw away every day?",
+      "options": [
+       "Plastic cups",
+       "Paper",
+       "Food",
+       "Plastic bags"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"We used to throw away two hundred plastic cups every day!\""
+     },
+     {
+      "id": "int-07-l2",
+      "prompt": "What was the hardest thing to change?",
+      "options": [
+       "The lights",
+       "The cups",
+       "The heating",
+       "The rubbish bins"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The lights. People would go home and leave them on all night.\""
+     },
+     {
+      "id": "int-07-l3",
+      "prompt": "How was the problem with the lights solved?",
+      "options": [
+       "They turn off automatically",
+       "Signs were put up",
+       "A guard checks them",
+       "Workers pay for electricity"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"now the lights turn off automatically at eight\" — yozuvlar yordam bermagan."
+     },
+     {
+      "id": "int-07-l4",
+      "prompt": "The office has solar panels.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"our roof isn't big enough. And they're too expensive\""
+     },
+     {
+      "id": "int-07-l5",
+      "prompt": "Laura spends about an hour a week on the project.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I only spend about an hour a week on it.\""
+     }
+    ]
+   }
+  },
+  "int-08": {
+   "level": "intermediate",
+   "topic": "Sog'lom turmush",
+   "reading": {
+    "title": "Small habits, big results",
+    "text": "Every January, gyms are full of people who have decided to get fit. By March, most of them have stopped going. Why is it so difficult to change our lifestyle?\n\nAccording to fitness coach Elena Morris, the problem is that we try to do too much too soon. \"People promise to run ten kilometres a day and give up eating sugar at the same time,\" she says. \"They manage to do it for two weeks. Then they feel tired, miss one day and decide to stop completely.\"\n\nElena suggests starting with one small habit. If you want to exercise more, begin by walking for ten minutes after lunch. If you would like to eat better, try adding one vegetable to every meal instead of cutting out all the food you enjoy. \"It's easier to start a good habit than to stop a bad one,\" she explains.\n\nShe also recommends choosing an activity you like. \"I hate running, so I don't run. I go dancing three times a week, and I never need to force myself.\" And don't forget to rest. Sleeping less than six hours a night makes it harder to lose weight, because tired people tend to choose junk food.\n\nFinally, avoid comparing yourself with people on social media. \"You don't need to look like a model,\" says Elena. \"You need to be able to climb the stairs without stopping.\"",
+    "questions": [
+     {
+      "id": "int-08-r1",
+      "prompt": "Why do most people stop going to the gym, according to Elena?",
+      "options": [
+       "They try to do too much too soon",
+       "The gyms are too expensive",
+       "They don't have enough time",
+       "The gyms are too crowded"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"we try to do too much too soon\""
+     },
+     {
+      "id": "int-08-r2",
+      "prompt": "What does Elena suggest for people who want to eat better?",
+      "options": [
+       "Adding a vegetable to every meal",
+       "Giving up sugar completely",
+       "Cutting out favourite food",
+       "Eating only after exercise"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"try adding one vegetable to every meal\""
+     },
+     {
+      "id": "int-08-r3",
+      "prompt": "What does Elena do to stay fit?",
+      "options": [
+       "She goes dancing",
+       "She runs ten kilometres",
+       "She goes to the gym",
+       "She climbs stairs"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I go dancing three times a week\""
+     },
+     {
+      "id": "int-08-r4",
+      "prompt": "Elena thinks stopping a bad habit is easier than starting a good one.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aksincha: \"It's easier to start a good habit than to stop a bad one\"."
+     },
+     {
+      "id": "int-08-r5",
+      "prompt": "Tired people often choose unhealthy food.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"tired people tend to choose junk food\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "I can't sleep",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "You look exhausted, Sam. Are you all right?"
+     },
+     {
+      "speaker": "B",
+      "text": "Not really. I haven't been sleeping well. I go to bed at eleven, but I can't stop thinking about work."
+     },
+     {
+      "speaker": "A",
+      "text": "Do you drink a lot of coffee?"
+     },
+     {
+      "speaker": "B",
+      "text": "I used to, but I gave up drinking it in the afternoon last month. It didn't help much."
+     },
+     {
+      "speaker": "A",
+      "text": "What do you do before you go to bed?"
+     },
+     {
+      "speaker": "B",
+      "text": "I usually check my emails. I know, I know. It's a bad habit."
+     },
+     {
+      "speaker": "A",
+      "text": "That's probably it! Try leaving your phone in the kitchen."
+     },
+     {
+      "speaker": "B",
+      "text": "But I need it to wake up in the morning."
+     },
+     {
+      "speaker": "A",
+      "text": "Then buy a cheap alarm clock. And when I'm worried, I find writing things down helps me to relax."
+     },
+     {
+      "speaker": "B",
+      "text": "What do you mean?"
+     },
+     {
+      "speaker": "A",
+      "text": "Before bed, I make a list of everything I have to do the next day. Then I don't need to think about it."
+     },
+     {
+      "speaker": "B",
+      "text": "That's worth trying. I'll start tonight."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-08-l1",
+      "prompt": "Why can't Sam sleep?",
+      "options": [
+       "He thinks about work",
+       "He drinks coffee at night",
+       "He goes to bed too late",
+       "His neighbours are noisy"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I can't stop thinking about work\""
+     },
+     {
+      "id": "int-08-l2",
+      "prompt": "What did Sam give up last month?",
+      "options": [
+       "Coffee in the afternoon",
+       "Checking emails",
+       "Going to the gym",
+       "Working at home"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I gave up drinking it in the afternoon last month\" (it = coffee)."
+     },
+     {
+      "id": "int-08-l3",
+      "prompt": "Where should Sam leave his phone?",
+      "options": [
+       "In the kitchen",
+       "Next to the bed",
+       "At work",
+       "In his bag"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Try leaving your phone in the kitchen.\""
+     },
+     {
+      "id": "int-08-l4",
+      "prompt": "Sam's friend makes a list in the morning.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Before bed, I make a list of everything I have to do the next day.\""
+     },
+     {
+      "id": "int-08-l5",
+      "prompt": "Sam is going to try his friend's advice.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"That's worth trying. I'll start tonight.\""
+     }
+    ]
+   }
+  },
+  "int-09": {
+   "level": "intermediate",
+   "topic": "Media va yangiliklar",
+   "reading": {
+    "title": "The story that never happened",
+    "text": "Last spring a small news website reported that a famous singer was going to move to the town of Millbrook. The headline was exciting, and the article was shared forty thousand times in one day. There was only one problem: it wasn't true.\n\nJournalist Nina Holt decided to find out where the story had come from. She called the editor of the website, who told her that he had read it on social media. He admitted that he hadn't contacted the singer. \"Everyone was talking about it,\" he said, \"so we had to publish something.\"\n\nNina then found the first person who had posted the rumour, a sixteen-year-old student. He explained that he had seen a woman who looked like the singer in a local cafe. He had written a joke about it for his friends and had never expected anyone to believe it. He said he was sorry and that he had deleted the post two hours later, but by then it was too late.\n\nThe results were surprisingly serious. House prices in Millbrook rose for a few weeks, and fans slept in their cars outside the cafe. The owner told Nina that she had sold more coffee that month than in the whole of the previous year.\n\nNina's advice to readers is simple. Before you share a story, ask who the source is and whether any other newspaper has reported it. If the only answer is \"everyone is saying so\", don't press the button.",
+    "questions": [
+     {
+      "id": "int-09-r1",
+      "prompt": "Why did the editor publish the story?",
+      "options": [
+       "Because everyone was talking about it",
+       "Because the singer had confirmed it",
+       "Because he had seen the singer",
+       "Because Nina had sent it to him"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Everyone was talking about it\" — u qo'shiqchi bilan bog'lanmagan ham."
+     },
+     {
+      "id": "int-09-r2",
+      "prompt": "What had the student written?",
+      "options": [
+       "A joke for his friends",
+       "An article for a newspaper",
+       "A letter to the singer",
+       "A review of the cafe"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"He had written a joke about it for his friends\""
+     },
+     {
+      "id": "int-09-r3",
+      "prompt": "The student deleted his post.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"he had deleted the post two hours later\""
+     },
+     {
+      "id": "int-09-r4",
+      "prompt": "The singer was angry about the story.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matnda qo'shiqchining munosabati haqida hech narsa deyilmagan."
+     },
+     {
+      "id": "int-09-r5",
+      "prompt": "The cafe owner lost money because of the story.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aksincha: \"she had sold more coffee that month than in the whole of the previous year\"."
+     }
+    ]
+   },
+   "listening": {
+    "title": "What did the editor say?",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Hi, Olga. I missed the meeting this morning. What did the editor say?"
+     },
+     {
+      "speaker": "B",
+      "text": "Quite a lot! She said that the magazine was going to stop printing on paper."
+     },
+     {
+      "speaker": "A",
+      "text": "What? When?"
+     },
+     {
+      "speaker": "B",
+      "text": "In June. She told us that sales had fallen by a third, so from the summer we'll only be online."
+     },
+     {
+      "speaker": "A",
+      "text": "Did anybody ask about our jobs?"
+     },
+     {
+      "speaker": "B",
+      "text": "Of course. Peter asked if anyone would lose their job, and she promised that nobody would."
+     },
+     {
+      "speaker": "A",
+      "text": "Well, that's a relief. Did she mention the documentary?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, she asked who wanted to work on it. I told her that you might be interested."
+     },
+     {
+      "speaker": "A",
+      "text": "Thank you! I've wanted to make a documentary for years. What do I have to do?"
+     },
+     {
+      "speaker": "B",
+      "text": "She asked everyone to send her their ideas by Thursday."
+     },
+     {
+      "speaker": "A",
+      "text": "Only two days! I'd better start now."
+     },
+     {
+      "speaker": "B",
+      "text": "Good luck. Oh, and she told me to remind you about your article. She's still waiting for it."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-09-l1",
+      "prompt": "What is going to happen to the magazine?",
+      "options": [
+       "It will only be online",
+       "It will close",
+       "It will be sold",
+       "It will be printed abroad"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"from the summer we'll only be online\""
+     },
+     {
+      "id": "int-09-l2",
+      "prompt": "Why is this happening?",
+      "options": [
+       "Sales have fallen",
+       "The editor is leaving",
+       "Paper is too expensive",
+       "The staff asked for it"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"sales had fallen by a third\""
+     },
+     {
+      "id": "int-09-l3",
+      "prompt": "The editor said that some people would lose their jobs.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"she promised that nobody would\""
+     },
+     {
+      "id": "int-09-l4",
+      "prompt": "What did Olga tell the editor?",
+      "options": [
+       "That her colleague might be interested in the documentary",
+       "That her colleague was ill",
+       "That she wanted to make a documentary",
+       "That the article was ready"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I told her that you might be interested.\""
+     },
+     {
+      "id": "int-09-l5",
+      "prompt": "What is the editor still waiting for?",
+      "options": [
+       "An article",
+       "A headline",
+       "A contract",
+       "A photo"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"she told me to remind you about your article. She's still waiting for it.\""
+     }
+    ]
+   }
+  },
+  "int-10": {
+   "level": "intermediate",
+   "topic": "Shahar muammolari",
+   "reading": {
+    "title": "The road that made traffic worse",
+    "text": "In 2010 the city council of Northfield had a problem that most growing cities share: traffic congestion. The average commute took fifty minutes, and drivers were angry. The council decided to spend its whole transport budget on a new six-lane road through the centre. To build it, two hundred old houses were destroyed, and the only tram line was closed.\n\nFor a year, everything seemed perfect. Then the traffic came back. Because driving had become easier, more people had bought cars and moved to distant suburbs. By 2016 the average commute was longer than before, and the centre had become noisier and less safe for pedestrians.\n\n\"I wish we had listened to the experts,\" says former council member Ruth Dale. \"They warned us that new roads attract new cars. If we had spent half of that money on public transport, we would have solved the problem. If only we hadn't closed the tram line!\"\n\nNot everyone agrees. Local businessman Tom Ferris argues that the city would have lost hundreds of jobs if the road had not been built, because two large companies had threatened to leave.\n\nThe present council has chosen a different direction. Two lanes of the road are now used only by buses and bicycles, and a new tram line will open next year. It will follow almost exactly the same route as the old one.",
+    "questions": [
+     {
+      "id": "int-10-r1",
+      "prompt": "What happened after the new road was built?",
+      "options": [
+       "The traffic improved and then got worse",
+       "The traffic got worse immediately",
+       "The traffic problem was solved",
+       "Drivers stopped using the centre"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"For a year, everything seemed perfect. Then the traffic came back.\""
+     },
+     {
+      "id": "int-10-r2",
+      "prompt": "What does Ruth Dale regret?",
+      "options": [
+       "Closing the tram line",
+       "Building too few lanes",
+       "Moving to the suburbs",
+       "Spending money on public transport"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"If only we hadn't closed the tram line!\""
+     },
+     {
+      "id": "int-10-r3",
+      "prompt": "The people who lost their houses were given new flats.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "200 ta uy buzilgani aytilgan, lekin egalariga nima berilgani haqida ma'lumot yo'q."
+     },
+     {
+      "id": "int-10-r4",
+      "prompt": "Tom Ferris believes the road saved jobs.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"the city would have lost hundreds of jobs if the road had not been built\""
+     },
+     {
+      "id": "int-10-r5",
+      "prompt": "The new tram line will follow a completely different route.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"almost exactly the same route as the old one\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "I wish I hadn't moved",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "So, Henry, how's life in the suburbs?"
+     },
+     {
+      "speaker": "B",
+      "text": "To be honest, I wish we'd stayed in the city centre."
+     },
+     {
+      "speaker": "A",
+      "text": "Really? But the house is beautiful, and you pay less rent."
+     },
+     {
+      "speaker": "B",
+      "text": "That's true. But I spend two and a half hours a day in the car. If I'd known about the traffic, I wouldn't have moved."
+     },
+     {
+      "speaker": "A",
+      "text": "Can't you take the train?"
+     },
+     {
+      "speaker": "B",
+      "text": "There's a shortage of parking at the station. If you arrive after seven, there isn't a single space."
+     },
+     {
+      "speaker": "A",
+      "text": "What about the neighbourhood? Is it safe?"
+     },
+     {
+      "speaker": "B",
+      "text": "Oh yes, there's hardly any crime, and it's wonderful for the children. My wife loves it."
+     },
+     {
+      "speaker": "A",
+      "text": "Then maybe the problem isn't the house. Could you work from home sometimes?"
+     },
+     {
+      "speaker": "B",
+      "text": "I asked my boss last week. She said I could do two days a week from next month."
+     },
+     {
+      "speaker": "A",
+      "text": "Well, that would save you five hours a week!"
+     },
+     {
+      "speaker": "B",
+      "text": "Exactly. If only I'd asked her a year ago!"
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-10-l1",
+      "prompt": "What is Henry's main problem?",
+      "options": [
+       "The time he spends travelling",
+       "The high rent",
+       "Crime in the neighbourhood",
+       "The size of the house"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I spend two and a half hours a day in the car\""
+     },
+     {
+      "id": "int-10-l2",
+      "prompt": "Why doesn't he take the train?",
+      "options": [
+       "It is hard to park at the station",
+       "The trains are always late",
+       "The station is closed",
+       "The tickets are too expensive"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"There's a shortage of parking at the station.\""
+     },
+     {
+      "id": "int-10-l3",
+      "prompt": "Henry's wife wants to move back to the city.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"My wife loves it.\""
+     },
+     {
+      "id": "int-10-l4",
+      "prompt": "What has Henry's boss agreed to?",
+      "options": [
+       "Two days a week at home",
+       "A higher salary",
+       "A shorter working day",
+       "A parking space"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"She said I could do two days a week from next month.\""
+     },
+     {
+      "id": "int-10-l5",
+      "prompt": "What does Henry regret at the end?",
+      "options": [
+       "Not asking his boss earlier",
+       "Asking his boss",
+       "Buying a car",
+       "Changing his job"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"If only I'd asked her a year ago!\""
+     }
+    ]
+   }
+  },
+  "int-11": {
+   "level": "intermediate",
+   "topic": "Ilm-fan",
+   "reading": {
+    "title": "The experiment in the school garden",
+    "text": "Do plants grow better with music? The question has been asked for more than a century, and last year it was investigated by a group of fifteen-year-olds in a school laboratory.\n\nNinety bean plants were divided into three groups of thirty. The first group was placed in a room where classical music was played for three hours a day. The second group was given three hours of loud rock music, and the third was kept in silence. All the plants were given the same amount of water and light, and the temperature was measured every morning.\n\nAfter six weeks the height of each plant was recorded. The plants in the two music rooms were slightly taller than those in the silent room, and the students were delighted. Their teacher, however, asked them to look for another explanation before any conclusion was written.\n\nThe answer was found on the electricity bill. The music equipment had been producing heat, and although the morning temperature was the same in all three rooms, the two music rooms had been almost two degrees warmer in the afternoon. The plants had probably been helped by the heat, not by the music.\n\nThe experiment is now being repeated. This time the students have had special sensors installed, so the temperature is being measured every ten minutes. The results will be published in the school magazine in May. \"We didn't prove our theory,\" says one student, \"but we learned how science is done.\"",
+    "questions": [
+     {
+      "id": "int-11-r1",
+      "prompt": "What was different for the three groups of plants?",
+      "options": [
+       "The sound in the room",
+       "The amount of water",
+       "The amount of light",
+       "The number of plants"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"All the plants were given the same amount of water and light\" — farq faqat musiqada edi."
+     },
+     {
+      "id": "int-11-r2",
+      "prompt": "What was the most likely reason for the taller plants?",
+      "options": [
+       "The heat from the equipment",
+       "The classical music",
+       "The rock music",
+       "The extra water"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The plants had probably been helped by the heat, not by the music.\""
+     },
+     {
+      "id": "int-11-r3",
+      "prompt": "The plants with rock music grew taller than the plants with classical music.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ikkala musiqali xona jim xona bilan solishtirilgan, bir-biri bilan emas."
+     },
+     {
+      "id": "int-11-r4",
+      "prompt": "In the first experiment the temperature was measured every ten minutes.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "Birinchi tajribada: \"the temperature was measured every morning\". Har o'n daqiqada — yangi tajribada."
+     },
+     {
+      "id": "int-11-r5",
+      "prompt": "The second experiment has not finished yet.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The experiment is now being repeated.\" — present continuous passive."
+     }
+    ]
+   },
+   "listening": {
+    "title": "Inside the laboratory",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Welcome to Science Today. I'm with Doctor Amy Lee, who studies drinking water. Amy, what's being done in this laboratory?"
+     },
+     {
+      "speaker": "B",
+      "text": "Water samples from eighty villages are being tested here. They're collected once a month."
+     },
+     {
+      "speaker": "A",
+      "text": "And what are you looking for?"
+     },
+     {
+      "speaker": "B",
+      "text": "Mainly chemicals from farms. If too much is found, the village is told on the same day."
+     },
+     {
+      "speaker": "A",
+      "text": "How long does one test take?"
+     },
+     {
+      "speaker": "B",
+      "text": "The process used to take three days. But last year we had a new machine built, and now we get a result in four hours."
+     },
+     {
+      "speaker": "A",
+      "text": "That's a huge difference! Have any serious problems been discovered?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, in two villages. The wells were closed, and clean water was brought in by lorry until the problem had been solved."
+     },
+     {
+      "speaker": "A",
+      "text": "What will happen to all this data?"
+     },
+     {
+      "speaker": "B",
+      "text": "It's going to be put online, so that everyone can check the water in their own area."
+     },
+     {
+      "speaker": "A",
+      "text": "And what's the most boring part of your job?"
+     },
+     {
+      "speaker": "B",
+      "text": "Washing the bottles! Every bottle has to be cleaned by hand, three times."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-11-l1",
+      "prompt": "How often are the water samples collected?",
+      "options": [
+       "Once a month",
+       "Every day",
+       "Every three days",
+       "Once a year"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"They're collected once a month.\""
+     },
+     {
+      "id": "int-11-l2",
+      "prompt": "How long does a test take now?",
+      "options": [
+       "Four hours",
+       "Three days",
+       "Four days",
+       "One month"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"now we get a result in four hours\" — uch kun avval edi."
+     },
+     {
+      "id": "int-11-l3",
+      "prompt": "What happened in the two villages with problems?",
+      "options": [
+       "The wells were closed",
+       "The farms were closed",
+       "The people were moved",
+       "New machines were installed"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The wells were closed, and clean water was brought in by lorry\""
+     },
+     {
+      "id": "int-11-l4",
+      "prompt": "Ordinary people will be able to see the data.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It's going to be put online, so that everyone can check the water in their own area.\""
+     },
+     {
+      "id": "int-11-l5",
+      "prompt": "The bottles are washed by a machine.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Every bottle has to be cleaned by hand, three times.\""
+     }
+    ]
+   }
+  },
+  "int-12": {
+   "level": "intermediate",
+   "topic": "Madaniyat va san'at",
+   "reading": {
+    "title": "The museum in the desert",
+    "text": "Nukus, which is the capital of Karakalpakstan, is not a city that most tourists plan to visit. It is surrounded by desert, and the journey from Tashkent is long. Yet it is home to a museum that art lovers from all over the world dream of seeing.\n\nThe museum was created by Igor Savitsky, an artist who first came to the region in 1950 to draw pictures for an archaeological expedition. Savitsky, who had grown up in Kyiv and Moscow, fell in love with the desert and its people. He began to collect carpets, jewellery and clothes which local families no longer wanted, and in 1966 he persuaded the authorities to open a museum.\n\nThen he started a more dangerous collection. At that time, artists whose work did not follow the official Soviet style could not show their paintings. Savitsky travelled to the homes of these artists and their widows, many of whom had hidden pictures under beds or in cellars. He often bought the paintings with money that he did not yet have, and promised to pay later.\n\nNukus, where few officials from Moscow ever came, was the perfect place to keep them. By the time he died in 1984, Savitsky had collected tens of thousands of objects. Today his museum, which is often called \"the Louvre of the desert\", has one of the most important collections of Russian avant-garde art in the world.",
+    "questions": [
+     {
+      "id": "int-12-r1",
+      "prompt": "Why did Savitsky first come to the region?",
+      "options": [
+       "To draw for an expedition",
+       "To open a museum",
+       "To sell his paintings",
+       "To hide from officials"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"an artist who first came to the region in 1950 to draw pictures for an archaeological expedition\""
+     },
+     {
+      "id": "int-12-r2",
+      "prompt": "Why was Nukus a good place for the paintings?",
+      "options": [
+       "Few officials came there",
+       "Many tourists visited it",
+       "The air was dry",
+       "It was close to Moscow"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Nukus, where few officials from Moscow ever came, was the perfect place to keep them.\""
+     },
+     {
+      "id": "int-12-r3",
+      "prompt": "Some artists' families had hidden the paintings at home.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"many of whom had hidden pictures under beds or in cellars\""
+     },
+     {
+      "id": "int-12-r4",
+      "prompt": "Savitsky always paid for the paintings immediately.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"He often bought the paintings with money that he did not yet have, and promised to pay later.\""
+     },
+     {
+      "id": "int-12-r5",
+      "prompt": "Savitsky's own paintings are the most popular in the museum.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "U rassom bo'lgani aytilgan, lekin o'z asarlarining mashhurligi haqida gap yo'q."
+     }
+    ]
+   },
+   "listening": {
+    "title": "After the film",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "So, what did you think of the film?"
+     },
+     {
+      "speaker": "B",
+      "text": "I enjoyed it, but I preferred the novel, which I read last year."
+     },
+     {
+      "speaker": "A",
+      "text": "I haven't read it. What's different?"
+     },
+     {
+      "speaker": "B",
+      "text": "In the book, the sister, who is hardly in the film at all, is the most interesting character."
+     },
+     {
+      "speaker": "A",
+      "text": "That's a pity. I thought the actor who played the father was brilliant."
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, he was. The scene where he says goodbye at the station made me cry."
+     },
+     {
+      "speaker": "A",
+      "text": "Me too! But the ending confused me. Was the letter real?"
+     },
+     {
+      "speaker": "B",
+      "text": "The director, who also wrote the script, says everyone should decide for themselves."
+     },
+     {
+      "speaker": "A",
+      "text": "I hate that! I like stories that have a clear ending."
+     },
+     {
+      "speaker": "B",
+      "text": "Then don't read the novel. It ends in the middle of a conversation!"
+     },
+     {
+      "speaker": "A",
+      "text": "Is there anything you'd recommend? Something which is a bit more cheerful?"
+     },
+     {
+      "speaker": "B",
+      "text": "There's a comedy at the theatre whose main actress went to school with me. I can get tickets for Friday."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-12-l1",
+      "prompt": "Which does the second speaker prefer?",
+      "options": [
+       "The novel",
+       "The film",
+       "Both are the same",
+       "Neither of them"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I preferred the novel, which I read last year\""
+     },
+     {
+      "id": "int-12-l2",
+      "prompt": "Who is more important in the book than in the film?",
+      "options": [
+       "The sister",
+       "The father",
+       "The director",
+       "The mother"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"the sister, who is hardly in the film at all, is the most interesting character\""
+     },
+     {
+      "id": "int-12-l3",
+      "prompt": "What did the first speaker dislike about the film?",
+      "options": [
+       "The ending",
+       "The acting",
+       "The music",
+       "The length"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"But the ending confused me.\""
+     },
+     {
+      "id": "int-12-l4",
+      "prompt": "The director explained what the letter meant.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"says everyone should decide for themselves\""
+     },
+     {
+      "id": "int-12-l5",
+      "prompt": "What might they do on Friday?",
+      "options": [
+       "See a comedy at the theatre",
+       "Watch another film",
+       "Go to a book club",
+       "Visit an old school"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"There's a comedy at the theatre\" — \"I can get tickets for Friday.\""
+     }
+    ]
+   }
+  },
+  "int-13": {
+   "level": "intermediate",
+   "topic": "Global muammolar",
+   "reading": {
+    "title": "Feeding ten billion people",
+    "text": "By the second half of this century, the population of the world will probably have passed ten billion. Will there be enough food for everyone? The answer depends less on how much we grow than on what we do with it.\n\nEven today, farmers produce enough food for the whole planet. Hunger is mainly caused by poverty, conflict and waste. In rich countries, people throw away food that they have bought but not eaten. In poorer countries, much of the harvest is lost before it reaches the market, because there are not enough good roads or cold stores.\n\nClimate change will make the situation more difficult. In thirty years, many farmers will be working in much hotter conditions, and some regions will have become too dry for traditional crops. If nothing changes, millions of people will be leaving their homes to look for work and water.\n\nNevertheless, some experts are optimistic. Agricultural scientist Maria Santos believes that by 2050 we will have developed plants that need half as much water. \"We won't be eating the same things as today,\" she says. \"My grandchildren will be eating less meat and more beans, and they won't think it is strange.\"\n\nOthers warn that technology alone will not be enough. Unless governments reduce inequality, the new plants will only be bought by rich farmers. As one charity worker puts it, \"Nobody is hungry because the world is empty. People are hungry because their pockets are.\"",
+    "questions": [
+     {
+      "id": "int-13-r1",
+      "prompt": "What is the main cause of hunger today, according to the text?",
+      "options": [
+       "Poverty, conflict and waste",
+       "A lack of farmers",
+       "A lack of farmland",
+       "The size of the population"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hunger is mainly caused by poverty, conflict and waste.\""
+     },
+     {
+      "id": "int-13-r2",
+      "prompt": "Why is food lost in poorer countries?",
+      "options": [
+       "Roads and cold stores are poor",
+       "People buy too much",
+       "The food is sold abroad",
+       "The harvests are too small"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"there are not enough good roads or cold stores\""
+     },
+     {
+      "id": "int-13-r3",
+      "prompt": "Maria Santos thinks people will be eating less meat in the future.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"My grandchildren will be eating less meat and more beans\""
+     },
+     {
+      "id": "int-13-r4",
+      "prompt": "Maria Santos has already developed a plant that needs less water.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "U 2050-yilgacha shunday o'simlik bo'lishiga ishonadi; o'zi yaratgani haqida ma'lumot yo'q."
+     },
+     {
+      "id": "int-13-r5",
+      "prompt": "All experts agree that technology will solve the problem.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Others warn that technology alone will not be enough.\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "A year as a volunteer",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Is it true that you're leaving next month, Sofia?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes! This time next month I'll be living in Kenya. I'm going to volunteer for a charity."
+     },
+     {
+      "speaker": "A",
+      "text": "How exciting! What will you be doing there?"
+     },
+     {
+      "speaker": "B",
+      "text": "I'll be teaching English in the mornings and helping to build a shelter in the afternoons."
+     },
+     {
+      "speaker": "A",
+      "text": "Have you raised enough money for the trip?"
+     },
+     {
+      "speaker": "B",
+      "text": "Nearly. I need three thousand dollars, and I'll have collected all of it by the end of this week."
+     },
+     {
+      "speaker": "A",
+      "text": "Well done. How long are you staying?"
+     },
+     {
+      "speaker": "B",
+      "text": "A whole year. By the time I come back, you'll have finished university!"
+     },
+     {
+      "speaker": "A",
+      "text": "I hope so! Aren't you nervous?"
+     },
+     {
+      "speaker": "B",
+      "text": "A little. I'm not worried about the work, but I'll miss my family."
+     },
+     {
+      "speaker": "A",
+      "text": "You can call them every week, can't you?"
+     },
+     {
+      "speaker": "B",
+      "text": "There's no internet in the village. I'll be writing real letters, on paper!"
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-13-l1",
+      "prompt": "What will Sofia be doing in the mornings?",
+      "options": [
+       "Teaching English",
+       "Building a shelter",
+       "Collecting money",
+       "Studying"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'll be teaching English in the mornings\" — qurilish tushdan keyin."
+     },
+     {
+      "id": "int-13-l2",
+      "prompt": "When will she have all the money?",
+      "options": [
+       "By the end of this week",
+       "By next month",
+       "By the end of the year",
+       "She has it already"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'll have collected all of it by the end of this week\""
+     },
+     {
+      "id": "int-13-l3",
+      "prompt": "How long will she stay in Kenya?",
+      "options": [
+       "A year",
+       "A month",
+       "Three months",
+       "Two years"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"A whole year.\""
+     },
+     {
+      "id": "int-13-l4",
+      "prompt": "What is Sofia worried about?",
+      "options": [
+       "Missing her family",
+       "The hard work",
+       "The language",
+       "Her university exams"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'm not worried about the work, but I'll miss my family.\""
+     },
+     {
+      "id": "int-13-l5",
+      "prompt": "Sofia will call her family every week.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"There's no internet in the village. I'll be writing real letters\""
+     }
+    ]
+   }
+  },
+  "int-14": {
+   "level": "intermediate",
+   "topic": "Psixologiya",
+   "reading": {
+    "title": "Why do we remember things that didn't happen?",
+    "text": "Two brothers, Alan and Joe, were looking at family photographs when they started to argue. Both of them clearly remembered being bitten by the same dog on the same beach in the same summer. Their mother laughed. \"Only one of you was bitten,\" she said, \"and I'm not going to tell you which!\"\n\nOne of the brothers must have heard the story so many times that it became his own memory. Psychologists say that this is very common. We like to think that memory works like a camera, but it is more like a storyteller. Every time we remember an event, we build it again, and we may add details that can't have been there.\n\nIn a well-known type of experiment, adults are told four stories about their childhood. Three are true and have been provided by their families. The fourth, about getting lost in a shopping centre, is invented. After a few interviews, about a quarter of the people say that they remember it. Some even describe the clothes of the person who helped them.\n\nEmotions make the problem worse. People who felt frightened or embarrassed are often very confident about their memories, but confidence is not the same as accuracy. This matters in court, where a witness who is sincere might still be wrong.\n\nSo the next time you argue with someone about the past, remember that neither of you may be lying. You might both be mistaken.",
+    "questions": [
+     {
+      "id": "int-14-r1",
+      "prompt": "What does the writer think happened to one of the brothers?",
+      "options": [
+       "He turned a story into his own memory",
+       "He lied to his mother",
+       "He was bitten twice",
+       "He forgot the whole summer"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One of the brothers must have heard the story so many times that it became his own memory.\""
+     },
+     {
+      "id": "int-14-r2",
+      "prompt": "What does the writer compare memory to?",
+      "options": [
+       "A storyteller",
+       "A camera",
+       "A photograph",
+       "A witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"it is more like a storyteller\" — kamera degan fikr esa rad etiladi."
+     },
+     {
+      "id": "int-14-r3",
+      "prompt": "In the experiment, the story about the shopping centre was true.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The fourth, about getting lost in a shopping centre, is invented.\""
+     },
+     {
+      "id": "int-14-r4",
+      "prompt": "Alan was the brother who was bitten by the dog.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Onasi qaysi biri ekanini aytmagan: \"I'm not going to tell you which\"."
+     },
+     {
+      "id": "int-14-r5",
+      "prompt": "A confident person can still have a wrong memory.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"confidence is not the same as accuracy\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "Where is Emily?",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "It's half past eight. Emily should be here by now."
+     },
+     {
+      "speaker": "B",
+      "text": "She might have missed the bus."
+     },
+     {
+      "speaker": "A",
+      "text": "She can't have missed it. I saw her at the bus stop at seven."
+     },
+     {
+      "speaker": "B",
+      "text": "Then she must have got stuck in traffic. Have you called her?"
+     },
+     {
+      "speaker": "A",
+      "text": "Three times. She isn't answering."
+     },
+     {
+      "speaker": "B",
+      "text": "She may have left her phone at home. She's always forgetting it."
+     },
+     {
+      "speaker": "A",
+      "text": "I'm getting anxious. She was really upset yesterday after her exam."
+     },
+     {
+      "speaker": "B",
+      "text": "Was she? She seemed quite cheerful when I spoke to her."
+     },
+     {
+      "speaker": "A",
+      "text": "She must have been pretending. She told me she was disappointed with herself."
+     },
+     {
+      "speaker": "B",
+      "text": "Wait, I've got a message from her sister. Oh! Emily's sitting in the restaurant on Green Street."
+     },
+     {
+      "speaker": "A",
+      "text": "Green Street? But we're on Park Street! I must have sent her the wrong address."
+     },
+     {
+      "speaker": "B",
+      "text": "Well, at least she's safe. Come on, it's only five minutes away."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-14-l1",
+      "prompt": "Why can't Emily have missed the bus?",
+      "options": [
+       "She was seen at the bus stop",
+       "She has a car",
+       "She lives nearby",
+       "The buses aren't running"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I saw her at the bus stop at seven.\""
+     },
+     {
+      "id": "int-14-l2",
+      "prompt": "How did Emily feel after her exam?",
+      "options": [
+       "Disappointed",
+       "Proud",
+       "Relieved",
+       "Confused"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"She told me she was disappointed with herself.\""
+     },
+     {
+      "id": "int-14-l3",
+      "prompt": "Who sent the message?",
+      "options": [
+       "Emily's sister",
+       "Emily",
+       "The restaurant",
+       "Emily's teacher"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I've got a message from her sister\""
+     },
+     {
+      "id": "int-14-l4",
+      "prompt": "What was the real problem?",
+      "options": [
+       "Emily was given the wrong address",
+       "Emily was stuck in traffic",
+       "Emily forgot about the dinner",
+       "Emily was ill"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I must have sent her the wrong address.\""
+     },
+     {
+      "id": "int-14-l5",
+      "prompt": "The two restaurants are far from each other.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"it's only five minutes away\""
+     }
+    ]
+   }
+  },
+  "int-15": {
+   "level": "intermediate",
+   "topic": "Biznes va iqtisod",
+   "reading": {
+    "title": "Two bakeries, two strategies",
+    "text": "In 2015 two friends, Olim and Victor, finished the same business course and opened bakeries in the same city. Although they started with similar investments, their companies could not be more different today.\n\nOlim wanted to grow fast. He borrowed money from a bank and opened six shops in three years. His prices were lower than those of his competitors, and revenue rose quickly. Victor, on the other hand, kept a single shop. He used expensive local flour, trained his staff for months and charged almost twice as much for a loaf.\n\nFor a while Olim seemed to be the winner. However, in 2021 the price of flour increased sharply. Despite his high sales, Olim was making very little profit on each loaf, so the rise hit him hard. He had to close four shops in order to pay his debts. Victor's costs went up too, whereas his customers, who were used to paying more, hardly noticed the new prices.\n\nDoes this mean that small is always better? Not according to Olim. \"I made mistakes, but I don't regret growing,\" he says. \"In spite of everything, I still employ more people than Victor, and I have learned how to survive a crisis.\" Victor admits that his own strategy has a weakness. \"If I get ill, the business stops,\" he says.\n\nThe two men are still friends. They are now discussing a plan to sell Victor's bread in Olim's shops.",
+    "questions": [
+     {
+      "id": "int-15-r1",
+      "prompt": "How did Olim attract customers?",
+      "options": [
+       "With low prices",
+       "With expensive flour",
+       "With well-trained staff",
+       "With advertising"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"His prices were lower than those of his competitors\""
+     },
+     {
+      "id": "int-15-r2",
+      "prompt": "Why did the rise in flour prices hurt Olim so much?",
+      "options": [
+       "He made little profit on each loaf",
+       "He had very low sales",
+       "He had no customers",
+       "He used local flour"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Olim was making very little profit on each loaf\""
+     },
+     {
+      "id": "int-15-r3",
+      "prompt": "Victor had more money than Olim at the beginning.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"they started with similar investments\""
+     },
+     {
+      "id": "int-15-r4",
+      "prompt": "Olim still has more employees than Victor.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I still employ more people than Victor\""
+     },
+     {
+      "id": "int-15-r5",
+      "prompt": "Victor is planning to open a second shop.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reja — nonini Olimning do'konlarida sotish; ikkinchi do'kon haqida gap yo'q."
+     }
+    ]
+   },
+   "listening": {
+    "title": "Should we sell online?",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Thanks for coming, Diana. We need to decide about the online shop."
+     },
+     {
+      "speaker": "B",
+      "text": "Well, I think we should do it. Our competitors started selling online two years ago, whereas we still depend on one shop."
+     },
+     {
+      "speaker": "A",
+      "text": "I agree that demand is growing. However, the website will cost ten thousand dollars."
+     },
+     {
+      "speaker": "B",
+      "text": "That's true, but despite the cost, we'd have the money back within a year."
+     },
+     {
+      "speaker": "A",
+      "text": "Are you sure? What about delivery?"
+     },
+     {
+      "speaker": "B",
+      "text": "I've spoken to a delivery firm. They charge four dollars for each order."
+     },
+     {
+      "speaker": "A",
+      "text": "Although that sounds cheap, it would take most of our profit on small orders."
+     },
+     {
+      "speaker": "B",
+      "text": "Then let's only offer free delivery for orders over fifty dollars."
+     },
+     {
+      "speaker": "A",
+      "text": "That makes sense. And who would pack the boxes? Everyone's busy already."
+     },
+     {
+      "speaker": "B",
+      "text": "We could hire a student for three afternoons a week."
+     },
+     {
+      "speaker": "A",
+      "text": "All right. Let's try it for six months, and look at the sales figures in July."
+     },
+     {
+      "speaker": "B",
+      "text": "Great. I'll contact the web designer tomorrow."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-15-l1",
+      "prompt": "Why does Diana want to sell online?",
+      "options": [
+       "Competitors are already doing it",
+       "The shop is closing",
+       "The rent is too high",
+       "The staff prefer it"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Our competitors started selling online two years ago\""
+     },
+     {
+      "id": "int-15-l2",
+      "prompt": "How much will the website cost?",
+      "options": [
+       "$10,000",
+       "$4,000",
+       "$5,000",
+       "$50,000"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"the website will cost ten thousand dollars\""
+     },
+     {
+      "id": "int-15-l3",
+      "prompt": "Which orders will have free delivery?",
+      "options": [
+       "Orders over $50",
+       "All orders",
+       "Orders under $50",
+       "Orders over $15"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"let's only offer free delivery for orders over fifty dollars\""
+     },
+     {
+      "id": "int-15-l4",
+      "prompt": "The present staff will pack the boxes.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Everyone's busy already.\" — \"We could hire a student\"."
+     },
+     {
+      "id": "int-15-l5",
+      "prompt": "What do they decide in the end?",
+      "options": [
+       "To try it for six months",
+       "To wait for a year",
+       "To forget the idea",
+       "To open a second shop"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Let's try it for six months\""
+     }
+    ]
+   }
+  },
+  "int-16": {
+   "level": "intermediate",
+   "topic": "Imtihon bloki",
+   "reading": {
+    "title": "How students spend their study time",
+    "text": "A language school recently analysed how its students prepare for exams. Three hundred people were asked about their study habits, and their answers were compared with their final scores.\n\nThe first result was not surprising: students who studied more generally had higher scores. However, the trend was not as strong as teachers had expected. Above fifteen hours a week, extra time made almost no difference. What mattered was how the time was used.\n\nThe most successful group spent about forty per cent of their time on practice tests and, more importantly, on studying their mistakes. They kept a list of errors, divided it into types, such as articles, tenses or spelling, and checked the list before each new test. In contrast, the least successful group spent most of their time watching videos about exam tips. Only one in ten of them ever looked at a test again after they had seen the score.\n\nThe report also looked at what happens during the exam itself. Many students lost marks because they did not read the instructions. A typical example was writing three words when the task allowed only two. Others spent too long on one difficult question and left the final section empty, although there is no penalty for a wrong answer.\n\nThe school has drawn a clear conclusion. From this autumn, every practice test will be followed by a lesson in which no new material is taught. Students will simply find out why they were wrong.",
+    "questions": [
+     {
+      "id": "int-16-r1",
+      "prompt": "What was surprising for the teachers?",
+      "options": [
+       "Extra study time helped less than expected",
+       "Students studied very little",
+       "Videos were very useful",
+       "Scores fell after practice tests"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"the trend was not as strong as teachers had expected\""
+     },
+     {
+      "id": "int-16-r2",
+      "prompt": "What did the most successful students do?",
+      "options": [
+       "They analysed their mistakes",
+       "They watched videos with tips",
+       "They studied over thirty hours a week",
+       "They avoided practice tests"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"They kept a list of errors, divided it into types\""
+     },
+     {
+      "id": "int-16-r3",
+      "prompt": "Students lose marks in this exam for wrong answers.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"there is no penalty for a wrong answer\" — shuning uchun hech bir savolni bo'sh qoldirmang."
+     },
+     {
+      "id": "int-16-r4",
+      "prompt": "Women had higher scores than men.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matnda ayollar va erkaklar natijalari solishtirilmagan."
+     },
+     {
+      "id": "int-16-r5",
+      "prompt": "New material will not be taught in the lesson after a practice test.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"a lesson in which no new material is taught\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "One week before the exam",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Hi, Farid. Your exam's next Saturday, isn't it? How are you feeling?"
+     },
+     {
+      "speaker": "B",
+      "text": "Nervous. I did a practice test yesterday and got six. I need six and a half."
+     },
+     {
+      "speaker": "A",
+      "text": "That's close. Which section was the weakest?"
+     },
+     {
+      "speaker": "B",
+      "text": "Writing. My ideas are fine, but I make a lot of mistakes with articles."
+     },
+     {
+      "speaker": "A",
+      "text": "Have you analysed them?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes. Out of twenty errors, twelve were articles and five were verb tenses."
+     },
+     {
+      "speaker": "A",
+      "text": "That's useful. So leave five minutes at the end and check only those two things."
+     },
+     {
+      "speaker": "B",
+      "text": "Good idea. I usually run out of time, though. I spend too long on Task One."
+     },
+     {
+      "speaker": "A",
+      "text": "Remember that Task Two is worth twice as much. Spend twenty minutes on Task One and no more."
+     },
+     {
+      "speaker": "B",
+      "text": "Should I do a practice test every day this week?"
+     },
+     {
+      "speaker": "A",
+      "text": "No, two are enough. Do one on Monday and one on Wednesday, and rest on Friday."
+     },
+     {
+      "speaker": "B",
+      "text": "Rest? The day before the exam?"
+     },
+     {
+      "speaker": "A",
+      "text": "Absolutely. A tired brain makes more mistakes."
+     }
+    ],
+    "questions": [
+     {
+      "id": "int-16-l1",
+      "prompt": "What score does Farid need?",
+      "options": [
+       "6.5",
+       "6",
+       "7",
+       "5.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I need six and a half.\""
+     },
+     {
+      "id": "int-16-l2",
+      "prompt": "What is his most common mistake?",
+      "options": [
+       "Articles",
+       "Verb tenses",
+       "Spelling",
+       "Word order"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Out of twenty errors, twelve were articles and five were verb tenses.\""
+     },
+     {
+      "id": "int-16-l3",
+      "prompt": "How long should he spend on Task One?",
+      "options": [
+       "20 minutes",
+       "5 minutes",
+       "40 minutes",
+       "12 minutes"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Spend twenty minutes on Task One and no more.\""
+     },
+     {
+      "id": "int-16-l4",
+      "prompt": "Task One is worth more than Task Two.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Task Two is worth twice as much\""
+     },
+     {
+      "id": "int-16-l5",
+      "prompt": "What should Farid do on Friday?",
+      "options": [
+       "Rest",
+       "Take a practice test",
+       "Check his articles",
+       "Write an essay"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"rest on Friday\""
+     }
+    ]
+   }
   }
  }
 }

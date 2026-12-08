@@ -10,7 +10,10 @@ import json
 import os
 import re
 
-from blocks_elementary import BLOCKS as ELEMENTARY  # Beginner bloklari shu faylning o'zida
+# Beginner bloklari shu faylning o'zida, qolganlari alohida fayllarda.
+from blocks_elementary import BLOCKS as ELEMENTARY
+from blocks_intermediate_b1 import BLOCKS as INTERMEDIATE_B1
+from blocks_intermediate_b2 import BLOCKS as INTERMEDIATE_B2
 
 TF = ["True", "False"]
 
@@ -473,10 +476,12 @@ BLOCKS = {
  },
 }
 
-BLOCKS.update(ELEMENTARY)
+for part in (ELEMENTARY, INTERMEDIATE_B1, INTERMEDIATE_B2):
+    assert not BLOCKS.keys() & part.keys()
+    BLOCKS.update(part)
 
 # Daraja -> (Reading so'zlari, Listening satrlari) chegaralari.
-LIMITS = {"beginner": ((50, 95), (6, 10)), "elementary": ((105, 160), (9, 12))}
+LIMITS = {"beginner": ((50, 95), (6, 10)), "elementary": ((105, 160), (9, 12)), "intermediate": ((190, 280), (11, 14))}
 
 PASS_MARK = 0.7  # o'quv dasturi bloki testi bilan bir xil (curriculum.json passMark)
 
@@ -513,7 +518,7 @@ for bid, d in BLOCKS.items():
     assert wmin <= words <= wmax, (bid, "reading so'zlari", words)
     assert lmin <= len(l["lines"]) <= lmax and all(s in ("A", "B") for s, _ in l["lines"]), bid
     # To'g'ri/Noto'g'ri savollarda ikkalasi ham uchrasin (hammasi "True" bo'lib qolmasin).
-    tf = [q[1][0] for q in r["questions"] + l["questions"] if len(q[1]) == 2]
+    tf = [q[1][0] for q in r["questions"] + l["questions"] if "True" in q[1]]
     assert "True" in tf and "False" in tf, (bid, tf)
     out["blocks"][bid] = {
         "level": topics[bid][0],
