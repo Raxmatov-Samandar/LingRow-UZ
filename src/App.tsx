@@ -57,6 +57,7 @@ const Billing         = named(() => import('@/pages/parent/Billing'), 'Billing')
 const DevPanel = named(() => import('@/pages/dev/DevPanel'), 'DevPanel');
 const MobileConceptIOS = lazy(() => import('@/pages/dev/MobileConceptIOS'));
 
+const AppWaitlist = named(() => import('@/pages/AppWaitlist'), 'AppWaitlist');
 const Privacy = named(() => import('@/pages/Legal'), 'Privacy');
 const Terms   = named(() => import('@/pages/Legal'), 'Terms');
 // Play needs this reachable without the app installed, so it is public.
@@ -95,6 +96,7 @@ export default function App() {
         </Route>
         <Route path="/demo/sign-in" element={<GlassSignInDemo />} />
         <Route path="/concept"   element={<MobileConceptIOS />} />
+        <Route path="/app"       element={<AppWaitlist />} />
         <Route path="/legal/privacy" element={<Privacy />} />
         <Route path="/legal/terms"   element={<Terms />} />
         <Route path="/legal/delete-account" element={<DeleteAccount />} />

@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { Smartphone } from 'lucide-react';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { LanguageSwitcher } from '@/components/ui/LanguageSwitcher';
 import { LandingFooter } from '@/components/layout/LandingFooter';
+import { isNativeApp } from '@/lib/platform';
 
 export function Landing() {
   const { t } = useTranslation();
@@ -44,6 +46,11 @@ export function Landing() {
             <Link to="/login" className="btn-primary">{t('landing.getStarted')}</Link>
             <Link to="/register" className="btn-ghost px-6 py-3">{t('landing.createAccount')}</Link>
           </div>
+          {!isNativeApp() && (
+            <Link to="/app" className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-cosmic-mint hover:underline">
+              <Smartphone size={17} aria-hidden />{t('landing.appLink')}
+            </Link>
+          )}
 
           <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 text-left">
             {stats.map(b => (

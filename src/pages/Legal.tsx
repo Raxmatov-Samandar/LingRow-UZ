@@ -50,6 +50,8 @@ export function Privacy() {
       <p>{t('legal.privacy.share')}</p>
       <h3 className="text-white font-bold mt-4">{t('legal.privacy.retentionTitle')}</h3>
       <p>{t('legal.privacy.retention')}</p>
+      <h3 className="text-white font-bold mt-4">{t('legal.privacy.waitlistTitle')}</h3>
+      <p>{t('legal.privacy.waitlist')}</p>
       <h3 className="text-white font-bold mt-4">{t('legal.privacy.childrenTitle')}</h3>
       <p>{t('legal.privacy.children')}</p>
       <h3 className="text-white font-bold mt-4">{t('legal.privacy.contactTitle')}</h3>

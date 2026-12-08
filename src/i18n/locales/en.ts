@@ -135,10 +135,49 @@ export const en = {
   },
 
   // ──────────────── Landing page ────────────────
+  waitlist: {
+    badge: 'Android app · in testing',
+    title: 'LingRow, now on your phone',
+    sub: 'The app is in closed testing on Google Play. Leave your email and we will write to you on launch day. If you like, you can start now as a tester.',
+    features: {
+      lessons: '52 blocks from A1 to C1: grammar, words and a test',
+      words: '6,000+ words with Uzbek and Russian translations, audio and examples',
+      ai: 'AI grades your IELTS Writing and Speaking',
+    },
+    shots: { level: 'Elementary level blocks in the app', home: 'App home screen', quiz: 'Word quiz in the app' },
+    form: {
+      title: 'Join the waitlist',
+      name: 'Your name',
+      email: 'Email',
+      goal: 'Your goal',
+      test: 'I want to try it now',
+      testHint: 'You need an Android phone and the Gmail address you use in the Play Store. There is no iPhone version yet.',
+      agree: 'I am over 13 and agree to get emails about the app.',
+      privacy: 'Privacy Policy',
+      submit: 'Join the waitlist',
+      sending: 'Sending…',
+    },
+    goals: { ielts: 'IELTS', dtm: 'DTM', general: 'General' },
+    errors: {
+      name: 'Enter your name.',
+      email: 'Check your email address, it has a mistake.',
+      agree: 'Tick the consent box to continue.',
+      server: 'We could not send it. Check your internet and try again shortly.',
+    },
+    done: {
+      title: 'You are on the list',
+      test: 'Once we add you to the testers, we will email you the Google Play link.',
+      wait: 'We will email you when the app opens to everyone.',
+    },
+    siteOpen: 'Do not want to wait? The website is already open.',
+    siteLink: 'Start on the website',
+  },
+
   landing: {
     tagline: 'Learn English. Master IELTS. Pass DTM.',
     sub: 'The first AI-powered language platform built for Uzbekistan — with parental controls, authentic Cambridge tests, and personalized AI feedback.',
     getStarted: 'Get Started',
+    appLink: "Android app: join the waitlist",
     createAccount: 'Create Account',
     stats: {
       ieltsSkills: 'IELTS skills with AI feedback',
@@ -862,6 +901,7 @@ export const en = {
       lessons: 'Lessons',
       stats: 'Stats',
       retention: 'Pilot',
+      waitlist: 'Waitlist',
     },
     dtm: {
       title: 'DTM subject documents',
@@ -970,6 +1010,20 @@ export const en = {
       lessons: 'Lessons',
       sizeUsed: 'Storage used',
     },
+    waitlist: {
+      title: 'App waitlist',
+      sub: 'People who signed up on /app. Copy the tester emails into Play Console → Closed testing → Testers, send them the link, then mark them.',
+      counts: 'Total: {{all}} · testers waiting for an invite: {{pending}}',
+      copy: 'Copy tester emails',
+      copied: 'Copied',
+      markAll: 'Mark all as invited',
+      confirmInvited: 'Mark {{n}} people as invited?',
+      confirmDelete: 'Permanently remove {{email}} from the list?',
+      empty: 'Nobody has signed up yet.',
+      invited: 'Invited',
+      notInvited: 'Waiting',
+      cols: { name: 'Name', email: 'Email', goal: 'Goal', test: 'Tester', source: 'Source', date: 'Date', status: 'Status' },
+    },
     retention: {
       title: '14-day pilot — return rate',
       sub: 'Real usage from pilot users — from the live backend, not mock mode.',
@@ -1038,6 +1092,8 @@ export const en = {
       share: 'Your data passes through the services that run the app: Supabase (database, authentication and file storage), Vercel (website delivery), OpenAI (converting your Speaking audio to text) and Anthropic (grading your written and spoken work, and AI Tutor replies). Your recording is sent to OpenAI for transcription, and the resulting transcript is sent to Anthropic for scoring and advice. Neither uses this data to train their models.',
       retentionTitle: 'How long we keep it',
       retention: 'Your account and learning history are kept until you delete them. Voice recordings and AI feedback are stored against your account. If you ask us to delete your data, your account and everything attached to it — including audio files — is removed within 30 days.',
+      waitlistTitle: "App waitlist",
+      waitlist: "If you join the waitlist on the /app page, we store your name, email, goal, chosen language and which link brought you there. We use them only to write to you about the app. If you choose to be a tester, your email is added to the tester list in Google Play. You can ask to be removed at any time by writing to the address below.",
       childrenTitle: 'Children',
       children: 'LingRow is intended for users aged 13 and over. If your child uses it and you want their data removed, write to us at the address below.',
       contactTitle: 'Contact',
