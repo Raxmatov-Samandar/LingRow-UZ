@@ -6704,6 +6704,2159 @@
      }
     ]
    }
+  },
+  "adv-01": {
+   "level": "advanced",
+   "topic": "Akademik o'qish va argument",
+   "reading": {
+    "title": "In defence of changing your mind",
+    "text": "Rarely do we admire people who change their minds. A politician who revises a policy is accused of weakness, and a columnist who admits an error is mocked for years. Yet if we value evidence at all, we ought to regard a change of opinion as an achievement rather than an embarrassment.\n\nCritics of this view contend that consistency is the basis of trust. Were leaders to alter their position every week, they argue, nobody would know what they stood for. This objection deserves to be taken seriously, and I concede that there is something unattractive about a person whose opinions follow the latest poll. But the argument confuses two very different things. To change your mind because the crowd has moved is cowardice; to change it because the facts have is simply honesty.\n\nNot only does stubbornness lead to bad decisions, but it also damages the quality of public debate. When nobody can afford to be wrong, nobody asks a real question. Discussions turn into performances in which each side repeats its claims more loudly. Only when someone says \"I hadn't thought of that\" does a conversation actually begin.\n\nSome schools have started to respond to this problem. In one programme, pupils must defend a position for ten minutes and then, without warning, argue the opposite. Teachers report that hardly had the exercise been introduced when the tone of ordinary lessons began to change: pupils interrupted less and quoted each other more accurately.\n\nSuch evidence is, admittedly, limited. A pleasant classroom is not a parliament, and no one has yet shown that the effect survives into adult life. Nevertheless, the principle seems to me sound. Under no circumstances should we demand that people never be wrong. What we should demand is that they notice.",
+    "questions": [
+     {
+      "id": "adv-01-r1",
+      "prompt": "What is the writer's main claim?",
+      "options": [
+       "Changing your mind for good reasons is admirable",
+       "Consistent leaders are always more honest than others",
+       "Public opinion should guide the decisions of politicians",
+       "Schools ought to teach pupils to win every argument"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"we ought to regard a change of opinion as an achievement rather than an embarrassment\""
+     },
+     {
+      "id": "adv-01-r2",
+      "prompt": "How does the writer respond to the critics' argument about trust?",
+      "options": [
+       "By accepting part of it and then drawing a distinction",
+       "By showing that the facts behind it are completely false",
+       "By ignoring it and moving on to a different subject",
+       "By agreeing with it fully and changing position"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avval qisman tan oladi (\"I concede that there is something unattractive\"), keyin farqlaydi: \"the argument confuses two very different things\"."
+     },
+     {
+      "id": "adv-01-r3",
+      "prompt": "The writer thinks following the crowd is a form of honesty.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"To change your mind because the crowd has moved is cowardice\""
+     },
+     {
+      "id": "adv-01-r4",
+      "prompt": "Pupils in the programme got better exam results.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Faqat dars muhiti haqida aytilgan: kamroq gap bo'lishgan, aniqroq iqtibos keltirishgan. Imtihon natijalari yo'q."
+     },
+     {
+      "id": "adv-01-r5",
+      "prompt": "The writer admits that the evidence from schools is limited.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Such evidence is, admittedly, limited.\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "Feedback on an essay",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Thanks for seeing me, Doctor Hughes. I was a bit surprised by my mark."
+     },
+     {
+      "speaker": "B",
+      "text": "I thought you might be. Let me say first that seldom do I read an essay with such careful research."
+     },
+     {
+      "speaker": "A",
+      "text": "Thank you. So what went wrong?"
+     },
+     {
+      "speaker": "B",
+      "text": "I couldn't tell what you thought. You summarised eleven authors, but your own position only appeared in the last sentence."
+     },
+     {
+      "speaker": "A",
+      "text": "I was trying to be objective. I didn't want to sound arrogant."
+     },
+     {
+      "speaker": "B",
+      "text": "Being objective doesn't mean being absent. You can assert something and still acknowledge the other side."
+     },
+     {
+      "speaker": "A",
+      "text": "So should I have put my claim in the introduction?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, and then used each paragraph to support it. You also left out the strongest objection, the question of cost."
+     },
+     {
+      "speaker": "A",
+      "text": "I left it out because I couldn't answer it."
+     },
+     {
+      "speaker": "B",
+      "text": "Then say so! An examiner will respect a limitation that you admit far more than one that you hide."
+     },
+     {
+      "speaker": "A",
+      "text": "I see. Would it be possible to rewrite it?"
+     },
+     {
+      "speaker": "B",
+      "text": "I can't change this mark, I'm afraid, but bring me a new plan on Monday and we'll use it for your final paper."
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-01-l1",
+      "prompt": "What did the tutor like about the essay?",
+      "options": [
+       "The research",
+       "The introduction",
+       "The conclusion",
+       "The objectivity"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"seldom do I read an essay with such careful research\""
+     },
+     {
+      "id": "adv-01-l2",
+      "prompt": "What was the main weakness?",
+      "options": [
+       "The student's own position was unclear",
+       "Too few authors had been mentioned in it",
+       "The essay was much longer than allowed",
+       "The sources were old and unreliable"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I couldn't tell what you thought.\""
+     },
+     {
+      "id": "adv-01-l3",
+      "prompt": "Why did the student leave out the question of cost?",
+      "options": [
+       "She had no answer to it",
+       "She thought it was irrelevant",
+       "She ran out of time",
+       "Her tutor had told her to"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I left it out because I couldn't answer it.\""
+     },
+     {
+      "id": "adv-01-l4",
+      "prompt": "The tutor believes writers should hide the limits of their argument.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"An examiner will respect a limitation that you admit far more than one that you hide.\""
+     },
+     {
+      "id": "adv-01-l5",
+      "prompt": "The student's mark for this essay will stay the same.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I can't change this mark, I'm afraid\""
+     }
+    ]
+   }
+  },
+  "adv-02": {
+   "level": "advanced",
+   "topic": "Ilmiy kashfiyotlar",
+   "reading": {
+    "title": "The doctor who drank his experiment",
+    "text": "For most of the twentieth century, stomach ulcers were believed to be caused by stress and spicy food. Patients were told to rest, were given drugs to reduce acid and, in serious cases, were operated on. Since the stomach was thought to be far too acidic for bacteria, the possibility of an infection was hardly considered.\n\nIn 1979 the Australian pathologist Robin Warren noticed curved bacteria in samples taken from patients' stomachs. Few of his colleagues were interested. He was joined two years later by Barry Marshall, a young doctor, and together they found that the bacterium, later named Helicobacter pylori, was present in almost all patients with a certain type of ulcer.\n\nThe discovery was met with scepticism. The presence of bacteria, it was pointed out, did not prove that they were the cause; they might simply have been attracted by damaged tissue. What was needed was a demonstration that a healthy person could be made ill, and attempts to infect laboratory animals had failed.\n\nIn 1984 Marshall took matters into his own hands. Having had his own stomach examined and found healthy, he drank a liquid containing the bacteria. Within days he was suffering from nausea, and further examination revealed severe inflammation. He had not developed an ulcer, but the link between the infection and the disease of the stomach lining had been established.\n\nAcceptance was still slow. It was not until the 1990s that the treatment of ulcers with antibiotics came to be widely recommended. In 2005 the two men were awarded the Nobel Prize.\n\nThe story is often presented as the victory of a lone genius over a foolish establishment. That interpretation is tempting but misleading. The doubts of other scientists were reasonable, and it was the replication of the results by independent teams, rather than one dramatic gesture, that finally settled the question.",
+    "questions": [
+     {
+      "id": "adv-02-r1",
+      "prompt": "Why was infection not considered as a cause of ulcers?",
+      "options": [
+       "The stomach was thought too acidic for bacteria",
+       "Antibiotics had already been tried without any success",
+       "Nobody had ever taken samples from patients' stomachs",
+       "Doctors were afraid of infecting healthy patients"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"the stomach was thought to be far too acidic for bacteria\""
+     },
+     {
+      "id": "adv-02-r2",
+      "prompt": "What objection did other scientists raise?",
+      "options": [
+       "The bacteria might be a result, not a cause",
+       "The bacteria had been seen by only one person",
+       "The samples had been mixed up in the laboratory",
+       "The patients had all eaten the same spicy food"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"they might simply have been attracted by damaged tissue\""
+     },
+     {
+      "id": "adv-02-r3",
+      "prompt": "Marshall developed an ulcer after drinking the bacteria.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"He had not developed an ulcer\" — yallig'lanish bo'lgan, yara emas."
+     },
+     {
+      "id": "adv-02-r4",
+      "prompt": "Warren advised Marshall not to drink the liquid.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Warrenning bu tajribaga munosabati matnda aytilmagan."
+     },
+     {
+      "id": "adv-02-r5",
+      "prompt": "The writer thinks the scientists' doubts were reasonable.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The doubts of other scientists were reasonable\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "A result nobody can repeat",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "With me is Professor Nadia Osman, who leads a project on replication. Professor, what does that word mean?"
+     },
+     {
+      "speaker": "B",
+      "text": "It's the repetition of an experiment by a different team. If the result is genuine, it should be found again."
+     },
+     {
+      "speaker": "A",
+      "text": "And is it?"
+     },
+     {
+      "speaker": "B",
+      "text": "Less often than we'd like. We've repeated forty published studies, and the original result was confirmed in only twenty-two."
+     },
+     {
+      "speaker": "A",
+      "text": "So the other eighteen teams were cheating?"
+     },
+     {
+      "speaker": "B",
+      "text": "Not at all. In most cases the samples had simply been too small. Chance can look very much like a discovery."
+     },
+     {
+      "speaker": "A",
+      "text": "Why isn't this noticed before publication?"
+     },
+     {
+      "speaker": "B",
+      "text": "Articles are checked by peer reviewers, but reviewers are unpaid and are rarely given the raw data."
+     },
+     {
+      "speaker": "A",
+      "text": "What's the solution?"
+     },
+     {
+      "speaker": "B",
+      "text": "I'd like to see every hypothesis registered in advance, so that it can't be adjusted once the results are known."
+     },
+     {
+      "speaker": "A",
+      "text": "Wouldn't that slow science down?"
+     },
+     {
+      "speaker": "B",
+      "text": "Slightly. But a great deal more time is being wasted on ideas that were never true in the first place."
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-02-l1",
+      "prompt": "How many of the forty results were confirmed?",
+      "options": [
+       "22",
+       "18",
+       "40",
+       "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"the original result was confirmed in only twenty-two\" — 18 tasi tasdiqlanmagan."
+     },
+     {
+      "id": "adv-02-l2",
+      "prompt": "According to the professor, why did most of the other studies fail?",
+      "options": [
+       "The samples were too small",
+       "The scientists were dishonest",
+       "The equipment was out of date",
+       "The reviewers were too strict"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"the samples had simply been too small\""
+     },
+     {
+      "id": "adv-02-l3",
+      "prompt": "What are reviewers rarely given?",
+      "options": [
+       "The raw data",
+       "Enough time",
+       "The final article",
+       "The authors' names"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"are rarely given the raw data\""
+     },
+     {
+      "id": "adv-02-l4",
+      "prompt": "What does the professor want scientists to do?",
+      "options": [
+       "Register each hypothesis in advance",
+       "Publish their results more quickly",
+       "Pay reviewers for every article",
+       "Repeat all their own experiments"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'd like to see every hypothesis registered in advance\""
+     },
+     {
+      "id": "adv-02-l5",
+      "prompt": "She believes her proposal would waste more time than it saves.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Slightly. But a great deal more time is being wasted on ideas that were never true\""
+     }
+    ]
+   }
+  },
+  "adv-03": {
+   "level": "advanced",
+   "topic": "Globallashuv",
+   "reading": {
+    "title": "The same coffee everywhere?",
+    "text": "Walk through the centre of almost any large city and you will pass the same clothing stores, the same fast food and the same coffee. It is this sameness that critics of globalisation find most depressing. Local identity, they warn, is being replaced by a single commercial culture.\n\nWhat they tend to overlook is what people actually do with the things they import. When American hamburger chains expanded into Asia, it was not the menu alone that changed. Anthropologists who studied customers in several East Asian cities in the 1990s found that pupils were using the restaurants as places to do their homework, sitting for hours over a single drink. A business built on speed had been turned into something closer to a youth club.\n\nNor is the traffic all in one direction. It was Korean television dramas, not Hollywood, that sent a generation of viewers to language classes. Yoga, sushi and Brazilian martial arts have all travelled the world without the support of an army or an empire.\n\nNone of this means that globalisation is harmless. What should worry us is not the coffee but the contract behind it. Multinational corporations can move production wherever wages are lowest, and governments which compete for investment are often reluctant to protect their workers. The farmer who grows the beans usually receives only a small part of the price that is paid in the cafe.\n\nAll too often, then, the debate is about the wrong subject. Cultures have always borrowed from one another, and the traditions we defend as pure are frequently the result of earlier exchanges: there were no tomatoes in Italy before the sixteenth century. What matters is not where a custom comes from, but who profits from it, and on what terms.",
+    "questions": [
+     {
+      "id": "adv-03-r1",
+      "prompt": "What point does the hamburger example support?",
+      "options": [
+       "People adapt what they import to their own needs",
+       "Foreign restaurants always destroy local businesses",
+       "Asian pupils prefer American food to local dishes",
+       "Fast food chains were designed as meeting places"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"A business built on speed had been turned into something closer to a youth club.\""
+     },
+     {
+      "id": "adv-03-r2",
+      "prompt": "What worries the writer most about globalisation?",
+      "options": [
+       "Its economic conditions",
+       "The loss of local dishes",
+       "The power of television",
+       "The spread of English"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"What should worry us is not the coffee but the contract behind it.\""
+     },
+     {
+      "id": "adv-03-r3",
+      "prompt": "Korean dramas encouraged people to study a language.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"sent a generation of viewers to language classes\""
+     },
+     {
+      "id": "adv-03-r4",
+      "prompt": "Coffee farmers earn less today than they did in the 1990s.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fermerning ulushi kichikligi aytilgan, lekin vaqt bo'yicha solishtirish yo'q."
+     },
+     {
+      "id": "adv-03-r5",
+      "prompt": "The writer believes that most traditions have a single pure origin.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"the traditions we defend as pure are frequently the result of earlier exchanges\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "Should we sell the franchise?",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Have you read the offer, Kamola? They want to open forty of our tea houses abroad."
+     },
+     {
+      "speaker": "B",
+      "text": "I have, and it's not the money that bothers me. It's a generous offer."
+     },
+     {
+      "speaker": "A",
+      "text": "Then what is it?"
+     },
+     {
+      "speaker": "B",
+      "text": "What worries me is clause nine. It's the international partner who would choose the menu and the design."
+     },
+     {
+      "speaker": "A",
+      "text": "They know their markets better than we do, though."
+     },
+     {
+      "speaker": "B",
+      "text": "Perhaps. But the reason people come to us is that everything's made by hand. All they'd be buying is our name."
+     },
+     {
+      "speaker": "A",
+      "text": "So you want to refuse?"
+     },
+     {
+      "speaker": "B",
+      "text": "No, what I'd suggest is a smaller start. Five tea houses, with managers who have been trained here in Bukhara."
+     },
+     {
+      "speaker": "A",
+      "text": "They won't like it. It was speed that attracted them in the first place."
+     },
+     {
+      "speaker": "B",
+      "text": "Then let's give them something in return. We could accept a lower fee for the first two years."
+     },
+     {
+      "speaker": "A",
+      "text": "That might work. The person we need to convince is their director, and she's flying in on Thursday."
+     },
+     {
+      "speaker": "B",
+      "text": "Good. The first thing I'll do is take her to the workshop, before anyone mentions a contract."
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-03-l1",
+      "prompt": "What concerns Kamola about the offer?",
+      "options": [
+       "Who would control the menu and design",
+       "The amount of money they would receive",
+       "The distance between the two countries",
+       "The number of staff they would need"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"What worries me is clause nine.\" — menyu va dizaynni hamkor tanlaydi."
+     },
+     {
+      "id": "adv-03-l2",
+      "prompt": "What does she propose?",
+      "options": [
+       "Starting with five tea houses",
+       "Refusing the offer completely",
+       "Opening forty tea houses at once",
+       "Selling the workshop in Bukhara"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Five tea houses, with managers who have been trained here in Bukhara.\""
+     },
+     {
+      "id": "adv-03-l3",
+      "prompt": "What attracted the foreign partner?",
+      "options": [
+       "Speed",
+       "The low fee",
+       "The workshop",
+       "The design"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It was speed that attracted them in the first place.\""
+     },
+     {
+      "id": "adv-03-l4",
+      "prompt": "What could they offer in return?",
+      "options": [
+       "A lower fee for two years",
+       "A free training course",
+       "A longer contract",
+       "A new name"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"We could accept a lower fee for the first two years.\""
+     },
+     {
+      "id": "adv-03-l5",
+      "prompt": "Kamola wants to discuss the contract with the director before anything else.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avval ustaxonaga olib boradi: \"before anyone mentions a contract\"."
+     }
+    ]
+   }
+  },
+  "adv-04": {
+   "level": "advanced",
+   "topic": "Sun'iy intellekt va etika",
+   "reading": {
+    "title": "Who is responsible when the machine is wrong?",
+    "text": "Imagine that a hospital uses an algorithm to decide which patients should be seen first. One night it places a young woman at the end of the queue, and her condition becomes critical. Had a nurse made the same decision, we would know whom to question. But who is accountable now: the programmers, the hospital, or the doctor who trusted the screen?\n\nThose who support automated decisions point out that human beings are hardly a perfect standard. Doctors get tired, judges have prejudices, and employers prefer candidates who resemble themselves. A machine, at least, does not need sleep. If hospitals had relied only on human judgement, they argue, many patients who are healthy today would not have been diagnosed in time.\n\nThe difficulty is that algorithms learn from the past. If an employer had not favoured men for thirty years, a system trained on that employer's records would not now be recommending them. Bias of this kind is hard to detect, because it arrives looking like mathematics. Moreover, a prejudiced manager affects one office; a prejudiced program can affect a million applications in an afternoon.\n\nTransparency is often proposed as the answer, and it is certainly necessary. People should be told when a decision about them has been made by a machine, and they should be able to ask why. Yet transparency by itself is not enough. A page of code explains nothing to a patient, and some modern systems cannot be fully explained even by those who built them.\n\nA more practical principle might be this: whoever benefits from the decision should answer for it. If a bank were legally responsible for every unfair refusal its software makes, it would have tested that software far more carefully. Responsibility cannot be handed over to a machine, for the simple reason that a machine has nothing to lose.",
+    "questions": [
+     {
+      "id": "adv-04-r1",
+      "prompt": "What argument is given in favour of automated decisions?",
+      "options": [
+       "Humans are unreliable too",
+       "Machines are cheaper to run",
+       "Algorithms explain themselves",
+       "Patients prefer computers"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"human beings are hardly a perfect standard\""
+     },
+     {
+      "id": "adv-04-r2",
+      "prompt": "Why might a recruitment system favour men?",
+      "options": [
+       "It was trained on biased records",
+       "Its programmers intended it to",
+       "Men send more applications",
+       "The law allows it to do so"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"algorithms learn from the past\" — eski, tarafkash ma'lumotdan o'rgangan."
+     },
+     {
+      "id": "adv-04-r3",
+      "prompt": "The writer thinks transparency alone will solve the problem.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"transparency by itself is not enough\""
+     },
+     {
+      "id": "adv-04-r4",
+      "prompt": "Some systems cannot be completely explained by their creators.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"cannot be fully explained even by those who built them\""
+     },
+     {
+      "id": "adv-04-r5",
+      "prompt": "Banks are already legally responsible for their software's mistakes in most countries.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Muallif faqat faraz qiladi (\"If a bank were legally responsible\"); amaldagi qonunlar haqida ma'lumot yo'q."
+     }
+    ]
+   },
+   "listening": {
+    "title": "Cameras in the classroom",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "So the school wants to install cameras that measure whether pupils are paying attention. What do you make of it, Daniel?"
+     },
+     {
+      "speaker": "B",
+      "text": "I'm uneasy. If they'd asked the parents first, I wouldn't be so angry now."
+     },
+     {
+      "speaker": "A",
+      "text": "To be fair, they did send a letter in September."
+     },
+     {
+      "speaker": "B",
+      "text": "One line on page four! That's hardly consent."
+     },
+     {
+      "speaker": "A",
+      "text": "True. But suppose it works. If my maths teacher had known that I was lost, I might be an engineer today."
+     },
+     {
+      "speaker": "B",
+      "text": "A good teacher notices that without software. And a child who's looking out of the window may be thinking hard."
+     },
+     {
+      "speaker": "A",
+      "text": "That's a fair point. What happens to the data?"
+     },
+     {
+      "speaker": "B",
+      "text": "That's my biggest worry. It's kept for seven years by a private company."
+     },
+     {
+      "speaker": "A",
+      "text": "Seven years? I didn't realise that. Is it anonymous, at least?"
+     },
+     {
+      "speaker": "B",
+      "text": "No. Every recording is linked to a name."
+     },
+     {
+      "speaker": "A",
+      "text": "In that case I'd support a trial only if the data were deleted at the end of each week."
+     },
+     {
+      "speaker": "B",
+      "text": "I could live with that. Shall we write to the head teacher together?"
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-04-l1",
+      "prompt": "Why is Daniel angry?",
+      "options": [
+       "Parents were not properly asked",
+       "His child's marks have dropped",
+       "The cameras are very expensive",
+       "The teachers are against the plan"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"If they'd asked the parents first, I wouldn't be so angry now.\""
+     },
+     {
+      "id": "adv-04-l2",
+      "prompt": "What does the first speaker suggest about her own past?",
+      "options": [
+       "She needed more help with maths",
+       "She became a successful engineer",
+       "She disliked all of her teachers",
+       "She was watched too closely"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"If my maths teacher had known that I was lost, I might be an engineer today.\" — demak, muhandis bo'lmagan."
+     },
+     {
+      "id": "adv-04-l3",
+      "prompt": "What is Daniel's biggest worry?",
+      "options": [
+       "What happens to the data",
+       "The price of the software",
+       "The position of the cameras",
+       "The reaction of the pupils"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"That's my biggest worry. It's kept for seven years by a private company.\""
+     },
+     {
+      "id": "adv-04-l4",
+      "prompt": "The recordings are anonymous.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Every recording is linked to a name.\""
+     },
+     {
+      "id": "adv-04-l5",
+      "prompt": "They agree on a condition for a trial.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"only if the data were deleted at the end of each week\" — \"I could live with that.\""
+     }
+    ]
+   }
+  },
+  "adv-05": {
+   "level": "advanced",
+   "topic": "Til va tafakkur",
+   "reading": {
+    "title": "Does speaking two languages change the brain?",
+    "text": "For much of the last century, parents were advised not to raise their children with two languages, since this was believed to cause confusion. More recently the opposite claim has become popular: bilingual children, we are told, are more intelligent, more creative and better at concentrating. The truth appears to be rather less dramatic than either version.\n\nThe fear of confusion seems to have been largely unfounded. Bilingual children do tend to know slightly fewer words in each language than children who speak only one, but when both vocabularies are added together, the difference usually disappears. Mixing two languages in one sentence, which worries many parents, is generally regarded by linguists as a sign of skill rather than of failure.\n\nThe supposed advantages are harder to assess. Several early studies suggested that people who constantly switch between languages are better at ignoring irrelevant information. However, a number of larger studies have since failed to find this effect, and it could be argued that the early results were influenced by other factors, such as education or family income. It is also possible that positive findings were simply more likely to be published.\n\nOne result that seems somewhat more promising concerns old age. In some hospitals, bilingual patients have been found to develop the symptoms of dementia several years later, on average, than other patients. This would appear to indicate that using two languages helps the brain to cope with damage, although not all researchers are convinced.\n\nPerhaps the question itself is slightly odd. Few people ask whether music makes children better at mathematics before allowing them to sing. A second language gives access to another set of friends, jokes and stories. That would arguably be a sufficient reason to learn one, even if it did nothing whatsoever for the brain.",
+    "questions": [
+     {
+      "id": "adv-05-r1",
+      "prompt": "What does the writer say about bilingual children's vocabulary?",
+      "options": [
+       "Its total size is usually similar to other children's",
+       "It is always larger in both of the languages",
+       "It is too small for them to succeed at school",
+       "It stops growing when they mix languages"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"when both vocabularies are added together, the difference usually disappears\""
+     },
+     {
+      "id": "adv-05-r2",
+      "prompt": "What is the writer's attitude to the claimed advantages?",
+      "options": [
+       "Cautious",
+       "Enthusiastic",
+       "Hostile",
+       "Indifferent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ehtiyotkor: \"The supposed advantages are harder to assess\" va hedging iboralari (seems, could be argued)."
+     },
+     {
+      "id": "adv-05-r3",
+      "prompt": "Linguists see mixing languages as evidence of failure.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"a sign of skill rather than of failure\""
+     },
+     {
+      "id": "adv-05-r4",
+      "prompt": "Learning a language after the age of sixty prevents dementia.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Keksalikda til o'rganish haqida gap yo'q; matn ikki tilli bemorlar haqida."
+     },
+     {
+      "id": "adv-05-r5",
+      "prompt": "The writer believes a second language is worth learning even without benefits for the brain.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"even if it did nothing whatsoever for the brain\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "Losing an accent",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "I've been thinking of taking a course to lose my accent. You're a linguist, Paula. Is it worth it?"
+     },
+     {
+      "speaker": "B",
+      "text": "It depends. Do people have trouble understanding you?"
+     },
+     {
+      "speaker": "A",
+      "text": "Not really. But in meetings I tend to feel that I'm taken less seriously."
+     },
+     {
+      "speaker": "B",
+      "text": "You may well be right. There's some evidence that listeners trust an unfamiliar accent slightly less."
+     },
+     {
+      "speaker": "A",
+      "text": "So I should take the course?"
+     },
+     {
+      "speaker": "B",
+      "text": "I wouldn't go that far. Adults rarely lose an accent completely, and those courses can be rather expensive."
+     },
+     {
+      "speaker": "A",
+      "text": "What would you recommend, then?"
+     },
+     {
+      "speaker": "B",
+      "text": "Working on stress and rhythm. They seem to affect understanding more than individual sounds do."
+     },
+     {
+      "speaker": "A",
+      "text": "Interesting. I've spent months on the \"th\" sound!"
+     },
+     {
+      "speaker": "B",
+      "text": "Most people would probably never notice it. Try recording yourself and marking the words you stress."
+     },
+     {
+      "speaker": "A",
+      "text": "And the meetings?"
+     },
+     {
+      "speaker": "B",
+      "text": "It could be argued that the problem there is the listeners, not you. The effect seems to fade once people get used to a voice, so speak early and speak often."
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-05-l1",
+      "prompt": "Why does the man want to lose his accent?",
+      "options": [
+       "He feels he is taken less seriously",
+       "People cannot understand what he says",
+       "His manager has asked him to do it",
+       "He wants to become a language teacher"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I tend to feel that I'm taken less seriously\""
+     },
+     {
+      "id": "adv-05-l2",
+      "prompt": "What does Paula say about adults?",
+      "options": [
+       "They rarely lose an accent completely",
+       "They learn sounds faster than children",
+       "They should never take any courses",
+       "They don't notice other people's accents"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Adults rarely lose an accent completely\""
+     },
+     {
+      "id": "adv-05-l3",
+      "prompt": "What should he work on?",
+      "options": [
+       "Stress and rhythm",
+       "The \"th\" sound",
+       "Grammar",
+       "Vocabulary"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Working on stress and rhythm.\""
+     },
+     {
+      "id": "adv-05-l4",
+      "prompt": "Paula thinks most people notice a wrong \"th\" sound.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Most people would probably never notice it.\""
+     },
+     {
+      "id": "adv-05-l5",
+      "prompt": "What is her advice for meetings?",
+      "options": [
+       "To speak early and often",
+       "To speak more slowly",
+       "To prepare written notes",
+       "To let others speak first"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"so speak early and speak often\""
+     }
+    ]
+   }
+  },
+  "adv-06": {
+   "level": "advanced",
+   "topic": "Iqtisod va bandlik",
+   "reading": {
+    "title": "The promise of the four-day week",
+    "text": "Founded in 1998, the software firm Delmar & Cole had always been proud of its long hours. Four years ago, having lost a third of its staff in a single winter, it tried something radical. Employees would work four days instead of five, receiving the same salary, on condition that productivity did not fall.\n\nThe first month was chaotic. Meetings continued to fill the calendar, leaving people with even less time for their real work. Realising that the old habits could not survive, managers limited every meeting to twenty minutes and banned internal email before noon. By the end of the year, sales had risen slightly, and the number of people resigning had fallen by more than half.\n\nEncouraged by stories like this, campaigners in several countries are calling for a shorter week for everyone. Seen from an office, the case looks convincing. Seen from a hospital or a bus depot, it is far less clear. A nurse cannot look after five days' patients in four by holding shorter meetings. Covering the missing day means recruiting more staff, and in sectors already suffering from a shortage of labour, there may be nobody to recruit.\n\nThere is also the question of intensity. Interviewed anonymously, a quarter of the firm's employees admitted that the four days had become exhausting. Having no time to chat, some felt that they hardly knew their colleagues any more. Others, freed from commuting on Fridays, had simply taken on freelance work, thereby turning a day of rest into a second job.\n\nTaken together, the evidence suggests that the four-day week is neither a miracle nor a fantasy. Where time is being wasted, cutting hours can force an organisation to notice. Where it is not, somebody will have to pay the bill.",
+    "questions": [
+     {
+      "id": "adv-06-r1",
+      "prompt": "Why did the firm change its working week?",
+      "options": [
+       "Many employees had left",
+       "Sales had fallen sharply",
+       "The government required it",
+       "Salaries had become too high"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"having lost a third of its staff in a single winter\""
+     },
+     {
+      "id": "adv-06-r2",
+      "prompt": "Why was the first month difficult?",
+      "options": [
+       "There were still too many meetings",
+       "Employees were paid less than before",
+       "Managers refused to support the plan",
+       "Customers complained about the service"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Meetings continued to fill the calendar, leaving people with even less time\""
+     },
+     {
+      "id": "adv-06-r3",
+      "prompt": "The writer thinks the system would suit hospitals as easily as offices.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"A nurse cannot look after five days' patients in four by holding shorter meetings.\""
+     },
+     {
+      "id": "adv-06-r4",
+      "prompt": "Some employees used the free day to do other paid work.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"had simply taken on freelance work\""
+     },
+     {
+      "id": "adv-06-r5",
+      "prompt": "The firm is planning to return to a five-day week.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Firmaning kelajakdagi rejalari haqida matnda hech narsa deyilmagan."
+     }
+    ]
+   },
+   "listening": {
+    "title": "Going freelance",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "I hear you've handed in your notice, Marcus. Are you really going freelance?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes. Having spent twelve years in the same office, I felt it was now or never."
+     },
+     {
+      "speaker": "A",
+      "text": "Aren't you worried about losing a regular income?"
+     },
+     {
+      "speaker": "B",
+      "text": "A little. But having saved six months' salary, I can survive a slow start."
+     },
+     {
+      "speaker": "A",
+      "text": "And your pension? The company won't be paying into it any more."
+     },
+     {
+      "speaker": "B",
+      "text": "That's the part I hadn't considered until my sister, being an accountant, explained it to me."
+     },
+     {
+      "speaker": "A",
+      "text": "So what are you going to do about it?"
+     },
+     {
+      "speaker": "B",
+      "text": "I'll put aside fifteen per cent of whatever I earn. Not knowing how much that'll be is the strange part."
+     },
+     {
+      "speaker": "A",
+      "text": "Do you have any clients yet?"
+     },
+     {
+      "speaker": "B",
+      "text": "Two. One of them is my present employer, believe it or not! They've offered me a contract for two days a week."
+     },
+     {
+      "speaker": "A",
+      "text": "So you'll be doing the same job, only without paid holidays?"
+     },
+     {
+      "speaker": "B",
+      "text": "Put like that, it sounds foolish! But I'll be choosing my own projects, and that's worth a lot to me."
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-06-l1",
+      "prompt": "How will Marcus survive a slow start?",
+      "options": [
+       "He has saved some money",
+       "His sister will support him",
+       "He will work in the evenings",
+       "He has taken out a bank loan"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"having saved six months' salary, I can survive a slow start\""
+     },
+     {
+      "id": "adv-06-l2",
+      "prompt": "Who told him about the pension problem?",
+      "options": [
+       "His sister",
+       "His employer",
+       "His client",
+       "His friend"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"until my sister, being an accountant, explained it to me\""
+     },
+     {
+      "id": "adv-06-l3",
+      "prompt": "How much does he plan to put aside?",
+      "options": [
+       "15 per cent",
+       "50 per cent",
+       "12 per cent",
+       "6 per cent"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'll put aside fifteen per cent of whatever I earn.\""
+     },
+     {
+      "id": "adv-06-l4",
+      "prompt": "His present employer wants to keep working with him.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"They've offered me a contract for two days a week.\""
+     },
+     {
+      "id": "adv-06-l5",
+      "prompt": "What does Marcus value most about the change?",
+      "options": [
+       "Choosing his own projects",
+       "Earning a higher income",
+       "Having paid holidays",
+       "Working fewer hours"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'll be choosing my own projects, and that's worth a lot to me\""
+     }
+    ]
+   }
+  },
+  "adv-07": {
+   "level": "advanced",
+   "topic": "Sog'liqni saqlash tizimlari",
+   "reading": {
+    "title": "The cheapest medicine",
+    "text": "When politicians talk about healthcare, they would rather talk about hospitals. A new hospital can be photographed and opened with a pair of scissors. Prevention, by contrast, is invisible: nobody ever thanks a minister for the heart attack they did not have.\n\nThis helps to explain why, in many countries, only a small share of the health budget is spent on preventing disease. Yet chronic conditions such as diabetes and heart disease account for most of the cost of modern medicine, and a large proportion of cases need never have developed. A patient who loses a foot to diabetes should have been offered advice, tests and cheap tablets ten years earlier. By the time the surgeon is called, the system has already failed.\n\nThe town of Eastbrook decided to act on this idea. Instead of building a second clinic, the council hired forty health workers, most of them local people without medical degrees, to visit elderly residents at home. They checked blood pressure, made sure that prescriptions were being taken, and often just listened. After three years, emergency admissions among the over-seventies had dropped by a fifth.\n\nIt would be wrong to conclude that prevention always saves money. Some screening programmes cost more than the illnesses they discover, and people who live longer will eventually need care for something else. Critics of the Eastbrook scheme also note that the winters in question were unusually mild, so the fall in admissions might have happened anyway.\n\nBut to judge prevention by savings alone may be to miss the point. We do not ask a surgeon to prove that an operation is profitable. The purpose of a health system is health, and if an extra ten years of good life can be bought at a reasonable price, we ought to have bought it long ago.",
+    "questions": [
+     {
+      "id": "adv-07-r1",
+      "prompt": "Why do politicians prefer to talk about hospitals?",
+      "options": [
+       "Their results can be seen",
+       "They are cheaper to run",
+       "They prevent more disease",
+       "Doctors demand more of them"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"A new hospital can be photographed\" — profilaktika esa \"is invisible\"."
+     },
+     {
+      "id": "adv-07-r2",
+      "prompt": "Who were most of the Eastbrook health workers?",
+      "options": [
+       "Local people without medical degrees",
+       "Retired doctors from other towns",
+       "Nurses from the existing clinic",
+       "Medical students in their final year"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"most of them local people without medical degrees\""
+     },
+     {
+      "id": "adv-07-r3",
+      "prompt": "Prevention is always cheaper than treatment, according to the writer.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It would be wrong to conclude that prevention always saves money.\""
+     },
+     {
+      "id": "adv-07-r4",
+      "prompt": "The weather may have affected the results in Eastbrook.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"the winters in question were unusually mild, so the fall in admissions might have happened anyway\""
+     },
+     {
+      "id": "adv-07-r5",
+      "prompt": "Eastbrook has now decided to build a second clinic.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Klinika o'rniga xodimlar yollangan; keyingi qarorlar haqida ma'lumot yo'q."
+     }
+    ]
+   },
+   "listening": {
+    "title": "A complaint at the clinic",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Good morning, Mrs Grant. I understand you'd like to make a complaint."
+     },
+     {
+      "speaker": "B",
+      "text": "I'd rather call it a suggestion. My father waited four hours here on Tuesday, and he needn't have come at all."
+     },
+     {
+      "speaker": "A",
+      "text": "I'm sorry to hear that. What happened?"
+     },
+     {
+      "speaker": "B",
+      "text": "His test results weren't ready. Somebody could have phoned him. He's eighty-three, and he'd taken two buses."
+     },
+     {
+      "speaker": "A",
+      "text": "You're quite right. He ought to have been sent a message the evening before."
+     },
+     {
+      "speaker": "B",
+      "text": "He doesn't use a mobile phone. That's written in his file."
+     },
+     {
+      "speaker": "A",
+      "text": "Then we should have called his home number. Was the doctor helpful, at least?"
+     },
+     {
+      "speaker": "B",
+      "text": "She was excellent. She needn't have apologised, because it wasn't her fault, but she did."
+     },
+     {
+      "speaker": "A",
+      "text": "I'm glad. Would you like us to arrange a home visit for the results?"
+     },
+     {
+      "speaker": "B",
+      "text": "He'd rather come in, actually. He enjoys the trip when there's a point to it."
+     },
+     {
+      "speaker": "A",
+      "text": "In that case I'll ring him myself as soon as the results arrive. It should be Friday."
+     },
+     {
+      "speaker": "B",
+      "text": "Thank you. And perhaps you might put a note at reception, so that it doesn't happen to somebody else."
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-07-l1",
+      "prompt": "Why was the father's visit unnecessary?",
+      "options": [
+       "His results weren't ready",
+       "The doctor was on holiday",
+       "He had come on the wrong day",
+       "The clinic had already closed"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"he needn't have come at all\" — \"His test results weren't ready.\""
+     },
+     {
+      "id": "adv-07-l2",
+      "prompt": "Why wouldn't a text message have reached him?",
+      "options": [
+       "He doesn't use a mobile phone",
+       "His number had been changed",
+       "He can't read small letters",
+       "The system wasn't working"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"He doesn't use a mobile phone.\""
+     },
+     {
+      "id": "adv-07-l3",
+      "prompt": "Mrs Grant blames the doctor.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"it wasn't her fault\""
+     },
+     {
+      "id": "adv-07-l4",
+      "prompt": "How would the father prefer to get the results?",
+      "options": [
+       "By coming to the clinic",
+       "By a home visit",
+       "By telephone",
+       "By post"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"He'd rather come in, actually.\""
+     },
+     {
+      "id": "adv-07-l5",
+      "prompt": "What does Mrs Grant ask for at the end?",
+      "options": [
+       "A note at reception",
+       "A letter of apology",
+       "A different doctor",
+       "A refund for the bus"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"perhaps you might put a note at reception\""
+     }
+    ]
+   }
+  },
+  "adv-08": {
+   "level": "advanced",
+   "topic": "San'at tanqidi",
+   "reading": {
+    "title": "Review: \"Rooms Without Doors\"",
+    "text": "It is easy to be put off by the publicity surrounding Leyla Moran's new exhibition. We have been told that it is groundbreaking, that it pushes the boundaries of the genre and that tickets are selling like hot cakes. I arrived, I confess, hoping to dislike it.\n\nThe first gallery did little to change my mood. Six huge canvases, each painted a slightly different grey, are said to explore the theme of memory. They may well do so, but they leave the viewer to do all the work. Moran has a keen eye for colour, as her early landscapes proved, and it is a pity to see such a gift kept under lock and key.\n\nThen you turn a corner, and the exhibition comes to life. The installation that gives the show its title consists of nine full-size rooms built from old wooden doors. Every door was collected from a house that was about to be demolished, and each still bears its traces: a child's height marked in pencil, a lock that has been changed too often. You can walk through the rooms, but you can never close anything behind you. The effect is deeply moving, and it caught me completely off guard.\n\nWhat makes the piece a masterpiece, if I may use a word I normally avoid, is its restraint. There is no music and no explanatory text. A lesser artist would have added both. Moran trusts her material, and the material speaks volumes.\n\nThe final gallery, a collection of small portraits, is something of a mixed bag. Two or three are outstanding; the rest feel unfinished. But by then it hardly matters. Go for the doors, and give yourself at least an hour. I went back the following morning, and this time I paid for my own ticket.",
+    "questions": [
+     {
+      "id": "adv-08-r1",
+      "prompt": "What was the critic's attitude before seeing the exhibition?",
+      "options": [
+       "Sceptical",
+       "Excited",
+       "Neutral",
+       "Nostalgic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I arrived, I confess, hoping to dislike it.\""
+     },
+     {
+      "id": "adv-08-r2",
+      "prompt": "What does the critic think of the grey paintings?",
+      "options": [
+       "They demand too much of the viewer",
+       "They are the best part of the show",
+       "They are too similar to her landscapes",
+       "They contain too many bright colours"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"they leave the viewer to do all the work\""
+     },
+     {
+      "id": "adv-08-r3",
+      "prompt": "What does the critic admire most about the installation?",
+      "options": [
+       "Its restraint",
+       "Its music",
+       "Its size",
+       "Its colours"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"What makes the piece a masterpiece, if I may use a word I normally avoid, is its restraint.\""
+     },
+     {
+      "id": "adv-08-r4",
+      "prompt": "The critic was impressed by only a few of the portraits.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"something of a mixed bag\" — faqat ikki-uchtasi zo'r."
+     },
+     {
+      "id": "adv-08-r5",
+      "prompt": "The doors were collected from several different countries.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eshiklar buziladigan uylardan olingan, lekin qaysi mamlakatdan ekani aytilmagan."
+     }
+    ]
+   },
+   "listening": {
+    "title": "Two opinions of a sculpture",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Well, the new sculpture in the square has certainly caused a stir. What do you make of it, Irina?"
+     },
+     {
+      "speaker": "B",
+      "text": "It grew on me. The first time I saw it, I thought it was an eyesore."
+     },
+     {
+      "speaker": "A",
+      "text": "I still do! It sticks out like a sore thumb next to the old library."
+     },
+     {
+      "speaker": "B",
+      "text": "I think that's the point. It's meant to draw attention to how the square has changed."
+     },
+     {
+      "speaker": "A",
+      "text": "Then it should've been explained. I had to look it up online."
+     },
+     {
+      "speaker": "B",
+      "text": "Fair enough. But look at the technique. The whole thing was made from the old tram rails."
+     },
+     {
+      "speaker": "A",
+      "text": "Really? I had no idea. That does shed new light on it."
+     },
+     {
+      "speaker": "B",
+      "text": "And children love it. They've been climbing on it since day one."
+     },
+     {
+      "speaker": "A",
+      "text": "Is that allowed?"
+     },
+     {
+      "speaker": "B",
+      "text": "The artist insisted on it. She said that art nobody touches is only half finished."
+     },
+     {
+      "speaker": "A",
+      "text": "I'll give her credit for that. It still cost an arm and a leg, though."
+     },
+     {
+      "speaker": "B",
+      "text": "Actually, the council didn't pay a penny. It was a gift from the tram workers' union."
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-08-l1",
+      "prompt": "How has Irina's opinion changed?",
+      "options": [
+       "She likes it more than at first",
+       "She likes it less than at first",
+       "It has not changed at all",
+       "She has no opinion any more"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It grew on me.\" — vaqt o'tib yoqib qoldi; avval \"an eyesore\" deb o'ylagan."
+     },
+     {
+      "id": "adv-08-l2",
+      "prompt": "What does the man mean by \"It sticks out like a sore thumb\"?",
+      "options": [
+       "It doesn't fit its surroundings",
+       "It is dangerous for children",
+       "It is painful to look at",
+       "It is too small to notice"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It sticks out like a sore thumb next to the old library.\" — atrofiga mos emas, ko'zga tashlanadi."
+     },
+     {
+      "id": "adv-08-l3",
+      "prompt": "What is the sculpture made of?",
+      "options": [
+       "Old tram rails",
+       "Library shelves",
+       "Local stone",
+       "Wooden doors"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The whole thing was made from the old tram rails.\""
+     },
+     {
+      "id": "adv-08-l4",
+      "prompt": "The artist doesn't want people to touch the sculpture.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"art nobody touches is only half finished\""
+     },
+     {
+      "id": "adv-08-l5",
+      "prompt": "Who paid for the sculpture?",
+      "options": [
+       "A union",
+       "The council",
+       "The library",
+       "The artist"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It was a gift from the tram workers' union.\""
+     }
+    ]
+   }
+  },
+  "adv-09": {
+   "level": "advanced",
+   "topic": "Jamiyat va siyosat",
+   "reading": {
+    "title": "Report: voter turnout in local elections",
+    "text": "Introduction\nThe purpose of this report is to examine the decline in voter turnout in the district of Harwell and to recommend measures to reverse it. It is based on official records, a survey of 1,200 citizens and interviews with candidates from all four parties.\n\nFindings\nTurnout in local elections has fallen from 61 per cent to 38 per cent over the past twenty years. The decline has been steepest among people under thirty, of whom fewer than one in five voted in the most recent election. Contrary to expectations, this group did not express a lack of interest in politics. On the contrary, they were more likely than older residents to have signed a petition or attended a protest. What they doubted was whether the local council had any real power.\n\nPractical obstacles also played a part. Two thirds of polling stations close at six o'clock, with the result that many people who work in the city are unable to reach them in time. Furthermore, one in ten respondents did not know that an election was taking place.\n\nRecommendations\nIn view of these findings, it is recommended, firstly, that polling stations remain open until nine o'clock. Secondly, the council should publish a short annual statement, in plain language, listing the decisions it has taken and their cost. Thirdly, a youth assembly should be established and given control over a small but genuine budget.\n\nThe introduction of compulsory voting was also considered. Although such a law would undoubtedly increase turnout, it falls outside the authority of the council. Moreover, it would conceal the problem rather than solve it.\n\nConclusion\nCitizens have not turned away from democracy; they have turned away from an institution whose work they cannot see. Provided that the above measures are implemented before the next election, a modest recovery may reasonably be expected.",
+    "questions": [
+     {
+      "id": "adv-09-r1",
+      "prompt": "What was surprising about people under thirty?",
+      "options": [
+       "They were politically active in other ways",
+       "They voted more often than older residents",
+       "They had no interest at all in politics",
+       "They trusted the council more than others"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"they were more likely than older residents to have signed a petition or attended a protest\""
+     },
+     {
+      "id": "adv-09-r2",
+      "prompt": "Why does the report reject compulsory voting?",
+      "options": [
+       "It would hide the problem",
+       "It would reduce turnout",
+       "It would cost too much",
+       "It is opposed by all parties"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"it would conceal the problem rather than solve it\" — bundan tashqari, kengash vakolatida emas."
+     },
+     {
+      "id": "adv-09-r3",
+      "prompt": "Some residents did not know about the election.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"one in ten respondents did not know that an election was taking place\""
+     },
+     {
+      "id": "adv-09-r4",
+      "prompt": "Most polling stations are open until nine o'clock.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Two thirds of polling stations close at six o'clock\" — 21:00 faqat tavsiya."
+     },
+     {
+      "id": "adv-09-r5",
+      "prompt": "A youth assembly has been successful in a neighbouring district.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yoshlar assambleyasi tavsiya qilingan, boshqa tuman tajribasi aytilmagan."
+     }
+    ]
+   },
+   "listening": {
+    "title": "An interview with a candidate",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Ms Adler, you're standing for parliament for the first time. Why now?"
+     },
+     {
+      "speaker": "B",
+      "text": "As a lawyer, I've spent fifteen years watching good laws fail because nobody had funded them. I'd like to change that."
+     },
+     {
+      "speaker": "A",
+      "text": "Your opponents maintain that you have no political experience."
+     },
+     {
+      "speaker": "B",
+      "text": "That's accurate. On the other hand, they have a great deal of it, and the hospital is still closed."
+     },
+     {
+      "speaker": "A",
+      "text": "Let's turn to corruption. What precisely would you do?"
+     },
+     {
+      "speaker": "B",
+      "text": "I'd require every public contract above ten thousand dollars to be published online within a week."
+     },
+     {
+      "speaker": "A",
+      "text": "The present minister made a similar promise four years ago."
+     },
+     {
+      "speaker": "B",
+      "text": "He did, and the legislation was passed. Unfortunately, it contained no penalties. Mine would."
+     },
+     {
+      "speaker": "A",
+      "text": "Would you support a rise in taxes?"
+     },
+     {
+      "speaker": "B",
+      "text": "Not in the first two years. After that, it would depend on the state of the economy, and I won't pretend otherwise."
+     },
+     {
+      "speaker": "A",
+      "text": "And if you lose on Sunday?"
+     },
+     {
+      "speaker": "B",
+      "text": "Then I'll go back to my law firm on Monday, and I'll stand again next time."
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-09-l1",
+      "prompt": "What was Ms Adler's job before?",
+      "options": [
+       "Lawyer",
+       "Minister",
+       "Doctor",
+       "Journalist"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"As a lawyer, I've spent fifteen years watching good laws fail\""
+     },
+     {
+      "id": "adv-09-l2",
+      "prompt": "How does she respond to the criticism about experience?",
+      "options": [
+       "She admits it and criticises her opponents",
+       "She denies it and becomes rather angry",
+       "She changes the subject to the economy",
+       "She promises to take a training course"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"That's accurate. On the other hand, they have a great deal of it, and the hospital is still closed.\""
+     },
+     {
+      "id": "adv-09-l3",
+      "prompt": "What was wrong with the minister's law?",
+      "options": [
+       "It contained no penalties",
+       "It was never passed",
+       "It cost too much",
+       "It was kept secret"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Unfortunately, it contained no penalties.\""
+     },
+     {
+      "id": "adv-09-l4",
+      "prompt": "She promises never to raise taxes.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Not in the first two years. After that, it would depend on the state of the economy\""
+     },
+     {
+      "id": "adv-09-l5",
+      "prompt": "If she loses, she will give up politics.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'll stand again next time\""
+     }
+    ]
+   }
+  },
+  "adv-10": {
+   "level": "advanced",
+   "topic": "Atrof-muhit siyosati",
+   "reading": {
+    "title": "Paying for the trees we don't cut",
+    "text": "Most environmental policies tell people to stop doing something. Costa Rica tried paying them to. In the 1980s the country had one of the highest rates of deforestation in the world; today more than half of it is covered by forest. Few other tropical countries have achieved as much, and many would like to know how it was done.\n\nPart of the answer lies in a law passed in 1996. It banned landowners from clearing natural forest, but it also recognised that a living forest provides services: it stores carbon, protects water, supports biodiversity and attracts visitors. Owners who look after these services can apply to be paid for doing so. Much of the money comes from a tax on fossil fuels. Drivers, in effect, pay for trees.\n\nEconomists disagree about how much the payments themselves have achieved. Some believe they were decisive; others do not. The price of beef had already fallen before the scheme began, making cattle farming less attractive, and tourism was growing quickly. Certain owners were probably paid to protect forests that they would not have cut down anyway. If so, the money bought less than it seems to have.\n\nCan the model be copied? Several governments have tried to, with mixed results. The scheme requires clear records of who owns the land, and in many regions there are none. It also needs an administration that pays on time. Where it does, farmers tend to trust the programme; where it doesn't, they return to the chainsaw.\n\nThere is a moral objection, too. Should people be rewarded for not causing harm? Perhaps not in an ideal world. But a poor farmer with a valuable tree is being asked to give up income for the benefit of everybody else. Those who breathe the air might reasonably be expected to share the cost, and in Costa Rica they do.",
+    "questions": [
+     {
+      "id": "adv-10-r1",
+      "prompt": "Where does much of the money for the scheme come from?",
+      "options": [
+       "A tax on fossil fuels",
+       "Entrance fees to parks",
+       "The sale of beef",
+       "Foreign charities"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Much of the money comes from a tax on fossil fuels.\""
+     },
+     {
+      "id": "adv-10-r2",
+      "prompt": "Why do some economists doubt the effect of the payments?",
+      "options": [
+       "Other factors were also reducing deforestation",
+       "The payments were too small to be noticed",
+       "The law of 1996 was never actually applied",
+       "The forest has continued to disappear"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The price of beef had already fallen before the scheme began\" va turizm o'sayotgan edi."
+     },
+     {
+      "id": "adv-10-r3",
+      "prompt": "More than half of Costa Rica is covered by forest today.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today more than half of it is covered by forest\""
+     },
+     {
+      "id": "adv-10-r4",
+      "prompt": "The model has worked perfectly in every country that has copied it.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Several governments have tried to, with mixed results.\""
+     },
+     {
+      "id": "adv-10-r5",
+      "prompt": "Most Costa Rican drivers are in favour of the fuel tax.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Haydovchilar soliq to'lashi aytilgan, ularning fikri haqida ma'lumot yo'q."
+     }
+    ]
+   },
+   "listening": {
+    "title": "Is carbon offsetting a trick?",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "I've just booked my flight, and for nine dollars I can offset the carbon. Should I?"
+     },
+     {
+      "speaker": "B",
+      "text": "You can if you want to. I used to, but I don't any more."
+     },
+     {
+      "speaker": "A",
+      "text": "Why not? They plant trees, don't they?"
+     },
+     {
+      "speaker": "B",
+      "text": "Some companies do. Others just promise not to cut down trees that nobody was going to touch."
+     },
+     {
+      "speaker": "A",
+      "text": "So it's all a trick?"
+     },
+     {
+      "speaker": "B",
+      "text": "I wouldn't say so. There are good projects and bad ones, and the cheap ones are usually the latter."
+     },
+     {
+      "speaker": "A",
+      "text": "How can I tell the difference?"
+     },
+     {
+      "speaker": "B",
+      "text": "Look for an independent check. If there isn't one, I'd be suspicious."
+     },
+     {
+      "speaker": "A",
+      "text": "And what do you do instead?"
+     },
+     {
+      "speaker": "B",
+      "text": "I fly less. I took four flights last year and only one this year. For the conference in Istanbul I'm going to take the train part of the way."
+     },
+     {
+      "speaker": "A",
+      "text": "I wish I could, but I've only got three days off."
+     },
+     {
+      "speaker": "B",
+      "text": "Then go, and enjoy it. Just don't let nine dollars persuade you that the flight never happened."
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-10-l1",
+      "prompt": "What does the woman do about offsetting now?",
+      "options": [
+       "She has stopped doing it",
+       "She does it on every flight",
+       "She has never tried it",
+       "She pays extra for it"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I used to, but I don't any more.\""
+     },
+     {
+      "id": "adv-10-l2",
+      "prompt": "What does she say about cheap projects?",
+      "options": [
+       "They are usually bad",
+       "They are usually good",
+       "They plant more trees",
+       "They are checked more often"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"There are good projects and bad ones, and the cheap ones are usually the latter.\" — the latter = bad ones."
+     },
+     {
+      "id": "adv-10-l3",
+      "prompt": "How many flights has she taken this year?",
+      "options": [
+       "One",
+       "Four",
+       "Three",
+       "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I took four flights last year and only one this year.\""
+     },
+     {
+      "id": "adv-10-l4",
+      "prompt": "The man will probably take the train.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I wish I could, but I've only got three days off.\""
+     },
+     {
+      "id": "adv-10-l5",
+      "prompt": "What is the woman's final message?",
+      "options": [
+       "Offsetting doesn't cancel a flight",
+       "Nobody should ever travel by plane",
+       "Nine dollars is too much to pay",
+       "The conference isn't worth visiting"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"don't let nine dollars persuade you that the flight never happened\""
+     }
+    ]
+   }
+  },
+  "adv-11": {
+   "level": "advanced",
+   "topic": "Akademik yozuv",
+   "reading": {
+    "title": "Where does borrowing end and stealing begin?",
+    "text": "Plagiarism is usually presented to students as a crime. They are warned about it in their first week, their essays are checked by software, and the penalties are considerable. Despite this, the problem remains widespread. One explanation is that students are dishonest. A more convincing one is that many of them have never been shown what the alternative looks like.\n\nConsider a student who is asked to summarise an article in her own words. She replaces \"significant\" with \"important\" and \"decline\" with \"decrease\", keeps the order of the sentences and feels that she has completed the task. In fact, this approach, known as patchwriting, is regarded by most universities as a form of plagiarism, even when the source is named. The words have changed, but the thinking still belongs to somebody else.\n\nGenuine paraphrase works differently. The writer reads the passage, puts it away and asks what it was trying to establish. Only then does she write, and she subsequently compares the two versions to make sure that the meaning has survived. The result is often shorter than the original and almost always has a different structure. It also requires real understanding, which is precisely why weaker students avoid it.\n\nSome teachers have therefore begun to treat patchwriting as a stage of learning rather than an offence. Research on student writing suggests that nearly everyone passes through it, particularly those working in a second language. Likewise, a child learning to draw begins by tracing.\n\nThis does not mean that universities should eliminate their rules. Buying an essay is fraud, and no comparison with tracing can excuse it. But a strategy based only on fear teaches students to hide their sources better, not to use them better. A single lesson in which a teacher paraphrases a difficult paragraph aloud, hesitating and correcting herself, may achieve more than any warning.",
+    "questions": [
+     {
+      "id": "adv-11-r1",
+      "prompt": "What is \"patchwriting\"?",
+      "options": [
+       "Changing words but keeping the original structure",
+       "Buying a finished essay from another person",
+       "Copying a passage word for word without a source",
+       "Writing a summary from memory and checking it"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"She replaces\" so'zlarni, lekin \"keeps the order of the sentences\" — fikr baribir boshqaniki."
+     },
+     {
+      "id": "adv-11-r2",
+      "prompt": "What should a writer do first when paraphrasing, according to the text?",
+      "options": [
+       "Work out the point of the passage",
+       "Find a synonym for every key word",
+       "Change the order of the sentences",
+       "Compare two different versions"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"reads the passage, puts it away and asks what it was trying to establish\""
+     },
+     {
+      "id": "adv-11-r3",
+      "prompt": "Naming the source makes patchwriting acceptable at most universities.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"is regarded by most universities as a form of plagiarism, even when the source is named\""
+     },
+     {
+      "id": "adv-11-r4",
+      "prompt": "Software detects patchwriting more easily than buying essays.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Insholar dasturda tekshirilishi aytilgan, lekin nimani osonroq topishi solishtirilmagan."
+     },
+     {
+      "id": "adv-11-r5",
+      "prompt": "The writer thinks buying an essay is never excusable.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Buying an essay is fraud, and no comparison with tracing can excuse it.\""
+     }
+    ]
+   },
+   "listening": {
+    "title": "Cutting two hundred words",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "My essay's two hundred words over the limit, and it's due tomorrow. Can you help, Ravi?"
+     },
+     {
+      "speaker": "B",
+      "text": "Sure. Let's see. \"Due to the fact that\" appears four times. Just write \"because\"."
+     },
+     {
+      "speaker": "A",
+      "text": "Doesn't that sound too simple for academic writing?"
+     },
+     {
+      "speaker": "B",
+      "text": "Not at all. Clarity is what gets the marks. What's this second paragraph doing?"
+     },
+     {
+      "speaker": "A",
+      "text": "It gives the history of the problem."
+     },
+     {
+      "speaker": "B",
+      "text": "Is it relevant to your argument?"
+     },
+     {
+      "speaker": "A",
+      "text": "Not directly. I put it in because I'd spent three days reading about it."
+     },
+     {
+      "speaker": "B",
+      "text": "We've all done that! Take it out, and you'll lose a hundred and twenty words at once."
+     },
+     {
+      "speaker": "A",
+      "text": "That hurts, but you're right. Will the third paragraph still make sense?"
+     },
+     {
+      "speaker": "B",
+      "text": "You'll need a new link. It begins with \"This decline\", and the reader won't know which decline you mean."
+     },
+     {
+      "speaker": "A",
+      "text": "Good point. I'll name it. And the conclusion?"
+     },
+     {
+      "speaker": "B",
+      "text": "Leave it. It's the best part. It answers the question without repeating the introduction."
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-11-l1",
+      "prompt": "What does Ravi say about \"due to the fact that\"?",
+      "options": [
+       "It should be replaced with \"because\"",
+       "It makes the essay sound more academic",
+       "It should be used only in the introduction",
+       "It is a serious grammatical mistake"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ravi uni oddiy because bilan almashtirishni maslahat beradi: \"Clarity is what gets the marks.\""
+     },
+     {
+      "id": "adv-11-l2",
+      "prompt": "Why did the student include the second paragraph?",
+      "options": [
+       "She had spent days reading about it",
+       "It was necessary for her argument",
+       "Her teacher had asked her to add it",
+       "She needed to reach the word limit"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I put it in because I'd spent three days reading about it.\""
+     },
+     {
+      "id": "adv-11-l3",
+      "prompt": "How many words will she save by removing it?",
+      "options": [
+       "120",
+       "200",
+       "100",
+       "220"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"you'll lose a hundred and twenty words at once\""
+     },
+     {
+      "id": "adv-11-l4",
+      "prompt": "The beginning of the third paragraph will have to change.",
+      "options": [
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"You'll need a new link.\""
+     },
+     {
+      "id": "adv-11-l5",
+      "prompt": "Ravi thinks the conclusion should be shorter.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Leave it. It's the best part.\""
+     }
+    ]
+   }
+  },
+  "adv-12": {
+   "level": "advanced",
+   "topic": "IELTS 7+ bloki",
+   "reading": {
+    "title": "The limits of the test",
+    "text": "Every year millions of people take an English examination on which their future depends. A difference of half a band may decide whether a nurse can work abroad or a student can accept a place. It is therefore crucial to ask what such a score actually tells us.\n\nSupporters of standardised tests emphasise their fairness. Whereas school grades vary considerably from one teacher to another, a candidate in Tashkent faces the same tasks, and is judged by the same criteria, as one in Toronto. Moreover, the results are broadly useful: students with very low scores do, on the whole, struggle with their courses.\n\nNevertheless, the relationship between test scores and later success is weaker than is generally assumed. Above a certain level, motivation, subject knowledge and the support of teachers appear to matter at least as much as language. A student with a band of 7 will not inevitably do better than one with 6.5; the gap between them may be no greater than the margin of error of the test itself.\n\nA further concern is the effect on teaching. Where the exam becomes the sole aim, lessons shrink to fit it. Candidates memorise impressive phrases, albeit without always knowing when to use them, and examiners report reading the same introduction hundreds of times. Ironically, memorised language is easily recognised and tends to lower the mark that it was intended to raise.\n\nWhat, then, should a serious candidate do? Familiarity with the format is undoubtedly beneficial, but its benefits are exhausted quickly; after a handful of practice tests, the score ceases to rise unless the language does. Consequently, the most efficient preparation looks surprisingly like ordinary learning: reading widely, writing regularly and, above all, finding out why one was wrong. The test is a thermometer. Shaking it may change the number for a moment, but it has no influence whatsoever on the weather.",
+    "questions": [
+     {
+      "id": "adv-12-r1",
+      "prompt": "What is the main advantage of standardised tests, according to their supporters?",
+      "options": [
+       "They treat all candidates in the same way",
+       "They predict success better than anything else",
+       "They are cheaper than ordinary school exams",
+       "They encourage teachers to be more creative"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"a candidate in Tashkent faces the same tasks, and is judged by the same criteria, as one in Toronto\""
+     },
+     {
+      "id": "adv-12-r2",
+      "prompt": "What does the comparison with a thermometer suggest?",
+      "options": [
+       "Exam tricks don't improve real ability",
+       "Tests should be taken in warm rooms",
+       "Scores change according to the season",
+       "The test is harmful to weak students"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"it has no influence whatsoever on the weather\" — raqamni o'zgartirish til darajasini o'zgartirmaydi."
+     },
+     {
+      "id": "adv-12-r3",
+      "prompt": "A student with band 7 will always do better than one with 6.5.",
+      "options": [
+       "False",
+       "True",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"will not inevitably do better than one with 6.5\""
+     },
+     {
+      "id": "adv-12-r4",
+      "prompt": "Memorised phrases can lower a candidate's mark.",
+      "options": [
+       "True",
+       "False",
+       "Not given"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"tends to lower the mark that it was intended to raise\""
+     },
+     {
+      "id": "adv-12-r5",
+      "prompt": "Examiners are trained for several months before they start work.",
+      "options": [
+       "Not given",
+       "True",
+       "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Imtihon oluvchilarning tayyorgarligi haqida matnda ma'lumot yo'q."
+     }
+    ]
+   },
+   "listening": {
+    "title": "From 6.5 to 7.5",
+    "lines": [
+     {
+      "speaker": "A",
+      "text": "Congratulations, Zarina! Seven and a half! What did you do differently this time?"
+     },
+     {
+      "speaker": "B",
+      "text": "Honestly, less. The first time, I did thirty practice tests in two months and stayed on six and a half."
+     },
+     {
+      "speaker": "A",
+      "text": "Thirty? That must have been exhausting."
+     },
+     {
+      "speaker": "B",
+      "text": "It was, and it was largely pointless, because I never looked at my mistakes. This time I did eight."
+     },
+     {
+      "speaker": "A",
+      "text": "Only eight? So how did you spend the rest of the time?"
+     },
+     {
+      "speaker": "B",
+      "text": "I kept an error log. It turned out that nearly half of my lost marks in Reading came from \"Not given\" questions."
+     },
+     {
+      "speaker": "A",
+      "text": "Those are the worst. How did you deal with them?"
+     },
+     {
+      "speaker": "B",
+      "text": "I'd been using my general knowledge. I trained myself to point to the exact line, and if I couldn't find one, the answer was \"Not given\"."
+     },
+     {
+      "speaker": "A",
+      "text": "And Speaking? That was your weakest part, wasn't it?"
+     },
+     {
+      "speaker": "B",
+      "text": "It was Writing, actually. Speaking had always been my strongest. For Writing, I rewrote each essay after getting feedback."
+     },
+     {
+      "speaker": "A",
+      "text": "Rewriting sounds boring."
+     },
+     {
+      "speaker": "B",
+      "text": "It is, but nothing helped me more. I'd rather write one essay three times than three essays once."
+     }
+    ],
+    "questions": [
+     {
+      "id": "adv-12-l1",
+      "prompt": "How many practice tests did Zarina do the second time?",
+      "options": [
+       "8",
+       "30",
+       "18",
+       "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"This time I did eight.\" — 30 ta birinchi urinishda."
+     },
+     {
+      "id": "adv-12-l2",
+      "prompt": "Why had she been getting \"Not given\" questions wrong?",
+      "options": [
+       "She relied on general knowledge",
+       "She read the text too slowly",
+       "She left the questions empty",
+       "She misunderstood the instructions"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I'd been using my general knowledge.\""
+     },
+     {
+      "id": "adv-12-l3",
+      "prompt": "Which part was her weakest?",
+      "options": [
+       "Writing",
+       "Speaking",
+       "Reading",
+       "Listening"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"It was Writing, actually. Speaking had always been my strongest.\""
+     },
+     {
+      "id": "adv-12-l4",
+      "prompt": "What helped her most with Writing?",
+      "options": [
+       "Rewriting essays after feedback",
+       "Writing a new essay every day",
+       "Memorising useful introductions",
+       "Reading other students' essays"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"I rewrote each essay after getting feedback\" — \"nothing helped me more\"."
+     },
+     {
+      "id": "adv-12-l5",
+      "prompt": "She thinks rewriting is an enjoyable activity.",
+      "options": [
+       "False",
+       "True"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Rewriting sounds boring.\" — \"It is, but nothing helped me more.\""
+     }
+    ]
+   }
   }
  }
 }

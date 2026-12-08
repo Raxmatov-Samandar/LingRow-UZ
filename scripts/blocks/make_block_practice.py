@@ -11,6 +11,7 @@ import os
 import re
 
 # Beginner bloklari shu faylning o'zida, qolganlari alohida fayllarda.
+from blocks_advanced import BLOCKS as ADVANCED
 from blocks_elementary import BLOCKS as ELEMENTARY
 from blocks_intermediate_b1 import BLOCKS as INTERMEDIATE_B1
 from blocks_intermediate_b2 import BLOCKS as INTERMEDIATE_B2
@@ -476,12 +477,13 @@ BLOCKS = {
  },
 }
 
-for part in (ELEMENTARY, INTERMEDIATE_B1, INTERMEDIATE_B2):
+for part in (ELEMENTARY, INTERMEDIATE_B1, INTERMEDIATE_B2, ADVANCED):
     assert not BLOCKS.keys() & part.keys()
     BLOCKS.update(part)
 
 # Daraja -> (Reading so'zlari, Listening satrlari) chegaralari.
-LIMITS = {"beginner": ((50, 95), (6, 10)), "elementary": ((105, 160), (9, 12)), "intermediate": ((190, 280), (11, 14))}
+LIMITS = {"beginner": ((50, 95), (6, 10)), "elementary": ((105, 160), (9, 12)), "intermediate": ((190, 280), (11, 14)),
+          "advanced": ((280, 400), (11, 14))}
 
 PASS_MARK = 0.7  # o'quv dasturi bloki testi bilan bir xil (curriculum.json passMark)
 
