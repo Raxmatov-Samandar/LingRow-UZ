@@ -15,6 +15,7 @@ import { useActivity } from '@/store/activity';
 import { useProgress } from '@/store/progress';
 import { blockPractice, type BlockPart, type BlockResult } from '@/lib/api';
 import { cn } from '@/lib/cn';
+import { Pause, Play, RotateCcw, SkipBack, SkipForward } from 'lucide-react';
 import practice from '@/data/blocks/practice.json';
 
 interface PracticeQuestion { id: string; prompt: string; options: string[]; correctIndex: number; explanation: string }
@@ -130,49 +131,133 @@ function BlockList() {
   );
 }
 
-/** Reads the dialogue aloud: speaker A — US voice, B — UK voice. */
+/** Reads the dialogue aloud: speaker A — US voice, B — UK voice. Line-based player
+ *  (play / pause / seek to a line / speed); pause stops the current line and resumes from its start. */
+type PlayerStatus = 'idle' | 'playing' | 'paused' | 'ended';
+const RATES = [0.75, 0.9, 1] as const;
+
 function useDialogue(lines: { speaker: string; text: string }[]) {
-  const [playing, setPlaying] = useState(false);
-  const [line, setLine] = useState(-1);
-  const cancelled = useRef(false);
+  const [status, setStatus] = useState<PlayerStatus>('idle');
+  const [line, setLine] = useState(0);
+  const [frac, setFrac] = useState(0);
+  const [rate, setRate] = useState<number>(0.9);
+  const run = useRef(0);
   const supported = typeof window !== 'undefined' && 'speechSynthesis' in window;
 
-  const stop = useCallback(() => {
-    cancelled.current = true;
-    if (supported) window.speechSynthesis.cancel();
-    setPlaying(false);
-    setLine(-1);
-  }, [supported]);
+  useEffect(() => () => { run.current++; if (supported) window.speechSynthesis.cancel(); }, [supported]);
 
-  useEffect(() => () => { cancelled.current = true; if (supported) window.speechSynthesis.cancel(); }, [supported]);
-
-  const play = useCallback(() => {
-    if (!supported) return;
+  const playFrom = useCallback((start: number, r: number = rate) => {
+    if (!supported || !lines.length) return;
     const synth = window.speechSynthesis;
+    const token = ++run.current;
     synth.cancel();
-    cancelled.current = false;
     const voices = synth.getVoices().filter(v => v.lang.startsWith('en'));
     const pick = (lang: string) => voices.find(v => v.lang.replace('_', '-') === lang) ?? voices[0];
     const us = pick('en-US');
     const uk = pick('en-GB');
-    setPlaying(true);
+    setStatus('playing');
     const speak = (i: number) => {
-      if (cancelled.current) return;
-      if (i >= lines.length) { setPlaying(false); setLine(-1); return; }
+      if (token !== run.current) return;
+      if (i >= lines.length) { setStatus('ended'); setLine(lines.length - 1); setFrac(1); return; }
       setLine(i);
-      const u = new SpeechSynthesisUtterance(lines[i].text);
+      setFrac(0);
+      const text = lines[i].text;
+      const u = new SpeechSynthesisUtterance(text);
       const v = lines[i].speaker === 'A' ? us : uk;
       if (v) u.voice = v;
       u.lang = lines[i].speaker === 'A' ? 'en-US' : 'en-GB';
-      u.rate = 0.9;
-      u.onend = () => setTimeout(() => speak(i + 1), 350);
-      u.onerror = () => { setPlaying(false); setLine(-1); };
+      u.rate = r;
+      u.onboundary = e => { if (token === run.current) setFrac(Math.min(1, e.charIndex / text.length)); };
+      u.onend = () => { if (token !== run.current) return; setFrac(1); setTimeout(() => speak(i + 1), 350); };
+      u.onerror = () => { if (token === run.current) setStatus('paused'); };
       synth.speak(u);
     };
-    speak(0);
-  }, [lines, supported]);
+    speak(Math.max(0, Math.min(start, lines.length - 1)));
+  }, [lines, rate, supported]);
 
-  return { supported, playing, line, play, stop };
+  const pause = useCallback(() => {
+    run.current++;
+    if (supported) window.speechSynthesis.cancel();
+    setFrac(0);
+    setStatus('paused');
+  }, [supported]);
+
+  const stop = useCallback(() => {
+    run.current++;
+    if (supported) window.speechSynthesis.cancel();
+    setStatus('idle');
+    setLine(0);
+    setFrac(0);
+  }, [supported]);
+
+  const toggle = useCallback(() => {
+    if (status === 'playing') pause();
+    else playFrom(status === 'paused' ? line : 0);
+  }, [status, line, pause, playFrom]);
+
+  const seek = useCallback((i: number) => {
+    if (status === 'playing') playFrom(i);
+    else { setLine(Math.max(0, Math.min(i, lines.length - 1))); setFrac(0); setStatus(s => (s === 'idle' || s === 'ended' ? 'paused' : s)); }
+  }, [status, lines.length, playFrom]);
+
+  const cycleRate = useCallback(() => {
+    const next = RATES[(RATES.indexOf(rate as typeof RATES[number]) + 1) % RATES.length];
+    setRate(next);
+    if (status === 'playing') playFrom(line, next);
+  }, [rate, status, line, playFrom]);
+
+  return { supported, status, playing: status === 'playing', line, frac, rate, toggle, seek, stop, cycleRate, count: lines.length };
+}
+
+/** Audio-player style controls for the TTS dialogue. */
+function DialoguePlayer({ d }: { d: ReturnType<typeof useDialogue> }) {
+  const { t } = useTranslation();
+  const started = d.status !== 'idle';
+  const shownLine = started ? d.line + 1 : 0;
+  return (
+    <div className="rounded-2xl border border-white/15 bg-white/5 p-3 sm:p-4" data-testid="dialogue-player">
+      <div className="flex gap-1 h-2" role="group" aria-label={t('blocks.transcript')}>
+        {Array.from({ length: d.count }, (_, i) => {
+          const fill = !started ? 0 : i < d.line ? 1 : i > d.line ? 0 : d.status === 'ended' ? 1 : d.frac;
+          return (
+            <button key={i} type="button" disabled={!d.supported} onClick={() => d.seek(i)}
+              aria-label={t('blocks.lineOf', { i: i + 1, n: d.count })}
+              className="relative flex-1 h-full rounded-full bg-white/15 overflow-hidden hover:bg-white/25">
+              <span className="absolute inset-y-0 left-0 bg-sky-400 transition-[width] duration-200"
+                    style={{ width: `${fill * 100}%` }} />
+            </button>
+          );
+        })}
+      </div>
+      <div className="mt-3 flex items-center gap-2">
+        <button type="button" disabled={!d.supported || shownLine <= 1}
+          onClick={() => d.seek(d.line - 1)} aria-label={t('blocks.prevLine')}
+          className="grid place-items-center w-9 h-9 rounded-full text-slate-200 hover:bg-white/10 disabled:opacity-30">
+          <SkipBack size={18} />
+        </button>
+        <button type="button" disabled={!d.supported}
+          onClick={d.toggle}
+          aria-label={d.playing ? t('blocks.pause') : t('blocks.play')}
+          className="grid place-items-center w-12 h-12 rounded-full bg-sky-500 hover:bg-sky-400 text-white shadow-lg shadow-sky-500/30 active:scale-95 disabled:opacity-40">
+          {d.playing ? <Pause size={22} fill="currentColor" /> : d.status === 'ended' ? <RotateCcw size={22} /> : <Play size={22} fill="currentColor" className="ml-0.5" />}
+        </button>
+        <button type="button" disabled={!d.supported || !started || d.line >= d.count - 1}
+          onClick={() => d.seek(d.line + 1)} aria-label={t('blocks.nextLine')}
+          className="grid place-items-center w-9 h-9 rounded-full text-slate-200 hover:bg-white/10 disabled:opacity-30">
+          <SkipForward size={18} />
+        </button>
+        <div className="flex-1 min-w-0 pl-1 text-xs text-slate-300 leading-tight">
+          <div className="whitespace-nowrap">{t('blocks.lineOf', { i: shownLine, n: d.count })}</div>
+          {d.status === 'paused' && <div className="text-slate-400">{t('blocks.paused')}</div>}
+        </div>
+        <button type="button" disabled={!d.supported} onClick={d.cycleRate}
+          aria-label={t('blocks.speed')}
+          className="shrink-0 rounded-lg px-2 py-1 text-xs font-semibold text-slate-200 border border-white/15 hover:bg-white/10 disabled:opacity-40">
+          {d.rate}×
+        </button>
+      </div>
+    </div>
+  );
 }
 
 function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
@@ -186,7 +271,6 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
   const [answers, setAnswers] = useState<(number | null)[]>(() => questions.map(() => null));
   const [submitted, setSubmitted] = useState(false);
   const [save, setSave] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
-  const [plays, setPlays] = useState(0);
   const { results } = useResults();
   const prev = results?.find(r => r.blockId === blockId && r.part === part);
   const dialogue = useDialogue(part === 'listening' ? block.listening.lines : []);
@@ -232,18 +316,7 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
                 <div className="flex flex-col gap-3">
                   <p className="text-sm text-slate-300">{t('blocks.listenHint')}</p>
                   {!dialogue.supported && <p className="text-sm text-amber-300">{t('blocks.noTts')}</p>}
-                  <div className="flex gap-2">
-                    <button type="button" disabled={!dialogue.supported}
-                      onClick={() => { if (dialogue.playing) dialogue.stop(); else { setPlays(n => n + 1); dialogue.play(); } }}
-                      className="rounded-xl px-4 py-2 bg-sky-500/80 hover:bg-sky-500 text-white font-medium active:scale-[0.97] disabled:opacity-40">
-                      {dialogue.playing ? t('blocks.stop') : plays === 0 ? t('blocks.play') : t('blocks.replay')}
-                    </button>
-                    {dialogue.playing && (
-                      <span className="self-center text-sm text-slate-300">
-                        {t('blocks.lineOf', { i: dialogue.line + 1, n: block.listening.lines.length })}
-                      </span>
-                    )}
-                  </div>
+                  <DialoguePlayer d={dialogue} />
                   {submitted && (
                     <div className="mt-2 flex flex-col gap-1.5" data-testid="transcript">
                       <div className="text-xs uppercase tracking-wide text-slate-400">{t('blocks.transcript')}</div>
@@ -308,7 +381,7 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
                   </div>
                   <div className="flex flex-wrap gap-2 mt-3">
                     {!passed && (
-                      <button type="button" onClick={() => { setAnswers(questions.map(() => null)); setSubmitted(false); setSave('idle'); setPlays(0); }}
+                      <button type="button" onClick={() => { setAnswers(questions.map(() => null)); setSubmitted(false); setSave('idle'); dialogue.stop(); }}
                         className="rounded-lg px-3 py-1.5 text-sm bg-white/10 hover:bg-white/15 text-white">{t('blocks.again')}</button>
                     )}
                     <Link to="/blocks" className="rounded-lg px-3 py-1.5 text-sm bg-white/10 hover:bg-white/15 text-white">{t('blocks.back')}</Link>
