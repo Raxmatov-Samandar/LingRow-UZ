@@ -7,7 +7,9 @@
 //   4. We send the transcript + target to Claude for scoring.
 //   5. We persist the AI feedback row + return the result.
 //
-// POST /functions/v1/grade-speaking  multipart  audio=…  target="…"
+// POST /functions/v1/grade-speaking  multipart  audio=…  target="…"  [mode=task  level=A1|A2|B1|B2|C1]
+// mode=task: target — savol (o'quv dasturi blokidagi Speaking topshirig'i); javob o'sha CEFR
+// darajasiga nisbatan baholanadi, maslahat o'zbekcha.
 // → { accuracy, fluency, pronunciation, transcript, tip }
 
 import { corsHeaders, jsonResponse, preflight, serverError } from '../_shared/cors.ts';
@@ -25,6 +27,19 @@ Compare a learner's spoken transcript with the target sentence and return JSON o
   "pronunciation": 0-100,   // qualitative clarity
   "tip": "<one short coaching sentence>"
 }`;
+
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
+
+const taskSystem = (level: string) => `You are a supportive English speaking teacher. A learner at CEFR ${level} answered a
+speaking task aloud; you get the task and an automatic transcript. Judge against what is realistically expected at ${level}.
+An answer that addresses the task with understandable ${level} English should score 70-85. Return JSON only:
+{
+  "accuracy": 0-100,        // relevance to the task + grammar/vocabulary for ${level}
+  "fluency": 0-100,         // length, linking, hesitation, filler words
+  "pronunciation": 0-100,   // clarity, judged from transcript quality (odd or garbled words suggest unclear speech)
+  "tip": "<one or two short coaching sentences in Uzbek (Latin), may quote a better English phrase>"
+}
+If the transcript is empty or unrelated to the task, give all scores below 30.`;
 
 async function transcribe(audio: Blob): Promise<string> {
   const apiKey = Deno.env.get('OPENAI_API_KEY');
@@ -62,6 +77,8 @@ Deno.serve(async (req) => {
     const target = (fd.get('target') as string | null)?.toString() ?? '';
     if (!audio)  return jsonResponse({ error: 'audio file required' }, { status: 400 });
     if (!target) return jsonResponse({ error: 'target sentence required' }, { status: 400 });
+    const level = fd.get('level')?.toString() ?? '';
+    const task = fd.get('mode')?.toString() === 'task' && LEVELS.includes(level);
     if (audio.size > 10 * 1024 * 1024) {
       return jsonResponse({ error: 'audio too large (max 10MB)' }, { status: 400 });
     }
@@ -78,8 +95,10 @@ Deno.serve(async (req) => {
     // 3) Score via Claude
     const { text: aiText } = await chat([{
       role: 'user',
-      content: `Target: "${target}"\nTranscript: "${transcript}"\nReturn JSON only.`,
-    }], { system: SYSTEM, maxTokens: 256, temperature: 0.2 });
+      content: task
+        ? `Task: "${target}"\nTranscript: "${transcript}"\nReturn JSON only.`
+        : `Target: "${target}"\nTranscript: "${transcript}"\nReturn JSON only.`,
+    }], { system: task ? taskSystem(level) : SYSTEM, maxTokens: 320, temperature: 0.2 });
     const score = extractJson<{ accuracy: number; fluency: number; pronunciation: number; tip: string }>(aiText);
 
     // 4) Persist
