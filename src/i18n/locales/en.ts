@@ -871,6 +871,22 @@ export const en = {
       placeholder: "A memory hook, an example sentence or context…",
     },
   },
+  reviewForm: {
+    title: 'Leave a review',
+    sub: 'Your review of LingRow becomes a beautiful card. Send it to friends — scanning the QR code opens this exact review.',
+    rating: 'Your rating',
+    placeholder: 'How has LingRow helped you?',
+    min: 'Write at least {{n}} characters',
+    submit: 'Create card',
+    sending: 'Sending…',
+    public: 'The card and link are public: they show your first name, rating and text.',
+    tooMany: "You've written enough reviews today. Try again tomorrow.",
+    failed: "Couldn't save the review. Please try again.",
+    mine: 'My reviews',
+    open: 'Open',
+    confirmDelete: 'Delete this review? Its link and QR code will stop working.',
+  },
+
   review: {
     loading: 'Loading…',
     notFound: 'This review was not found or has been removed.',

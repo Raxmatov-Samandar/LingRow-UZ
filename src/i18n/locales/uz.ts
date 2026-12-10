@@ -853,6 +853,22 @@ export const uz: Translation = {
       placeholder: "Esda saqlash uchun belgi, misol gap yoki kontekst…",
     },
   },
+  reviewForm: {
+    title: 'Fikr bildirish',
+    sub: "LingRow haqidagi fikringiz chiroyli kartaga aylanadi. Uni do'stlaringizga yuboring — QR kod skanerlansa, aynan shu fikringiz ochiladi.",
+    rating: 'Bahongiz',
+    placeholder: 'LingRow sizga qanday yordam berdi?',
+    min: 'Kamida {{n}} ta belgi yozing',
+    submit: 'Kartani yaratish',
+    sending: 'Yuborilmoqda…',
+    public: "Karta va havola ochiq bo'ladi: unda ismingiz (faqat birinchi so'z), bahoyingiz va matningiz ko'rinadi.",
+    tooMany: "Bugun yetarlicha fikr yozdingiz. Ertaga yana urinib ko'ring.",
+    failed: "Fikrni saqlab bo'lmadi. Qayta urinib ko'ring.",
+    mine: 'Mening fikrlarim',
+    open: 'Ochish',
+    confirmDelete: "Fikrni o'chirasizmi? Havola va QR kod ishlamay qoladi.",
+  },
+
   review: {
     loading: 'Yuklanmoqda…',
     notFound: 'Bu fikr topilmadi yoki olib tashlangan.',

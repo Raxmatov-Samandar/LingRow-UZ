@@ -10,6 +10,7 @@ import { EMAIL_SUPPORT, mailto } from '@/lib/contacts';
 import { parentApi } from '@/lib/api';
 import { Link, useNavigate } from 'react-router-dom';
 import { FarewellOverlay } from '@/components/FarewellOverlay';
+import { ReviewFormCard } from '@/components/review/ReviewFormCard';
 
 export function Profile() {
   const { t } = useTranslation();
@@ -78,6 +79,7 @@ export function Profile() {
             </div>
 
             {user?.role !== 'parent' && <ParentLinkCard />}
+            <ReviewFormCard />
           </div>
           {farewell && (
             <FarewellOverlay onStay={() => setFarewell(false)} onLeave={() => navigate('/legal/delete-account')} />

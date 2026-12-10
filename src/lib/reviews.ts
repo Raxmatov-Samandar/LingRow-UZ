@@ -82,3 +82,55 @@ export const reviewsAdmin = {
     if (error) throw error
   },
 }
+
+// ---------------------------------------------------------------------------
+// Saytdagi Profil → "Fikr bildirish": o'z fikrlarim, yangi fikr, o'chirish.
+// ---------------------------------------------------------------------------
+export interface MyReview {
+  id: string
+  rating: number
+  body: string
+  hidden: boolean
+  created_at: string
+}
+
+export const REVIEW_MIN = 10
+export const REVIEW_MAX = 600
+
+const MY_MOCK_KEY = 'lingrow-mock-my-reviews'
+const myMock = (): MyReview[] => JSON.parse(localStorage.getItem(MY_MOCK_KEY) ?? '[]')
+
+export const myReviews = {
+  async list(): Promise<MyReview[]> {
+    if (isMockMode || !supabase) return myMock()
+    const { data: u } = await supabase.auth.getUser()
+    if (!u.user) return []
+    const { data, error } = await supabase
+      .from('app_reviews')
+      .select('id, rating, body, hidden, created_at')
+      .eq('user_id', u.user.id)
+      .order('created_at', { ascending: false })
+    if (error) throw error
+    return (data ?? []) as MyReview[]
+  },
+  /** Server: baho 1–5, matn 10–600 belgi, kuniga 5 tagacha (xato: too_many). */
+  async submit(rating: number, body: string): Promise<string> {
+    const text = body.trim()
+    if (isMockMode || !supabase) {
+      const r: MyReview = { id: 'demo', rating, body: text, hidden: false, created_at: new Date().toISOString() }
+      localStorage.setItem(MY_MOCK_KEY, JSON.stringify([r, ...myMock().filter(x => x.id !== r.id)]))
+      return r.id
+    }
+    const { data, error } = await supabase.rpc('submit_review', { p_rating: rating, p_body: text })
+    if (error) throw error
+    return data as string
+  },
+  async remove(id: string) {
+    if (isMockMode || !supabase) {
+      localStorage.setItem(MY_MOCK_KEY, JSON.stringify(myMock().filter(x => x.id !== id)))
+      return
+    }
+    const { error } = await supabase.from('app_reviews').delete().eq('id', id)
+    if (error) throw error
+  },
+}
