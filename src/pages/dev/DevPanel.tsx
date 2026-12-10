@@ -1,4 +1,4 @@
-import { BookOpen, ChartColumn, Clapperboard, Compass, Flower2, GraduationCap, HardDrive, Headphones, KeyRound, Leaf, Library, Newspaper, RefreshCw, Repeat, Snowflake, Sun, Target, TreePine, TrendingUp, Smartphone, TriangleAlert, UserRound, Users, Wrench, type LucideIcon } from 'lucide-react'
+import { BookOpen, ChartColumn, Clapperboard, Compass, Flower2, GraduationCap, HardDrive, Headphones, KeyRound, Leaf, Library, MessageSquareQuote, Newspaper, RefreshCw, Repeat, Snowflake, Sun, Target, TreePine, TrendingUp, Smartphone, TriangleAlert, UserRound, Users, Wrench, type LucideIcon } from 'lucide-react'
 // =============================================================================
 // Dev Panel — single-account content admin.
 // Tabs:
@@ -25,9 +25,10 @@ import { LOGIN_SCENES, isLoginScene, resolveScene, type LoginScene } from '@/com
 import { detectMedia } from '@/lib/media'
 import type { RetentionRow, PresenceDaySummary, PresenceDayRow, UserRole, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind, CambridgeBook, BookKind, TranscriptCue, LessonTrack, IeltsSkill } from '@/types'
 import { WaitlistTab } from '@/pages/dev/WaitlistTab'
+import { ReviewsTab } from '@/pages/dev/ReviewsTab'
 import { IELTS_SKILLS, LESSON_TRACKS } from '@/lib/lessonTracks'
 
-type Tab = 'panels' | 'scene' | 'audio' | 'articles' | 'cambridge' | 'books' | 'dtm' | 'lessons' | 'stats' | 'retention' | 'waitlist'
+type Tab = 'panels' | 'scene' | 'audio' | 'articles' | 'cambridge' | 'books' | 'dtm' | 'lessons' | 'stats' | 'retention' | 'waitlist' | 'reviews'
 
 export function DevPanel() {
   const { t } = useTranslation()
@@ -61,6 +62,7 @@ export function DevPanel() {
             ['stats',    ChartColumn, t('dev.tabs.stats')],
             ['retention', TrendingUp, t('dev.tabs.retention')],
             ['waitlist', Smartphone, t('dev.tabs.waitlist')],
+            ['reviews',  MessageSquareQuote, t('dev.tabs.reviews')],
           ] as const).map(([id, Icon, label]) => (
             <button key={id} onClick={() => setTab(id as Tab)}
                     className={cn('px-3 py-1.5 rounded-full text-xs font-bold transition flex items-center gap-1.5',
@@ -87,6 +89,7 @@ export function DevPanel() {
           {tab === 'stats'    && <StatsTab />}
           {tab === 'retention' && <RetentionTab />}
           {tab === 'waitlist' && <WaitlistTab />}
+          {tab === 'reviews' && <ReviewsTab />}
         </section>
         </div>
       </AppShell>

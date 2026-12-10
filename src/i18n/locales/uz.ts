@@ -898,6 +898,7 @@ export const uz: Translation = {
       stats: 'Statistika',
       retention: 'Pilot',
       waitlist: 'Waitlist',
+      reviews: 'Fikrlar',
     },
     dtm: {
       title: 'DTM fan hujjatlari',
@@ -1005,6 +1006,19 @@ export const uz: Translation = {
       articles: 'Maqolalar',
       lessons: 'Darslar',
       sizeUsed: 'Ishlatilgan xotira',
+    },
+    reviews: {
+      title: 'Foydalanuvchi fikrlari',
+      sub: "Ilovada Profil → Fikr bildirish orqali yozilgan fikrlar. Har birining ochiq sahifasi (QR shu yerga olib boradi) — Ochish. Yashirilgan fikr sahifada chiqmaydi, lekin bazada qoladi.",
+      counts: 'Jami: {{all}} · o\'rtacha {{avg}}★ · yashirilgan: {{hidden}}',
+      all: 'Hammasi',
+      refresh: 'Yangilash',
+      empty: "Hozircha fikr yo'q.",
+      open: 'Ochish',
+      visible: "Ko'rinadi",
+      hidden: 'Yashirin',
+      confirmDelete: "Fikrni butunlay o'chirasizmi? Havola va QR ishlamay qoladi.",
+      cols: { name: 'Ism', rating: 'Baho', text: 'Matn', date: 'Sana', actions: 'Amallar' },
     },
     waitlist: {
       title: "Ilova kutish ro'yxati",

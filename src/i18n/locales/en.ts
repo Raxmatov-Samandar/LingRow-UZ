@@ -918,6 +918,7 @@ export const en = {
       stats: 'Stats',
       retention: 'Pilot',
       waitlist: 'Waitlist',
+      reviews: 'Reviews',
     },
     dtm: {
       title: 'DTM subject documents',
@@ -1025,6 +1026,19 @@ export const en = {
       articles: 'Articles',
       lessons: 'Lessons',
       sizeUsed: 'Storage used',
+    },
+    reviews: {
+      title: 'User reviews',
+      sub: 'Reviews written in the app via Profile → Leave a review. Open shows each public page (where the QR leads). Hidden reviews disappear from the page but stay in the database.',
+      counts: 'Total: {{all}} · average {{avg}}★ · hidden: {{hidden}}',
+      all: 'All',
+      refresh: 'Refresh',
+      empty: 'No reviews yet.',
+      open: 'Open',
+      visible: 'Visible',
+      hidden: 'Hidden',
+      confirmDelete: 'Delete this review permanently? Its link and QR will stop working.',
+      cols: { name: 'Name', rating: 'Rating', text: 'Text', date: 'Date', actions: 'Actions' },
     },
     waitlist: {
       title: 'App waitlist',

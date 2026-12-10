@@ -37,3 +37,48 @@ export async function getReview(id: string): Promise<PublicReview | null> {
   if (error) throw error
   return (data as PublicReview | null) ?? null
 }
+
+// ---------------------------------------------------------------------------
+// Dev Panel → Fikrlar: hamma fikrlar (RLS: is_dev_admin), yashirish / o'chirish.
+// ---------------------------------------------------------------------------
+export interface AdminReviewRow {
+  id: string
+  user_id: string
+  rating: number
+  body: string
+  hidden: boolean
+  created_at: string
+  name: string | null
+}
+
+const MOCK_ADMIN: AdminReviewRow[] = [
+  { id: 'demo', user_id: 'demo', rating: 5, body: MOCK.body, hidden: false, created_at: MOCK.created_at, name: 'Aziz' },
+]
+
+export const reviewsAdmin = {
+  async list(): Promise<AdminReviewRow[]> {
+    if (isMockMode || !supabase) return MOCK_ADMIN.map(r => ({ ...r }))
+    // migratsiya 0035: ism profiles'dan (RLS adminga bermaydi), faqat is_dev_admin()
+    const { data, error } = await supabase.rpc('admin_list_reviews')
+    if (error) throw error
+    return (data ?? []) as AdminReviewRow[]
+  },
+  async setHidden(id: string, hidden: boolean) {
+    if (isMockMode || !supabase) {
+      const r = MOCK_ADMIN.find(x => x.id === id)
+      if (r) r.hidden = hidden
+      return
+    }
+    const { error } = await supabase.from('app_reviews').update({ hidden }).eq('id', id)
+    if (error) throw error
+  },
+  async remove(id: string) {
+    if (isMockMode || !supabase) {
+      const i = MOCK_ADMIN.findIndex(x => x.id === id)
+      if (i >= 0) MOCK_ADMIN.splice(i, 1)
+      return
+    }
+    const { error } = await supabase.from('app_reviews').delete().eq('id', id)
+    if (error) throw error
+  },
+}
