@@ -871,6 +871,15 @@ export const en = {
       placeholder: "A memory hook, an example sentence or context…",
     },
   },
+  review: {
+    loading: 'Loading…',
+    notFound: 'This review was not found or has been removed.',
+    home: 'LingRow home',
+    cta: 'Get the LingRow app',
+    count_one: '{{count}} review',
+    count_other: '{{count}} reviews',
+  },
+
   notFound: {
     msg: 'This page wandered off into the cosmos.',
     home: 'Take me home',

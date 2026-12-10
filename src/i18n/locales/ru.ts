@@ -850,6 +850,15 @@ export const ru: Translation = {
       placeholder: "Подсказка для запоминания, пример или контекст…",
     },
   },
+  review: {
+    loading: 'Загрузка…',
+    notFound: 'Отзыв не найден или удалён.',
+    home: 'Главная LingRow',
+    cta: 'Скачать приложение LingRow',
+    count_one: 'Отзывов: {{count}}',
+    count_other: 'Отзывов: {{count}}',
+  },
+
   notFound: {
     msg: 'Эта страница улетела в космос.',
     home: 'На главную',

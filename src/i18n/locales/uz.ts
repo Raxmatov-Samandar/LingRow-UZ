@@ -853,6 +853,15 @@ export const uz: Translation = {
       placeholder: "Esda saqlash uchun belgi, misol gap yoki kontekst…",
     },
   },
+  review: {
+    loading: 'Yuklanmoqda…',
+    notFound: 'Bu fikr topilmadi yoki olib tashlangan.',
+    home: 'LingRow bosh sahifasi',
+    cta: "LingRow ilovasini olish",
+    count_one: '{{count}} ta fikr',
+    count_other: '{{count}} ta fikr',
+  },
+
   notFound: {
     msg: 'Bu sahifa kosmosga adashib ketdi.',
     home: 'Bosh sahifaga qaytish',
