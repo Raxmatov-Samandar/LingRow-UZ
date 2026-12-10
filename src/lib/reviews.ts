@@ -211,3 +211,47 @@ export const reviewSocial = {
     if (error) throw error
   },
 }
+
+// ---------------------------------------------------------------------------
+// Dev Panel → Reviews → Izohlar (migratsiya 0037).
+// ---------------------------------------------------------------------------
+export interface AdminCommentRow {
+  id: string
+  review_id: string
+  review_body: string
+  name: string | null
+  body: string
+  hidden: boolean
+  created_at: string
+}
+
+const MOCK_COMMENTS: AdminCommentRow[] = [
+  { id: 'c1', review_id: 'demo', review_body: MOCK.body, name: 'Dilnoza', body: "Zo'r natija, tabriklayman!", hidden: false, created_at: MOCK.created_at },
+]
+
+export const commentsAdmin = {
+  async list(): Promise<AdminCommentRow[]> {
+    if (isMockMode || !supabase) return MOCK_COMMENTS.map(r => ({ ...r }))
+    const { data, error } = await supabase.rpc('admin_list_review_comments')
+    if (error) throw error
+    return (data ?? []) as AdminCommentRow[]
+  },
+  async setHidden(id: string, hidden: boolean) {
+    if (isMockMode || !supabase) {
+      const r = MOCK_COMMENTS.find(x => x.id === id)
+      if (r) r.hidden = hidden
+      return
+    }
+    const { error } = await supabase.from('review_comments').update({ hidden }).eq('id', id)
+    if (error) throw error
+  },
+  async remove(id: string) {
+    if (isMockMode || !supabase) {
+      const i = MOCK_COMMENTS.findIndex(x => x.id === id)
+      if (i >= 0) MOCK_COMMENTS.splice(i, 1)
+      return
+    }
+    const { error } = await supabase.from('review_comments').delete().eq('id', id)
+    if (error) throw error
+  },
+}

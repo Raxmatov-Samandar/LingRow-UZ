@@ -887,6 +887,8 @@ export const ru: Translation = {
     signInToComment: 'Войдите, чтобы комментировать',
     tooManyComments: 'Сегодня вы уже написали достаточно комментариев. Попробуйте завтра.',
     confirmDeleteComment: 'Удалить комментарий?',
+    close: 'Закрыть',
+    cancel: 'Отмена',
   },
 
   notFound: {

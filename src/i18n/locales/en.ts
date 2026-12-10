@@ -908,6 +908,8 @@ export const en = {
     signInToComment: 'Sign in to comment',
     tooManyComments: "You've written enough comments today. Try again tomorrow.",
     confirmDeleteComment: 'Delete this comment?',
+    close: 'Close',
+    cancel: 'Cancel',
   },
 
   notFound: {
@@ -1068,7 +1070,11 @@ export const en = {
       visible: 'Visible',
       hidden: 'Hidden',
       confirmDelete: 'Delete this review permanently? Its link and QR will stop working.',
-      cols: { name: 'Name', rating: 'Rating', text: 'Text', date: 'Date', actions: 'Actions' },
+      view: { reviews: 'Reviews', comments: 'Comments' },
+      commentCounts: 'Total comments: {{all}} · hidden: {{hidden}}',
+      noComments: 'No comments yet.',
+      confirmDeleteComment: 'Delete this comment permanently?',
+      cols: { name: 'Name', comment: 'Comment', review: 'Review', rating: 'Rating', text: 'Text', date: 'Date', actions: 'Actions' },
     },
     waitlist: {
       title: 'App waitlist',

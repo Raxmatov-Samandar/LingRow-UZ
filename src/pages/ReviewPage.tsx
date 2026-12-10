@@ -5,9 +5,10 @@ import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Cosmos } from '@/components/layout/Cosmos'
 import { ReviewPoster } from '@/components/review/ReviewPoster'
+import { ReviewComments } from '@/components/review/ReviewComments'
 import { useAuth } from '@/store/auth'
 import {
-  COMMENT_MAX, getReview, reviewSocial, reviewUrl,
+  getReview, reviewSocial, reviewUrl,
   type PublicReview, type ReviewComment, type ReviewSocial,
 } from '@/lib/reviews'
 
@@ -18,11 +19,10 @@ export function ReviewPage() {
   const [review, setReview] = useState<PublicReview | null | undefined>(undefined)
   const [social, setSocial] = useState<ReviewSocial>({ likes: 0, liked: false, comments: 0 })
   const [comments, setComments] = useState<ReviewComment[]>([])
-  const [text, setText] = useState('')
-  const [busy, setBusy] = useState(false)
+  const [open, setOpen] = useState(false)
+  const [focusKey, setFocusKey] = useState(0)
   const [note, setNote] = useState<string | null>(null)
   const commentsRef = useRef<HTMLElement>(null)
-  const inputRef = useRef<HTMLTextAreaElement>(null)
 
   const flash = (msg: string) => {
     setNote(msg)
@@ -60,9 +60,15 @@ export function ReviewPage() {
     }
   }
 
-  const goComments = () => {
-    commentsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-    if (user) window.setTimeout(() => inputRef.current?.focus({ preventScroll: true }), 400)
+  // 💬: panelni ochadi (yoki ochiq bo'lsa yopadi).
+  const toggleComments = () => {
+    if (open) {
+      setOpen(false)
+      return
+    }
+    setOpen(true)
+    setFocusKey(k => k + 1)
+    window.setTimeout(() => commentsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50)
   }
 
   const share = async () => {
@@ -84,20 +90,17 @@ export function ReviewPage() {
     }
   }
 
-  const send = async () => {
-    const body = text.trim()
-    if (!body || !user) return
-    setBusy(true)
+  const send = async (body: string): Promise<boolean> => {
+    if (!body.trim() || !user) return false
     try {
       await reviewSocial.addComment(id, body, user.name ?? '')
-      setText('')
       setSocial(s => ({ ...s, comments: s.comments + 1 }))
       loadComments()
+      return true
     } catch (e) {
       const msg = (e as { message?: string })?.message ?? ''
       flash(msg.includes('too_many') ? t('review.tooManyComments') : t('review.actionFailed'))
-    } finally {
-      setBusy(false)
+      return false
     }
   }
 
@@ -133,62 +136,26 @@ export function ReviewPage() {
                 actions={{
                   ...social,
                   onLike: like,
-                  onComment: goComments,
+                  onComment: toggleComments,
                   onShare: share,
                   labels: { like: t('review.like'), comment: t('review.comment'), share: t('review.share') },
                 }}
               />
             </div>
 
-            <section ref={commentsRef} className="glass-panel w-full p-5 scroll-mt-6">
-              <h2 className="text-base font-bold text-white">{t('review.comments', { count: social.comments })}</h2>
-              {comments.length === 0 ? (
-                <p className="text-xs text-slate-400 mt-2">{t('review.noComments')}</p>
-              ) : (
-                <ul className="mt-3 flex flex-col gap-3">
-                  {comments.map(c => (
-                    <li key={c.id} className="flex gap-3">
-                      <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-gradient-to-b from-sky-400 to-blue-600 text-xs font-bold text-white">
-                        {c.name[0]?.toUpperCase()}
-                      </span>
-                      <div className="min-w-0 flex-1">
-                        <div className="flex items-center gap-2 text-[12px]">
-                          <span className="font-semibold text-white">{c.name}</span>
-                          <span className="text-slate-500">{new Date(c.created_at).toLocaleDateString('ru-RU')}</span>
-                          {c.mine && (
-                            <button onClick={() => remove(c)} className="ml-auto text-slate-500 hover:text-rose-300" aria-label={t('common.delete')}>✕</button>
-                          )}
-                        </div>
-                        <p className="text-sm text-slate-200 whitespace-pre-line break-words">{c.body}</p>
-                      </div>
-                    </li>
-                  ))}
-                </ul>
-              )}
-
-              {user ? (
-                <div className="mt-4">
-                  <textarea
-                    ref={inputRef}
-                    value={text}
-                    onChange={e => setText(e.target.value.slice(0, COMMENT_MAX))}
-                    rows={2}
-                    placeholder={t('review.commentPlaceholder')}
-                    className="w-full rounded-xl bg-white/5 border border-white/10 p-3 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-cosmic-mint/50"
-                  />
-                  <div className="mt-2 flex items-center justify-between">
-                    <span className="text-[11px] text-slate-500">{text.length}/{COMMENT_MAX}</span>
-                    <button onClick={send} disabled={!text.trim() || busy} className="btn-primary !py-2 !text-sm disabled:opacity-40">
-                      {t('review.send')}
-                    </button>
-                  </div>
-                </div>
-              ) : (
-                <Link to={`/login?next=${encodeURIComponent(`/r/${id}`)}`} className="btn-ghost mt-4 inline-flex !text-sm">
-                  {t('review.signInToComment')}
-                </Link>
-              )}
-            </section>
+            {open && (
+              <ReviewComments
+                ref={commentsRef}
+                reviewId={id}
+                count={social.comments}
+                comments={comments}
+                signedIn={!!user}
+                focusKey={focusKey}
+                onSend={send}
+                onRemove={remove}
+                onClose={() => setOpen(false)}
+              />
+            )}
 
             <Link to="/app" className="btn-primary inline-flex">{t('review.cta')}</Link>
           </>

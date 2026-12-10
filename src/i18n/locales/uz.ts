@@ -890,6 +890,8 @@ export const uz: Translation = {
     signInToComment: 'Izoh yozish uchun kiring',
     tooManyComments: "Bugun yetarlicha izoh yozdingiz. Ertaga yana urinib ko'ring.",
     confirmDeleteComment: "Izohni o'chirasizmi?",
+    close: 'Yopish',
+    cancel: 'Bekor qilish',
   },
 
   notFound: {
@@ -1048,7 +1050,11 @@ export const uz: Translation = {
       visible: "Ko'rinadi",
       hidden: 'Yashirin',
       confirmDelete: "Fikrni butunlay o'chirasizmi? Havola va QR ishlamay qoladi.",
-      cols: { name: 'Ism', rating: 'Baho', text: 'Matn', date: 'Sana', actions: 'Amallar' },
+      view: { reviews: 'Fikrlar', comments: 'Izohlar' },
+      commentCounts: 'Jami izoh: {{all}} · yashirilgan: {{hidden}}',
+      noComments: "Hozircha izoh yo'q.",
+      confirmDeleteComment: "Izohni butunlay o'chirasizmi?",
+      cols: { name: 'Ism', comment: 'Izoh', review: 'Fikr', rating: 'Baho', text: 'Matn', date: 'Sana', actions: 'Amallar' },
     },
     waitlist: {
       title: "Ilova kutish ro'yxati",

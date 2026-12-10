@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { cn } from '@/lib/cn'
 import { reviewsAdmin, reviewUrl, type AdminReviewRow } from '@/lib/reviews'
+import { ReviewCommentsList } from '@/pages/dev/ReviewCommentsList'
 
 const columns = '110px 70px minmax(280px,3fr) 90px 190px'
 const FILTERS = [0, 5, 4, 3, 2, 1] as const
@@ -13,6 +14,7 @@ export function ReviewsTab() {
   const [rows, setRows] = useState<AdminReviewRow[] | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [stars, setStars] = useState<number>(0)
+  const [view, setView] = useState<'reviews' | 'comments'>('reviews')
 
   const run = useCallback(async (action?: () => Promise<unknown>) => {
     try {
@@ -33,8 +35,18 @@ export function ReviewsTab() {
     <div className="glass-panel p-5">
       <h3 className="text-lg font-bold text-white">{t('dev.reviews.title')}</h3>
       <p className="text-xs text-slate-400 mt-1 leading-relaxed">{t('dev.reviews.sub')}</p>
-      {error && <p className="text-xs text-amber-300 bg-amber-500/10 border border-amber-500/30 rounded-lg p-2.5 mt-3 break-all">{error}</p>}
-      {rows && (
+      <div className="flex gap-2 mt-4">
+        {(['reviews', 'comments'] as const).map(v => (
+          <button key={v} onClick={() => setView(v)}
+                  className={cn('px-3 py-1.5 rounded-full text-xs font-bold border',
+                    view === v ? 'border-cosmic-mint/45 text-cosmic-mint bg-cosmic-mint/10' : 'border-white/15 text-slate-300')}>
+            {t(`dev.reviews.view.${v}`)}
+          </button>
+        ))}
+      </div>
+      {view === 'comments' && <ReviewCommentsList />}
+      {view === 'reviews' && error && <p className="text-xs text-amber-300 bg-amber-500/10 border border-amber-500/30 rounded-lg p-2.5 mt-3 break-all">{error}</p>}
+      {view === 'reviews' && rows && (
         <>
           <div className="flex flex-wrap items-center gap-2 mt-4">
             <span className="text-sm text-white mr-2">
