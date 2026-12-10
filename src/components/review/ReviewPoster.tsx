@@ -39,7 +39,18 @@ function useFonts() {
   }, [])
 }
 
-export function ReviewPoster({ review, url, reviewsLabel }: { review: PublicReview; url: string; reviewsLabel: string }) {
+/** Tugmalar ishlashi uchun (ochiq sahifada). Berilmasa — faqat rasm (ulashish uchun). */
+export interface PosterActions {
+  liked: boolean
+  likes: number
+  comments: number
+  onLike: () => void
+  onComment: () => void
+  onShare: () => void
+  labels: { like: string; comment: string; share: string }
+}
+
+export function ReviewPoster({ review, url, reviewsLabel, actions }: { review: PublicReview; url: string; reviewsLabel: string; actions?: PosterActions }) {
   useFonts()
   const box = useRef<HTMLDivElement>(null)
   const [scale, setScale] = useState(1)
@@ -136,11 +147,33 @@ export function ReviewPoster({ review, url, reviewsLabel }: { review: PublicRevi
           </div>
 
           {/* Dumaloq tugmalar */}
-          {[Heart, MessageCircle, Send].map((Icon, i) => (
-            <div key={i} className="absolute grid place-items-center rounded-full" style={{ left: 68 + i * 85, top: 706, width: 74, height: 74, background: 'rgba(150,180,240,.28)', border: '1.5px solid rgba(190,215,255,.25)' }}>
-              <Icon size={32} color="#fff" strokeWidth={2} />
-            </div>
-          ))}
+          {([
+            [Heart, actions?.onLike, actions?.labels.like, actions?.likes],
+            [MessageCircle, actions?.onComment, actions?.labels.comment, actions?.comments],
+            [Send, actions?.onShare, actions?.labels.share, undefined],
+          ] as const).map(([Icon, onClick, label, count], i) => {
+            const on = i === 0 && actions?.liked
+            const style = { left: 68 + i * 85, top: 706, width: 74, height: 74, background: on ? 'rgba(212,245,60,.22)' : 'rgba(150,180,240,.28)', border: `1.5px solid ${on ? 'rgba(212,245,60,.55)' : 'rgba(190,215,255,.25)'}` }
+            const inner = (
+              <>
+                <Icon size={32} color={on ? LIME : '#fff'} fill={on ? LIME : 'none'} strokeWidth={2} />
+                {!!count && (
+                  <span className="absolute grid place-items-center rounded-full font-semibold"
+                        style={{ right: -6, top: -6, minWidth: 30, height: 30, padding: '0 8px', fontSize: 16, background: LIME, color: '#0B1530' }}>
+                    {count > 999 ? '999+' : count}
+                  </span>
+                )}
+              </>
+            )
+            return onClick ? (
+              <button key={i} type="button" onClick={onClick} aria-label={label} aria-pressed={i === 0 ? !!on : undefined}
+                      className="absolute grid place-items-center rounded-full cursor-pointer transition-transform hover:brightness-125 active:scale-95" style={style}>
+                {inner}
+              </button>
+            ) : (
+              <div key={i} className="absolute grid place-items-center rounded-full" style={style}>{inner}</div>
+            )
+          })}
 
           {/* QR — shu fikr sahifasi */}
           <div className="absolute bg-white" style={{ left: 503, top: 682, width: 101, height: 101, padding: 4 }}>

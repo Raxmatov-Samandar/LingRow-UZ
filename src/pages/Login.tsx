@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '@/store/auth';
 import { PasswordField } from '@/components/login/PasswordField';
 
@@ -12,13 +12,17 @@ export function Login() {
   const [message, setMessage] = useState('');
   const { signIn, setRole } = useAuth();
   const navigate = useNavigate();
+  // ?next=/r/<id> — fikr sahifasidan izoh yozish uchun kelganlar o'sha sahifaga qaytadi.
+  const [params] = useSearchParams();
+  const next = params.get('next');
+  const safeNext = next && /^\/r\/[0-9a-z-]+$/i.test(next) ? next : null;
 
   async function submit(e: React.FormEvent) {
     e.preventDefault(); setMessage(''); setLoading(true);
     try {
       const user = await signIn(email, password);
       setRole(user.role);
-      navigate(user.role === 'parent' ? '/parent' : user.role === 'dtm' ? '/dtm/home' : '/home');
+      navigate(safeNext ?? (user.role === 'parent' ? '/parent' : user.role === 'dtm' ? '/dtm/home' : '/home'));
     } catch (error: unknown) {
       setMessage(error instanceof Error ? error.message : t('ui.auth.tryAgain'));
     } finally { setLoading(false); }

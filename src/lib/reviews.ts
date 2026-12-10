@@ -134,3 +134,80 @@ export const myReviews = {
     if (error) throw error
   },
 }
+
+// ---------------------------------------------------------------------------
+// /r/:id tugmalari: yurak (akkauntsiz, qurilma bo'yicha), izohlar (akkaunt bilan).
+// Migratsiya 0036.
+// ---------------------------------------------------------------------------
+export interface ReviewSocial { likes: number; liked: boolean; comments: number }
+export interface ReviewComment { id: string; name: string; body: string; created_at: string; mine: boolean }
+
+export const COMMENT_MAX = 300
+
+const DEVICE_KEY = 'lr-device'
+export function deviceId(): string {
+  let id = localStorage.getItem(DEVICE_KEY)
+  if (!id || id.length < 16) {
+    id = crypto.randomUUID()
+    localStorage.setItem(DEVICE_KEY, id)
+  }
+  return id
+}
+
+const MOCK_SOCIAL_KEY = 'lingrow-mock-review-social'
+type MockSocial = { liked: string[]; comments: Record<string, ReviewComment[]> }
+const mockSocial = (): MockSocial => JSON.parse(localStorage.getItem(MOCK_SOCIAL_KEY) ?? '{"liked":[],"comments":{}}')
+const saveSocial = (s: MockSocial) => localStorage.setItem(MOCK_SOCIAL_KEY, JSON.stringify(s))
+
+export const reviewSocial = {
+  async get(id: string): Promise<ReviewSocial> {
+    if (isMockMode || !supabase) {
+      const s = mockSocial()
+      const liked = s.liked.includes(id)
+      return { likes: 12 + (liked ? 1 : 0), liked, comments: (s.comments[id] ?? []).length }
+    }
+    const { data, error } = await supabase.rpc('get_review_social', { p_id: id, p_device: deviceId() })
+    if (error) throw error
+    return (data as ReviewSocial | null) ?? { likes: 0, liked: false, comments: 0 }
+  },
+  async toggleLike(id: string): Promise<{ liked: boolean; likes: number }> {
+    if (isMockMode || !supabase) {
+      const s = mockSocial()
+      const liked = !s.liked.includes(id)
+      s.liked = liked ? [...s.liked, id] : s.liked.filter(x => x !== id)
+      saveSocial(s)
+      return { liked, likes: 12 + (liked ? 1 : 0) }
+    }
+    const { data, error } = await supabase.rpc('toggle_review_like', { p_id: id, p_device: deviceId() })
+    if (error) throw error
+    return data as { liked: boolean; likes: number }
+  },
+  async comments(id: string): Promise<ReviewComment[]> {
+    if (isMockMode || !supabase) return mockSocial().comments[id] ?? []
+    const { data, error } = await supabase.rpc('get_review_comments', { p_id: id })
+    if (error) throw error
+    return (data as ReviewComment[] | null) ?? []
+  },
+  async addComment(id: string, body: string, name: string): Promise<void> {
+    const text = body.trim()
+    if (isMockMode || !supabase) {
+      const s = mockSocial()
+      const c: ReviewComment = { id: crypto.randomUUID(), name: name.split(/\s+/)[0] || 'LingRow', body: text, created_at: new Date().toISOString(), mine: true }
+      s.comments[id] = [...(s.comments[id] ?? []), c]
+      saveSocial(s)
+      return
+    }
+    const { error } = await supabase.rpc('add_review_comment', { p_id: id, p_body: text })
+    if (error) throw error
+  },
+  async removeComment(reviewId: string, commentId: string): Promise<void> {
+    if (isMockMode || !supabase) {
+      const s = mockSocial()
+      s.comments[reviewId] = (s.comments[reviewId] ?? []).filter(c => c.id !== commentId)
+      saveSocial(s)
+      return
+    }
+    const { error } = await supabase.from('review_comments').delete().eq('id', commentId)
+    if (error) throw error
+  },
+}
