@@ -40,7 +40,7 @@ function Shell({ titleKey, subtitleKey, accent, emoji, image, topics, ctaTo, cta
                 bannerEmoji={image ? undefined : emoji}
                 bannerTitle={t(titleKey)} bannerSubtitle={t(subtitleKey)} />
 
-        <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5">
+        <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5 [&>*]:shrink-0">
           {/* Hero */}
           <div className="glass-panel p-6 flex flex-col md:flex-row items-start md:items-center gap-5"
                style={{ background: `linear-gradient(120deg, ${accent}, transparent 70%)` }}>
@@ -268,7 +268,7 @@ export function DtmStats() {
       <Cosmos />
       <AppShell>
         <Topbar variant="banner" bannerEmoji="📊" bannerTitle={t('dtm.stats.title')} bannerSubtitle={t('dtm.stats.subtitle')} />
-        <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5">
+        <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5 [&>*]:shrink-0">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             <Tile label={t('dtm.stats.solved')}     value="0" />
             <Tile label={t('dtm.stats.accuracy')}   value="—" />
