@@ -26,6 +26,7 @@ import { detectMedia } from '@/lib/media'
 import type { RetentionRow, PresenceDaySummary, PresenceDayRow, UserRole, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind, CambridgeBook, BookKind, TranscriptCue, LessonTrack, IeltsSkill } from '@/types'
 import { WaitlistTab } from '@/pages/dev/WaitlistTab'
 import { ReviewsTab } from '@/pages/dev/ReviewsTab'
+import { TextbooksAdmin } from '@/pages/dev/TextbooksAdmin'
 import { IELTS_SKILLS, LESSON_TRACKS } from '@/lib/lessonTracks'
 
 type Tab = 'panels' | 'scene' | 'audio' | 'articles' | 'cambridge' | 'books' | 'dtm' | 'lessons' | 'stats' | 'retention' | 'waitlist' | 'reviews'
@@ -84,7 +85,7 @@ export function DevPanel() {
           {tab === 'articles' && <ArticlesTab />}
           {tab === 'cambridge' && <CambridgeTab />}
           {tab === 'books'    && <BooksTab />}
-          {tab === 'dtm'      && <DtmTab />}
+          {tab === 'dtm'      && <><DtmTab /><TextbooksAdmin /></>}
           {tab === 'lessons'  && <LessonsTab />}
           {tab === 'stats'    && <StatsTab />}
           {tab === 'retention' && <RetentionTab />}
@@ -126,7 +127,7 @@ const PANEL_ROLES: {
   {
     role: 'dtm', Icon: Target, name: 'DTM panel', home: '/dtm/home',
     desc: 'O‘zbekiston DTM tayyorgarligi — Matematika, Ingliz tili, Ona tili, Mock, Past Papers.',
-    nav: ['DTM Home', 'Mathematics', 'English', 'Native language', 'Mock Tests', 'Past Papers', 'My Progress'],
+    nav: ['DTM Home', 'Mathematics', 'English', 'Native language', 'History', 'Mock Tests', 'Past Papers', 'My Progress'],
     accent: 'from-emerald-400/20 to-teal-500/10 border-emerald-300/40',
   },
   {
@@ -1005,7 +1006,7 @@ function Stat({ n, l }: { n: number; l: string }) {
 
 // ───────────────────────── DTM ─────────────────────────
 
-const DTM_SUBJECTS: DtmSubject[] = ['math', 'english', 'native']
+const DTM_SUBJECTS: DtmSubject[] = ['math', 'english', 'native', 'history']
 
 function DtmTab() {
   const { t } = useTranslation()

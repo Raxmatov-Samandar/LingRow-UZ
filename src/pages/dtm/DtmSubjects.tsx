@@ -1,6 +1,6 @@
 // =============================================================================
 // DTM subject pages — three core subjects per Uzbekistan university entrance
-// exam: Mathematics, English, Native language (Ona tili va Adabiyot).
+// exam: Mathematics, English, Native language (Ona tili va Adabiyot), History (Tarix).
 // Plus Mock Tests, Past Papers and personal Stats.
 //
 // Each subject page follows the same shell. Real exercises will be wired in
@@ -12,8 +12,10 @@ import { Cosmos } from '@/components/layout/Cosmos'
 import { AppShell } from '@/components/layout/AppShell'
 import { Topbar } from '@/components/layout/Topbar'
 import { useDevContent, type DtmSubject } from '@/store/devContent'
+import { TextbooksSection } from '@/components/dtm/TextbooksSection'
+import { HISTORY_QUESTIONS, HISTORY_TOPICS } from '@/data/dtm/history'
 
-interface Topic { titleKey: string; descKey: string; count: number }
+interface Topic { titleKey: string; descKey: string; count: number; to?: string }
 
 function Shell({ titleKey, subtitleKey, accent, emoji, image, topics, ctaTo, ctaKey, subject }: {
   titleKey:    string
@@ -59,7 +61,8 @@ function Shell({ titleKey, subtitleKey, accent, emoji, image, topics, ctaTo, cta
             <h3 className="text-base font-bold text-white mb-3">{t('dtm.shell.topics')}</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
               {topics.map((tp, i) => (
-                <div key={i} className="glass-panel p-4 hover:bg-white/[0.05] transition group cursor-pointer">
+                <Link key={i} to={tp.to ?? '#'} onClick={e => { if (!tp.to) e.preventDefault() }}
+                      className="glass-panel p-4 hover:bg-white/[0.05] transition group cursor-pointer block">
                   <div className="flex items-center justify-between">
                     <p className="text-sm font-bold text-white">{t(tp.titleKey)}</p>
                     <span className="text-[10px] px-2 py-0.5 rounded-full bg-cosmic-mint/15 text-cosmic-mint font-bold border border-cosmic-mint/30">
@@ -70,10 +73,12 @@ function Shell({ titleKey, subtitleKey, accent, emoji, image, topics, ctaTo, cta
                   <div className="mt-3 h-1 rounded-full bg-white/8 overflow-hidden">
                     <div className="h-full w-0 bg-gradient-to-r from-cosmic-mint to-cosmic-sky group-hover:w-1/4 transition-all duration-500" />
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
           </div>
+
+          {subject && <TextbooksSection subject={subject} />}
 
           {/* Real dev-uploaded materials for this subject */}
           {subject && (
@@ -98,9 +103,11 @@ function Shell({ titleKey, subtitleKey, accent, emoji, image, topics, ctaTo, cta
             </div>
           )}
 
-          <p className="text-[11px] text-slate-500 italic text-center mt-2">
-            {t('dtm.shell.comingSoon')}
-          </p>
+          {!topics.some(tp => tp.to) && (
+            <p className="text-[11px] text-slate-500 italic text-center mt-2">
+              {t('dtm.shell.comingSoon')}
+            </p>
+          )}
         </section>
       </AppShell>
     </>
@@ -178,6 +185,35 @@ export function DtmNative() {
         { titleKey: 'dtm.native.t.imlo',       descKey: 'dtm.native.t.imloDesc',       count: 0 },
         { titleKey: 'dtm.native.t.uslubiyat',  descKey: 'dtm.native.t.uslubiyatDesc',  count: 0 },
         { titleKey: 'dtm.native.t.adabiyot',   descKey: 'dtm.native.t.adabiyotDesc',   count: 0 },
+      ]}
+    />
+  )
+}
+
+// ───────────────────── History (Tarix) ─────────────────────
+const historyCount = (k: (typeof HISTORY_TOPICS)[number]) => HISTORY_QUESTIONS.filter(q => q.topic === k).length
+
+export function DtmHistory() {
+  return (
+    <Shell
+      titleKey="dtm.history.title"
+      subtitleKey="dtm.history.subtitle"
+      emoji="🏛️"
+      image="/icons/dtm/history.svg"
+      accent="rgba(246,196,83,0.10)"
+      ctaTo="/dtm/history/test"
+      ctaKey="dtm.history.startDrill"
+      subject="history"
+      topics={[
+        { titleKey: 'dtm.history.t.ancientUz',     descKey: 'dtm.history.t.ancientUzDesc',     count: historyCount('ancientUz'), to: '/dtm/history/test?topic=ancientUz' },
+        { titleKey: 'dtm.history.t.medievalUz',    descKey: 'dtm.history.t.medievalUzDesc',    count: historyCount('medievalUz'), to: '/dtm/history/test?topic=medievalUz' },
+        { titleKey: 'dtm.history.t.khanates',      descKey: 'dtm.history.t.khanatesDesc',      count: historyCount('khanates'), to: '/dtm/history/test?topic=khanates' },
+        { titleKey: 'dtm.history.t.colonial',      descKey: 'dtm.history.t.colonialDesc',      count: historyCount('colonial'), to: '/dtm/history/test?topic=colonial' },
+        { titleKey: 'dtm.history.t.soviet',        descKey: 'dtm.history.t.sovietDesc',        count: historyCount('soviet'), to: '/dtm/history/test?topic=soviet' },
+        { titleKey: 'dtm.history.t.independence',  descKey: 'dtm.history.t.independenceDesc',  count: historyCount('independence'), to: '/dtm/history/test?topic=independence' },
+        { titleKey: 'dtm.history.t.ancientWorld',  descKey: 'dtm.history.t.ancientWorldDesc',  count: historyCount('ancientWorld'), to: '/dtm/history/test?topic=ancientWorld' },
+        { titleKey: 'dtm.history.t.medievalWorld', descKey: 'dtm.history.t.medievalWorldDesc', count: historyCount('medievalWorld'), to: '/dtm/history/test?topic=medievalWorld' },
+        { titleKey: 'dtm.history.t.modernWorld',   descKey: 'dtm.history.t.modernWorldDesc',   count: historyCount('modernWorld'), to: '/dtm/history/test?topic=modernWorld' },
       ]}
     />
   )

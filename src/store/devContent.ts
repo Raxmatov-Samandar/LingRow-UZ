@@ -18,7 +18,7 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 
-export type DtmSubject = 'math' | 'english' | 'native'
+export type DtmSubject = 'math' | 'english' | 'native' | 'history'
 
 export interface DtmDocument {
   id:          string

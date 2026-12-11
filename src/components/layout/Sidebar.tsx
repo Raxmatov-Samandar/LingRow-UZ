@@ -30,12 +30,13 @@ const PARENT_NAV = [
 ];
 
 // DTM English / DTM exam doesn't include a listening section — removed.
-// Three core subjects per user request: Math, English, Native language.
+// Core subjects: Math, English, Native language, History.
 const DTM_NAV = [
   { to: '/dtm/home',         labelKey: 'dtm.nav.dashboard',  icon: 'home'    },
   { to: '/dtm/math',         labelKey: 'dtm.nav.math',       icon: 'sigma'   },
   { to: '/dtm/english',      labelKey: 'dtm.nav.english',    icon: 'book'    },
   { to: '/dtm/native',       labelKey: 'dtm.nav.native',     icon: 'pen'     },
+  { to: '/dtm/history',      labelKey: 'dtm.nav.history',    icon: 'landmark' },
   { to: '/dtm/mock',         labelKey: 'dtm.nav.mock',       icon: 'target'  },
   { to: '/dtm/past-papers',  labelKey: 'dtm.nav.pastPapers', icon: 'archive' },
   { to: '/dtm/stats',        labelKey: 'dtm.nav.stats',      icon: 'chart'   },
@@ -49,6 +50,7 @@ const Icon = ({ name }: { name: string }) => {
     case 'book':    return <svg viewBox="0 0 24 24" {...props}><path d="M4 5a2 2 0 012-2h12v16H6a2 2 0 00-2 2V5z"/><path d="M4 19a2 2 0 002 2h12"/></svg>;
     case 'mic':     return <svg viewBox="0 0 24 24" {...props}><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0"/><path d="M12 18v3"/></svg>;
     case 'pen':     return <svg viewBox="0 0 24 24" {...props}><path d="M14 4l6 6-12 12H2v-6L14 4z"/></svg>;
+    case 'landmark': return <svg viewBox="0 0 24 24" {...props}><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M2 10h20L12 3 2 10z"/></svg>;
     case 'cards':   return <svg viewBox="0 0 24 24" {...props}><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 4h14v14"/></svg>;
     case 'chart':   return <svg viewBox="0 0 24 24" {...props}><path d="M3 21h18"/><path d="M6 17V9"/><path d="M11 17V5"/><path d="M16 17v-7"/><path d="M21 17v-3"/></svg>;
     case 'cog':     return <svg viewBox="0 0 24 24" {...props}><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8z"/></svg>;
