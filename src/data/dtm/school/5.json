@@ -785,6 +785,2569 @@
      "id": "5-7"
     }
    ]
+  },
+  {
+   "title": "II bob. Eng qadimgi davrlarda dunyo xalqlari",
+   "topics": [
+    {
+     "n": 8,
+     "title": "Eng qadimgi odamlar va ularning manzilgohlari",
+     "text": [
+      "Inson bir zumda hozirgi qiyofa va aql-idrokka ega bo'lib qolmagan — bu millionlab yillik taraqqiyot natijasi. Olimlar hisobiga ko'ra, Yer yuzida odam bundan 3–2 million yil oldin paydo bo'lgan. Eng qadimgi odamlarning suyak qoldiqlari avval Afrikada, keyin Osiyoda topilgan.",
+      "## Tosh asri",
+      "Afrikaning Zinji degan hududidan topilgan eng qadimgi odam fanda zinjantrop (\"Zinji odami\") deb ataladi. Birinchi mehnat qurolini yasay olgan ajdodlarimiz \"ishbilarmon odam\" deb nomlangan. U qurolni toshdan yasagan, shuning uchun insoniyat tarixining boshi Tosh asri deb ataladi. Bu davr juda uzoq davom etgan; odamlar to'da-to'da bo'lib yashagan.",
+      "## Osiyodagi manzilgohlar va olov",
+      "Indoneziyadan topilgan ajdod pitekantrop (Yava odami), Xitoydan topilgani esa sinantrop (Xitoy odami) deb ataladi. Sinantroplar chaqmoqdan yonib ketgan o'rmondagi tabiiy olovni saqlab qolishni o'rgangan — bu insoniyatning eng katta yutuqlaridan biri edi. Sinantropga tengdosh odam qoldiqlari Farg'ona vodiysidagi Selung'ur g'oridan ham topilgan.",
+      "## Neandertal va kromanyon odami",
+      "Keyingi ajdod — neandertal odam; uning qoldiqlari Germaniyadagi Neandertal vodiysidan topilgan. Yevropa sovib ketgan davrda neandertallar hayvon terisidan kiyim qilgan, go'shtni olovda pishirgan va vafot etganlarni birinchi bo'lib dafn etgan. Bundan 40–14 ming yil oldin yashagan, hozirgi qiyofadagi odam qoldiqlari Fransiyadagi Kromanyon g'oridan topildi. Kromanyonlarni \"aql-idrokli odam\" deb atashadi; shu davrdan odamlar urug'-urug' bo'lib yashay boshlagan. O'zbekistonda ularning zamondoshlari manzilgohlari Samarqanddagi Siyobcha soyi bo'yida va Toshkent viloyatidagi Ko'lbuloqda topilgan.",
+      "Ajdodlarimiz avval tabiatdagi tayyor yemaklarni terib yegan, so'ng ovchilikni o'rgangan; o'q-yoy ixtiro qilingach ov yanada rivojlangan. Keyinchalik dehqonchilik, chorvachilik va hunarmandchilik paydo bo'lgan."
+     ],
+     "terms": [
+      [
+       "Zinjantrop",
+       "\"Zinji odami\" — Afrikadan topilgan eng qadimgi odam"
+      ],
+      [
+       "Pitekantrop",
+       "Yava odami — Indoneziyadan topilgan ajdod"
+      ],
+      [
+       "Sinantrop",
+       "Xitoy odami; tabiiy olovni saqlashni o'rgangan"
+      ],
+      [
+       "Kromanyon odami",
+       "hozirgi qiyofadagi \"aql-idrokli odam\""
+      ],
+      [
+       "Yava",
+       "Indoneziyadagi orollardan biri"
+      ]
+     ],
+     "dates": [
+      [
+       "3–2 mln yil oldin",
+       "Yer yuzida odam paydo bo'ldi"
+      ],
+      [
+       "40–14 ming yil oldin",
+       "Kromanyon odami yashagan davr"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Olimlar fikricha, odam Yer yuzida 3–2 million yil oldin paydo bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Matnda shu hisob keltirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Neandertal odamning qoldiqlari Fransiyadagi g'ordan topilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Neandertal — Germaniyadagi Neandertal vodiysidan; Fransiyadagi Kromanyon g'oridan kromanyon odami topilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sinantroplar olovni ishqalash orqali o'zlari yoqishni o'ylab topgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular chaqmoqdan yonib ketgan o'rmondagi tabiiy olovni saqlab qolishni o'rgangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Selung'ur g'oridagi odam tosh qurollar bilan mamont ovlagan.",
+       "answer": "Berilmagan",
+       "explain": "Mamont ovi haqida matnda ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Insoniyat tarixining boshi nima uchun Tosh asri deb ataladi?",
+       "options": [
+        "Birinchi mehnat qurollari toshdan yasalgani uchun",
+        "Odamlar tosh uylarda yashagani uchun",
+        "O'sha davrda yozuv toshga bitilgani uchun",
+        "Toshdan haykallar qurilgani uchun"
+       ],
+       "answer": 0,
+       "explain": "\"Ishbilarmon odam\" ilk qurolini toshdan yasagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Pitekantrop qoldiqlari qayerdan topilgan?",
+       "options": [
+        "Xitoydan",
+        "Indoneziyadan",
+        "Germaniyadan",
+        "Afrikadan"
+       ],
+       "answer": 1,
+       "explain": "Pitekantrop — Yava odami, Indoneziyadan topilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vafot etgan odamlarni birinchi bo'lib dafn qilganlar kim?",
+       "options": [
+        "Sinantroplar",
+        "Neandertallar",
+        "Zinjantroplar",
+        "Pitekantroplar"
+       ],
+       "answer": 1,
+       "explain": "Matnga ko'ra, neandertallar birinchi bo'lib dafn etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekistonda kromanyonlar zamondoshlari manzilgohi qayerdan topilgan?",
+       "options": [
+        "Samarqanddagi Siyobcha soyi bo'yidan",
+        "Selung'ur g'oridan",
+        "Afrosiyobdan",
+        "Xivadan"
+       ],
+       "answer": 0,
+       "explain": "Siyobcha soyi (Samarqand) va Ko'lbuloq (Toshkent viloyati)."
+      }
+     ],
+     "id": "5-8"
+    }
+   ]
+  },
+  {
+   "title": "III bob. Kishilik madaniyatining shakllanishi",
+   "topics": [
+    {
+     "n": 9,
+     "title": "San'atning paydo bo'lishi",
+     "text": [
+      "Ajdodlarimiz qoyatoshlarga chizib qoldirgan rasmlar — insoniyatning eng qadimgi san'at namunalari. Ular yozuv paydo bo'lishidan ancha oldin yaratilgani uchun qadimgi davrni o'rganishda juda muhim manba hisoblanadi. Suratlarda odamlarning kundalik hayoti, mashg'ulotlari va odatlari aks etgan; ayniqsa ov manzaralari ko'p uchraydi. Ular qaysi hayvonlar ovlangani va ov qanday o'tkazilgani haqida ma'lumot beradi.",
+      "## Mashhur g'orlar",
+      "Miloddan avvalgi 15–8-ming yilliklarda qoyatosh suratlarini dastlab kromanyon odamlari yaratgan. Eng mashhurlari Ispaniyadagi Altamira, Fransiyadagi Lasko va Boshqirdistondagi Kapovaya g'orlaridan topilgan. Rassomlar turli moddalar qorishmasidan rangli bo'yoq tayyorlagan, tayoqcha yoki hayvon junidan qilingan mo'yqalam ishlatgan. Shu tufayli suratlar bugungacha deyarli o'zgarmay saqlangan.",
+      "## O'zbekistondagi qoyatosh suratlari",
+      "O'zbekistonda bu san'at turi juda qadimdan mavjud. Suratlar asosan ikki usulda ishlangan: toshni urib, o'yib chizish (keyinchalik temir asboblar bilan — bu \"nuqtali usul\" deyiladi) va tabiiy bo'yoqlar bilan chizish. Bo'yoqqa cho'p, qamish, suyak va qush pati bilan jilo berilgan. Yurtimizda 100 dan ortiq shunday yodgorlik aniqlangan. Navoiy viloyatidagi Qoratog' tizmasining Sarmishsoy darasida sher, yo'lbars va barslar olishuvi, ovchining gepard yordamida yovvoyi buqani ovlashi tasvirlangan."
+     ],
+     "terms": [
+      [
+       "Altamira",
+       "Ispaniyadagi qoyatosh suratlari bilan mashhur g'or"
+      ],
+      [
+       "Lasko",
+       "Fransiyadagi g'or"
+      ],
+      [
+       "Kapovaya",
+       "Ural tog'ining Boshqirdiston qismidagi g'or"
+      ],
+      [
+       "San'at",
+       "yuksak mahorat talab qiladigan ijodiy faoliyat"
+      ]
+     ],
+     "dates": [
+      [
+       "Mil. avv. 15–8-ming yilliklar",
+       "Ilk qoyatosh suratlari yaratildi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Qoyatosh suratlari yozuv paydo bo'lishidan oldin yaratilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shu sababli ular qadimgi davrni o'rganishda muhim manba."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Altamira g'ori Fransiyada joylashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Altamira — Ispaniyada; Fransiyada — Lasko g'ori."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonda 100 dan ortiq qoyatosh suratlari yodgorligi aniqlangan.",
+       "answer": "To'g'ri",
+       "explain": "Matnda 100 dan ortiq deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sarmishsoydagi suratlarni birinchi bo'lib maktab o'quvchilari topgan.",
+       "answer": "Berilmagan",
+       "explain": "Kim topgani haqida matnda gap yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoyatosh suratlarini dastlab kimlar yaratgan?",
+       "options": [
+        "Neandertallar",
+        "Kromanyon odamlari",
+        "Sinantroplar",
+        "Qadimgi misrliklar"
+       ],
+       "answer": 1,
+       "explain": "Mil. avv. 15–8-ming yilliklarda kromanyonlar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sarmishsoy darasi qaysi viloyatda joylashgan?",
+       "options": [
+        "Samarqand",
+        "Surxondaryo",
+        "Toshkent",
+        "Navoiy"
+       ],
+       "answer": 3,
+       "explain": "Navoiy viloyati, Qoratog' tizmasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Temir asbob bilan toshni o'yib surat ishlash usuli qanday ataladi?",
+       "options": [
+        "Rangtasvir usuli",
+        "Mozaika usuli",
+        "Iyeroglif usuli",
+        "Nuqtali usul"
+       ],
+       "answer": 3,
+       "explain": "Fanda bu nuqtali usul deb ataladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kapovaya g'ori qayerda joylashgan?",
+       "options": [
+        "Boshqirdistonda (Ural)",
+        "Ispaniyada",
+        "Fransiyada",
+        "Italiyada"
+       ],
+       "answer": 0,
+       "explain": "Kapovaya — Ural tog'ining Boshqirdiston qismida."
+      }
+     ],
+     "id": "5-9"
+    },
+    {
+     "n": 10,
+     "title": "Yozuv — insoniyatning buyuk kashfiyoti",
+     "text": [
+      "Yozuv — odamlar o'rtasida aloqa uchun xizmat qiladigan yozma belgilar tizimi. Ilk yozuv belgilari Osiyo va Shimoliy Afrika (Qadimgi Misr) xalqlari tomonidan yaratilgan. Tarix, ilm va kashfiyotlar avlodlarga aynan yozuv orqali yetib kelgan. Olimlar qadimgi yozuvlarni uzoq vaqt o'qiy olmagan: ular harf emas, ma'no bildiruvchi belgilar bo'lgan va bugun hech kim gaplashmaydigan tillarda yozilgan.",
+      "## Yozuvning turlari",
+      "Eng qadimgisi \"eslatuvchi belgilar\" — masalan, miqdorni turli kattalikdagi toshlar yoki chig'anoqlar bilan ko'rsatish. \"Buyumli yozuv\"da buyum ma'no bildirgan: qo'rg'on rasmi qabrni, non-tuz do'stlikni anglatgan. \"Rasmli yozuv\"da hayvon rasmlari toshga, suyakka, g'or devoriga o'yilgan va biror xabarni ifodalagan. Keyin \"so'z yozuvi\" paydo bo'ldi: Misr va Xitoy iyerogliflari, Shumer mixxati. Lekin ko'p sonli iyerogliflarni yodlash qiyin edi — alifbo kerak bo'ldi.",
+      "## Alifboning paydo bo'lishi",
+      "\"Alifbo\" — arabcha \"alif\" va \"bo\" harflarining qo'shilishi; u qat'iy tartibda joylashgan harflar majmui. Dunyodagi birinchi harfli yozuvni miloddan avvalgi 2-ming yillik o'rtalarida finikiyaliklar yaratgan. Finikiy alifbosi 22 harfdan iborat bo'lib, o'ngdan chapga yozilgan. Boshqa xalqlar uni o'z tillariga moslashtirgan; lotin va kirill alifbolari ham finikiy yozuvidan kelib chiqqan.",
+      "## O'zbekistonda yozuv",
+      "Ajdodlarimiz xorazm, so'g'd, urxun-yenisey, arab, kirill va lotin yozuvlaridan foydalangan. Xorazm va so'g'd yozuvlari qariyb ming yil ishlatilgan. So'g'd alifbosi dastlab 23 harfdan iborat bo'lib, o'ngdan chapga yozilgan. Bugun O'zbekistonda lotin yozuviga asoslangan o'zbek alifbosi qo'llaniladi."
+     ],
+     "terms": [
+      [
+       "Yozuv",
+       "odamlar aloqasi uchun xizmat qiladigan yozma belgilar tizimi"
+      ],
+      [
+       "Alifbo",
+       "tilning yozuvi uchun qat'iy tartibda joylashgan harflar"
+      ],
+      [
+       "Iyeroglif",
+       "rasmli, belgili yozuv"
+      ],
+      [
+       "Mixxat",
+       "loy taxtachaga mixga o'xshash belgilar bilan o'yilgan yozuv"
+      ]
+     ],
+     "dates": [
+      [
+       "Mil. avv. 2-ming yillik o'rtasi",
+       "Finikiyaliklar birinchi alifboni yaratdi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Dunyodagi birinchi alifboni finikiyaliklar yaratgan.",
+       "answer": "To'g'ri",
+       "explain": "Mil. avv. 2-ming yillik o'rtalarida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Finikiy alifbosi chapdan o'ngga yozilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Finikiy yozuvi o'ngdan chapga yozilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kirill alifbosi finikiy yozuvidan kelib chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "Lotin ham, kirill ham finikiy yozuvidan kelib chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "So'g'd yozuvi bilan yozilgan eng qadimgi kitob Samarqandda saqlanadi.",
+       "answer": "Berilmagan",
+       "explain": "Bunday ma'lumot matnda berilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Finikiy alifbosida nechta harf bo'lgan?",
+       "options": [
+        "23",
+        "26",
+        "33",
+        "22"
+       ],
+       "answer": 3,
+       "explain": "22 ta harf; so'g'd alifbosida dastlab 23 ta."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Buyumli yozuv\"da non-tuz nimani anglatgan?",
+       "options": [
+        "Urushni",
+        "Hosilni",
+        "Do'stlikni",
+        "Qabrni"
+       ],
+       "answer": 2,
+       "explain": "Non-tuz — do'stlik, qo'rg'on rasmi — qabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Quyidagilardan qaysi biri \"so'z yozuvi\" namunasi?",
+       "options": [
+        "Finikiy alifbosi",
+        "Lotin alifbosi",
+        "Shumer mixxati",
+        "Eslatuvchi belgilar"
+       ],
+       "answer": 2,
+       "explain": "So'z yozuvi: Misr va Xitoy iyerogliflari, Shumer mixxati."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nima uchun alifboli yozuv kerak bo'lib qoldi?",
+       "options": [
+        "Toshlar tugab qolgani uchun",
+        "Qog'oz ixtiro qilingani uchun",
+        "Ko'p iyerogliflarni yodlash qiyin bo'lgani uchun",
+        "Rasmlar chiroyli chiqmagani uchun"
+       ],
+       "answer": 2,
+       "explain": "Iyerogliflar ko'p, ularni yodda saqlash og'ir edi."
+      }
+     ],
+     "id": "5-10"
+    },
+    {
+     "n": 11,
+     "title": "\"Avesto\" — ajdodlarimiz yaratgan ilk yozma manba",
+     "text": [
+      "Miloddan avvalgi IX–VIII asrlarda Qadimgi Xorazmda odamlarni ezgulikka chaqiruvchi din — zardushtiylik paydo bo'ldi. Din nomi asoschisi Zardusht ismidan olingan, muqaddas kitobi esa \"Avesto\" deb ataladi. \"Avesto\" so'zi \"qat'iy o'rnatilgan qonun-qoidalar\" degan ma'noni beradi. Unda dunyoni yaratgan xudo Ahuramazda (\"donishmand\", \"yuksak\") deb ulug'lanadi.",
+      "## Kitob taqdiri",
+      "\"Avesto\" bundan 2700 yil avval Xorazmda yaratilgan. Eron ahamoniylari podshosi Doro III davrida u 12 ming qoramol terisiga tilla bilan yozilib, xazinada saqlangan. Makedoniyalik Aleksandr yurishlari paytida kitobning katta qismi yoqib yuborilgan. Bugun \"Avesto\" O'rta Osiyo, avvalo O'zbekistonning qadimgi tarixi, ajdodlarimizning e'tiqodi va urf-odatlari haqidagi eng qadimgi yozma manba sifatida o'rganiladi.",
+      "## Ezgulik va yovuzlik",
+      "\"Avesto\"ga ko'ra dunyo ezgulik va yovuzlik kurashiga qurilgan. Barcha yovuzliklarni — o'lim, qahraton qish, zararkunanda hasharotlarni — Axriman yuboradi; Ahuramazda esa hayot, yorug'lik va adolatni himoya qiladi. Oxir-oqibat ezgulik g'alaba qozonadi, buning uchun odam yolg'on gapirmasligi, va'dasiga vafo qilishi va faqat yaxshilik qilishi kerak. Dehqonchilik, g'alla yetishtirish va chorvachilik ulug'langan. Olov, tuproq, suv va havo muqaddas sanalgan: olov — yorug'lik, tuproq — rizq, suv va havo — hayot manbai.",
+      "YUNESKO O'zbekiston tashabbusi bilan 1999-yilda \"Avesto\"ning 2700 yilligini nishonlash haqida qaror qabul qildi, bu sana 2001-yilda keng nishonlandi."
+     ],
+     "terms": [
+      [
+       "Zardushtiylik",
+       "Xorazmda paydo bo'lgan, ezgulikka chaqiruvchi qadimgi din"
+      ],
+      [
+       "Ahuramazda",
+       "\"Avesto\"da dunyoni yaratgan, ezgulik xudosi"
+      ],
+      [
+       "Axriman",
+       "\"Avesto\"da yovuzlik homiysi"
+      ],
+      [
+       "YUNESKO",
+       "BMTning ta'lim, fan va madaniyat tashkiloti"
+      ]
+     ],
+     "dates": [
+      [
+       "Mil. avv. IX–VIII asrlar",
+       "Xorazmda zardushtiylik paydo bo'ldi"
+      ],
+      [
+       "1999-yil",
+       "YUNESKO \"Avesto\" yubileyi haqida qaror qabul qildi"
+      ],
+      [
+       "2001-yil",
+       "\"Avesto\"ning 2700 yilligi nishonlandi"
+      ]
+     ],
+     "people": [
+      [
+       "Zardusht",
+       "zardushtiylik dinining asoschisi"
+      ],
+      [
+       "Doro III",
+       "Eron ahamoniylari podshosi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Zardushtiylik Qadimgi Xorazmda paydo bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Mil. avv. IX–VIII asrlarda Xorazmda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Avesto\"da yovuzlik homiysi Ahuramazda deb ataladi.",
+       "answer": "Noto'g'ri",
+       "explain": "Yovuzlik homiysi — Axriman; Ahuramazda ezgulik va yorug'likni himoya qiladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Avesto\"ning katta qismi Aleksandr yurishlari paytida yoqilgan.",
+       "answer": "To'g'ri",
+       "explain": "Makedoniyalik Aleksandr bosqini chog'ida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Zardusht \"Avesto\"ni o'z qo'li bilan yozib, uni Samarqandda saqlagan.",
+       "answer": "Berilmagan",
+       "explain": "Bu haqda matnda ma'lumot berilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Avesto\" so'zi nimani anglatadi?",
+       "options": [
+        "Ezgu fikr",
+        "Qat'iy o'rnatilgan qonun-qoidalar",
+        "Muqaddas olov",
+        "Donishmand xudo"
+       ],
+       "answer": 1,
+       "explain": "\"Avesto\" — qat'iy o'rnatilgan qonun-qoidalar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Doro III davrida \"Avesto\" nimaga yozilgan?",
+       "options": [
+        "Loy taxtachalarga",
+        "Papirusga",
+        "12 ming qoramol terisiga",
+        "Tosh lavhalarga"
+       ],
+       "answer": 2,
+       "explain": "12 ming qoramol terisiga tilla bilan yozilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zardushtiylikda qaysi to'rt unsur muqaddas sanalgan?",
+       "options": [
+        "Oltin, kumush, mis, temir",
+        "Quyosh, Oy, yulduz, osmon",
+        "Non, tuz, suv, sut",
+        "Olov, tuproq, suv, havo"
+       ],
+       "answer": 3,
+       "explain": "Olov, tuproq, suv va havo."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Avesto\"ning 2700 yilligi qaysi yili nishonlandi?",
+       "options": [
+        "1999-yilda",
+        "2001-yilda",
+        "1991-yilda",
+        "2011-yilda"
+       ],
+       "answer": 1,
+       "explain": "1999-yilda YUNESKO qaror qabul qilgan, 2001-yilda nishonlangan."
+      }
+     ],
+     "id": "5-11"
+    },
+    {
+     "n": 12,
+     "title": "Muzeylar",
+     "text": [
+      "Muzey — tarixiy yodgorliklarni to'playdigan, saqlaydigan, o'rganadigan va xalqqa namoyish etadigan muassasa. Muzeylar odamlarning qadrli buyumlarni kelajak avlodlarga qoldirish istagidan paydo bo'lgan. Muzeyda to'plangan yodgorliklar kolleksiya, ko'rgazmaga qo'yilgan buyumlar esa eksponat deyiladi.",
+      "## Muzey turlari va tarixi",
+      "Tarix, adabiyot, san'at, texnika, tibbiyot, hayvonot olami, harbiy qurol-yarog' kabi turli muzeylar bor. Dastlabki muzeylar ibodatxonalarda tashkil etilgan. Yevropada muzeylarning ko'payishi XIV–XVII asrlarga to'g'ri keladi. Eksponatlar katta tarbiyaviy ahamiyatga ham ega.",
+      "## Jahonning mashhur muzeylari",
+      "Mashhur muzeylar AQSH, Italiya, Fransiya, Buyuk Britaniya, Germaniya va Rossiyada joylashgan: Sankt-Peterburgdagi Ermitaj, Parijdagi Luvr, Londondagi Britaniya muzeyi, Italiyadagi Uffitsi. Luvr binosi 1546-yilda qurilgan va dastlab qirol saroyi bo'lgan; bugun u dunyoning eng katta muzeyi bo'lib, Misr, Yunoniston va Rim san'atining asl nusxalarini saqlaydi.",
+      "## O'zbekiston muzeylari",
+      "Yurtimizda O'zbekiston tarixi davlat muzeyi, Temuriylar tarixi davlat muzeyi, O'zbekiston san'at muzeyi va boshqalar ishlaydi. Birgina O'zbekiston tarixi davlat muzeyida 250 mingdan ortiq eksponat bor. Temuriylar tarixi davlat muzeyi 1996-yilda qurilgan; uch qavatli binosining balandligi 31 metr. Ko'rgazma zalidagi \"Buyuk Sohibqiron — buyuk bunyodkor\" asari uch qismdan iborat: \"Tug'ilish\", \"Yuksalish\" va \"Faxrlanish\". Unda Amir Temurning \"Rosti-rusti\" (\"To'g'rilik — najot\") shiori oltin harflar bilan yozilgan."
+     ],
+     "terms": [
+      [
+       "Muzey",
+       "yodgorliklarni saqlaydigan va namoyish etadigan muassasa"
+      ],
+      [
+       "Eksponat",
+       "muzeyda ko'rgazmaga qo'yilgan buyum, rasm yoki hujjat"
+      ],
+      [
+       "Kolleksiya",
+       "muzeydagi buyumlarning tartibga solingan to'plami"
+      ]
+     ],
+     "dates": [
+      [
+       "1546-yil",
+       "Luvr binosi qurildi"
+      ],
+      [
+       "1996-yil",
+       "Temuriylar tarixi davlat muzeyi bunyod etildi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Dastlabki muzeylar ibodatxonalarda tashkil etilgan.",
+       "answer": "To'g'ri",
+       "explain": "Matnda shunday deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Luvr binosi dastlab muzey sifatida qurilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 1546-yilda qurilib, dastlab qirol saroyi bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temuriylar tarixi davlat muzeyi 1996-yilda bunyod etilgan.",
+       "answer": "To'g'ri",
+       "explain": "Bino uch qavatli, balandligi 31 metr."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ermitaj muzeyida 3 milliondan ortiq eksponat bor.",
+       "answer": "Berilmagan",
+       "explain": "Ermitajdagi eksponatlar soni matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Luvr muzeyi qaysi shaharda joylashgan?",
+       "options": [
+        "Londonda",
+        "Parijda",
+        "Sankt-Peterburgda",
+        "Rimda"
+       ],
+       "answer": 1,
+       "explain": "Luvr — Parijda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekiston tarixi davlat muzeyida qancha eksponat bor?",
+       "options": [
+        "25 mingga yaqin",
+        "250 mingdan ortiq",
+        "1 milliondan ortiq",
+        "5 ming"
+       ],
+       "answer": 1,
+       "explain": "250 mingdan ziyod eksponat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Rosti-rusti\" shiori nimani anglatadi?",
+       "options": [
+        "Kuch adolatdadir",
+        "To'g'rilik najotdir",
+        "Ilm — nur",
+        "Vatan muqaddas"
+       ],
+       "answer": 1,
+       "explain": "Amir Temurning shiori: \"To'g'rilik najotdir\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Muzeyda ko'rgazmaga qo'yilgan buyum qanday ataladi?",
+       "options": [
+        "Kolleksiya",
+        "Arxiv",
+        "Manba",
+        "Eksponat"
+       ],
+       "answer": 3,
+       "explain": "Eksponat — ko'rgazmadagi buyum; kolleksiya — tartibli to'plam."
+      }
+     ],
+     "id": "5-12"
+    },
+    {
+     "n": 13,
+     "title": "Afsona va rivoyatlar",
+     "text": [
+      "Afsona — xalq og'zaki ijodining bir turi. Uning asosida to'qima tasavvur yotadi, lekin voqea go'yo haqiqatda bo'lib o'tgandek hikoya qilinadi va tinglovchi uni shunday qabul qiladi. Afsonalar qisqa va sodda bo'ladi, ertakka o'xshash usulda aytiladi. \"Afsona\" so'zi forschadan olingan bo'lib, \"jodulash\", \"to'qish\", \"uydirma\" degan ma'nolarni beradi.",
+      "## O'zbek yurti haqidagi afsona",
+      "Xalq orasida shunday afsona bor: Xudo Yer yuzini xalqlarga bo'lib berayotganda o'zbek kechikib kelibdi. Joy qolmagan ekan, shunda Xudo o'zi uchun saqlab qo'ygan ikki daryo oralig'idagi yerni unga beribdi. Bu yer shunchalik serhosil ekanki, kuzda dalada qolgan ketmon dastasi bahorda kurtak chiqarar ekan. Bunday afsonada ham o'ziga xos haqiqat — yurtimiz zaminining unumdorligi aks etgan.",
+      "## Rivoyat afsonadan nimasi bilan farq qiladi?",
+      "Afsonada mo'jiza, sehr va hayrat bo'ladi. Rivoyatda esa voqea yoki biror inson haqida hikoya qilinadi — ba'zan to'qima qo'shiladi, ba'zan bo'lganicha aytiladi. \"Rivoyat\" arabcha \"hikoya qilmoq\" degani.",
+      "## Ona mehri haqidagi rivoyatlar",
+      "Bir rivoyatda Quyoshdan uning haroratidan kuchliroq harorat bormi deb so'rashibdi — u ona mehrini aytibdi. O'limdan unga bas keladigan kuch haqida so'rashibdi — u ham ona mehrini aytibdi. Boshqa rivoyatda yurtni yov bosganda bir ona o'z ko'zlaridan voz kechib, ikki farzandining hayotini saqlab qolgan. Bu rivoyatlar onalar farzandini jonidan ortiq ko'rishini ifodalaydi. Ona haqidagi go'zal she'rlarni O'zbekiston Qahramoni, shoir Abdulla Oripov ham yozgan."
+     ],
+     "terms": [
+      [
+       "Afsona",
+       "(forscha) to'qima, uydirma; mo'jizali xalq hikoyasi"
+      ],
+      [
+       "Rivoyat",
+       "(arabcha \"hikoya qilmoq\") voqea yoki inson haqidagi hikoya"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Abdulla Oripov",
+       "O'zbekiston Qahramoni, xalq shoiri; ona haqida she'rlar muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Afsona xalq og'zaki ijodining bir turi.",
+       "answer": "To'g'ri",
+       "explain": "Afsona — og'zaki ijod namunasi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Rivoyat\" so'zi forschadan olingan.",
+       "answer": "Noto'g'ri",
+       "explain": "\"Rivoyat\" — arabcha (\"hikoya qilmoq\"); forscha so'z — \"afsona\"."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afsonada mo'jiza va sehr bo'lishi uni rivoyatdan ajratadi.",
+       "answer": "To'g'ri",
+       "explain": "Matnda farq aynan shunda deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbek yurti haqidagi afsonani birinchi bo'lib Alisher Navoiy yozib olgan.",
+       "answer": "Berilmagan",
+       "explain": "Afsonani kim yozib olgani matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Afsonaga ko'ra, o'zbekka qaysi yer berilgan?",
+       "options": [
+        "Dengiz bo'yidagi yer",
+        "Tog' cho'qqisidagi yer",
+        "Cho'l o'rtasidagi vohalar",
+        "Ikki daryo oralig'idagi yer"
+       ],
+       "answer": 3,
+       "explain": "Xudo o'zi uchun saqlagan ikki daryo oralig'idagi yer."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rivoyatlarda Quyosh va O'lim qaysi kuchni o'zidan ustun deb aytgan?",
+       "options": [
+        "Ilmni",
+        "Podsho qudratini",
+        "Do'stlikni",
+        "Ona mehrini"
+       ],
+       "answer": 3,
+       "explain": "Har ikkisi ham ona mehrini aytgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Afsona\" so'zining ma'nosi qaysi javobda to'g'ri berilgan?",
+       "options": [
+        "Hikoya qilmoq",
+        "To'qish, uydirma",
+        "Muqaddas kitob",
+        "Tarixiy hujjat"
+       ],
+       "answer": 1,
+       "explain": "Forscha \"afsona\" — jodulash, to'qish, uydirma."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ketmon dastasi kurtak chiqargani haqidagi lavha nimani ko'rsatadi?",
+       "options": [
+        "Dehqonlarning dangasaligini",
+        "Yerning nihoyatda unumdorligini",
+        "Qishning qattiqligini",
+        "Ketmonning sifatini"
+       ],
+       "answer": 1,
+       "explain": "Afsonadagi \"haqiqat\" — zaminimiz serhosilligi."
+      }
+     ],
+     "id": "5-13"
+    }
+   ]
+  },
+  {
+   "title": "IV bob. Qadimgi shaharlar va davlatlar",
+   "topics": [
+    {
+     "n": 14,
+     "title": "Qadimgi shaharlarning paydo bo'lishi",
+     "text": [
+      "Shahar — odamlar yashaydigan yirik, obod manzilgoh. Shaharlar hunarmandchilik va savdo rivojlanishi bilan paydo bo'lgan: hunarmand va savdogarlar to'plangan joylar gavjumlashib, asta-sekin shaharga aylangan. Dunyodagi ilk shaharlar miloddan avvalgi 4-ming yillikda Misrda, keyin Mesopotamiya, Markaziy Osiyo, Hindiston va Xitoyda paydo bo'lgan. Vaqt o'tib shaharlar ilm-fan markaziga ham aylangan.",
+      "## Memfis",
+      "Eng qadimgi shaharlardan biri — Misrni yagona davlatga birlashtirgan podsho Menes qurgan Memfis. U Misr poytaxti, yirik madaniyat va hunarmandchilik markazi edi. Misr hukmdorlari — fir'avnlar o'z qudratini ko'rsatish uchun piramida shaklidagi ulkan maqbaralar qurdirgan. Ular yonida balandligi 20 metrdan ortiq sfinks qad rostlagan; odamlarda qo'rquv uyg'otgani uchun uni \"dahshat otasi\" deyishgan.",
+      "## Bobil",
+      "Bobil shahri hozirgi Iroq hududida joylashgan; nomi \"Xudoning darvozasi\" degani. U Bobil davlatining poytaxti bo'lgan va podsho Xammurapi davrida Osiyoning eng mashhur shahriga aylangan. Navuxodonosor II davrida shahar markazida yetti qavatli, 90 metrli ibodatxona minorasi qurilgan. Keyin Bobilni eronliklar, so'ng makedoniyalik Aleksandr bosib olgan.",
+      "## Afina va Rim",
+      "Afina shahri bilim va donolik ma'budasi Afina nomi bilan atalgan va Yevropaning eng rivojlangan shahriga aylangan; bugun u Gretsiya poytaxti. Rim shahriga miloddan avvalgi 753-yilda asos solingan. Rimga tog'lardan quvurlar orqali buloq suvi keltirilgan, ibodatxona, saroy va haykallar qurilgan. Bugun Rim — Italiya poytaxti."
+     ],
+     "terms": [
+      [
+       "Shahar",
+       "odamlar yashaydigan yirik, obod manzilgoh"
+      ],
+      [
+       "Fir'avn",
+       "(\"Ulug' uy\") Misr podsholarining unvoni"
+      ],
+      [
+       "Sfinks",
+       "sher gavdali, odam boshli afsonaviy jonzot haykali"
+      ],
+      [
+       "Ma'buda",
+       "ayol qiyofasida tasavvur qilingan xudo"
+      ]
+     ],
+     "dates": [
+      [
+       "Mil. avv. 4-ming yillik",
+       "Misrda ilk shaharlar paydo bo'ldi"
+      ],
+      [
+       "Mil. avv. 753-yil",
+       "Rim shahriga asos solindi"
+      ]
+     ],
+     "people": [
+      [
+       "Menes",
+       "Misrni birlashtirgan podsho, Memfis asoschisi"
+      ],
+      [
+       "Xammurapi",
+       "Bobil podshosi"
+      ],
+      [
+       "Navuxodonosor II",
+       "Bobil podshosi, ulkan minora qurdirgan"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Shaharlarning paydo bo'lishi hunarmandchilik va savdo bilan bog'liq.",
+       "answer": "To'g'ri",
+       "explain": "Hunarmand va savdogarlar manzillari shaharga aylangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Memfis shahrini podsho Xammurapi qurgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Memfisni Misrni birlashtirgan podsho Menes qurgan; Xammurapi — Bobil podshosi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rim shahriga miloddan avvalgi 753-yilda asos solingan.",
+       "answer": "To'g'ri",
+       "explain": "Manbalarda shunday qayd etilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afina shahrida birinchi Olimpiya o'yinlari o'tkazilgan.",
+       "answer": "Berilmagan",
+       "explain": "Bu haqda bu mavzuda ma'lumot berilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Bobil\" so'zi nimani anglatadi?",
+       "options": [
+        "Ikki daryo oralig'i",
+        "Xudoning darvozasi",
+        "Dahshat otasi",
+        "Ulug' uy"
+       ],
+       "answer": 1,
+       "explain": "Bobil — \"Xudoning darvozasi\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sfinks nima uchun \"dahshat otasi\" deb atalgan?",
+       "options": [
+        "Urushda g'alaba qozongani uchun",
+        "Fir'avnning otasi bo'lgani uchun",
+        "Odamlarda qattiq qo'rquv uyg'otgani uchun",
+        "Qum bo'roniga sabab bo'lgani uchun"
+       ],
+       "answer": 2,
+       "explain": "Ulkan sfinks odamlarni qo'rqitgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bobildagi 90 metrli ibodatxona minorasi kimning davrida qurilgan?",
+       "options": [
+        "Xammurapi",
+        "Menes",
+        "Navuxodonosor II",
+        "Aleksandr"
+       ],
+       "answer": 2,
+       "explain": "Navuxodonosor II hukmronligi davrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dunyodagi ilk shaharlar qayerda paydo bo'lgan?",
+       "options": [
+        "Rimda",
+        "Afinada",
+        "Xitoyda",
+        "Misrda"
+       ],
+       "answer": 3,
+       "explain": "Mil. avv. 4-ming yillikda Misrda."
+      }
+     ],
+     "id": "5-14"
+    },
+    {
+     "n": 15,
+     "title": "Dunyoning qadimgi davlatlari",
+     "text": [
+      "Davlat — ma'lum hududdagi jamiyatni qonun kuchi bilan boshqaradigan tashkilot. Qonun esa davlat belgilagan va hamma bo'ysunishi shart bo'lgan tartib-qoidalar. Ilk davlatlar miloddan avvalgi 4-ming yillik boshlarida Misrda kichik shahar-davlatlar ko'rinishida paydo bo'lgan. Keyin ular ikkita katta davlatga, so'ng yagona davlatga birlashib, poytaxt Memfis bo'lgan. Ichki urushlar Misrni zaiflashtirdi va uni ketma-ket Eron, Aleksandr, so'ng Rim bosib oldi.",
+      "## Mesopotamiya",
+      "Frot va Dajla daryolari oralig'i Mesopotamiya (\"ikki daryo oralig'i\") deyiladi. Bu yerlar juda unumdor bo'lgani uchun odamlar ko'plab manzilgohlar qurgan. Bu yerda Bobil davlati tashkil topdi va podsho Xammurapi davrida eng qudratli davlatga aylandi.",
+      "## Xitoy va Hindiston",
+      "Miloddan avvalgi 2-ming yillikda Xitoyning Xuanxe daryosi bo'yida ilk davlatlar paydo bo'ldi. Miloddan avvalgi III asrda Sin davlati hukmdori Sin Shi Xuandi Xitoyni birlashtirdi. Xitoyda astronomiya, tibbiyot, geografiya va dehqonchilik rivojlangan; choy yetishtirish va kompasni birinchi bo'lib xitoyliklar boshlagan. Xitoy tarixini o'rganishda Sima Syanning \"Tarixiy yilnomalar\" kitobi qimmatli manba. Hindistonda ilk davlatlar miloddan avvalgi 1-ming yillikda paydo bo'ldi, miloddan avvalgi III asrda podsho Ashoka mamlakatni birlashtirdi. Hindlar \"0\"dan boshlanadigan o'nta raqamni kashf etgan — shu tufayli istalgan sonni yozish mumkin bo'ldi.",
+      "## O'zbekiston hududidagi davlatlar",
+      "Yurtimizdagi eng qadimgi davlatlar — Xorazm va Baqtriya. Qadimgi Xorazm qariyb uch ming yillik tarixga ega, poytaxti Ko'zaliqir shahri bo'lgan. Baqtriya hozirgi O'zbekiston janubida joylashgan, poytaxti Baqtra; u oltin va la'lga boy bo'lib, la'l buyumlari Xitoy, Hindiston va Misrda sotilgan."
+     ],
+     "terms": [
+      [
+       "Davlat",
+       "hududdagi jamiyatni qonun kuchi bilan boshqaradigan tashkilot"
+      ],
+      [
+       "Qonun",
+       "davlat belgilagan, hamma bo'ysunishi shart bo'lgan qoidalar"
+      ],
+      [
+       "Mesopotamiya",
+       "Frot va Dajla daryolari oralig'i"
+      ],
+      [
+       "Astronomiya",
+       "osmon jismlarini o'rganadigan fan"
+      ]
+     ],
+     "dates": [
+      [
+       "Mil. avv. 4-ming yillik boshi",
+       "Misrda ilk davlatlar"
+      ],
+      [
+       "Mil. avv. 2-ming yillik",
+       "Xitoyda ilk davlatlar"
+      ],
+      [
+       "Mil. avv. III asr",
+       "Sin Shi Xuandi Xitoyni, Ashoka Hindistonni birlashtirdi"
+      ]
+     ],
+     "people": [
+      [
+       "Sin Shi Xuandi",
+       "Xitoyni yagona davlatga birlashtirgan hukmdor"
+      ],
+      [
+       "Ashoka",
+       "Hindistonni birlashtirgan podsho"
+      ],
+      [
+       "Sima Syan",
+       "Xitoy tarixchisi, \"Tarixiy yilnomalar\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ilk davlatlar Misrda kichik shahar-davlatlar ko'rinishida paydo bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Mil. avv. 4-ming yillik boshlarida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xitoyni yagona davlatga podsho Ashoka birlashtirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Xitoyni — Sin Shi Xuandi; Ashoka Hindistonni birlashtirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kompasni birinchi bo'lib xitoyliklar ixtiro qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Matnda shunday deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Baqtriya qo'shini Xorazmni bosib olgan.",
+       "answer": "Berilmagan",
+       "explain": "Xorazm va Baqtriya o'rtasidagi urush haqida matnda gap yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mesopotamiya qaysi daryolar oralig'ida joylashgan?",
+       "options": [
+        "Nil va Frot",
+        "Xuanxe va Yanszi",
+        "Frot va Dajla",
+        "Amudaryo va Sirdaryo"
+       ],
+       "answer": 2,
+       "explain": "Frot va Dajla oralig'i."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qadimgi Xorazmning poytaxti qaysi shahar bo'lgan?",
+       "options": [
+        "Baqtra",
+        "Marokanda",
+        "Ko'zaliqir",
+        "Memfis"
+       ],
+       "answer": 2,
+       "explain": "Matnga ko'ra, Ko'zaliqir."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hindlarning dunyoga eng katta xizmati qaysi?",
+       "options": [
+        "Kompas",
+        "Choy yetishtirish",
+        "Mixxat",
+        "\"0\" bilan boshlanadigan o'nta raqam"
+       ],
+       "answer": 3,
+       "explain": "Hindlar nol bilan o'nta raqamni kashf etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Tarixiy yilnomalar\" kitobining muallifi kim?",
+       "options": [
+        "Sin Shi Xuandi",
+        "Ashoka",
+        "Xammurapi",
+        "Sima Syan"
+       ],
+       "answer": 3,
+       "explain": "Xitoy tarixchisi Sima Syan."
+      }
+     ],
+     "id": "5-15"
+    },
+    {
+     "n": 16,
+     "title": "Qadimgi dunyoning yetti mo'jizasi",
+     "text": [
+      "Qadimgi mualliflar O'rtayer dengizi atrofida qurilgan va o'zining ulug'vorligi, go'zalligi bilan odamlarni hayratga solgan yettita inshootni \"Qadimgi dunyoning yetti mo'jizasi\" deb yozib qoldirgan. Ulardan bugungacha faqat Misr ehromlari saqlanib qolgan.",
+      "## Misr ehromlari",
+      "Fir'avnning mumiyolangan jasadi sarkofagga solinib, toshdan qurilgan maqbara — ehromga qo'yilgan. Fir'avnlar ehromlarni tirikligidayoq qurdirgan. Eng kattasini fir'avn Xufu (yunonlar uni Xeops deyishgan) qurdirgan: unga 2,5 million tosh ishlatilgan, eng kichik toshning og'irligi 2,5 tonna. Toshlar bir-biriga shunchalik zich yotqizilganki, oralarida tirqish qolmagan.",
+      "## Semiramida osma bog'lari",
+      "Bu bog'ni miloddan avvalgi VIII asrda Ossuriya malikasi Semiramida (asl ismi Shammuramat) barpo ettirgan. Bog' ustunlar ko'tarib turgan supalar ustiga qurilgan, unga gul va daraxtlar ekilgan; qavatlarga zinapoyalar orqali chiqilgan, suvni har kuni qullar tashigan. Keyin uni Bobil podshosi Navuxodonosor II vayron qilgan.",
+      "## Zevs haykali va Artemida ibodatxonasi",
+      "Yunonlar xudolar Olimp tog'ida yashaydi deb ishongan; Zevs xudolarning oliysi bo'lgan va uning sharafiga har 4 yilda Olimpiya o'yinlari o'tkazilgan. Taxtda o'tirgan, fil suyagi va oltindan ishlangan Zevs haykalining balandligi 12 metr edi. Efes shahrida (hozirgi Turkiya) ov va hosildorlik ma'budasi Artemida sharafiga ulug'vor ibodatxona qurilgan.",
+      "## Gelios haykali, Aleksandriya mayog'i, Galikarnas maqbarasi",
+      "Rodos orolida shahar bir yillik qamaldan qutulgani sharafiga Quyosh xudosi Geliosning misdan, 35 metrli haykali qurilgan; haykaltarosh Xaros unga 12 yil sarflagan. Miloddan avvalgi 283-yilda kemalarga yo'l ko'rsatish uchun 120 metrli Aleksandriya mayog'i qurildi, uning tepasida kechasi olov yonib turgan. Galikarnasdagi maqbara miloddan avvalgi 353-yilda vafot etgan hukmdor Mavsol xotirasiga qurilgan va mil. avv. 334-yilda Aleksandr tomonidan vayron qilingan."
+     ],
+     "terms": [
+      [
+       "Ehrom",
+       "fir'avnlar uchun qurilgan piramida shaklidagi tosh maqbara"
+      ],
+      [
+       "Sarkofag",
+       "fir'avn jasadi solingan tobut"
+      ],
+      [
+       "Mayoq",
+       "kemalarga yo'l ko'rsatadigan qirg'oqdagi minora"
+      ],
+      [
+       "Maqbara",
+       "qabr ustiga qurilgan bino"
+      ]
+     ],
+     "dates": [
+      [
+       "Mil. avv. VIII asr",
+       "Semiramida osma bog'lari barpo etildi"
+      ],
+      [
+       "Mil. avv. 283-yil",
+       "Aleksandriya mayog'i qurildi"
+      ],
+      [
+       "Mil. avv. 334-yil",
+       "Galikarnas maqbarasi vayron qilindi"
+      ]
+     ],
+     "people": [
+      [
+       "Xufu (Xeops)",
+       "eng katta ehromni qurdirgan fir'avn"
+      ],
+      [
+       "Semiramida",
+       "Ossuriya malikasi, osma bog'lar asoschisi"
+      ],
+      [
+       "Xaros",
+       "Gelios haykalini yasagan haykaltarosh"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Yetti mo'jizadan bugungacha faqat Misr ehromlari saqlangan.",
+       "answer": "To'g'ri",
+       "explain": "Qolganlari vayron bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Osma bog'larni Bobil podshosi Navuxodonosor II barpo etgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bog'ni Ossuriya malikasi Semiramida qurdirgan; Navuxodonosor II uni vayron qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Aleksandriya mayog'ining balandligi 120 metr bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Tepasida Poseydonning haykali o'rnatilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Zevs haykalini Rodos aholisi qurgan.",
+       "answer": "Berilmagan",
+       "explain": "Zevs haykalining ustasi kimligi matnda aytilmagan; Rodosliklar Gelios haykalini qurgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Eng katta ehromni qaysi fir'avn qurdirgan?",
+       "options": [
+        "Xufu (Xeops)",
+        "Menes",
+        "Mavsol",
+        "Navuxodonosor"
+       ],
+       "answer": 0,
+       "explain": "Eng ulkan ehrom — fir'avn Xufuniki."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xufu ehromiga taxminan nechta tosh ishlatilgan?",
+       "options": [
+        "2,5 million",
+        "250 ming",
+        "25 million",
+        "12 ming"
+       ],
+       "answer": 0,
+       "explain": "2 million 500 ming tosh."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gelios haykali qayerda qurilgan?",
+       "options": [
+        "Efes shahrida",
+        "Rodos orolida",
+        "Aleksandriyada",
+        "Galikarnasda"
+       ],
+       "answer": 1,
+       "explain": "Rodos — O'rtayer dengizidagi orol."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Galikarnas maqbarasi kimning xotirasiga qurilgan?",
+       "options": [
+        "Hukmdor Mavsol",
+        "Fir'avn Xufu",
+        "Malika Semiramida",
+        "Makedoniyalik Aleksandr"
+       ],
+       "answer": 0,
+       "explain": "Mil. avv. 353-yilda vafot etgan Mavsol xotirasiga."
+      }
+     ],
+     "id": "5-16"
+    }
+   ]
+  },
+  {
+   "title": "V bob. Savdo va aloqa",
+   "topics": [
+    {
+     "n": 17,
+     "title": "Tangalar — tarix guvohi",
+     "text": [
+      "Pul ming yillar davomida ayirboshlash vositasi bo'lib xizmat qilib kelmoqda, ammo u har doim bo'lmagan. Dastlab odamlar kerakli narsalarning hammasini o'zlari ishlab chiqargan. Chorvachilik va hunarmandchilik dehqonchilikdan ajralib chiqqach, mahsulotlarni ayirboshlash boshlandi. Savdo kengaygan sari pulga ehtiyoj tug'ildi va mis, kumush, oltindan yasalgan ilk pul — tanga paydo bo'ldi. \"Tanga\" so'zi turkiy \"tamg'a\"dan olingan.",
+      "## Ilk tangalar",
+      "Arxeologlar aniqlashicha, tanga birinchi marta miloddan avvalgi VIII–VII asrlarda Osiyodagi Lidiya davlatida zarb etilgan. Lidiyaning oltin tangasi \"starter\" deb atalgan; uning bir tomonida lidiyaliklar muqaddas sanagan tulki — bosh xudo Bassareyning ramzi tasvirlangan. Eron podshosi Doro I davrida mashhur \"darik\" tangasi chiqarilgan, har biri 8,4 gramm sof oltindan yasalgan.",
+      "## Tanga nimani so'zlab beradi?",
+      "Birinchidan, tanganing metali uni zarb etgan davlatning yer osti boyliklari haqida xabar beradi. Ikkinchidan, og'irligi va zarb usuli o'sha davr hunarmandchiligi sifatini ko'rsatadi. Uchinchidan, tangada davlat nomi, hukmdor ismi va hukmronlik yillari yozilgan bo'ladi. To'rtinchidan, tanga qaysi mamlakatlarda topilganiga qarab davlatning savdo aloqalarini aniqlash mumkin.",
+      "## O'zbekiston tangalari",
+      "O'zbekistonning pul birligi — so'm 1994-yil 1-iyuldan muomalaga kiritilgan. 10, 25 va 50 so'mlik tangalarning bir tomonida qiymati, ikkinchi tomonida \"O'zbekiston Respublikasi\" yozuvi va davlat gerbi tasvirlangan. Yubiley tangalari ham chiqarilgan: 1996-yilda Amir Temur tavalludining 660 yilligiga, 2009-yilda Toshkentning 2200 yilligiga bag'ishlangan 100 so'mlik tangalar."
+     ],
+     "terms": [
+      [
+       "Tanga",
+       "ramzlar tushirilgan, ma'lum og'irlik va qiymatdagi metall pul"
+      ],
+      [
+       "Starter",
+       "Lidiyaning oltin tangasi"
+      ],
+      [
+       "Darik",
+       "Doro I davridagi oltin tanga"
+      ],
+      [
+       "Yubiley",
+       "voqea yoki shaxsning yoshini tantanali nishonlash"
+      ]
+     ],
+     "dates": [
+      [
+       "Mil. avv. VIII–VII asrlar",
+       "Lidiyada ilk tangalar"
+      ],
+      [
+       "1994-yil 1-iyul",
+       "So'm muomalaga kiritildi"
+      ]
+     ],
+     "people": [
+      [
+       "Doro I",
+       "Eron podshosi, \"darik\" tangasini joriy etgan"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ilk tangalar Lidiya davlatida zarb etilgan.",
+       "answer": "To'g'ri",
+       "explain": "Mil. avv. VIII–VII asrlarda Lidiyada."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Darik\" tangasi kumushdan yasalgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Darik — 8,4 gramm sof oltindan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "So'm 1994-yil 1-iyuldan muomalaga kiritilgan.",
+       "answer": "To'g'ri",
+       "explain": "O'zbekiston milliy valyutasi shu kuni joriy etilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Lidiya tangalari Samarqand atrofida ham ko'plab topilgan.",
+       "answer": "Berilmagan",
+       "explain": "Bunday ma'lumot matnda yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Tanga\" so'zi qaysi so'zdan olingan?",
+       "options": [
+        "Arabcha \"dinor\" so'zidan",
+        "Forscha \"darik\" so'zidan",
+        "Turkiy \"tamg'a\" so'zidan",
+        "Yunoncha \"starter\" so'zidan"
+       ],
+       "answer": 2,
+       "explain": "Tanga — turkiy \"tamg'a\"dan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lidiya tangasida qaysi hayvon tasvirlangan?",
+       "options": [
+        "Sher",
+        "Burgut",
+        "Tulki",
+        "Ot"
+       ],
+       "answer": 2,
+       "explain": "Tulki — bosh xudo Bassareyning ramzi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tanga topilgan joyiga qarab nimani aniqlash mumkin?",
+       "options": [
+        "Hukmdorning bo'yini",
+        "Xalq tilini",
+        "Ob-havoni",
+        "Davlatning savdo aloqalarini"
+       ],
+       "answer": 3,
+       "explain": "Tanga qaysi mamlakatlarda topilsa, shular bilan savdo bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2009-yilda chiqarilgan 100 so'mlik tanga nimaga bag'ishlangan?",
+       "options": [
+        "Amir Temurning 660 yilligiga",
+        "Toshkentning 2200 yilligiga",
+        "Mustaqillikning 18 yilligiga",
+        "Samarqandning 2750 yilligiga"
+       ],
+       "answer": 1,
+       "explain": "2009-yil — Toshkentning 2200 yilligi."
+      }
+     ],
+     "id": "5-17"
+    },
+    {
+     "n": 18,
+     "title": "Savdo yo'llari",
+     "text": [
+      "Savdo har doim odamlar hayotida va davlat iqtisodida muhim o'rin tutgan. Shu sababli qadimda ham katta savdo yo'llari ochilgan. Hududidan karvonlar o'tadigan mamlakatlar yo'l bo'yida savdogarlar uchun qulayliklar yaratgan, ularning va mollarining xavfsizligini ta'minlagan.",
+      "## La'l yo'li va Shoh yo'li",
+      "Eng qadimgi karvon yo'llaridan biri — \"La'l yo'li\", u miloddan avvalgi 3–2-ming yilliklarda ochilgan. Nomi bu yo'ldan qimmatbaho la'l (lojuvard) toshi tashilganidan kelib chiqqan. Yo'l Pomirdan boshlanib, Eron, Mesopotamiya va Misrgacha borgan; la'l buyumlari hatto Misr ehromlaridan topilgan. \"Shoh yo'li\"ga Eron shohi Doro I asos solgan. Uning bir tarmog'i O'rtayer dengizi bo'yidagi shaharlarni Eron bilan, ikkinchisi Eron va Baqtriya orqali Oltoy va Hindiston bilan bog'lagan.",
+      "## Buyuk Ipak yo'li",
+      "Uzunligi 12 000 km bo'lgan Buyuk Ipak yo'li miloddan avvalgi II asrda ochilgan. U Xitoydagi Sian shahridan boshlangan. Bir yo'nalish Samarqandgacha kelib, u yerda ikkiga bo'lingan: biri Eron orqali O'rtayer dengizigacha, ikkinchisi Shimoliy Kavkaz orqali Qora dengizgacha borgan. Boshqa yo'nalish Pomir va Tyan-Shan orqali Afg'oniston va Hindistonga olib chiqqan.",
+      "\"Buyuk\" so'zi yo'lning juda uzunligi va ko'plab xalqlar taqdiriga ta'sirini, \"Ipak\" esa asosan ipak savdosiga xizmat qilganini bildiradi. O'sha paytda Yevropa ipakni bilmagan; ajdodlarimiz va xitoyliklar to'qigan ipak matolar yevropaliklarni hayratga solgan, ba'zan ipak o'rami pul o'rnida ham ishlatilgan. Hukmdorlar yo'l bo'yida bekat va karvonsaroylar qurdirgan, savdogarlar to'lagan boj xazinaga katta daromad keltirgan. Buyuk Ipak yo'li o'n yetti asr davomida xalqlarga xizmat qilgan va faqat savdo emas, madaniy aloqalar yo'li ham bo'lgan."
+     ],
+     "terms": [
+      [
+       "La'l (lojuvard)",
+       "qimmatbaho ko'k tosh"
+      ],
+      [
+       "Karvonsaroy",
+       "savdo yo'li bo'yidagi mehmonxona va omborxona"
+      ],
+      [
+       "Boj",
+       "savdogarlardan olinadigan yig'im"
+      ]
+     ],
+     "dates": [
+      [
+       "Mil. avv. 3–2-ming yilliklar",
+       "La'l yo'li ochildi"
+      ],
+      [
+       "Mil. avv. II asr",
+       "Buyuk Ipak yo'li ochildi"
+      ]
+     ],
+     "people": [
+      [
+       "Doro I",
+       "Eron shohi, \"Shoh yo'li\" asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "La'l yo'li Pomirdan boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Pomirdan Eron, Mesopotamiya, Misrgacha."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buyuk Ipak yo'li miloddan keyingi II asrda ochilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U miloddan avvalgi II asrda ochilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buyuk Ipak yo'li faqat savdo uchun xizmat qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U madaniy va davlatlararo aloqalar yo'li ham bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buyuk Ipak yo'lida eng ko'p ot va tuyalar sotilgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda asosiy mahsulot sifatida ipak aytilgan, ot-tuya savdosi haqida gap yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buyuk Ipak yo'lining uzunligi qancha bo'lgan?",
+       "options": [
+        "1 200 km",
+        "120 000 km",
+        "5 000 km",
+        "12 000 km"
+       ],
+       "answer": 3,
+       "explain": "12 000 km."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Shoh yo'li\"ga kim asos solgan?",
+       "options": [
+        "Makedoniyalik Aleksandr",
+        "Sin Shi Xuandi",
+        "Eron shohi Doro I",
+        "Navuxodonosor II"
+       ],
+       "answer": 2,
+       "explain": "Doro I."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buyuk Ipak yo'li qaysi shahardan boshlangan?",
+       "options": [
+        "Samarqand",
+        "Bobil",
+        "Sian",
+        "Memfis"
+       ],
+       "answer": 2,
+       "explain": "Xitoydagi Sian shahridan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buyuk Ipak yo'li necha asr xizmat qilgan?",
+       "options": [
+        "7 asr",
+        "17 asr",
+        "27 asr",
+        "3 asr"
+       ],
+       "answer": 1,
+       "explain": "O'n yetti asr davomida."
+      }
+     ],
+     "id": "5-18"
+    },
+    {
+     "n": 19,
+     "title": "Yangi dengiz savdo yo'llarining ochilishi",
+     "text": [
+      "XV asr oxiri — XVI asr boshida Yevropada yangi dengiz yo'llariga katta ehtiyoj tug'ildi. Birinchidan, tovar ishlab chiqarish tez o'sib, xomashyoga talab oshdi, Yevropaning o'zida esa xomashyo yetishmasdi. Ikkinchidan, yevropaliklar boshqa o'lkalarning oltin-kumushi va boyliklariga intilardi. Buyuk Ipak yo'li va O'rtayer dengizi orqali o'tadigan yo'llar esa Yevropaning raqibi — Usmonlilar davlati (Turkiya) nazoratida edi.",
+      "## Yevropaliklarning imkoniyatlari",
+      "Yevropada mustahkam kemalar va zamonaviy qurollar bor edi, dengizchilar kompas va astrolyabiyadan foydalanishni bilardi. Yangi yo'llar ochishda Portugaliya va Ispaniya dengizchilari tashabbuskor bo'ldi.",
+      "## Amerikaning kashf etilishi",
+      "Ispaniya qirolligi xizmatidagi admiral Xristofor Kolumb Atlantika okeani orqali Hindistonga yo'l ochishni maqsad qildi. 1492-yil yozida uning 3 kemasi yo'lga chiqdi va oktabrda quruqlikka yetib keldi. Kolumb Hindistonga keldim deb o'yladi, aslida u yangi qit'a — Amerikani kashf etgan edi. 1492-yil 12-oktabr Amerika kashf etilgan sana sifatida tarixga kirdi, ochilgan yerlar Ispaniya mulkiga aylandi.",
+      "## Keyingi kashfiyotlar va jahon savdosi",
+      "1498-yilda portugal sayyohi Vasko da Gama Hindistonga dengiz yo'lini ochdi. Keyinchalik Avstraliya (Janubiy Yer) ham kashf etildi. Avval noma'lum bo'lgan yerlarni topish geografik kashfiyotlar deyiladi. Ular tufayli jahon savdosi vujudga keldi. Muhim dengiz yo'llari ustida joylashgan Angliya jahon savdosida yetakchilikka erishdi, London esa yirik port shaharga aylandi."
+     ],
+     "terms": [
+      [
+       "Geografik kashfiyot",
+       "avval noma'lum bo'lgan yerlarni izlab topish"
+      ],
+      [
+       "Admiral",
+       "harbiy dengiz floti qo'mondonining oliy unvoni"
+      ],
+      [
+       "Astrolyabiya",
+       "joy, vaqt va yulduzlar holatini aniqlash asbobi"
+      ],
+      [
+       "Kompas",
+       "mili doim shimolni ko'rsatadigan asbob"
+      ],
+      [
+       "Port",
+       "kema to'xtaydigan, yuk ortiladigan jihozlangan qirg'oq"
+      ]
+     ],
+     "dates": [
+      [
+       "1492-yil 12-oktabr",
+       "Amerika kashf etildi"
+      ],
+      [
+       "1498-yil",
+       "Vasko da Gama Hindistonga dengiz yo'lini ochdi"
+      ]
+     ],
+     "people": [
+      [
+       "Xristofor Kolumb",
+       "admiral, Amerikani kashf etgan"
+      ],
+      [
+       "Vasko da Gama",
+       "portugal sayyohi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kolumb Ispaniya qirolligi xizmatida bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Ochilgan yerlar Ispaniya mulkiga aylangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kolumb o'zi kashf etgan yerni Amerika ekanini darhol bilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Hindistonga yetib keldim deb o'ylagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'rtayer dengizi yo'llari Usmonlilar nazoratida bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Shu sabab bu yo'llar yevropaliklar uchun xatarli edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kolumbning kemalarida 300 dan ortiq dengizchi bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Dengizchilar soni matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amerika qachon kashf etilgan?",
+       "options": [
+        "1498-yil 20-may",
+        "1453-yil 29-may",
+        "1492-yil 12-oktabr",
+        "1519-yil 20-sentabr"
+       ],
+       "answer": 2,
+       "explain": "1492-yil 12-oktabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hindistonga dengiz yo'lini kim ochgan?",
+       "options": [
+        "Vasko da Gama",
+        "Xristofor Kolumb",
+        "Martin Bexaym",
+        "Jak Iv Kusto"
+       ],
+       "answer": 0,
+       "explain": "1498-yilda portugal sayyohi Vasko da Gama."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kolumb ekspeditsiyasida nechta kema bo'lgan?",
+       "options": [
+        "5 ta",
+        "1 ta",
+        "3 ta",
+        "12 ta"
+       ],
+       "answer": 2,
+       "explain": "Uchta kema."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Geografik kashfiyotlardan keyin jahon savdosida qaysi davlat yetakchilikka erishgan?",
+       "options": [
+        "Usmonlilar davlati",
+        "Angliya",
+        "Xitoy",
+        "Misr"
+       ],
+       "answer": 1,
+       "explain": "Muhim dengiz yo'llari ustidagi Angliya."
+      }
+     ],
+     "id": "5-19"
+    },
+    {
+     "n": 20,
+     "title": "Ishlab chiqarish texnikasining paydo bo'lishi",
+     "text": [
+      "Ishlab chiqarish texnikasi (mashina) — inson mehnatini yengillashtiradigan va unumdorlikni ko'p marta oshiradigan qurollar. Uning oddiy qurollardan farqi shundaki, u qo'l mehnatini keskin kamaytiradi yoki butunlay almashtiradi. Motiga, omoch, plug, charxpalak, urchuq, charx, to'quv dastgohi va shamol tegirmoni — shunday texnika sari qo'yilgan ilk qadamlar edi.",
+      "## Nima uchun Angliyada?",
+      "Sanoat — texnika yordamida xomashyodan tayyor mahsulot chiqaradigan soha. Sanoatda texnika XVIII asrda birinchi bo'lib Angliyada keng qo'llanila boshladi. Angliyada ishlab chiqarish tez o'sardi, katta harbiy va savdo floti bor edi, tovarlar chet elga ko'plab sotilardi. Bosib olingan o'lkalar xomashyo berardi. Natijada ingliz sarmoyadorlari fabrikalar qurib, ilg'or texnika o'rnatishga yetarli mablag' to'pladi.",
+      "## To'qimachilikdagi ixtirolar",
+      "Ixtirolar to'qimachilikdan boshlandi. 1733-yilda Jon Key to'quv dastgohini takomillashtirdi: endi o'rmak oyoq bilan bosiladigan qurilma yordamida o'tkazilar, unumdorlik ikki baravar oshdi. Jeyms Xargrivs bir vaqtda 15–18 yigirgich ishlaydigan mexanik urchuq yaratib, uni qizining nomi bilan \"Jenni\" deb atadi. Edmund Kartrayt mexanik to'quv texnikasini ixtiro qildi — u unumdorlikni 40 baravar oshirdi.",
+      "## Bug' mashinasi",
+      "Benzin va gaz hali ishlatilmagan davrda Jeyms Uatt bug' bilan harakatlanadigan dvigatel — bug' mashinasini yaratdi. Bug' suvni qaynatib olinadi. Endi yigiruv va to'quv mashinalari shu dvigatel bilan ishlay boshladi. Bug' mashinasi keyinchalik transport uchun dvigatellar yaratilishiga turtki berdi. XVIII asrdagi bu ixtirolar Angliyani dunyoning eng rivojlangan davlatiga aylantirdi."
+     ],
+     "terms": [
+      [
+       "Ishlab chiqarish texnikasi",
+       "mehnatni yengillashtiradigan va unumdorlikni oshiradigan mashina"
+      ],
+      [
+       "Sanoat",
+       "texnika yordamida xomashyodan tayyor mahsulot chiqaradigan soha"
+      ],
+      [
+       "Fabrika",
+       "uskunalar bilan mahsulot ishlab chiqaradigan korxona"
+      ],
+      [
+       "Bug'",
+       "suvning gaz holati"
+      ]
+     ],
+     "dates": [
+      [
+       "XVIII asr",
+       "Angliyada sanoat texnikasi joriy etildi"
+      ],
+      [
+       "1733-yil",
+       "Jon Key to'quv dastgohini yaratdi"
+      ]
+     ],
+     "people": [
+      [
+       "Jon Key",
+       "to'quv dastgohi ixtirochisi"
+      ],
+      [
+       "Jeyms Xargrivs",
+       "\"Jenni\" mexanik urchug'i muallifi"
+      ],
+      [
+       "Edmund Kartrayt",
+       "mexanik to'quv texnikasi ixtirochisi"
+      ],
+      [
+       "Jeyms Uatt",
+       "bug' mashinasini yaratgan ixtirochi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sanoatda texnika birinchi bo'lib Angliyada keng qo'llanilgan.",
+       "answer": "To'g'ri",
+       "explain": "XVIII asrda Angliyada."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Jenni\" mexanik urchug'ini Jeyms Uatt ixtiro qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "\"Jenni\"ni Jeyms Xargrivs yaratgan; Uatt — bug' mashinasini."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ixtirolar dastlab to'qimachilik sohasida boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Sifatli matoga talab oshgani sabab."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jon Key o'z ixtirosi uchun qirol mukofotini olgan.",
+       "answer": "Berilmagan",
+       "explain": "Mukofot haqida matnda gap yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Edmund Kartrayt ixtirosi unumdorlikni necha baravar oshirgan?",
+       "options": [
+        "2 baravar",
+        "15 baravar",
+        "40 baravar",
+        "100 baravar"
+       ],
+       "answer": 2,
+       "explain": "Mexanik to'quv texnikasi — 40 baravar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jon Key qaysi yili to'quv dastgohini ixtiro qilgan?",
+       "options": [
+        "1807-yilda",
+        "1876-yilda",
+        "1492-yilda",
+        "1733-yilda"
+       ],
+       "answer": 3,
+       "explain": "1733-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jeyms Uatt yaratgan dvigatel nima bilan harakatlangan?",
+       "options": [
+        "Benzin bilan",
+        "Gaz bilan",
+        "Bug' bilan",
+        "Elektr bilan"
+       ],
+       "answer": 2,
+       "explain": "Benzin va gaz hali ishlatilmagani uchun — bug' bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xargrivs o'z ixtirosini kimning nomi bilan atagan?",
+       "options": [
+        "Onasining",
+        "Qizining",
+        "Qirolichaning",
+        "Shahrining"
+       ],
+       "answer": 1,
+       "explain": "Qizining nomi bilan — \"Jenni\"."
+      }
+     ],
+     "id": "5-20"
+    },
+    {
+     "n": 21,
+     "title": "Transport vositalarining ixtiro etilishi",
+     "text": [
+      "Ixtirochilar bug' mashinasini boshqa sohalarda ham qo'llashga intildi. 1807-yilda amerikalik mexanik Robert Fulton eshkakli charxlari bo'lgan, bug' bilan yuradigan birinchi paroxodni qurdi. Uning uzunligi 40,5 metr, eni 5,5 metr bo'lib, soatiga 8 km tezlikda suzgan. Yelkanli kemalar faqat shamol bo'lsa suzardi, paroxod esa shamolga qarshi ham yura olardi.",
+      "## Okean orqali",
+      "Paroxodlar takomillashib, tez orada birinchi marta Atlantika okeanini 26 kunda kesib o'tib, Yevropadan Amerikaga yetib bordi. Kolumb esa yelkanli kemalarda bu yo'lni 70 kunda bosib o'tgan edi.",
+      "## Parovoz va temiryo'llar",
+      "1814-yilda ingliz ixtirochisi Jorj Stefenson soatiga 10 km yuradigan va 8 ta vagonni torta oladigan birinchi parovozni yaratdi. U birinchi parovozini \"Blyuxer\", takomillashganini esa \"Raketa\" deb atagan. 1825-yilda Stefenson temiryo'l qurdi, to'rt yildan so'ng Manchester va Liverpul orasida yangi yo'l yotqizdi. Keyinroq Londonni Istanbul bilan bog'lagan birinchi xalqaro temiryo'l qurildi.",
+      "## Samolyot",
+      "Darslikda ko'rsatilishicha, 1885-yilda rus olimi Aleksandr Mojayskiy ikkita bug' dvigatelli samolyot yaratgan. 1902-yilda amerikalik aka-uka Uilber va Orvill Raytlar yonilg'i bilan ishlaydigan samolyot yaratdi. 1903-yilda ular 3 metr balandlikda birinchi parvozni amalga oshirdi: u 12 soniya davom etib, 30 metr masofani bosib o'tdi. Bu ham uchib, ham qo'ngan birinchi haqiqiy parvoz edi. 1913-yilda Igor Sikorskiy to'rt dvigatelli \"Rus pahlavoni\" samolyotini yaratdi. Bugun samolyotlar, jumladan \"O'zbekiston havo yo'llari\" samolyotlari millionlab yo'lovchi va yuk tashiydi."
+     ],
+     "terms": [
+      [
+       "Paroxod",
+       "bug' dvigatelli kema"
+      ],
+      [
+       "Parovoz",
+       "bug' dvigatelli, vagon tortadigan mashina"
+      ],
+      [
+       "Vagon",
+       "temiryo'lda yuk va yo'lovchi tashiydigan g'ildirakli qurilma"
+      ],
+      [
+       "Konstruktor",
+       "mashina va inshoot loyihasini tuzuvchi mutaxassis"
+      ]
+     ],
+     "dates": [
+      [
+       "1807-yil",
+       "R. Fulton birinchi paroxodni qurdi"
+      ],
+      [
+       "1814-yil",
+       "J. Stefenson birinchi parovozni yaratdi"
+      ],
+      [
+       "1903-yil",
+       "Raytlarning birinchi parvozi"
+      ]
+     ],
+     "people": [
+      [
+       "Robert Fulton",
+       "amerikalik mexanik, paroxod yaratuvchisi"
+      ],
+      [
+       "Jorj Stefenson",
+       "ingliz ixtirochisi, parovoz va temiryo'l quruvchisi"
+      ],
+      [
+       "Uilber va Orvill Raytlar",
+       "amerikalik aka-uka, samolyot yaratuvchilari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Birinchi paroxodni Robert Fulton qurgan.",
+       "answer": "To'g'ri",
+       "explain": "1807-yilda amerikalik mexanik R. Fulton."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Paroxod Atlantika okeanini Kolumbdan sekinroq kesib o'tgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Paroxod — 26 kunda, Kolumb — 70 kunda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Raytlarning birinchi parvozi 12 soniya davom etgan.",
+       "answer": "To'g'ri",
+       "explain": "3 metr balandlikda, 30 metr masofa."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Stefenson parovozi Toshkentga ham olib kelingan.",
+       "answer": "Berilmagan",
+       "explain": "Bu haqda matnda ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi parovozni kim yaratgan?",
+       "options": [
+        "Robert Fulton",
+        "Jorj Stefenson",
+        "Jeyms Uatt",
+        "Igor Sikorskiy"
+       ],
+       "answer": 1,
+       "explain": "1814-yilda Jorj Stefenson."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Manchester va Liverpul orasidagi temiryo'l qaysi davlatda?",
+       "options": [
+        "AQShda",
+        "Fransiyada",
+        "Rossiyada",
+        "Angliyada"
+       ],
+       "answer": 3,
+       "explain": "Ikkala shahar ham Angliyada."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aka-uka Raytlar birinchi parvozni qachon amalga oshirgan?",
+       "options": [
+        "1885-yilda",
+        "1913-yilda",
+        "1903-yilda",
+        "1807-yilda"
+       ],
+       "answer": 2,
+       "explain": "1903-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fulton paroxodi soatiga qancha tezlikda suzgan?",
+       "options": [
+        "80 km",
+        "10 km",
+        "8 km",
+        "60 km"
+       ],
+       "answer": 2,
+       "explain": "Dastlab soatiga 8 km."
+      }
+     ],
+     "id": "5-21"
+    },
+    {
+     "n": 22,
+     "title": "Aloqa vositalarining ixtiro etilishi",
+     "text": [
+      "Telegraf — xabarni uzoq masofaga yozuv shaklida tez uzatadigan qurilma. 1837-yilda amerikalik olim Semyuel Morze shunday qurilma va unga maxsus alifbo yaratdi. \"Morze alifbosi\"da harflar o'rniga nuqta va tire ishlatiladi. Bu alifbo ko'p yillar xizmat qildi va hozir ham dengizda halokat xabarini berishda qo'llaniladi.",
+      "## SOS signali",
+      "Halokatga uchragan kema Morze alifbosida \"uchta nuqta, uchta tire, uchta nuqta\" — SOS signalini yuboradi. Uni qabul qilgan kema yoki qirg'oqdagi qutqaruvchilar darhol yordamga shoshiladi. Xalqaro qoidaga ko'ra, halokat xabarlarini eshitish uchun har 5 daqiqada \"radiosukunat\" vaqti belgilangan. Bugungi qulay aloqa vositalaridan yana biri — faks: u matn, jadval va rasmlarni telefon tarmog'i orqali asl ko'rinishida yetkazadi.",
+      "## Telefon",
+      "Bugun deyarli har bir oilada uyali telefon bor. Uning o'tmishdoshi — simli telefonni 1876-yilda Angliyada tug'ilib, Amerikada yashagan Aleksandr Bell yaratgan. Keyin boshqa ixtirochilar uni takomillashtirgan.",
+      "## Radio",
+      "Darslikka ko'ra, dunyoda birinchi radioni rus olimi Aleksandr Popov 1895-yilda ixtiro qilgan va o'sha yili 7-mayda Peterburgda namoyish etgan. U xabarni avval 250 metrga, keyin 45 km ga, nihoyat 150 km ga uzatishga erishgan. Radioga sim kerak emas; radioto'lqinlar soniyasiga 300 ming km tezlikda tarqaladi. Televizor ko'rsatuvlari ham radioto'lqinlar orqali keladi, samolyotlar va kosmik raketalar bilan aloqa ham radio orqali ushlab turiladi."
+     ],
+     "terms": [
+      [
+       "Telegraf",
+       "xabarni yozuv shaklida uzoqqa tez uzatuvchi qurilma"
+      ],
+      [
+       "Faks",
+       "matn va rasm tasvirini telefon tarmog'i orqali uzatish"
+      ],
+      [
+       "Radio",
+       "xabarni radioto'lqinlar orqali simsiz uzatuvchi qurilma"
+      ],
+      [
+       "SOS",
+       "dengizdagi halokat signali"
+      ]
+     ],
+     "dates": [
+      [
+       "1837-yil",
+       "S. Morze telegraf va maxsus alifbo yaratdi"
+      ],
+      [
+       "1876-yil",
+       "A. Bell telefonni yaratdi"
+      ],
+      [
+       "1895-yil 7-may",
+       "A. Popov radioni namoyish etdi"
+      ]
+     ],
+     "people": [
+      [
+       "Semyuel Morze",
+       "amerikalik olim, telegraf va Morze alifbosi muallifi"
+      ],
+      [
+       "Aleksandr Bell",
+       "telefon ixtirochisi"
+      ],
+      [
+       "Aleksandr Popov",
+       "rus olimi, radio ixtirochisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Morze alifbosida harflar nuqta va tire bilan ifodalanadi.",
+       "answer": "To'g'ri",
+       "explain": "Harflar o'rniga nuqta va tire."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Telefonni 1837-yilda Semyuel Morze ixtiro qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Morze 1837-yilda telegrafni yaratgan; telefonni 1876-yilda Aleksandr Bell yaratgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Radioto'lqinlar soniyasiga 300 ming km tezlikda tarqaladi.",
+       "answer": "To'g'ri",
+       "explain": "Matnda shunday deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Birinchi faks apparati Yaponiyada yaratilgan.",
+       "answer": "Berilmagan",
+       "explain": "Faks qayerda yaratilgani matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "SOS signali Morze alifbosida qanday beriladi?",
+       "options": [
+        "Uch tire, uch nuqta, uch tire",
+        "Bitta nuqta va bitta tire",
+        "Uch nuqta, uch tire, uch nuqta",
+        "Olti nuqta"
+       ],
+       "answer": 2,
+       "explain": "··· — — — ···"
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Halokat xabarini eshitish uchun \"radiosukunat\" qancha vaqtda bir belgilangan?",
+       "options": [
+        "Har soatda",
+        "Har 30 soniyada",
+        "Kuniga bir marta",
+        "Har 5 daqiqada"
+       ],
+       "answer": 3,
+       "explain": "Har 5 daqiqada."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Popov radiosini qaysi shaharda namoyish qilgan?",
+       "options": [
+        "Moskvada",
+        "Londonda",
+        "Nyu-Yorkda",
+        "Peterburgda"
+       ],
+       "answer": 3,
+       "explain": "1895-yil 7-mayda Peterburgda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aleksandr Bell qaysi qurilmani yaratgan?",
+       "options": [
+        "Telegrafni",
+        "Radioni",
+        "Faksni",
+        "Telefonni"
+       ],
+       "answer": 3,
+       "explain": "1876-yilda simli telefonni."
+      }
+     ],
+     "id": "5-22"
+    }
+   ]
+  },
+  {
+   "title": "VI bob. Jahon ilm-fanining javohirlari",
+   "topics": [
+    {
+     "n": 23,
+     "title": "Yurtimizda ilm-fan taraqqiyoti",
+     "text": [
+      "Ilm-fan rivoji avvalo tinchlikka va hukmdorning ilmga munosabatiga bog'liq bo'lgan: hukmdor olimlarga homiylik qilgan joyda katta kashfiyotlar qilingan. Yurtimiz tarixida IX–XII va XIV–XV asrlar ilm-fan yuksalishi bilan alohida iz qoldirgan.",
+      "## Al-Xorazmiy va al-Farg'oniy",
+      "Muhammad ibn Muso al-Xorazmiy Xorazmda tug'ilgan (darslikda — Xiva). Uning \"Al-jabr val-muqobala\" asari nomidan Yevropada \"algebra\" atamasi paydo bo'lib, matematikaning shu bo'limiga asos solingan. U hindlarning 0 dan 9 gacha bo'lgan o'nlik sanoq tizimini fanga kiritgan, qo'shish, ayirish, ko'paytirish va bo'lish qoidalarini ishlab chiqqan. Ahmad al-Farg'oniy Farg'onaning Quva shahrida tug'ilgan va astronomiyaga katta hissa qo'shgan. Uning astronomiya asoslari haqidagi kitobi XII asrda lotin tiliga tarjima qilinib, uni Yevropada \"Alfraganus\" nomi bilan mashhur qildi. Misrda Nil daryosi sathini o'lchaydigan qurilma yaratgan; 2007-yilda misrliklar unga haykal o'rnatgan.",
+      "## Beruniy va Ibn Sino",
+      "Abu Rayhon Beruniy Xorazmning Kat shahrida tug'ilgan; astronomiya, matematika, fizika, geografiya va tarixni mukammal egallagan. \"Hindiston\" asarida u Atlantika okeani ortida katta quruqlik borligini taxmin qilgan — bu XV asr oxirida tasdiqlangan. \"Shayx ur-rais\" (olimlar olimi) deb ulug'langan Abu Ali ibn Sino Buxoro yaqinidagi Afshona qishlog'ida tug'ilgan. Uning \"Tib qonunlari\" asari XII asrda lotin tiliga tarjima qilinib, Yevropa universitetlarida XVII asrgacha darslik bo'lgan; Yevropada u \"Avitsenna\" nomi bilan tanilgan, Brusselda unga haykal o'rnatilgan.",
+      "## Ma'mun akademiyasi",
+      "Xorazmshohlar davlatini boshqargan ma'muniylar sulolasi (995–1017) davrida ilmga katta e'tibor berildi. Ma'mun II ibn Ma'mun homiyligida 1004-yilda poytaxtda \"Dorul hikma va maorif\" — keyinchalik \"Ma'mun akademiyasi\" deb atalgan ilm markazi tashkil etildi. Unda Abu Nasr ibn Iroq, Beruniy, Ibn Sino, Abulxayr ibn Hammor kabi olimlar ishlagan. Ularning shiori: ilm insonlar hojatini chiqarishga xizmat qilsin."
+     ],
+     "terms": [
+      [
+       "Algebra",
+       "matematikaning al-Xorazmiy asari nomidan kelib chiqqan bo'limi"
+      ],
+      [
+       "Shayx ur-rais",
+       "\"olimlar olimi\" — Ibn Sinoning faxriy nomi"
+      ],
+      [
+       "Akademiya",
+       "olimlar birlashgan ilmiy markaz"
+      ]
+     ],
+     "dates": [
+      [
+       "995–1017-yillar",
+       "Ma'muniylar sulolasi hukmronligi"
+      ],
+      [
+       "1004-yil",
+       "Ma'mun akademiyasi tashkil etildi"
+      ],
+      [
+       "2007-yil",
+       "Misrda al-Farg'oniyga haykal o'rnatildi"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad al-Xorazmiy",
+       "matematik, algebra asoschisi"
+      ],
+      [
+       "Ahmad al-Farg'oniy",
+       "astronom (Alfraganus)"
+      ],
+      [
+       "Abu Rayhon Beruniy",
+       "qomusiy olim"
+      ],
+      [
+       "Abu Ali ibn Sino",
+       "tabib va faylasuf (Avitsenna)"
+      ],
+      [
+       "Ma'mun II ibn Ma'mun",
+       "Xorazmshoh, ilm homiysi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Algebra\" atamasi al-Xorazmiy asari nomidan kelib chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "\"Al-jabr\" — Yevropada \"algebra\"."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ahmad al-Farg'oniy Yevropada \"Avitsenna\" nomi bilan mashhur.",
+       "answer": "Noto'g'ri",
+       "explain": "Al-Farg'oniy — \"Alfraganus\"; \"Avitsenna\" — Ibn Sino."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Beruniy Atlantika okeani ortida quruqlik borligini taxmin qilgan.",
+       "answer": "To'g'ri",
+       "explain": "\"Hindiston\" asarida; XV asr oxirida tasdiqlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ibn Sino Ma'mun akademiyasining birinchi rahbari bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Akademiyaga kim rahbarlik qilgani matnda aytilmagan; Ibn Sino unda ishlagan olimlardan biri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ma'mun akademiyasi qaysi yili tashkil etilgan?",
+       "options": [
+        "995-yilda",
+        "1017-yilda",
+        "1004-yilda",
+        "1394-yilda"
+       ],
+       "answer": 2,
+       "explain": "1004-yilda, Ma'mun II homiyligida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ibn Sinoning qaysi asari Yevropada XVII asrgacha darslik bo'lgan?",
+       "options": [
+        "\"Hindiston\"",
+        "\"Tib qonunlari\"",
+        "\"Al-jabr val-muqobala\"",
+        "\"Ulug'bek ziji\""
+       ],
+       "answer": 1,
+       "explain": "\"Tib qonunlari\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ahmad al-Farg'oniy Misrda nimani yaratgan?",
+       "options": [
+        "Birinchi globus",
+        "Nil sathini o'lchaydigan qurilma",
+        "Suv tegirmoni",
+        "Kompas"
+       ],
+       "answer": 1,
+       "explain": "Nil daryosi sathini o'lchovchi qurilma."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Beruniy qaysi shaharda tug'ilgan?",
+       "options": [
+        "Quva",
+        "Kat",
+        "Afshona",
+        "Buxoro"
+       ],
+       "answer": 1,
+       "explain": "Xorazmning Kat shahrida."
+      }
+     ],
+     "id": "5-23"
+    },
+    {
+     "n": 24,
+     "title": "Mirzo Ulug'bek va uning akademiyasi",
+     "text": [
+      "XIV–XV asrlar Vatanimiz ilm-fanining \"oltin asri\" hisoblanadi. Bu Amir Temur va uning nabirasi Mirzo Ulug'bekning ilmga homiyligi natijasi edi. Ulug'bekning otasi Shohruh Mirzo Amir Temurning to'rtinchi o'g'li bo'lgan.",
+      "## Ulug'bekning yoshligi",
+      "Ulug'bek 1394-yilda tug'ilgan. Amir Temur unga o'z otasining ismi — Muhammad Tarag'ayni qo'ygan. Munajjimlar bola katta olim va buyuk hukmdor bo'lishini bashorat qilgani uchun Temur uni \"Ulug'bek\" deb atay boshlagan. Ulug'bek Movarounnahrda 40 yil hukmronlik qilgan. Unga mashhur olimlar Mavlono Ahmad va Qozizoda Rumiy ustozlik qilgan, bu uning buyuk astronom bo'lib yetishishini belgilab bergan.",
+      "## Rasadxona va zij",
+      "Ulug'bek Samarqandda osmon jismlarini kuzatish uchun rasadxona qurdirdi. Undagi ulkan asbob yordamida Quyosh, Oy, sayyoralar va yulduzlar o'rganildi. Kuzatishlar natijasida \"Ulug'bek ziji\" deb ataladigan mashhur asar yozildi — unda 1018 yulduzning o'rni va holati bayon etilgan. Ulug'bekdan tarixga oid \"To'rt ulus tarixi\" asari ham meros qolgan.",
+      "## Ulug'bek akademiyasi",
+      "Samarqanddagi madrasa rasadxona bilan birga \"Ulug'bek akademiyasi\" nomi bilan tarixga kirdi. Fransuz olimi Volter Ulug'bekning buyukligini Samarqandda birinchi fanlar akademiyasini yaratganida ko'rgan. Ulug'bek Buxoro, Samarqand va G'ijduvonda uchta madrasa qurdirgan. Samarqand madrasasida Qozizoda Rumiy, Ulug'bek, Koshiy va Ali Qushchi dars bergan. Buxoro madrasasi eshigiga bilim olish har bir musulmon erkak va ayolning burchi ekani haqidagi hikmat o'yib yozilgan.",
+      "1994-yilda Ulug'bek tavalludining 600 yilligi xalqaro miqyosda nishonlandi. BMT 2009-yilni Ulug'bek sharafiga \"Xalqaro astronomiya yili\" deb e'lon qildi."
+     ],
+     "terms": [
+      [
+       "Rasadxona",
+       "osmon jismlarini kuzatadigan ilmiy muassasa"
+      ],
+      [
+       "Zij",
+       "yulduzlar o'rni va harakatlari jadvali"
+      ],
+      [
+       "Munajjim",
+       "yulduzlarni kuzatib bashorat qiluvchi"
+      ]
+     ],
+     "dates": [
+      [
+       "1394-yil",
+       "Mirzo Ulug'bek tug'ildi"
+      ],
+      [
+       "1994-yil",
+       "Ulug'bek tavalludining 600 yilligi nishonlandi"
+      ],
+      [
+       "2009-yil",
+       "Xalqaro astronomiya yili"
+      ]
+     ],
+     "people": [
+      [
+       "Mirzo Ulug'bek",
+       "hukmdor va astronom, Amir Temurning nabirasi"
+      ],
+      [
+       "Qozizoda Rumiy",
+       "Ulug'bekning ustozi"
+      ],
+      [
+       "Ali Qushchi",
+       "Samarqand madrasasida dars bergan olim"
+      ],
+      [
+       "Volter",
+       "fransuz olimi, Ulug'bekni yuksak baholagan"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ulug'bekning asl ismi Muhammad Tarag'ay bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Amir Temur unga o'z otasining ismini qo'ygan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Ulug'bek ziji\"da 1018 ta shahar haqida ma'lumot berilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Zijda 1018 ta yulduzning o'rni va holati bayon etilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ulug'bek Movarounnahrda 40 yil hukmronlik qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Matnda 40 yil deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ulug'bek rasadxonasi uch yilda qurib bitkazilgan.",
+       "answer": "Berilmagan",
+       "explain": "Rasadxona qancha vaqtda qurilgani matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ulug'bekning otasi kim bo'lgan?",
+       "options": [
+        "Umarshayx Mirzo",
+        "Shohruh Mirzo",
+        "Mironshoh",
+        "Husayn Boyqaro"
+       ],
+       "answer": 1,
+       "explain": "Shohruh Mirzo — Amir Temurning to'rtinchi o'g'li."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ulug'bek tarixga oid qaysi asarni yozgan?",
+       "options": [
+        "\"Zafarnoma\"",
+        "\"Boburnoma\"",
+        "\"To'rt ulus tarixi\"",
+        "\"Tarixiy yilnomalar\""
+       ],
+       "answer": 2,
+       "explain": "\"To'rt ulus tarixi\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ulug'bek qaysi shaharlarda madrasa qurdirgan?",
+       "options": [
+        "Hirot, Marv, Balx",
+        "Toshkent, Termiz, Qarshi",
+        "Xiva, Kat, Urganch",
+        "Buxoro, Samarqand, G'ijduvon"
+       ],
+       "answer": 3,
+       "explain": "Uchta madrasa: Buxoro, Samarqand, G'ijduvon."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "BMT qaysi yilni Ulug'bek sharafiga \"Xalqaro astronomiya yili\" deb e'lon qilgan?",
+       "options": [
+        "2009-yil",
+        "1994-yil",
+        "2004-yil",
+        "2019-yil"
+       ],
+       "answer": 0,
+       "explain": "2009-yil."
+      }
+     ],
+     "id": "5-24"
+    },
+    {
+     "n": 25,
+     "title": "Adabiyot va san'at ravnaqi",
+     "text": [
+      "Alisher Navoiy (1441–1501) — o'zbek xalqining buyuk shoiri, mutafakkiri, davlat arbobi va o'zbek adabiy tilining asoschisi. U 1441-yil 9-fevralda Xuroson poytaxti Hirotda tug'ilgan. Otasi G'iyosiddin Bahodir temuriylar xizmatida bo'lgani uchun Alisher bo'lajak hukmdor Husayn Boyqaro bilan birga tarbiyalangan.",
+      "## Navoiyning ijodi",
+      "Alisher 4 yoshidan maktabda o'qigan, 15 yoshidayoq turkiy va forsiy she'rlari bilan tanilgan. Turkiy she'rlarini \"Navoiy\", forsiy she'rlarini \"Foniy\" taxallusi bilan yozgan. U turkiy tilda birinchi \"Xamsa\" — besh dostondan iborat buyuk asarni yaratgan; u jahon adabiyotining durdonasiga aylangan. Navoiy odamlarni o'qishga chaqirgan va katta kutubxona barpo ettirgan. U yuqori davlat mansablarida ishlagan, ammo doim oddiy xalq tashvishi bilan yashagan; davlat arboblarini aql va adolatni shior qilishga, xalqni parvarish etishga chaqirgan. Asarlarida ota-onani hurmat qilish farzandning burchi ekanini ta'kidlagan.",
+      "## Kamoliddin Behzod",
+      "Navoiyning zamondoshi, buyuk rassom Kamoliddin Behzod (1455–1536) Navoiyning muruvvati bilan mohir miniatyurachi bo'lib yetishgan. U Husayn Boyqaroning davlat kutubxonasiga rahbar etib tayinlangan; bu kutubxona o'z davrining badiiy akademiyasiga aylanib, \"Behzod akademiyasi\" deb atalgan. Behzod \"Zafarnoma\", \"Bo'ston\", \"Temurnoma\" va Navoiy asarlariga nafis miniatyuralar chizgan, Husayn Boyqaro, Navoiy, Shayboniyxon kabi zotlarning suratini ishlagan. Toshkentdagi Milliy rassomlik va dizayn institutiga Behzod nomi berilgan; 2000-yilda YUNESKO homiyligida uning 545 yilligi nishonlangan."
+     ],
+     "terms": [
+      [
+       "Taxallus",
+       "shoirning ijodiy nomi"
+      ],
+      [
+       "Xamsa",
+       "besh dostondan iborat asar"
+      ],
+      [
+       "Miniatyura",
+       "nafis ishlangan kichik hajmli rasm"
+      ],
+      [
+       "Hirot",
+       "hozirgi Afg'onistondagi shahar"
+      ]
+     ],
+     "dates": [
+      [
+       "1441-yil 9-fevral",
+       "Alisher Navoiy tug'ildi"
+      ],
+      [
+       "2000-yil",
+       "Behzod tavalludining 545 yilligi nishonlandi"
+      ]
+     ],
+     "people": [
+      [
+       "Alisher Navoiy",
+       "shoir, mutafakkir, davlat arbobi"
+      ],
+      [
+       "Husayn Boyqaro",
+       "Xuroson hukmdori"
+      ],
+      [
+       "Kamoliddin Behzod",
+       "miniatyurachi rassom"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Alisher Navoiy Hirot shahrida tug'ilgan.",
+       "answer": "To'g'ri",
+       "explain": "1441-yil 9-fevralda Hirotda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Navoiy forsiy she'rlarini \"Navoiy\" taxallusi bilan yozgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Forsiy she'rlar — \"Foniy\", turkiy she'rlar — \"Navoiy\" taxallusida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Behzod Husayn Boyqaroning davlat kutubxonasiga rahbar bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Kutubxona \"Behzod akademiyasi\"ga aylangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Navoiy \"Xamsa\"ni 20 yilda yozib tugatgan.",
+       "answer": "Berilmagan",
+       "explain": "\"Xamsa\" qancha vaqtda yozilgani matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Navoiy kim bilan birga tarbiyalangan?",
+       "options": [
+        "Mirzo Ulug'bek",
+        "Zahiriddin Bobur",
+        "Kamoliddin Behzod",
+        "Husayn Boyqaro"
+       ],
+       "answer": 3,
+       "explain": "Bo'lajak hukmdor Husayn Boyqaro bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Xamsa\" nechta dostondan iborat?",
+       "options": [
+        "Uchta",
+        "Ettita",
+        "O'nta",
+        "Beshta"
+       ],
+       "answer": 3,
+       "explain": "\"Xamsa\" — besh doston."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Behzod tasviriy san'atning qaysi turida ijod qilgan?",
+       "options": [
+        "Haykaltaroshlik",
+        "Me'morchilik",
+        "Qoyatosh suratlari",
+        "Miniatyura"
+       ],
+       "answer": 3,
+       "explain": "Behzod — miniatyurachi rassom."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Navoiy necha yoshida she'rlari bilan tanilgan?",
+       "options": [
+        "4 yoshida",
+        "25 yoshida",
+        "40 yoshida",
+        "15 yoshida"
+       ],
+       "answer": 3,
+       "explain": "15 yoshidayoq."
+      }
+     ],
+     "id": "5-25"
+    },
+    {
+     "n": 26,
+     "title": "Yevropada ilm-fan kashfiyotlari",
+     "text": [
+      "XVI asrdan Yevropada ham ilm-fan, ayniqsa tabiiy fanlar tez rivojlana boshladi. Buyuk kashfiyotlar polshalik Nikolay Kopernik hamda italiyalik Jordano Bruno va Galileo Galiley nomlari bilan bog'liq.",
+      "## Nikolay Kopernik",
+      "Milodiy II asrda yunon olimi Ptolemey Yer olamning markazi, u harakatsiz, Quyosh, Oy va yulduzlar esa uning atrofida aylanadi degan qarashni ilgari surgan edi. Polshalik astronom Nikolay Kopernik bu qarash xato ekanini birinchi bo'lib isbotladi: Yer bir sutkada o'z o'qi atrofida, bir yilda esa Quyosh atrofida bir marta aylanadi. Demak, olamning markazi Yer emas, Quyosh. Kopernik kashfiyotini \"Osmon jismlarining aylanishi haqida\" kitobida bayon etdi. Kitob tez mashhur bo'ldi, ammo diniy aqidalarga zid bo'lgani uchun cherkov uni taqiqladi.",
+      "## Jordano Bruno",
+      "Italiyalik Jordano Bruno Kopernik ta'limotini yoqlab chiqdi va bundan ham uzoqroq bordi: olam cheksiz, son-sanoqsiz yulduzlardan iborat, har bir yulduz — uzoqdagi Quyosh. Bu fikrlari uchun cherkov uni zindonga tashladi, lekin u fikridan qaytmadi. 1600-yilda Bruno gulxanda yoqib yuborildi.",
+      "## Galileo Galiley",
+      "Italiyalik olim Galiley o'zi yasagan teleskop bilan osmonni kuzatib, Kopernik va Bruno fikrlarining to'g'riligini dunyoda birinchi bo'lib isbotladi. 1633-yilda cherkov uni qattiq ta'qib qildi, o'lim bilan qo'rqitdi va u ochiqchasiga fikridan voz kechishga majbur bo'ldi. Ammo qalban Kopernik ta'limotiga sodiq qoldi."
+     ],
+     "terms": [
+      [
+       "Teleskop",
+       "osmon jismlarini kuzatish asbobi"
+      ],
+      [
+       "Cherkov",
+       "xristian diniy tashkiloti"
+      ]
+     ],
+     "dates": [
+      [
+       "Milodiy II asr",
+       "Ptolemey Yerni olam markazi deb e'lon qildi"
+      ],
+      [
+       "1600-yil",
+       "Jordano Bruno yoqib yuborildi"
+      ],
+      [
+       "1633-yil",
+       "Galiley cherkov ta'qibiga uchradi"
+      ]
+     ],
+     "people": [
+      [
+       "Nikolay Kopernik",
+       "polshalik astronom"
+      ],
+      [
+       "Jordano Bruno",
+       "italiyalik olim"
+      ],
+      [
+       "Galileo Galiley",
+       "italiyalik olim, teleskop bilan kuzatgan"
+      ],
+      [
+       "Ptolemey",
+       "yunon olimi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kopernik olamning markazi Quyosh ekanini isbotlagan.",
+       "answer": "To'g'ri",
+       "explain": "Yer Quyosh atrofida aylanadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ptolemey Yer Quyosh atrofida aylanadi deb hisoblagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ptolemey Yerni harakatsiz va olam markazi deb bilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jordano Bruno 1600-yilda gulxanda yoqib yuborilgan.",
+       "answer": "To'g'ri",
+       "explain": "Cherkov ruhoniylari uni yoqib yuborgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Galiley teleskopini Gollandiyada sotib olgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda Galiley teleskopni o'zi yaratgani aytilgan; sotib olish haqida gap yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kopernik kashfiyoti qaysi kitobda bayon etilgan?",
+       "options": [
+        "\"Ulug'bek ziji\"",
+        "\"Osmon jismlarining aylanishi haqida\"",
+        "\"Tib qonunlari\"",
+        "\"Hindiston\""
+       ],
+       "answer": 1,
+       "explain": "\"Osmon jismlarining aylanishi haqida\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nikolay Kopernik qaysi mamlakatdan bo'lgan?",
+       "options": [
+        "Polsha",
+        "Italiya",
+        "Fransiya",
+        "Angliya"
+       ],
+       "answer": 0,
+       "explain": "Polshalik astronom."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Galiley qaysi yili cherkov ta'qibiga uchragan?",
+       "options": [
+        "1600-yilda",
+        "1633-yilda",
+        "1543-yilda",
+        "1492-yilda"
+       ],
+       "answer": 1,
+       "explain": "1633-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bruno fikricha, har bir yulduz nima?",
+       "options": [
+        "Yerning yo'ldoshi",
+        "Osmondagi teshik",
+        "Uzoqdagi Quyosh",
+        "Kichik sayyora"
+       ],
+       "answer": 2,
+       "explain": "Har bir yulduz — Yerdan uzoqdagi Quyosh."
+      }
+     ],
+     "id": "5-26"
+    },
+    {
+     "n": 27,
+     "title": "Turkiston ma'rifatparvarlari",
+     "text": [
+      "Ma'rifat — zamonaviy ta'lim orqali odamlarning bilimi va ongini oshirish, bunga hayotini bag'ishlaganlar esa ma'rifatparvarlar. Yurtimizda ular jadidlar (arabcha \"jadid\" — yangi), harakati esa jadidchilik deb atalgan. Jadidlar faoliyati boshlanganda yurtimiz Rossiya imperiyasining mustamlakasi va ancha qoloq edi.",
+      "## Jadidlar maqsadi",
+      "Jadidlar Turkistonni ilg'or mamlakatlar qatoriga olib chiqmoqchi edi, buning uchun zamonaviy bilimli mutaxassislar kerak edi. Eski maktablarda asosan diniy bilimlar o'qitilib, fizika, kimyo, biologiya kabi fanlar deyarli o'tilmasdi. Shuning uchun jadidlar \"usuli jadid\" — yangi usul maktablarini ochdi, unda diniy ta'lim bilan birga tabiiy fanlar ham o'qitildi. Ular iqtidorli bolalarni chet elga o'qishga yubordi, gazeta-jurnallar chiqardi, teatrlar tashkil etdi.",
+      "## Mahmudxo'ja Behbudiy",
+      "Jadidchilik asoschisi Mahmudxo'ja Behbudiy 1875-yilda Samarqandda tug'ilgan. U yangi usul maktabi ochib, unga savod chiqarish va geografiya darsliklarini yozgan. Uning \"Padarkush\" dramasida o'qimagan, johil o'g'ilning otasining qotiliga aylangani hikoya qilinadi. Behbudiy \"Samarqand\" gazetasi va \"Oyina\" jurnalini chiqargan. 1919-yilda u ozodlik dushmanlari tomonidan o'ldirilgan; 2020-yilda tavalludining 145 yilligi nishonlangan.",
+      "## Avloniy va Munavvar qori",
+      "Abdulla Avloniy 1878-yilda Toshkentda tug'ilgan, arab, fors va rus tillarini bilgan. Toshkentda yangi usul maktabi ochib, \"Birinchi muallim\", \"Ikkinchi muallim\", \"Turkiy guliston yoxud axloq\" darsliklarini yozgan va \"Turon\" teatr jamoasini tuzgan. Munavvar qori Abdurashidxonov 1901-yilda Toshkentda yangi usul maktabini ochgan, darsliklar yozgan va jadidlar yo'lboshchisiga aylangan; mustaqillik uchun kurashgani uchun 1931-yilda otib tashlangan.",
+      "Mustaqillikdan keyin bu fidoyilarning nomi tiklandi: 2000-yilda Toshkentda \"Shahidlar xotirasi\" yodgorlik majmuasi, 2002-yilda uning tarkibida \"Qatag'on qurbonlari xotirasi\" muzeyi barpo etildi."
+     ],
+     "terms": [
+      [
+       "Ma'rifat",
+       "zamonaviy ta'lim orqali bilim va ongni oshirish"
+      ],
+      [
+       "Jadid",
+       "(arabcha \"yangi\") yangilik tarafdori"
+      ],
+      [
+       "Usuli jadid",
+       "yangi usul maktabi"
+      ],
+      [
+       "Mustamlaka",
+       "kuchliroq davlat bosib olgan mamlakat"
+      ],
+      [
+       "Qatag'on",
+       "erkin fikrlovchilarni quvg'in qilish va yo'q qilish"
+      ]
+     ],
+     "dates": [
+      [
+       "1875-yil",
+       "Mahmudxo'ja Behbudiy tug'ildi"
+      ],
+      [
+       "1901-yil",
+       "Munavvar qori Toshkentda yangi usul maktabini ochdi"
+      ],
+      [
+       "1919-yil",
+       "Behbudiy o'ldirildi"
+      ],
+      [
+       "2000-yil",
+       "\"Shahidlar xotirasi\" majmuasi barpo etildi"
+      ]
+     ],
+     "people": [
+      [
+       "Mahmudxo'ja Behbudiy",
+       "jadidchilik asoschisi"
+      ],
+      [
+       "Abdulla Avloniy",
+       "ma'rifatparvar, darsliklar muallifi"
+      ],
+      [
+       "Munavvar qori Abdurashidxonov",
+       "jadidlar yo'lboshchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Jadid\" so'zi arabchada \"yangi\" degan ma'noni beradi.",
+       "answer": "To'g'ri",
+       "explain": "Jadid — yangilik tarafdori."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Eski maktablarda tabiiy fanlar keng o'qitilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Eski maktablarda asosan diniy bilimlar o'qitilib, tabiiy fanlar deyarli o'tilmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Munavvar qori 1901-yilda Toshkentda yangi usul maktabini ochgan.",
+       "answer": "To'g'ri",
+       "explain": "Matnda shunday deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Padarkush\" birinchi marta Buxoroda sahnalashtirilgan.",
+       "answer": "Berilmagan",
+       "explain": "Asar qayerda birinchi qo'yilgani matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Turkiston jadidchilik harakatining asoschisi kim?",
+       "options": [
+        "Mahmudxo'ja Behbudiy",
+        "Abdulla Avloniy",
+        "Munavvar qori",
+        "Alisher Navoiy"
+       ],
+       "answer": 0,
+       "explain": "Mahmudxo'ja Behbudiy."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Behbudiy qaysi gazetani chiqargan?",
+       "options": [
+        "\"Turon\"",
+        "\"Oyina\"",
+        "\"Samarqand\"",
+        "\"Birinchi muallim\""
+       ],
+       "answer": 2,
+       "explain": "\"Samarqand\" gazetasi (\"Oyina\" — jurnal)."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Abdulla Avloniy tuzgan teatr jamoasi qanday atalgan?",
+       "options": [
+        "\"Turon\"",
+        "\"Padarkush\"",
+        "\"Oyina\"",
+        "\"Samarqand\""
+       ],
+       "answer": 0,
+       "explain": "\"Turon\" teatr jamoasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Qatag'on qurbonlari xotirasi\" muzeyi qachon barpo etilgan?",
+       "options": [
+        "2002-yilda",
+        "2000-yilda",
+        "1991-yilda",
+        "2020-yilda"
+       ],
+       "answer": 0,
+       "explain": "2002-yilda; \"Shahidlar xotirasi\" majmuasi — 2000-yilda."
+      }
+     ],
+     "id": "5-27"
+    }
+   ]
   }
  ]
 }

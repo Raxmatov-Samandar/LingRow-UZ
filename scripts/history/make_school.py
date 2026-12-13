@@ -24,7 +24,7 @@ BOOKS = {
         "grade": 5,
         "subject": "Tarixdan hikoyalar",
         "source": "5-sinf «Tarixdan hikoyalar» darsligi",
-        "modules": ["g5_1"],
+        "modules": ["g5_1", "g5_2", "g5_3", "g5_4"],
     },
 }
 
@@ -62,13 +62,16 @@ def main():
         chapters, numbers, total_words = [], [], 0
         for name in cfg["modules"]:
             mod = importlib.import_module(name)
-            topics = []
-            for t in mod.TOPICS:
+            # Modulda bitta bob (CHAPTER + TOPICS) yoki bir nechta (CHAPTERS = [(sarlavha, mavzular), ...]).
+            for title, mod_topics in getattr(mod, "CHAPTERS", [(getattr(mod, "CHAPTER", ""), getattr(mod, "TOPICS", []))]):
+              topics = []
+              for t in mod_topics:
                 total_words += validate(t, book)
                 numbers.append(t["n"])
                 topics.append({**t, "id": f"{book}-{t['n']}", "questions": [place_answer(q) for q in t["questions"]]})
-            chapters.append({"title": mod.CHAPTER, "topics": topics})
+              chapters.append({"title": title, "topics": topics})
         assert len(numbers) == len(set(numbers)), f"{book}: takror mavzu raqami"
+        assert numbers == sorted(numbers), f"{book}: mavzular tartibi buzilgan"
         data = {"book": book, "grade": grade, "subject": cfg["subject"], "source": cfg["source"], "chapters": chapters}
         p = out_dir / f"{book}.json"
         p.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
