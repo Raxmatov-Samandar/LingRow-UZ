@@ -24,7 +24,7 @@ BOOKS = {
         "grade": 5,
         "subject": "Tarixdan hikoyalar",
         "source": "5-sinf «Tarixdan hikoyalar» darsligi",
-        "modules": ["g5_1", "g5_2", "g5_3", "g5_4"],
+        "modules": ["g5_1", "g5_2", "g5_3", "g5_4", "g5_5", "g5_6", "g5_7", "g5_8"],
     },
 }
 

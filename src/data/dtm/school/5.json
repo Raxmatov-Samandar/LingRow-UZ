@@ -3348,6 +3348,3161 @@
      "id": "5-27"
     }
    ]
+  },
+  {
+   "title": "VII bob. Ozodlik uchun kurashgan qahramonlar",
+   "topics": [
+    {
+     "n": 28,
+     "title": "To'maris va Shiroq jasorati",
+     "text": [
+      "Miloddan avvalgi VI asr o'rtalarida Eronda ahamoniylar sulolasi asos solgan Fors podsholigi yurtimizni bo'ysundirishni maqsad qildi. Shoh Kir II avval ajdodlarimiz — massagetlar yurtiga hujum qildi. U paytda massagetlarni malika To'maris boshqarardi.",
+      "## To'maris",
+      "Miloddan avvalgi 530-yilda Kir II Amudaryoni kechib o'tdi. Hal qiluvchi jang oldidan u hiyla bilan To'marisning o'g'li Sparganisni asirga oldi. Nomusiga chiday olmagan Sparganis qo'li yechilgach, soqchining xanjarini olib o'zini halok qildi. Qayg'uga botgan To'maris Kirga maktub yuborib, o'g'lini ochiq jangda emas, hiyla bilan yenggani uchun uni qoralab, yurtiga qaytishni talab qildi. Kir quloq solmadi. To'maris butun qo'shinini to'plab jangga kirdi; dahshatli jangda Kir II halok bo'ldi. Bu urush xalq og'zida doston bo'lib qoldi.",
+      "## Shiroq",
+      "Ahamoniylar Turonni bosib olish niyatidan qaytmadi. Miloddan avvalgi 519-yilda Doro I saklar yurtiga hujum qildi. Kuchlar teng emasdi va cho'pon Shiroq hiyla bilan dushmanni yengishga qaror qildi. U qabiladoshlaridan o'zining quloq-burnini kesishni so'radi, so'ng Doroning oldiga borib, o'z xalqidan alamzada ekanini va forslarni yaqin yo'ldan boshlab borishini aytdi. Doro ishondi. Shiroq qo'shinni cho'l ichkarisiga olib kirdi; manzil ko'rinmas, oziq-ovqat tugadi. Aldanganini tushungan dushman Shiroqni o'ldirdi, ammo Doro qo'shini sahroda halokatga uchradi va Shiroq vatandoshlarini talondan saqlab qoldi.",
+      "Shunga qaramay, harbiy jihatdan kuchli Fors podsholigi oxir-oqibat yurtimizni bo'ysundirib, har yili katta o'lpon to'lashga majbur qildi."
+     ],
+     "terms": [
+      [
+       "Ahamoniylar",
+       "qadimgi Eronda mil. avv. 558–330-yillarda hukmronlik qilgan sulola"
+      ],
+      [
+       "Massagetlar",
+       "Amudaryo bo'ylarida yashagan qadimgi ajdodlarimiz"
+      ],
+      [
+       "Saklar",
+       "qadimgi ko'chmanchi ajdodlarimiz"
+      ],
+      [
+       "O'lpon",
+       "soliq"
+      ]
+     ],
+     "dates": [
+      [
+       "Mil. avv. 530-yil",
+       "Kir II massagetlarga hujum qildi va halok bo'ldi"
+      ],
+      [
+       "Mil. avv. 519-yil",
+       "Doro I saklarga hujum qildi; Shiroq jasorati"
+      ]
+     ],
+     "people": [
+      [
+       "To'maris",
+       "massagetlar malikasi"
+      ],
+      [
+       "Shiroq",
+       "saklar qahramoni"
+      ],
+      [
+       "Kir II",
+       "ahamoniylar shohi"
+      ],
+      [
+       "Doro I",
+       "ahamoniylar shohi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "To'maris massagetlar malikasi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Kir II hujumi paytida massagetlarni To'maris boshqargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sparganis ochiq jangda halok bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U hiyla bilan asirga olingan va asirlikda o'zini halok qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shiroq Doro I qo'shinini cho'lga olib kirib, halokatga uchratgan.",
+       "answer": "To'g'ri",
+       "explain": "Forslarning oziq-ovqati tugab, qo'shin sahroda qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "To'maris Kir II ustidan g'alabadan keyin Eronni bosib olgan.",
+       "answer": "Berilmagan",
+       "explain": "Bunday ma'lumot matnda yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kir II Amudaryoni qaysi yili kechib o'tgan?",
+       "options": [
+        "Mil. avv. 519-yilda",
+        "Mil. avv. 530-yilda",
+        "Mil. avv. 329-yilda",
+        "Mil. avv. 558-yilda"
+       ],
+       "answer": 1,
+       "explain": "Mil. avv. 530-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Doro I qaysi xalq yurtiga hujum qilgan?",
+       "options": [
+        "Massagetlar",
+        "So'g'dlar",
+        "Saklar",
+        "Baqtriyaliklar"
+       ],
+       "answer": 2,
+       "explain": "Mil. avv. 519-yilda saklar yurtiga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shiroq Doroni qanday ishontirgan?",
+       "options": [
+        "Quloq-burnini kestirib, xalqidan alamzada bo'lib ko'ringan",
+        "Oltin sovg'a qilgan",
+        "Malikaning maktubini olib kelgan",
+        "O'g'lini garovga bergan"
+       ],
+       "answer": 0,
+       "explain": "Qabiladoshlari uning quloq-burnini kesgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ahamoniylar Eronda qaysi yillarda hukmronlik qilgan?",
+       "options": [
+        "Mil. avv. 330–250-yillar",
+        "Milodiy 558–630-yillar",
+        "Mil. avv. 753–509-yillar",
+        "Mil. avv. 558–330-yillar"
+       ],
+       "answer": 3,
+       "explain": "Ahamoniylar sulolasi: mil. avv. 558–330-yillar."
+      }
+     ],
+     "id": "5-28"
+    },
+    {
+     "n": 29,
+     "title": "Spitamenning qahramonligi",
+     "text": [
+      "Makedoniya hukmdori Aleksandr (mil. avv. 356–323) yurtimizning boyliklarini egallashni rejalashtirdi. Miloddan avvalgi 329-yilda u avval Baqtriyani bosib oldi, so'ng So'g'diyonaga yurish qilib, Marokanda (hozirgi Samarqand)ni egalladi va uni qarorgohiga aylantirdi. Keyin Sirdaryo tomon yo'l oldi.",
+      "## Uch yillik kurash",
+      "Bosqinchilarga qarshi ozodlik harakati uch yil davom etdi, unga so'g'diyonalik mohir lashkarboshi Spitamen boshchilik qildi. Qo'zg'olonchilar avval Marokandadagi makedon qo'shinini tor-mor qilib, shaharni egalladi. Aleksandr yuborgan katta qo'shinni ham Spitamen yengdi. Shundan so'ng Aleksandrning o'zi katta qo'shin bilan kelib, Marokandani qamal qildi; janglarning birida u yaralandi, ammo yaxshi o'qitilgan qo'shini ustun keldi.",
+      "## Hiyla bilan yengilgan qahramon",
+      "Aleksandr yurtimizni bo'ysundirish oson emasligini tushundi. Avval Spitamenga So'g'diyona hokimligini taklif qildi, lekin Spitamen Vatanni sotishdan ko'ra o'limni afzal ko'rdi. Xalq uni \"Qoplon\" deb atardi — qoplon terisini kiyib yurgani uchungina emas, qoplondek dovyurak va chaqqonligi uchun ham. Kuch bilan yenga olmagan Aleksandr Vatan xoinlaridan foydalandi va miloddan avvalgi 328-yilda Spitamen hiyla bilan halok etildi. So'g'diyonaliklar uni katta izzat bilan dafn etdi.",
+      "Aleksandr yurtimizni bo'ysundirdi, ammo bu unga juda qimmatga tushdi. U yangi urushlarga tayyorlanayotganda bezgakka chalinib, 33 yoshida vafot etdi va uning davlati parchalanib ketdi."
+     ],
+     "terms": [
+      [
+       "Marokanda",
+       "hozirgi Samarqandning qadimgi nomi"
+      ],
+      [
+       "So'g'diyona",
+       "Zarafshon va Qashqadaryo vohalaridagi qadimgi o'lka"
+      ],
+      [
+       "Qo'zg'olon",
+       "bosqinchi yoki zolimga qarshi qurolli chiqish"
+      ]
+     ],
+     "dates": [
+      [
+       "Mil. avv. 329-yil",
+       "Aleksandr Baqtriya va Marokandani egalladi"
+      ],
+      [
+       "Mil. avv. 328-yil",
+       "Spitamen hiyla bilan halok etildi"
+      ],
+      [
+       "Mil. avv. 323-yil",
+       "Aleksandr vafot etdi"
+      ]
+     ],
+     "people": [
+      [
+       "Spitamen",
+       "so'g'diyonalik lashkarboshi, ozodlik kurashi rahbari"
+      ],
+      [
+       "Makedoniyalik Aleksandr",
+       "Makedoniya hukmdori, bosqinchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Aleksandr Marokandani o'z qarorgohiga aylantirgan.",
+       "answer": "To'g'ri",
+       "explain": "Mil. avv. 329-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Spitamen Aleksandr taklif qilgan hokimlikni qabul qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Vatanni sotishdan ko'ra o'limni afzal ko'rib, rad etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Spitamen boshlagan ozodlik harakati uch yil davom etgan.",
+       "answer": "To'g'ri",
+       "explain": "Matnda uch yil deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Spitamenning qo'shini 50 ming kishidan iborat bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Qo'shin soni matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aleksandr yurtimizga qaysi yili bostirib kirgan?",
+       "options": [
+        "Mil. avv. 329-yilda",
+        "Mil. avv. 356-yilda",
+        "Mil. avv. 323-yilda",
+        "Mil. avv. 519-yilda"
+       ],
+       "answer": 0,
+       "explain": "Mil. avv. 329-yilda Baqtriyani bosib olgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xalq Spitamenni qanday atagan?",
+       "options": [
+        "Sher",
+        "Burgut",
+        "Bo'ri",
+        "Qoplon"
+       ],
+       "answer": 3,
+       "explain": "\"Qoplon\" — dovyurakligi va chaqqonligi uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Spitamen qanday halok bo'lgan?",
+       "options": [
+        "Ochiq jangda Aleksandr qo'lida",
+        "Xoinlar yordamida hiyla bilan",
+        "Kasallikdan",
+        "Qamalda ochlikdan"
+       ],
+       "answer": 1,
+       "explain": "Aleksandr Vatan xoinlaridan foydalangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aleksandr necha yoshida vafot etgan?",
+       "options": [
+        "33 yoshida",
+        "45 yoshida",
+        "28 yoshida",
+        "56 yoshida"
+       ],
+       "answer": 0,
+       "explain": "Bezgakka chalinib, 33 yoshida."
+      }
+     ],
+     "id": "5-29"
+    },
+    {
+     "n": 30,
+     "title": "Arablarga qarshi xalq ozodlik kurashi",
+     "text": [
+      "VIII asrda yurtimizni Arab xalifaligi bosib olishga kirishdi; yurishlarga tajribali sarkarda Qutayba ibn Muslim boshchilik qildi. O'sha paytda yurtimizda yagona qudratli davlat yo'q edi, bu arablarga qo'l keldi. 715-yilga kelib ular bu yerda hukmronlik o'rnatdi va o'lkani Movarounnahr (\"daryoning narigi tomoni\") deb atadi.",
+      "## Qo'zg'olon sabablari",
+      "Arablar mahalliy aholidan olinadigan soliqlarni oshirdi, eng yaxshi yerlarni ko'chirib keltirilgan arablarga berdi, yurt boyliklari talandi. Adolatsizlik va zulm keskin norozilik uyg'otdi va 769-yilda Muqanna boshchiligida qo'zg'olon ko'tarildi.",
+      "## Oq kiyimlilar",
+      "Muqannaning asl ismi Hoshim ibn Hakim edi; u doim yuzini niqob bilan berkitib yurgan. Qo'zg'olonchilar arablardan ajralib turish uchun oq kiyim kiygani sababli harakat \"Oq kiyimlilar qo'zg'oloni\" nomi bilan tarixga kirdi. Qo'zg'olon 783-yilgacha davom etib, bosqinchilarni tahlikaga soldi.",
+      "## Mag'lubiyat va uning sabablari",
+      "Harbiy jihatdan ustun arablar qo'zg'olonchilarni birin-ketin yengdi, Qashqadaryo vohasidagi asosiy tayanch — Som qal'asini qamal qilib egalladi. Chorasiz qolgan Muqanna o'zini yonib turgan tandirga otib halok bo'ldi. Arablarning g'alabasi sababi — ular davlat ta'minotidagi, yaxshi o'qitilgan doimiy qo'shinga ega edi; Muqanna qo'shini esa maxsus harbiy ta'lim ko'rmagan edi. Shunday bo'lsa-da, qo'zg'olon bosqinchilik ildiziga zarba berdi va xalq kuchi birlikda ekanini ko'rsatdi."
+     ],
+     "terms": [
+      [
+       "Movarounnahr",
+       "arablar bergan nom — \"daryoning narigi tomoni\""
+      ],
+      [
+       "Xalifalik",
+       "arab davlati"
+      ],
+      [
+       "Oq kiyimlilar",
+       "Muqanna qo'zg'oloni ishtirokchilari"
+      ]
+     ],
+     "dates": [
+      [
+       "715-yil",
+       "Arablar yurtimizda hukmronlik o'rnatdi"
+      ],
+      [
+       "769–783-yillar",
+       "Muqanna qo'zg'oloni"
+      ]
+     ],
+     "people": [
+      [
+       "Muqanna (Hoshim ibn Hakim)",
+       "\"Oq kiyimlilar\" qo'zg'oloni rahbari"
+      ],
+      [
+       "Qutayba ibn Muslim",
+       "arab sarkardasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Arablar yurtimizni Movarounnahr deb atagan.",
+       "answer": "To'g'ri",
+       "explain": "\"Daryoning narigi tomoni\" degani."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muqanna qo'zg'oloni 715-yilda boshlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "715-yilda arablar hukmronlik o'rnatgan; qo'zg'olon 769-yilda boshlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'zg'olonchilar oq kiyim kiygani uchun \"Oq kiyimlilar\" deb atalgan.",
+       "answer": "To'g'ri",
+       "explain": "Arablardan ajralib turish uchun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muqanna qo'zg'olonidan keyin arablar soliqlarni kamaytirgan.",
+       "answer": "Berilmagan",
+       "explain": "Bu haqda matnda ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Arab yurishlariga qaysi sarkarda boshchilik qilgan?",
+       "options": [
+        "Hoshim ibn Hakim",
+        "Chingizxon",
+        "Kir II",
+        "Qutayba ibn Muslim"
+       ],
+       "answer": 3,
+       "explain": "Qutayba ibn Muslim."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Muqannaning asl ismi nima edi?",
+       "options": [
+        "Qutayba ibn Muslim",
+        "Najmiddin Kubro",
+        "Muhammadali",
+        "Hoshim ibn Hakim"
+       ],
+       "answer": 3,
+       "explain": "Hoshim ibn Hakim."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'zg'olonchilarning asosiy tayanchi bo'lgan qal'a qaysi?",
+       "options": [
+        "Valiyon qal'asi",
+        "Som qal'asi",
+        "Ko'zaliqir",
+        "Marokanda"
+       ],
+       "answer": 1,
+       "explain": "Qashqadaryo vohasidagi Som qal'asi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Muqanna qo'zg'oloni qaysi yilgacha davom etgan?",
+       "options": [
+        "769-yilgacha",
+        "783-yilgacha",
+        "715-yilgacha",
+        "819-yilgacha"
+       ],
+       "answer": 1,
+       "explain": "769–783-yillar."
+      }
+     ],
+     "id": "5-30"
+    },
+    {
+     "n": 31,
+     "title": "Jaloliddin Manguberdi — milliy qahramon",
+     "text": [
+      "1206-yilda Mo'g'ulistonda Temuchin \"Yakka mo'g'ul ulusi\" davlatini tuzdi va Chingizxon unvonini oldi. U qudratli qo'shin tuzib, qisqa vaqtda ulkan hududlarni bosib oldi va Xorazmshohlar davlati chegarasiga yetib keldi. Xorazmshohlar hukmdori Alouddin Muhammad edi.",
+      "## Mo'g'ullar bosqini",
+      "1219-yilda Chingizxon Xorazmshohlarga qarshi yurish boshladi. Alouddin Muhammad xato qildi: kuchlarni birlashtirish o'rniga har bir shahar o'zini o'zi himoya qilsin deb buyurdi. Shaharlar mardonavor kurashsa-da, birin-ketin vayron qilindi. Poytaxt Urganch alloma Najmiddin Kubro boshchiligida \"Yo Vatan, yo sharafli o'lim\" shiori bilan qarshilik ko'rsatdi; ko'cha janglari yetti oy davom etdi. Oxiri shahar taslim bo'ldi, Najmiddin Kubro mardlarcha halok bo'ldi, Urganch xarobaga aylandi.",
+      "## Jaloliddinning g'alabalari",
+      "Og'ir kasal Alouddin Muhammad vafotidan oldin katta o'g'li Jaloliddin Manguberdini (1198–1231) taxt vorisi qildi. 1221-yilda Jaloliddin Valiyon qal'asini qamal qilgan mo'g'ullarni tor-mor qildi — bu ularga qarshi birinchi yirik g'alaba edi. Chingizxon yuborgan 45 ming kishilik qo'shinni u G'azna yonidagi Parvonda yengdi: lashkarni otdan tushirib, avval kamondan o'qqa tutib, so'ng yalpi hujumga o'tdi.",
+      "## Sind jangi",
+      "1221-yil 24–26-noyabrda Sind daryosi bo'yida Chingizxonning o'zi bilan hal qiluvchi jang bo'ldi. Jang taqdirini Chingizxon pistirmaga qo'ygan saralangan qo'shin hal qildi. Jaloliddin oz sonli jangchilari bilan daryoni suzib o'tdi; uning jasoratiga Chingizxon ham qoyil qolgan. Jaloliddin 1231-yilgacha kurashni to'xtatmadi va o'sha yil avgustda hozirgi Turkiya hududida halok bo'ldi. 1999-yilda uning 800 yilligi nishonlandi, Xorazmda haykal o'rnatildi, 2000-yilda \"Jaloliddin Manguberdi\" ordeni ta'sis etildi."
+     ],
+     "terms": [
+      [
+       "Ulus",
+       "davlat, mulk"
+      ],
+      [
+       "Valiyon",
+       "hozirgi Afg'onistondagi qadimgi shahar"
+      ],
+      [
+       "Parvon",
+       "Afg'onistondagi shaharcha"
+      ],
+      [
+       "Pistirma",
+       "dushmanga kutilmaganda zarba berish uchun yashirin turgan qo'shin"
+      ]
+     ],
+     "dates": [
+      [
+       "1206-yil",
+       "Chingizxon davlati tuzildi"
+      ],
+      [
+       "1219-yil",
+       "Mo'g'ullar Xorazmshohlarga hujum boshladi"
+      ],
+      [
+       "1221-yil 24–26-noyabr",
+       "Sind jangi"
+      ],
+      [
+       "1231-yil",
+       "Jaloliddin Manguberdi halok bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Jaloliddin Manguberdi",
+       "Xorazmshoh, milliy qahramon"
+      ],
+      [
+       "Alouddin Muhammad",
+       "Xorazmshohlar hukmdori"
+      ],
+      [
+       "Najmiddin Kubro",
+       "alloma, Urganch himoyachisi"
+      ],
+      [
+       "Chingizxon",
+       "mo'g'ul hukmdori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Chingizxonning asl ismi Temuchin bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1206-yilda davlat tuzib, Chingizxon unvonini olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Alouddin Muhammad barcha qo'shinni bir joyga birlashtirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U har bir shahar o'zini o'zi himoya qilsin deb buyurib, xato qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Urganchda ko'cha janglari yetti oy davom etgan.",
+       "answer": "To'g'ri",
+       "explain": "Najmiddin Kubro boshchiligida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jaloliddin Sind jangidan keyin Chingizxon bilan sulh tuzgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda sulh haqida gap yo'q; aksincha, u 1231-yilgacha kurashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Parvon jangida Jaloliddin qanday usul qo'llagan?",
+       "options": [
+        "Daryo suvini burib yuborgan",
+        "Tunda yashirincha hujum qilgan",
+        "Fillar bilan hujum qilgan",
+        "Lashkarni otdan tushirib, avval kamondan o'qqa tutgan"
+       ],
+       "answer": 3,
+       "explain": "Otdan tushirib, o'qqa tutib, yalpi hujumga o'tgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sind jangi qachon bo'lgan?",
+       "options": [
+        "1219-yil kuzi",
+        "1231-yil avgust",
+        "1206-yil bahori",
+        "1221-yil 24–26-noyabr"
+       ],
+       "answer": 3,
+       "explain": "1221-yil 24–26-noyabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urganch mudofaasiga kim boshchilik qilgan?",
+       "options": [
+        "Jaloliddin Manguberdi",
+        "Najmiddin Kubro",
+        "Alouddin Muhammad",
+        "Temur Malik"
+       ],
+       "answer": 1,
+       "explain": "Alloma Najmiddin Kubro."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Jaloliddin Manguberdi\" ordeni qachon ta'sis etilgan?",
+       "options": [
+        "2000-yilda",
+        "1999-yilda",
+        "1991-yilda",
+        "1996-yilda"
+       ],
+       "answer": 0,
+       "explain": "2000-yilda; 800 yillik — 1999-yilda."
+      }
+     ],
+     "id": "5-31"
+    },
+    {
+     "n": 32,
+     "title": "Sohibqiron Amir Temur",
+     "text": [
+      "Amir Temur 1336-yil 9-aprelda hozirgi Qashqadaryo viloyati Yakkabog' tumanidagi Xoja Ilg'or qishlog'ida tug'ilgan. Otasi Amir Tarag'ay Bahodir barlos urug'idan, Kesh viloyatining nufuzli amirlaridan bo'lgan; onasi Takina Mohbegim buxorolik ilmli xonadon qizi edi. Yoshligi Shahrisabzda o'tgan; yetti yoshidan o'qigan, chavandozlik, ov va kamondan otishni o'rgangan. 17 yoshida otasining butun mulkini mustaqil boshqara boshlagan.",
+      "## Davlat asoschisi",
+      "Temur tug'ilgan paytda yurtimiz Chingizxonning o'g'li Chig'atoy nomi bilan ataluvchi ulus tarkibida edi, unda hokimiyat uchun kurash kuchaygan edi. Temur avval viloyat amirlariga xizmat qilib, janglarda jasorati bilan tanildi, so'ng Vatanni mo'g'ullardan ozod qilishni maqsad qildi. Ozodlik kurashi sakkiz yil davom etdi va mo'g'ullar Movarounnahrdan quvildi. 1370-yil 9-aprelda 34 yoshli Amir Temur Movarounnahr hukmdori deb e'lon qilindi, poytaxt Samarqand bo'ldi.",
+      "## Yevropa xaloskori",
+      "Oltin O'rda hukmdori To'xtamishxon xavf sola boshlagach, 1395-yilda Temur uning qo'shinini tor-mor qildi. Bu Oltin O'rdani zaiflashtirdi va Rusning mo'g'ullar zulmidan qutulishini tezlashtirdi. 1402-yilda Anqara yonidagi jangda Temur Yevropaga tahdid solayotgan Usmonli sulton Boyazidni yengdi. Yevropa davlatlari minnatdorlik maktublari yubordi, Fransiya va Ispaniya qirollari elchi jo'natdi. G'arbiy Yevropada XV asrdayoq unga \"Yevropa xaloskoriga\" degan yozuvli yodgorlik o'rnatilgan.",
+      "Temur davrida ilm-fan ham gullab-yashnadi. YUNESKO qarori bilan 1996-yilda uning tavalludining 660 yilligi xalqaro miqyosda nishonlandi. Toshkent, Samarqand va Shahrisabzda haykallari o'rnatilgan, \"Amir Temur\" ordeni ta'sis etilgan."
+     ],
+     "terms": [
+      [
+       "Sohibqiron",
+       "baxtli yulduz ostida tug'ilgan, ulug' hukmdor unvoni"
+      ],
+      [
+       "Chig'atoy ulusi",
+       "Chingizxonning o'g'li Chig'atoyga tegishli davlat"
+      ],
+      [
+       "Oltin O'rda",
+       "mo'g'ullar tuzgan davlat"
+      ],
+      [
+       "Anqara",
+       "hozirgi Turkiya poytaxti"
+      ]
+     ],
+     "dates": [
+      [
+       "1336-yil 9-aprel",
+       "Amir Temur tug'ildi"
+      ],
+      [
+       "1370-yil 9-aprel",
+       "Temur Movarounnahr hukmdori deb e'lon qilindi"
+      ],
+      [
+       "1395-yil",
+       "To'xtamishxon tor-mor etildi"
+      ],
+      [
+       "1402-yil",
+       "Anqara jangi"
+      ]
+     ],
+     "people": [
+      [
+       "Amir Temur",
+       "Sohibqiron, buyuk davlat asoschisi"
+      ],
+      [
+       "To'xtamishxon",
+       "Oltin O'rda hukmdori"
+      ],
+      [
+       "Boyazid",
+       "Usmonlilar sultoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur 1336-yilda tug'ilgan.",
+       "answer": "To'g'ri",
+       "explain": "1336-yil 9-aprelda, Xoja Ilg'or qishlog'ida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temur 1370-yilda Buxoroni poytaxt qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Poytaxt Samarqand etib belgilangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Anqara jangida Temur Usmonli sulton Boyazidni yengan.",
+       "answer": "To'g'ri",
+       "explain": "1402-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temur To'xtamishxon bilan uch marta jang qilgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda faqat 1395-yildagi g'alaba aytilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Temur qaysi yili Movarounnahr hukmdori deb e'lon qilingan?",
+       "options": [
+        "1336-yilda",
+        "1370-yilda",
+        "1395-yilda",
+        "1402-yilda"
+       ],
+       "answer": 1,
+       "explain": "1370-yil 9-aprelda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Temur 1395-yilda kimni yengdi?",
+       "options": [
+        "Boyazidni",
+        "Chingizxonni",
+        "To'xtamishxonni",
+        "Alouddin Muhammadni"
+       ],
+       "answer": 2,
+       "explain": "Oltin O'rda hukmdori To'xtamishxonni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mo'g'ullarga qarshi ozodlik kurashi necha yil davom etgan?",
+       "options": [
+        "3 yil",
+        "17 yil",
+        "8 yil",
+        "34 yil"
+       ],
+       "answer": 2,
+       "explain": "Sakkiz yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amir Temur tavalludining 660 yilligi qachon nishonlangan?",
+       "options": [
+        "1994-yilda",
+        "2000-yilda",
+        "1991-yilda",
+        "1996-yilda"
+       ],
+       "answer": 3,
+       "explain": "1996-yilda, YUNESKO qarori bilan."
+      }
+     ],
+     "id": "5-32"
+    },
+    {
+     "n": 33,
+     "title": "Qaramlikka tushish",
+     "text": [
+      "Yurtimizning boyliklari Rossiya podshosi Pyotr I ni ham o'ziga tortgan edi. Uning amalga oshmagan rejalarini avlodlari XIX asrda amalga oshirdi. Bunda O'rta Osiyo xonliklarining iqtisodiy qoloqligi, zamonaviy qo'shinning yo'qligi va ular o'rtasidagi o'zaro nizolar Rossiyaga qo'l keldi. 1864-yilda imperator Aleksandr II xonliklarga qarshi harbiy harakat boshlashni buyurdi va 1885-yilga kelib O'rta Osiyo to'la bo'ysundirildi.",
+      "## Milliy ozodlik kurashi",
+      "Mustamlakachilar boyliklarni taladi, og'ir soliq va majburiyatlar joriy etdi, eng unumdor yerlarni Rossiyadan ko'chirib kelinganlarga berdi, qadriyatlarimizni oyoqosti qildi. 1898-yilda Andijonda Muhammadali Eshon boshchiligida qo'zg'olon ko'tarildi. U shafqatsizlarcha bostirildi, rahbarlar osib o'ldirildi, yuzlab kishi surgun qilindi.",
+      "## Yangi mustamlakachilik",
+      "1917-yil fevralida Rossiyada Romanovlar sulolasi hokimiyati qulab, 7-noyabrda hokimiyatni kommunistlar egalladi. Ular xalqlarga mustaqillik bermadi: 1917-yilda Qo'qonda tuzilgan milliy hukumatimiz ag'darildi. Madaminbek, Shermuhammadbek kabi qo'mondonlar boshchiligida ozodlik kurashi bir necha yil davom etdi, ammo kuchlar teng emasdi; kurashchilar haqoratlanib \"bosmachilar\" deb atala boshladi. Sovet hukumati ziyolilarni qatag'on qildi: Behbudiy, Munavvar qori, Fitrat, Cho'lpon, Abdulla Qodiriy, Usmon Nosir, shuningdek davlat rahbarlari Fayzulla Xo'jayev va Akmal Ikromov qurbon bo'ldi. Rossiya va sovet Rossiyasiga qaramlik salkam 130 yil davom etdi.",
+      "## Fayzulla Xo'jayev",
+      "1896-yilda Buxoroda tug'ilgan Fayzulla Xo'jayev Moskvada tahsil olgan, 1912-yilda \"Yosh buxoroliklar\" partiyasiga a'zo bo'lgan va boyligining bir qismini jadid maktablariga sarflagan. 1920-yil 2-sentabrda Buxoro amiri ag'darilib, Buxoro Xalq Sovet Respublikasi tuzildi va Xo'jayev uning hukumatini boshqardi. 1925-yildan O'zbekiston SSRda Bosh vazir lavozimida ishlagan."
+     ],
+     "terms": [
+      [
+       "Mustamlaka",
+       "boshqa davlat bosib olgan va boshqaradigan mamlakat"
+      ],
+      [
+       "Qatag'on",
+       "erkin fikrlovchilarni quvg'in qilish, yo'q qilish"
+      ],
+      [
+       "Kommunistlar",
+       "xususiy mulksiz jamiyat tarafdorlari"
+      ]
+     ],
+     "dates": [
+      [
+       "1864-yil",
+       "Rossiya xonliklarga qarshi yurish boshladi"
+      ],
+      [
+       "1885-yil",
+       "O'rta Osiyo to'la bo'ysundirildi"
+      ],
+      [
+       "1898-yil",
+       "Andijon qo'zg'oloni"
+      ],
+      [
+       "1920-yil 2-sentabr",
+       "Buxoro amiri ag'darildi"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammadali Eshon",
+       "1898-yilgi Andijon qo'zg'oloni rahbari"
+      ],
+      [
+       "Fayzulla Xo'jayev",
+       "davlat arbobi"
+      ],
+      [
+       "Madaminbek",
+       "ozodlik kurashi qo'mondoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'rta Osiyo 1885-yilga kelib Rossiyaga to'la bo'ysundirilgan.",
+       "answer": "To'g'ri",
+       "explain": "1864-yilda boshlangan harbiy harakatlar 1885-yilda tugagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Andijon qo'zg'oloni 1917-yilda bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Andijon qo'zg'oloni 1898-yilda Muhammadali Eshon boshchiligida bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qaramlik salkam 130 yil davom etgan.",
+       "answer": "To'g'ri",
+       "explain": "Rossiya imperiyasi va sovet Rossiyasiga qaramlik."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Madaminbek Toshkentda hukumat tuzgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bunday ma'lumot yo'q; milliy hukumat Qo'qonda tuzilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xonliklarga qarshi harbiy harakatni qaysi imperator boshlagan?",
+       "options": [
+        "Pyotr I",
+        "Nikolay II",
+        "Aleksandr II",
+        "Aleksandr I"
+       ],
+       "answer": 2,
+       "explain": "1864-yilda Aleksandr II buyrug'i bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1917-yilda milliy hukumatimiz qaysi shaharda tuzilgan?",
+       "options": [
+        "Toshkentda",
+        "Buxoroda",
+        "Qo'qonda",
+        "Samarqandda"
+       ],
+       "answer": 2,
+       "explain": "Qo'qonda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoro amiri qachon taxtdan ag'darilgan?",
+       "options": [
+        "1917-yil 7-noyabr",
+        "1925-yil 1-yanvar",
+        "1898-yil 18-may",
+        "1920-yil 2-sentabr"
+       ],
+       "answer": 3,
+       "explain": "1920-yil 2-sentabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fayzulla Xo'jayev qaysi partiyaga a'zo bo'lgan?",
+       "options": [
+        "\"Turon\"",
+        "\"Yosh buxoroliklar\"",
+        "\"Oq kiyimlilar\"",
+        "\"Usuli jadid\""
+       ],
+       "answer": 1,
+       "explain": "1912-yilda \"Yosh buxoroliklar\" partiyasiga."
+      }
+     ],
+     "id": "5-33"
+    },
+    {
+     "n": 34,
+     "title": "O'zbek xalqining otashqalb farzandi",
+     "text": [
+      "Sharof Rashidov 1959–1983-yillarda O'zbekistonga rahbarlik qilgan davlat arbobi. 2017-yilda Prezident Shavkat Mirziyoyev qarori bilan uning tavalludining 100 yilligi nishonlandi, Jizzaxda haykali va yodgorlik majmuasi barpo etildi.",
+      "## Hayot yo'li",
+      "Sharof Rashidov 1917-yil 6-oktabrda Jizzaxda oddiy dehqon oilasida tug'ilgan; otasini hamqishloqlari \"to'g'ri so'z\" deb atashgan. U Jizzax pedagogika texnikumini tugatib, qishloq maktabida o'qituvchi bo'lgan, keyin o'qish bilan birga gazetada ishlagan. 1941-yilda Ikkinchi jahon urushiga ketgan va Moskva uchun janglardagi jasorati uchun \"Qizil Yulduz\" ordeni bilan taqdirlangan. Og'ir yaradorlikdan so'ng vatanga qaytib, gazetalarda rahbar bo'lgan, so'ng respublika qonunchilik hokimiyatini boshqargan; 1959-yildan respublika rahbari bo'lgan.",
+      "## Yutuqlar va xatolar",
+      "Uning davrida ming-minglab gektar yer o'zlashtirildi, sanoat mahsulotlari 58 mamlakatga eksport qilindi, olimlarimiz jahonga tanildi, aholi farovonligi oshdi. Ammo O'zbekiston asosan paxtaga moslashtirildi: paxta 1956-yildagi 2,8 mln tonnadan 1982-yilda 6 mln tonnaga yetkazildi. Majburiy mehnat avj oldi, o'quvchi va talabalar oylab paxta terdi, paxta bozor narxidan uch baravar arzon sotib olindi. Moskva belgilagan haddan tashqari reja qo'shib yozishga olib keldi va bu \"paxta ishi\" nomi bilan tarixda qoldi.",
+      "## Bolg'a va sandon orasida",
+      "O'zbekiston o'shanda mustaqil emas edi: Rashidov Moskvaga qaram respublikaning cheklangan huquqli rahbari bo'lib, xalq manfaatini o'ylab ham, unga zid buyruqlarni bajarishga majbur ham edi. Shunga qaramay, u respublikani O'rta Osiyoning eng rivojlangan respublikasiga aylantirdi. Vafotidan keyin unga qarshi targ'ibot uyushtirilib, 1987-yilda hatto jasadi boshqa qabristonga ko'chirilgan. Mustaqillik yillarida uning nomi tiklandi; 1992-yilda 75 yilligi nishonlandi."
+     ],
+     "terms": [
+      [
+       "Qo'shib yozish",
+       "ishlab chiqarilmagan mahsulotni hisobotga yozib ko'rsatish"
+      ],
+      [
+       "Eksport",
+       "mahsulotni chet elga sotish"
+      ],
+      [
+       "Majburiy mehnat",
+       "odamlarni ixtiyorisiz ishlatish"
+      ]
+     ],
+     "dates": [
+      [
+       "1917-yil 6-oktabr",
+       "Sharof Rashidov tug'ildi"
+      ],
+      [
+       "1959–1983-yillar",
+       "Rashidov respublikaga rahbarlik qildi"
+      ],
+      [
+       "2017-yil",
+       "Rashidov tavalludining 100 yilligi nishonlandi"
+      ]
+     ],
+     "people": [
+      [
+       "Sharof Rashidov",
+       "O'zbekiston rahbari (1959–1983)"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sharof Rashidov Jizzaxda tug'ilgan.",
+       "answer": "To'g'ri",
+       "explain": "1917-yil 6-oktabrda Jizzaxda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rashidov urushda \"Oltin Yulduz\" medali bilan taqdirlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Moskva uchun janglarda \"Qizil Yulduz\" ordeni bilan taqdirlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'shib yozish \"paxta ishi\" nomi bilan tarixda qolgan.",
+       "answer": "To'g'ri",
+       "explain": "Moskvaning haddan tashqari rejasi sabab."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rashidov Jizzaxda yangi universitet qurdirgan.",
+       "answer": "Berilmagan",
+       "explain": "Bunday ma'lumot matnda berilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sharof Rashidov qaysi yillarda O'zbekistonga rahbarlik qilgan?",
+       "options": [
+        "1941–1959",
+        "1983–1991",
+        "1925–1937",
+        "1959–1983"
+       ],
+       "answer": 3,
+       "explain": "1959–1983-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1982-yilda O'zbekistonda qancha paxta tayyorlangan?",
+       "options": [
+        "2,8 mln tonna",
+        "3 mln tonna",
+        "6 mln tonna",
+        "10 mln tonna"
+       ],
+       "answer": 2,
+       "explain": "6 mln tonna (1956-yilda 2,8 mln)."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rashidov davrida sanoat mahsuloti nechta mamlakatga eksport qilingan?",
+       "options": [
+        "15 ta",
+        "100 dan ortiq",
+        "8 ta",
+        "58 ta"
+       ],
+       "answer": 3,
+       "explain": "58 ta mamlakatga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rashidov tavalludining 100 yilligi qaysi yili nishonlangan?",
+       "options": [
+        "1992-yilda",
+        "2007-yilda",
+        "2017-yilda",
+        "1987-yilda"
+       ],
+       "answer": 2,
+       "explain": "2017-yilda."
+      }
+     ],
+     "id": "5-34"
+    }
+   ]
+  },
+  {
+   "title": "VIII bob. O'zbekistonning qadimgi shaharlari, tarixiy yodgorliklari",
+   "topics": [
+    {
+     "n": 35,
+     "title": "O'zbekistonning tarixiy shaharlari",
+     "text": [
+      "O'zbekiston qadimiy shaharlari bilan butun dunyoga mashhur. Ularning ko'pchiligi ming yillar davomida savdo, hunarmandchilik va ilm markazi bo'lib kelgan.",
+      "## Samarqand",
+      "Samarqand — O'zbekistonning eng qadimgi shahri. 2007-yilda uning 2750 yilligi xalqaro miqyosda nishonlandi va shahar \"Amir Temur\" ordeni bilan taqdirlandi. Yozma manbalarda u avval Marokanda nomi bilan tilga olingan, dastlab mudofaa devori bilan o'ralgan qal'a bo'lgan. Miloddan avvalgi IV asrdan So'g'd poytaxti, keyin Amir Temur saltanatining poytaxti bo'lib, \"abadiy shaharlar\" qatoriga kirdi. Go'zalligi uchun \"Dunyoning husni\" deb ulug'langan; unda 70 dan ortiq yirik me'moriy yodgorlik bor.",
+      "## Buxoro va Xiva",
+      "Buxoroning 2500 yilligi 1997-yilda nishonlandi. Shahar nomi \"Tangri jamoli\" degan ma'noni beradi, ajdodlarimiz uni \"Ezgulik shahri\" ham deyishgan. Buxoro IX–X asrlarda, so'ng 1533-yildan 1925-yilgacha poytaxt bo'lgan va ilm-fan markazlaridan biri edi. Xorazm viloyatidagi Xiva (\"qumloq joy, qal'a\") ham Buxoro bilan tengdosh — 2500 yilligi 1997-yilda nishonlandi. Uni \"Ming gumbaz shahri\" deyishadi. Xivaning ichki shahri — Ichan qal'a asl holatida saqlangani uchun \"Jahon madaniy merosi\" ro'yxatiga kiritilgan. Xiva XVII asr boshidan 1920-yilgacha Xiva xonligining poytaxti bo'lgan.",
+      "## Shahrisabz",
+      "Qashqadaryo viloyatidagi Shahrisabz o'tmishda Kesh deb atalgan; yam-yashil bog'lari uchun \"yashil shahar\" nomini olgan. Amir Temur tug'ilgan Xoja Ilg'or qishlog'i shu shahar yaqinida. Mustaqillik yillarida Temur qurdirgan Oqsaroy ta'mirlandi. Shahrisabz 1996-yilda \"Amir Temur\" ordeni bilan taqdirlangan, 2002-yilda 2700 yilligi nishonlanib, \"Jahon madaniy merosi\" ro'yxatiga kiritilgan."
+     ],
+     "terms": [
+      [
+       "Marokanda",
+       "Samarqandning qadimgi nomi"
+      ],
+      [
+       "Ichan qal'a",
+       "Xivaning ichki, devor bilan o'ralgan qismi"
+      ],
+      [
+       "Jahon madaniy merosi",
+       "YUNESKO muhofazasidagi noyob yodgorliklar ro'yxati"
+      ]
+     ],
+     "dates": [
+      [
+       "1997-yil",
+       "Buxoro va Xivaning 2500 yilligi"
+      ],
+      [
+       "2002-yil",
+       "Shahrisabzning 2700 yilligi"
+      ],
+      [
+       "2007-yil",
+       "Samarqandning 2750 yilligi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Samarqandning 2750 yilligi 2007-yilda nishonlangan.",
+       "answer": "To'g'ri",
+       "explain": "Shahar \"Amir Temur\" ordeni bilan taqdirlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buxoro nomi \"yashil shahar\" degan ma'noni beradi.",
+       "answer": "Noto'g'ri",
+       "explain": "Buxoro — \"Tangri jamoli\"; \"yashil shahar\" — Shahrisabz."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xivaning Ichan qal'asi \"Jahon madaniy merosi\" ro'yxatiga kiritilgan.",
+       "answer": "To'g'ri",
+       "explain": "Asl holati saqlangan yagona shahar sifatida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shahrisabzda 70 dan ortiq madrasa bor.",
+       "answer": "Berilmagan",
+       "explain": "70 dan ortiq yirik yodgorlik Samarqand haqida aytilgan; Shahrisabz madrasalari soni berilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Samarqand go'zalligi uchun qanday ulug'langan?",
+       "options": [
+        "\"Dunyoning husni\"",
+        "\"Ming gumbaz shahri\"",
+        "\"Ezgulik shahri\"",
+        "\"Tosh shahar\""
+       ],
+       "answer": 0,
+       "explain": "\"Dunyoning husni\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shahrisabz o'tmishda qanday atalgan?",
+       "options": [
+        "Marokanda",
+        "Binkat",
+        "Choch",
+        "Kesh"
+       ],
+       "answer": 3,
+       "explain": "Kesh."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoro va Xivaning 2500 yilligi qachon nishonlangan?",
+       "options": [
+        "2007-yilda",
+        "2002-yilda",
+        "2009-yilda",
+        "1997-yilda"
+       ],
+       "answer": 3,
+       "explain": "1997-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Ming gumbaz shahri\" qaysi shahar?",
+       "options": [
+        "Samarqand",
+        "Buxoro",
+        "Xiva",
+        "Shahrisabz"
+       ],
+       "answer": 2,
+       "explain": "Xiva."
+      }
+     ],
+     "id": "5-35"
+    },
+    {
+     "n": 36,
+     "title": "Toshkent — 2200 yoshda",
+     "text": [
+      "Toshkent 2200 yillik tarixga ega. Arxeologlar shaharning qadimgi o'rni hozirgi temiryo'l vokzali yaqinida, Salor kanali bo'yida ekanini aniqladi. Bu joy \"Ming o'rik\" va \"Ming o'rik tepa\" deb atalgan — u yerda katta o'rikzor bo'lgan. VI asrda shahar Choch viloyatining markaziga aylandi.",
+      "## Shahar nomlari",
+      "Xitoy manbalarida Toshkent \"Shi\" — \"Tosh shahar\" deb tilga olingan. Abu Rayhon Beruniy \"Hindiston\" kitobida \"Toshkent\" nomini ishlatgan. Arablar shaharni \"Shosh\", \"Shoshkent\", \"Madinat ash-Shosh\" va \"Binkat\" (\"uzoqdan ko'rinib turuvchi shahar\") deb atashgan. Toshkent xalqaro karvon yo'lida joylashgani uchun hunarmandchilik rivojlangan; shahar hududidan turli mamlakatlar tangalari topilgani uning qizg'in savdo markazi bo'lganini tasdiqlaydi.",
+      "## Mustaqil O'zbekiston poytaxti",
+      "Bugun Toshkent dunyoning go'zal shaharlaridan biriga aylangan. 1991-yilda Alisher Navoiy nomidagi O'zbekiston Milliy bog'i barpo etilib, unda shoir haykali o'rnatildi. 1992-yilda Mustaqillik maydonida O'zbekiston xaritasi tasvirlangan Mustaqillik monumenti qad rostladi. 2005-yilda uning oldiga \"Baxtiyor ona\" haykali o'rnatilib, majmua \"Mustaqillik va ezgulik monumenti\" deb ataldi. Unga \"Ezgulik arkasi\" orqali kiriladi: tepadagi oq laylaklar tinchlik va farovonlik, qanot qoqayotgan turnalar esa kelajakka parvoz ramzi. 1993-yilda shahar markazidagi xiyobonda Amir Temur haykali o'rnatildi.",
+      "2009-yilda Toshkentning 2200 yilligi nishonlanib, shahar davlatning oliy mukofoti — \"Mustaqillik\" ordeni bilan taqdirlandi."
+     ],
+     "terms": [
+      [
+       "Binkat",
+       "\"uzoqdan ko'rinib turuvchi shahar\" — Toshkentning arabcha nomlaridan"
+      ],
+      [
+       "Choch (Shosh)",
+       "Toshkent vohasining qadimgi nomi"
+      ],
+      [
+       "Monument",
+       "muhim voqeaga bag'ishlangan ulkan yodgorlik"
+      ]
+     ],
+     "dates": [
+      [
+       "VI asr",
+       "Toshkent Choch viloyati markaziga aylandi"
+      ],
+      [
+       "1992-yil",
+       "Mustaqillik monumenti barpo etildi"
+      ],
+      [
+       "2009-yil",
+       "Toshkentning 2200 yilligi nishonlandi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Toshkentning qadimgi o'rni Salor kanali bo'yida bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Hozirgi temiryo'l vokzali yaqinida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xitoy manbalarida Toshkent \"Binkat\" deb atalgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Xitoy manbalarida — \"Shi\"; \"Binkat\" — arablar bergan nom."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2009-yilda Toshkent \"Mustaqillik\" ordeni bilan taqdirlangan.",
+       "answer": "To'g'ri",
+       "explain": "2200 yillik yubiley munosabati bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Ming o'rik\" o'rikzori XX asrda kesib tashlangan.",
+       "answer": "Berilmagan",
+       "explain": "O'rikzor taqdiri haqida matnda ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Shi\" nomi nimani anglatadi?",
+       "options": [
+        "Ming o'rik",
+        "Uzoqdan ko'rinuvchi shahar",
+        "Tosh shahar",
+        "Daryo bo'yi"
+       ],
+       "answer": 2,
+       "explain": "\"Shi\" — \"Tosh shahar\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mustaqillik monumentiga qaysi tasvir tushirilgan?",
+       "options": [
+        "Amir Temur siymosi",
+        "Laylak",
+        "Davlat gerbi",
+        "O'zbekiston xaritasi"
+       ],
+       "answer": 3,
+       "explain": "O'zbekiston xaritasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Baxtiyor ona\" haykali qachon o'rnatilgan?",
+       "options": [
+        "1992-yilda",
+        "1993-yilda",
+        "2005-yilda",
+        "2009-yilda"
+       ],
+       "answer": 2,
+       "explain": "2005-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkent VI asrda qaysi viloyatning markazi bo'lgan?",
+       "options": [
+        "Choch",
+        "So'g'd",
+        "Xorazm",
+        "Baqtriya"
+       ],
+       "answer": 0,
+       "explain": "Choch (Toshkent) viloyatining."
+      }
+     ],
+     "id": "5-36"
+    },
+    {
+     "n": 37,
+     "title": "O'zbekistonning tarixiy-me'moriy yodgorliklari",
+     "text": [
+      "O'zbekiston shaharlarida asrlar osha saqlanib kelgan noyob me'moriy obidalar ko'p. Ular ajdodlarimizning yuksak mahoratidan dalolat beradi.",
+      "## Ismoil Somoniy maqbarasi va Minorayi Kalon",
+      "Buxorodagi Ismoil Somoniy maqbarasini IX asrda Movarounnahrning mashhur hukmdori Ismoil Somoniy bunyod ettirgan. Uning to'rt tomoni deyarli bir xil; pishiq g'ishtdan terilgan devorlari bo'yra to'qimasini eslatadi, usti gumbaz bilan, atrofi to'rtta qubba bilan bezatilgan. Buxorodagi Minorayi Kalon (\"Katta minora\")ni 1127-yilda Arslonxon qurdirgan. Poydevori 9 metr chuqurlikda, balandligi 50 metr; tepasidagi 16 darchadan atrof kuzatilgan, unga ichkaridagi 104 pog'onali aylanma zina orqali chiqilgan.",
+      "## Registon",
+      "\"Registon\" — \"mayda tosh to'shalgan joy\", ya'ni shaharning markaziy maydoni; unda bayram va sayllar o'tkazilgan. Samarqand Registonida uchta madrasa bor. Ulug'bek madrasasi XV asrda qurilgan, ikki qavatli. Sherdor va Tillakori madrasalarini XVII asrda Samarqand hokimi Yalangto'sh Bahodir qurdirgan. Sherdor peshtoqida oq ohuni quvayotgan sher va odam yuzli quyosh tasvirlangan. Tillakori masjidi bezagiga ko'p oltin sarflangani uchun shunday atalgan. Bugun Registonda \"Sharq taronalari\" xalqaro musiqa festivali o'tkaziladi.",
+      "## Ichan qal'a",
+      "Xivaning ichki qismi — Ichan qal'a 26 gektar maydonni egallaydi va unda 54 ta noyob obida bor: Ko'hna Ark, madrasa, masjid, maqbaralar. 1961-yilda majmua muzeyga aylantirildi, 1990-yilda YUNESKO qarori bilan \"Jahon madaniy merosi\" ro'yxatiga kiritildi."
+     ],
+     "terms": [
+      [
+       "Maqbara",
+       "marhum dafn etilgan me'moriy inshoot"
+      ],
+      [
+       "Minora",
+       "tepaga torayib boradigan baland inshoot"
+      ],
+      [
+       "Registon",
+       "Sharq shaharlarining markaziy maydoni"
+      ],
+      [
+       "Peshtoq",
+       "binoning baland, bezakli kirish qismi"
+      ]
+     ],
+     "dates": [
+      [
+       "IX asr",
+       "Ismoil Somoniy maqbarasi qurildi"
+      ],
+      [
+       "1127-yil",
+       "Minorayi Kalon qurildi"
+      ],
+      [
+       "1990-yil",
+       "Ichan qal'a \"Jahon madaniy merosi\" ro'yxatiga kiritildi"
+      ]
+     ],
+     "people": [
+      [
+       "Ismoil Somoniy",
+       "Movarounnahr hukmdori"
+      ],
+      [
+       "Arslonxon",
+       "Minorayi Kalonni qurdirgan hukmdor"
+      ],
+      [
+       "Yalangto'sh Bahodir",
+       "Samarqand hokimi, Sherdor va Tillakori quruvchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ismoil Somoniy maqbarasi Buxoroda joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "IX asrda qurilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Minorayi Kalonni Ismoil Somoniy qurdirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Minorayi Kalonni 1127-yilda Arslonxon qurdirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sherdor va Tillakori madrasalarini Yalangto'sh Bahodir qurdirgan.",
+       "answer": "To'g'ri",
+       "explain": "XVII asrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ulug'bek madrasasida 500 talaba o'qigan.",
+       "answer": "Berilmagan",
+       "explain": "Talabalar soni matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Minorayi Kalonning balandligi qancha?",
+       "options": [
+        "104 metr",
+        "50 metr",
+        "9 metr",
+        "26 metr"
+       ],
+       "answer": 1,
+       "explain": "50 metr; poydevori 9 metr chuqurlikda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Registon\" so'zi nimani anglatadi?",
+       "options": [
+        "Katta minora",
+        "Oltin bilan bezatilgan",
+        "Ichki qal'a",
+        "Mayda tosh to'shalgan joy"
+       ],
+       "answer": 3,
+       "explain": "Registon — mayda tosh to'shalgan joy."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tillakori madrasasi nima uchun shunday atalgan?",
+       "options": [
+        "Peshtoqida sher tasvirlangani uchun",
+        "Ulug'bek qurdirgani uchun",
+        "Masjid bezagiga ko'p oltin sarflangani uchun",
+        "Tilla tangalar zarb etilgani uchun"
+       ],
+       "answer": 2,
+       "explain": "\"Tillakori\" — oltin bilan ishlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ichan qal'ada nechta noyob obida bor?",
+       "options": [
+        "26 ta",
+        "54 ta",
+        "16 ta",
+        "104 ta"
+       ],
+       "answer": 1,
+       "explain": "26 gektarda 54 ta obida."
+      }
+     ],
+     "id": "5-37"
+    },
+    {
+     "n": 38,
+     "title": "Jahonning mumtoz tarixiy yodgorliklari",
+     "text": [
+      "Dunyoning turli burchaklarida insoniyat madaniyatining ramziga aylangan mashhur obidalar bor. Ularning har biri o'z davrining mahorati va g'oyasini aks ettiradi.",
+      "## Piza minorasi va Tauer ko'prigi",
+      "Piza minorasi XII–XIV asrlarda Italiyaning Piza shahrida qurilgan. U 8 qavatli, oq marmardan, balandligi 54,5 metr; tepasiga 300 pog'onali zinadan chiqiladi. Zamin cho'kkani uchun minora bir tomonga og'ib qolgan va \"Qulayotgan minora\" deb ataladi. Londondagi Temza daryosi ustidagi Tauer ko'prigini muhandis G. Jons loyihalagan, qurilish 1894-yilda tugagan. Ko'prik ikki qavatli: kemalar o'tganda pastki qavat ikki tabaqaga bo'linib ko'tariladi, yuqori piyoda yo'laklaridan esa odamlar o'tishda davom etadi.",
+      "## Tojmahal",
+      "Hindistonning Agra shahri yaqinidagi Tojmahal maqbarasi jahon me'morchiligining betakror namunasi va dunyo mo'jizalaridan biri hisoblanadi. Uni Bobur avlodlaridan bo'lgan hukmdor Shoh Jahon sevimli rafiqasi Mumtoz Mahal xotirasiga qurdirgan; maqbara 1653-yilda qurib bitkazilgan.",
+      "## Eyfel minorasi va Ozodlik haykali",
+      "Parijdagi Eyfel minorasi metalldan ishlangan; uni muhandis Gustav Eyfel XIX asr texnikasi yutug'ining ramzi sifatida 1889-yilgi Jahon ko'rgazmasiga qurgan. Balandligi 300 metrga yaqin, og'irligi qariyb 9 ming tonna; kuchli shamolda tebranadi, ammo qulamaydi. Nyu-Yorkdagi Ozodlik haykalini fransuz haykaltaroshi F. Bartoldi yaratgan. Po'latdan yasalib, sirti mis bilan qoplangan haykal 1886-yilda AQShga olib kelindi va 28-oktabrda ochildi. U AQSh tashkil topganining 100 yilligi munosabati bilan fransuz xalqining do'stlik tuhfasi edi. Ma'buda qo'lidagi taxtachada 1776-yil 4-iyul — Mustaqillik Deklaratsiyasi qabul qilingan sana yozilgan; tojidagi 7 nur 7 dengiz va 7 qit'a ramzi."
+     ],
+     "terms": [
+      [
+       "Boburiylar",
+       "1526-yildan Hindistonda hukmronlik qilgan Bobur avlodlari"
+      ],
+      [
+       "Deklaratsiya",
+       "rasmiy bayonot, e'lon"
+      ],
+      [
+       "Marmar",
+       "bezakli, qattiq tosh"
+      ]
+     ],
+     "dates": [
+      [
+       "1653-yil",
+       "Tojmahal qurib bitkazildi"
+      ],
+      [
+       "1776-yil 4-iyul",
+       "AQSh Mustaqillik Deklaratsiyasi qabul qilindi"
+      ],
+      [
+       "1886-yil 28-oktabr",
+       "Ozodlik haykali ochildi"
+      ],
+      [
+       "1889-yil",
+       "Eyfel minorasi qurildi"
+      ],
+      [
+       "1894-yil",
+       "Tauer ko'prigi ochildi"
+      ]
+     ],
+     "people": [
+      [
+       "Shoh Jahon",
+       "boburiy hukmdor, Tojmahal quruvchisi"
+      ],
+      [
+       "Gustav Eyfel",
+       "fransuz muhandisi"
+      ],
+      [
+       "F. Bartoldi",
+       "Ozodlik haykali muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Piza minorasi zamin cho'kkani uchun og'ib qolgan.",
+       "answer": "To'g'ri",
+       "explain": "Shu sababli \"Qulayotgan minora\" deyiladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tojmahalni Zahiriddin Muhammad Bobur qurdirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Tojmahalni Bobur avlodi Shoh Jahon qurdirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ozodlik haykali fransuz xalqining Amerika xalqiga tuhfasi.",
+       "answer": "To'g'ri",
+       "explain": "AQShning 100 yilligi munosabati bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tauer ko'prigini qurishda 10 ming ishchi qatnashgan.",
+       "answer": "Berilmagan",
+       "explain": "Ishchilar soni matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Eyfel minorasi qaysi yili qurilgan?",
+       "options": [
+        "1894-yilda",
+        "1886-yilda",
+        "1889-yilda",
+        "1653-yilda"
+       ],
+       "answer": 2,
+       "explain": "1889-yilgi Jahon ko'rgazmasi uchun (darslikda 1899-yil deb xato bosilgan)."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tojmahal qaysi shahar yaqinida joylashgan?",
+       "options": [
+        "Dehli",
+        "Piza",
+        "Agra",
+        "Parij"
+       ],
+       "answer": 2,
+       "explain": "Hindistonning Agra shahri yaqinida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ozodlik haykalini kim yaratgan?",
+       "options": [
+        "G. Eyfel",
+        "G. Jons",
+        "F. Bartoldi",
+        "Shoh Jahon"
+       ],
+       "answer": 2,
+       "explain": "Fransuz haykaltaroshi Bartoldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ozodlik ma'budasi tojidagi 7 nur nimaning ramzi?",
+       "options": [
+        "Haftaning 7 kuni",
+        "7 ta shtat",
+        "Qadimgi dunyoning 7 mo'jizasi",
+        "7 dengiz va 7 qit'a"
+       ],
+       "answer": 3,
+       "explain": "7 dengiz va 7 qit'a."
+      }
+     ],
+     "id": "5-38"
+    }
+   ]
+  },
+  {
+   "title": "IX bob. Insoniyat tarixidagi jahon urushlari",
+   "topics": [
+    {
+     "n": 39,
+     "title": "Birinchi jahon urushi",
+     "text": [
+      "Jahon urushlari eng dahshatli urushlar bo'ldi, chunki ularda dunyoning ko'plab davlatlari qatnashdi va qirg'in ham shunga yarasha katta bo'ldi. Insoniyat ikki jahon urushini boshidan kechirgan; birinchisi 1914–1918-yillarda bo'ldi.",
+      "## Urush sabablari",
+      "1914-yilgacha qudratli davlatlar kuchsiz mamlakatlarni bosib olib, mustamlakaga aylantirib bo'lgan edi. Eng yirik mustamlakachilar Buyuk Britaniya, Fransiya va Rossiya imperiyasi edi. Mustamlakasi kamroq bo'lgan Germaniya dunyoni qayta bo'lishni talab qildi; Avstriya-Vengriya va Italiya uni qo'llab-quvvatladi. Natijada ikki dushman ittifoq tuzildi: Germaniya, Avstriya-Vengriya va Italiya — \"Uchlar ittifoqi\", Buyuk Britaniya, Fransiya va Rossiya — \"Antanta\". Dunyoni qayta bo'lib olishga urinish urushning asosiy sababi bo'ldi.",
+      "## Urushning borishi",
+      "Urush 1914-yil yozida Avstriya-Vengriyaning Serbiyaga hujumi bilan boshlandi; ketma-ket urush e'lonlari butun Yevropani qamrab oldi va oxiri 38 davlat urushga tortildi. \"Antanta\" katta va'dalar bilan Italiyani o'z tomoniga og'dirdi. Urushda yangi qurollar — suvosti kemalari, xlorli gaz va tanklar ishlatildi. Nemis suvosti kemalari hatto 2000 dan ortiq yo'lovchili \"Luzitaniya\" kemasini cho'ktirdi.",
+      "## Natijalar",
+      "Urush 1918-yil kuzida Germaniya va ittifoqchilarining mag'lubiyati bilan tugadi. Germaniya, Avstriya-Vengriya va Usmonli imperiyalari parchalandi, nemis imperatori chet elga qochdi. Rossiyada 1917-yilda Romanovlar hokimiyati qulagan edi. 1917-yilda urushga qo'shilgan AQSh qurol sotib va qarz berib boyidi va yetakchi davlatga aylandi. Urushda 10 million kishi halok bo'ldi, 20 million kishi yarador va mayib bo'lib qoldi."
+     ],
+     "terms": [
+      [
+       "Mustamlakachi davlat",
+       "boshqa davlat hududlarini zo'rlik bilan bosib olgan davlat"
+      ],
+      [
+       "Antanta",
+       "Buyuk Britaniya, Fransiya va Rossiya ittifoqi"
+      ],
+      [
+       "Uchlar ittifoqi",
+       "Germaniya, Avstriya-Vengriya va Italiya ittifoqi"
+      ]
+     ],
+     "dates": [
+      [
+       "1914-yil yozi",
+       "Birinchi jahon urushi boshlandi"
+      ],
+      [
+       "1917-yil",
+       "AQSh urushga qo'shildi; Rossiyada Romanovlar hokimiyati qulagan"
+      ],
+      [
+       "1918-yil kuzi",
+       "Urush tugadi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Birinchi jahon urushi 1914–1918-yillarda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "To'rt yildan ortiq davom etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rossiya \"Uchlar ittifoqi\" a'zosi bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Rossiya Buyuk Britaniya va Fransiya bilan birga \"Antanta\"da bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Urushda suvosti kemalari, xlorli gaz va tanklar qo'llanilgan.",
+       "answer": "To'g'ri",
+       "explain": "Bular o'sha davr uchun mutlaqo yangi qurollar edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Luzitaniya\" kemasining barcha yo'lovchilari qutqarilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Hujum oqibatida yo'lovchilarning ko'pchiligi halok bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urush qanday voqea bilan boshlangan?",
+       "options": [
+        "Germaniyaning Polshaga hujumi",
+        "Yaponiyaning AQShga hujumi",
+        "Avstriya-Vengriyaning Serbiyaga hujumi",
+        "Rossiyaning Fransiyaga hujumi"
+       ],
+       "answer": 2,
+       "explain": "1914-yil yozida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urush oxiriga borib nechta davlatni qamrab olgan?",
+       "options": [
+        "60 dan ortiq",
+        "12 ta",
+        "100 ta",
+        "38 ta"
+       ],
+       "answer": 3,
+       "explain": "38 davlat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urushdan eng ko'p boyib chiqqan davlat qaysi?",
+       "options": [
+        "AQSh",
+        "Germaniya",
+        "Rossiya",
+        "Avstriya-Vengriya"
+       ],
+       "answer": 0,
+       "explain": "AQSh qurol sotib, qarz berib boyidi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi jahon urushida necha kishi halok bo'lgan?",
+       "options": [
+        "10 million",
+        "60 million",
+        "1 million",
+        "38 million"
+       ],
+       "answer": 0,
+       "explain": "10 million halok, 20 million yarador."
+      }
+     ],
+     "id": "5-39"
+    },
+    {
+     "n": 40,
+     "title": "Ikkinchi jahon urushi",
+     "text": [
+      "1933-yilda Germaniyada nemislarni boshqa xalqlardan ustun deb hisoblovchilar hokimiyatga keldi; ularning yo'lboshchisi Adolf Gitler yakka hukmronlik o'rnatdi. U Birinchi jahon urushidagi mag'lubiyat uchun o'ch olish, Yevropani bo'ysundirib, dunyoda hukmron bo'lishni maqsad qildi, Italiya va Yaponiya bilan ittifoq tuzdi.",
+      "## Urushning boshlanishi",
+      "1939-yil 1-sentabrda Germaniya Polshaga hujum qildi. Buyuk Britaniya va Fransiya Germaniyaga urush e'lon qildi — Ikkinchi jahon urushi boshlandi. Ular Polshani himoya qilish uchun qat'iy choralar ko'rmadi va Polsha 17 kunda taslim bo'ldi. Germaniya qisqa vaqtda deyarli butun G'arbiy Yevropani, 1940-yilda Fransiyani ham bosib oldi. Kuchli floti va havo kuchlari bor Buyuk Britaniyani esa yenga olmadi.",
+      "## Burilish",
+      "1941-yil 22-iyunda Gitler Sovet Ittifoqiga hujum qildi; dekabrda Yaponiya Tinch okeanida AQShga qarshi urush boshladi. Nemis qo'shini Moskvaga yaqinlashdi, ammo qattiq qarshilikka uchrab, tezkor g'alaba rejasi barbod bo'ldi. Tarkibida o'zbekistonlik jangchilar ham bo'lgan sovet qo'shini dushmanni chekinishga majbur qildi. SSSR, AQSh va Buyuk Britaniya Gitlerga qarshi ittifoq tuzdi. Italiya taslim bo'ldi, 1944-yilda nemislar sovet hududidan quvib chiqarildi.",
+      "## Urush yakuni",
+      "1945-yilda Gitler o'z joniga qasd qildi, 8-mayda Germaniya so'zsiz taslim bo'ldi; 9-may \"G'alaba kuni\" deb e'lon qilindi. 2-sentabrda Yaponiya ham taslim bo'ldi. Olti yil davom etgan urushda 60 dan ortiq davlat qatnashdi, 60 milliondan ortiq kishi halok bo'ldi, 90 milliondan ko'p kishi yarador bo'ldi. Fashistlarning o'lim lagerlarida 16 million kishi qiynab o'ldirildi. 1946-yilda omon qolgan asosiy jinoyatchilar xalqaro sudda jazolandi."
+     ],
+     "terms": [
+      [
+       "Fashizm",
+       "bir millatni boshqalardan ustun qo'yuvchi zo'ravon tuzum"
+      ],
+      [
+       "So'zsiz taslim",
+       "hech qanday shartsiz yengilganini tan olish"
+      ],
+      [
+       "O'lim lageri",
+       "fashistlar odamlarni ommaviy o'ldirgan qamoqxona"
+      ]
+     ],
+     "dates": [
+      [
+       "1933-yil",
+       "Gitler Germaniyada hokimiyatga keldi"
+      ],
+      [
+       "1939-yil 1-sentabr",
+       "Ikkinchi jahon urushi boshlandi"
+      ],
+      [
+       "1941-yil 22-iyun",
+       "Germaniya SSSRga hujum qildi"
+      ],
+      [
+       "1945-yil 8-may",
+       "Germaniya taslim bo'ldi"
+      ],
+      [
+       "1945-yil 2-sentabr",
+       "Yaponiya taslim bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Adolf Gitler",
+       "fashistlar Germaniyasi yo'lboshchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ikkinchi jahon urushi Germaniyaning Polshaga hujumi bilan boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "1939-yil 1-sentabrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Germaniya Buyuk Britaniyani bosib olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Britaniyaning kuchli floti va havo kuchlari tufayli uni bosib ololmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ikkinchi jahon urushi olti yil davom etgan.",
+       "answer": "To'g'ri",
+       "explain": "1939–1945-yillar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gitler Germaniyasi Turkiya bilan ittifoq tuzgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda faqat Italiya va Yaponiya bilan ittifoq aytilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Germaniya Sovet Ittifoqiga qachon hujum qilgan?",
+       "options": [
+        "1941-yil 22-iyun",
+        "1939-yil 1-sentabr",
+        "1945-yil 8-may",
+        "1940-yil 22-iyun"
+       ],
+       "answer": 0,
+       "explain": "1941-yil 22-iyun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Polsha necha kunda taslim bo'lgan?",
+       "options": [
+        "17 kunda",
+        "6 kunda",
+        "45 kunda",
+        "100 kunda"
+       ],
+       "answer": 0,
+       "explain": "17 kunda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urush qachon to'liq tugagan?",
+       "options": [
+        "1945-yil 8-may",
+        "1944-yil dekabr",
+        "1946-yil",
+        "1945-yil 2-sentabr — Yaponiya taslim bo'lgach"
+       ],
+       "answer": 3,
+       "explain": "8-mayda Germaniya, 2-sentabrda Yaponiya taslim bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikkinchi jahon urushida necha kishi halok bo'lgan?",
+       "options": [
+        "60 milliondan ortiq",
+        "10 million",
+        "16 million",
+        "90 million"
+       ],
+       "answer": 0,
+       "explain": "60 mln dan ortiq halok, 90 mln dan ortiq yarador."
+      }
+     ],
+     "id": "5-40"
+    },
+    {
+     "n": 41,
+     "title": "O'zbekistonning buyuk g'alabaga qo'shgan hissasi",
+     "text": [
+      "Ikkinchi jahon urushi yillarida O'zbekiston Sovet Ittifoqi tarkibida edi va urushga tortildi. Respublika frontni qurol, o'q-dori, oziq-ovqat va kiyim bilan ta'minladi; urushda 1,5 milliondan ortiq o'zbekistonlik qatnashdi.",
+      "## Mehnat jasorati",
+      "Dushman bosib olishi mumkin bo'lgan hududlardan yuzdan ortiq zavod O'zbekistonga ko'chirildi va qisqa muddatda qayta ishga tushirildi; yana 280 ta yangi korxona qurildi. Respublika frontga 2100 samolyot va 1700 dan ortiq samolyot motori yetkazib berdi. Erkaklar frontga ketgach, qishloqda ularning o'rnini ayollar va bolalar egalladi: urush yillarida 4 million tonnadan ortiq paxta va 5 million tonnadan ortiq don yetishtirildi. Aholi mudofaa jamg'armasiga 650 million so'mdan ziyod pul va 55 kg ga yaqin oltin topshirdi; bu mablag'ga tank, samolyot va bronepoyezdlar yasaldi.",
+      "## Bag'rikenglik",
+      "Urush hududlaridan bir milliondan ortiq kishi O'zbekistonga ko'chirildi, ulardan 200 mingi yetim bolalar edi. O'zbek oilalari ularni uyiga olib, nonini baham ko'rdi; 5,5 mingdan ortiq bola o'zbek xonadonlarida farzandlikka olindi. Toshkentlik Shomahmudovlar oilasi turli millatga mansub 13 bolani asrab, voyaga yetkazdi.",
+      "## Frontdagi jasorat",
+      "O'zbekistonlik jangchilarning 280 nafari \"Sovet Ittifoqi Qahramoni\" unvoniga, 82 nafari uch darajali \"Slava\" ordeniga sazovor bo'ldi. Urushda 500 mingdan ortiq o'zbekistonlik halok bo'ldi, 60 mingdan ortig'i nogiron bo'lib qaytdi. Halok bo'lganlar orasida toshkentlik general-mayor Sobir Rahimov ham bor: u diviziyaga qo'mondonlik qilgan va 1945-yil 26-martda, urush tugashiga 45 kun qolganda, Polsha uchun janglarda halok bo'lgan."
+     ],
+     "terms": [
+      [
+       "Front",
+       "urush harakatlari bo'layotgan hudud"
+      ],
+      [
+       "Mudofaa jamg'armasi",
+       "urush ehtiyojlari uchun to'plangan mablag'"
+      ],
+      [
+       "Bronepoyezd",
+       "zirhli, qurollangan poyezd"
+      ]
+     ],
+     "dates": [
+      [
+       "1941–1945-yillar",
+       "O'zbekiston frontni ta'minladi"
+      ],
+      [
+       "1945-yil 26-mart",
+       "General Sobir Rahimov halok bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Sobir Rahimov",
+       "general-mayor, Sovet Ittifoqi Qahramoni"
+      ],
+      [
+       "Shomahmudovlar oilasi",
+       "13 yetimni asrab olgan toshkentlik oila"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Urushda O'zbekistondan 1,5 milliondan ortiq jangchi qatnashgan.",
+       "answer": "To'g'ri",
+       "explain": "1 million 500 mingdan ortiq."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonga ko'chirilganlarning hammasi kattalar bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ulardan 200 mingi yetim bolalar edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shomahmudovlar oilasi 13 nafar bolani farzandlikka olgan.",
+       "answer": "To'g'ri",
+       "explain": "Turli millatga mansub bolalarni."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sobir Rahimov urushdan keyin Toshkent shahri rahbari bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 1945-yil 26-martda jangda halok bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekiston frontga nechta samolyot yetkazib bergan?",
+       "options": [
+        "280 ta",
+        "2100 ta",
+        "1700 ta",
+        "650 ta"
+       ],
+       "answer": 1,
+       "explain": "2100 samolyot va 1700 dan ortiq motor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nechta o'zbekistonlik \"Sovet Ittifoqi Qahramoni\" bo'lgan?",
+       "options": [
+        "82 nafar",
+        "13 nafar",
+        "500 nafar",
+        "280 nafar"
+       ],
+       "answer": 3,
+       "explain": "280 nafar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aholi mudofaa jamg'armasiga qancha oltin topshirgan?",
+       "options": [
+        "55 kg ga yaqin",
+        "650 kg",
+        "5 tonna",
+        "13 kg"
+       ],
+       "answer": 0,
+       "explain": "55 kg ga yaqin tilla."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urushda qancha o'zbekistonlik halok bo'lgan?",
+       "options": [
+        "60 ming",
+        "1,5 million",
+        "500 mingdan ortiq",
+        "200 ming"
+       ],
+       "answer": 2,
+       "explain": "500 mingdan ortiq."
+      }
+     ],
+     "id": "5-41"
+    },
+    {
+     "n": 42,
+     "title": "Bir yodgorlik tarixi",
+     "text": [
+      "Urush yillarida dushman bosib olishi mumkin bo'lgan hududlardan bir milliondan ortiq kishi, shu jumladan 200 ming bola O'zbekistonga keltirildi. O'zbek xalqi ularni o'z farzandidek kutib oldi.",
+      "## Kitobdagi bir hikoya",
+      "Yozuvchi Rahmat Fayziyning \"Hazrati inson\" kitobida shunday voqea bor. Toshkent vokzaliga yetim bolalar olib kelinganda, maydon odamlar bilan to'lib ketadi. Mahkam aka va Bahriniso opa ham bitta bolani asrab olish niyatida keladi. Odamlar orasida turli millatdagi bolalarni bag'riga olish qarindoshga, do'stga mehr ko'rsatish bilan barobar ekani haqida gap boradi. Mahkam aka bolalar uyida Vitya ismli sepkilli bolani tanlab, uyiga olib ketadi. Vitya yo'lda poyezd bombardimon qilinib, do'sti halok bo'lganini aytib beradi. Uyda Bahriniso opa uni yuvintirib, ovqatlantiradi. Bola ularni \"dada\" va \"oyi\" deb atashga ruxsat so'raydi va uni hech qachon haydamasliklariga ishonch hosil qilgach, ularning bag'riga otiladi.",
+      "Bu hikoya urush yetimlari hayotidan bir sahifa, xolos. Mahkam aka va Bahriniso opaga o'xshagan saxovatli insonlar juda ko'p bo'lgan, hech bir bola mehrdan chetda qolmagan.",
+      "## \"Xalqlar do'stligi\" yodgorligi",
+      "Toshkentdagi \"Xalqlar do'stligi\" maydonida o'zbek xalqining insonparvarligi ramzi bo'lgan yodgorlik o'rnatilgan. U 1942-yilda O'zbekistonga keltirilgan 13 yetimni farzandlikka olgan Shomahmudovlar oilasi sharafiga bunyod etilgan. Oila boshlig'i Shoahmad Shomahmudov (1890–1970) va uning rafiqasi Bahriniso Akramova (1903–1987) temirchilik artelida ishlagan. Ular bolalarga o'z familiyasini va o'zbekcha ismlar berib, turli millat farzandlarini bir oila qilib tarbiyalagan."
+     ],
+     "terms": [
+      [
+       "Bag'rikenglik",
+       "boshqalarni mehr bilan qabul qilish fazilati"
+      ],
+      [
+       "Artel",
+       "hamkorlikdagi hunarmandlar birlashmasi"
+      ],
+      [
+       "Saxovat",
+       "saxiylik, himmat"
+      ]
+     ],
+     "dates": [
+      [
+       "1942-yil",
+       "Shomahmudovlar 13 yetimni farzandlikka oldi"
+      ]
+     ],
+     "people": [
+      [
+       "Shoahmad Shomahmudov",
+       "13 yetimni asrab olgan temirchi (1890–1970)"
+      ],
+      [
+       "Bahriniso Akramova",
+       "uning rafiqasi (1903–1987)"
+      ],
+      [
+       "Rahmat Fayziy",
+       "yozuvchi, \"Hazrati inson\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonga 200 ming bola ko'chirib keltirilgan.",
+       "answer": "To'g'ri",
+       "explain": "Bir milliondan ortiq ko'chirilganlar orasida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Hazrati inson\" kitobini Abdulla Qodiriy yozgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Kitob muallifi — yozuvchi Rahmat Fayziy."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shomahmudovlar oilasi temirchilik artelida ishlagan.",
+       "answer": "To'g'ri",
+       "explain": "Shoahmad Shomahmudov va Bahriniso Akramova."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vitya keyinchalik mashhur olim bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Vityaning keyingi hayoti haqida matnda ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hikoyada Mahkam aka qaysi bolani asrab olgan?",
+       "options": [
+        "Seryoja",
+        "Vitya",
+        "Vova",
+        "Shuhrat"
+       ],
+       "answer": 1,
+       "explain": "Sepkilli bola Vitya."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Xalqlar do'stligi\" yodgorligi kimlar sharafiga qurilgan?",
+       "options": [
+        "Shomahmudovlar oilasi",
+        "Sobir Rahimov",
+        "Yo'ldosh Oxunboboyev",
+        "Rahmat Fayziy"
+       ],
+       "answer": 0,
+       "explain": "13 yetimni asragan Shomahmudovlar oilasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shomahmudovlar asrab olgan bolalar qaysi yili keltirilgan?",
+       "options": [
+        "1945-yilda",
+        "1939-yilda",
+        "1942-yilda",
+        "1950-yilda"
+       ],
+       "answer": 2,
+       "explain": "1942-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shomahmudovlar asrab olgan bolalarga nima berishgan?",
+       "options": [
+        "Faqat yotoqxona",
+        "Harbiy unvon",
+        "Yangi pasport va pul",
+        "O'z familiyasi va o'zbekcha ism"
+       ],
+       "answer": 3,
+       "explain": "O'z familiyasini va o'zbekcha ismlar berishgan."
+      }
+     ],
+     "id": "5-42"
+    }
+   ]
+  },
+  {
+   "title": "X bob. Jahonda tinchlik va hamkorlik uchun kurash",
+   "topics": [
+    {
+     "n": 43,
+     "title": "Birlashgan Millatlar Tashkiloti (BMT)",
+     "text": [
+      "1945-yil avgustida, urush hali tugamagan paytda, AQSh o'z kuchini namoyish etish uchun Yaponiyaning Xirosima (6-avgust) va Nagasaki (9-avgust) shaharlariga atom bombasi tashladi. Atom bombasining zarb to'lqini binolarni ag'daradi, nurlanishi (radiatsiya) havo, suv va tuproqni uzoq yillar zaharlaydi, minglab odamlar halok bo'ladi.",
+      "## Sadako hikoyasi",
+      "Xirosima yaqinida yashagan Sadako Sasaki portlash paytida ikki yoshda edi. Tanasi kuymagan bo'lsa ham, to'qqiz yildan so'ng u nurlanish tufayli qon saratoniga chalindi. Yaponlar qog'ozdan ming dona turna yasagan bemor tuzaladi, deb ishonardi. Sadako turna yasashga kirishdi, ammo 644 tasini yasab ulgurdi. Sinfdoshlari qolgan 356 tasini yasab, uni turnalar bilan birga dafn etdi. Yapon bolalari uch yil pul yig'ib, Xirosimadagi Tinchlik xiyobonida \"Bolalar tinchlik haykali\"ni o'rnatdi.",
+      "## BMTning tuzilishi",
+      "Yangi urush avvalgisidan ham dahshatli bo'lishi mumkinligini tushungan davlat arboblari tinchlikni saqlovchi xalqaro tashkilot tuzishga ahd qildi. 1945-yil 24-oktabrda Birlashgan Millatlar Tashkiloti tuzildi. Uning maqsadlari: dunyoda tinchlikni ta'minlash, xalqlar do'stligini rivojlantirish, ocharchilik, kasallik va savodsizlikka qarshi birga kurashish, ekologik halokatning oldini olish, inson huquqlarini hurmat qilish.",
+      "BMT qarorgohi Nyu-York shahrida, unga Bosh kotib rahbarlik qiladi. Tinchlikka xavf solgan vaziyatni BMT muhokama qilib, choralar ko'radi. Bugun 200 ga yaqin davlat BMT a'zosi. O'zbekiston 1992-yil 2-martda BMTga qabul qilinib, xalqaro hamjamiyatning teng huquqli a'zosiga aylandi."
+     ],
+     "terms": [
+      [
+       "Atom bombasi",
+       "eng dahshatli ommaviy qirg'in quroli"
+      ],
+      [
+       "Radiatsiya",
+       "atom portlashidan tarqaladigan zararli nur"
+      ],
+      [
+       "Bosh kotib",
+       "BMT rahbari"
+      ]
+     ],
+     "dates": [
+      [
+       "1945-yil 6- va 9-avgust",
+       "Xirosima va Nagasakiga atom bombasi tashlandi"
+      ],
+      [
+       "1945-yil 24-oktabr",
+       "BMT tuzildi"
+      ],
+      [
+       "1992-yil 2-mart",
+       "O'zbekiston BMTga qabul qilindi"
+      ]
+     ],
+     "people": [
+      [
+       "Sadako Sasaki",
+       "atom bombasi qurboni bo'lgan yapon qizchasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Atom bombasi Xirosima va Nagasaki shaharlariga tashlangan.",
+       "answer": "To'g'ri",
+       "explain": "1945-yil 6- va 9-avgustda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sadako 1000 dona turnaning hammasini o'zi yasab ulgurgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 644 tasini yasagan; qolgan 356 tasini sinfdoshlari yasagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "BMT qarorgohi Nyu-Yorkda joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "AQShning Nyu-York shahrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "BMTning birinchi Bosh kotibi yapon bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Bosh kotiblar haqida matnda ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "BMT qachon tuzilgan?",
+       "options": [
+        "1945-yil 9-may",
+        "1946-yil 2-mart",
+        "1945-yil 24-oktabr",
+        "1992-yil 2-mart"
+       ],
+       "answer": 2,
+       "explain": "1945-yil 24-oktabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekiston BMTga qachon qabul qilingan?",
+       "options": [
+        "1991-yil 1-sentabr",
+        "1945-yil 24-oktabr",
+        "1994-yil",
+        "1992-yil 2-mart"
+       ],
+       "answer": 3,
+       "explain": "1992-yil 2-mart."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sadako nima sababdan kasallangan?",
+       "options": [
+        "Ochlikdan",
+        "Yuqumli kasallikdan",
+        "Atom bombasi nurlanishidan",
+        "Jarohatdan"
+       ],
+       "answer": 2,
+       "explain": "Nurlanish asorati — qon saratoni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Quyidagilardan qaysi biri BMT maqsadlariga kirmaydi?",
+       "options": [
+        "Tinchlikni ta'minlash",
+        "Yangi mustamlakalar tashkil etish",
+        "Savodsizlikka qarshi kurash",
+        "Inson huquqlarini hurmat qilish"
+       ],
+       "answer": 1,
+       "explain": "BMT tinchlik va hamkorlik uchun tuzilgan."
+      }
+     ],
+     "id": "5-43"
+    },
+    {
+     "n": 44,
+     "title": "BMT va dunyo bolalari",
+     "text": [
+      "BMT dunyo bolalari haqida ham g'amxo'rlik qiladi. Urushning bolalarga solgan fojialarini yengillatish uchun 1946-yilda Bolalarga yordam ko'rsatish xalqaro jamg'armasi — YUNISEF tuzildi. U avval urushdan eng ko'p jabr ko'rgan Yevropa bolalariga, keyin Osiyo, Afrika va Janubiy Amerika bolalariga yordam bera boshladi. 1965-yilda YUNISEF Nobel tinchlik mukofoti bilan taqdirlandi.",
+      "## YUNISEF ishi",
+      "Ko'p mamlakatlarda bolalar o'limi yuqori, millionlab bolalar to'yib ovqatlanmaydi, 130 milliondan ortiq bola maktabga bormaydi. Shuning uchun YUNISEF bolalarni xavfli kasalliklarga qarshi emlaydi, toza ichimlik suvi bilan ta'minlaydi, ochlik va savodsizlikka qarshi kurashadi, ko'zi ojiz bo'lib qolishga olib keluvchi A vitamini tanqisligining oldini oladi. U har yili 3 million bolaning hayotini saqlab qoladi. Tashkilotga 140 dan ortiq davlat a'zo, O'zbekiston 1994-yilda qo'shilgan.",
+      "## Bola huquqlari",
+      "1989-yilda BMT \"Bola huquqlari to'g'risida\"gi konvensiyani qabul qildi: 18 yoshgacha bo'lgan har kim bola hisoblanadi; davlatlar bolalarning yashashi, sog'lom o'sishi va ta'lim olishini ta'minlashi shart; bolalarni arzon ishchi kuchi sifatida ishlatish va askarlikka olish taqiqlanadi. O'zbekiston ham konvensiyaga qo'shilgan va 2007-yilda \"Bola huquqlarining kafolatlari to'g'risida\"gi qonunni qabul qilgan.",
+      "## Tabrik xatlari",
+      "YUNISEF mablag'i a'zo davlatlar badali, xayriya va tabrik ochiqxatlari sotuvidan yig'iladi. Bu an'ana 1949-yilda boshlangan: yordam olgan chexiyalik yetti yoshli Yitka Samkova jamg'armaga minnatdorlik bildirib rangli rasm chizgan. Rasmlar xodimlarga shunchalik yoqqanki, ular asosida ochiqxatlar chiqarib, butun dunyoda sota boshlashgan."
+     ],
+     "terms": [
+      [
+       "Vaksina",
+       "kasallikdan himoyalanish uchun emlashda ishlatiladigan dori"
+      ],
+      [
+       "Jamg'arma",
+       "muayyan maqsadda yordam beruvchi tashkilot"
+      ],
+      [
+       "Konvensiya",
+       "maxsus masala bo'yicha xalqaro shartnoma"
+      ]
+     ],
+     "dates": [
+      [
+       "1946-yil",
+       "YUNISEF tuzildi"
+      ],
+      [
+       "1949-yil",
+       "Tabrik ochiqxatlari an'anasi boshlandi"
+      ],
+      [
+       "1965-yil",
+       "YUNISEF Nobel mukofotini oldi"
+      ],
+      [
+       "1989-yil",
+       "Bola huquqlari konvensiyasi qabul qilindi"
+      ]
+     ],
+     "people": [
+      [
+       "Yitka Samkova",
+       "chexiyalik qizcha, ilk YUNISEF ochiqxatlari rasmlari muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "YUNISEF 1946-yilda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "Bolalarga yordam ko'rsatish xalqaro jamg'armasi sifatida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Konvensiyaga ko'ra 16 yoshgacha bo'lganlar bola hisoblanadi.",
+       "answer": "Noto'g'ri",
+       "explain": "18 yoshgacha bo'lgan fuqarolar bola hisoblanadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "YUNISEF 1965-yilda Nobel mukofotini olgan.",
+       "answer": "To'g'ri",
+       "explain": "Dunyo bolalariga ko'rsatgan yordami uchun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yitka Samkova keyinchalik YUNISEF rahbari bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Bu haqda matnda ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekiston YUNISEFga qachon a'zo bo'lgan?",
+       "options": [
+        "1992-yilda",
+        "1989-yilda",
+        "1994-yilda",
+        "2007-yilda"
+       ],
+       "answer": 2,
+       "explain": "1994-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Bola huquqlari to'g'risida\"gi konvensiya qachon qabul qilingan?",
+       "options": [
+        "1946-yilda",
+        "1965-yilda",
+        "1989-yilda",
+        "2007-yilda"
+       ],
+       "answer": 2,
+       "explain": "1989-yilda BMT tomonidan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "YUNISEF har yili nechta bolaning hayotini saqlab qoladi?",
+       "options": [
+        "130 million",
+        "140 ming",
+        "3 million",
+        "1 million"
+       ],
+       "answer": 2,
+       "explain": "Yiliga 3 million bola."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tabrik ochiqxatlari an'anasi kimning rasmlaridan boshlangan?",
+       "options": [
+        "Sadako Sasaki",
+        "Yitka Samkova",
+        "Tidzuko",
+        "Bahriniso Akramova"
+       ],
+       "answer": 1,
+       "explain": "Chexiyalik 7 yoshli Yitka Samkova."
+      }
+     ],
+     "id": "5-44"
+    }
+   ]
+  },
+  {
+   "title": "XI bob. O'zbekiston mustaqil taraqqiyot yo'lida",
+   "topics": [
+    {
+     "n": 45,
+     "title": "O'zbekiston davlat mustaqilligining qo'lga kiritilishi",
+     "text": [
+      "O'zbekiston Sovet Ittifoqi tarkibida mustamlaka edi. XX asrning 80-yillarida Ittifoq inqirozga yuz tutdi, xalqlarning mustaqillik uchun kurashi bu inqirozni chuqurlashtirdi. Shunday paytda 1989-yil 23-iyunda respublikaga Islom Karimov rahbar bo'ldi.",
+      "## Birinchi Prezident",
+      "1990-yil 24-martda O'zbekistonda birinchi marta prezidentlik lavozimi ta'sis etildi va Islom Karimov Prezident etib saylandi. \"Prezident\" lotincha so'z bo'lib, \"oldinda o'tiruvchi\" degani; u ma'lum muddatga saylanadigan davlat boshlig'idir. 1990-yilda \"Mustaqillik Deklaratsiyasi\" qabul qilindi.",
+      "## Mustaqillik e'lon qilindi",
+      "1991-yil avgustida Ittifoq rahbarlari uni kuch bilan saqlab qolishga urindi, ammo muvaffaqiyatsiz. 31-avgustda Oliy Kengash \"O'zbekiston Respublikasining Davlat mustaqilligi asoslari to'g'risida\"gi qonunni qabul qildi, 1-sentabr Mustaqillik kuni deb belgilandi. Dunyo xaritasida yangi davlat paydo bo'ldi. 1991-yil 29-dekabrda Islom Karimov muqobillik asosida — bir necha nomzod ichidan — mustaqil O'zbekiston Prezidenti etib saylandi.",
+      "## Davlat ramzlari",
+      "Ramzlar davlatni dunyoga tanitadi va xalqning o'tmishi, orzularini aks ettiradi. Davlat bayrog'i 1991-yil 18-noyabrda, gerbi 1992-yil 2-iyulda, madhiyasi 1992-yil 10-dekabrda tasdiqlandi. Mustaqillik bilan Qoraqalpog'istonga O'zbekiston tarkibidagi respublika maqomi berildi; u o'z Konstitutsiyasi va ramzlariga ega. O'zbeklar va qoraqalpoqlar asrlar davomida og'a-inidek yashab kelgan."
+     ],
+     "terms": [
+      [
+       "Prezident",
+       "ma'lum muddatga saylanadigan davlat boshlig'i"
+      ],
+      [
+       "Gerb",
+       "davlat muhri, pul va hujjatlardagi farqli belgi"
+      ],
+      [
+       "Bayroq",
+       "davlat mustaqilligining asosiy ramzi"
+      ],
+      [
+       "Muqobillik",
+       "lavozimga nomzodlarning ikkitadan kam bo'lmasligi"
+      ]
+     ],
+     "dates": [
+      [
+       "1990-yil 24-mart",
+       "Islom Karimov Prezident etib saylandi"
+      ],
+      [
+       "1991-yil 31-avgust",
+       "Davlat mustaqilligi to'g'risidagi qonun qabul qilindi"
+      ],
+      [
+       "1991-yil 1-sentabr",
+       "Mustaqillik kuni"
+      ],
+      [
+       "1991-yil 18-noyabr",
+       "Davlat bayrog'i tasdiqlandi"
+      ],
+      [
+       "1992-yil 2-iyul",
+       "Davlat gerbi tasdiqlandi"
+      ],
+      [
+       "1992-yil 10-dekabr",
+       "Davlat madhiyasi tasdiqlandi"
+      ]
+     ],
+     "people": [
+      [
+       "Islom Karimov",
+       "O'zbekistonning Birinchi Prezidenti (1938–2016)"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Prezidentlik lavozimi O'zbekistonda 1990-yil 24-martda ta'sis etilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shu kuni Islom Karimov Prezident etib saylangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mustaqillik kuni 31-avgust deb belgilangan.",
+       "answer": "Noto'g'ri",
+       "explain": "31-avgustda qonun qabul qilingan; Mustaqillik kuni — 1-sentabr."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qoraqalpog'iston o'z Konstitutsiyasi va ramzlariga ega.",
+       "answer": "To'g'ri",
+       "explain": "U O'zbekiston tarkibidagi respublika."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Davlat madhiyasi matnini Islom Karimov yozgan.",
+       "answer": "Berilmagan",
+       "explain": "Madhiya muallifi matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Prezident\" so'zi nimani anglatadi?",
+       "options": [
+        "Xalq vakili",
+        "Bosh qo'mondon",
+        "Qonun chiqaruvchi",
+        "Oldinda o'tiruvchi"
+       ],
+       "answer": 3,
+       "explain": "Lotincha: oldinda o'tiruvchi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Davlat bayrog'i qachon tasdiqlangan?",
+       "options": [
+        "1992-yil 2-iyul",
+        "1992-yil 10-dekabr",
+        "1991-yil 18-noyabr",
+        "1991-yil 1-sentabr"
+       ],
+       "answer": 2,
+       "explain": "Bayroq — 1991-yil 18-noyabr; gerb — 1992-yil 2-iyul; madhiya — 1992-yil 10-dekabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Islom Karimov mustaqil O'zbekiston Prezidenti etib qachon saylangan?",
+       "options": [
+        "1990-yil 24-mart",
+        "1989-yil 23-iyun",
+        "1992-yil 2-iyul",
+        "1991-yil 29-dekabr"
+       ],
+       "answer": 3,
+       "explain": "1991-yil 29-dekabrda, muqobillik asosida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Muqobillik\" nimani bildiradi?",
+       "options": [
+        "Lavozimga kamida ikki nomzod bo'lishi",
+        "Saylovsiz tayinlash",
+        "Bir umrga saylash",
+        "Faqat bitta nomzod"
+       ],
+       "answer": 0,
+       "explain": "Nomzodlar ikkitadan kam bo'lmasligi."
+      }
+     ],
+     "id": "5-45"
+    },
+    {
+     "n": 46,
+     "title": "O'zbekiston iqtisodiyotidagi yutuqlar",
+     "text": [
+      "Sovet davrida O'zbekiston Ittifoqni paxta bilan ta'minlardi va o'ziga kerakli g'allaning asosiy qismini paxta evaziga olardi. Ittifoq parchalangach, aloqalar uzilib, respublikada atigi bir haftalik g'alla zaxirasi qolgan kunlar ham bo'ldi.",
+      "## G'alla mustaqilligi",
+      "Islom Karimov tashabbusi bilan g'alla mustaqilligiga erishish qarori qabul qilindi: paxta maydonlari qisqartirilib, bo'shagan yerlarga g'alla ekildi va hosildorlik oshirildi. 2003-yilda O'zbekiston g'alla mustaqilligiga erishdi — 5,1 million tonna g'alla yetishtirildi, bu 1991-yildagidan 5,5 baravar ko'p edi. 2007-yilda qishloq xo'jaligida fermer xo'jaliklari to'la qaror topdi, g'allani eksport qilish imkoni paydo bo'ldi. 2019-yilda 8 million tonnadan ortiq g'alla olindi.",
+      "## Paxta — oq oltin",
+      "O'zbekiston paxta yetishtirish va eksport qilishda dunyoda yetakchilar qatorida. Bir tonna paxtadan o'rtacha 320–350 kg tola olinadi, undan 3500 kv. metr gazlama to'qish mumkin; yana 620 kg chigit chiqadi, undan moy, kunjara va boshqa mahsulotlar olinadi. O'zbek paxtasi tolasi sifatli bo'lgani uchun jahonda talab katta; Toshkentda \"Xalqaro O'zbekiston paxta yarmarkasi\" an'anaga aylangan.",
+      "## Zamonaviy sanoat",
+      "Sanoatsiz iqtisodiyot rivojlanmaydi: elektr energiyasi bo'lmasa korxonalar to'xtaydi, mashinasozlik bo'lmasa qishloq texnikasi va avtomobil yaratilmaydi, kimyo sanoatisiz o'g'it va zararkunandalarga qarshi vositalar bo'lmaydi. Buning uchun yangicha fikrlaydigan yosh mutaxassislar kerak; shu maqsadda \"Vatan iftixorlari\" uyushmasini tuzish taklif qilingan."
+     ],
+     "terms": [
+      [
+       "Iqtisodiyot",
+       "aholini zarur narsalar bilan ta'minlovchi xo'jalik, ishlab chiqarish"
+      ],
+      [
+       "Eksport",
+       "mahsulotni chet elga sotish"
+      ],
+      [
+       "Yarmarka",
+       "mahsulotlar ko'rgazmasi va savdosi"
+      ],
+      [
+       "Chigit",
+       "paxta urug'i"
+      ]
+     ],
+     "dates": [
+      [
+       "2003-yil",
+       "G'alla mustaqilligiga erishildi"
+      ],
+      [
+       "2007-yil",
+       "Fermer xo'jaliklari to'la qaror topdi"
+      ],
+      [
+       "2019-yil",
+       "8 mln tonnadan ortiq g'alla yetishtirildi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston 2003-yilda g'alla mustaqilligiga erishgan.",
+       "answer": "To'g'ri",
+       "explain": "Shu yili 5,1 mln tonna g'alla yetishtirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "G'alla mustaqilligi uchun paxta maydonlari kengaytirilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Paxta maydonlari qisqartirilib, o'rniga g'alla ekilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fermer xo'jaliklari 2007-yilda to'la qaror topgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu g'allani eksport qilishga imkon yaratgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2019-yilda O'zbekiston paxta yetishtirishda dunyoda birinchi o'rinni olgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda faqat \"yetakchi o'rinlarda\" deyilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2003-yilda qancha g'alla yetishtirilgan?",
+       "options": [
+        "8 million tonna",
+        "5,1 million tonna",
+        "3 million tonna",
+        "620 ming tonna"
+       ],
+       "answer": 1,
+       "explain": "5 mln 100 ming tonna."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bir tonna paxtadan o'rtacha qancha tola olinadi?",
+       "options": [
+        "620 kg",
+        "110 kg",
+        "3500 kg",
+        "320–350 kg"
+       ],
+       "answer": 3,
+       "explain": "320–350 kg tola, 620 kg chigit."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ittifoq parchalangach, eng og'ir paytda g'alla zaxirasi qancha vaqtga yetardi?",
+       "options": [
+        "Bir haftaga",
+        "Bir oyga",
+        "Bir yilga",
+        "Bir kunga"
+       ],
+       "answer": 0,
+       "explain": "Atigi bir haftalik zaxira qolgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kimyo sanoati qishloq xo'jaligiga nima beradi?",
+       "options": [
+        "Traktor va kombaynlar",
+        "Mineral o'g'it va zararkunandalarga qarshi vositalar",
+        "Elektr energiyasi",
+        "Gazlama"
+       ],
+       "answer": 1,
+       "explain": "O'g'itlar hosildorlikni oshiradi."
+      }
+     ],
+     "id": "5-46"
+    },
+    {
+     "n": 47,
+     "title": "Ma'naviy-ma'rifiy yuksalish",
+     "text": [
+      "Qadriyat — insonlar uchun qadrli va qimmatli bo'lgan barcha narsalar. Ular avloddan avlodga meros bo'lib o'tadi va boyib boradi. Mustamlaka yillarida ko'plab qadriyatlarimiz kamsitildi, mustaqillikdan so'ng esa ular tiklana boshladi.",
+      "## Davlat tili",
+      "1989-yil 21-oktabrda o'zbek tiliga davlat tili maqomi berildi. Ammo bu qonun uzoq vaqt to'la bajarilmagani uchun 2019-yil 21-oktabrda Prezident farmoni qabul qilinib, 21-oktabr \"O'zbek tili bayrami kuni\" deb belgilandi. Asosiy e'tibor tilning sofligi, boyishi va nutq madaniyatiga qaratildi.",
+      "## Navro'z va diniy bayramlar",
+      "Navro'z — qadimiy bayram; qadimda u kunlarda hatto urushlar to'xtatilgan, dehqonchilik ishlari ham shu paytda boshlangan. Sovet davrida u \"eskilik sarqiti\" deb taqiqlangan edi. 1990-yildan Navro'z qayta tiklandi, 21-mart milliy bayram va dam olish kuni bo'ldi. 1991-yildan Qurbon hayiti, 1992-yildan Ramazon hayitining birinchi kuni dam olish kuni qilindi; Qur'on ma'nolari va hadislar o'zbek tilida nashr etildi.",
+      "## Bag'rikenglik va totuvlik",
+      "Diniy bag'rikenglik — Vatani bir, e'tiqodi har xil fuqarolarning bir-birining dinini hurmat qilishi. O'zbekistonda 16 diniy konfessiyaga mansub tashkilotlar faoliyat yuritadi va ular qonun oldida teng. Mamlakatda 130 dan ortiq millat va elat vakillari yashaydi. Maktablarda o'zbek tilidan tashqari yana 6 tilda ta'lim beriladi, darsliklar 7 tilda nashr etiladi; millatlar o'z milliy-madaniy markazlarini tuzishi mumkin."
+     ],
+     "terms": [
+      [
+       "Qadriyat",
+       "insonlar uchun qadrli, qimmatli bo'lgan narsalar"
+      ],
+      [
+       "Diniy bag'rikenglik",
+       "turli e'tiqoddagilarning bir-birini hurmat qilishi"
+      ],
+      [
+       "Hadis ilmi",
+       "Payg'ambar so'zlari va ko'rsatmalarini to'plash va saralash ilmi"
+      ]
+     ],
+     "dates": [
+      [
+       "1989-yil 21-oktabr",
+       "O'zbek tiliga davlat tili maqomi berildi"
+      ],
+      [
+       "1990-yil",
+       "Navro'z qayta tiklandi"
+      ],
+      [
+       "2019-yil 21-oktabr",
+       "\"O'zbek tili bayrami kuni\" belgilandi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbek tiliga davlat tili maqomi 1989-yil 21-oktabrda berilgan.",
+       "answer": "To'g'ri",
+       "explain": "Birinchi Prezident tashabbusi bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sovet davrida Navro'z davlat bayrami bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U \"eskilik sarqiti\" deb taqiqlangan, 1990-yilda tiklangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonda 130 dan ortiq millat vakillari yashaydi.",
+       "answer": "To'g'ri",
+       "explain": "130 dan ortiq millat va elat."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qadimda Navro'z kunlari bozorlar yopilgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda urushlar to'xtatilgani aytilgan, bozorlar haqida emas."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"O'zbek tili bayrami kuni\" qaysi sana?",
+       "options": [
+        "21-oktabr",
+        "21-mart",
+        "1-sentabr",
+        "8-dekabr"
+       ],
+       "answer": 0,
+       "explain": "21-oktabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Maktablarda o'zbek tilidan tashqari yana nechta tilda ta'lim beriladi?",
+       "options": [
+        "16 ta",
+        "3 ta",
+        "130 ta",
+        "6 ta"
+       ],
+       "answer": 3,
+       "explain": "Qoraqalpoq, rus, tojik, turkman, qozoq va qirg'iz tillarida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekistonda nechta diniy konfessiya tashkilotlari faoliyat yuritadi?",
+       "options": [
+        "6 ta",
+        "130 ta",
+        "7 ta",
+        "16 ta"
+       ],
+       "answer": 3,
+       "explain": "16 diniy e'tiqodga mansub tashkilotlar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Navro'z qaysi yildan qayta tiklangan?",
+       "options": [
+        "1991-yildan",
+        "1990-yildan",
+        "1989-yildan",
+        "2019-yildan"
+       ],
+       "answer": 1,
+       "explain": "1990-yildan, 21-mart dam olish kuni."
+      }
+     ],
+     "id": "5-47"
+    },
+    {
+     "n": 48,
+     "title": "O'zbekiston va jahon",
+     "text": [
+      "O'zbekiston mustaqilligini dunyo davlatlari birin-ketin tan oldi va mamlakat ular bilan teng huquqli hamkorlik boshladi. Bugun 100 dan ortiq davlat bilan aloqalar o'rnatilgan, ular orasida Rossiya, Xitoy, Janubiy Koreya, Yaponiya va AQSh kabi yirik davlatlar bor.",
+      "## Rossiya, Xitoy va Koreya",
+      "Rossiya bilan ittifoqchilik munosabatlari to'g'risida shartnoma imzolangan, Rossiya eng yirik savdo hamkorimiz. Xitoy bilan hamkorlikda qo'shma korxonalar tashkil etilgan, ularning mahsulotlari chet elga ham sotiladi. Janubiy Koreyaning \"DAEWOO\" kompaniyasi bilan Asaka shahrida avtomobil zavodi qurildi; 1996-yil 26-martda birinchi avtomobil ishlab chiqarilib, O'zbekiston avtomobil ishlab chiqaruvchi 28-davlatga aylandi.",
+      "## Yaponiya va AQSh",
+      "O'zbekiston 2030-yilgacha dunyoning rivojlangan 50 davlati qatoriga kirishni maqsad qilgan, shuning uchun yuksak texnologiyali Yaponiya bilan aloqalar muhim. 2019-yil 17–20-dekabrda Prezident Shavkat Mirziyoyev Yaponiyaga tarixiy tashrif buyurdi. Yaponiyaning 30 ga yaqin olimi Nobel mukofotini olgan, ulardan 6 nafari Nagoya universitetidan. Prezidentimiz shu universitetga ham bordi va faxriy doktor unvonini oldi; u yerda 30 nafar o'zbekistonlik yosh o'qiydi. 2018-yilda Prezident AQShga tashrif buyurib, hamkorlikni yangi bosqichga ko'tarish bo'yicha muzokaralar o'tkazdi. Qo'shni Tojikiston, Qirg'iziston, Qozog'iston, Turkmaniston va Afg'oniston bilan ham munosabatlar rivojlantirilmoqda."
+     ],
+     "terms": [
+      [
+       "Korporatsiya",
+       "yirik hissadorlik jamiyati"
+      ],
+      [
+       "Qo'shma korxona",
+       "ikki yoki undan ortiq davlat sheriklari birga tuzgan korxona"
+      ],
+      [
+       "Nobel mukofoti",
+       "Alfred Nobel vasiyati bilan ta'sis etilgan xalqaro mukofot"
+      ]
+     ],
+     "dates": [
+      [
+       "1996-yil 26-mart",
+       "Asakada birinchi avtomobil ishlab chiqarildi"
+      ],
+      [
+       "2018-yil",
+       "Prezidentning AQShga tashrifi"
+      ],
+      [
+       "2019-yil 17–20-dekabr",
+       "Prezidentning Yaponiyaga tashrifi"
+      ]
+     ],
+     "people": [
+      [
+       "Alfred Nobel",
+       "shvetsiyalik ixtirochi, dinamitni ixtiro qilgan"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston 100 dan ortiq davlat bilan hamkorlik qiladi.",
+       "answer": "To'g'ri",
+       "explain": "Rossiya, Xitoy, Koreya, Yaponiya, AQSh va boshqalar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Asakadagi avtomobil zavodi Yaponiya bilan hamkorlikda qurilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Janubiy Koreyaning \"DAEWOO\" kompaniyasi bilan qurilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Prezident Sh. Mirziyoyev Nagoya universitetining faxriy doktori bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "2019-yilgi tashrif chog'ida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Asakada yiliga 1 million avtomobil ishlab chiqariladi.",
+       "answer": "Berilmagan",
+       "explain": "Ishlab chiqarish hajmi matnda berilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Asakada birinchi avtomobil qachon ishlab chiqarilgan?",
+       "options": [
+        "1991-yil 1-sentabr",
+        "2019-yil 17-dekabr",
+        "1992-yil 2-mart",
+        "1996-yil 26-mart"
+       ],
+       "answer": 3,
+       "explain": "1996-yil 26-mart."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekiston nechanchi avtomobil ishlab chiqaruvchi davlat bo'lgan?",
+       "options": [
+        "50-davlat",
+        "28-davlat",
+        "6-davlat",
+        "100-davlat"
+       ],
+       "answer": 1,
+       "explain": "28-davlat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekistonning eng yirik savdo hamkori qaysi davlat?",
+       "options": [
+        "Xitoy",
+        "Rossiya",
+        "Yaponiya",
+        "AQSh"
+       ],
+       "answer": 1,
+       "explain": "Rossiya Federatsiyasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekiston qaysi yilgacha rivojlangan 50 davlat qatoriga kirishni maqsad qilgan?",
+       "options": [
+        "2021-yilgacha",
+        "2030-yilgacha",
+        "2050-yilgacha",
+        "2003-yilgacha"
+       ],
+       "answer": 1,
+       "explain": "2030-yilgacha."
+      }
+     ],
+     "id": "5-48"
+    }
+   ]
+  },
+  {
+   "title": "XII bob. Dunyo xalqlari XXI asrda",
+   "topics": [
+    {
+     "n": 49,
+     "title": "Dunyo xavfsizligiga tahdid",
+     "text": [
+      "Bugun insoniyat tinchligiga mintaqaviy mojarolar, xalqaro terrorchilik, diniy ekstremizm va ekologik muammolar xavf solmoqda. Islom Karimov 1997-yildayoq \"O'zbekiston XXI asr bo'sag'asida\" asarida bu xavflar haqida ogohlantirgan edi.",
+      "## Mintaqaviy mojarolar",
+      "Mintaqaviy mojaro — biror hududdagi davlatlar o'rtasidagi nizo yoki bir davlat ichidagi fuqarolar urushi. Qo'shnimiz Afg'oniston xalqi 40 yildan ortiq tinchlik ko'rmadi. Bunday mojarolar qo'shnilar tinchligiga xavf soladi, qochoqlar muammosini tug'diradi, giyohvand moddalar va noqonuniy qurol savdosini ko'paytiradi.",
+      "## Terrorchilik va ekstremizm",
+      "Terrorchilar suiqasd, garovga olish, portlatish va samolyot olib qochish kabi jinoyatlar sodir etadi. 2001-yil 11-sentabrda ular egallagan samolyotlar Nyu-Yorkdagi Savdo markazi osmono'par binolarini vayron qildi, minglab kishi halok bo'ldi. Ekstremizm — maqsadga zo'ravonlik va terror bilan erishish yo'li; uni diniy aqidaparastlik keltirib chiqaradi. Aqidaparastlar 1999-yil 16-fevralda Toshkentda Islom Karimovga suiqasd uyushtirdi, 2005-yilda Andijonda hokimiyat binosini egalladi, ammo xalq ularni qo'llamadi.",
+      "## Orol fojiasi",
+      "Ekologik muammolar orasida O'zbekistonni eng ko'p tashvishga solayotgani — Orol fojiasi. Amudaryo va Sirdaryodan yetarli suv kelmagani sababli bir paytlar dunyodagi to'rtinchi yirik ko'l bo'lgan Orol deyarli qurib qoldi, suvi o'nlab baravar sho'rlandi, hayvonot va o'simlik dunyosi halok bo'ldi. Markaziy Osiyoning besh davlati \"Orolni qutqarish xalqaro jamg'armasi\"ni tuzdi. BMT Bosh kotibi Antonio Guterrish Orol bo'yiga keldi va 2018-yilda BMT rahnamoligida Orol bo'yi uchun maxsus jamg'arma tuzildi."
+     ],
+     "terms": [
+      [
+       "Mintaqaviy mojaro",
+       "biror hududdagi davlatlar nizosi yoki fuqarolar urushi"
+      ],
+      [
+       "Ekstremizm",
+       "maqsadga zo'ravonlik bilan erishish yo'li"
+      ],
+      [
+       "Aqida",
+       "muhokamasiz ishonilishi talab qilinadigan qoidalar"
+      ],
+      [
+       "Ekologiya",
+       "atrof-muhit holati"
+      ]
+     ],
+     "dates": [
+      [
+       "1999-yil 16-fevral",
+       "Toshkentda Prezidentga suiqasd"
+      ],
+      [
+       "2001-yil 11-sentabr",
+       "Nyu-Yorkdagi terror hujumi"
+      ],
+      [
+       "2018-yil",
+       "BMT rahnamoligida Orol bo'yi jamg'armasi tuzildi"
+      ]
+     ],
+     "people": [
+      [
+       "Antonio Guterrish",
+       "BMT Bosh kotibi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Afg'oniston xalqi 40 yildan ortiq urush sharoitida yashagan.",
+       "answer": "To'g'ri",
+       "explain": "Fuqarolar urushi tufayli."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2001-yil 11-sentabr hujumi Londonda sodir bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Hujum AQShning Nyu-York shahrida bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Orol dengizi bir paytlar dunyodagi to'rtinchi yirik ko'l bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Guterrish shunday deb ta'kidlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Orol dengizi 2030-yilgacha to'liq tiklanadi.",
+       "answer": "Noto'g'ri",
+       "explain": "Matnda Orolni avvalgi holiga qaytarib bo'lmasligi aytilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Islom Karimovga suiqasd qachon uyushtirilgan?",
+       "options": [
+        "2001-yil 11-sentabr",
+        "1999-yil 16-fevral",
+        "2005-yil",
+        "1997-yil"
+       ],
+       "answer": 1,
+       "explain": "1999-yil 16-fevralda Toshkentda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Orol fojiasining asosiy sababi nima?",
+       "options": [
+        "Amudaryo va Sirdaryodan yetarli suv kelmagani",
+        "Zilzila",
+        "Dengizga neft to'kilgani",
+        "Iqlimning sovushi"
+       ],
+       "answer": 0,
+       "explain": "Daryolar suvi dengizga yetib bormagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ekstremizm nima?",
+       "options": [
+        "Maqsadga zo'ravonlik va terror bilan erishish yo'li",
+        "Diniy bag'rikenglik",
+        "Tinch namoyish",
+        "Xalqaro savdo"
+       ],
+       "answer": 0,
+       "explain": "Keskin choralar — zo'ravonlik, kuch ishlatish."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Orol bo'yiga kelgan BMT Bosh kotibi kim?",
+       "options": [
+        "Antonio Guterrish",
+        "Islom Karimov",
+        "Sinzo Abe",
+        "Si Szinpin"
+       ],
+       "answer": 0,
+       "explain": "A. Guterrish."
+      }
+     ],
+     "id": "5-49"
+    }
+   ]
+  },
+  {
+   "title": "XIII bob. Yangi O'zbekiston",
+   "topics": [
+    {
+     "n": 50,
+     "title": "Milliy tiklanishdan — milliy yuksalish sari",
+     "text": [
+      "Shavkat Mirziyoyev 1957-yilda Jizzax viloyatida shifokor oilasida tug'ilgan. 1981-yilda Toshkent irrigatsiya va qishloq xo'jaligini mexanizatsiyalash muhandislari institutini tamomlagan, so'ng Jizzax va Samarqand viloyatlari hokimi bo'lgan. 13 yil Bosh vazir lavozimida ishlagan. 2016-yil 2-sentabrda Islom Karimov vafotidan keyin vaqtincha Prezident vazifasini bajargan va 4-dekabrda Prezident etib saylangan.",
+      "## Harakatlar strategiyasi",
+      "1991–2016-yillarda milliy tiklanish amalga oshdi; endi maqsad milliy yuksalish — 10–15 yilda rivojlangan 50 davlat qatoriga kirish va xalq turmushini yuksaltirish. 2017-yilda besh yo'nalishli Harakatlar strategiyasi e'lon qilindi: ishlab chiqarishni ko'paytirish; qonun ustuvorligini ta'minlash; Oliy Majlis va siyosiy partiyalar nufuzini oshirish; aholi farovonligi, ta'lim va sog'liqni saqlashni yaxshilash; xavfsizlik, millatlararo totuvlik va qo'shnilar bilan do'stlikni mustahkamlash.",
+      "## Besh tashabbus",
+      "2019-yilda yoshlarning bo'sh vaqtini mazmunli tashkil etish uchun besh muhim tashabbus ilgari surildi: yoshlarni musiqa, rassomlik, adabiyot va teatrga qiziqtirish; jismoniy chiniqtirish va sport; kompyuter va internetdan samarali foydalanish; kitobxonlikni targ'ib qilish; xotin-qizlarni ish bilan ta'minlash. Ish Toshkent viloyatining Bo'ka tumanidan boshlandi: madaniyat maskanlari ta'mirlandi, sport maydonlari qurildi, maktablar kompyuter bilan ta'minlandi, mahallalarda kutubxonalar ochildi, ayollar uchun tikuvchilik korxonalari qurildi."
+     ],
+     "terms": [
+      [
+       "Strategiya",
+       "uzoq muddatli harakat rejasi"
+      ],
+      [
+       "Qonun ustuvorligi",
+       "hamma — tashkilotlar, amaldorlar va fuqarolar qonunga bo'ysunishi"
+      ],
+      [
+       "Tashabbus",
+       "biror ishni boshlash taklifi"
+      ]
+     ],
+     "dates": [
+      [
+       "2016-yil 4-dekabr",
+       "Sh. Mirziyoyev Prezident etib saylandi"
+      ],
+      [
+       "2017-yil",
+       "Harakatlar strategiyasi e'lon qilindi"
+      ],
+      [
+       "2019-yil",
+       "Besh muhim tashabbus ilgari surildi"
+      ]
+     ],
+     "people": [
+      [
+       "Shavkat Mirziyoyev",
+       "O'zbekiston Prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Shavkat Mirziyoyev 13 yil Bosh vazir bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "2016-yilgacha."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Harakatlar strategiyasi uch yo'nalishdan iborat.",
+       "answer": "Noto'g'ri",
+       "explain": "U besh yo'nalishdan iborat."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Besh tashabbus Bo'ka tumanidan boshlab amalga oshirilgan.",
+       "answer": "To'g'ri",
+       "explain": "Toshkent viloyatining Bo'ka tumanidan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Besh tashabbusning biri chet tillarini o'rganishga bag'ishlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Beshtasi: san'at, sport, kompyuter, kitobxonlik va xotin-qizlar bandligi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sh. Mirziyoyev Prezident etib qachon saylangan?",
+       "options": [
+        "2016-yil 2-sentabr",
+        "2016-yil 4-dekabr",
+        "2017-yil 1-yanvar",
+        "2019-yil 22-dekabr"
+       ],
+       "answer": 1,
+       "explain": "2016-yil 4-dekabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Harakatlar strategiyasi qachon e'lon qilingan?",
+       "options": [
+        "2016-yilda",
+        "2019-yilda",
+        "2021-yilda",
+        "2017-yilda"
+       ],
+       "answer": 3,
+       "explain": "2017-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi biri besh tashabbusga kiradi?",
+       "options": [
+        "Paxta maydonlarini kengaytirish",
+        "Yangi shahar qurish",
+        "Armiyani qisqartirish",
+        "Kitobxonlikni keng targ'ib qilish"
+       ],
+       "answer": 3,
+       "explain": "To'rtinchi tashabbus — kitobxonlik."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Milliy yuksalish\" nimani anglatadi?",
+       "options": [
+        "Mustaqillikni e'lon qilish",
+        "Yangi davlat ramzlarini qabul qilish",
+        "Rivojlangan 50 davlat qatoriga kirish va turmushni yuksaltirish",
+        "Paxta yakkahokimligi"
+       ],
+       "answer": 2,
+       "explain": "10–15 yilda rivojlangan 50 davlat qatoriga kirish."
+      }
+     ],
+     "id": "5-50"
+    },
+    {
+     "n": 51,
+     "title": "Ta'lim-tarbiya — Prezident faoliyatining bosh maqsadi",
+     "text": [
+      "Ta'lim-tarbiyaning asosiy vazifasi — o'zligini anglagan vatanparvar avlodni voyaga yetkazish. O'zlikni anglash \"biz kimmiz, kimlarning avlodimiz?\" degan savoldan boshlanadi. Dunyodagi ko'p xalqlarning o'z davlati yo'q; biz o'z davlatiga ega kam sonli xalqlardan birimiz.",
+      "## Buyuk ajdodlar izdoshlari",
+      "Yurtimiz ikki marta — X–XII va XIV–XV asrlarda Uyg'onish davrini boshdan kechirgan. Xorazmiy, Farg'oniy, Beruniy, Ibn Sino, Imom Buxoriy, Amir Temur, Jaloliddin Manguberdi, Ulug'bek, Navoiy, Bobur kabi allomalar va qahramonlar ajdodlarimizdir. Endi Uchinchi Uyg'onish davriga poydevor qo'yilmoqda.",
+      "## Yangi maktablar",
+      "Rivojlangan 50 davlat qatoriga kirish aholining 60 foizini tashkil etuvchi yoshlarning bilimiga bog'liq. Shu sababli Mirzo Ulug'bek va Muhammad Xorazmiy nomidagi iqtidorli bolalar maktablari, ijod maktablari, xususiy maktablar va Prezident maktablari ochildi. Prezident maktabiga 4-sinfni bitirganlar orasidan tanlov asosida 144 o'quvchi qabul qilindi; ular haftada 5 kun o'qiydi, asosiy o'lchov — dunyoning nufuzli universitetlariga kira olish. 2019-yil 10-sentabrda maktabga kelgan Prezident o'quvchilarni O'zbekistonning \"oltin fondi\" deb atadi. Ogahiy, Ibrat, Hamid Olimjon va Zulfiya, Erkin Vohidov, Abdulla Oripov kabi adiblar nomidagi ijod maktablari ham tashkil etildi."
+     ],
+     "terms": [
+      [
+       "Uyg'onish davri (Renessans)",
+       "ilm-fan va madaniyat gullagan davr"
+      ],
+      [
+       "Iqtidorli",
+       "alohida qobiliyatga ega"
+      ],
+      [
+       "O'zlikni anglash",
+       "o'z xalqi va ajdodlarini bilish, qadrlash"
+      ]
+     ],
+     "dates": [
+      [
+       "X–XII asrlar",
+       "Birinchi Uyg'onish davri"
+      ],
+      [
+       "XIV–XV asrlar",
+       "Ikkinchi Uyg'onish davri"
+      ],
+      [
+       "2019-yil 10-sentabr",
+       "Prezident Prezident maktabiga tashrif buyurdi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Yurtimiz ikki marta Uyg'onish davrini boshidan kechirgan.",
+       "answer": "To'g'ri",
+       "explain": "X–XII va XIV–XV asrlarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Prezident maktabiga 7-sinfni bitirganlar qabul qilinadi.",
+       "answer": "Noto'g'ri",
+       "explain": "4-sinfni bitirganlar orasidan tanlov asosida qabul qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yoshlar mamlakat aholisining 60 foizini tashkil etadi.",
+       "answer": "To'g'ri",
+       "explain": "Matnda shunday deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Prezident maktabi o'quvchilari haftada 6 kun o'qiydi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular haftada 5 kun o'qiydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Prezident maktabiga birinchi qabulda nechta o'quvchi olingan?",
+       "options": [
+        "60 nafar",
+        "30 nafar",
+        "500 nafar",
+        "144 nafar"
+       ],
+       "answer": 3,
+       "explain": "144 nafar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Prezident maktab o'quvchilarini qanday atagan?",
+       "options": [
+        "\"Kelajak yulduzlari\"",
+        "\"Yosh olimlar\"",
+        "\"Vatan qo'riqchilari\"",
+        "\"Oltin fond\""
+       ],
+       "answer": 3,
+       "explain": "O'zbekistonning \"oltin fondi\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Prezident maktabi o'quvchilari uchun asosiy o'lchov nima?",
+       "options": [
+        "Sport musobaqalarida g'alaba",
+        "Dunyoning nufuzli universitetlariga kira olish",
+        "Eng ko'p kitob o'qish",
+        "Olimpiada medali soni"
+       ],
+       "answer": 1,
+       "explain": "Nufuzli universitetlarga kirish."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikkinchi Uyg'onish davri qaysi asrlarga to'g'ri keladi?",
+       "options": [
+        "X–XII asrlar",
+        "XVII–XVIII asrlar",
+        "XX asr",
+        "XIV–XV asrlar"
+       ],
+       "answer": 3,
+       "explain": "XIV–XV asrlar (Temuriylar davri)."
+      }
+     ],
+     "id": "5-51"
+    },
+    {
+     "n": 52,
+     "title": "XXI asr — ilm-fan va taraqqiyot asri",
+     "text": [
+      "Ilm — dunyodagi bilimlar tizimi; \"fan\" so'zi ham shu ma'noda ishlatiladi. Inson jismoniy mehnatini yengillashtirishga intilgani uchun texnikada ulkan kashfiyotlar qilindi.",
+      "## Texnika va inson",
+      "Texnika — mehnatni yengillashtiradigan va zarur mahsulotni ko'p ishlab chiqarishga imkon beruvchi mashina, asbob va moslamalar: ekskavator, traktor, kombayn, transport, samolyot, raketa, kompyuter, internet. Bir vaqtlar ketmon bilan kanal qazigan inson endi ekskavator ishlatadi. Tibbiyot texnikasi yurak kabi a'zolarni ko'chirib o'tkazishga imkon berdi, inson hatto Oyga qo'ndi. Ilm-fan va texnikadagi bunday yutuqlar fan-texnika inqilobi deb ataladi. Ilm-fanga e'tibor bergan davlatlar rivojlangan, fuqarolari farovon yashamoqda; buyuk kashfiyot egalari Nobel mukofoti bilan taqdirlanadi.",
+      "## Nanotexnologiya",
+      "XXI asrda ilm-fan yanada shiddatli rivojlanmoqda. Kompyuter yordamida katta ma'lumotlarni yaratish, saqlash va uzatish odatiy holga aylandi: kichik fleshkaga yuzlab kitob sig'adi. Texnologiyalarning ixchamlashuvi nanotexnologiya deyiladi (\"nano\" — milliarddan bir ulush). U ishlab chiqarish, tibbiyot, ekologiya va aviatsiyada yuqori samara beradi. Xulosa: ilmga intilish bo'lmasa, fan rivojlanmaydi, fan rivojlanmasa, mamlakat kelajagi yo'q. Islom Karimovning \"Kuch — bilim va tafakkurda\" degan so'zlari ham shuni anglatadi."
+     ],
+     "terms": [
+      [
+       "Ilm (fan)",
+       "dunyodagi bilimlar tizimi"
+      ],
+      [
+       "Texnika",
+       "mehnatni yengillashtiruvchi mashina va asboblar majmui"
+      ],
+      [
+       "Nanotexnologiya",
+       "o'ta mitti o'lchamdagi texnologiya"
+      ],
+      [
+       "Fan-texnika inqilobi",
+       "ilm va texnikadagi ulkan yutuqlar davri"
+      ]
+     ],
+     "dates": [],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Ilm\" va \"fan\" so'zlari bir ma'noni anglatadi.",
+       "answer": "To'g'ri",
+       "explain": "Ikkalasi ham bilimlar tizimini bildiradi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nanotexnologiya texnikani kattalashtirish demakdir.",
+       "answer": "Noto'g'ri",
+       "explain": "Nanotexnologiya — texnologiyalarning ixchamlashuvi, mittilashuvi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Inson texnika rivoji tufayli Oyga qo'nishga muvaffaq bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Matnda shunday deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Birinchi fleshkani o'zbek olimi ixtiro qilgan.",
+       "answer": "Berilmagan",
+       "explain": "Bunday ma'lumot matnda yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ilm-fan va texnikadagi ulkan yutuqlar tarixga qanday nom bilan kirgan?",
+       "options": [
+        "Uyg'onish davri",
+        "Sanoat yarmarkasi",
+        "Fan-texnika inqilobi",
+        "Harakatlar strategiyasi"
+       ],
+       "answer": 2,
+       "explain": "Fan-texnika inqilobi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Nano\" nimani anglatadi?",
+       "options": [
+        "Mingdan bir ulush",
+        "Million baravar",
+        "Milliarddan bir ulush",
+        "Juda katta"
+       ],
+       "answer": 2,
+       "explain": "Milliardning bir bo'lagi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Kuch — bilim va tafakkurda\" so'zlari kimga tegishli?",
+       "options": [
+        "Abu Ali ibn Sino",
+        "Alfred Nobel",
+        "Islom Karimov",
+        "Mirzo Ulug'bek"
+       ],
+       "answer": 2,
+       "explain": "Birinchi Prezident Islom Karimov."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi biri texnikaga misol bo'lolmaydi?",
+       "options": [
+        "Qadriyat",
+        "Ekskavator",
+        "Kompyuter",
+        "Kombayn"
+       ],
+       "answer": 0,
+       "explain": "Qadriyat — ma'naviy tushuncha."
+      }
+     ],
+     "id": "5-52"
+    }
+   ]
   }
  ]
 }
