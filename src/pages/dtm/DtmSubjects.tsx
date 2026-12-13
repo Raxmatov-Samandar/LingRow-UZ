@@ -14,7 +14,7 @@ import { Topbar } from '@/components/layout/Topbar'
 import { useDevContent, type DtmSubject } from '@/store/devContent'
 import { TextbooksSection } from '@/components/dtm/TextbooksSection'
 import { HISTORY_QUESTIONS, HISTORY_TOPICS } from '@/data/dtm/history'
-import { SCHOOL_GRADES, gradeTopics } from '@/data/dtm/school'
+import { READY_BOOKS, bookTopics } from '@/data/dtm/school'
 
 interface Topic { titleKey: string; descKey: string; count: number; to?: string }
 
@@ -227,8 +227,7 @@ export function DtmHistory() {
 
 function SchoolLessonsCard() {
   const { t } = useTranslation()
-  const grades = Object.values(SCHOOL_GRADES)
-  const topics = grades.reduce((n, g) => n + gradeTopics(g).length, 0)
+  const topics = READY_BOOKS.reduce((n, b) => n + bookTopics(b.data!).length, 0)
   return (
     <Link to="/dtm/history/school"
           className="glass-panel p-5 flex flex-col sm:flex-row sm:items-center gap-4 hover:bg-white/[0.05] transition">
@@ -238,7 +237,7 @@ function SchoolLessonsCard() {
         <p className="mt-1 text-[12px] text-slate-300 leading-relaxed">{t('dtm.history.school.sub')}</p>
       </div>
       <span className="text-[11px] px-3 py-1 rounded-full bg-cosmic-mint/15 text-cosmic-mint font-bold border border-cosmic-mint/30 shrink-0">
-        {t('dtm.history.school.cardCount', { g: grades.length, n: topics })}
+        {t('dtm.history.school.cardCount', { g: READY_BOOKS.length, n: topics })}
       </span>
     </Link>
   )

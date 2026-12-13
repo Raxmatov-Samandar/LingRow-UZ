@@ -1,4 +1,4 @@
-"""Tarix: maktab darsliklari asosidagi darslar → src/data/dtm/school/grade<N>.json
+"""Tarix: maktab darsliklari asosidagi darslar → src/data/dtm/school/<kitob>.json
 
 Har mavzu: o'z so'zlarimiz bilan yozilgan matn, atamalar, sanalar, shaxslar va 8 ta savol
 (4 ta To'g'ri / Noto'g'ri / Berilmagan + 4 ta test). Faktlar darslikdan, matn ko'chirilmaydi.
@@ -18,8 +18,10 @@ sys.path.insert(0, str(HERE))
 
 from helpers import TF, place_answer  # noqa: E402
 
-GRADES = {
-    5: {
+# Kalit — kitob id (sahifadagi /dtm/history/school/<id>/<n>); katalog: src/data/dtm/school.ts
+BOOKS = {
+    "5": {
+        "grade": 5,
         "subject": "Tarixdan hikoyalar",
         "source": "5-sinf «Tarixdan hikoyalar» darsligi",
         "modules": ["g5_1"],
@@ -27,8 +29,8 @@ GRADES = {
 }
 
 
-def validate(t, grade):
-    tid = f"{grade}-{t['n']}"
+def validate(t, book):
+    tid = f"{book}-{t['n']}"
     assert t["title"] and len(t["text"]) >= 3, f"{tid}: matn qisqa"
     assert not t["text"][0].startswith("## "), f"{tid}: matn sarlavha bilan boshlanmasin"
     words = sum(len(p.split()) for p in t["text"] if not p.startswith("## "))
@@ -55,19 +57,20 @@ def validate(t, grade):
 def main():
     out_dir = ROOT / "src/data/dtm/school"
     out_dir.mkdir(parents=True, exist_ok=True)
-    for grade, cfg in GRADES.items():
+    for book, cfg in BOOKS.items():
+        grade = cfg["grade"]
         chapters, numbers, total_words = [], [], 0
         for name in cfg["modules"]:
             mod = importlib.import_module(name)
             topics = []
             for t in mod.TOPICS:
-                total_words += validate(t, grade)
+                total_words += validate(t, book)
                 numbers.append(t["n"])
-                topics.append({**t, "id": f"{grade}-{t['n']}", "questions": [place_answer(q) for q in t["questions"]]})
+                topics.append({**t, "id": f"{book}-{t['n']}", "questions": [place_answer(q) for q in t["questions"]]})
             chapters.append({"title": mod.CHAPTER, "topics": topics})
-        assert len(numbers) == len(set(numbers)), f"{grade}-sinf: takror mavzu raqami"
-        data = {"grade": grade, "subject": cfg["subject"], "source": cfg["source"], "chapters": chapters}
-        p = out_dir / f"grade{grade}.json"
+        assert len(numbers) == len(set(numbers)), f"{book}: takror mavzu raqami"
+        data = {"book": book, "grade": grade, "subject": cfg["subject"], "source": cfg["source"], "chapters": chapters}
+        p = out_dir / f"{book}.json"
         p.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         nq = sum(len(t["questions"]) for c in chapters for t in c["topics"])
         print(f"{p.name}: {len(numbers)} mavzu, {nq} savol, {total_words} so'z")

@@ -147,7 +147,7 @@ export default function App() {
           <Route path="/dtm/history"     element={<DtmHistory />} />
           <Route path="/dtm/history/test" element={<DtmHistoryTest />} />
           <Route path="/dtm/history/school" element={<DtmHistorySchool />} />
-          <Route path="/dtm/history/school/:grade/:n" element={<DtmHistorySchoolTopic />} />
+          <Route path="/dtm/history/school/:book/:n" element={<DtmHistorySchoolTopic />} />
           <Route path="/dtm/mock"        element={<DtmMock />} />
           <Route path="/dtm/past-papers" element={<DtmPastPapers />} />
           <Route path="/dtm/stats"       element={<DtmStats />} />
