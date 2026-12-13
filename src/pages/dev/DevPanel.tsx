@@ -1423,7 +1423,7 @@ function StatsTab() {
 
 // ───────────────────────── Retention (14-day pilot) ─────────────────────────
 
-const ROLE_FILTERS: (UserRole | 'all')[] = ['dtm', 'all', 'student', 'adult', 'parent']
+const ROLE_FILTERS: (UserRole | 'all')[] = ['all', 'student', 'adult', 'parent', 'dtm']
 const MATURE_DAYS = 14
 const RECENT_WINDOW_DAYS = 2 // "still coming back" = active within the last 2 days
 const RETENTION_REFRESH_MS = 30_000
@@ -1433,7 +1433,7 @@ const retentionColumns = 'minmax(125px,1fr) minmax(200px,1.4fr) 80px 90px 60px 1
 function RetentionTab() {
   const { t } = useTranslation()
   const [rows, setRows] = useState<RetentionRow[] | null>(null)
-  const [roleFilter, setRoleFilter] = useState<UserRole | 'all'>('dtm')
+  const [roleFilter, setRoleFilter] = useState<UserRole | 'all'>('all')
   const [loading, setLoading] = useState(false)
   const [onlineOnly, setOnlineOnly] = useState(false)
 
