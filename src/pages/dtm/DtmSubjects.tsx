@@ -14,10 +14,11 @@ import { Topbar } from '@/components/layout/Topbar'
 import { useDevContent, type DtmSubject } from '@/store/devContent'
 import { TextbooksSection } from '@/components/dtm/TextbooksSection'
 import { HISTORY_QUESTIONS, HISTORY_TOPICS } from '@/data/dtm/history'
+import { SCHOOL_GRADES, gradeTopics } from '@/data/dtm/school'
 
 interface Topic { titleKey: string; descKey: string; count: number; to?: string }
 
-function Shell({ titleKey, subtitleKey, accent, emoji, image, topics, ctaTo, ctaKey, subject }: {
+function Shell({ titleKey, subtitleKey, accent, emoji, image, topics, ctaTo, ctaKey, subject, extra }: {
   titleKey:    string
   subtitleKey: string
   accent:      string
@@ -28,6 +29,8 @@ function Shell({ titleKey, subtitleKey, accent, emoji, image, topics, ctaTo, cta
   ctaKey:      string
   /** When set, shows real dev-uploaded PDFs for this subject below the topic grid. */
   subject?:    DtmSubject
+  /** Hero ostidagi qo'shimcha blok (masalan, Tarix: darsliklar bo'yicha darslar). */
+  extra?:      React.ReactNode
 }) {
   const { t } = useTranslation()
   const docs = useDevContent(s => s.dtm).filter(d => subject && d.subject === subject)
@@ -55,6 +58,8 @@ function Shell({ titleKey, subtitleKey, accent, emoji, image, topics, ctaTo, cta
             </div>
             <Link to={ctaTo} className="btn-mint shrink-0">{t(ctaKey)}</Link>
           </div>
+
+          {extra}
 
           {/* Topics */}
           <div>
@@ -204,6 +209,7 @@ export function DtmHistory() {
       ctaTo="/dtm/history/test"
       ctaKey="dtm.history.startDrill"
       subject="history"
+      extra={<SchoolLessonsCard />}
       topics={[
         { titleKey: 'dtm.history.t.ancientUz',     descKey: 'dtm.history.t.ancientUzDesc',     count: historyCount('ancientUz'), to: '/dtm/history/test?topic=ancientUz' },
         { titleKey: 'dtm.history.t.medievalUz',    descKey: 'dtm.history.t.medievalUzDesc',    count: historyCount('medievalUz'), to: '/dtm/history/test?topic=medievalUz' },
@@ -216,6 +222,25 @@ export function DtmHistory() {
         { titleKey: 'dtm.history.t.modernWorld',   descKey: 'dtm.history.t.modernWorldDesc',   count: historyCount('modernWorld'), to: '/dtm/history/test?topic=modernWorld' },
       ]}
     />
+  )
+}
+
+function SchoolLessonsCard() {
+  const { t } = useTranslation()
+  const grades = Object.values(SCHOOL_GRADES)
+  const topics = grades.reduce((n, g) => n + gradeTopics(g).length, 0)
+  return (
+    <Link to="/dtm/history/school"
+          className="glass-panel p-5 flex flex-col sm:flex-row sm:items-center gap-4 hover:bg-white/[0.05] transition">
+      <span className="text-4xl">📚</span>
+      <div className="flex-1">
+        <p className="text-base font-bold text-white">{t('dtm.history.school.title')}</p>
+        <p className="mt-1 text-[12px] text-slate-300 leading-relaxed">{t('dtm.history.school.sub')}</p>
+      </div>
+      <span className="text-[11px] px-3 py-1 rounded-full bg-cosmic-mint/15 text-cosmic-mint font-bold border border-cosmic-mint/30 shrink-0">
+        {t('dtm.history.school.cardCount', { g: grades.length, n: topics })}
+      </span>
+    </Link>
   )
 }
 

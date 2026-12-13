@@ -1,0 +1,77 @@
+"""Tarix: maktab darsliklari asosidagi darslar → src/data/dtm/school/grade<N>.json
+
+Har mavzu: o'z so'zlarimiz bilan yozilgan matn, atamalar, sanalar, shaxslar va 8 ta savol
+(4 ta To'g'ri / Noto'g'ri / Berilmagan + 4 ta test). Faktlar darslikdan, matn ko'chirilmaydi.
+Reja va manbalar: D:/Dasturlar/LingRow/_history_work/reja.md
+
+Ishga tushirish (LingRow-UZ-main papkasidan):
+    python scripts/history/make_school.py
+"""
+import importlib
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+sys.path.insert(0, str(HERE))
+
+from helpers import TF, place_answer  # noqa: E402
+
+GRADES = {
+    5: {
+        "subject": "Tarixdan hikoyalar",
+        "source": "5-sinf «Tarixdan hikoyalar» darsligi",
+        "modules": ["g5_1"],
+    },
+}
+
+
+def validate(t, grade):
+    tid = f"{grade}-{t['n']}"
+    assert t["title"] and len(t["text"]) >= 3, f"{tid}: matn qisqa"
+    assert not t["text"][0].startswith("## "), f"{tid}: matn sarlavha bilan boshlanmasin"
+    words = sum(len(p.split()) for p in t["text"] if not p.startswith("## "))
+    assert words >= 120, f"{tid}: matn {words} so'z — kamida 120"
+    qs = t["questions"]
+    assert len(qs) >= 8, f"{tid}: kamida 8 savol"
+    assert sum(q["kind"] == "tf" for q in qs) >= 3, f"{tid}: kamida 3 ta To'g'ri/Noto'g'ri savol"
+    assert sum(q["kind"] == "mcq" for q in qs) >= 3, f"{tid}: kamida 3 ta test"
+    seen = set()
+    for q in qs:
+        assert q["prompt"] not in seen, f"{tid}: takror savol {q['prompt']}"
+        seen.add(q["prompt"])
+        assert q["explain"], f"{tid}: izoh yo'q — {q['prompt']}"
+        if q["kind"] == "tf":
+            assert q["answer"] in TF.values(), tid
+        else:
+            o = q["options"]
+            assert len(o) == 4 and len(set(o)) == 4 and all(o), f"{tid}: variantlar {q['prompt']}"
+    for row in t["terms"] + t["dates"] + t["people"]:
+        assert len(row) == 2 and all(row), f"{tid}: jadval qatori {row}"
+    return words
+
+
+def main():
+    out_dir = ROOT / "src/data/dtm/school"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for grade, cfg in GRADES.items():
+        chapters, numbers, total_words = [], [], 0
+        for name in cfg["modules"]:
+            mod = importlib.import_module(name)
+            topics = []
+            for t in mod.TOPICS:
+                total_words += validate(t, grade)
+                numbers.append(t["n"])
+                topics.append({**t, "id": f"{grade}-{t['n']}", "questions": [place_answer(q) for q in t["questions"]]})
+            chapters.append({"title": mod.CHAPTER, "topics": topics})
+        assert len(numbers) == len(set(numbers)), f"{grade}-sinf: takror mavzu raqami"
+        data = {"grade": grade, "subject": cfg["subject"], "source": cfg["source"], "chapters": chapters}
+        p = out_dir / f"grade{grade}.json"
+        p.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+        nq = sum(len(t["questions"]) for c in chapters for t in c["topics"])
+        print(f"{p.name}: {len(numbers)} mavzu, {nq} savol, {total_words} so'z")
+
+
+if __name__ == "__main__":
+    main()
