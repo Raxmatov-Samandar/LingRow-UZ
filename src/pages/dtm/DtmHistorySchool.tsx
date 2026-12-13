@@ -324,7 +324,10 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
 
         <section className="grid lg:grid-cols-[minmax(0,1.08fr)_minmax(0,1fr)] grid-cols-1 gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
           <article ref={textRef} className="paper-panel overflow-auto lg:!px-8">
-            <p className="text-[10px] tracking-[0.25em] text-slate-500 mb-1">{t('dtm.history.school.topicN', { n: topic.n }).toUpperCase()}</p>
+            <p className="text-[10px] tracking-[0.25em] text-slate-500 mb-1">
+              {t('dtm.history.school.topicN', { n: topic.n }).toUpperCase()}
+              {topic.pages && <span className="ml-2 tracking-normal normal-case text-[11px] text-slate-500">· {t('dtm.history.school.pages', { p: topic.pages })}</span>}
+            </p>
             <h2 className="text-2xl font-bold text-slate-900 mb-3">{topic.title}</h2>
 
             <AnnotatedText topic={topic} scrollRef={textRef} />

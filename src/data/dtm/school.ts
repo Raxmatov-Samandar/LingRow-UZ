@@ -18,6 +18,8 @@ export interface SchoolTopic {
   id: string
   n: number
   title: string
+  /** Darslikdagi betlar, masalan "87–89". */
+  pages?: string
   /** Abzaslar; "## " bilan boshlangani — kichik sarlavha. */
   text: string[]
   terms: [string, string][]

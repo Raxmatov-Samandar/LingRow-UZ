@@ -1,20 +1,13 @@
 """5-sinf «Tarixdan hikoyalar» — XI–XIII boblar (45–52-mavzular). Matn o'z so'zlarimiz bilan."""
 from helpers import mcq, tf, topic
+from t5_8 import TEXT
 
 CH11 = "XI bob. O'zbekiston mustaqil taraqqiyot yo'lida"
 CH12 = "XII bob. Dunyo xalqlari XXI asrda"
 CH13 = "XIII bob. Yangi O'zbekiston"
 
 CH11_TOPICS = [
-    topic(45, "O'zbekiston davlat mustaqilligining qo'lga kiritilishi", [
-        "O'zbekiston Sovet Ittifoqi tarkibida mustamlaka edi. XX asrning 80-yillarida Ittifoq inqirozga yuz tutdi, xalqlarning mustaqillik uchun kurashi bu inqirozni chuqurlashtirdi. Shunday paytda 1989-yil 23-iyunda respublikaga Islom Karimov rahbar bo'ldi.",
-        "## Birinchi Prezident",
-        "1990-yil 24-martda O'zbekistonda birinchi marta prezidentlik lavozimi ta'sis etildi va Islom Karimov Prezident etib saylandi. \"Prezident\" lotincha so'z bo'lib, \"oldinda o'tiruvchi\" degani; u ma'lum muddatga saylanadigan davlat boshlig'idir. 1990-yilda \"Mustaqillik Deklaratsiyasi\" qabul qilindi.",
-        "## Mustaqillik e'lon qilindi",
-        "1991-yil avgustida Ittifoq rahbarlari uni kuch bilan saqlab qolishga urindi, ammo muvaffaqiyatsiz. 31-avgustda Oliy Kengash \"O'zbekiston Respublikasining Davlat mustaqilligi asoslari to'g'risida\"gi qonunni qabul qildi, 1-sentabr Mustaqillik kuni deb belgilandi. Dunyo xaritasida yangi davlat paydo bo'ldi. 1991-yil 29-dekabrda Islom Karimov muqobillik asosida — bir necha nomzod ichidan — mustaqil O'zbekiston Prezidenti etib saylandi.",
-        "## Davlat ramzlari",
-        "Ramzlar davlatni dunyoga tanitadi va xalqning o'tmishi, orzularini aks ettiradi. Davlat bayrog'i 1991-yil 18-noyabrda, gerbi 1992-yil 2-iyulda, madhiyasi 1992-yil 10-dekabrda tasdiqlandi. Mustaqillik bilan Qoraqalpog'istonga O'zbekiston tarkibidagi respublika maqomi berildi; u o'z Konstitutsiyasi va ramzlariga ega. O'zbeklar va qoraqalpoqlar asrlar davomida og'a-inidek yashab kelgan.",
-    ], [
+    topic(45, "O'zbekiston davlat mustaqilligining qo'lga kiritilishi", TEXT[45], [
         tf("Prezidentlik lavozimi O'zbekistonda 1990-yil 24-martda ta'sis etilgan.", "T", "Shu kuni Islom Karimov Prezident etib saylangan."),
         tf("Mustaqillik kuni 31-avgust deb belgilangan.", "F", "31-avgustda qonun qabul qilingan; Mustaqillik kuni — 1-sentabr."),
         tf("Qoraqalpog'iston o'z Konstitutsiyasi va ramzlariga ega.", "T", "U O'zbekiston tarkibidagi respublika."),
@@ -39,15 +32,7 @@ CH11_TOPICS = [
         ("Islom Karimov", "O'zbekistonning Birinchi Prezidenti (1938–2016)"),
     ]),
 
-    topic(46, "O'zbekiston iqtisodiyotidagi yutuqlar", [
-        "Sovet davrida O'zbekiston Ittifoqni paxta bilan ta'minlardi va o'ziga kerakli g'allaning asosiy qismini paxta evaziga olardi. Ittifoq parchalangach, aloqalar uzilib, respublikada atigi bir haftalik g'alla zaxirasi qolgan kunlar ham bo'ldi.",
-        "## G'alla mustaqilligi",
-        "Islom Karimov tashabbusi bilan g'alla mustaqilligiga erishish qarori qabul qilindi: paxta maydonlari qisqartirilib, bo'shagan yerlarga g'alla ekildi va hosildorlik oshirildi. 2003-yilda O'zbekiston g'alla mustaqilligiga erishdi — 5,1 million tonna g'alla yetishtirildi, bu 1991-yildagidan 5,5 baravar ko'p edi. 2007-yilda qishloq xo'jaligida fermer xo'jaliklari to'la qaror topdi, g'allani eksport qilish imkoni paydo bo'ldi. 2019-yilda 8 million tonnadan ortiq g'alla olindi.",
-        "## Paxta — oq oltin",
-        "O'zbekiston paxta yetishtirish va eksport qilishda dunyoda yetakchilar qatorida. Bir tonna paxtadan o'rtacha 320–350 kg tola olinadi, undan 3500 kv. metr gazlama to'qish mumkin; yana 620 kg chigit chiqadi, undan moy, kunjara va boshqa mahsulotlar olinadi. O'zbek paxtasi tolasi sifatli bo'lgani uchun jahonda talab katta; Toshkentda \"Xalqaro O'zbekiston paxta yarmarkasi\" an'anaga aylangan.",
-        "## Zamonaviy sanoat",
-        "Sanoatsiz iqtisodiyot rivojlanmaydi: elektr energiyasi bo'lmasa korxonalar to'xtaydi, mashinasozlik bo'lmasa qishloq texnikasi va avtomobil yaratilmaydi, kimyo sanoatisiz o'g'it va zararkunandalarga qarshi vositalar bo'lmaydi. Buning uchun yangicha fikrlaydigan yosh mutaxassislar kerak; shu maqsadda \"Vatan iftixorlari\" uyushmasini tuzish taklif qilingan.",
-    ], [
+    topic(46, "O'zbekiston iqtisodiyotidagi yutuqlar", TEXT[46], [
         tf("O'zbekiston 2003-yilda g'alla mustaqilligiga erishgan.", "T", "Shu yili 5,1 mln tonna g'alla yetishtirilgan."),
         tf("G'alla mustaqilligi uchun paxta maydonlari kengaytirilgan.", "F", "Paxta maydonlari qisqartirilib, o'rniga g'alla ekilgan."),
         tf("Fermer xo'jaliklari 2007-yilda to'la qaror topgan.", "T", "Bu g'allani eksport qilishga imkon yaratgan."),
@@ -67,15 +52,7 @@ CH11_TOPICS = [
         ("2019-yil", "8 mln tonnadan ortiq g'alla yetishtirildi"),
     ]),
 
-    topic(47, "Ma'naviy-ma'rifiy yuksalish", [
-        "Qadriyat — insonlar uchun qadrli va qimmatli bo'lgan barcha narsalar. Ular avloddan avlodga meros bo'lib o'tadi va boyib boradi. Mustamlaka yillarida ko'plab qadriyatlarimiz kamsitildi, mustaqillikdan so'ng esa ular tiklana boshladi.",
-        "## Davlat tili",
-        "1989-yil 21-oktabrda o'zbek tiliga davlat tili maqomi berildi. Ammo bu qonun uzoq vaqt to'la bajarilmagani uchun 2019-yil 21-oktabrda Prezident farmoni qabul qilinib, 21-oktabr \"O'zbek tili bayrami kuni\" deb belgilandi. Asosiy e'tibor tilning sofligi, boyishi va nutq madaniyatiga qaratildi.",
-        "## Navro'z va diniy bayramlar",
-        "Navro'z — qadimiy bayram; qadimda u kunlarda hatto urushlar to'xtatilgan, dehqonchilik ishlari ham shu paytda boshlangan. Sovet davrida u \"eskilik sarqiti\" deb taqiqlangan edi. 1990-yildan Navro'z qayta tiklandi, 21-mart milliy bayram va dam olish kuni bo'ldi. 1991-yildan Qurbon hayiti, 1992-yildan Ramazon hayitining birinchi kuni dam olish kuni qilindi; Qur'on ma'nolari va hadislar o'zbek tilida nashr etildi.",
-        "## Bag'rikenglik va totuvlik",
-        "Diniy bag'rikenglik — Vatani bir, e'tiqodi har xil fuqarolarning bir-birining dinini hurmat qilishi. O'zbekistonda 16 diniy konfessiyaga mansub tashkilotlar faoliyat yuritadi va ular qonun oldida teng. Mamlakatda 130 dan ortiq millat va elat vakillari yashaydi. Maktablarda o'zbek tilidan tashqari yana 6 tilda ta'lim beriladi, darsliklar 7 tilda nashr etiladi; millatlar o'z milliy-madaniy markazlarini tuzishi mumkin.",
-    ], [
+    topic(47, "Ma'naviy-ma'rifiy yuksalish", TEXT[47], [
         tf("O'zbek tiliga davlat tili maqomi 1989-yil 21-oktabrda berilgan.", "T", "Birinchi Prezident tashabbusi bilan."),
         tf("Sovet davrida Navro'z davlat bayrami bo'lgan.", "F", "U \"eskilik sarqiti\" deb taqiqlangan, 1990-yilda tiklangan."),
         tf("O'zbekistonda 130 dan ortiq millat vakillari yashaydi.", "T", "130 dan ortiq millat va elat."),
@@ -94,13 +71,7 @@ CH11_TOPICS = [
         ("2019-yil 21-oktabr", "\"O'zbek tili bayrami kuni\" belgilandi"),
     ]),
 
-    topic(48, "O'zbekiston va jahon", [
-        "O'zbekiston mustaqilligini dunyo davlatlari birin-ketin tan oldi va mamlakat ular bilan teng huquqli hamkorlik boshladi. Bugun 100 dan ortiq davlat bilan aloqalar o'rnatilgan, ular orasida Rossiya, Xitoy, Janubiy Koreya, Yaponiya va AQSh kabi yirik davlatlar bor.",
-        "## Rossiya, Xitoy va Koreya",
-        "Rossiya bilan ittifoqchilik munosabatlari to'g'risida shartnoma imzolangan, Rossiya eng yirik savdo hamkorimiz. Xitoy bilan hamkorlikda qo'shma korxonalar tashkil etilgan, ularning mahsulotlari chet elga ham sotiladi. Janubiy Koreyaning \"DAEWOO\" kompaniyasi bilan Asaka shahrida avtomobil zavodi qurildi; 1996-yil 26-martda birinchi avtomobil ishlab chiqarilib, O'zbekiston avtomobil ishlab chiqaruvchi 28-davlatga aylandi.",
-        "## Yaponiya va AQSh",
-        "O'zbekiston 2030-yilgacha dunyoning rivojlangan 50 davlati qatoriga kirishni maqsad qilgan, shuning uchun yuksak texnologiyali Yaponiya bilan aloqalar muhim. 2019-yil 17–20-dekabrda Prezident Shavkat Mirziyoyev Yaponiyaga tarixiy tashrif buyurdi. Yaponiyaning 30 ga yaqin olimi Nobel mukofotini olgan, ulardan 6 nafari Nagoya universitetidan. Prezidentimiz shu universitetga ham bordi va faxriy doktor unvonini oldi; u yerda 30 nafar o'zbekistonlik yosh o'qiydi. 2018-yilda Prezident AQShga tashrif buyurib, hamkorlikni yangi bosqichga ko'tarish bo'yicha muzokaralar o'tkazdi. Qo'shni Tojikiston, Qirg'iziston, Qozog'iston, Turkmaniston va Afg'oniston bilan ham munosabatlar rivojlantirilmoqda.",
-    ], [
+    topic(48, "O'zbekiston va jahon", TEXT[48], [
         tf("O'zbekiston 100 dan ortiq davlat bilan hamkorlik qiladi.", "T", "Rossiya, Xitoy, Koreya, Yaponiya, AQSh va boshqalar."),
         tf("Asakadagi avtomobil zavodi Yaponiya bilan hamkorlikda qurilgan.", "F", "U Janubiy Koreyaning \"DAEWOO\" kompaniyasi bilan qurilgan."),
         tf("Prezident Sh. Mirziyoyev Nagoya universitetining faxriy doktori bo'lgan.", "T", "2019-yilgi tashrif chog'ida."),
@@ -123,15 +94,7 @@ CH11_TOPICS = [
 ]
 
 CH12_TOPICS = [
-    topic(49, "Dunyo xavfsizligiga tahdid", [
-        "Bugun insoniyat tinchligiga mintaqaviy mojarolar, xalqaro terrorchilik, diniy ekstremizm va ekologik muammolar xavf solmoqda. Islom Karimov 1997-yildayoq \"O'zbekiston XXI asr bo'sag'asida\" asarida bu xavflar haqida ogohlantirgan edi.",
-        "## Mintaqaviy mojarolar",
-        "Mintaqaviy mojaro — biror hududdagi davlatlar o'rtasidagi nizo yoki bir davlat ichidagi fuqarolar urushi. Qo'shnimiz Afg'oniston xalqi 40 yildan ortiq tinchlik ko'rmadi. Bunday mojarolar qo'shnilar tinchligiga xavf soladi, qochoqlar muammosini tug'diradi, giyohvand moddalar va noqonuniy qurol savdosini ko'paytiradi.",
-        "## Terrorchilik va ekstremizm",
-        "Terrorchilar suiqasd, garovga olish, portlatish va samolyot olib qochish kabi jinoyatlar sodir etadi. 2001-yil 11-sentabrda ular egallagan samolyotlar Nyu-Yorkdagi Savdo markazi osmono'par binolarini vayron qildi, minglab kishi halok bo'ldi. Ekstremizm — maqsadga zo'ravonlik va terror bilan erishish yo'li; uni diniy aqidaparastlik keltirib chiqaradi. Aqidaparastlar 1999-yil 16-fevralda Toshkentda Islom Karimovga suiqasd uyushtirdi, 2005-yilda Andijonda hokimiyat binosini egalladi, ammo xalq ularni qo'llamadi.",
-        "## Orol fojiasi",
-        "Ekologik muammolar orasida O'zbekistonni eng ko'p tashvishga solayotgani — Orol fojiasi. Amudaryo va Sirdaryodan yetarli suv kelmagani sababli bir paytlar dunyodagi to'rtinchi yirik ko'l bo'lgan Orol deyarli qurib qoldi, suvi o'nlab baravar sho'rlandi, hayvonot va o'simlik dunyosi halok bo'ldi. Markaziy Osiyoning besh davlati \"Orolni qutqarish xalqaro jamg'armasi\"ni tuzdi. BMT Bosh kotibi Antonio Guterrish Orol bo'yiga keldi va 2018-yilda BMT rahnamoligida Orol bo'yi uchun maxsus jamg'arma tuzildi.",
-    ], [
+    topic(49, "Dunyo xavfsizligiga tahdid", TEXT[49], [
         tf("Afg'oniston xalqi 40 yildan ortiq urush sharoitida yashagan.", "T", "Fuqarolar urushi tufayli."),
         tf("2001-yil 11-sentabr hujumi Londonda sodir bo'lgan.", "F", "Hujum AQShning Nyu-York shahrida bo'lgan."),
         tf("Orol dengizi bir paytlar dunyodagi to'rtinchi yirik ko'l bo'lgan.", "T", "Guterrish shunday deb ta'kidlagan."),
@@ -155,13 +118,7 @@ CH12_TOPICS = [
 ]
 
 CH13_TOPICS = [
-    topic(50, "Milliy tiklanishdan — milliy yuksalish sari", [
-        "Shavkat Mirziyoyev 1957-yilda Jizzax viloyatida shifokor oilasida tug'ilgan. 1981-yilda Toshkent irrigatsiya va qishloq xo'jaligini mexanizatsiyalash muhandislari institutini tamomlagan, so'ng Jizzax va Samarqand viloyatlari hokimi bo'lgan. 13 yil Bosh vazir lavozimida ishlagan. 2016-yil 2-sentabrda Islom Karimov vafotidan keyin vaqtincha Prezident vazifasini bajargan va 4-dekabrda Prezident etib saylangan.",
-        "## Harakatlar strategiyasi",
-        "1991–2016-yillarda milliy tiklanish amalga oshdi; endi maqsad milliy yuksalish — 10–15 yilda rivojlangan 50 davlat qatoriga kirish va xalq turmushini yuksaltirish. 2017-yilda besh yo'nalishli Harakatlar strategiyasi e'lon qilindi: ishlab chiqarishni ko'paytirish; qonun ustuvorligini ta'minlash; Oliy Majlis va siyosiy partiyalar nufuzini oshirish; aholi farovonligi, ta'lim va sog'liqni saqlashni yaxshilash; xavfsizlik, millatlararo totuvlik va qo'shnilar bilan do'stlikni mustahkamlash.",
-        "## Besh tashabbus",
-        "2019-yilda yoshlarning bo'sh vaqtini mazmunli tashkil etish uchun besh muhim tashabbus ilgari surildi: yoshlarni musiqa, rassomlik, adabiyot va teatrga qiziqtirish; jismoniy chiniqtirish va sport; kompyuter va internetdan samarali foydalanish; kitobxonlikni targ'ib qilish; xotin-qizlarni ish bilan ta'minlash. Ish Toshkent viloyatining Bo'ka tumanidan boshlandi: madaniyat maskanlari ta'mirlandi, sport maydonlari qurildi, maktablar kompyuter bilan ta'minlandi, mahallalarda kutubxonalar ochildi, ayollar uchun tikuvchilik korxonalari qurildi.",
-    ], [
+    topic(50, "Milliy tiklanishdan — milliy yuksalish sari", TEXT[50], [
         tf("Shavkat Mirziyoyev 13 yil Bosh vazir bo'lgan.", "T", "2016-yilgacha."),
         tf("Harakatlar strategiyasi uch yo'nalishdan iborat.", "F", "U besh yo'nalishdan iborat."),
         tf("Besh tashabbus Bo'ka tumanidan boshlab amalga oshirilgan.", "T", "Toshkent viloyatining Bo'ka tumanidan."),
@@ -182,13 +139,7 @@ CH13_TOPICS = [
         ("Shavkat Mirziyoyev", "O'zbekiston Prezidenti"),
     ]),
 
-    topic(51, "Ta'lim-tarbiya — Prezident faoliyatining bosh maqsadi", [
-        "Ta'lim-tarbiyaning asosiy vazifasi — o'zligini anglagan vatanparvar avlodni voyaga yetkazish. O'zlikni anglash \"biz kimmiz, kimlarning avlodimiz?\" degan savoldan boshlanadi. Dunyodagi ko'p xalqlarning o'z davlati yo'q; biz o'z davlatiga ega kam sonli xalqlardan birimiz.",
-        "## Buyuk ajdodlar izdoshlari",
-        "Yurtimiz ikki marta — X–XII va XIV–XV asrlarda Uyg'onish davrini boshdan kechirgan. Xorazmiy, Farg'oniy, Beruniy, Ibn Sino, Imom Buxoriy, Amir Temur, Jaloliddin Manguberdi, Ulug'bek, Navoiy, Bobur kabi allomalar va qahramonlar ajdodlarimizdir. Endi Uchinchi Uyg'onish davriga poydevor qo'yilmoqda.",
-        "## Yangi maktablar",
-        "Rivojlangan 50 davlat qatoriga kirish aholining 60 foizini tashkil etuvchi yoshlarning bilimiga bog'liq. Shu sababli Mirzo Ulug'bek va Muhammad Xorazmiy nomidagi iqtidorli bolalar maktablari, ijod maktablari, xususiy maktablar va Prezident maktablari ochildi. Prezident maktabiga 4-sinfni bitirganlar orasidan tanlov asosida 144 o'quvchi qabul qilindi; ular haftada 5 kun o'qiydi, asosiy o'lchov — dunyoning nufuzli universitetlariga kira olish. 2019-yil 10-sentabrda maktabga kelgan Prezident o'quvchilarni O'zbekistonning \"oltin fondi\" deb atadi. Ogahiy, Ibrat, Hamid Olimjon va Zulfiya, Erkin Vohidov, Abdulla Oripov kabi adiblar nomidagi ijod maktablari ham tashkil etildi.",
-    ], [
+    topic(51, "Ta'lim-tarbiya — Prezident faoliyatining bosh maqsadi", TEXT[51], [
         tf("Yurtimiz ikki marta Uyg'onish davrini boshidan kechirgan.", "T", "X–XII va XIV–XV asrlarda."),
         tf("Prezident maktabiga 7-sinfni bitirganlar qabul qilinadi.", "F", "4-sinfni bitirganlar orasidan tanlov asosida qabul qilingan."),
         tf("Yoshlar mamlakat aholisining 60 foizini tashkil etadi.", "T", "Matnda shunday deyilgan."),
@@ -207,13 +158,7 @@ CH13_TOPICS = [
         ("2019-yil 10-sentabr", "Prezident Prezident maktabiga tashrif buyurdi"),
     ]),
 
-    topic(52, "XXI asr — ilm-fan va taraqqiyot asri", [
-        "Ilm — dunyodagi bilimlar tizimi; \"fan\" so'zi ham shu ma'noda ishlatiladi. Inson jismoniy mehnatini yengillashtirishga intilgani uchun texnikada ulkan kashfiyotlar qilindi.",
-        "## Texnika va inson",
-        "Texnika — mehnatni yengillashtiradigan va zarur mahsulotni ko'p ishlab chiqarishga imkon beruvchi mashina, asbob va moslamalar: ekskavator, traktor, kombayn, transport, samolyot, raketa, kompyuter, internet. Bir vaqtlar ketmon bilan kanal qazigan inson endi ekskavator ishlatadi. Tibbiyot texnikasi yurak kabi a'zolarni ko'chirib o'tkazishga imkon berdi, inson hatto Oyga qo'ndi. Ilm-fan va texnikadagi bunday yutuqlar fan-texnika inqilobi deb ataladi. Ilm-fanga e'tibor bergan davlatlar rivojlangan, fuqarolari farovon yashamoqda; buyuk kashfiyot egalari Nobel mukofoti bilan taqdirlanadi.",
-        "## Nanotexnologiya",
-        "XXI asrda ilm-fan yanada shiddatli rivojlanmoqda. Kompyuter yordamida katta ma'lumotlarni yaratish, saqlash va uzatish odatiy holga aylandi: kichik fleshkaga yuzlab kitob sig'adi. Texnologiyalarning ixchamlashuvi nanotexnologiya deyiladi (\"nano\" — milliarddan bir ulush). U ishlab chiqarish, tibbiyot, ekologiya va aviatsiyada yuqori samara beradi. Xulosa: ilmga intilish bo'lmasa, fan rivojlanmaydi, fan rivojlanmasa, mamlakat kelajagi yo'q. Islom Karimovning \"Kuch — bilim va tafakkurda\" degan so'zlari ham shuni anglatadi.",
-    ], [
+    topic(52, "XXI asr — ilm-fan va taraqqiyot asri", TEXT[52], [
         tf("\"Ilm\" va \"fan\" so'zlari bir ma'noni anglatadi.", "T", "Ikkalasi ham bilimlar tizimini bildiradi."),
         tf("Nanotexnologiya texnikani kattalashtirish demakdir.", "F", "Nanotexnologiya — texnologiyalarning ixchamlashuvi, mittilashuvi."),
         tf("Inson texnika rivoji tufayli Oyga qo'nishga muvaffaq bo'lgan.", "T", "Matnda shunday deyilgan."),

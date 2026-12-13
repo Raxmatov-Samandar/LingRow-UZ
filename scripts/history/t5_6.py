@@ -1,0 +1,51 @@
+"""5-sinf, VIII bob (35–38-mavzular) — dars matnlari.
+
+Sarlavhalar va ularning tartibi darslikdagidek; matn darslik faktlari asosida o'z so'zlarimiz bilan yozilgan.
+"""
+
+TEXT = {
+    35: [
+        "## Samarqand shahri",
+        "Samarqand — O'zbekistonning eng qadimgi shahri. 2007-yilda uning 2750 yilligi xalqaro miqyosda nishonlandi va shahar \"Amir Temur\" ordeni bilan taqdirlandi. Yozma manbalarda u dastlab Marokanda nomi bilan tilga olinadi; avval atrofi mudofaa devori bilan o'ralgan qal'a-qo'rg'on bo'lgan. Miloddan avvalgi IV asrdan Samarqand So'g'd davlatining poytaxti edi, keyinroq Amir Temur saltanatining poytaxti sifatida dunyoga tanilib, \"abadiy shaharlar\" qatoriga qo'shildi. Nihoyatda go'zal qilib qurilgani uchun Samarqand \"Dunyoning husni\" deb ulug'langan. Shaharda 70 dan ortiq yirik tarixiy-me'moriy yodgorlik bor, mustaqillik yillarida uning qiyofasi yanada chiroyli bo'ldi.",
+        "## Buxoro shahri",
+        "Buxoro ham yurtimizning eng qadimiy va hamisha navqiron shaharlaridan. 1997-yilda uning 2500 yilligi nishonlandi. Shahar nomi \"Tangri jamoli\" degan ma'noni beradi, ajdodlarimiz uni \"Ezgulik shahri\" deb ham atashgan. Buxoro avval IX–X asrlarda, so'ng 1533-yildan 1925-yilgacha poytaxt bo'lgan va dunyo ilm-fanining markazlaridan biri hisoblangan. Mustaqillik yillarida shahar tanib bo'lmas darajada o'zgardi; ayniqsa 107 gektarlik \"Buxoro madaniy markazi\" va undagi \"Ko'hna va boqiy Buxoro\" monumenti unga ko'rk qo'shdi.",
+        "## Xiva shahri",
+        "Xiva — hozirgi Xorazm viloyatidagi shahar, nomi \"qumloq joy, qal'a\" degan ma'noni bildiradi. U Buxoro bilan tengdosh: 1997-yilda Xivaning ham 2500 yilligi nishonlangan. Sharqning durdonasi bo'lgan bu shaharni \"Ming gumbaz shahri\" deb ham atashadi. Xivaning ichki qismi — Ichan qal'a o'zining avvalgi qiyofasini butunligicha saqlab qolgan yagona shahar sifatida ajralib turadi va shuning uchun \"Jahon madaniy merosi\" ro'yxatiga kiritilgan. XVII asr boshidan 1920-yilgacha Xiva Xiva xonligining poytaxti bo'lgan.",
+        "## Shahrisabz shahri",
+        "Shahrisabz — Qashqadaryo viloyatidagi qadimiy shahar, o'tmishda Kesh deb atalgan. Yam-yashil bog'lari va gulzorlari odamlarni maftun etgani uchun unga \"Shahrisabz\" — \"yashil shahar\" nomi berilgan. Amir Temur tug'ilgan Xoja Ilg'or qishlog'i shu shaharga yaqin. Mustaqillik yillarida Sohibqiron qurdirgan, ammo asl holida saqlanmagan mahobatli Oqsaroy yodgorligi ta'mirlandi. 1996-yilda Shahrisabz \"Amir Temur\" ordeni bilan taqdirlandi, 2002-yilda uning 2700 yilligi nishonlanib, shahar \"Jahon madaniy merosi\" ro'yxatiga kiritildi.",
+    ],
+    36: [
+        "## Toshkentning qadimgi o'rni",
+        "Bugungi Toshkent 2200 yillik tarixga ega. Arxeologlar uzoq izlanishlardan so'ng shaharning qadimgi o'rni hozirgi temiryo'l vokzali yaqinida, Salor kanali bo'yida bo'lganini aniqladi. Bu joy \"Ming o'rik\" va \"Ming o'rik tepa\" deb atalgan, chunki u yerda katta o'rikzor bo'lgan. VI asrda shahar Choch (Toshkent) viloyatining markaziga aylandi.",
+        "## \"Toshkent\" atamasi haqida",
+        "Xitoy manbalarida Toshkent \"Shi\", ya'ni \"Tosh shahar\" deb tilga olinadi. Abu Rayhon Beruniy \"Hindiston\" kitobida \"Toshkent\" nomini ishlatgan. Shaharni bosib olgan arablar uni \"Shosh\", \"Shoshkent\", \"Madinat ash-Shosh\" va \"Binkat\" (\"uzoqdan ko'rinib turadigan shahar\") deb atagan. Toshkent xalqaro karvon yo'li ustida joylashgani uchun unda hunarmandchilikning turli sohalari rivojlangan; shahar hududidan turli mamlakatlarning tangalari topilgani uning qizg'in savdo markazi bo'lganini tasdiqlaydi.",
+        "## Toshkent – mustaqil O'zbekiston davlatining poytaxti",
+        "Bugun poytaxtimiz nafaqat Markaziy Osiyoning, balki dunyoning eng go'zal shaharlaridan biriga aylandi. Bunyodkorlik ishlari 1991-yilda barpo etilgan Alisher Navoiy nomidagi O'zbekiston Milliy bog'idan boshlandi; bog'da shoirning haykali o'rnatildi va u eng sevimli sayilgohga aylandi. 1992-yilda bosh maydon — Mustaqillik maydonida O'zbekiston xaritasi tasvirlangan Mustaqillik monumenti qad ko'tardi; u dunyoda mustaqil O'zbekiston davlati borligini ifodalaydi.",
+        "2005-yilda monument oldiga \"Baxtiyor ona\" haykali o'rnatildi va u \"Mustaqillik va ezgulik monumenti\" deb atala boshladi. Bu yerga \"Ezgulik arkasi\" orqali kiriladi: arka ustidagi oppoq laylaklar tinchlik va farovonlik, qanot qoqayotgan turnalar esa yurtning buyuk kelajak sari parvozi ramzi. Farzandini bag'riga bosgan ona haykali oila qo'rg'onini asrayotgan ayollarga hurmatni ifodalaydi. Shahar markazidagi eng katta xiyobon Amir Temur nomi bilan ataladi, 1993-yilda u yerda Sohibqiron haykali o'rnatilgan.",
+        "2009-yilda Toshkentning 2200 yilligi nishonlandi va shahar davlatimizning oliy mukofoti — \"Mustaqillik\" ordeni bilan taqdirlandi. Yubiley tantanasida Toshkent tarixi boy, buguni go'zal, kelajagi buyuk shahar deb ta'riflandi.",
+    ],
+    37: [
+        "## Ismoil Somoniy maqbarasi",
+        "Buxorodagi Ismoil Somoniy maqbarasini IX asrda Movarounnahrning mashhur hukmdori Ismoil Somoniy bunyod ettirgan. Maqbara (marhum dafn etiladigan me'moriy inshoot) to'rt tomoni deyarli bir xil o'lcham va ko'rinishga ega. Pishiq g'ishtdan terilgan devorlari bo'yra to'qimasini eslatadi, usti gumbaz bilan yopilgan, gumbaz atrofida to'rtta kichik qubba bor.",
+        "## Minorayi Kalon",
+        "Minorayi Kalon (\"Katta minora\") ham Buxoroning eng go'zal yodgorliklaridan biri. Uni Movarounnahr hukmdori Arslonxon 1127-yilda qurdirgan. Minora — tepaga qarab torayib boradigan baland inshoot; ular asosan masjid va madrasalar yonida azon aytish, majmuaga ko'rk berish va quruvchining qudratini ko'rsatish uchun qurilgan. Minorayi Kalonning poydevori yer ostida 9 metr chuqurlikda, o'zi esa 50 metr baland bo'lib, pishiq g'ishtdan terilgan. Yuqori qismida atrofni kuzatish uchun 16 ta darcha bor, tepasiga ichkaridagi 104 pog'onali aylanma zinadan chiqiladi.",
+        "## Registon majmuasi",
+        "\"Registon\" — \"mayda tosh to'shalgan joy\", ya'ni Sharq shaharlaridagi markaziy maydon. Bunday maydonlarda bayram, sayl va tomoshalar o'tkazilgan, yer o'yilmasligi uchun ustiga mayda tosh yotqizilgan. Samarqanddagi qadimiy Registon ham asrlar davomida shunday xizmat qilgan. Keyinchalik unda Ulug'bek, Sherdor va Tillakori madrasalaridan iborat me'moriy majmua bunyod etildi.",
+        "Ulug'bek madrasasi XV asrda qurilgan, u ikki qavatli bo'lib, atrofi hujra va darsxonalar bilan o'ralgan. Sherdor va Tillakori madrasalarini XVII asrda Samarqand hokimi Yalangto'sh Bahodir qurdirgan. To'rt burchakli, ikki qavatli Sherdor peshtoqida oq ohuni quvayotgan zarhal tusli sher va odam yuzli quyosh tasvirlangan, peshtoqning ikki yonida gumbazli darsxona va masjid joylashgan. Ikkinchi madrasa masjid bezagiga ko'p oltin sarflangani uchun \"Tillakori\" nomini olgan. Bugun Registonda \"Sharq taronalari\" xalqaro musiqa festivali o'tkaziladi.",
+        "## Ichan qal'a",
+        "Ichan qal'a — Xivaning ichki qismi, jahon durdona yodgorliklaridan biri. Uning maydoni 26 gektar bo'lib, unda Ko'hna Ark, madrasa, masjid va maqbaralar kabi 54 ta noyob obida bor. Dunyoda bunday obidalari bilan butun saqlangan shaharlar juda kam. Shuning uchun 1961-yildayoq Ichan qal'a muzeyga aylantirilgan, 1990-yilda esa YUNESKO qarori bilan \"Jahon madaniy merosi\" ro'yxatiga kiritilgan.",
+    ],
+    38: [
+        "## Piza minorasi",
+        "Piza minorasi XII–XIV asrlarda Italiyaning Piza shahridagi Sobor maydonida qurilgan. Oq marmardan ishlangan, silindr shaklidagi bu 8 qavatli minoraning balandligi 54,5 metr, sirti olti belbog' bilan o'ralgan, tepasiga 300 pog'onali zinadan chiqiladi. U qurilgan zamin cho'kkani sababli minora bir tomonga og'ib qolgan va shuning uchun \"Qulayotgan minora\" deb ham ataladi. Choralar ko'rilgan bo'lsa ham, asrlar davomida og'ish 5 metrga yaqinlashgan, so'nggi 100 yilda esa 30 sm ga oshgan.",
+        "## Tauer ko'prigi",
+        "London shahridagi Temza daryosi ustiga qurilgan Tauer ko'prigini muhandis G. Jons loyihalagan, qurilish 1894-yilda tugab, tantanali ochilgan. Ko'prik ikki qavatli bo'lishi bilan boshqalardan ajralib turadi, balandligi suv sathidan 45 metr. Kemalar o'tganda birinchi qavat ikki tabaqaga ajralib, yuqoriga ko'tariladi, ikkinchi qavatdagi piyoda yo'laklari esa ishlayveradi — shu sababli yo'lovchilar qatnovi to'xtamaydi. Ko'prikning ikki boshidagi minoralarga 40 kishilik liftda chiqiladi.",
+        "## Tojmahal maqbarasi",
+        "Hindistonning Agra shahri yaqinidagi Tojmahal jahon me'morchiligining betakror namunasi bo'lib, dunyo mo'jizalaridan biri deb baholanadi. Uni boburiy hukmdor Shoh Jahon vafodor rafiqasi Mumtoz Mahalbegim xotirasiga qurdirgan, maqbara 1653-yilda bitkazilgan. Boburiylar — 1526-yilda Hindistonda hukmronlik o'rnatgan Zahiriddin Muhammad Bobur avlodlari bo'lib, 1858-yilgacha hukm surgan.",
+        "## Eyfel minorasi",
+        "Parijdagi Eyfel minorasi boshqa minoralardan farqli ravishda metalldan qurilgan. Uni fransuz muhandisi Gustav Eyfel XIX asr texnikasi yutug'ining ramzi sifatida 1889-yilda Jahon ko'rgazmasiga qurgan (darslikda bu sana 1899 deb xato bosilgan). Balandligi 300 metrga yaqin, og'irligi 9 ming tonna, pastki qismi kvadrat piramida shaklida, tepasida mayoq bor. Kuchli shamolda u 15 metrgacha tebranadi, ammo o'ta mustahkam bo'lgani uchun qulamaydi.",
+        "## Ozodlik haykali",
+        "AQShning Nyu-York shahridagi Ozodlik haykalini fransuz haykaltaroshi F. Bartoldi yaratgan. Po'latdan yasalib, sirti mis bilan qoplangan bu haykalning og'irligi 113 tonnadan ortiq, balandligi 46 metr, tagkursisi bilan birga 93 metr. Haykal xarajatini fransuz xalqi, tagkursi xarajatini esa amerikaliklar to'plagan. 1886-yilda tayyor bo'lgan haykal qismlarga ajratilib, AQShga keltirilgan va 1886-yil 28-oktabrda ochilgan. U AQSh tashkil topganining 100 yilligi munosabati bilan fransuz xalqining Amerika xalqiga do'stlik ramzi sifatidagi tuhfasi edi.",
+        "Haykal Ozodlik ma'budasini tasvirlaydi. Uning tojidagi 7 nur Yevropa an'anasiga ko'ra 7 dengiz va 7 qit'aning ramzi. O'ng qo'lida u mash'al ko'tarib turibdi, chap qo'lidagi taxtachaga AQSh Mustaqillik Deklaratsiyasi qabul qilingan sana — 1776-yil 4-iyul yozilgan. Shu yilgacha AQSh Angliya mustamlakasi bo'lgan.",
+    ],
+}

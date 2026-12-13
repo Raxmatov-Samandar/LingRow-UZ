@@ -1,18 +1,11 @@
 """5-sinf «Tarixdan hikoyalar» — V bob (17–22-mavzular). Matn o'z so'zlarimiz bilan."""
 from helpers import mcq, tf, topic
+from t5_3 import TEXT
 
 CHAPTER = "V bob. Savdo va aloqa"
 
 TOPICS = [
-    topic(17, "Tangalar — tarix guvohi", [
-        "Pul ming yillar davomida ayirboshlash vositasi bo'lib xizmat qilib kelmoqda, ammo u har doim bo'lmagan. Dastlab odamlar kerakli narsalarning hammasini o'zlari ishlab chiqargan. Chorvachilik va hunarmandchilik dehqonchilikdan ajralib chiqqach, mahsulotlarni ayirboshlash boshlandi. Savdo kengaygan sari pulga ehtiyoj tug'ildi va mis, kumush, oltindan yasalgan ilk pul — tanga paydo bo'ldi. \"Tanga\" so'zi turkiy \"tamg'a\"dan olingan.",
-        "## Ilk tangalar",
-        "Arxeologlar aniqlashicha, tanga birinchi marta miloddan avvalgi VIII–VII asrlarda Osiyodagi Lidiya davlatida zarb etilgan. Lidiyaning oltin tangasi \"starter\" deb atalgan; uning bir tomonida lidiyaliklar muqaddas sanagan tulki — bosh xudo Bassareyning ramzi tasvirlangan. Eron podshosi Doro I davrida mashhur \"darik\" tangasi chiqarilgan, har biri 8,4 gramm sof oltindan yasalgan.",
-        "## Tanga nimani so'zlab beradi?",
-        "Birinchidan, tanganing metali uni zarb etgan davlatning yer osti boyliklari haqida xabar beradi. Ikkinchidan, og'irligi va zarb usuli o'sha davr hunarmandchiligi sifatini ko'rsatadi. Uchinchidan, tangada davlat nomi, hukmdor ismi va hukmronlik yillari yozilgan bo'ladi. To'rtinchidan, tanga qaysi mamlakatlarda topilganiga qarab davlatning savdo aloqalarini aniqlash mumkin.",
-        "## O'zbekiston tangalari",
-        "O'zbekistonning pul birligi — so'm 1994-yil 1-iyuldan muomalaga kiritilgan. 10, 25 va 50 so'mlik tangalarning bir tomonida qiymati, ikkinchi tomonida \"O'zbekiston Respublikasi\" yozuvi va davlat gerbi tasvirlangan. Yubiley tangalari ham chiqarilgan: 1996-yilda Amir Temur tavalludining 660 yilligiga, 2009-yilda Toshkentning 2200 yilligiga bag'ishlangan 100 so'mlik tangalar.",
-    ], [
+    topic(17, "Tangalar — tarix guvohi", TEXT[17], [
         tf("Ilk tangalar Lidiya davlatida zarb etilgan.", "T", "Mil. avv. VIII–VII asrlarda Lidiyada."),
         tf("\"Darik\" tangasi kumushdan yasalgan.", "F", "Darik — 8,4 gramm sof oltindan."),
         tf("So'm 1994-yil 1-iyuldan muomalaga kiritilgan.", "T", "O'zbekiston milliy valyutasi shu kuni joriy etilgan."),
@@ -33,14 +26,7 @@ TOPICS = [
         ("Doro I", "Eron podshosi, \"darik\" tangasini joriy etgan"),
     ]),
 
-    topic(18, "Savdo yo'llari", [
-        "Savdo har doim odamlar hayotida va davlat iqtisodida muhim o'rin tutgan. Shu sababli qadimda ham katta savdo yo'llari ochilgan. Hududidan karvonlar o'tadigan mamlakatlar yo'l bo'yida savdogarlar uchun qulayliklar yaratgan, ularning va mollarining xavfsizligini ta'minlagan.",
-        "## La'l yo'li va Shoh yo'li",
-        "Eng qadimgi karvon yo'llaridan biri — \"La'l yo'li\", u miloddan avvalgi 3–2-ming yilliklarda ochilgan. Nomi bu yo'ldan qimmatbaho la'l (lojuvard) toshi tashilganidan kelib chiqqan. Yo'l Pomirdan boshlanib, Eron, Mesopotamiya va Misrgacha borgan; la'l buyumlari hatto Misr ehromlaridan topilgan. \"Shoh yo'li\"ga Eron shohi Doro I asos solgan. Uning bir tarmog'i O'rtayer dengizi bo'yidagi shaharlarni Eron bilan, ikkinchisi Eron va Baqtriya orqali Oltoy va Hindiston bilan bog'lagan.",
-        "## Buyuk Ipak yo'li",
-        "Uzunligi 12 000 km bo'lgan Buyuk Ipak yo'li miloddan avvalgi II asrda ochilgan. U Xitoydagi Sian shahridan boshlangan. Bir yo'nalish Samarqandgacha kelib, u yerda ikkiga bo'lingan: biri Eron orqali O'rtayer dengizigacha, ikkinchisi Shimoliy Kavkaz orqali Qora dengizgacha borgan. Boshqa yo'nalish Pomir va Tyan-Shan orqali Afg'oniston va Hindistonga olib chiqqan.",
-        "\"Buyuk\" so'zi yo'lning juda uzunligi va ko'plab xalqlar taqdiriga ta'sirini, \"Ipak\" esa asosan ipak savdosiga xizmat qilganini bildiradi. O'sha paytda Yevropa ipakni bilmagan; ajdodlarimiz va xitoyliklar to'qigan ipak matolar yevropaliklarni hayratga solgan, ba'zan ipak o'rami pul o'rnida ham ishlatilgan. Hukmdorlar yo'l bo'yida bekat va karvonsaroylar qurdirgan, savdogarlar to'lagan boj xazinaga katta daromad keltirgan. Buyuk Ipak yo'li o'n yetti asr davomida xalqlarga xizmat qilgan va faqat savdo emas, madaniy aloqalar yo'li ham bo'lgan.",
-    ], [
+    topic(18, "Savdo yo'llari", TEXT[18], [
         tf("La'l yo'li Pomirdan boshlangan.", "T", "Pomirdan Eron, Mesopotamiya, Misrgacha."),
         tf("Buyuk Ipak yo'li miloddan keyingi II asrda ochilgan.", "F", "U miloddan avvalgi II asrda ochilgan."),
         tf("Buyuk Ipak yo'li faqat savdo uchun xizmat qilgan.", "F", "U madaniy va davlatlararo aloqalar yo'li ham bo'lgan."),
@@ -60,15 +46,7 @@ TOPICS = [
         ("Doro I", "Eron shohi, \"Shoh yo'li\" asoschisi"),
     ]),
 
-    topic(19, "Yangi dengiz savdo yo'llarining ochilishi", [
-        "XV asr oxiri — XVI asr boshida Yevropada yangi dengiz yo'llariga katta ehtiyoj tug'ildi. Birinchidan, tovar ishlab chiqarish tez o'sib, xomashyoga talab oshdi, Yevropaning o'zida esa xomashyo yetishmasdi. Ikkinchidan, yevropaliklar boshqa o'lkalarning oltin-kumushi va boyliklariga intilardi. Buyuk Ipak yo'li va O'rtayer dengizi orqali o'tadigan yo'llar esa Yevropaning raqibi — Usmonlilar davlati (Turkiya) nazoratida edi.",
-        "## Yevropaliklarning imkoniyatlari",
-        "Yevropada mustahkam kemalar va zamonaviy qurollar bor edi, dengizchilar kompas va astrolyabiyadan foydalanishni bilardi. Yangi yo'llar ochishda Portugaliya va Ispaniya dengizchilari tashabbuskor bo'ldi.",
-        "## Amerikaning kashf etilishi",
-        "Ispaniya qirolligi xizmatidagi admiral Xristofor Kolumb Atlantika okeani orqali Hindistonga yo'l ochishni maqsad qildi. 1492-yil yozida uning 3 kemasi yo'lga chiqdi va oktabrda quruqlikka yetib keldi. Kolumb Hindistonga keldim deb o'yladi, aslida u yangi qit'a — Amerikani kashf etgan edi. 1492-yil 12-oktabr Amerika kashf etilgan sana sifatida tarixga kirdi, ochilgan yerlar Ispaniya mulkiga aylandi.",
-        "## Keyingi kashfiyotlar va jahon savdosi",
-        "1498-yilda portugal sayyohi Vasko da Gama Hindistonga dengiz yo'lini ochdi. Keyinchalik Avstraliya (Janubiy Yer) ham kashf etildi. Avval noma'lum bo'lgan yerlarni topish geografik kashfiyotlar deyiladi. Ular tufayli jahon savdosi vujudga keldi. Muhim dengiz yo'llari ustida joylashgan Angliya jahon savdosida yetakchilikka erishdi, London esa yirik port shaharga aylandi.",
-    ], [
+    topic(19, "Yangi dengiz savdo yo'llarining ochilishi", TEXT[19], [
         tf("Kolumb Ispaniya qirolligi xizmatida bo'lgan.", "T", "Ochilgan yerlar Ispaniya mulkiga aylangan."),
         tf("Kolumb o'zi kashf etgan yerni Amerika ekanini darhol bilgan.", "F", "U Hindistonga yetib keldim deb o'ylagan."),
         tf("O'rtayer dengizi yo'llari Usmonlilar nazoratida bo'lgan.", "T", "Shu sabab bu yo'llar yevropaliklar uchun xatarli edi."),
@@ -91,15 +69,7 @@ TOPICS = [
         ("Vasko da Gama", "portugal sayyohi"),
     ]),
 
-    topic(20, "Ishlab chiqarish texnikasining paydo bo'lishi", [
-        "Ishlab chiqarish texnikasi (mashina) — inson mehnatini yengillashtiradigan va unumdorlikni ko'p marta oshiradigan qurollar. Uning oddiy qurollardan farqi shundaki, u qo'l mehnatini keskin kamaytiradi yoki butunlay almashtiradi. Motiga, omoch, plug, charxpalak, urchuq, charx, to'quv dastgohi va shamol tegirmoni — shunday texnika sari qo'yilgan ilk qadamlar edi.",
-        "## Nima uchun Angliyada?",
-        "Sanoat — texnika yordamida xomashyodan tayyor mahsulot chiqaradigan soha. Sanoatda texnika XVIII asrda birinchi bo'lib Angliyada keng qo'llanila boshladi. Angliyada ishlab chiqarish tez o'sardi, katta harbiy va savdo floti bor edi, tovarlar chet elga ko'plab sotilardi. Bosib olingan o'lkalar xomashyo berardi. Natijada ingliz sarmoyadorlari fabrikalar qurib, ilg'or texnika o'rnatishga yetarli mablag' to'pladi.",
-        "## To'qimachilikdagi ixtirolar",
-        "Ixtirolar to'qimachilikdan boshlandi. 1733-yilda Jon Key to'quv dastgohini takomillashtirdi: endi o'rmak oyoq bilan bosiladigan qurilma yordamida o'tkazilar, unumdorlik ikki baravar oshdi. Jeyms Xargrivs bir vaqtda 15–18 yigirgich ishlaydigan mexanik urchuq yaratib, uni qizining nomi bilan \"Jenni\" deb atadi. Edmund Kartrayt mexanik to'quv texnikasini ixtiro qildi — u unumdorlikni 40 baravar oshirdi.",
-        "## Bug' mashinasi",
-        "Benzin va gaz hali ishlatilmagan davrda Jeyms Uatt bug' bilan harakatlanadigan dvigatel — bug' mashinasini yaratdi. Bug' suvni qaynatib olinadi. Endi yigiruv va to'quv mashinalari shu dvigatel bilan ishlay boshladi. Bug' mashinasi keyinchalik transport uchun dvigatellar yaratilishiga turtki berdi. XVIII asrdagi bu ixtirolar Angliyani dunyoning eng rivojlangan davlatiga aylantirdi.",
-    ], [
+    topic(20, "Ishlab chiqarish texnikasining paydo bo'lishi", TEXT[20], [
         tf("Sanoatda texnika birinchi bo'lib Angliyada keng qo'llanilgan.", "T", "XVIII asrda Angliyada."),
         tf("\"Jenni\" mexanik urchug'ini Jeyms Uatt ixtiro qilgan.", "F", "\"Jenni\"ni Jeyms Xargrivs yaratgan; Uatt — bug' mashinasini."),
         tf("Ixtirolar dastlab to'qimachilik sohasida boshlangan.", "T", "Sifatli matoga talab oshgani sabab."),
@@ -123,15 +93,7 @@ TOPICS = [
         ("Jeyms Uatt", "bug' mashinasini yaratgan ixtirochi"),
     ]),
 
-    topic(21, "Transport vositalarining ixtiro etilishi", [
-        "Ixtirochilar bug' mashinasini boshqa sohalarda ham qo'llashga intildi. 1807-yilda amerikalik mexanik Robert Fulton eshkakli charxlari bo'lgan, bug' bilan yuradigan birinchi paroxodni qurdi. Uning uzunligi 40,5 metr, eni 5,5 metr bo'lib, soatiga 8 km tezlikda suzgan. Yelkanli kemalar faqat shamol bo'lsa suzardi, paroxod esa shamolga qarshi ham yura olardi.",
-        "## Okean orqali",
-        "Paroxodlar takomillashib, tez orada birinchi marta Atlantika okeanini 26 kunda kesib o'tib, Yevropadan Amerikaga yetib bordi. Kolumb esa yelkanli kemalarda bu yo'lni 70 kunda bosib o'tgan edi.",
-        "## Parovoz va temiryo'llar",
-        "1814-yilda ingliz ixtirochisi Jorj Stefenson soatiga 10 km yuradigan va 8 ta vagonni torta oladigan birinchi parovozni yaratdi. U birinchi parovozini \"Blyuxer\", takomillashganini esa \"Raketa\" deb atagan. 1825-yilda Stefenson temiryo'l qurdi, to'rt yildan so'ng Manchester va Liverpul orasida yangi yo'l yotqizdi. Keyinroq Londonni Istanbul bilan bog'lagan birinchi xalqaro temiryo'l qurildi.",
-        "## Samolyot",
-        "Darslikda ko'rsatilishicha, 1885-yilda rus olimi Aleksandr Mojayskiy ikkita bug' dvigatelli samolyot yaratgan. 1902-yilda amerikalik aka-uka Uilber va Orvill Raytlar yonilg'i bilan ishlaydigan samolyot yaratdi. 1903-yilda ular 3 metr balandlikda birinchi parvozni amalga oshirdi: u 12 soniya davom etib, 30 metr masofani bosib o'tdi. Bu ham uchib, ham qo'ngan birinchi haqiqiy parvoz edi. 1913-yilda Igor Sikorskiy to'rt dvigatelli \"Rus pahlavoni\" samolyotini yaratdi. Bugun samolyotlar, jumladan \"O'zbekiston havo yo'llari\" samolyotlari millionlab yo'lovchi va yuk tashiydi.",
-    ], [
+    topic(21, "Transport vositalarining ixtiro etilishi", TEXT[21], [
         tf("Birinchi paroxodni Robert Fulton qurgan.", "T", "1807-yilda amerikalik mexanik R. Fulton."),
         tf("Paroxod Atlantika okeanini Kolumbdan sekinroq kesib o'tgan.", "F", "Paroxod — 26 kunda, Kolumb — 70 kunda."),
         tf("Raytlarning birinchi parvozi 12 soniya davom etgan.", "T", "3 metr balandlikda, 30 metr masofa."),
@@ -155,15 +117,7 @@ TOPICS = [
         ("Uilber va Orvill Raytlar", "amerikalik aka-uka, samolyot yaratuvchilari"),
     ]),
 
-    topic(22, "Aloqa vositalarining ixtiro etilishi", [
-        "Telegraf — xabarni uzoq masofaga yozuv shaklida tez uzatadigan qurilma. 1837-yilda amerikalik olim Semyuel Morze shunday qurilma va unga maxsus alifbo yaratdi. \"Morze alifbosi\"da harflar o'rniga nuqta va tire ishlatiladi. Bu alifbo ko'p yillar xizmat qildi va hozir ham dengizda halokat xabarini berishda qo'llaniladi.",
-        "## SOS signali",
-        "Halokatga uchragan kema Morze alifbosida \"uchta nuqta, uchta tire, uchta nuqta\" — SOS signalini yuboradi. Uni qabul qilgan kema yoki qirg'oqdagi qutqaruvchilar darhol yordamga shoshiladi. Xalqaro qoidaga ko'ra, halokat xabarlarini eshitish uchun har 5 daqiqada \"radiosukunat\" vaqti belgilangan. Bugungi qulay aloqa vositalaridan yana biri — faks: u matn, jadval va rasmlarni telefon tarmog'i orqali asl ko'rinishida yetkazadi.",
-        "## Telefon",
-        "Bugun deyarli har bir oilada uyali telefon bor. Uning o'tmishdoshi — simli telefonni 1876-yilda Angliyada tug'ilib, Amerikada yashagan Aleksandr Bell yaratgan. Keyin boshqa ixtirochilar uni takomillashtirgan.",
-        "## Radio",
-        "Darslikka ko'ra, dunyoda birinchi radioni rus olimi Aleksandr Popov 1895-yilda ixtiro qilgan va o'sha yili 7-mayda Peterburgda namoyish etgan. U xabarni avval 250 metrga, keyin 45 km ga, nihoyat 150 km ga uzatishga erishgan. Radioga sim kerak emas; radioto'lqinlar soniyasiga 300 ming km tezlikda tarqaladi. Televizor ko'rsatuvlari ham radioto'lqinlar orqali keladi, samolyotlar va kosmik raketalar bilan aloqa ham radio orqali ushlab turiladi.",
-    ], [
+    topic(22, "Aloqa vositalarining ixtiro etilishi", TEXT[22], [
         tf("Morze alifbosida harflar nuqta va tire bilan ifodalanadi.", "T", "Harflar o'rniga nuqta va tire."),
         tf("Telefonni 1837-yilda Semyuel Morze ixtiro qilgan.", "F", "Morze 1837-yilda telegrafni yaratgan; telefonni 1876-yilda Aleksandr Bell yaratgan."),
         tf("Radioto'lqinlar soniyasiga 300 ming km tezlikda tarqaladi.", "T", "Matnda shunday deyilgan."),

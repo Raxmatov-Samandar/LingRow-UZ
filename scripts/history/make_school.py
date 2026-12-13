@@ -25,16 +25,19 @@ BOOKS = {
         "subject": "Tarixdan hikoyalar",
         "source": "5-sinf «Tarixdan hikoyalar» darsligi",
         "modules": ["g5_1", "g5_2", "g5_3", "g5_4", "g5_5", "g5_6", "g5_7", "g5_8"],
+        "meta": "g5_meta",  # PAGES: darslikdagi betlar (bosma raqam)
     },
 }
+
+
+MIN_WORDS = 150
 
 
 def validate(t, book):
     tid = f"{book}-{t['n']}"
     assert t["title"] and len(t["text"]) >= 3, f"{tid}: matn qisqa"
-    assert not t["text"][0].startswith("## "), f"{tid}: matn sarlavha bilan boshlanmasin"
     words = sum(len(p.split()) for p in t["text"] if not p.startswith("## "))
-    assert words >= 120, f"{tid}: matn {words} so'z — kamida 120"
+    assert words >= MIN_WORDS, f"{tid}: matn {words} so'z — kamida {MIN_WORDS}"
     qs = t["questions"]
     assert len(qs) >= 8, f"{tid}: kamida 8 savol"
     assert sum(q["kind"] == "tf" for q in qs) >= 3, f"{tid}: kamida 3 ta To'g'ri/Noto'g'ri savol"
@@ -60,6 +63,7 @@ def main():
     for book, cfg in BOOKS.items():
         grade = cfg["grade"]
         chapters, numbers, total_words = [], [], 0
+        pages = importlib.import_module(cfg["meta"]).PAGES if cfg.get("meta") else {}
         for name in cfg["modules"]:
             mod = importlib.import_module(name)
             # Modulda bitta bob (CHAPTER + TOPICS) yoki bir nechta (CHAPTERS = [(sarlavha, mavzular), ...]).
@@ -68,7 +72,8 @@ def main():
               for t in mod_topics:
                 total_words += validate(t, book)
                 numbers.append(t["n"])
-                topics.append({**t, "id": f"{book}-{t['n']}", "questions": [place_answer(q) for q in t["questions"]]})
+                extra = {"pages": pages[t["n"]]} if t["n"] in pages else {}
+                topics.append({**t, **extra, "id": f"{book}-{t['n']}", "questions": [place_answer(q) for q in t["questions"]]})
               chapters.append({"title": title, "topics": topics})
         assert len(numbers) == len(set(numbers)), f"{book}: takror mavzu raqami"
         assert numbers == sorted(numbers), f"{book}: mavzular tartibi buzilgan"
