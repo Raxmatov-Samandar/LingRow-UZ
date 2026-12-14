@@ -1,0 +1,4092 @@
+{
+ "book": "7-uzb",
+ "grade": 7,
+ "subject": "O'zbekiston tarixi",
+ "source": "7-sinf «O'zbekiston tarixi» darsligi (2022)",
+ "chapters": [
+  {
+   "title": "IV–VII asrlar",
+   "topics": [
+    {
+     "n": 1,
+     "title": "Ajdodlarimizning ma'naviy qadriyatlari – jahon sivilizatsiyasi asoslaridan biri",
+     "text": [
+      "## Darslik nima haqida",
+      "Qadimgi Turon hududida azaldan o'zbek, tojik, qirg'iz, qozoq, qoraqalpoq va turkmanlarning ajdodlari yashagan, shuning uchun o'zbek xalqining o'tmishi qardosh xalqlar tarixi bilan chambarchas bog'langan. Bu darslik Vatanimizning IV asrdan XIII asr boshigacha bo'lgan o'rta asrlar tarixiga bag'ishlangan. Unda \"o'zbiy\" va \"o'zbek\" atamalari bilan atalgan xalqning shakllanishi, jahon madaniyatiga hissa qo'shgan buyuk ajdodlar, vatanparvar bahodirlar va xalqimizning boy merosi haqida so'z boradi.",
+      "## \"O'rta asrlar\" tushunchasi",
+      "\"O'rta asrlar\" tushunchasini tarix faniga italyan tarixchilari kiritgan; u xususiy mulkchilik shaklining o'zgarishi bilan bog'liq. Sharqda yer-mulk munosabatlari azaldan jamoaviy asosda rivojlangani uchun bu tushuncha tariximizda shartli ishlatiladi. Yevropada o'rta asrlar Rim imperiyasining qulashi (476-yil) — V asr oxiridan boshlansa, bizda bu davr IV asr oxiri – V asr o'rtalarida kidariylar, xioniylar, eftaliylar kabi qabila uyushmalari siyosiy maydonga chiqqan paytdan boshlanadi. O'rta asrlar ilk (IV–VIII), rivojlangan (IX–XV) va so'nggi (XVI–XIX) o'rta asrlarga bo'linadi.",
+      "## Davr mazmuni",
+      "Bu davrda Xorazm, xioniylar, kidariylar, eftaliylar, Turk xoqonligi, keyinroq somoniylar, qoraxoniylar, xorazmshohlar, Amir Temur va temuriylar kabi yirik davlatlar bo'lgan. Ilk o'rta asrlarda \"qishloq hokimlari\" — katta yer egalari dehqonlar va ularning yerida ishlovchi yersiz kadivarlar paydo bo'lib, jamiyatda tabaqalanish kuchaydi. VIII asr boshida yurtimizda arab xalifaligi hukmronligi o'rnatilib, islom dinining ta'siri ortdi, keyingi asrlarda esa ilm-ma'rifat rivoji uchun sharoit yuzaga keldi: Muhammad ibn Muso Xorazmiy, Ahmad Farg'oniy, Abu Rayhon Beruniy, Abu Ali ibn Sino kabi mutafakkirlar yetishib chiqdi.",
+      "Qadimdan \"Turon\" deb atalgan yurtimiz arablar davrida \"Movarounnahr\" va \"Xuroson\", XVIII–XIX asrlarda g'arb olimlari va sayyohlari tomonidan \"O'rta Osiyo\" yoki \"Markaziy Osiyo\" deb nomlangan. IX–XII asrlarda yurtimizda yetishgan Imom Buxoriy, Imom Termiziy, Mahmud Zamahshariy, Ahmad Yassaviy, Najmiddin Kubro kabi ulamolarning asarlari bugun ham ahamiyatini yo'qotmagan. Ajdodlarimiz hamisha bunyodkorlik, ilm va ma'rifatga intilib yashagan."
+     ],
+     "terms": [
+      [
+       "O'rta asrlar",
+       "Sharqda IV–V asrlardan boshlangan tarixiy davr"
+      ],
+      [
+       "Movarounnahr",
+       "arablar davridagi yurtimiz nomi"
+      ],
+      [
+       "Turon",
+       "yurtimizning qadimgi nomi"
+      ]
+     ],
+     "dates": [
+      [
+       "476-yil",
+       "Rim imperiyasi quladi — Yevropada o'rta asrlar boshlanishi"
+      ],
+      [
+       "VIII asr boshi",
+       "arab xalifaligi hukmronligi o'rnatildi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"O'rta asrlar\" tushunchasini tarixga italyan tarixchilari kiritgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yevropada o'rta asrlar IV asr boshidan boshlanadi.",
+       "answer": "Noto'g'ri",
+       "explain": "Yevropada u Rim imperiyasi qulagan 476-yildan — V asr oxiridan boshlanadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Darslik IV asrdan XIII asr boshigacha bo'lgan tarixni o'rganadi.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Imom Buxoriy Xorazmda tug'ilgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda faqat IX–XII asrlarda yurtimizda yetishgani aytiladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rivojlangan o'rta asrlar qaysi asrlarni qamraydi?",
+       "options": [
+        "IX–XV asrlar",
+        "IV–VIII asrlar",
+        "XVI–XIX asrlar",
+        "I–III asrlar"
+       ],
+       "answer": 0,
+       "explain": "IX–XV asrlar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Arablar davrida yurtimiz qanday atalgan?",
+       "options": [
+        "Turon",
+        "Markaziy Osiyo",
+        "Movarounnahr",
+        "Ellada"
+       ],
+       "answer": 2,
+       "explain": "Movarounnahr va Xuroson."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yurtimizda arab xalifaligi hukmronligi qachon o'rnatilgan?",
+       "options": [
+        "IV asr oxirida",
+        "X asrda",
+        "VIII asr boshida",
+        "XIII asr boshida"
+       ],
+       "answer": 2,
+       "explain": "VIII asr boshida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"O'rta Osiyo\" nomini kimlar kiritgan?",
+       "options": [
+        "Arab tarixchilari",
+        "Yunon tarixchilari",
+        "Xitoy elchilari",
+        "XVIII–XIX asr g'arb olimlari va sayyohlari"
+       ],
+       "answer": 3,
+       "explain": "XVIII–XIX asr g'arb olimlari va sayyohlari."
+      }
+     ],
+     "pages": "3–7",
+     "id": "7-uzb-1"
+    },
+    {
+     "n": 2,
+     "title": "IV–VII asrlarda mamlakatimiz xalqlarining turmush tarzi",
+     "text": [
+      "## Yangi suv inshootlari",
+      "Turon, Turkiston, Movarounnahr nomlari bilan mashhur yurtimiz boy tarixga ega. Ilk o'rta asrlarda suv tegirmoni, chig'ir va charxpalak kabi suv inshootlarining kashf etilishi qishloq xo'jaligining rivojiga katta ta'sir ko'rsatdi. Shaharlar hunarmandchilik, savdo va madaniy hayot markaziga aylandi.",
+      "## Jamiyatdagi tabaqalar",
+      "VI asrda unumdor yerlar va suv taqsimoti qabila boshliqlari va ishboshilar nazoratiga o'tdi. Bu ularga qishloq aholisi ustidan hukmronlik qilish imkonini berdi va ular qishloq hokimlari — dehqonlar deb atala boshladi. Qishloq jamoasi yerida yashab, yer va suvga umumiy egalik qilgan erkin ziroatchilar kashovarzlar deyilgan. Yeri va erkini yo'qotib, dehqonlar yerida ishlaydiganlar kadivarlar deb atalgan. Dehqonlarning xo'jaligini tashqi hujumdan himoya qiluvchi va ichkarida tartibni saqlovchi maxsus askariy guruhi — chokarlari bo'lgan.",
+      "Dehqonlarning shaharda hunarmandchilik rastalari va uylari bo'lib, xo'jaligida ko'plab odamlar mehnat qilgan. Shu tariqa Turonda ham katta yer egaligi vujudga keldi. Tarixchi Ahmadali Asqarov fikricha, so'nggi antik davrda (milodiy II–IV asrlar) boshlangan o'zgarishlar shu qadar tez kechganki, Sug'diyona, Marg'iyona, Toxariston, Xorazm, Choch, Farg'ona kabi dehqonchilik viloyatlarida o'nlab mahalliy hokimliklar tuzilib, ular tez yiriklasha boshlagan."
+     ],
+     "terms": [
+      [
+       "Dehqon",
+       "ilk o'rta asrlarda qishloq hokimi, mulkdor tabaqa"
+      ],
+      [
+       "Kashovarz",
+       "ziroatchi oddiy qo'shchi"
+      ],
+      [
+       "Kadivar",
+       "dehqonlarga qaram qishloq aholisi"
+      ],
+      [
+       "Chokar",
+       "dehqon mulkini qo'riqlovchi harbiy posbon"
+      ]
+     ],
+     "dates": [
+      [
+       "Milodiy II–IV asrlar",
+       "so'nggi antik davr"
+      ],
+      [
+       "VI asr",
+       "yer va suv qabila boshliqlari nazoratiga o'tdi"
+      ]
+     ],
+     "people": [
+      [
+       "Ahmadali Asqarov",
+       "o'zbek xalqi etnogenezi bo'yicha tarixchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ilk o'rta asrlarda qishloq hokimlari dehqonlar deb atalgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kadivarlar dehqon mulkini qo'riqlovchi askarlar bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Kadivarlar — dehqonlarga qaram, yersiz aholi; qo'riqchilar — chokarlar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dehqonlarning shaharda hunarmandchilik rastalari bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chig'ir V asrda Xitoyda ixtiro qilingan.",
+       "answer": "Berilmagan",
+       "explain": "Chig'ir qayerda ixtiro qilingani aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qishloq jamoasi yerida yashagan erkin ziroatchilar qanday atalgan?",
+       "options": [
+        "Kadivarlar",
+        "Kashovarzlar",
+        "Chokarlar",
+        "Dehqonlar"
+       ],
+       "answer": 1,
+       "explain": "Kashovarzlar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dehqon mulkini qo'riqlagan harbiy posbonlar kimlar?",
+       "options": [
+        "Kadivarlar",
+        "Mobadlar",
+        "Chokarlar",
+        "Kashovarzlar"
+       ],
+       "answer": 2,
+       "explain": "Chokarlar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "VI asrda yer va suv taqsimoti kimlar nazoratiga o'tgan?",
+       "options": [
+        "Ruhoniylar",
+        "Qabila boshliqlari va ishboshilar",
+        "Chet el savdogarlari",
+        "Kadivarlar"
+       ],
+       "answer": 1,
+       "explain": "Qabila boshliqlari va ishboshilar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi biri ilk o'rta asrlardagi suv inshooti emas?",
+       "options": [
+        "Chig'ir",
+        "Charxpalak",
+        "Suv tegirmoni",
+        "Akveduk"
+       ],
+       "answer": 3,
+       "explain": "Matnda suv tegirmoni, chig'ir va charxpalak tilga olinadi."
+      }
+     ],
+     "pages": "8–9",
+     "id": "7-uzb-2"
+    },
+    {
+     "n": 3,
+     "title": "IV–VII asrlarda Xorazm",
+     "text": [
+      "## Xorazmning tabiati",
+      "Amudaryo Hindiqushning shimoliy yonbag'irlaridagi muzliklardan boshlanib, baland qoyali tog'lar orasidan tez oqib o'tadi va o'zi bilan juda ko'p loyqa olib keladi. Surxon qo'shilgan joydan quyiroqda u hech qanday irmoqsiz jazirama sahrolar ichidan oqib, Xorazm diyorini suv bilan ta'minlaydi. Xorazm vohasiga Qoraqum sahrosi tutashgan, xorazmliklar qadimdan bu qumliklar orqali yo'llar o'tkazgan. Olim Istaxriy \"Xorazm Jayhunning butun foydasini ola bilgan mamlakatdir\" deb yozgan.",
+      "## Xo'jalik",
+      "Xorazmliklar Xuroson va Eron bilan madaniy va savdo aloqalarini yo'lga qo'ygan. Sug'orma dehqonchilik, hunarmandchilik, chorvachilik, savdo, ilm-fan va san'at, ayniqsa haykaltaroshlik yuksak rivojlangan. Aholi chorvachilik va baliqchilik bilan ham shug'ullangan, turmushida baliq, qovun, qovoq, yovvoyi jiyda va tut muhim o'rin tutgan. Xorazm kulollari yasagan chiroyli sopol idishlar saroylarni bezagan.",
+      "## Afrig'iylar sulolasi",
+      "Zaiflashib borayotgan Qang' davlati tarkibidan birinchi bo'lib Xorazm ajralib chiqdi. Uni mahalliy Afrig'iylar sulolasiga mansub xorazmshohlar boshqargan — bu sulola Xorazmda III–X asrlarda hukmronlik qilgan, asoschisi Afrig'. Davlat poytaxti dastlab Qoraqalpog'istonning Ellikqal'a tumanidagi Tuproqqal'a bo'lgan. Bu shahar juda mustahkam qurilgan: devor o'rtasida darvozaxona, markaziy ko'cha bo'ylab turar joylar, yuqorida ibodatxona majmuasi va 25 metr balandlikdagi ko'p minorali xorazmshohlar qasri bo'lgan. Qasr xonalari rangli tasvirlar, bo'rtma ganch naqshlar va haykallar bilan bezatilgan, poytaxt maydoni 25 gektar bo'lgan. Xorazmda devor bilan o'ralgan shahar va istehkomli qishloqlar ko'p edi.",
+      "Milodiy 305-yilda xorazmshoh Afrig' qarorgohini Xorazmning qadimgi poytaxti Kat shahriga ko'chirdi va uning yonidagi Alfir qasri ichida yangi saroy qurdirdi. Shundan boshlab Afrig'iylar old tomonida shoh, orqa tomonida otliq tasviri tushirilgan kumush tangalar zarb qilib, ichki va tashqi savdoda mustaqil bo'lib oldi. Burgut va lochin Xorazm hukmronligining ramzlari bo'lgan.",
+      "## Din va ta'lim",
+      "Xorazmda VIII asrgacha zardushtiylik ta'siri kuchli edi. Ibodatxonalarda ruhoniylar — mobadlar diniy marosimlarni avloddan avlodga yetkazish mas'uliyatini olgan va yoshlarga zardushtiylik o'gitlarini o'rgatgan. Ta'lim maskanlarida bolalarga asosan o'qish, yozish va jang san'ati o'rgatilgan, faqat rost so'zlash uqtirilgan — yolg'on gapirish katta jinoyat hisoblangan.",
+      "Xorazmda Amudaryo bilan bog'liq afsonalar ko'p. Ulardan birida suv ilohi Xubbi suvga cho'kkanlarni qutqargani, keyin dengiz malikasi uni o'g'irlab ketgani, onasi esa o'g'lini daryodan izlab, xalqini daryoda kurashishga o'rgatgani hikoya qilinadi. Xorazmliklar qarashida suv muqaddas, Xubbi esa uning saqlovchisi bo'lgan; bu an'ana islom kelguncha saqlangan."
+     ],
+     "terms": [
+      [
+       "Afrig'iylar",
+       "Xorazmda III–X asrlarda hukmronlik qilgan sulola"
+      ],
+      [
+       "Mobad",
+       "zardushtiylik ruhoniysi"
+      ],
+      [
+       "Xorazmshoh",
+       "Xorazm hukmdori unvoni"
+      ]
+     ],
+     "dates": [
+      [
+       "III–X asrlar",
+       "Afrig'iylar sulolasi"
+      ],
+      [
+       "305-yil",
+       "Afrig' qarorgohini Katga ko'chirdi"
+      ]
+     ],
+     "people": [
+      [
+       "Afrig'",
+       "Afrig'iylar sulolasi asoschisi"
+      ],
+      [
+       "Istaxriy",
+       "Xorazm haqida yozgan olim"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xorazm Qang' davlati tarkibidan ajralib chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "U birinchi bo'lib ajralib chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afrig'iylar Xorazmda faqat IV–V asrlarda hukmronlik qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Afrig'iylar III–X asrlarda hukmronlik qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xorazmda yolg'on gapirish katta jinoyat hisoblangan.",
+       "answer": "To'g'ri",
+       "explain": "Bolalarga rost so'zlash uqtirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kat shahrida 100 ming kishi yashagan.",
+       "answer": "Berilmagan",
+       "explain": "Kat aholisi haqida ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Afrig' qarorgohini qachon Kat shahriga ko'chirgan?",
+       "options": [
+        "456-yilda",
+        "305-yilda",
+        "484-yilda",
+        "712-yilda"
+       ],
+       "answer": 1,
+       "explain": "Milodiy 305-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xorazmning dastlabki poytaxti qaysi?",
+       "options": [
+        "Kat",
+        "Tuproqqal'a",
+        "Poykand",
+        "Varaxsha"
+       ],
+       "answer": 1,
+       "explain": "Tuproqqal'a (Ellikqal'a tumani)."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xorazm afsonalaridagi suv ilohi kim?",
+       "options": [
+        "Afrig'",
+        "Jamshid",
+        "Xubbi",
+        "Kidar"
+       ],
+       "answer": 2,
+       "explain": "Xubbi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zardushtiylik ibodatxonalaridagi ruhoniylar qanday atalgan?",
+       "options": [
+        "Chokarlar",
+        "Mobadlar",
+        "Dehqonlar",
+        "Kadivarlar"
+       ],
+       "answer": 1,
+       "explain": "Mobadlar."
+      }
+     ],
+     "pages": "10–14",
+     "label": "3–4",
+     "id": "7-uzb-3"
+    },
+    {
+     "n": 5,
+     "title": "IV–V asrlarda xioniylar va kidariylar",
+     "text": [
+      "## Xioniylar",
+      "IV asrda turkiy qabilalardan bo'lgan xioniylar avval Zarafshon vohasini egallab, keyin janubga yurib, Kushon podsholigi hududida hukmronlik qildi. Ular markazi Toxariston bo'lgan, Shimoliy Hindiston, Afg'oniston va Xurosonning bir qismini qamragan katta davlat tuzgan. Ayrim tadqiqotchilar xioniylarning asl vatani Orol bo'yi deb hisoblaydi, g'arb tarixchilari esa ularni xunnlarga qarindosh deb, \"oq xunnlar\" deb atashadi. Xioniylar bu hududda 120 yildan ortiq hukmronlik qilgan. Tarixchi K. Trever fikricha, ular IV asrning 70-yillarida eng kuchaygan.",
+      "## Kidariylar",
+      "V asrning 20-yillarida sharqdan Sirdaryo va Orol bo'ylari orqali Xorazm va Amudaryo havzasiga kushonlar avlodlari bo'lgan yana bir ko'chmanchi chorvador aholi — toxarlar kirib keldi. Ularga Kidar ismli hukmdor boshchilik qilgani uchun ular kidariylar deb ham ataladi. Kidariylar tez orada Xioniylar davlatining janubiy qismida hukmronlik o'rnatib, Balxni poytaxt qildi. Manbalarga ko'ra, ular dastlab Sharqiy Turkistonda yashagan. Kidar Shimoliy Hindistonga yurib, Gandhardan shimoldagi 5 ta davlatni bo'ysundirgan; kidariylar Hindistonda Gupta davlatini egallab, u yerda 75 yil hukmronlik qilgan va Xitoyga elchilar yuborgan.",
+      "## Kidariylarning taqdiri",
+      "Kidariylarning Eron sosoniylari bilan munosabati yomonlashib, 456-yilda to'qnashuvda ular sosoniylardan yengildi. Keyin ko'chmanchi eftaliylar bilan to'qnashib, Shimoliy Hindistonga chekindi. Kidariylar tangalari braxmiy yozuvida zarb etilgan, \"Kidara Kushon sha\" degan yozuvli tangalar ham topilgan. Turonda kidariylar va eftaliylar hukmronligi o'rnatilgach, xioniylar eftaliylarga tobe bo'lib qoldi. Afsuski, xioniylar va kidariylarning ijtimoiy-iqtisodiy tuzumi haqida ma'lumot saqlanmagan."
+     ],
+     "terms": [
+      [
+       "Xioniylar",
+       "IV asrda Zarafshon vohasini egallagan turkiy qabilalar"
+      ],
+      [
+       "Kidariylar",
+       "Kidar boshchiligidagi toxarlar"
+      ]
+     ],
+     "dates": [
+      [
+       "IV asr 70-yillari",
+       "xioniylar kuchaygan pallasi"
+      ],
+      [
+       "V asr 20-yillari",
+       "toxarlar (kidariylar) kirib keldi"
+      ],
+      [
+       "456-yil",
+       "kidariylar sosoniylardan yengildi"
+      ]
+     ],
+     "people": [
+      [
+       "Kidar",
+       "kidariylar hukmdori"
+      ],
+      [
+       "K. Trever",
+       "tarixchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kidariylar Balxni poytaxt qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "456-yilda kidariylar sosoniylarni yenggan.",
+       "answer": "Noto'g'ri",
+       "explain": "456-yilda kidariylar sosoniylardan yengilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xioniylar yurtimizda 120 yildan ortiq hukmronlik qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kidar 30 yil hukmronlik qilgan.",
+       "answer": "Berilmagan",
+       "explain": "Kidarning hukmronlik muddati aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "G'arb tarixchilari xioniylarni qanday atashadi?",
+       "options": [
+        "Toxarlar",
+        "Xaytallar",
+        "Oq xunnlar",
+        "Turklar"
+       ],
+       "answer": 2,
+       "explain": "\"Oq xunnlar\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kidariylar Hindistonda qaysi davlatni egallagan?",
+       "options": [
+        "Gupta davlatini",
+        "Kushon davlatini",
+        "Sosoniylar davlatini",
+        "Qang' davlatini"
+       ],
+       "answer": 0,
+       "explain": "Gupta davlatini; u yerda 75 yil hukmronlik qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kidariylar tangalari qaysi yozuvda zarb etilgan?",
+       "options": [
+        "Aramey",
+        "Sug'd",
+        "Arab",
+        "Braxmiy"
+       ],
+       "answer": 3,
+       "explain": "Braxmiy yozuvida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xioniylar davlatining markazi qayer bo'lgan?",
+       "options": [
+        "Toxariston",
+        "Xorazm",
+        "Choch",
+        "Farg'ona"
+       ],
+       "answer": 0,
+       "explain": "Toxariston."
+      }
+     ],
+     "pages": "15–17",
+     "id": "7-uzb-5"
+    },
+    {
+     "n": 6,
+     "title": "Eftaliylar",
+     "text": [
+      "## Eftaliylar davlati",
+      "V–VI asrlarda Turonda Eftalon sulolasiga mansub qabila hukmronlik qilgan. Manbalarda eftaliylar, eftallar, eftalitlar, xaytallar deb atalgan bu qabilalar ittifoqining nomi Eftalon (Vaxshunvar) degan shoh ismidan olingan. Eftaliylar V asr boshida yurtimizga sharqdan kirib kelgan, dastlabki poytaxtlari Buxoro yaqinidagi Poykent va Varaxsha bo'lgan. Davlatga O'rta Osiyodan tashqari Sharqiy Turkiston, Afg'oniston, Shimoliy Hindiston va hozirgi Pokiston hududlari kirgan, aholisi etnik jihatdan xilma-xil edi.",
+      "## Boshqaruv",
+      "Saltanatni yakka hukmdor boshqargan, lekin taxt otadan o'g'ilga o'tmay, sulolaning eng loyiq vakiliga berilgan; nomzodni sulolaning mo'tabar kishilari va obro'li a'yonlardan iborat kengash tanlagan. Viloyatlarni hukmdor — Sho (shoh)ga tobe mahalliy sulolalar boshqarib, o'z kumush yoki mis tangalarini zarb qilgan. Davlatda qonun-qoidalar bo'lgan va u harbiy kuchga tayangan. Eftaliylarning kuchayishidan xavotirlangan sosoniylar shohi Pero'z ularga qarshi yurish qildi, ammo 484-yildagi urush uning halokati bilan tugadi. Bu voqealar Firdavsiyning \"Shohnoma\"sida ham aks etgan. Vizantiyalik tarixchi Prokopiy Kesariyskiy eftaliylar podshosi aholiga g'amxo'rlik qilib, adolatga amal qilganini yozgan.",
+      "## Savdo va hunarmandchilik",
+      "Savdo bojidan manfaatdor eftaliylar Ipak yo'lini nazoratda tutishga uringan va Xitoy, Hindiston, Eron, Vizantiya bilan savdoda faol qatnashgan; sosoniy savdogarlari bilan raqobatda vositachi asosan sug'diylar edi. Avval sosoniylarning kumush tangalari ishlatilgan, ichki savdoda esa Buxoro, Poykand, Vardona, Naxshab, Samarqand va Xorazm hokimlari chiqargan chaqa tangalar yurgan. Turonda shishasozlik rivojlangan: rangli, tiniq shisha Vizantiya shishasidan ustun bo'lib, Xitoy imperatorlari saroylarini bezashda ishlatilgan.",
+      "## Til, din va ta'lim",
+      "Turon aholisining bir qismi sug'd, bir qismi turkiy tilda so'zlashgan; sug'd tili Yettisuv, Farg'ona, Sharqiy Turkiston va Xitoyda xalqaro savdo tili bo'lgan. Eftaliylar alifbosi Baqtriya yozuvi asosida shakllangan va 25 harfdan iborat edi. Bolalarga yoshlikdan ta'lim berilgan, qizlar ham otda yurish va kamondan o'q otishga o'rgatilgan. Eftaliylar asosan zardushtiylikka e'tiqod qilgan, tangrichilik, buddaviylik, moniylik, mazdakiylik ham tarqalgan, shaharlarda nestorianlar va yahudiylar jamoalari bo'lgan.",
+      "## Shaharlar va sug'orish",
+      "Eftaliylar davlatida shaharlar ko'p edi: 568–569-yillarda Vizantiya imperatori huzuridagi turk elchisi eftaliylarni \"shaharlik sulolalar\" deb ta'riflagan. V asrda Panjikentda 18 gektarlik yangi shahar qurildi. Poykand uch qismli yirik markazga aylanib, arab manbalarida \"Savdogarlar shahri\" deb atalgan. Buxoro to'g'ri to'rtburchak shakldagi 21 gektarlik shahar bo'lib, yettita darvozasi uning muhim savdo yo'li ustida turganini ko'rsatadi. Termiz yaqinidagi Zartepa 17 gektarlik shaharga aylangan. Zahoki Maron, Shahri Vayron, Fir qal'asi kabi qal'alar o'sha davr me'morchiligi namunalari. Hozir ham ishlayotgan Zog'ariq, Bo'zsuv va Darg'om kanallari V asrda qurilgan eng yirik sug'orish tarmoqlaridandir."
+     ],
+     "terms": [
+      [
+       "Sho (shoh)",
+       "eftaliylar hukmdori unvoni"
+      ],
+      [
+       "Chaqa tanga",
+       "mayda mis tanga"
+      ],
+      [
+       "Sug'd tili",
+       "Ipak yo'lidagi xalqaro savdo tili"
+      ]
+     ],
+     "dates": [
+      [
+       "V asr boshi",
+       "eftaliylar yurtimizga kirib keldi"
+      ],
+      [
+       "484-yil",
+       "sosoniylar shohi Pero'z eftaliylardan yengilib halok bo'ldi"
+      ],
+      [
+       "568–569-yillar",
+       "turk elchisi Vizantiyada"
+      ]
+     ],
+     "people": [
+      [
+       "Eftalon (Vaxshunvar)",
+       "eftaliylar shohi"
+      ],
+      [
+       "Pero'z",
+       "sosoniylar shohi"
+      ],
+      [
+       "Prokopiy Kesariyskiy",
+       "vizantiyalik tarixchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Eftaliylar nomi Eftalon degan shoh ismidan olingan.",
+       "answer": "To'g'ri",
+       "explain": "Uni Vaxshunvar deb ham atashgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Eftaliylarda taxt faqat to'ng'ich o'g'ilga o'tgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Taxt sulolaning eng loyiq vakiliga berilgan, nomzodni kengash tanlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sosoniylar shohi Pero'z eftaliylarga qarshi urushda halok bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "484-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Eftaliylar qo'shinida 100 ming otliq bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Qo'shin soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Eftaliylarning dastlabki poytaxtlari qaysilar?",
+       "options": [
+        "Balx va Termiz",
+        "Poykent va Varaxsha",
+        "Kat va Tuproqqal'a",
+        "Samarqand va Panjikent"
+       ],
+       "answer": 1,
+       "explain": "Buxoro yaqinidagi Poykent va Varaxsha."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Eftaliylar alifbosi necha harfdan iborat edi?",
+       "options": [
+        "20",
+        "25",
+        "32",
+        "28"
+       ],
+       "answer": 1,
+       "explain": "Baqtriya yozuvi asosidagi 25 harf."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Arab manbalarida \"Savdogarlar shahri\" deb atalgan shahar qaysi?",
+       "options": [
+        "Buxoro",
+        "Panjikent",
+        "Zartepa",
+        "Poykand"
+       ],
+       "answer": 3,
+       "explain": "Poykand — \"Madina at-tujjor\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi kanal V asrda qurilgan?",
+       "options": [
+        "Darg'om",
+        "Shohrud",
+        "Qoraqum",
+        "Ulug' Farg'ona"
+       ],
+       "answer": 0,
+       "explain": "Zog'ariq, Bo'zsuv va Darg'om V asrda qurilgan."
+      }
+     ],
+     "pages": "18–23",
+     "label": "6–7",
+     "id": "7-uzb-6"
+    },
+    {
+     "n": 8,
+     "title": "Turk xoqonligi",
+     "text": [
+      "## Xoqonlikning tashkil topishi",
+      "VI asr o'rtalarida Oltoy va Janubiy Sibirdagi turkiy qabilalarni birlashtirgan yangi davlat — Turk xoqonligi vujudga keldi. Yettisuv va Sharqiy Turkistonga tutash yerlardagi qabilalar bo'ysundirilib, Oltoy xoqonlik markazi qilindi, asoschisi Bumin edi. \"Turk\" so'zi baquvvat, barkamol, odil kabi ma'nolarni anglatadi; turkiylar eng qadimiy va yirik etnoslardan biridir. Xoqonlik hududi Sirdaryo va Orol bo'ylarigacha cho'zilgan, eng kuchaygan paytda esa Oxota dengizidan Qrimgacha, Sibirdan Hindistongacha bo'lgan yerlarni egallagan.",
+      "## Eftaliylarning tugatilishi",
+      "Turk xoqonligi eftaliylarga qarshi sosoniylar hukmdori Xusrav I Anushervon bilan harbiy ittifoq tuzdi; ittifoq Eron shohining turk xoqoni Istamiga kuyov bo'lishi bilan mustahkamlandi. Turklarning g'arbga yurishlariga \"Yabg'u xoqon\" unvonli Istami boshchilik qilgan. Eftaliylar shimolni himoya qilish bilan band bo'lgan paytda sosoniylar janubdagi Toxariston va Chag'oniyonni tortib oldi. Ikki tomondan zarba yegan Eftaliylar davlati parchalanib, Amudaryoning janubiy qirg'oqlarigacha bo'lgan viloyatlar Eronga, o'ng sohili bo'ylab Kaspiygacha bo'lgan yerlar Turk xoqonligiga o'tdi.",
+      "## Xoqonlikning bo'linishi",
+      "Yirik qabila va ittifoqlar markaziy hokimiyatga bo'ysunmaslikka, joylardagi hokimlar mustaqil bo'lishga intilgan; bo'ysundirilgan yerlarni mahalliy hokimlar orqali boshqarish xoqonlikni zaiflashtirgan. Vizantiya, Xitoy va Eron bilan doimiy raqobat ham ahvolni og'irlashtirdi. Natijada VI asrning 80-yillari oxirida Turk xoqonligi Sharqiy va G'arbiy xoqonliklarga bo'lindi. Yettisuv, Sharqiy Turkiston, Sirdaryo va Amudaryo havzalari G'arbiy xoqonlikka, Janubiy Sibir, Urxun havzasi (Mo'g'uliston) va Shimoliy Xitoy Sharqiy xoqonlikka qaragan.",
+      "## Boshqaruv",
+      "Xoqonlik o'z mafkurasiga ko'ra \"el\" deb atalgan, \"mangu el\", \"Tangri el\", \"turk eli\" kabi iboralar shakllangan. El va xoqon hokimiyati Tangri tomonidan Bumin mansub Ashina xonadoniga berilgan, deb ishonilgan, shuning uchun bu xonadon hokimiyati ilohiylashtirilgan; hukmdor ishonchni oqlamasa, Tangri bergan hokimiyat qaytarib olinadi, deb tushunilgan. Xoqonlik asosini turkiy qabilalar ittifoqi tashkil etgan va uni xoqon boshqargan. O'n ming suvoriyga ega tuman boshi \"shod\" deyilgan, o'n o'q budun yoki elning hokimi \"yabg'u\" (\"jabg'u\") deb atalib, bu darajaga faqat xoqon urug'ining qarindoshlari ko'tarilgan. Ko'chmanchi chorvador aholi \"budun\" yoki \"qora budun\" deyilgan.",
+      "## Qonunlar va e'tiqodlar",
+      "Davlat faqat urf-odat bilan emas, yozma qonunlar bilan ham boshqarilgan: Samarqanddagi ibodatxonada saqlangan \"Turk qonunnomasi\"dan jazo berishda foydalanilgan. Sug'dda oldi-sotdi va nikoh shartnomalari guvohlar oldida yozilib, muhr bilan tasdiqlangan. Xoqonlikning mafkuraviy asosi shomonlik — ajdodlar, Osmon (Tangri) va yer-suvga sig'inish edi; qadimgi turklar o'z dinini \"qam\" deb atagan. Tangrichilikka ko'ra Tangri — moviy Osmon sohibi, shuning uchun ko'k rang ilohiy buyuklik ramzi hisoblangan, to'rt tomoni teng salb — \"adji\" diniy ramz bo'lgan. Zardushtiylik, moniylik, nasroniylik va buddaviylik ham tarqalgan; Quva va Ajinatepadan Budda haykallari topilgan, Ajinatepa Buddasining bo'yi 12 metr. Turkiylarda bo'ri ilohiylashtirilib, nishonlarda tasvirlangan. Ular o'limni bir hayotdan boshqasiga o'tish deb bilib, marhumni kiyim va buyumlari bilan dafn etgan."
+     ],
+     "terms": [
+      [
+       "Xoqon",
+       "turk davlati oliy hukmdori"
+      ],
+      [
+       "Yabg'u (jabg'u)",
+       "o'n o'q budun yoki el hokimi"
+      ],
+      [
+       "Shod",
+       "o'n ming suvoriyli tuman boshi"
+      ],
+      [
+       "Budun",
+       "ko'chmanchi chorvador aholi, xalq"
+      ],
+      [
+       "Tangrichilik",
+       "Osmon — Tangriga sig'inish"
+      ]
+     ],
+     "dates": [
+      [
+       "VI asr o'rtasi",
+       "Turk xoqonligi tashkil topdi"
+      ],
+      [
+       "VI asr 80-yillari oxiri",
+       "xoqonlik Sharqiy va G'arbiyga bo'lindi"
+      ]
+     ],
+     "people": [
+      [
+       "Bumin",
+       "Turk xoqonligi asoschisi"
+      ],
+      [
+       "Istami",
+       "g'arbga yurishlarga boshchilik qilgan yabg'u xoqon"
+      ],
+      [
+       "Xusrav I Anushervon",
+       "sosoniylar shohi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Turk xoqonligining asoschisi Bumin bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Xoqonlik markazi Oltoy edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turk xoqonligi VII asr oxirida ikkiga bo'lingan.",
+       "answer": "Noto'g'ri",
+       "explain": "U VI asrning 80-yillari oxirida bo'lingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turk xoqonligi eftaliylarga qarshi sosoniylar bilan ittifoq tuzgan.",
+       "answer": "To'g'ri",
+       "explain": "Xusrav I Anushervon bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bumin xoqon 30 yil hukmronlik qilgan.",
+       "answer": "Berilmagan",
+       "explain": "Buminning hukmronlik muddati aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'n ming suvoriyga ega tuman boshi qanday atalgan?",
+       "options": [
+        "Yabg'u",
+        "Shod",
+        "Tudun",
+        "Ixshid"
+       ],
+       "answer": 1,
+       "explain": "Shod."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Turkiylarda hokimiyat qaysi xonadonga Tangri tomonidan berilgan deb ishonilgan?",
+       "options": [
+        "Afrig'",
+        "Ashina",
+        "Eftalon",
+        "Somon"
+       ],
+       "answer": 1,
+       "explain": "Ashina xonadoniga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qadimgi turklar o'z dinini qanday atagan?",
+       "options": [
+        "Qam",
+        "Adji",
+        "Budun",
+        "El"
+       ],
+       "answer": 0,
+       "explain": "\"Qam\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ajinatepa Budda haykalining bo'yi qancha?",
+       "options": [
+        "25 metr",
+        "5 metr",
+        "12 metr",
+        "40 metr"
+       ],
+       "answer": 2,
+       "explain": "12 metr."
+      }
+     ],
+     "pages": "24–31",
+     "label": "8–9",
+     "id": "7-uzb-8"
+    },
+    {
+     "n": 10,
+     "title": "G'arbiy Turk xoqonligi",
+     "text": [
+      "## G'arbiy xoqonlikning yuksalishi",
+      "G'arbiy xoqonlik ijtimoiy, iqtisodiy va madaniy jihatdan Sharqiy xoqonlikdan keskin farq qilgan: aholisining katta qismi o'troq dehqonchilik, hunarmandchilik va savdo bilan shug'ullangan. VII asrning birinchi choragida xoqonlik taraqqiy etdi. Xoqon To'n yabg'u davrida boshqaruv isloh qilinib, viloyat hokimlarini markaz bilan bog'lash va nazorat qilish uchun mahalliy hukmdorlarga \"yabg'u\" unvoni berildi. Xoqon o'z noiblari — tudunlar orqali hokimliklarni nazorat qilgan, \"o'nlik\" tizimi joriy etilgan, vassal hokimliklarda qarorgohlar qurilgan. Suyab (Oq Beshim), Beshbaliq (Turfan), Ek-tog' kabi shaharlar qarorgoh vazifasini bajargan, barcha lavozim egalari harbiy unvonga ega bo'lishi shart edi.",
+      "## Mahalliy hukmdorlar",
+      "Markaz asosan tinchlik, chegaralar, soliq, savdo va diplomatiya bilan shug'ullanib, bo'ysundirilgan yerlarga ma'lum erkinlik bergan. Shuning uchun Farg'ona, Sug'd, Choch, Toxariston, Xorazm va boshqa mulklarni mahalliy sulolalar boshqargan va faqat boj to'lab, mustaqilligini saqlagan. Oliy hukmdor Sug'd va Farg'onada \"ixshid\", Toxaristonda \"malikshoh\", Xorazmda \"xorazmshoh\", Keshda \"ixrid\", Buxoroda \"xudot\", Ustrushonada \"afshin\", Chochda \"tudun\" deb atalgan. Sug'dga Panjikentdan Karmanagacha bo'lgan yerlar kirgan, Buxoro VII asrdan mustaqil mulklar ittifoqi bo'lgan; Sug'd hokimlari ba'zan Choch va Xorazm bilan birlashib, qurultoy o'tkazgan. Farg'ona bu ittifoqqa kirmagan alohida davlat edi.",
+      "## Xo'jalik va savdo",
+      "Xitoy manbalariga ko'ra, turklarda doimiy manzil bo'lmasa ham, har biriga ajratilgan yer bo'lgan va unda donli ekinlar ekilgan, bog'larga katta e'tibor berilgan. Shaharlarda kulolchilik, to'qimachilik, sarrojlik, misgarlik, chilangarlik, temirchilik va zargarlik rivojlangan. Farg'ona va Sug'dda oltin, temir, mis, Iloqda qo'rg'oshin, kumush va oltin, Shahrisabzda tosh va tuz qazib olingan. Savdogarlar orasida sug'diylar mavqeyi baland edi. VII asrning birinchi yarmida Xitoy bilan iqtisodiy aloqalar faollashib, u yerga to'qqiz marta savdo elchiligi yuborildi; bir yilning o'zida Buxoro, Samarqand, Ishtixon va Ustrushonadan katta birlashgan karvon Xitoyga yetib borgan.",
+      "## Yozuv va madaniyat",
+      "Turk-runiy (Urxun-Yenisey) yozuvi, Kultegin bitiklari, Bilga xoqon yodnomasi turk yozma madaniyatining qadimiyligini ko'rsatadi. Turonda turkiy yozuv bilan birga sug'd va xorazm yozuvlari ham ishlatilgan, sug'd yozuvi chapdan o'ngga yozilgan. Mahmud Qoshg'ariy \"Devonu lug'otit-turk\" (XI asr) asarida shaharlarda sug'd-turk ikki tilliligi odat bo'lganini qayd etgan. O'sha davrda ham Navro'z keng nishonlangan. Bolalar 5 yoshdan savod va hisobga o'qitilgan, balog'atga yetgach, savdo ishlarini o'rganish uchun boshqa mamlakatlarga yuborilgan.",
+      "## Abruy qo'zg'oloni va qonunlar",
+      "Xoqonlik davrida dehqonlar yerlarni egallab, zulm kuchaydi: yeridan ajralgan kashovarzlar qaram kadivarlarga aylandi. Bunga qarshi Buxoroda xoqon xonadoniga mansub Abruy boshchiligida qo'zg'olon ko'tarildi. Mulkdor dehqonlar va boy savdogarlar Taroz atrofiga qochib, turk xoqonidan yordam so'radi; xoqon Qoracho'rin o'g'li Sheri Kishvar (El Arslon) boshchiligida qo'shin yubordi, Abruy o'ldirilib, qo'zg'olon bostirildi va kadivarlar xo'jayinlariga qaytarildi. Narshaxiyning \"Buxoro tarixi\"ga ko'ra, Sheri Kishvar Buxoro shahristonini qurib, yigirma yil podsholik qilgan. Xoqonlikda jinoyatga qarshi qonunlar bo'lgan: davlatga qarshi jinoyat va qasddan odam o'ldirish uchun o'lim jazosi, o'g'rilik uchun qo'l yoki oyoq kesish, boshqa zarar uchun o'n barobar tovon belgilangan."
+     ],
+     "terms": [
+      [
+       "Tudun",
+       "xoqon noibi; Chochda hukmdor unvoni"
+      ],
+      [
+       "Ixshid",
+       "Sug'd va Farg'ona hukmdori"
+      ],
+      [
+       "Afshin",
+       "Ustrushona hukmdori"
+      ],
+      [
+       "Qurultoy",
+       "hokimlar kengashi"
+      ]
+     ],
+     "dates": [
+      [
+       "VII asr birinchi choragi",
+       "G'arbiy xoqonlik yuksalishi, To'n yabg'u islohotlari"
+      ],
+      [
+       "XI asr",
+       "\"Devonu lug'otit-turk\" yozildi"
+      ]
+     ],
+     "people": [
+      [
+       "To'n yabg'u",
+       "G'arbiy Turk xoqoni, islohotchi"
+      ],
+      [
+       "Abruy",
+       "Buxorodagi qo'zg'olon rahbari"
+      ],
+      [
+       "Sheri Kishvar",
+       "Buxoro shahristonini qurgan hukmdor"
+      ],
+      [
+       "Narshaxiy",
+       "\"Buxoro tarixi\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "G'arbiy xoqonlik aholisining katta qismi o'troq hayot kechirgan.",
+       "answer": "To'g'ri",
+       "explain": "Dehqonchilik, hunarmandchilik va savdo bilan shug'ullangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Farg'ona Sug'd siyosiy ittifoqiga kirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Farg'ona alohida mustaqil davlat bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Abruy qo'zg'oloni Buxoroda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Uni Sheri Kishvar bostirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "To'n yabg'u Samarqandda tug'ilgan.",
+       "answer": "Berilmagan",
+       "explain": "Uning tug'ilgan joyi aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sug'd va Farg'onada oliy hukmdor qanday atalgan?",
+       "options": [
+        "Xudot",
+        "Ixshid",
+        "Afshin",
+        "Ixrid"
+       ],
+       "answer": 1,
+       "explain": "Ixshid."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoro hukmdori qanday atalgan?",
+       "options": [
+        "Xudot",
+        "Ixshid",
+        "Tudun",
+        "Malikshoh"
+       ],
+       "answer": 0,
+       "explain": "Xudot."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Abruy qo'zg'olonini bostirgan sarkarda kim?",
+       "options": [
+        "Istami",
+        "Sheri Kishvar",
+        "Bumin",
+        "To'n yabg'u"
+       ],
+       "answer": 1,
+       "explain": "Qoracho'rin o'g'li Sheri Kishvar (El Arslon)."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "VII asrning birinchi yarmida Xitoyga necha marta savdo elchiligi yuborilgan?",
+       "options": [
+        "Uch",
+        "O'n ikki",
+        "Bir",
+        "To'qqiz"
+       ],
+       "answer": 3,
+       "explain": "To'qqiz marta."
+      }
+     ],
+     "pages": "32–38",
+     "label": "10–11",
+     "id": "7-uzb-10"
+    },
+    {
+     "n": 12,
+     "title": "Mahalliy hokimliklarning tashkil topishi",
+     "text": [
+      "## Hokimliklar va xoqonlik",
+      "V–VII asrlarda Turk xoqonligi hududida 15 dan ortiq mustaqil hokimlik tashkil topdi. Dastlab xoqonlik mahalliy boshqaruvga katta o'zgarish kiritmagan, chunki unda ko'plab mahalliy turkiylar ishtirok etgan. Xoqonlik ikkiga bo'lingach, G'arbiy Turk xoqonligi markaz bilan mahalliy boshqaruvni muvofiqlashtirishga e'tibor berdi. Mahalliy sulolalarni saqlab qolishdan maqsad o'troq o'lkalarda barqarorlikni ta'minlash, iqtisodiy rivojni to'xtatmaslik va ularga harbiy ko'mak berish edi; ko'plab mahalliy hukmdorlar xoqonlar bilan qarindoshlik aloqalarini o'rnatgan.",
+      "## Toxariston",
+      "Toxaristonda 27 ta tog' va tog'oldi viloyatidan iborat mustaqil hokimliklar bo'lib, poytaxti Balx edi. Bu tarixiy viloyat hozirgi Janubiy O'zbekiston, Janubiy Tojikiston va Shimoliy Afg'onistonni qamrab, shimolda Hisor tog'lari, janubda Hindiqush, g'arbda Murg'ob va Xerirud vodiysi, sharqda Pomir bilan chegaralangan. Aholi asosan o'troq dehqonchilik bilan shug'ullangan, qurolsozlik, shishasozlik va to'qimachilik yuksalgan. Toxariston Hindiston, Yaqin va Uzoq Sharq bilan savdo qilgan, ichki savdoda o'z chaqa tangalari yurgan.",
+      "## Sug'd",
+      "Mustaqil hokimliklarning eng yirigi Sug'd ixshidlari edi. Samarqand, Buxoro va Kesh viloyatining o'n bitta yirik mulki birlashgan bo'lib, har birining o'z hokimi, chokarlari va mis puli bor edi. Sug'diylar dehqonchilik va bog'dorchilik bilan shug'ullangan, hisori qo'ylari va tulporlari mashhur bo'lgan. Samarqandni poytaxt qilgan Sug'd Qang' davlati tanazzulidan keyin mustaqil bo'lgan. Sug'dda davlatni yirik dehqon, savdogar va amaldorlardan iborat Oqsoqollar Kengashi boshqargan; u ixshid hokimiyatini cheklagan va ixshid unga hisob bergan. Xoqon To'n yabg'u (618–630) islohotlari bu tartibni o'zgartirmay, tudun va tarxonlar orqali mustahkamladi.",
+      "## Farg'ona",
+      "Farg'ona hukmdorlari ham ixshid deb atalgan. Yerlari hosildor bo'lib, aholi paxta va sholi ekkan. Koson, Axsikat (Xushkat) va Quva (Qubo) kabi shaharlarda hunarmandchilik rivojlangan, qo'shni mamlakatlarga bo'yoq, rangli shisha buyumlar va dori-darmon chiqarilgan. Vodiyda chorvadorlar ham yashagan; Qurama va Qoramozor tog'lari yonbag'irlarida yilqichilik qilingan, Farg'ona tulporlarining dong'i jahonga ketgan.",
+      "## Choch",
+      "Choch (Toshkent vohasi) Chirchiq va Ohangaron havzalarida, dehqonlar va ko'chmanchi chorvadorlar yerlari kesishgan joyda, Ipak yo'lining shimoli-sharqiy yo'nalishida joylashgan. VI–VIII asr boshlarida vohada manzilgohlar soni keskin oshdi. VI asr ikkinchi yarmidan Chochda Turk xoqonligi hukmronligi o'rnatilib, turkiylar yetakchi kuchga aylandi; xoqon hokim etib Tegin Tyanchjini tayinladi va Teginlar sulolasi Xitoy bilan diplomatik aloqa o'rnatdi. To'n yabg'u qarorgohini Choch yaqinidagi Mingbuloqqa ko'chirgan. Turkiy hukmdorlar davlat ishlarida sug'd til va yozuvidan foydalanib, tangalarni ham sug'd yozuvida zarb qilgan — fanda ular turk-sug'd tangalari deyiladi. Arab alifbosida \"ch\" harfi bo'lmagani uchun arablar Chochni \"Shosh\" deb atagan.",
+      "## Shahar va qishloqlar",
+      "Chochdan Lashkarak kumushi, Tunkat va To'qkat metali, moviy feruza chetga chiqarilgan. Bu davrda ziroatkor yerlar kengayib, tog'oldi yerlariga suv chiqarildi. Qishloqlarda ko'shk, qasr, qo'rg'on deb atalgan istehkomli turar joylar qurildi; ular mudofaa inshooti, chokarlar yig'iladigan joy, ma'muriy markaz va ombor vazifasini bajargan. O'rta asr shaharlari ko'handiz, shahriston va rabod degan uch qismdan iborat bo'lib, har biri alohida devor bilan o'ralgan, devor bo'ylab oqqan anhor xandaq vazifasini o'tagan. X asr arab mualliflariga ko'ra, birgina Binkat (Toshkent)ning yigirma ikkita darvozasi bo'lgan."
+     ],
+     "terms": [
+      [
+       "Oqsoqollar Kengashi",
+       "Sug'dda ixshid hokimiyatini cheklagan oliy organ"
+      ],
+      [
+       "Ko'handiz",
+       "shahar arki"
+      ],
+      [
+       "Shahriston",
+       "shaharning asosiy qismi"
+      ],
+      [
+       "Rabod",
+       "shahar tashqarisidagi hunarmand va savdo qismi"
+      ],
+      [
+       "Tarxon",
+       "xoqonlik amaldori"
+      ]
+     ],
+     "dates": [
+      [
+       "618–630",
+       "To'n yabg'u hukmronligi"
+      ],
+      [
+       "VI asr 2-yarmi",
+       "Chochda Turk xoqonligi hukmronligi o'rnatildi"
+      ]
+     ],
+     "people": [
+      [
+       "Tegin Tyanchji",
+       "Choch hokimi"
+      ],
+      [
+       "To'n yabg'u",
+       "G'arbiy Turk xoqoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Toxariston poytaxti Balx bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sug'dda ixshid hech kimga hisob bermagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ixshid Oqsoqollar Kengashi oldida hisob bergan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Arablar Chochni \"Shosh\" deb atagan.",
+       "answer": "To'g'ri",
+       "explain": "Arab alifbosida \"ch\" harfi yo'q edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toxaristonda 100 ming aholi yashagan.",
+       "answer": "Berilmagan",
+       "explain": "Aholi soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sug'dda oliy boshqaruv organi qaysi edi?",
+       "options": [
+        "Oqsoqollar Kengashi",
+        "Qurultoy",
+        "Divon",
+        "Senat"
+       ],
+       "answer": 0,
+       "explain": "Oqsoqollar Kengashi ixshid hokimiyatini cheklagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toxaristonda nechta mustaqil hokimlik bo'lgan?",
+       "options": [
+        "11",
+        "27",
+        "15",
+        "7"
+       ],
+       "answer": 1,
+       "explain": "27 ta tog' va tog'oldi viloyati."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'rta asr shahrining uch qismi qaysi?",
+       "options": [
+        "Ark, bozor, masjid",
+        "Qasr, qo'rg'on, ko'shk",
+        "Ko'handiz, shahriston, rabod",
+        "Darvoza, devor, xandaq"
+       ],
+       "answer": 2,
+       "explain": "Ko'handiz, shahriston va rabod."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Chochga xoqon tomonidan tayinlangan hokim kim?",
+       "options": [
+        "Sheri Kishvar",
+        "Tegin Tyanchji",
+        "Abruy",
+        "Kidar"
+       ],
+       "answer": 1,
+       "explain": "Tegin Tyanchji; Teginlar sulolasi boshqargan."
+      }
+     ],
+     "pages": "39–47",
+     "label": "12–13",
+     "id": "7-uzb-12"
+    },
+    {
+     "n": 14,
+     "title": "Turon xalqlarining harbiy san'ati",
+     "text": [
+      "## \"Turon\" atamasi",
+      "\"Turon\" atamasi dastlab \"Avesto\"da tilga olingan. VI asrda O'rta Osiyo Turk xoqonligiga o'tgach, bu nom turklarga nisbatan ishlatiladigan bo'ldi. \"Turon\" yoki \"Turkiston\" deganda Amudaryo va Sirdaryodan shimolda, sharqda Buyuk Xitoy devorigacha bo'lgan turkiylar mamlakatlari tushunilgan. Ibn Arabshoh yozishicha, Jayhundan sharqdagi yerlar Turon, g'arbdagilar Eron deb atalgan.",
+      "## Turkiylar — mohir jangchilar",
+      "Jahon harbiy san'ati tarixida turkiy xalqlar alohida o'rin tutadi. Arab adibi Johiz \"Manoqib al-atrok\" asarida forslar davlat boshqaruvida, xitoyliklar hunarmandchilikda, yunonlar ilm-fanda, turklar esa harbiy ishda ustun ekanini yozgan. Turkiyalik olim Usmon Turon fikricha, turkiylar otdan birinchi bo'lib jang vositasi sifatida foydalangan, egar-jabduq, uzangi va tizginni kashf etgan, qo'shin bilan birga ko'chma hammom va kasalxonalarni olib yurgan.",
+      "## Eftaliylar va xoqonlik qo'shini",
+      "Eftaliylar qo'shinining aksariyati otliqlardan iborat bo'lib, jangda asosan gurzi, shuningdek kamon va shamshir ishlatilgan. Turk xoqonligi davrida harbiy san'at yanada rivojlandi. Ibodatxonalar qoshidagi ta'lim dargohlarida yigitlarga otda yurish, qilichbozlik, kamondan o'q otish, gurzi ishlatish, kurash va palaxmon otish o'rgatilgan, qizlarda ham chavandozlik va kamonbozlik ko'nikmalari shakllantirilgan. Sug'diyona, Toxariston, Farg'ona, Xorazm va Choch kabi hokimliklarning ham o'z qo'shini bor edi.",
+      "## Qurol va tuzilma",
+      "Xoqonlik qo'shini asosan otliqlar va qisman piyodalardan iborat edi. Jangchilar sovut kiyib, qalqon, uzun ingichka nayza, jangovar bolta va kamon bilan qurollangan; bu davrda qilich, dudama va uzun og'ir qilich — palash paydo bo'lgan. Har bir otliq o'zi bilan kamida ikki-uchta ot olib yurib, charchaganini almashtirgan, ot ham zirhli abzal bilan himoyalangan. Qo'shin o'nlik, yuzlik, minglik va o'n minglik — tumanlarga bo'lingan. Har bir tumanning tug'i bo'lib, uzun nayzaga bo'ri yoki boshqa hayvonning zarhal boshi va ot yoli o'rnatilgan. Turkiy suvoriylar kashf etgan uzangi otliqqa egarda mahkam o'tirish va og'ir aslaha bilan jang qilish imkonini bergan.",
+      "## Jang usullari va mudofaa",
+      "Turk jangchilari qat'iy intizomga bo'ysungan, hujumni kutilmaganda boshlagan, yolg'ondan chekinish usulini keng qo'llagan, himoyada aylana tuzilishda turgan va dushman kuchlarini bo'laklarga ajratib yenggan. Xitoylik sayyoh Samarqand jangchilarini jasur, o'limdan qo'rqmaydigan va barcha qurollarni mohirona ishlatadigan deb ta'riflagan. Sug'd jangchilarining asosiy ustunligi ikki tomoni o'tkir qilich bo'lgan, temir dubulg'a yelkapo'sh bilan birga yasalgan. Xorazm, Sug'd va Toxaristondagi dehqon qo'rg'onlarining burjli devorlari va o'q otish uchun shinaklari, kirish ro'parasida qo'riqlov minorasi bo'lgan. Suvli xandaqdan faqat ko'tarma ko'prik orqali o'tilgan, himoyachilar devordan tosh, qaynoq suv, nayza va o'q yog'dirgan."
+     ],
+     "terms": [
+      [
+       "Gurzi",
+       "boshi og'ir zarb quroli"
+      ],
+      [
+       "Palash",
+       "uzun va og'ir qilich"
+      ],
+      [
+       "Tug'",
+       "tuman nishoni"
+      ],
+      [
+       "Shinak",
+       "devordagi o'q otish tuynugi"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Johiz",
+       "arab adibi, \"Manoqib al-atrok\" muallifi"
+      ],
+      [
+       "Usmon Turon",
+       "turkiyalik olim"
+      ],
+      [
+       "Ibn Arabshoh",
+       "tarixchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Turon\" atamasi dastlab \"Avesto\"da tilga olingan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Eftaliylar jangda asosan nayzadan foydalangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Eftaliylar asosan gurzi ishlatgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qizlarga ham chavandozlik va kamonbozlik o'rgatilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turk xoqonligi qo'shinida 200 ming askar bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Qo'shin soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Manoqib al-atrok\" asari muallifi kim?",
+       "options": [
+        "Ibn Arabshoh",
+        "Johiz",
+        "Usmon Turon",
+        "Narshaxiy"
+       ],
+       "answer": 1,
+       "explain": "Arab adibi Johiz."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Uzun va og'ir qilich qanday atalgan?",
+       "options": [
+        "Dudama",
+        "Gurzi",
+        "Palaxmon",
+        "Palash"
+       ],
+       "answer": 3,
+       "explain": "Palash."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'n minglik qo'shin bo'linmasi qanday atalgan?",
+       "options": [
+        "Tuman",
+        "Yuzlik",
+        "Shod",
+        "Tug'"
+       ],
+       "answer": 0,
+       "explain": "Tuman."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Turkiy suvoriylar kashf etgan, otda mahkam o'tirishga imkon bergan anjom qaysi?",
+       "options": [
+        "Qalqon",
+        "Uzangi",
+        "Dubulg'a",
+        "Sovut"
+       ],
+       "answer": 1,
+       "explain": "Uzangi."
+      }
+     ],
+     "pages": "48–53",
+     "label": "14–15",
+     "id": "7-uzb-14"
+    },
+    {
+     "n": 16,
+     "title": "VI–VII asrlarda Turon xalqlari madaniy hayoti",
+     "text": [
+      "## Ta'lim manbalari",
+      "Yurtimizda ta'lim tarixi uzoq jarayon bo'lib, yozuv paydo bo'lgach jadallashgan. Tosh bitiklar, teri, sopol, yog'och va keyinchalik qog'ozga yozilgan ma'lumotlar ta'lim tarixining manbalaridir. Eng qadimgi yozma manba \"Avesto\"da diniy bilimlar bilan birga dunyoviy bilimlar, tarixiy voqealar va ma'naviy qarashlar jamlangan. Xorazmdagi Jonbosqal'a va Tuproqqal'adan topilgan ibodatxona xonalaridan teri va yog'ochga yozilgan hujjatlar va haykalchalar chiqqan; bu ibodatxona yonida ta'lim maskanlari va ma'muriy idoralar bo'lganini ko'rsatadi. Xorazmda o'g'il bolalarga o'qish, yozish, hisob bilan birga geografiya, zoologiya, botanika, astronomiya, muhandislik, tibbiyot va me'morchilik o'rgatilgan.",
+      "## Ibodatxona maktablari",
+      "Tangrichilik, zardushtiylik, buddaviylik, xristianlik kabi dinlar ibodatxonalarida maxsus maktablar bo'lib, din asoslari va savod o'rgatilgan. Buddaviylarning o'quv maskanlari — viharalarda rohiblar tayyorlangan, asosiy fan Daxarma, ya'ni diniy qonun-qoidalar edi. Ossuriya quvg'inlaridan qochgan yahudiylar Eron, Samarqand va Buxoroga ko'chib kelib, ibodatxonalari qoshida maktablar ochgan. V asrda Samarqand va Buxoroda xristianlik tarqalib, ibodatxonalarda maktablar tashkil etilgan; Sug'ddagi nestorianlar jamoalarining hujjatlari sug'd tilida yozilgan. Savdo yo'llarida eng qimmatbaho tovar yozuv materiallari va kitoblar hisoblangan.",
+      "## Turkiy yozuv",
+      "Turk xoqonligida o'ziga xos yozuv bor edi: turkiy run (ko'kturk) xati bir-biriga tutashmaydigan 38–40 harfdan iborat bo'lib, toshga va yog'ochga o'yib yozishga qulay edi. Kultegin va Bilga xoqon bitiklari singari ko'kturk yozuvlari Oltoy va Sharqiy Turkistondan tashqari Yettisuv, Farg'ona va Zarafshon vodiylaridagi qabrtoshlar, sopol va metall buyumlar, yog'och va tangalarda saqlangan. VIII asrga oid To'nyuquq bitiktoshida turk xalqining birlashishi va O'tukanga joylashishi hikoya qilinadi.",
+      "## San'at",
+      "Surxon vohasidagi Bolaliktepa, Zarafshon vodiysidagi Panjikent, Varaxsha va Afrosiyob, Farg'onadagi Quva xarobalaridan topilgan devoriy suratlar, haykallar va ganch naqshlar o'sha davr san'atining yuksak namunalaridir. Ular odamlarning hayoti, e'tiqodi va turmushi haqida hikoya qiladi. Haykaltaroshlikka buddaviylik ayniqsa kuchli ta'sir ko'rsatgan. Mug' tog'i va Afrosiyobdan sug'd yozuvlari ham topilgan.",
+      "## Kiyim-kechak",
+      "To'qimachilik yuqori darajaga yetgan: tog'li hududlarda jun, vodiylarda ipak va ip matolar ishlatilgan, zar qo'shib to'qilgan matolar ham bo'lgan. Naqshlarda asosan qizil, sariq, yashil, oq va qora ranglar qo'llangan, \"zandanachi\" kabi ko'k ipak matolar ishlab chiqarilgan. Erkaklar kiyimi otda yurishga qulay — kalta kaftan, ko'ylak va baland qo'njli etiklardan iborat edi. Ayollar ko'ylak, kaftan, yopinchiq, shleyfli uzun ko'ylak, kofta, yubka va po'stin kiygan; ustki kiyimlar tizzagacha bo'lib, yoqa va etak boshqa rangli hoshiya bilan bezatilgan. Erkak va ayollar zirak, bilaguzuk, marjon va kamar taqqan — taqinchoqlar ijtimoiy mavqeni ko'rsatgan. Toxaristonda faqat xizmatchilar belbog' taqqan, aslzoda ayollar belini bog'lamagan."
+     ],
+     "terms": [
+      [
+       "Vihara",
+       "buddaviylik o'quv maskani"
+      ],
+      [
+       "Daxarma",
+       "buddaviylikdagi diniy qonun-qoidalar"
+      ],
+      [
+       "Ko'kturk (run) yozuvi",
+       "38–40 harfli turkiy yozuv"
+      ],
+      [
+       "Zandanachi",
+       "ko'k rangli ipak mato"
+      ]
+     ],
+     "dates": [
+      [
+       "V asr",
+       "Samarqand va Buxoroda xristianlik tarqaldi"
+      ],
+      [
+       "VIII asr",
+       "To'nyuquq bitiktoshi"
+      ]
+     ],
+     "people": [
+      [
+       "To'nyuquq",
+       "turk sarkardasi, bitiktosh egasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xorazmda o'g'il bolalarga astronomiya va tibbiyot ham o'rgatilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkiy run xati 25 harfdan iborat bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 38–40 harfdan iborat edi; 25 harf — eftaliylar alifbosi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Haykaltaroshlikka buddaviylik kuchli ta'sir ko'rsatgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Varaxsha devoriy suratlari 1950-yilda topilgan.",
+       "answer": "Berilmagan",
+       "explain": "Topilgan yili aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buddaviylarning o'quv maskanlari qanday atalgan?",
+       "options": [
+        "Viharalar",
+        "Madrasalar",
+        "Mobadxonalar",
+        "Rabodlar"
+       ],
+       "answer": 0,
+       "explain": "Viharalar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ko'k rangli ipak mato qanday atalgan?",
+       "options": [
+        "Zandanachi",
+        "Palash",
+        "Kaftan",
+        "Shleyf"
+       ],
+       "answer": 0,
+       "explain": "Zandanachi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sug'ddagi nestorianlar hujjatlari qaysi tilda yozilgan?",
+       "options": [
+        "Sug'd",
+        "Turkiy",
+        "Arab",
+        "Yunon"
+       ],
+       "answer": 0,
+       "explain": "Sug'd tilida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "VIII asrga oid bitiktosh qaysi?",
+       "options": [
+        "To'nyuquq bitiktoshi",
+        "Behustun yozuvi",
+        "Avesto",
+        "Shohnoma"
+       ],
+       "answer": 0,
+       "explain": "To'nyuquq bitiktoshi."
+      }
+     ],
+     "pages": "54–61",
+     "label": "16–17",
+     "id": "7-uzb-16"
+    }
+   ]
+  },
+  {
+   "title": "VII–X asrlar",
+   "topics": [
+    {
+     "n": 18,
+     "title": "VII–VIII asr boshlarida Turonda siyosiy vaziyat",
+     "text": [
+      "## Sosoniylarning qulashi",
+      "Ichki nizolar hamda eftaliylar, Vizantiya va turkiylar bilan tinimsiz urushlar Eronni holdan toydirgan edi; mahalliy hukmdorlar ham arablarga qarshi markazga yordam bermadi. Natijada Sosoniylar saltanati Arab xalifaligi qo'shinlari tomonidan zabt etildi va istilochilarga Movarounnahr tomon yo'l ochildi.",
+      "## Turondagi tarqoqlik",
+      "Bu paytda O'rta Osiyodagi hokimliklar G'arbiy Turk xoqonligi vassali bo'lsa-da, ichki siyosatda mustaqil edi; kuchli markaz yo'q, o'lka mulklar konfederatsiyasidan iborat edi. Sug'd va Toxariston mulklarga, Farg'ona hokimliklarga bo'lingan, Choch va Iloq yarim mustaqil mulk edi; Ustrushona, Chag'oniyon, Kabodiyon, Xuttalon, Rasht, Darvoz, Badaxshon ham o'z hokimlariga ega edi. Bu tarqoqlik xalqlarning arablarga qarshi birlashishiga to'siq bo'ldi. Arablarga qarshi fors, turk va sug'd ittifoqi Balxni qaytarib olgan bo'lsa-da, sosoniy amaldorlar turklar bilan birlashishdan bosh tortib, arablar bilan kelishdi. G'arbiy turklar esa Tan imperiyasining hujumlari sababli ikki frontda kurashishga majbur edi.",
+      "## Istilo bosqichlari",
+      "651-yilda arablar Marvni, so'ng Shimoliy Afg'oniston, Shimoli-Sharqiy Eron va Janubiy Turkmanistondan Amudaryogacha bo'lgan yerlarni egalladi; bu hududni Xuroson deb atab, markazini Marv qildi. Amudaryodan shimoldagi yerlarni ular Movarounnahr — \"daryoning narigi tomoni\" deb atadi. Hujumlar 654-yilda Maymurg' va 667-yilda Chag'oniyondan boshlandi. 673-yil kuzida arablar Amudaryodan o'tib, Poykand va Romitanni egalladi, Termiz ham bosib olindi. Narshaxiy yozishicha, o'shanda Buxoroni o'g'li Tag'shoda yosh bo'lgani uchun bir xotin hukmdor boshqargan. Xuroson noibi Qutayba ibn Muslim 705–715-yillarda Chag'oniyon, Poykand, Buxoro, Naxshab, Kesh, Xorazm, Samarqand, Choch va Farg'onani bosib oldi.",
+      "## Qarshilik",
+      "Arablarga qarshi Sug'd ixshidlari, buxorxudotlar, Kesh va Nasaf hokimlari, Choch tudunlari, Farg'ona ixshidlari va Toxariston yabg'ulari birlashdi; Turkash xoqonligi hukmdori Suluxon ularga yordam berdi. Ammo arablar turklar va sug'diylar o'rtasiga nifoq solgan, Kesh, Nasaf va Xorazm kabi hokimliklar esa arablarni qo'llab-quvvatlagan. 720-yilda Sug'd ixshidi G'urak va Panjikent hokimi Divashtich boshchiligida qo'zg'olon boshlanib, Yettisuvdan kelgan turk lashkarlari bilan arablarga qattiq zarba berildi. Arablar Turonni deyarli yuz yil davomida katta kuch va talafot evaziga egalladi. Darslik g'alabaning asosiy sababini xalifalik qudratidan ko'ra Turon aholisining o'z vaqtida birlasha olmaganida ko'radi.",
+      "## Islomlashtirish siyosati",
+      "Turon ikki qismga bo'lindi: Movarounnahr va Arodi atturk — \"turklar yerlari\", ya'ni arablarga bo'ysunmagan hududlar. Ixshid, buxorxudot kabi mahalliy hukmdorlar mavqeini saqlab, arablar uchun soliq yig'ib turdi. Xalifalik ma'muriyati xristianlikdan boshqa dinlarni soxta deb e'lon qilib, ibodatxonalarni buzdi. Islomni qabul qilganlar dastlab xiroj va jiz'yadan ozod qilingan, qabul qilmaganlar jon solig'i — jiz'ya to'lagan. Ko'pchilik nomigagina musulmon bo'lgani uchun Qur'on suralarini yod olish sharti qo'yildi. Xuroson noibi Ashros musulmonlardan xiroj va jiz'ya olmaslikka qaror qildi, arab lashkarboshilari bilan mulkdor dehqonlar o'rtasida quda-andachilik aloqalari o'rnatildi. Qutayba ibn Muslim 704-yilda Xurosonga noib etib yuborilgan, unga masjid va madrasalar qurish ham yuklatilgan edi."
+     ],
+     "terms": [
+      [
+       "Xuroson",
+       "arablar Marv markazli qilib atagan viloyat"
+      ],
+      [
+       "Arodi atturk",
+       "\"turklar yerlari\" — arablarga bo'ysunmagan hududlar"
+      ],
+      [
+       "Xiroj",
+       "yer solig'i"
+      ],
+      [
+       "Jiz'ya",
+       "islomni qabul qilmaganlardan olingan jon solig'i"
+      ]
+     ],
+     "dates": [
+      [
+       "651-yil",
+       "arablar Marvni egalladi"
+      ],
+      [
+       "673-yil",
+       "arablar Buxoro hududiga bostirib kirdi"
+      ],
+      [
+       "705–715-yillar",
+       "Qutayba Movarounnahrni bosib oldi"
+      ],
+      [
+       "720-yil",
+       "G'urak va Divashtich qo'zg'oloni"
+      ]
+     ],
+     "people": [
+      [
+       "Qutayba ibn Muslim",
+       "Xuroson noibi, sarkarda"
+      ],
+      [
+       "G'urak",
+       "Sug'd ixshidi"
+      ],
+      [
+       "Divashtich",
+       "Panjikent hokimi"
+      ],
+      [
+       "Suluxon",
+       "Turkash xoqonligi hukmdori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Marv arablar egallagan birinchi Xuroson shahri bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "651-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qutayba ibn Muslim Movarounnahrni 651-yilda to'liq bosib olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 705–715-yillarda bosib olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kesh, Nasaf va Xorazm kabi hokimliklar arablarni qo'llab-quvvatlagan.",
+       "answer": "To'g'ri",
+       "explain": "Bu istilo muvaffaqiyatini ta'minlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qutayba ibn Muslim Samarqandda vafot etgan.",
+       "answer": "Berilmagan",
+       "explain": "Uning vafot etgan joyi aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Movarounnahr\" so'zining ma'nosi nima?",
+       "options": [
+        "Daryoning narigi tomoni",
+        "Turklar yerlari",
+        "Ikki daryo oralig'i",
+        "Quyosh chiqadigan yurt"
+       ],
+       "answer": 0,
+       "explain": "\"Daryoning narigi tomoni\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "720-yilgi qo'zg'olonga kimlar boshchilik qilgan?",
+       "options": [
+        "G'urak va Divashtich",
+        "Abu Muslim va Saffoh",
+        "Muqanna va Rofe",
+        "Kidar va Bumin"
+       ],
+       "answer": 0,
+       "explain": "Sug'd ixshidi G'urak va Panjikent hokimi Divashtich."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Islomni qabul qilmaganlardan olingan jon solig'i qanday atalgan?",
+       "options": [
+        "Xiroj",
+        "Ushr",
+        "Zakot",
+        "Jiz'ya"
+       ],
+       "answer": 3,
+       "explain": "Jiz'ya."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Arablarga qarshi kurashgan Turkash xoqonligi hukmdori kim?",
+       "options": [
+        "To'n yabg'u",
+        "Suluxon",
+        "Istami",
+        "Bumin"
+       ],
+       "answer": 1,
+       "explain": "Suluxon."
+      }
+     ],
+     "pages": "62–71",
+     "label": "18–19",
+     "id": "7-uzb-18"
+    },
+    {
+     "n": 20,
+     "title": "VIII asrda Xuroson va Movarounnahr",
+     "text": [
+      "## Abu Muslim harakati",
+      "VIII asrning 40-yillarida xalifalikda taxt uchun kurash kuchaydi. Xalifa Marvon Muhammad davrida xiroj oshirilgani va aholi majburiy hasharlarga jalb etilgani umaviylarga qarshi noroziligini avjga chiqardi. Abbosiylar viloyatlarga targ'ibotchilar yubordi, ulardan biri kufalik Abu Muslim edi. U Xurosonda aholini payg'ambar avlodlarini qo'llashga chaqirdi, uni avval arab zodagonlari, so'ng mahalliy dehqonlar qo'llab-quvvatladi. Tarafdorlari qora kiyim kiygan — bu motam ramzi va jangda o'zlarini umaviylardan ajratuvchi belgi edi. Abu Muslim Marvni, so'ng xalifalik poytaxti Damashqni egalladi va 750-yilda taxtga abbosiylardan Abul Abbos Saffoh o'tirdi.",
+      "## Talas jangi va qog'oz",
+      "Abu Muslimning obro'si oshib borgani abbosiylarni xavotirga soldi va u Xuroson va Movarounnahrga noib qilib yuborildi. Sharqiy Turk xoqonligi Uyg'ur xoqonligi tomonidan tugatilgach, Tan imperiyasining tahdidi kuchaydi. 750-yilda koreys millatiga mansub Gao Syanchji boshchiligidagi Xitoy qo'shini farg'onaliklar bilan birga Chochni vayron qildi; Choch hokimining o'g'li arablardan yordam so'radi. 751-yil iyulida Ziyod ibn Solih boshchiligidagi qo'shin Talas daryosi bo'yida Xitoy qo'shini bilan to'qnashdi. Jang 5 kun davom etdi; qarluqlar xitoyliklar tomonida jang qilishdan bosh tortib, ularning orqasiga zarba berdi va Xitoy qo'shini yakson qilindi. Talas jangi Tan imperiyasining O'rta Osiyoni egallash siyosatiga chek qo'ydi. Asir tushgan xitoylik hunarmandlar Samarqandga keltirilib, qog'oz ishlab chiqarish sirlarini o'rgatgan; IX asrga kelib Samarqand qog'ozi Sharq va G'arb bozorlarini egalladi.",
+      "## Samarqand qog'ozi",
+      "Qog'oz asosan tut daraxti po'stlog'idan, shuningdek paxta va ipakdan tayyorlangan. Oq rangli \"Samarqand sulton qog'ozi\" yupqa, silliq va yumshoq bo'lgan, \"Samarqand shoyi qog'ozi\" och sariq — novvot rangda edi. \"Miri Ibrohimiy\" yuzida dumaloq suv tomchisi izlari bo'lgan, \"Nimkanop\" ipak qoldiqlari va po'stloq tolasidan tayyorlangani uchun dolchin rangda edi. Arab tarixchisi Maqdisiy Xorazm kamonlari, Choch sopol idishlari va Samarqand qog'ozini Ipak yo'lidagi eng mashhur mollar qatorida tilga olgan.",
+      "## Muqanna qo'zg'oloni",
+      "Abu Muslimdan xavfsiragan xalifa uni saroyga chaqirib qatl ettirdi va Xuroson hamda Movarounnahrda abbosiylarga qarshi harakatlar avj oldi. VIII asr oxiridagi \"Oq kiyimlilar\" qo'zg'oloniga hunarmand Hoshim ibn Hakim boshchilik qilgan; u yuziga ko'k parda tutib yurgani uchun \"Muqanna\" — \"Niqobdor\" deb atalgan. Muqanna Xurosonda kichik lashkarboshilikdan vazirlikkacha ko'tarilgan va Mazdak g'oyalariga asoslangan ijtimoiy tenglik ta'limotini targ'ib qilgan. Uning qarorgohi Kesh vohasidagi Som qal'asi bo'lib, harakat ayniqsa Sug'dda avj olib, Iloq va Shoshga ham tarqaldi. 783-yilda Som qal'asi uzoq qamaldan so'ng taslim bo'ldi, Muqanna esa taslim bo'lishni istamay, o'z joniga qasd qildi.",
+      "## Rofe ibn Lays va natijalar",
+      "806-yilda Samarqandda Rofe ibn Lays boshchiligida qo'zg'olon ko'tarilib, Shosh, Farg'ona, Buxoro, Naxshab va Xorazmga tarqaldi. Xuroson noibi Ma'mun Somonxudotning nabiralari — Nuh, Ahmad va Yahyodan yordam so'radi va ular Rofe ibn Laysni taslim bo'lishga majbur qildi. Bu kurashlar xalifalik hukmronligini zaiflashtirdi. VIII asrdan mahkama ishlarida turkiy, xorazmiy, sug'diy va boxtariy til va yozuvlar o'rnini arab tili egallay boshladi, islomiy ismlar rasm bo'ldi va aholining ko'pchiligi asta-sekin islomni qabul qildi."
+     ],
+     "terms": [
+      [
+       "Abbosiylar",
+       "750-yildan xalifalikda hukmron sulola"
+      ],
+      [
+       "Muqanna",
+       "\"Niqobdor\", Hoshim ibn Hakim laqabi"
+      ],
+      [
+       "Mazdakiylik",
+       "mulkiy tenglik g'oyasidagi ta'limot"
+      ]
+     ],
+     "dates": [
+      [
+       "750-yil",
+       "abbosiylar hokimiyatga keldi"
+      ],
+      [
+       "751-yil",
+       "Talas jangi"
+      ],
+      [
+       "783-yil",
+       "Muqanna qo'zg'oloni bostirildi"
+      ],
+      [
+       "806-yil",
+       "Rofe ibn Lays qo'zg'oloni"
+      ]
+     ],
+     "people": [
+      [
+       "Abu Muslim",
+       "abbosiylar targ'ibotchisi, Xuroson noibi"
+      ],
+      [
+       "Ziyod ibn Solih",
+       "Talasdagi arab sarkardasi"
+      ],
+      [
+       "Gao Syanchji",
+       "Xitoy sarkardasi"
+      ],
+      [
+       "Hoshim ibn Hakim (Muqanna)",
+       "\"Oq kiyimlilar\" qo'zg'oloni rahbari"
+      ],
+      [
+       "Rofe ibn Lays",
+       "806-yilgi qo'zg'olon rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Abu Muslim tarafdorlari qora kiyim kiygan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Talas jangida xitoyliklar g'alaba qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Xitoy qo'shini yakson qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muqanna Mazdak g'oyalarini targ'ib qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Ijtimoiy tenglik g'oyalarini."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Abu Muslim qatl etilgach, uning o'g'li Xuroson noibi bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Bu haqda ma'lumot berilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Abbosiylardan birinchi bo'lib taxtga kim o'tirgan?",
+       "options": [
+        "Abul Abbos Saffoh",
+        "Marvon Muhammad",
+        "Ma'mun",
+        "Muoviya I"
+       ],
+       "answer": 0,
+       "explain": "Abul Abbos Saffoh, 750-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Talas jangi qachon bo'lgan?",
+       "options": [
+        "651-yilda",
+        "783-yilda",
+        "806-yilda",
+        "751-yil iyulida"
+       ],
+       "answer": 3,
+       "explain": "751-yil iyulida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Muqanna qarorgohi qaysi qal'a bo'lgan?",
+       "options": [
+        "Tuproqqal'a",
+        "Varaxsha",
+        "Som qal'asi",
+        "Afrosiyob"
+       ],
+       "answer": 2,
+       "explain": "Kesh vohasidagi Som qal'asi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rofe ibn Laysni taslim bo'lishga kimlar majbur qilgan?",
+       "options": [
+        "Somonxudotning nabiralari",
+        "Abu Muslim",
+        "Qutayba",
+        "Gao Syanchji"
+       ],
+       "answer": 0,
+       "explain": "Nuh, Ahmad va Yahyo."
+      }
+     ],
+     "pages": "72–79",
+     "label": "20–21",
+     "id": "7-uzb-20"
+    },
+    {
+     "n": 22,
+     "title": "Qarluqlar. O'g'uzlar. Tohiriylar",
+     "text": [
+      "## Xalifalikning zaiflashuvi",
+      "Movarounnahr va Xuroson aholisining tez-tez qo'zg'olon ko'tarishi, tinimsiz ichki urush va ziddiyatlar Arab xalifaligi hokimiyatini zaiflashtirdi. Bu esa mintaqada mustaqil davlatlarning paydo bo'lishiga yo'l ochdi.",
+      "## Qarluqlar",
+      "Qarluqlar qadimda Oltoyning g'arbida, so'ng Irtish daryosining o'rta oqimida yashagan turkiy qabilalar edi; VI–VII asrlarda ular Turk xoqonligi tarkibida bo'lgan. VIII asr o'rtalarida Yettisuvda Qarluqlar davlati tuzildi, poytaxti Chu daryosidan shimolroqdagi Suyob shahri edi, hukmdori \"yabg'u\" yoki \"jabg'u\" deb atalgan. Poytaxtdan tashqari Jo'l, Navkat, Karmankat, Yor kabi shaharlar bo'lgan. Aholi chorvachilik, tog' jilg'alari bo'yida dehqonchilik qilgan, Sharqiy Turkiston va Movarounnahr bilan savdo qilib, chetga jun, gilam, sholcha va namat chiqargan. X asr o'rtalarida qarluqlarning katta qismi musulmon bo'lgan. X asrda ular Shosh, Farg'ona va Zarafshon vodiylariga kelib o'rnashib, o'troq aholiga singib ketgan.",
+      "## O'g'uzlar",
+      "G'arbiy Turk xoqonligi tanazzulidan keyin tuzilgan yirik etnik uyushmalardan biri o'g'uzlar (arab-fors manbalarida guzlar) edi. Ularning katta qismi Sirdaryo havzasi va Orol bo'yida o'rnashib, IX asr oxiri – X asr boshida O'g'uzlar davlatiga asos soldi; poytaxti Sirdaryo quyi oqimidagi Yangikent edi. X asrdan o'g'uzlar islomni qabul qildi. Qipchoqlarning zarbasidan so'ng davlat bo'linib ketdi: bir qismi Shimoliy Kavkaz dashtlariga ketdi, boshqa qismi saljuqiylar boshchiligida Old Osiyoni istilo qilishga kirishdi. Darslik qarluqlarning o'zbek va tojiklar, o'g'uzlarning turkman, ozarbayjon va qoraqalpoqlar etnogenezidagi muhim o'rnini ta'kidlaydi.",
+      "## Tohiriylar",
+      "Xalifa Horun ar-Rashid (786–809) vafotidan so'ng uning o'g'illari Ma'mun va Amin o'rtasida 809–813-yillarda taxt uchun kurash bo'ldi. Ma'munga Hirot zodagonlaridan Tohir ibn Husayn boshliq Xuroson va Movarounnahr mulkdorlari yordam berdi. Tohir 811-yilda Ray yaqinida Aminning sarkardasi Ali Moxonni yengib, \"Zul yaminayn\" (\"ikki qo'lda kurashuvchi\") laqabini olgan. 813-yilda Bag'dod olinib, Ma'mun xalifa bo'ldi, Tohir esa 821-yilda Xuroson va Movarounnahr noibi etib tayinlandi va Tohiriylar sulolasiga (821–873) asos soldi; sulola rasman abbosiylarga qaram edi. Ma'mun Somonxudotning nabiralarini ham noib qilib tayinladi: Nuhga Samarqand, Ahmadga Farg'ona, Yahyoga Shosh va Ustrushona, Ilyosga Hirot tegdi.",
+      "## Safforiylar",
+      "Tohiriylar davrida mehnatkashlarning ahvoli og'irligicha qoldi. Dehqonlar zulmi va og'ir soliqlardan bezor bo'lgan xalq qo'zg'olon ko'tardi, unga \"g'oziylar\" ham qo'shildi. Qo'zg'olonga misgar hunarmand aka-uka Ya'qub va Amr ibn Layslar boshchilik qilib, 873-yilda Xuroson poytaxti Nishopurni egalladi. Tohiriylar hukmronligi tugab, hokimiyat Safforiylarga o'tdi; sulola nomi asoschisi Ya'qub ibn Lays as-Saffor nomidan olingan. Uning yirik hukmdorlari Ya'qub ibn Lays (873–879) va Amr ibn Lays (879–900) edi."
+     ],
+     "terms": [
+      [
+       "Yabg'u (jabg'u)",
+       "Qarluqlar davlati hukmdori unvoni"
+      ],
+      [
+       "Guzlar",
+       "arab-fors manbalarida o'g'uzlar nomi"
+      ],
+      [
+       "Safforiylar",
+       "Ya'qub ibn Lays as-Saffor asos solgan sulola"
+      ]
+     ],
+     "dates": [
+      [
+       "VIII asr o'rtasi",
+       "Qarluqlar davlati tuzildi"
+      ],
+      [
+       "809–813",
+       "Ma'mun va Amin kurashi"
+      ],
+      [
+       "821–873",
+       "Tohiriylar sulolasi"
+      ],
+      [
+       "873-yil",
+       "safforiylar Nishopurni egalladi"
+      ]
+     ],
+     "people": [
+      [
+       "Horun ar-Rashid",
+       "abbosiy xalifa (786–809)"
+      ],
+      [
+       "Ma'mun",
+       "abbosiy xalifa"
+      ],
+      [
+       "Tohir ibn Husayn",
+       "Tohiriylar sulolasi asoschisi"
+      ],
+      [
+       "Ya'qub ibn Lays",
+       "Safforiylar asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Qarluqlar davlatining poytaxti Suyob bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Chu daryosidan shimolroqda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'g'uzlar davlatining poytaxti Samarqand bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Poytaxt Sirdaryo quyi oqimidagi Yangikent edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tohiriylar rasman abbosiylarga qaram bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qarluqlar davlati 300 yil yashagan.",
+       "answer": "Berilmagan",
+       "explain": "Bu haqda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tohir ibn Husaynga berilgan \"Zul yaminayn\" laqabi nimani anglatadi?",
+       "options": [
+        "Niqobdor",
+        "Eng yaxshi musulmon",
+        "Gavhar shahri",
+        "Ikki qo'lda kurashuvchi"
+       ],
+       "answer": 3,
+       "explain": "\"Ikki qo'lda kurashuvchi\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Safforiylar qo'zg'oloniga kimlar boshchilik qilgan?",
+       "options": [
+        "Nuh va Ahmad",
+        "Ya'qub va Amr ibn Lays",
+        "Ma'mun va Amin",
+        "Nasr va Ismoil"
+       ],
+       "answer": 1,
+       "explain": "Misgar aka-uka Ya'qub va Amr ibn Lays."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ma'mun Ahmad ibn Asadga qaysi viloyatni bergan?",
+       "options": [
+        "Samarqand",
+        "Hirot",
+        "Shosh",
+        "Farg'ona"
+       ],
+       "answer": 3,
+       "explain": "Farg'onani."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tohiriylar sulolasi qachon hukmronlik qilgan?",
+       "options": [
+        "750–783",
+        "873–900",
+        "821–873",
+        "651–705"
+       ],
+       "answer": 2,
+       "explain": "821–873-yillarda."
+      }
+     ],
+     "pages": "80–85",
+     "label": "22–23",
+     "id": "7-uzb-22"
+    },
+    {
+     "n": 24,
+     "title": "Somoniylar",
+     "text": [
+      "## Somoniylarning kelib chiqishi",
+      "Ko'pchilik manbalarga ko'ra, Somonxudotlar shajarasi sosoniy shohanshohi Xurmuzd IV ning sarkardasi Bahrom Chubinga borib taqaladi. Bahrom Chubin Armaniston va Ozarbayjon, keyin Ray va Xuroson noibi bo'lgan; ayrim ma'lumotlarga ko'ra, u sosoniylar xizmatidagi o'g'uz turklaridan edi. Uning avlodlari Balxda yashab, Xuroson va Movarounnahrga noib etib yuborilgan.",
+      "## Nasr va Ismoil",
+      "IX asrda Movarounnahrga avval Nuh, so'ng Ahmad boshchilik qilib, o'z nomidan mis chaqalar zarb etdi. Ahmad vafotidan so'ng uning o'g'li Nasr Samarqandni markaz qilib, Movarounnahrni birlashtirish va Xurosondan ajratish choralarini ko'rdi; IX asrning oxirgi choragida u butun Movarounnahr hukmdoriga aylanib, o'z nomidan kumush dirham zarb ettirdi. Ismoil 849-yilda Farg'onada tug'ilgan, 14 yoshida otasidan ayrilib, akasi Nasr qo'lida qolgan. Ko'p o'tmay aka-uka o'rtasida taxt uchun kurash boshlanib, 888-yilgi jangda Ismoil g'olib chiqdi; akasi vafotidan keyin u butun Movarounnahr hukmdori bo'ldi. Ismoil Taroz shahrini zabt etib, dashtliklarga qattiq zarba berdi.",
+      "## Safforiylar ustidan g'alaba",
+      "Movarounnahrning mustaqillikka intilishi xalifalarga yoqmas edi. Xalifa Mu'tazid safforiylar hukmdori Amr ibn Laysga Xuroson bilan birga Movarounnahrni boshqarish huquqini beruvchi farmon chiqarib, uni Ismoilga qarshi gijgijladi. Urush Ismoilning g'alabasi bilan tugadi, butun Xuroson somoniylarga o'tdi va xalifa Ismoilga hukmdorlik yorlig'ini yuborishga majbur bo'ldi. Ismoil Somoniy Movarounnahr va Xurosonni birlashtirdi, poytaxt Buxoro bo'ldi. U Farg'ona, Isfijob, Shosh, Samarqand, Buxoro, Xorazm, Chag'oniyon, Xuttalon, Kesh, Xuroson, Seyiston, G'azna kabi viloyatlarni bir davlatga birlashtirib, markazlashgan davlatchilik asoslarini tikladi.",
+      "## Davlat boshqaruvi",
+      "Somoniylar boshqaruvi amir dargohi va devonlar (vazirliklar)dan iborat edi. Narshaxiy yozishicha, davlat o'nta devon orqali boshqarilgan, ular orasida vazir devoni bosh mahkama bo'lgan; moliya, davlat hujjatlari, soqchilar boshlig'i, xat-xabar, saroy, davlat xos mulklari, muhtasib, vaqf va qozilik devonlari ham bor edi. Nasr II davrida Buxoroning Registon maydonida amir qasri qarshisida devonlar uchun saroy qurilgan. Mahkama xizmatchilari Qur'on va shariatni biladigan, arab, fors, turk tillarini puxta egallagan savodli aslzodalardan tanlangan; davlat ishiga kirish uchun davlat tili, huquq, tarix, adabiyot va hisobni bilish talab etilgan.",
+      "## Qo'shin",
+      "Ismoil Somoniy muntazam sarbozlardan iborat yaxshi qurollangan qo'shin tuzdi. Uzoq va yaxshi xizmat qilgan sarbozlar \"hojib\" lavozimiga ko'tarilgan, hojiblar boshlig'i \"hojib ul-hujob\" yoki \"hojibi buzruk\" deyilib, bu oliy unvon edi. Lashkar doimiy saralangan qismlar (gvardiya) va zarurat bo'lganda viloyatlardan yig'iladigan qismlarga bo'lingan. Gvardiyada xizmat kamida sakkiz bosqichli bo'lib, oddiy piyodadan to'rt kishilik guruh boshlig'i — visoqboshigacha, so'ng haylboshigacha ko'tarilish mumkin edi. Somoniylar xizmatidagi turkiy qullar orasidan Samjuriy, Alptegin, Tosh, Foyiq kabi hokim va sarkardalar yetishib chiqqan; Alptegin Xuroson hokimi bo'lib, uning quli Sabuk (Sabuktegin) ham yirik sarkardaga aylangan.",
+      "## Yer egaligi va tanazzul",
+      "IX–X asrlarda katta yer egalari yerni kadivarlarga ishlatishdan ko'ra kam yerli dehqonlarga ijaraga berishni afzal ko'rgan; ijarachilar \"barzikor\" yoki \"qo'shchi\" deyilgan. X asrda xizmat evaziga yer-suv mulki — iqto in'om qilish boshlandi, uning egasi muqto yoki iqtodor deyilgan; iqto dastlab ma'lum muddatga berilib, meros qolmagan. Yerlar mulki sultoniy (davlat yerlari), mulk yerlari, vaqf yerlari, mulki xos (din peshvolari va sayyidlar yerlari) va jamoa yerlariga bo'lingan. Ismoil vafotidan keyin ichki nizolar avj olib, iqtisodiy tanglik yuzaga keldi, hatto sarbozlarga maosh to'lash uchun aholidan ikki marta soliq olindi. X asr oxirida hokimiyat qoraxoniylarga o'tdi, Xuroson va G'azna esa g'aznaviylar qo'liga o'tdi."
+     ],
+     "terms": [
+      [
+       "Devon",
+       "vazirlik, mahkama"
+      ],
+      [
+       "Hojib",
+       "uzoq xizmat qilgan sarbozga beriladigan lavozim"
+      ],
+      [
+       "Iqto",
+       "xizmat evaziga beriladigan yer-suv mulki"
+      ],
+      [
+       "Barzikor (qo'shchi)",
+       "yer ijarachisi"
+      ],
+      [
+       "Vaqf yerlari",
+       "masjid, madrasa va xonaqohlarga berilgan yerlar"
+      ]
+     ],
+     "dates": [
+      [
+       "849-yil",
+       "Ismoil Somoniy tug'ildi"
+      ],
+      [
+       "888-yil",
+       "Ismoil Nasr ustidan g'alaba qildi"
+      ],
+      [
+       "X asr oxiri",
+       "hokimiyat qoraxoniylarga o'tdi"
+      ]
+     ],
+     "people": [
+      [
+       "Bahrom Chubin",
+       "somoniylar ajdodi deb hisoblanadigan sarkarda"
+      ],
+      [
+       "Nasr ibn Ahmad",
+       "Movarounnahrni birlashtirgan hukmdor"
+      ],
+      [
+       "Ismoil Somoniy",
+       "Somoniylar davlatini mustahkamlagan hukmdor"
+      ],
+      [
+       "Alptegin",
+       "somoniylar sarkardasi, Xuroson hokimi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ismoil Somoniy 849-yilda Farg'onada tug'ilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "888-yilgi jangda Nasr g'olib chiqqan.",
+       "answer": "Noto'g'ri",
+       "explain": "888-yilda Ismoil g'olib chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Somoniylar davlatining poytaxti Buxoro bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ismoil Somoniy 40 yil hukmronlik qilgan.",
+       "answer": "Berilmagan",
+       "explain": "Hukmronlik muddati aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Narshaxiyga ko'ra Somoniylar davlati nechta devon orqali boshqarilgan?",
+       "options": [
+        "Beshta",
+        "Yettita",
+        "O'n ikkita",
+        "O'nta"
+       ],
+       "answer": 3,
+       "explain": "O'nta devon."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Somoniylar saroyidagi oliy harbiy unvon qaysi?",
+       "options": [
+        "Visoqboshi",
+        "Hojib ul-hujob",
+        "Haylboshi",
+        "Muhtasib"
+       ],
+       "answer": 1,
+       "explain": "Hojib ul-hujob (hojibi buzruk)."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xizmat evaziga in'om qilingan yer-suv mulki qanday atalgan?",
+       "options": [
+        "Iqto",
+        "Vaqf",
+        "Mulki xos",
+        "Barzikor"
+       ],
+       "answer": 0,
+       "explain": "Iqto."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xalifa Mu'tazid Ismoilga qarshi kimni gijgijlagan?",
+       "options": [
+        "Tohir ibn Husayn",
+        "Amr ibn Lays",
+        "Alptegin",
+        "Rofe ibn Lays"
+       ],
+       "answer": 1,
+       "explain": "Safforiylar hukmdori Amr ibn Laysni."
+      }
+     ],
+     "pages": "86–92",
+     "label": "24–25",
+     "id": "7-uzb-24"
+    },
+    {
+     "n": 26,
+     "title": "Somoniylar davrida ijtimoiy-iqtisodiy hayot",
+     "text": [
+      "## Dehqonchilik va bog'dorchilik",
+      "Somoniylar davrida Farg'ona, Qashqadaryo, Zarafshon vodiylari, Choch, Xorazm va Xurosonda dehqonchilik yuksak darajada bo'lgan. Bug'doy, arpa, sholi, paxta, tariq, zig'ir, kunjut, kanop, no'xat, mosh, yasmiq va beda yetishtirilgan, hosildorlik yuqori edi. Uzumning o'nlab navlari, olma, shaftoli, o'rik, nok, anjir, behi, olcha, olxo'ri, anor, bodom, yong'oq, poliz ekinlaridan qovoq va qovun — ayniqsa Buxoro qovunlari mashhur bo'lgan. Dehqonchilik solig'i — xiroj xazina daromadining katta qismini tashkil etgani uchun somoniylar dehqonchilikni rivojlantirishga katta e'tibor bergan.",
+      "## Shaharlar va hunarmandchilik",
+      "Bu davrda shaharlar qiyofasi tubdan o'zgardi: mahalliy va arab madaniyati qorishuvi natijasida gumbazli, ravoqli va peshtoqli imoratlar, masjid, madrasa, maqbara, xonaqoh va karvonsaroylar qurildi. Samarqandda yuqori navli qog'oz ishlab chiqarilgan, Shosh ko'nchilik va charm mollari, Iloq kumush va qo'rg'oshin konlari hamda kumush tanga zarbxonasi bilan mashhur edi. Xorazmda qayiqsozlik rivojlangan: Xorazm va Termiz qayiqlari Amudaryo bo'ylab Orolgacha yuk tashigan. Buxoroning Zandana qishlog'ida to'qilgan \"zandanichi\" bo'z va Samarqandning Vador qishlog'idagi \"vadoriy\" mato Sharqda mashhur edi. Arab geografi Istaxriy Farg'ona poytaxti Axsikentni bog'lar, kanallar va hovuzlarga boy katta shahar deb ta'riflagan.",
+      "## Pul va savdo",
+      "Tashqi savdoda sarroflik cheklari keng ishlatilgan: savdogar pulini shahardagi sarrofga topshirib chek olgan va boshqa shaharda shu chek bo'yicha pulini qaytarib olgan. Ichki bozorda \"fals\" deb atalgan mis chaqa, xalqaro savdoda kumush dirham yurgan. Mis chaqani markaziy hukumat va ayrim viloyat hokimlari chiqargan, kumush tanga esa faqat hukmdor nomidan Marv, Samarqand, Buxoro va Shosh zarbxonalarida zarb etilgan. Somoniylarning \"ismoiliy\" va \"muhammadiy\" dirhamlari bo'lib, sof kumushdan zarb etilgan \"ismoiliy\" asosan xalqaro savdoda ishlatilgan. Shimoliy yo'l orqali Janubiy Sibir va Mo'g'ulistonga bo'z, kiyim, egar-jabduq, qilich, idish, zargarlik buyumlari, quruq meva va moy olib borilgan, u yerdan mo'yna va chorva keltirilgan. Xitoy bilan savdoda choy, ipak, tuz va ot muhim o'rin tutgan. Itil, Xazar va Bulg'orga guruch, quruq meva, baliq, paxta, shoyi va gilam olib borilib, mo'yna va sham keltirilgan.",
+      "## Me'morchilik",
+      "Pishiq g'isht ma'muriy va jamoat binolarining asosiy materialiga aylandi, turar joylarda sinchli qurilish tarqaldi; pardozda ganch, keyinroq sirlangan koshin va parchin (mayolika) ishlatildi. Xorazmdagi Qavat qal'a, Afrosiyobdagi somoniylar qasri qismi va Termiz yaqinidagi Qirqqiz qal'asi xom g'isht va paxsadan qurilgan; Qirqqiz qal'asining to'rt burchagida to'rtta burji bor. Pishiq g'ishtdan qurilgan dastlabki imoratlardan biri — Buxorodagi Somoniylar maqbarasi; u Ismoil Somoniy davrida qurilgan deb hisoblanadi. Kubsimon bu bino tashqi tomonlari 10 metrga yaqin, ichi 7,2×7,2 metr bo'lib, usti gumbaz bilan yopilgan va \"chortoq\" turiga mansub.",
+      "## Din va ma'naviyat",
+      "Islom dini bilimdonlarining obro'si oshib, Buxoro Sharqdagi eng nufuzli islom markazlaridan biriga aylandi. Shaharlarda jome masjidlar, xonaqoh va namozgohlar qurildi, Buxoroda Turondagi ilk madrasa bunyod etildi. Ma'naviy hayotga \"ustod\", keyinchalik \"shayx ul-islom\" deb atalgan din va ilm peshvolari rahbarlik qilgan, ulardan keyin xatiblar turgan. Somoniylar masjid, madrasa va xonaqohlar uchun yer va katta mulklar ajratgan. Og'ir davrda turk hojiblaridan iborat saroy qo'shinining siyosiy nufuzi keskin oshdi."
+     ],
+     "terms": [
+      [
+       "Sarrof",
+       "pul almashtiruvchi"
+      ],
+      [
+       "Chek",
+       "sarrof beradigan pul hujjati"
+      ],
+      [
+       "Fals",
+       "mis chaqa"
+      ],
+      [
+       "Parchin (mayolika)",
+       "sirlangan sopol taxtacha"
+      ],
+      [
+       "Farsax (farsang)",
+       "taxminan 6 km ga teng masofa o'lchovi"
+      ]
+     ],
+     "dates": [
+      [
+       "IX–X asrlar",
+       "Somoniylar davri"
+      ]
+     ],
+     "people": [
+      [
+       "Istaxriy",
+       "arab geografi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Somoniylar davrida savdogarlar sarroflik cheklaridan foydalangan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kumush tangalarni har qanday viloyat hokimi zarb qila olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Kumush tanga faqat hukmdor nomidan davlat zarbxonalarida zarb etilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turondagi ilk madrasa Buxoroda qurilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Somoniylar maqbarasi 10 yilda qurilgan.",
+       "answer": "Berilmagan",
+       "explain": "Qurilish muddati aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ichki bozorda ishlatilgan mis chaqa qanday atalgan?",
+       "options": [
+        "Dirham",
+        "Dinor",
+        "Fals",
+        "Ismoiliy"
+       ],
+       "answer": 2,
+       "explain": "Fals."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zandana qishlog'ida to'qilgan bo'z qanday atalgan?",
+       "options": [
+        "Vadoriy",
+        "Zandanichi",
+        "Kimxob",
+        "Movut"
+       ],
+       "answer": 1,
+       "explain": "Zandanichi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Somoniylar maqbarasi qaysi kompozitsiya turiga mansub?",
+       "options": [
+        "Peshtoq",
+        "Chortoq",
+        "Xonaqoh",
+        "Rabod"
+       ],
+       "answer": 1,
+       "explain": "\"Chortoq\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kumush va qo'rg'oshin konlari hamda zarbxonasi bilan mashhur hudud qaysi?",
+       "options": [
+        "Xorazm",
+        "Termiz",
+        "Iloq",
+        "Vador"
+       ],
+       "answer": 2,
+       "explain": "Iloq."
+      }
+     ],
+     "pages": "93–99",
+     "label": "26–27",
+     "id": "7-uzb-26"
+    }
+   ]
+  },
+  {
+   "title": "X–XIII asr boshlari",
+   "topics": [
+    {
+     "n": 28,
+     "title": "G'aznaviylar",
+     "text": [
+      "## G'aznaviylar davlatining tashkil topishi",
+      "Somoniylar zaiflashgan og'ir davrda turk hojiblaridan iborat saroy qo'shinining nufuzi keskin oshdi; iqtidorli lashkarboshilar \"hojib ul-hujob\" kabi oliy mansablarga tayinlanib, ayrim viloyatlarni boshqarish huquqini ham oldi. 962–963-yillarda G'azna viloyatini noib va lashkar amiri sifatida Alptegin boshqardi va G'azna hamda Kobulni mustaqil idora etishga intildi. Shu tariqa G'aznaviylar davlati vujudga keldi, sulola nomi poytaxt G'azna shahridan olingan. G'azna — Afg'onistonning janubi-sharqidagi, metallsozlikning qadimiy markazlaridan biri bo'lgan shahar.",
+      "## Sabuktegin va Mahmud G'aznaviy",
+      "Sabuktegin asli Sirdaryo bo'yidagi barsxon turkiy qabilasidan bo'lib, yoshligida asir olinib qul qilib sotilgan, Alptegin uni o'z qaramog'iga olgan. U G'aznani somoniylar noibi sifatida boshqargan, ammo amalda mustaqil hokimdek ish yuritgan; somoniylarga yordam bergani uchun \"Nosiriddin ad-davla\" (\"Davlat va din himoyachisi\") nomini olgan. G'aznaviylarning nufuzi Sabuktegin davrida (977–997) ortdi. Uning o'g'li Mahmud G'aznaviy Xurosonni somoniylardan ajratib oldi va davlat Sharqning eng qudratli davlatlaridan biriga aylandi. Bag'dod xalifasi unga \"Yamin ud-davla va amin ul-milla\" unvoni hamda Xuroson hokimligiga yorliq, bayroq va nog'ora yubordi.",
+      "## Harbiy yurishlar",
+      "1006–1008-yillarda Xurosonga bostirib kirgan qoraxoniylarni Mahmud haydab chiqardi. 1017-yilda kuyovi xorazmshoh Ma'mun ibn Ma'munga suiqasd uyushtirilgach, u Xorazmga yurib, Hazorasp yonida Xorazm qo'shinini yengdi. Xorazmdan boyliklar bilan birga olimlar ham G'aznaga ko'chirildi, ular orasida Abu Rayhon Beruniy bor edi; Xorazmga sobiq bosh hojib Oltuntosh noib qilindi. Mahmud Chag'oniyon, Qabodiyon, Xuttalon, Erondagi Ray va Jilob yerlarini ham qo'shib oldi va 1030-yilda vafot etdi. Ray malikasi Sayida Xotun Mahmudning do'q-po'pisasiga dadil javob qaytargani uchun sulton uning hayotligida Rayga hujum qilmagan, Rayni faqat 1029-yilda egallagan.",
+      "## Madaniyat",
+      "Mahmud o'ljalarni ko'pincha obodonchilikka sarflagan: G'aznada ilk davlat madrasasini ochib, unga noyob qo'lyozmalar to'plagan, jome masjid va ulkan suv to'g'oni qurdirgan. Beruniy G'aznada hashamatli saroy, madrasa va bozorlar ko'pligini qayd etgan. Sultonning o'zi turkiy, arab va fors tillarini bilgan; saroyida Farruxiy, Sanoiy, Unsuriy, Manuchehriy, Utbiy, Gardiziy, Bayhaqiy kabi shoir va tarixchilar ijod qilgan. Beruniy sulton vafotidan keyin ham 1048-yilgacha G'aznada yashab, rasadxona ochgan. Firdavsiy taxallusini shoir Abul Qosimga sulton bergan, keyin ular orasida nizo chiqqan. Mahmud Ibn Sinoni ham saroyiga jalb qilmoqchi bo'lgan, ammo olim Xorazmdan chiqib ketgan.",
+      "## Boshqaruv",
+      "Boshqaruv markazida dargoh va devonlar turgan. Hojiblikning ulug' hojib, saroy hojibi, navbatchi hojib, hojib-jomador kabi shakllari bo'lib, ulug' hojib mamlakatda katta mavqega ega edi. Dargohda sipohdor, davotdor, pardador, martabador, xazinachi kabi mansablar bo'lgan. Manbalarda 5 ta devon — vazir, harbiy ishlar, elchilik, moliya va xat-xabar devonlari uchraydi. Viloyat boshlig'i voliy, viloyat ishlarini yurituvchi amid, shahar boshlig'i rais deyilgan. Bosh qo'mondon — sipohsolor bo'lib, Mahmud bu mansabga ukasi Muhammad Yusufni tayinlagan; yuqori lashkarboshilar salor, o'rtalari sarhang deyilgan, qo'shinda harbiy kemalar ham bo'lgan."
+     ],
+     "terms": [
+      [
+       "Sipohsolor",
+       "bosh qo'mondon"
+      ],
+      [
+       "Voliy",
+       "viloyat boshlig'i"
+      ],
+      [
+       "Amid",
+       "viloyat boshqaruv ishlarini yurituvchi"
+      ],
+      [
+       "Xutba",
+       "juma namozida hukmdor nomini aytib duo qilish"
+      ]
+     ],
+     "dates": [
+      [
+       "962–963",
+       "Alptegin G'aznani boshqardi"
+      ],
+      [
+       "977–997",
+       "Sabuktegin davri"
+      ],
+      [
+       "1017-yil",
+       "Mahmud Xorazmni egalladi"
+      ],
+      [
+       "1030-yil",
+       "Mahmud G'aznaviy vafoti"
+      ]
+     ],
+     "people": [
+      [
+       "Alptegin",
+       "G'aznaviylar davlatiga asos solgan sarkarda"
+      ],
+      [
+       "Sabuktegin",
+       "G'azna hokimi"
+      ],
+      [
+       "Mahmud G'aznaviy",
+       "G'aznaviylarning eng qudratli hukmdori"
+      ],
+      [
+       "Oltuntosh",
+       "Xorazm noibi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "G'aznaviylar sulolasi nomi G'azna shahridan olingan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sabuktegin somoniylar xonadoniga mansub shahzoda bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U asir olinib qul qilib sotilgan, Alptegin uni qaramog'iga olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Beruniy 1017-yildan keyin G'aznaga keltirilgan.",
+       "answer": "To'g'ri",
+       "explain": "Xorazmga yurishdan so'ng."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mahmud G'aznaviy G'aznada 20 ta madrasa qurdirgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda faqat ilk davlat madrasasi tilga olinadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mahmud G'aznaviy qachon vafot etgan?",
+       "options": [
+        "1030-yilda",
+        "1017-yilda",
+        "1048-yilda",
+        "997-yilda"
+       ],
+       "answer": 0,
+       "explain": "1030-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "G'aznaviylar qo'shinining bosh qo'mondoni qanday atalgan?",
+       "options": [
+        "Sipohsolor",
+        "Sarhang",
+        "Amid",
+        "Rais"
+       ],
+       "answer": 0,
+       "explain": "Sipohsolor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mahmud Xorazm qo'shinini qayerda yengdi?",
+       "options": [
+        "Talas bo'yida",
+        "Ray yaqinida",
+        "Hazorasp yonida",
+        "Termizda"
+       ],
+       "answer": 2,
+       "explain": "Hazorasp yonida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mahmud hayotligida hujum qilmagan Ray malikasi kim?",
+       "options": [
+        "Bilqis",
+        "Tumaris",
+        "Sayida Xotun",
+        "To'markaxotun"
+       ],
+       "answer": 2,
+       "explain": "Sayida Xotun."
+      }
+     ],
+     "pages": "100–107",
+     "label": "28–29",
+     "id": "7-uzb-28"
+    },
+    {
+     "n": 30,
+     "title": "Qoraxoniylar",
+     "text": [
+      "## Qoraxoniylarning kuchayishi",
+      "X asrning ikkinchi yarmida ichki nizolar va taxt kurashlari Somoniylar davlatini zaiflashtirdi. Bundan Yettisuv va Qoshg'ardagi qarluq, chig'il, yag'mo kabi turkiy qabilalar foydalanib, kuchli davlat tuzdi. Isfijob hokimi Bilgakul o'zini xoqon deb e'lon qilgan; uning \"qora\" laqabi bo'lgani uchun tarixchilar sulola nomi \"qoraxon\"dan kelib chiqqan deb taxmin qiladi. Sotuq Bug'roxon davrida sulola islomni qabul qilgan. Qoraxoniylar Tyan-Shan va Yettisuvni egallagach, Farg'ona va Isfijobni, so'ng Samarqand va Buxoroni oldi. X asr oxirida Somoniylar davlati o'rnida ikki davlat: Qoshg'ardan Amudaryogacha — Qoraxoniylar, Shimoliy Hindistondan Kaspiy janubigacha — G'aznaviylar davlati vujudga keldi. 1005-yildan Buxoro, Samarqand va Amudaryogacha bo'lgan yerlar qoraxoniylarga o'tdi va ularning Turondagi hukmronligi 200 yilga yaqin davom etdi.",
+      "## G'aznaviylar bilan munosabat",
+      "Davlat Cherchen daryosidan Xorazmgacha bo'lgan hududni boshqargan, siyosiy markazlari Bolosog'un va Qoshg'ar edi; Buxoro, Samarqand, Chag'oniyon, Farg'ona esa viloyat (mulk) o'rnida bo'lgan. Qoraxoniylar g'aznaviylar bilan elchilik aloqalarini o'rnatgan, ammo keyin ularning yerlariga bir necha bor hujum qilgan. 1008-yilda Mahmud G'aznaviy 500 ta jangovar fil bilan qoraxoniylar qo'shinini yakson qildi va ular Xurosonga boshqa yurish qilmadi; Termiz, Qabodiyon, Xuttalon g'aznaviylarda qoldi.",
+      "## Boshqaruv",
+      "Davlatni \"qoraxon\" unvonli buyuk xon boshqargan, taxtga og'a-inichilik udumi bo'yicha sulolaning eng yoshi ulug' kishisi o'tirgan; xonlar tavg'achxon, arslonxon, bug'roxon kabi unvonlar bilan ham ulug'langan. Qoraxoniylar viloyatlarni sulola a'zolariga bo'lib berish — mulkchilik tartibini joriy qildi, bu markazlashgan tizimga zarba bo'ldi. Viloyatlarni takinlar (teginlar) boshqargan; \"tegin\" avval xoqon vorisi, keyin lashkarboshi unvoni bo'lgan. XI asrning uchinchi choragida davlat g'arbiy (Samarqand, Buxoro, Xuttalon, Chag'oniyon) va sharqiy (Yettisuv, Sharqiy Turkiston) xoqonliklarga bo'lindi. G'arbiy xoqonlikda somoniylar davridagi devonlar saqlangan. Hojiblar hukmdor va hokimlarning eng yaqin maslahatchilari hisoblangan; Yusuf Xos Hojib va Mahmud Qoshg'ariyga \"xos hojib\" unvoni berilgan. Dargohda mehmonlarni qabul qilish xizmati boshlig'i \"biruk\", xazinachi \"ag'ichi\" deyilgan, qo'shinda chovush, haylboshi, yuzboshi, mingboshi mansablari bo'lgan.",
+      "## Xo'jalik",
+      "Sug'orish tizimlari ta'mirlanib, yer osti va usti quvurlari, kanallar, suv omborlari qurilgani Buxoro, Samarqand, Farg'ona va Toshkent viloyatlarida dehqonchilikni yuksaltirdi. Qoramozor, Farg'ona, Nurota tog'lari, Buxoro va Ustrushonadagi oltin, kumush, mis, temir, qo'rg'oshin, simob, feruza, neft va marmar konlarida ko'p odamlar ishlagan. Temirchilik, kulolchilik, shishasozlik, zargarlik, to'qimachilik, ko'nchilik kabi o'ttizdan ortiq soha rivojlangan; imoratlarga rangli deraza oynalari o'rnatilgan. Sharqiy Turkistondan Xorazmgacha bo'lgan hududning birlashishi savdoga qulaylik yaratdi.",
+      "## Madaniyat",
+      "Ibrohim Nasr 1066-yilda Samarqanddagi shifoxonaga ikki karvonsaroyni vaqf qilib, daromadini bemorlar, dori-darmon va tabiblarga sarflattirgan. Buxoroda Minorai kalon, Surxondaryoda Jarqo'rg'on minorasi, Vobkentda masjid va minora, O'zgandda maqbaralar, Samarqandda madrasalar qurilgan; Raboti Malik karvonsaroyi ham shu davrga mansub. XI asrda Mahmud Qoshg'ariy \"Devonu lug'otit-turk\" asarini yozdi; unda muallif chizgan doira shaklidagi dunyo xaritasi bor. Bolosog'unda tug'ilgan Yusuf Xos Hojib \"Qutadg'u bilig\" asarini Qoshg'arda tugatib, Tavg'achxonga taqdim etgan; asarda elchilarga qo'yiladigan talablar — bilim, jasorat, astronomiya va matematikani bilish kabilar sanab o'tilgan."
+     ],
+     "terms": [
+      [
+       "Qoraxon",
+       "qoraxoniylar buyuk xoni unvoni"
+      ],
+      [
+       "Takin (tegin)",
+       "viloyat hokimi; avval xoqon vorisi"
+      ],
+      [
+       "Biruk",
+       "mehmonlarni qabul qilish xizmati boshlig'i"
+      ],
+      [
+       "Ag'ichi",
+       "xazinachi"
+      ]
+     ],
+     "dates": [
+      [
+       "X asr oxiri",
+       "Somoniylar o'rnida Qoraxoniylar va G'aznaviylar"
+      ],
+      [
+       "1008-yil",
+       "Mahmud G'aznaviy qoraxoniylarni yengdi"
+      ],
+      [
+       "1066-yil",
+       "Ibrohim Nasr shifoxonaga vaqf qildi"
+      ],
+      [
+       "XI asr",
+       "\"Devonu lug'otit-turk\" yozildi"
+      ]
+     ],
+     "people": [
+      [
+       "Bilgakul",
+       "Isfijob hokimi"
+      ],
+      [
+       "Sotuq Bug'roxon",
+       "islomni qabul qilgan qoraxoniy hukmdor"
+      ],
+      [
+       "Ibrohim Nasr",
+       "qoraxoniy hukmdor"
+      ],
+      [
+       "Yusuf Xos Hojib",
+       "\"Qutadg'u bilig\" muallifi"
+      ],
+      [
+       "Mahmud Qoshg'ariy",
+       "\"Devonu lug'otit-turk\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Qoraxoniylar Sotuq Bug'roxon davrida islomni qabul qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1008-yilda qoraxoniylar G'aznaviylarni yengib, Xurosonni egallagan.",
+       "answer": "Noto'g'ri",
+       "explain": "1008-yilda Mahmud G'aznaviy qoraxoniylarni yakson qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qoraxoniylarda viloyatlarni takinlar boshqargan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mahmud Qoshg'ariy Bolosog'unda tug'ilgan.",
+       "answer": "Berilmagan",
+       "explain": "Bolosog'unda Yusuf Xos Hojib tug'ilgan; Qoshg'ariyning tug'ilgan joyi aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Qutadg'u bilig\" asarining muallifi kim?",
+       "options": [
+        "Mahmud Qoshg'ariy",
+        "Yusuf Xos Hojib",
+        "Narshaxiy",
+        "Beruniy"
+       ],
+       "answer": 1,
+       "explain": "Yusuf Xos Hojib."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoraxoniylarda taxt qaysi udum bo'yicha o'tgan?",
+       "options": [
+        "Otadan to'ng'ich o'g'ilga",
+        "Saylov orqali",
+        "Xalifa tayinlashi bilan",
+        "Og'a-inichilik"
+       ],
+       "answer": 3,
+       "explain": "Og'a-inichilik udumi bo'yicha."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoraxoniylar davriga mansub Buxorodagi mashhur inshoot qaysi?",
+       "options": [
+        "Somoniylar maqbarasi",
+        "Registon madrasalari",
+        "Ark",
+        "Minorai kalon"
+       ],
+       "answer": 3,
+       "explain": "Minorai kalon."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoraxoniylar davlati qachon ikki xoqonlikka bo'lingan?",
+       "options": [
+        "X asr boshida",
+        "XII asr oxirida",
+        "XI asrning uchinchi choragida",
+        "IX asr o'rtasida"
+       ],
+       "answer": 2,
+       "explain": "XI asrning uchinchi choragida."
+      }
+     ],
+     "pages": "108–117",
+     "label": "30–31",
+     "id": "7-uzb-30"
+    },
+    {
+     "n": 32,
+     "title": "Saljuqiylar",
+     "text": [
+      "## Saljuqiylarning kelib chiqishi",
+      "Saljuqiylar o'g'uz qavmi tarkibida dastlab hozirgi Janubiy Qozog'iston yaylovlarida, Sirdaryoning o'rta oqimida ko'chmanchi hayot kechirgan. X asrda Saljuq ismli shaxs bilimdonligi, abjirligi va mardligi tufayli bir qancha qabilalar sardori va katta harbiy kuch boshlig'iga aylangan. Mahmud G'aznaviyning roziligi bilan saljuqiy oilalar Xurosonga kelib joylashdi.",
+      "## Saltanatning kengayishi",
+      "1040-yilda Dandanaqonda saljuqiylar g'aznaviylarni yengdi. XI asrning 40-yillarida ular Xorazm, Eron va Kavkazortini egallab, xalifalik poytaxti Bag'dodni oldi. Bag'dod xalifasi Sulton Tug'rulbekka \"Malik al-Mashriq\" (\"Sharq hukmdori\") va \"Rukn ad-din\" (\"din suyanchig'i\") nomlarini bergan. Sulton Alp Arslon Kichik Osiyoda Vizantiya podshosi Roman IV Diogenni yengdi, bu saljuqiylarning Kichik Osiyo va Yaqin Sharqda o'rnashishiga zamin yaratdi. Sulton Malikshoh davrida Samarqand, Buxoro va Farg'ona saljuqiylarga qo'shildi, Sharqiy Turkistondagi qoraxoniylar ham ularning ustunligini tan oldi; saltanat Sharqiy Turkistondan O'rta dengizgacha cho'zildi.",
+      "## Parchalanish",
+      "Saltanat haddan tashqari katta hududga yoyilgani uchun XI asrning ikkinchi yarmida zaiflasha boshladi: Suriya, Iroq, Onado'li (Kunya) va Kirmon sultonliklari ajralib chiqdi, XII asr boshida esa saltanat sharqiy va g'arbiy qismlarga bo'lindi. Sharqiy qism asosan Xuroson va Movarounnahrdan iborat edi; Sulton Sanjar qudratli paytda g'arbiy saljuqiylar ham uning ta'sirida bo'lgan. Qoraxitoylar sharqdan bostirib kirgach, saljuqiylar qoraxoniylar bilan birga ularga qarshi chiqdi, ammo yengildi. Bu saljuqiylarga qaram Xorazmning yuksalishiga yo'l ochdi. Sharqiy saljuqiylar faoliyati Sulton Sanjar vafotidan keyin tugadi. Darslikka ko'ra, saljuqiylar tufayli Kichik Osiyoda turkiy davlat va millatga asos solingan.",
+      "## Boshqaruv va Nizomulmulk",
+      "Davlat tepasida \"Sulton ul-a'zam\" unvonli saljuqiy hukmdor turgan; uning nomidan xutba o'qilgan va tanga zarb etilgan. Sulton yer-suv taqsimoti, mansablarga tayinlash, arz-shikoyatlar, moliya, qurilish va karvon yo'llari xavfsizligini shaxsan nazorat qilgan. Mashhur vazir Abu Ali Hasan at-Tusiy tarixda Nizomulmulk nomi bilan tanilgan. Uning \"Siyosatnoma\" (\"Siyar ul-muluk\") asari davlat boshqaruvi qoidalarini hikoyalar va ulardan chiqadigan xulosalar shaklida bayon qiladi; asarda podshoh haftada ikki kun mazlumlarni vositachisiz qabul qilishi kerakligi aytiladi. Eng qadimgi nusxasi Tebriz Milliy kutubxonasida saqlanadi. Nizomulmulk Bag'dod, Basra va Isfahonda \"Nizomiya\" madrasalarini qurdirgan; Bag'doddagisida Abu Homid G'azzoliy dars bergan. Umar Xayyom shamsiy taqvimni isloh qilish guruhiga rahbarlik qilgan.",
+      "## Xo'jalik",
+      "Sug'orish tizimlari mukammallashib, Xorazm qovunlari, Jurjon xurmolari, Niso uzumi va Marv bug'doyi uzoq-uzoqlarda mashhur bo'ldi. To'qimachilik, kulolchilik, gilamchilik, zargarlik, shishasozlik, temirchilik va ko'nchilik rivojlandi. Sulton Malikshoh Xuroson va Iroq savdogarlarini ayrim to'lovlardan ozod qilgan. Eng yuqori pul birligi sof oltin dinor (qizil dinor) bo'lgan, aralashmali dinor \"rukniy\" deyilgan, ichki bozorda mis tangalar yurgan; chek bilan naqd pulsiz hisob-kitob ham davom etgan."
+     ],
+     "terms": [
+      [
+       "Sulton ul-a'zam",
+       "saljuqiylar oliy hukmdori unvoni"
+      ],
+      [
+       "Nizomiya",
+       "Nizomulmulk qurdirgan madrasalar"
+      ],
+      [
+       "Qizil dinor",
+       "sof oltin tanga"
+      ]
+     ],
+     "dates": [
+      [
+       "1040-yil",
+       "Dandanaqon jangi"
+      ],
+      [
+       "XII asr boshi",
+       "saltanat sharqiy va g'arbiy qismlarga bo'lindi"
+      ]
+     ],
+     "people": [
+      [
+       "Saljuq",
+       "saljuqiylar sulolasi boshida turgan sardor"
+      ],
+      [
+       "Tug'rulbek",
+       "saljuqiy sulton"
+      ],
+      [
+       "Alp Arslon",
+       "saljuqiy sulton"
+      ],
+      [
+       "Malikshoh",
+       "saljuqiy sulton"
+      ],
+      [
+       "Sulton Sanjar",
+       "sharqiy saljuqiylar hukmdori"
+      ],
+      [
+       "Nizomulmulk",
+       "saljuqiylar vaziri, \"Siyosatnoma\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1040-yilda Dandanaqonda saljuqiylar g'aznaviylarni yengan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sulton Alp Arslon Vizantiyadan yengilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Alp Arslon Roman IV Diogenni yenggan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nizomulmulk \"Siyosatnoma\" asarini yozgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sulton Sanjar 40 yil hukmronlik qilgan.",
+       "answer": "Berilmagan",
+       "explain": "Sanjarning hukmronlik muddati aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi saljuqiy sulton davrida Samarqand, Buxoro, Farg'ona saljuqiylarga qo'shilgan?",
+       "options": [
+        "Tug'rulbek",
+        "Alp Arslon",
+        "Sanjar",
+        "Malikshoh"
+       ],
+       "answer": 3,
+       "explain": "Sulton Malikshoh davrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xalifa Tug'rulbekka bergan \"Malik al-Mashriq\" nomi nimani anglatadi?",
+       "options": [
+        "Din suyanchig'i",
+        "Ikkinchi Iskandar",
+        "Davlat himoyachisi",
+        "Sharq hukmdori"
+       ],
+       "answer": 3,
+       "explain": "\"Sharq hukmdori\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shamsiy taqvimni isloh qilish guruhiga kim rahbarlik qilgan?",
+       "options": [
+        "Umar Xayyom",
+        "G'azzoliy",
+        "Nizomulmulk",
+        "Beruniy"
+       ],
+       "answer": 0,
+       "explain": "Umar Xayyom."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aralashmali oltin dinor qanday atalgan?",
+       "options": [
+        "Fals",
+        "Rukniy",
+        "Ismoiliy",
+        "Qizil dinor"
+       ],
+       "answer": 1,
+       "explain": "Rukniy."
+      }
+     ],
+     "pages": "118–124",
+     "label": "32–33",
+     "id": "7-uzb-32"
+    },
+    {
+     "n": 34,
+     "title": "Xorazmshohlar davlati va uning yuksalishi",
+     "text": [
+      "## Anushteginiylar",
+      "Xorazmda hukmronlik qilgan afrig'iylar, ma'muniylar, oltintoshiylar ham xorazmshoh unvoni bilan atalgan, ammo Xorazm doirasidan chiqib saltanat darajasiga yetgan sulola anushteginiylar bo'ldi. Anushtegin saljuqiy Sulton Malikshohning ishonchli mansabdori bo'lib, taxminan 1077-yilda Xorazm hokimi etib tayinlangan. 1097-yilda bu lavozim o'g'li Qutbiddin Muhammadga o'tdi; u saljuqiylarga qaram bo'lib, har yili soliqni Marvga olib borib turgan.",
+      "## Otsiz",
+      "Otasidan keyin Sulton Sanjar hukmi bilan Xorazm hokimi bo'lgan Otsiz avval saljuqiylarga sodiq xizmat qilgan, mavqei mustahkamlangach esa qaramlikdan bosh tortgan. Sanjar unga qarshi bir necha bor qo'shin yubordi, yengilgan Otsiz qochishga majbur bo'ldi. Sanjar Xorazmni Otsizning jiyani Sulaymonshohga bergan, biroq u hokimiyatni saqlay olmadi va Otsiz aholi yordamida hokimiyatni tikladi. Tarixchi Juvayniy yozishicha, sulh shartiga ko'ra Otsiz Sanjar oyog'i ostidagi yerni o'pishi kerak edi, ammo u otdan tushmay salom berib, uchrashuvni birinchi bo'lib tark etgan. Otsiz Buxoro, Marv va Nishopurni egalladi, xalifadan yorliq olib, o'z nomi bilan oltin tangalar zarb qildirdi. Saltanatning birinchi va asosiy poytaxti Gurganch edi.",
+      "## El Arslon va Takash",
+      "Otsizdan keyin taxtga chiqqan o'g'li El Arslon Movarounnahrda qoraxitoylarni yengib, Nishopurni egalladi va Ozarbayjonga yurish qildi. Uning vafotidan so'ng o'g'illari Takash (1172–1200) va Sultonshoh Mahmud o'rtasida kurash boshlandi; Sultonshoh vafotidan keyingina Takash yakka hukmdor bo'ldi. Takash G'arbiy Eronning bir qismini va Kirmonni bo'ysundirdi, Bag'dodni zabt etishga shaylangan paytda vafot etdi. Uning qo'shinida 170 ming otliq bo'lgan. Xorazmshoh davlatida majburiy umumxalq harbiy ta'limi joriy qilingan.",
+      "## Alovuddin Muhammad",
+      "Taxtga Alovuddin Muhammad (1200–1220) o'tirdi. U Movarounnahrdan qoraxitoylarni haydab chiqarib, obro'sini keskin oshirdi; Ozarbayjon, Eron, Xurosondan Hindistongacha bo'lgan yerlar xorazmshohlarga o'tdi. Qoraxitoylarga qarshi yurishda uning otliqlari 400 ming kishi bo'lgan. Muhammad Bag'dodga qo'shin yuborganda Hulvon viloyatida uch kecha-kunduz qor yog'ib, izg'irin askar va ulovlarni qirgani sababli qo'shin qaytarilgan; sulton xalifa nomini xutbadan chiqarishni buyurgan. Davlat Orol dengizidan Hind okeanigacha, Iroqdan Sharqiy Turkistongacha cho'zilib, dunyoning eng qudratli kuchlaridan biriga aylandi. Alovuddin Muhammad \"ikkinchi Iskandar\", \"ikkinchi Sulton Sanjar\" laqablari bilan mashhur bo'lgan."
+     ],
+     "terms": [
+      [
+       "Anushteginiylar",
+       "xorazmshohlar sulolasi"
+      ],
+      [
+       "Shixna",
+       "qal'a boshlig'i"
+      ],
+      [
+       "Qoraxitoylar",
+       "sharqdan bostirib kirgan ko'chmanchilar"
+      ]
+     ],
+     "dates": [
+      [
+       "1077-yil (taxminan)",
+       "Anushtegin Xorazm hokimi"
+      ],
+      [
+       "1097-yil",
+       "Qutbiddin Muhammad Xorazm hokimi"
+      ],
+      [
+       "1172–1200",
+       "Takash hukmronligi"
+      ],
+      [
+       "1200–1220",
+       "Alovuddin Muhammad hukmronligi"
+      ]
+     ],
+     "people": [
+      [
+       "Anushtegin",
+       "sulola asoschisi"
+      ],
+      [
+       "Otsiz",
+       "xorazmshoh"
+      ],
+      [
+       "El Arslon",
+       "xorazmshoh"
+      ],
+      [
+       "Takash",
+       "xorazmshoh"
+      ],
+      [
+       "Alovuddin Muhammad",
+       "xorazmshoh"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Anushtegin taxminan 1077-yilda Xorazm hokimi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Otsiz Sulton Sanjarning oyog'i ostidagi yerni o'pib ta'zim qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U otdan tushmay salom berib, uchrashuvni birinchi tark etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Alovuddin Muhammad qoraxitoylarni Movarounnahrdan haydagan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Takash Bag'dodni zabt etgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Bag'dodga yurishga shaylangan paytda vafot etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Otsizning jiyani Sulaymonshoh 20 yil Xorazmni boshqargan.",
+       "answer": "Berilmagan",
+       "explain": "Boshqaruv muddati aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xorazmshohlar saltanatining birinchi poytaxti qaysi?",
+       "options": [
+        "Gurganch",
+        "Samarqand",
+        "Marv",
+        "Kat"
+       ],
+       "answer": 0,
+       "explain": "Gurganch."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Alovuddin Muhammad qachon hukmronlik qilgan?",
+       "options": [
+        "1172–1200",
+        "1200–1220",
+        "1077–1097",
+        "1040–1063"
+       ],
+       "answer": 1,
+       "explain": "1200–1220-yillarda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bag'dodga yurish qaysi hodisa sababli to'xtagan?",
+       "options": [
+        "Qo'zg'olon",
+        "Vabo",
+        "Suv toshqini",
+        "Hulvonda qor va izg'irin"
+       ],
+       "answer": 3,
+       "explain": "Hulvonda uch kun qor yog'ib, izg'irin bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Alovuddin Muhammad qaysi laqab bilan mashhur?",
+       "options": [
+        "Ikkinchi Iskandar",
+        "Zul yaminayn",
+        "Malik al-Mashriq",
+        "Nosiriddin ad-davla"
+       ],
+       "answer": 0,
+       "explain": "\"Ikkinchi Iskandar\", \"ikkinchi Sulton Sanjar\"."
+      }
+     ],
+     "pages": "125–129",
+     "label": "34–35",
+     "id": "7-uzb-34"
+    },
+    {
+     "n": 36,
+     "title": "Xorazmshohlar davlat boshqaruvi va ijtimoiy-iqtisodiy hayot",
+     "text": [
+      "## Turkon xotun",
+      "Iroqdan Hindistongacha hukmronlik o'rnatgan Muhammad Xorazmshoh Samarqandni poytaxt deb e'lon qildi. Sulton onasi Turkon xotunning so'zini ikki qilmagan, shuning uchun uning farmonlari ko'pincha onasi tomonidan bekor qilingan. Tarixchi An-Nasaviy buni sultonning onasi mehrini qadrlashi va amirlarning aksariyati onasi urug'idan ekani bilan izohlagan. Juvayniy yozishicha, Turkon xotun qang'li urug'idan bo'lgan Jonkishxonning qizi edi, \"Jahon hokimi\" laqabini olgan va Gurganchda o'z saroyida yashagan. Qipchoq sarkardalari unga yaqin bo'lib, saroyda guruhlarga bo'linib adovat qilgan. Mo'g'ullar bosqini paytida u Mozandarondagi Ilol qal'asida qamalda qolib, asir olingan va Qoraqurumda vafot etgan.",
+      "## Vazir va devonlar",
+      "Anushteginiylar davrida ham devonlar muhim o'rin tutgan va kichik devonlarga bo'lingan: harbiy devon harbiy masalalar (devon jaysh) va maosh berish (devon ravotib) bo'limlaridan iborat bo'lib, uning boshlig'i albatta musulmon bo'lishi shart edi. \"Oliy toj faxriy majlisi\" deb atalgan hukumat bosh vazir qo'lida bo'lib, barcha devonlar unga bo'ysungan. Vazir hukmdorning asosiy maslahatchisi, xalqaro muzokaralarda uning vakili, amaldorlarni tayinlash va maosh belgilash huquqiga ega edi; u turkiy tildan tashqari arab va fors tillarini mukammal bilishi shart bo'lgan. Vazir sadr, dastur, xojayi buzurg unvonlari bilan siylangan va qabullarda xorazmshohning o'ng tomonida o'tirgan. Mo'g'ullar bosqini arafasida Alovuddin Muhammad vazirlikni bekor qilib, olti kishilik kengash tuzgan, ammo u biror jiddiy qaror qabul qila olmagan.",
+      "## Saroy mansablari",
+      "Ulug' hojiblikka faqat turkiy aslzodalar tayinlangan; hojiblar rasmiy marosimlarni nazorat qilib, sultonga hamma joyda hamroh bo'lgan. Saroy ishlarini boshqaruvchi ustozdor otxona, oshxona va novvoyxonalarni nazorat qilgan, sultonning otlari oxur amiri ixtiyorida bo'lgan. Choshnigir hukmdor ovqatini tatib ko'rgan, davatdor kotib bo'lgan, farrosh o'rin-ko'rpa va chodirlarga mas'ul edi.",
+      "## Urganch va savdo",
+      "Poytaxt Urganch o'z davrining buyuk, boy va go'zal shahri bo'lgan. Uning temirchi va duradgorlari mashhur edi: o'ymakorlar fil suyagi va obnus yog'ochidan ajoyib buyumlar yasagan, shoyi to'quvchi ustaxonalar ishlagan. Qurilishda majnuntol yog'ochi ishlatilib, bunday binolar toshdan qurilganlarga qaraganda zilzilaga chidamli bo'lgan. Yo'l va karvonlar yaxshi qo'riqlangani savdoni rivojlantirdi, urganchlik savdogarlar Bag'dod va hatto Andalusgacha borgan. Bozorlarda tartibni muhtasib saqlagan: u mahsulot sifati, idishlar tozaligi, tarozi va o'lchov asboblarining to'g'riligini nazorat qilgan. Xivak, Kot, Hazorasp kabi kichik shaharlarda ham hunarmandchilik rivojlangan. Tobe mulklarda xutba xorazmshoh nomi bilan o'qilgan, anushteginiylar tangalari Samarqand, Buxoro, O'tror, Termiz, Balx, G'azna, Marv, Nishopur va boshqa shaharlarda zarb etilgan."
+     ],
+     "terms": [
+      [
+       "Oliy toj faxriy majlisi",
+       "bosh vazir boshqargan hukumat"
+      ],
+      [
+       "Ustozdor",
+       "saroy ishlari boshqaruvchisi"
+      ],
+      [
+       "Choshnigir",
+       "hukmdor ovqatini tatib ko'ruvchi"
+      ],
+      [
+       "Muhtasib",
+       "bozor tartibini nazorat qiluvchi"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Turkon xotun",
+       "Muhammad Xorazmshohning onasi"
+      ],
+      [
+       "An-Nasaviy",
+       "tarixchi"
+      ],
+      [
+       "Juvayniy",
+       "tarixchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Muhammad Xorazmshoh Samarqandni poytaxt deb e'lon qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkon xotun qoraxoniylar xonadonidan bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U qang'li urug'idan Jonkishxonning qizi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vazir turkiy, arab va fors tillarini bilishi shart edi.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Urganchda 50 ta bozor bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Bozorlar soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bozorda o'lchov va sifatni nazorat qilgan amaldor kim?",
+       "options": [
+        "Ustozdor",
+        "Choshnigir",
+        "Davatdor",
+        "Muhtasib"
+       ],
+       "answer": 3,
+       "explain": "Muhtasib."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Saroy ishlarini boshqaruvchi qanday atalgan?",
+       "options": [
+        "Ustozdor",
+        "Oxur amiri",
+        "Farrosh",
+        "Sadr"
+       ],
+       "answer": 0,
+       "explain": "Ustozdor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urganchda zilzilaga chidamli binolar qaysi yog'ochdan qurilgan?",
+       "options": [
+        "Majnuntol",
+        "Obnus",
+        "Tut",
+        "Archa"
+       ],
+       "answer": 0,
+       "explain": "Majnuntol yog'ochidan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Harbiylarga maosh berish bilan shug'ullangan devon qaysi?",
+       "options": [
+        "Devon ravotib",
+        "Devon jaysh",
+        "Vazir devoni",
+        "Xat-xabar devoni"
+       ],
+       "answer": 0,
+       "explain": "Devon ravotib."
+      }
+     ],
+     "pages": "130–135",
+     "label": "36–37",
+     "id": "7-uzb-36"
+    },
+    {
+     "n": 38,
+     "title": "Etnik jarayonlar va o'zbek xalqining shakllanishi",
+     "text": [
+      "## Etnik birlik va etnik jarayon",
+      "Xalqlarning kelib chiqishi — etnogenezni o'rganishda \"etnos\" (yunoncha \"xalq\") va \"etnik birlik\" tushunchalari ishlatiladi. Etnik jarayon — kelib chiqishi bir-biriga yaqin turli qabila va elatlarning asrlar davomida qo'shilib borishidir. O'zbeklar alohida etnik birlik (elat) sifatida Movarounnahr, Xorazm, Yettisuv va qisman Sharqiy Turkistonning g'arbiy mintaqalarida shakllangan; ular qadimdan o'troq yashab, sug'orma dehqonchilik va hunarmandchilik bilan shug'ullangan.",
+      "## O'zbek xalqining asosi",
+      "O'zbek xalqining etnogenezida sug'diylar, baqtriylar, xorazmiylar, farg'onaliklar, shoshliklar, yarim chorvador qang'lar va ko'chmanchi sak-massagetlar ishtirok etgan. Janubiy Sibir, Oltoy, Yettisuv, Sharqiy Turkiston, Volga va Ural bo'ylaridan turli davrlarda kirib kelgan guruhlar ham bu jarayonga qo'shilgan. Bu etnoslar asosan turkiy va sharqiy eroniy tillarda so'zlashgan. Amudaryo va Sirdaryo oralig'idagi qabilalarning aralashuvi natijasida o'troq hayotga moslashgan turkiy hududiy maydon va o'zbek xalqiga xos antropologik qiyofa shakllandi.",
+      "## Qang' davri va keyingi bosqichlar",
+      "Qang' davlati davrida turkiyzabon etnoslar ustuvor bo'lib, arxeologiyada \"Qovunchi madaniyati\" deb ataladigan uyg'un madaniyat yuzaga keldi. Antropologlar fikricha, aynan shu davrda O'rta Osiyo vodiy va vohalari aholisining hozirgi o'zbek va voha tojiklariga xos tashqi qiyofasi to'liq shakllangan. Keyin kushonlar, xioniylar, kidariylar, eftaliylar va turkiy qabilalar bu jarayonga faol ta'sir ko'rsatdi; turkiy qatlam yutuqlari mahalliy xo'jalik an'analari bilan uyg'unlashdi. VII asrdan o'lkamiz \"Turkiston\" — turkiy aholi o'rnashgan o'lka nomi bilan atala boshladi.",
+      "## Shakllanishning yakuniy bosqichi",
+      "Darslikka ko'ra, VIII asrdan arablar va boshqa xalqlarning kirib kelishi mintaqadagi etnik jarayonlarga katta ta'sir qilmagan. IX asrda Movarounnahrda yaxlit turkiy etnik qatlam va turkiy til muhiti vujudga kela boshladi, sug'diylar va boshqa mahalliy etnoslarda turkiylashish jadallashdi. Movarounnahr aholisi qadimdan sug'd va turk tillarida so'zlashgan. Qoraxoniylar davrida siyosiy hokimiyatning turkiy sulolalarga o'tishi o'zbek xalqi shakllanishining yakuniy bosqichi bo'ldi. Shu tariqa IX–XII asrlarda o'zbek xalqi shakllandi, uning asosini ziroatkor va chorvador tub yerli aholi tashkil etdi."
+     ],
+     "terms": [
+      [
+       "Etnogenez",
+       "xalqning kelib chiqishi va shakllanishi"
+      ],
+      [
+       "Etnik jarayon",
+       "yaqin qabila va elatlarning asrlar davomida qo'shilishi"
+      ],
+      [
+       "Elat",
+       "etnik birlik"
+      ],
+      [
+       "Turkiston",
+       "turkiy aholi o'rnashgan o'lka"
+      ]
+     ],
+     "dates": [
+      [
+       "VII asr",
+       "o'lka \"Turkiston\" deb atala boshladi"
+      ],
+      [
+       "IX asr",
+       "yaxlit turkiy etnik qatlam vujudga keldi"
+      ],
+      [
+       "IX–XII asrlar",
+       "o'zbek xalqi shakllandi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbek xalqi IX–XII asrlarda shakllangan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Darslikka ko'ra arablarning kelishi etnik jarayonlarga hal qiluvchi ta'sir ko'rsatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Darslikka ko'ra katta ta'sir qilmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Qovunchi madaniyati\" Qang' davlati davriga mansub.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbek xalqining shakllanishida 40 ta qabila qatnashgan.",
+       "answer": "Berilmagan",
+       "explain": "Qabilalar soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'lkamiz qaysi asrdan \"Turkiston\" deb atala boshlagan?",
+       "options": [
+        "VII asrdan",
+        "IV asrdan",
+        "X asrdan",
+        "XIII asrdan"
+       ],
+       "answer": 0,
+       "explain": "VII asrdan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbek xalqi shakllanishining yakuniy bosqichi qaysi sulola davriga to'g'ri keladi?",
+       "options": [
+        "Somoniylar",
+        "Qoraxoniylar",
+        "Eftaliylar",
+        "Saljuqiylar"
+       ],
+       "answer": 1,
+       "explain": "Qoraxoniylar davriga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Etnos\" so'zi yunonchada nimani anglatadi?",
+       "options": [
+        "Til",
+        "Xalq",
+        "Yurt",
+        "Qabila"
+       ],
+       "answer": 1,
+       "explain": "\"Xalq\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi biri o'zbek xalqi etnogenezida qatnashgan etnik guruh emas?",
+       "options": [
+        "Sug'diylar",
+        "Xorazmiylar",
+        "Qang'lar",
+        "Rimliklar"
+       ],
+       "answer": 3,
+       "explain": "Rimliklar tilga olinmaydi."
+      }
+     ],
+     "pages": "136–139",
+     "id": "7-uzb-38"
+    }
+   ]
+  },
+  {
+   "title": "Ma'naviyat va ilm-fan",
+   "topics": [
+    {
+     "n": 39,
+     "title": "Mintaqada Islom dinining yoyilishi",
+     "text": [
+      "## Islomning tarqalish omillari",
+      "Islomning Turonga kirib kelishi arab istilosi va arablarning ko'p asrlik hukmronligi bilan bog'liq. Turon ikki qismga — Movarounnahr va arablarga bo'ysunmagan Arodi at-turk (\"turklar yerlari\")ga bo'lindi. Abu Muslim qo'zg'oloniga qadar mahalliy hukmdorlar mavqeini saqlab, arablar uchun soliq yig'gan. Islomni qabul qilganlar jamiyatda arablar kabi imtiyozga ega bo'lgan. Abu Hanifaning arab bo'lmagan musulmonlar teng huquqli degan g'oyasi islomning keng tarqalishiga imkon berdi. Hadislarni yig'ishda vatandoshlarimiz Abu Abdulloh Buxoriy, Imom Termiziy, Hakim Termiziy va Imom Dorimiyning xizmati katta bo'ldi.",
+      "## Abu Hanifa va mazhablar",
+      "Hanafiylik mazhabi asoschisi Imomi A'zam nomi bilan ulug'langan Abu Hanifa No'mon ibn Sobit (699–767) Kufada tug'ilib, Bag'dodda vafot etgan. Mazhab — islomda diniy huquq yo'nalishi; hanafiylik har qanday yangi savolga javob topishga intilgan, Abu Hanifa odamlarga qulaylik yaratish, turmush qurishda teng huquq, yetimlar huquqini himoya qilishni qo'llagan. Hozir Markaziy Osiyo musulmonlarining aksariyati hanafiylikka ergashadi. Molikiylik asoschisi Molik ibn Anas 711-yilda tug'ilgan, shofe'iylik asoschisi Muhammad ibn Idris Shofe'iy (767–804), hanbaliylik asoschisi Ahmad ibn Hanbal (780–855) bo'lgan. Sunniylikdagi to'rt mazhab teng hisoblanadi va hukmlarning yengil yoki qattiqligi bilan farq qiladi.",
+      "## Islom — jahon dini",
+      "IX–XII asrlarda islom O'rta Osiyo davlatchiligida katta rol o'ynadi, Sharqda keng tarqalib jahon dini darajasiga ko'tarildi. Turon xalqi arab tili va islom ilmlarini chuqur o'rganib, shariat bo'yicha kitoblar yozgan olimlarni yetishtirdi. Buxoroda dastlabki madrasalar VIII–IX asrlardan qurilgan, hatto qonunshunoslar uchun \"Faqihlar madrasasi\" bo'lgan. Shuning uchun Buxoro \"Qubbatul islom\" — \"Islom gumbazi\" nomi bilan shuhrat topdi.",
+      "## Moturidiylik va ash'ariylik",
+      "VIII–IX asrlarda Qur'on va hadislarni noto'g'ri tushungan toifalar paydo bo'lgach, sunniy olimlar ularga raddiyalar yozdi. Abu Mansur Moturidiy (870–944) moturidiya ta'limotiga asos soldi: u diniy aqida doirasida aql-idrokni ulug'lab, inson o'z xatti-harakatini tanlashda ixtiyorli ekanini ta'kidlagan. Bu ta'limot bugun ham ko'plab mamlakatlarda alohida fan sifatida o'qitiladi; Moturidiy maqbarasi Samarqandda. Abul Hasan Ash'ariy (873–936) asos solgan ash'ariya ta'limoti ham sunniylik aqidasiga mos bo'lib, Iroqda, so'ng saljuqiylar davrida Xurosonda rivojlangan. 2017-yildan Imom Moturidiy majmuasida \"Kalom ilmi maktabi\", Abul Mu'in Nasafiy ziyoratgohida \"Aqoid maktabi\" tashkil etildi.",
+      "## Tasavvuf va tariqatlar",
+      "Tasavvufning mohiyati nafsni poklash, axloqni sayqallash va ma'naviy kamolotga erishishdir; \"tasavvuf\" va \"so'fiy\" so'zlari arabcha \"suf\" — jun so'zidan kelib chiqqan. Bu maqsadlar uchun tariqatlar (arabcha \"yo'l\") tuzilgan. Eng yirik tariqatlar — Yassaviya, Kubraviya va Naqshbandiya — barchasi ona yurtimizda yuzaga kelgan."
+     ],
+     "terms": [
+      [
+       "Mazhab",
+       "islomda diniy huquq yo'nalishi"
+      ],
+      [
+       "Ijmo",
+       "ulamolarning bir ovozdan qabul qilgan qarori"
+      ],
+      [
+       "Tasavvuf",
+       "nafsni poklash va ma'naviy kamolot ta'limoti"
+      ],
+      [
+       "Tariqat",
+       "tasavvuf maktabi, \"yo'l\""
+      ],
+      [
+       "Kunya",
+       "\"Abu\" bilan boshlanuvchi ism qismi"
+      ]
+     ],
+     "dates": [
+      [
+       "699–767",
+       "Abu Hanifa"
+      ],
+      [
+       "870–944",
+       "Abu Mansur Moturidiy"
+      ],
+      [
+       "2017-yil",
+       "\"Kalom ilmi maktabi\" va \"Aqoid maktabi\" tashkil etildi"
+      ]
+     ],
+     "people": [
+      [
+       "Abu Hanifa",
+       "hanafiylik mazhabi asoschisi"
+      ],
+      [
+       "Abu Mansur Moturidiy",
+       "moturidiya ta'limoti asoschisi"
+      ],
+      [
+       "Abul Hasan Ash'ariy",
+       "ash'ariya ta'limoti asoschisi"
+      ],
+      [
+       "Imom Buxoriy",
+       "muhaddis"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Buxoro \"Qubbatul islom\" nomi bilan shuhrat topgan.",
+       "answer": "To'g'ri",
+       "explain": "\"Islom gumbazi\"."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Abu Hanifa Samarqandda tug'ilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Kufada tug'ilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yassaviya, Kubraviya va Naqshbandiya tariqatlari yurtimizda yuzaga kelgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Imom Moturidiy 100 dan ortiq kitob yozgan.",
+       "answer": "Berilmagan",
+       "explain": "Uning asarlari soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Moturidiya ta'limotiga kim asos solgan?",
+       "options": [
+        "Abul Hasan Ash'ariy",
+        "Abu Mansur Moturidiy",
+        "Ahmad ibn Hanbal",
+        "Imom Shofe'iy"
+       ],
+       "answer": 1,
+       "explain": "Abu Mansur Moturidiy (870–944)."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Markaziy Osiyo musulmonlarining aksariyati qaysi mazhabga ergashadi?",
+       "options": [
+        "Molikiylik",
+        "Shofe'iylik",
+        "Hanbaliylik",
+        "Hanafiylik"
+       ],
+       "answer": 3,
+       "explain": "Hanafiylik."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Tariqat\" so'zi arabchada nimani anglatadi?",
+       "options": [
+        "Jun",
+        "Yo'l",
+        "Ilm",
+        "Ta'limot"
+       ],
+       "answer": 1,
+       "explain": "\"Yo'l\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ash'ariya ta'limotiga kim asos solgan?",
+       "options": [
+        "Abul Hasan Ash'ariy",
+        "Abu Hanifa",
+        "Imom Termiziy",
+        "Hakim Termiziy"
+       ],
+       "answer": 0,
+       "explain": "Abul Hasan Ash'ariy (873–936)."
+      }
+     ],
+     "pages": "140–146",
+     "label": "39–40",
+     "id": "7-uzb-39"
+    },
+    {
+     "n": 41,
+     "title": "Ta'lim",
+     "text": [
+      "## Ilm haqida",
+      "Abu Homid G'azzoliy (1058–1111) \"Hujjatul islom\" nomi bilan mashhur bo'lgan ilohiyotchi va faylasuf edi. U \"Ihyou ulumid-din\" asarida ilm avval sukut, so'ng tinglash, yod olish, unga amal qilish va boshqalarga o'rgatishdan iborat ekanini yozgan; ilmni faqat qalbi ezgu insonlarga o'rgatish kerak, ilm ezgulikka xizmat qilishi lozim, deb hisoblagan.",
+      "## Islomgacha bo'lgan ta'lim",
+      "Turonda islomgacha ham asrlar davomida shakllangan ta'lim tizimi bo'lgan. S. P. Tolstov Xorazmdagi Jonbosqal'a va Tuproqqal'a ibodatxonalaridan teri va yog'ochga yozilgan 140 ta hujjat hamda 138 ta haykalcha topilganini yozgan. Mug' tog'idan topilgan VIII asrga oid hujjat ipak tolasi aralash qog'ozga Divashtichning quli tomonidan yozilgan — bu qullar ham savodli bo'lganini ko'rsatadi. Akademik A. Sagdullayev sug'd yozuvi qadimgi uyg'ur, mo'g'ul va manjur yozuvlariga asos bo'lganini ta'kidlaydi. Turk xoqoni Istami Vizantiyaga sug'd tilida bitilgan nomani sug'dlik elchi orqali yuborgan. Eftaliylar davrida sug'dcha, xorazmcha, buxorocha, karoshti va eftaliycha yozuvlar bo'lgan.",
+      "## Madrasalar",
+      "Islom o'rnatilgach, oliy ta'lim muassasalari — madrasalar paydo bo'ldi. Ilk oliy o'quv yurti VIII–IX asrlarda Buxoroda vujudga kelgan, ularning eng mashhuri Farjak madrasasi 937-yilda yonib ketgan. Samarqandda X asrda 17 ta madrasa bo'lgan. \"Madrasa\" nomi qaror topguncha bunday maskanlar \"majlis\" deyilgan, ularda shayx, hakim yoki ustoz deb atalgan olimlar dars bergan. Qutayba ibn Muslim davrida Buxoro hisorida jome masjid va madrasa qurilib, Afshona qishlog'i yerlari talabalarga vaqf qilingan. Madrasalar pul va g'alla bilan ta'minlangan, har birida boshlang'ich maktab bo'lgan.",
+      "## Ta'lim tartibi",
+      "Boshlang'ich maktabda 6 yoshdan 12 yoshgacha bolalar o'qigan, madrasada esa ta'lim 12–14 yoshdan boshlangan. Ta'lim asosan bepul bo'lgan, nizomiya madrasalarida talabalarga stipendiya berilgan. IX asr boshida Balxda 400 ta madrasa va 900 ta maktab bo'lgan. Darslik ma'lumotiga ko'ra, xorazmshoh Anushtegin davrida jami 4440 ta, birgina Gurganchda 700 ta madrasa bo'lgan. Sayyoh Istaxriy (850–934) \"Kitob masolik va-l-mamolik\" asarida Bag'dodda xorazmlik shogirdi bo'lmagan olim yo'qligini yozgan. Turon Uyg'onish davri matematika, astronomiya, fizika, kimyo, geodeziya, farmakologiya, tibbiyot, tarix, falsafa va adabiyotning rivojida namoyon bo'ldi. Kaykovus \"Qobusnoma\"da tabiblik, muhandislik, binokorlik kabi har bir kasbning o'z qoida va tartibini bilish zarurligini uqtiradi."
+     ],
+     "terms": [
+      [
+       "Madrasa",
+       "musulmonlarning o'rta va oliy o'quv yurti"
+      ],
+      [
+       "Majlis",
+       "madrasa nomi qaror topgunga qadar oliy ta'lim maskani"
+      ],
+      [
+       "Vaqf",
+       "diniy-ma'rifiy maqsadlarga berilgan mulk"
+      ]
+     ],
+     "dates": [
+      [
+       "VIII–IX asrlar",
+       "Buxoroda ilk madrasalar"
+      ],
+      [
+       "937-yil",
+       "Farjak madrasasi yonib ketdi"
+      ],
+      [
+       "1058–1111",
+       "Abu Homid G'azzoliy"
+      ]
+     ],
+     "people": [
+      [
+       "Abu Homid G'azzoliy",
+       "ilohiyotchi va faylasuf"
+      ],
+      [
+       "S. P. Tolstov",
+       "Xorazmni o'rgangan arxeolog"
+      ],
+      [
+       "Istaxriy",
+       "sayyoh, \"Kitob masolik va-l-mamolik\" muallifi"
+      ],
+      [
+       "Kaykovus",
+       "\"Qobusnoma\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Turonda islomgacha ham ta'lim tizimi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Farjak madrasasi Samarqandda joylashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Farjak madrasasi Buxoroda bo'lgan va 937-yilda yonib ketgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nizomiya madrasalarida talabalarga stipendiya berilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Farjak madrasasida 500 talaba o'qigan.",
+       "answer": "Berilmagan",
+       "explain": "Talabalar soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "G'azzoliy qanday nom bilan mashhur bo'lgan?",
+       "options": [
+        "Imomi A'zam",
+        "Qubbatul islom",
+        "Hujjatul islom",
+        "Shayx ul-islom"
+       ],
+       "answer": 2,
+       "explain": "\"Hujjatul islom\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Samarqandda X asrda nechta madrasa bo'lgan?",
+       "options": [
+        "400",
+        "17",
+        "700",
+        "4440"
+       ],
+       "answer": 1,
+       "explain": "17 ta."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Boshlang'ich maktabda necha yoshli bolalar o'qigan?",
+       "options": [
+        "3–6 yosh",
+        "6–12 yosh",
+        "12–18 yosh",
+        "10–16 yosh"
+       ],
+       "answer": 1,
+       "explain": "6 yoshdan 12 yoshgacha."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mug' tog'idan topilgan hujjatni kim yozgan?",
+       "options": [
+        "Divashtichning quli",
+        "Qutayba",
+        "Istaxriy",
+        "Tolstov"
+       ],
+       "answer": 0,
+       "explain": "Divashtichning quli."
+      }
+     ],
+     "pages": "147–150",
+     "label": "41–42",
+     "id": "7-uzb-41"
+    },
+    {
+     "n": 43,
+     "title": "Aql-zakovat bilan bunyod etilgan boy ma'naviyat",
+     "text": [
+      "## Diniy ilmlar markazlari",
+      "Yurtimiz allomalari diniy bilimlarda ham yuksak darajaga erishgan: Ibn Sino, Zamaxshariy, Forobiy va Beruniy Qur'on, hadis, islom tarixi va huquqiga oid asarlar ham yozgan. Dastlabki madrasalar VIII asr oxirida Buxoro, Samarqand, Nasaf, Termiz, Xiva, Shosh, Marg'ilon kabi shaharlarda ish boshlagan va ulardan buyuk mufassirlar (Qur'on tafsirchilari) va muhaddislar (hadis to'plovchilar) yetishib chiqqan.",
+      "## Imom Buxoriy",
+      "Olti yuz mingga yaqin hadisni yodda saqlagan Imom Buxoriy \"Hadis ilmining sultoni\" unvoniga sazovor bo'lgan. Ustozi Is'hoq Rohuvaihning sahih hadislar to'plamini tuzish haqidagi orzusi uni bu ishga undagan. U 600 000 hadisdan faqat sahihlarini tanlab, har bir roviy (hadis yetkazuvchi)ning tarjimayi holini yozgan; roviyning musulmon, voyaga yetgan, aqli raso, gunohdan saqlangan, xotirasi kuchli va yolg'ondan uzoq bo'lishini talab qilgan. \"Al-Jome as-sahih\" 16 yilda yozib tugatilgan va islom olamida Qur'ondan keyingi ikkinchi muhim manba hisoblanadi; manbalarga ko'ra, unda takrorlari bilan 7275, takrorsiz 4000 hadis bor. Bag'dod olimlari yuzta hadisning matn va isnodini almashtirib uni sinaganda, Buxoriy barchasini joy-joyiga qo'yib bergan. Maqbarasi Samarqand yaqinida.",
+      "## Imom Termiziy va Hakim Termiziy",
+      "Abu Iso Muhammad Termiziy (824–892) hozirgi Sherobod tumanidagi Bug' qishlog'ida tug'ilgan. U Nishopurda Imom Buxoriy bilan uchrashib, 5 yil birga bo'lgan; Buxoriy unga \"Sen mendan bahra topganingdan ko'ra, men sendan ko'proq bahra topdim\" degan. 868-yilda u yurtiga qaytgan. Uning \"Al-Jome' as-sahih\" asari oltita ishonchli hadis to'plamidan biri; \"Ash-Shamoil an-nabaviya\", \"Al-Ilal fil-hadis\" asarlari ham saqlangan. Hakim Termiziy darslikka ko'ra taxminan 750/760-yillarda Termizda tug'ilgan mutasavvuf va muhaddis bo'lib, to'rt yuzga yaqin asar yozgan, oltmishga yaqini bizgacha yetgan. Hikmatni anglagani uchun \"al-Hakim\" nomini olgan; \"Navodir al-usul\" va \"Xatm ul-avliyo\" asarlari mashhur.",
+      "## Zamaxshariy va Marg'inoniy",
+      "Abul Qosim Mahmud Zamaxshariy (1075–1144) Xorazmning Zamaxshar qishlog'ida tug'ilgan tilshunos, shoir va faqih bo'lib, \"Jorulloh\" (\"Allohning qo'shnisi\"), \"Xorazm faxri\" nomlari bilan ulug'langan. U Gurganj va Buxoroda o'qigan, xorazmshohlar saroyida xizmat qilgan, ikki marta hajga borgan. Arab grammatikasiga oid \"Al-Mufassal\" va Qur'on tafsiri \"Kashshof\" asarlarini Makkada yozgan. Burhoniddin Marg'inoniy 1123-yilda Rishtonda tug'ilib, hanafiy mazhabi bo'yicha buyuk faqih va \"Shayx ul-islom\" darajasiga yetgan. Uning yuzga yaqin asari bo'lib, shoh asari — 57 bobli \"Hidoya\" 1178-yilda Samarqandda yozilgan va hozirgacha islom huquqini o'rganishda asosiy manbalardan biri. Alloma 1197-yilda vafot etgan.",
+      "## Narshaxiy",
+      "Abu Bakr Narshaxiy (899–959) Buxoroning Narshax qishlog'ida tug'ilib, somoniylar saroyida kotiblik qilgan. U 943–944-yillarda amir Nuh ibn Nasrga bag'ishlab \"Buxoro tarixi\" asarini arab tilida yozgan. Kitobda Buxoroning barpo etilishi, atrofidagi qishloqlar, arablar istilosi, islomning yoyilishi va somoniylar hukmronligi hikoya qilinadi. Asl arabcha nusxasi saqlanmagan, faqat fors tilidagi tahrir qilingan tarjimasi yetib kelgan; asar fransuz, ingliz, rus, o'zbek va tojik tillarida nashr etilgan."
+     ],
+     "terms": [
+      [
+       "Muhaddis",
+       "hadis to'plovchi olim"
+      ],
+      [
+       "Mufassir",
+       "Qur'onni tafsir qiluvchi"
+      ],
+      [
+       "Roviy",
+       "hadisni rivoyat qiluvchi"
+      ],
+      [
+       "Faqih",
+       "islom huquqi olimi"
+      ]
+     ],
+     "dates": [
+      [
+       "824–892",
+       "Imom Termiziy"
+      ],
+      [
+       "943–944",
+       "\"Buxoro tarixi\" yozildi"
+      ],
+      [
+       "1075–1144",
+       "Mahmud Zamaxshariy"
+      ],
+      [
+       "1178-yil",
+       "\"Hidoya\" yozildi"
+      ]
+     ],
+     "people": [
+      [
+       "Imom Buxoriy",
+       "\"Al-Jome as-sahih\" muallifi"
+      ],
+      [
+       "Imom Termiziy",
+       "muhaddis"
+      ],
+      [
+       "Hakim Termiziy",
+       "mutasavvuf va muhaddis"
+      ],
+      [
+       "Mahmud Zamaxshariy",
+       "tilshunos, \"Kashshof\" muallifi"
+      ],
+      [
+       "Burhoniddin Marg'inoniy",
+       "faqih, \"Hidoya\" muallifi"
+      ],
+      [
+       "Narshaxiy",
+       "\"Buxoro tarixi\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Imom Buxoriy \"Hadis ilmining sultoni\" deb atalgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Al-Jome as-sahih\" 2 yilda yozilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 16 yilda yozib tugatilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Hidoya\" asari 1178-yilda Samarqandda yozilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Imom Termiziy 30 ta asar yozgan.",
+       "answer": "Berilmagan",
+       "explain": "Uning asarlari umumiy soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Jorulloh\" nomi bilan ulug'langan olim kim?",
+       "options": [
+        "Burhoniddin Marg'inoniy",
+        "Hakim Termiziy",
+        "Mahmud Zamaxshariy",
+        "Narshaxiy"
+       ],
+       "answer": 2,
+       "explain": "Zamaxshariy."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Imom Termiziy qayerda tug'ilgan?",
+       "options": [
+        "Zamaxsharda",
+        "Bug' qishlog'ida",
+        "Rishtonda",
+        "Narshaxda"
+       ],
+       "answer": 1,
+       "explain": "Hozirgi Sherobod tumanidagi Bug' qishlog'ida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Buxoro tarixi\" kimga bag'ishlangan?",
+       "options": [
+        "Ismoil Somoniyga",
+        "Mahmud G'aznaviyga",
+        "Nuh ibn Nasrga",
+        "Tavg'achxonga"
+       ],
+       "answer": 2,
+       "explain": "Amir Nuh ibn Nasrga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Hidoya\" necha bobdan iborat?",
+       "options": [
+        "16",
+        "57",
+        "40",
+        "100"
+       ],
+       "answer": 1,
+       "explain": "57 bobdan."
+      }
+     ],
+     "pages": "151–160",
+     "label": "43–44",
+     "id": "7-uzb-43"
+    },
+    {
+     "n": 45,
+     "title": "IX-XII asrlarda ilm-fan va madaniyatning yuksalishi",
+     "text": [
+      "## Me'morchilik",
+      "Turon jahon madaniyatining ko'hna o'choqlaridan biri edi. Islom kirib kelgach, mahalliy an'analar islom madaniyati bilan uyg'unlashib, ilm-fan, savdo, qurilish va qishloq xo'jaligi yuksaldi. IX–X asrlarda me'morchilik yutuqlari masjid va madrasalarda namoyon bo'ldi; ular yonida minora, xonaqoh va maqbaralar qurildi, ziyoratchilar uchun hujralar barpo etildi. Buxorodagi Mag'oki Attoriy masjidi shu davr yodgorligidir. IX asrga qadar loy va xom g'ishtdan qurilgan binolar o'rniga pishiq g'isht ishlatila boshladi. XI–XII asrlarda sakkiz burchakli baland peshtoqli, hashamatli gumbazli imoratlar qurish odat tusiga kirdi, naqshinkor g'isht terish san'ati rivojlandi. Sariq loydan xumdonlarda pishirilgan g'isht xalq orasida \"musulmon g'isht\" deyilgan.",
+      "## Saljuqiylar davrida ilm",
+      "Saljuqiylar xonadoni a'zolari biror shaharda madrasa qurishni o'z burchi deb bilgan, ulardan vazir va amirlar ham o'rnak olgan. Talabalar diniy va dunyoviy bilim olgan, ularga oylik nafaqa va joy berilgan, kutubxonalarda ming-minglab kitoblar bo'lgan. Bag'doddagi \"Nizomiya\" madrasalaridan birida olti ming talaba yashab o'qigan. Har bir madrasa qoshida kutubxona, ayrimlarida shifoxona bo'lgan; Nishopur madrasasiga shifoxona biriktirilgan.",
+      "## Bag'dod va Xorazmiy",
+      "Marv noibi Ma'mun 813-yilda Bag'dod xalifasi bo'lgach, Xuroson, Movarounnahr va Xorazmdagi ilm ahlini Bag'dodga olib ketdi. Ular orasida Muhammad Muso Xorazmiy ham bor edi.",
+      "## Ma'mun akademiyasi",
+      "Xorazmshoh Abul Hasan Ali ibn Ma'mun olimlarni saroyiga taklif qilib, 1004-yilda Gurganchda akademiyaga asos soldi; u tarixda Ma'mun akademiyasi nomi bilan qolgan. Manbalarga ko'ra, xorazmshohning ma'rifatparvar vaziri Abu Husayn Suhayliy ham bunga hissa qo'shgan. Akademiyada ilm ahliga Abu Rayhon Beruniy boshchilik qilgan, Abu Ali ibn Sino ham faoliyat yuritgan. Olimlar astronomiya, matematika, fizika, kimyo, mineralogiya, geografiya, tibbiyot, falsafa, tarix, mantiq va huquq bo'yicha tadqiqot olib borgan; ular arab, fors, hind, lotin, yunon va turkiy tillarni bilgan, Platon, Aristotel, Ptolemey, Yevklid, Pifagor va Galen asarlariga sharhlar yozgan. Beruniyning astronomiya, Abu Nasrning matematika, Abul Xayr Hammorning kimyo maktablarida yoshlar ta'lim olgan. Moddalarning solishtirma og'irligini aniqlash usulini ilk bor shu akademiyada Beruniy kashf etgan. Olimlarning aksariyati Xorazmiy asarlarining sharhlovchilari va an'analarining davomchilari edi. 2006-yilda Xorazm Ma'mun akademiyasining 1000 yilligi nishonlangan."
+     ],
+     "terms": [
+      [
+       "Ma'mun akademiyasi",
+       "1004-yilda Gurganchda tuzilgan ilmiy markaz"
+      ],
+      [
+       "Peshtoq",
+       "binoning baland old qismi"
+      ],
+      [
+       "Xumdon",
+       "g'isht pishiriladigan o'choq"
+      ]
+     ],
+     "dates": [
+      [
+       "813-yil",
+       "Ma'mun Bag'dod xalifasi bo'ldi"
+      ],
+      [
+       "1004-yil",
+       "Ma'mun akademiyasi tashkil topdi"
+      ],
+      [
+       "2006-yil",
+       "akademiyaning 1000 yilligi"
+      ]
+     ],
+     "people": [
+      [
+       "Abul Hasan Ali ibn Ma'mun",
+       "xorazmshoh, akademiya asoschisi"
+      ],
+      [
+       "Abu Husayn Suhayliy",
+       "xorazmshoh vaziri"
+      ],
+      [
+       "Abul Xayr Hammor",
+       "kimyo maktabi rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ma'mun akademiyasi 1004-yilda Gurganchda tashkil topgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ma'mun akademiyasiga Ibn Sino boshchilik qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Akademiyada ilm ahliga Beruniy boshchilik qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bag'doddagi Nizomiya madrasalaridan birida olti ming talaba o'qigan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ma'mun akademiyasida 500 nafar olim ishlagan.",
+       "answer": "Berilmagan",
+       "explain": "Olimlar soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Moddalarning solishtirma og'irligini aniqlash usulini kim kashf etgan?",
+       "options": [
+        "Beruniy",
+        "Xorazmiy",
+        "Ibn Sino",
+        "Abul Xayr Hammor"
+       ],
+       "answer": 0,
+       "explain": "Beruniy, Ma'mun akademiyasida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xalq orasida \"musulmon g'isht\" deb atalgan material qanday tayyorlangan?",
+       "options": [
+        "Paxsadan quyilgan",
+        "Toshdan yo'nilgan",
+        "Somonli loydan quritilgan",
+        "Sariq loydan xumdonda pishirilgan"
+       ],
+       "answer": 3,
+       "explain": "Sariq loydan xumdonlarda pishirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ma'mun akademiyasida kimyo maktabini kim boshqargan?",
+       "options": [
+        "Abul Xayr Hammor",
+        "Abu Nasr",
+        "Beruniy",
+        "Suhayliy"
+       ],
+       "answer": 0,
+       "explain": "Abul Xayr Hammor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ma'mun akademiyasining 1000 yilligi qachon nishonlangan?",
+       "options": [
+        "2000-yilda",
+        "1990-yilda",
+        "2017-yilda",
+        "2006-yilda"
+       ],
+       "answer": 3,
+       "explain": "2006-yilda."
+      }
+     ],
+     "pages": "161–166",
+     "label": "45–46",
+     "id": "7-uzb-45"
+    },
+    {
+     "n": 47,
+     "title": "Muhammad ibn Muso al-Xorazmiy",
+     "text": [
+      "## Algebra asoschisi",
+      "Buyuk matematik, astronom va geograf Abu Ja'far Muhammad ibn Muso al-Xorazmiy (783–850) Xivada tug'ilgan. U algebra fanining asoschisi sifatida mashhur: \"algebra\" so'zi uning \"Al-jabr val-muqobala\" risolasi nomidan olingan, olimning \"al-Xorazmiy\" nomi esa fanda \"algoritm\" shaklida abadiy o'rnashib qolgan. Xorazmiy algebrada uch xil miqdor bilan ishlagan: ildiz (jizr) yoki narsa (shay), kvadrat (mol) va oddiy son (dirham); tenglamalar shu miqdorlar orasidagi munosabatlardir.",
+      "## Asarlari",
+      "Xorazmiyning 20 dan ortiq asaridan 10 tasi bizgacha yetib kelgan. Ular orasida \"Al-jabr val-muqobala\", \"Hind hisobi haqida kitob\", \"Qo'shish va ayirish haqida kitob\", geografiyaga oid \"Kitob surat al-arz\", \"Zij\", usturlob yasash va u bilan ishlashga oid kitoblar, \"Kitob at-tarix\" bor. Olim \"Al-jabr val-muqobala\"ni meros taqsimlash, vasiyat, savdo, adliya ishlari, yer o'lchash va kanal o'tkazishda odamlarga zarur bo'lgani uchun yozganini aytgan. Asar algebra asoslari va uni amalda qo'llashga bag'ishlangan mukammal darslik bo'lgan: unda Bobildan ma'lum bo'lgan birinchi va ikkinchi darajali tenglamalarni yechish qoidalari va ularning isbotlari berilgan.",
+      "## O'nlik sanoq va nol",
+      "Xorazmiyning arifmetikaga oid risolasi hind raqamlariga asoslangan bo'lib, hozirgi o'nlik sanoq tizimi va amallarning Yevropaga tarqalishiga sabab bo'lgan. U hind olimlarining 1 dan 9 gacha sanoq tizimini o'rganib, nolni son sifatida e'tirof etgan va arab sanoq tizimiga asos solgan. Bu o'z davri matematikasi uchun inqilob bo'lib, murakkab masalalarni yechishga imkon berdi. Yevropalik olimlar asrlar davomida hisob-kitoblari ostiga \"dixit Algoritmi\" — \"Al-Xorazmiy shunday deydi\" deb yozishni sharaf bilgan.",
+      "## Geografiya va e'tirof",
+      "Xorazmiy xalifa Ma'mun (813–833) uchun jahon xaritasini yaratishga yordam bergan, Yer aylanasini o'lchash loyihasida qatnashib, Suriyadagi Sinjor tekisligida meridian darajasini o'lchagan. Darslikka ko'ra, u G'arbda ko'pchilik Yerni tekis deb yurgan paytda sayyoramiz yumaloq ekanini isbotlagan. 1976-yilda Oydagi kraterlardan biriga Xorazmiy nomi berilgan. Amerikalik tarixchi J. Sarton uni o'z davrining eng buyuk matematigi deb ta'riflagan."
+     ],
+     "terms": [
+      [
+       "Algebra",
+       "\"Al-jabr\" so'zidan kelib chiqqan fan"
+      ],
+      [
+       "Algoritm",
+       "Xorazmiy nomidan olingan atama"
+      ],
+      [
+       "Jizr (shay)",
+       "ildiz, noma'lum miqdor"
+      ],
+      [
+       "Usturlob",
+       "astronomik o'lchov asbobi"
+      ]
+     ],
+     "dates": [
+      [
+       "783–850",
+       "Muhammad al-Xorazmiy"
+      ],
+      [
+       "1976-yil",
+       "Oydagi krater Xorazmiy nomi bilan ataldi"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad al-Xorazmiy",
+       "algebra asoschisi"
+      ],
+      [
+       "J. Sarton",
+       "amerikalik fan tarixchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Algebra\" so'zi Xorazmiy risolasining nomidan olingan.",
+       "answer": "To'g'ri",
+       "explain": "\"Al-jabr val-muqobala\"dan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xorazmiyning barcha asarlari bizgacha yetib kelgan.",
+       "answer": "Noto'g'ri",
+       "explain": "20 dan ortiq asaridan 10 tasi yetib kelgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xorazmiy nolni son sifatida e'tirof etgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xorazmiy 30 yil Bag'dodda yashagan.",
+       "answer": "Berilmagan",
+       "explain": "Bag'dodda necha yil yashagani aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xorazmiy nomi fanda qaysi atama shaklida qolgan?",
+       "options": [
+        "Algoritm",
+        "Algebra",
+        "Almanax",
+        "Alfraganus"
+       ],
+       "answer": 0,
+       "explain": "\"Algoritm\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oydagi krater qachon Xorazmiy nomi bilan atalgan?",
+       "options": [
+        "1647-yilda",
+        "1976-yilda",
+        "1998-yilda",
+        "2007-yilda"
+       ],
+       "answer": 1,
+       "explain": "1976-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xorazmiy meridian darajasini qayerda o'lchagan?",
+       "options": [
+        "Sinjor tekisligida",
+        "Nil bo'yida",
+        "Gurganchda",
+        "Samarqandda"
+       ],
+       "answer": 0,
+       "explain": "Suriyadagi Sinjor tekisligida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xorazmiy algebrasida kvadrat qanday atalgan?",
+       "options": [
+        "Mol",
+        "Jizr",
+        "Shay",
+        "Dirham"
+       ],
+       "answer": 0,
+       "explain": "Mol."
+      }
+     ],
+     "pages": "167–171",
+     "label": "47–48",
+     "id": "7-uzb-47"
+    },
+    {
+     "n": 49,
+     "title": "Ahmad Farg'oniy",
+     "text": [
+      "## Hayoti",
+      "Abul Abbos Ahmad ibn Muhammad ibn Kasir al-Farg'oniy (797–865) Farg'ona vodiysining Qubo (Quva) qishlog'ida tug'ilgan; uning hayoti haqida ma'lumot juda kam saqlangan. U avval Bag'doddagi rasadxonada ishlagan, so'ng Damashqdagi rasadxonada osmon jismlari harakatini aniqlash va yangi \"Zij\" tuzish ishlariga rahbarlik qilgan. Farg'oniy Ptolemeyning \"Yulduzlar jadvali\"dagi ma'lumotlarni tekshirish va asosiy joylarning geografik koordinatalarini qayta aniqlash ishlarida faol qatnashgan, ayrim astronomik asboblarni ixtiro qilgan va arab tilidagi astronomiya, matematika, geografiya atamalarini tartibga solgan.",
+      "## \"Alfraganus\"",
+      "Farg'oniyning \"Samoviy harakatlar va umumiy ilmi nujum\" asari \"Astronomiya asoslari haqidagi kitob\" nomi bilan mashhur. U XII asrda ikki marta lotin tiliga, XIII asrda boshqa Yevropa tillariga tarjima qilingach, olim dunyoga \"Alfraganus\" nomi bilan tanildi; bu asar Ispaniya orqali Yevropada astronomiya rivojini boshlab berdi. \"Usturlob yasash haqida kitob\", \"Al-Farg'oniy jadvallari\", \"Yetti iqlimni hisoblash haqida\" kabi asarlari turli mamlakatlar kutubxonalarida saqlanadi. XV asrda Regiomontan Avstriya va Italiya universitetlarida astronomiya ma'ruzalarini Farg'oniy asarlari asosida o'qigan, uning nomini Dante va Shiller tilga olgan. Yan Geveliy 1647-yilgi \"Selenografiya\" kitobida Oydagi kraterlardan biriga Farg'oniy nomini bergan.",
+      "## \"Miqyosi Nil\"",
+      "861-yilda Farg'oniy Qohira yaqinidagi Ravzo (Roud) orolida Nil suvi sathini o'lchaydigan \"nilometr\" — \"Miqyosi Nil\" inshootini qurgan. Misrda dehqonchilik qilish mumkin bo'lgan yer mamlakatning atigi olti foizini tashkil etgan va bu yerlar Nil suviga bog'liq edi; suv ko'tarilsa daryo bo'yidagi ekinlar suv ostida qolgan, pasaysa uzoqdagi yerlar qurg'oqchilikka uchragan, ammo soliq bir xil undirilgan. Farg'oniy suv sathi va yerning daryodan uzoqligiga qarab soliq jadvalini tuzib, adolatli soliq tizimiga asos solgan. Inshoot o'rtasida suv sathi chiziqlari tortilgan marmar ustun bor va u hozirgacha ishchi holatda saqlanadi.",
+      "## Xotira",
+      "1998-yilda allomaning 1200 yillik tavalludi keng nishonlandi, 2007-yilda esa Qohirada, \"Miqyosi Nil\" yonida unga haykal o'rnatildi."
+     ],
+     "terms": [
+      [
+       "Nilometr (Miqyosi Nil)",
+       "Nil suvi sathini o'lchovchi inshoot"
+      ],
+      [
+       "Zij",
+       "astronomik jadvallar to'plami"
+      ],
+      [
+       "Alfraganus",
+       "Farg'oniyning Yevropadagi nomi"
+      ]
+     ],
+     "dates": [
+      [
+       "797–865",
+       "Ahmad Farg'oniy"
+      ],
+      [
+       "861-yil",
+       "\"Miqyosi Nil\" qurildi"
+      ],
+      [
+       "1998-yil",
+       "1200 yillik tavallud nishonlandi"
+      ],
+      [
+       "2007-yil",
+       "Qohirada haykal o'rnatildi"
+      ]
+     ],
+     "people": [
+      [
+       "Ahmad Farg'oniy",
+       "astronom, \"Alfraganus\""
+      ],
+      [
+       "Regiomontan",
+       "Yevropa Uyg'onish davri olimi"
+      ],
+      [
+       "Yan Geveliy",
+       "astronom, \"Selenografiya\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ahmad Farg'oniy Quva qishlog'ida tug'ilgan.",
+       "answer": "To'g'ri",
+       "explain": "Qubo (Quva) qishlog'ida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Farg'oniy Yevropada \"Algoritmi\" nomi bilan tanilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U \"Alfraganus\" nomi bilan tanilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Miqyosi Nil\" hozirgacha ishchi holatda saqlanadi.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Farg'oniyning 50 ta asari bor.",
+       "answer": "Berilmagan",
+       "explain": "Asarlari umumiy soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Farg'oniy \"Miqyosi Nil\"ni qachon qurgan?",
+       "options": [
+        "797-yilda",
+        "1004-yilda",
+        "1647-yilda",
+        "861-yilda"
+       ],
+       "answer": 3,
+       "explain": "861-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Farg'oniy asari qaysi asrda ikki marta lotin tiliga tarjima qilingan?",
+       "options": [
+        "IX asrda",
+        "XV asrda",
+        "XVIII asrda",
+        "XII asrda"
+       ],
+       "answer": 3,
+       "explain": "XII asrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "XV asrda Farg'oniy asarlari asosida ma'ruza o'qigan olim kim?",
+       "options": [
+        "Yan Geveliy",
+        "Regiomontan",
+        "Dante",
+        "Shiller"
+       ],
+       "answer": 1,
+       "explain": "Regiomontan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qohirada Farg'oniy haykali qachon o'rnatilgan?",
+       "options": [
+        "2007-yilda",
+        "1998-yilda",
+        "2006-yilda",
+        "1976-yilda"
+       ],
+       "answer": 0,
+       "explain": "2007-yilda."
+      }
+     ],
+     "pages": "172–175",
+     "label": "49–50",
+     "id": "7-uzb-49"
+    },
+    {
+     "n": 51,
+     "title": "Abu Nasr Forobiy",
+     "text": [
+      "## Hayoti va unvonlari",
+      "Abu Nasr Muhammad ibn Muhammad ibn Uzlug' Tarxon Forobiy (873–950) turkiy qabiladan bo'lgan harbiy xizmatchi oilasida, Sirdaryoning o'ng qirg'og'idagi Forob (O'tror) shahrida tug'ilgan. U o'z zamonasining barcha ilmlarini egallagani uchun Sharqda \"Al-muallim as-Soniy\" — \"Ikkinchi muallim\" (Aristoteldan keyin) va \"Sharq Arastusi\" unvonlarini olgan. Ayrim ma'lumotlarga ko'ra u 70 dan ortiq tilni bilgan va 160 dan ortiq asar yaratgan.",
+      "## Jamiyat va davlat haqida",
+      "Forobiyning ijtimoiy-siyosiy hayot, davlat boshqaruvi, axloq, huquq va pedagogikaga oid asarlari bor: \"Baxt-saodatga erishuv yo'llari\", \"Shaharni boshqarish\", \"Urush va tinch turmush haqida kitob\", \"Fazilatli xulqlar\" shular jumlasidan. U yevropalik olimlardan bir necha asr oldin adolatli jamiyat nazariyasini yaratishga hissa qo'shgan. \"Fozil odamlar shahri\" risolasida jamiyatning kelib chiqishi, maqsadi, davlat boshqaruvi, ta'lim-tarbiya va axloq masalalari yoritilgan. Forobiy fikricha, baxtga erishish uchun o'zaro yordam qiluvchi kishilar shahri fazilatli shahardir; rahbar tabiatan rahbarlik qobiliyatiga ega bo'lishi va xalq orasida hurmat qozongan bo'lishi kerak. Asarda rahbarda bo'lishi lozim bo'lgan 12 ta fazilat sanab o'tiladi.",
+      "## Musiqa",
+      "Forobiy musiqani inson tarbiyasiga ta'sir qiluvchi, unga nafosat va estetik zavq bag'ishlovchi, his-tuyg'u va axloqni tarbiyalovchi vosita deb bilgan. Ko'p jildli \"Musiqa haqida katta kitob\"ida musiqa nazariyasi va tarixi, cholg'ular, kuylar, tovushlar va ritmlar haqida yozgan; kitobida shohrud cholg'usining chizmasi ham bor.",
+      "## Yunon falsafasi sharhlovchisi",
+      "Forobiy Platon, Aristotel, Yevklid, Ptolemey, Porfiriy asarlariga sharhlar yozgan, ayniqsa Aristotelning \"Metafizika\", \"Etika\", \"Ritorika\" asarlarini batafsil izohlagan. Bu sharhlar Sharqni ham, o'rta asr Yevropasini ham yunon ilmi bilan tanishtirdi. U asarlarini o'sha davr ilmiy tili — arab tilida yozgan. Ibn Sino Aristotelning \"Metafizika\"sini qirq marta o'qib ham tushunolmagan, ammo bozordan Forobiyning bu kitob maqsadi haqidagi risolasini arzon narxda sotib olgach, xursandligidan ro'za tutib, faqirlarga sadaqa ulashgan. Ibn Sino, Umar Xayyom va Beruniy Forobiy ta'limotini o'rganib, uni boyitgan."
+     ],
+     "terms": [
+      [
+       "Al-muallim as-Soniy",
+       "\"Ikkinchi muallim\""
+      ],
+      [
+       "Qomusiy olim",
+       "ko'p fanlarni egallagan ensiklopedik olim"
+      ],
+      [
+       "Metafizika",
+       "\"fizikadan so'ng\" — tabiatdan tashqari narsalar haqidagi ta'limot"
+      ]
+     ],
+     "dates": [
+      [
+       "873–950",
+       "Abu Nasr Forobiy"
+      ]
+     ],
+     "people": [
+      [
+       "Abu Nasr Forobiy",
+       "faylasuf, \"Sharq Arastusi\""
+      ],
+      [
+       "Aristotel",
+       "yunon faylasufi, \"Birinchi muallim\""
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Forobiy \"Ikkinchi muallim\" deb atalgan.",
+       "answer": "To'g'ri",
+       "explain": "Aristoteldan keyingi muallim."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Forobiy Buxoroda tug'ilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Forob (O'tror) shahrida tug'ilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Forobiy musiqani tarbiya vositasi deb bilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Forobiy 20 yil Bag'dodda dars bergan.",
+       "answer": "Berilmagan",
+       "explain": "Bu haqda ma'lumot berilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Forobiy qachon yashagan?",
+       "options": [
+        "783–850",
+        "973–1048",
+        "980–1037",
+        "873–950"
+       ],
+       "answer": 3,
+       "explain": "873–950-yillarda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Forobiyning adolatli jamiyat haqidagi risolasi qaysi?",
+       "options": [
+        "Siyosatnoma",
+        "Qutadg'u bilig",
+        "Fozil odamlar shahri",
+        "Qobusnoma"
+       ],
+       "answer": 2,
+       "explain": "\"Fozil odamlar shahri\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Fozil odamlar shahri\"da rahbarning nechta fazilati sanalgan?",
+       "options": [
+        "12",
+        "7",
+        "40",
+        "160"
+       ],
+       "answer": 0,
+       "explain": "12 ta."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ibn Sino qaysi asarni qirq marta o'qib tushunolmagan?",
+       "options": [
+        "Ptolemeyning \"Almagest\"i",
+        "Yevklidning \"Negizlar\"i",
+        "Platonning \"Davlat\"i",
+        "Aristotelning \"Metafizika\"si"
+       ],
+       "answer": 3,
+       "explain": "Aristotelning \"Metafizika\"si."
+      }
+     ],
+     "pages": "176–179",
+     "label": "51–52",
+     "id": "7-uzb-51"
+    },
+    {
+     "n": 53,
+     "title": "Abu Rayhon Beruniy",
+     "text": [
+      "## Hayoti",
+      "Abu Rayhon Muhammad ibn Ahmad Beruniy 973-yilda qadimgi Kot shahrida tug'ilib, 1048-yilda G'aznada vafot etgan. U Kot shahrining tashqarisida tug'ilgani uchun \"Beruniy\" — \"tashqarilik\" taxallusini olgan. Ilk ustozi Abu Nasr ibn Iroqdan astronomiya, algebra va geometriyani o'rgangan; ustozi unga 12 ta asarini bag'ishlagan. Ikkinchi ustozi Abu Sahl Iso al-Masihiydan Jurjonda tibbiyot, astronomiya va falsafani o'rgangan. Beruniy birinchi astronomik tajribalarini 16 yoshida Katda boshlagan. 22 yoshida Xorazmdagi notinchlik sabab yurtini tark etib, Jurjon va Rayda faqirlikda yashagan.",
+      "## Ilmiy kashfiyotlari",
+      "Beruniy astronomiya, fizika, matematika, ilohiyot va mineralogiyani puxta egallagan va 150 dan ortiq asar yaratgan. U Yerning dumaloqligini asoslagan, 1029 ta yulduz koordinatalari va kattaliklari qayd etilgan jadval hamda dunyo xaritasini tuzgan. Darslikka ko'ra, u Yerning Quyosh atrofida aylanishi haqidagi fikrni birinchi bo'lib ilgari surgan va g'arbiy yarim sharda katta quruqlik borligini taxmin qilgan — bu XV–XVI asrlarda tasdiqlangan. Amerikalik tarixchi Jorj Sarton XI asrni \"Beruniy asri\" deb atagan. Akademik H. Abdullayev Beruniyni geologiya va mineralogiya fanlarining asoschisi deb hisoblagan.",
+      "## Asarlari",
+      "\"Qadimgi xalqlardan qolgan yodgorliklar\" asari 1000-yilda tugallangan va muallifning ko'p qirrali olim ekanini ko'rsatgan. \"Hindiston\" asari hind madaniyatini chuqur ilmiy o'rgangan klassik namuna sifatida baholanadi. \"Mineralogiya\"da minerallarning narxi, shifobaxsh xususiyatlari va qiziqarli etnografik ma'lumotlar bor; olim unda mehnatsiz martabaga erishgan odam ulug'lik libosidan mahrum ekanini yozgan. Tibbiyotga oid \"Saydana\" asarida mingdan ortiq dorivor modda nomi 30 tilda berilgan. \"Kitob al-tafhim\" astronomiya, matematika va geografiyaga bag'ishlangan.",
+      "## G'aznada",
+      "1017-yilda Xorazm zabt etilgach, Beruniy G'aznaga olib ketildi. Mahmud G'aznaviy avval unga yaxshi munosabatda bo'lmagan, keyinchalik esa Hindistonga yurishlarida munajjim sifatida yonida olib yurgan; olim shu yurishlarda to'plangan ma'lumotlar asosida \"Hindiston\"ni yozgan. Sulton Mas'ud (1030–1041) davrida Beruniy faoliyati yanada yuksalib, unga bag'ishlab \"Qonuni Mas'udiy\" asarini yaratdi. 1957-yilda olim yashagan shahar Beruniy nomini oldi, 1973-yilda tavalludining 1000 yilligi nishonlandi; Toshkentdagi metro bekati, Fanlar akademiyasi Sharqshunoslik instituti, Oydagi krater va asteroid uning nomi bilan ataladi."
+     ],
+     "terms": [
+      [
+       "Saydana",
+       "Beruniyning dorivor moddalar haqidagi asari"
+      ],
+      [
+       "Munajjim",
+       "astronom, yulduzshunos"
+      ]
+     ],
+     "dates": [
+      [
+       "973-yil",
+       "Beruniy tug'ildi"
+      ],
+      [
+       "1000-yil",
+       "\"Qadimgi xalqlardan qolgan yodgorliklar\" tugallandi"
+      ],
+      [
+       "1048-yil",
+       "Beruniy G'aznada vafot etdi"
+      ],
+      [
+       "1973-yil",
+       "1000 yillik tavallud nishonlandi"
+      ]
+     ],
+     "people": [
+      [
+       "Abu Rayhon Beruniy",
+       "qomusiy olim"
+      ],
+      [
+       "Abu Nasr ibn Iroq",
+       "Beruniyning ilk ustozi"
+      ],
+      [
+       "Abu Sahl Masihiy",
+       "Beruniyning ustozi"
+      ],
+      [
+       "Mas'ud G'aznaviy",
+       "sulton (1030–1041)"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Beruniy 973-yilda Kot shahrida tug'ilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Beruniy 50 ta asar yozgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 150 dan ortiq asar yaratgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Hindiston\" asari Mahmud G'aznaviy yurishlarida to'plangan ma'lumotlar asosida yozilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Beruniy 10 ta tilni bilgan.",
+       "answer": "Berilmagan",
+       "explain": "U biladigan tillar soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Beruniy\" taxallusi nimani anglatadi?",
+       "options": [
+        "Donishmand",
+        "Ikkinchi muallim",
+        "Allomalar boshlig'i",
+        "Tashqarilik"
+       ],
+       "answer": 3,
+       "explain": "\"Tashqarilik\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Beruniy yulduzlar jadvalida nechta yulduz koordinatasini bergan?",
+       "options": [
+        "600",
+        "1029",
+        "7275",
+        "4000"
+       ],
+       "answer": 1,
+       "explain": "1029 ta."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Beruniy Sulton Mas'udga bag'ishlab qaysi asarni yozgan?",
+       "options": [
+        "Saydana",
+        "Mineralogiya",
+        "Qonuni Mas'udiy",
+        "Hindiston"
+       ],
+       "answer": 2,
+       "explain": "\"Qonuni Mas'udiy\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "XI asrni \"Beruniy asri\" deb kim atagan?",
+       "options": [
+        "Zaxau",
+        "Hamid Rizo",
+        "Jorj Sarton",
+        "Krachkovskiy"
+       ],
+       "answer": 2,
+       "explain": "Amerikalik tarixchi Jorj Sarton."
+      }
+     ],
+     "pages": "180–185",
+     "label": "53–54",
+     "id": "7-uzb-53"
+    },
+    {
+     "n": 55,
+     "title": "Abu Ali ibn Sino",
+     "text": [
+      "## Hayoti va unvonlari",
+      "Abu Ali al-Husayn ibn Abdulloh ibn Sino 980-yilda Buxoro yaqinidagi Afshona qishlog'ida tug'ilib, 1037-yilda Erondagi Hamadon shahrida vafot etgan. U 10 yoshida Qur'onni to'liq yod olgan, 13 yoshidan matematika, mantiq, fiqh va falsafani o'rgangan, 16–17 yoshida mashhur tabib sifatida tanilgan. Sharqda u \"Shayx ar-rais\" (allomalar boshlig'i), \"Sharaf al-mulk\" (mamlakat sharafi), \"Hakim al-vazir\" deb atalgan, G'arbda esa Avitsenna nomi bilan mashhur. Rivoyatga ko'ra, buyuk hakimlar to'rtta: G'arbda Arastu va Iskandar, Sharqda Forobiy va Ibn Sino; Forobiy vafoti bilan Ibn Sino tug'ilishi orasida o'ttiz yil o'tgan va Ibn Sino Forobiy kitoblari orqali uning shogirdi sanalgan.",
+      "## \"Tib qonunlari\"",
+      "Ibn Sino o'z davridagi deyarli barcha fanlar bilan shug'ullangani uchun qomusiy olim sifatida tan olingan. Uning tibbiy asarlarida kasalliklarning sabablari, tashxis va davolash usullari, dorivor o'simliklar, parhez va jismoniy tarbiyaning ahamiyati yoritilgan. \"Al-qonun fit-tib\" (\"Tib qonunlari\") XII asrda lotin tiliga tarjima qilinib, XVII asrgacha Yevropa tabobatida asosiy qo'llanma bo'lgan; lotincha tarjimasi to'liq holda 40 marta nashr etilgan.",
+      "## Tibbiyotdagi yangiliklar",
+      "Ibn Sino tibbiyot tarixida birinchi bo'lib vaboni boshqa ofatlardan farqlagan va yuqumli kasallikka chalingan bemorlarni alohida saqlashni tavsiya qilgan. Davolashda u uch narsaga — parhez, dori-darmon va turli tibbiy muolajalarga e'tibor berishni uqtirgan, shaxsiy gigiyena, uyqu va jismoniy mashqlar muhimligini ta'kidlagan. U \"aql tarozisida o'lchanmagan bilim haqiqiy bilim emas\" degan fikrni ilgari surgan.",
+      "## Xotira",
+      "XIII asrdan Ibn Sino merosini o'rganish jadallashib, sinoshunoslik degan ilmiy yo'nalish vujudga keldi. XVIII asrda shved botanigi Karl Linney doim yashil tropik daraxtni uning sharafiga Avitsenniya deb atagan. Buxoro va Afshonada, shuningdek Belgiyaning Kortreyk shahrida (2000) allomaga haykal o'rnatilgan, Afshonada muzeyi ochilgan. 1999-yilda O'zbekistonda Ibn Sino xalqaro jamg'armasi tuzildi, Oydagi kraterlardan biri ham uning nomi bilan ataladi."
+     ],
+     "terms": [
+      [
+       "Avitsenna",
+       "Ibn Sinoning G'arbdagi nomi"
+      ],
+      [
+       "Sinoshunoslik",
+       "Ibn Sino merosini o'rganuvchi ilmiy yo'nalish"
+      ],
+      [
+       "Parhez",
+       "ovqatlanish tartibi"
+      ]
+     ],
+     "dates": [
+      [
+       "980-yil",
+       "Ibn Sino tug'ildi"
+      ],
+      [
+       "1037-yil",
+       "Ibn Sino Hamadonda vafot etdi"
+      ],
+      [
+       "XII asr",
+       "\"Tib qonunlari\" lotin tiliga tarjima qilindi"
+      ]
+     ],
+     "people": [
+      [
+       "Abu Ali ibn Sino",
+       "qomusiy olim, tabib"
+      ],
+      [
+       "Karl Linney",
+       "shved botanigi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ibn Sino G'arbda Avitsenna nomi bilan mashhur.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ibn Sino Samarqandda vafot etgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 1037-yilda Hamadonda vafot etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Tib qonunlari\" XVII asrgacha Yevropada asosiy qo'llanma bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ibn Sino 450 ta asar yozgan.",
+       "answer": "Berilmagan",
+       "explain": "Asarlari soni aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ibn Sino qayerda tug'ilgan?",
+       "options": [
+        "Kot shahrida",
+        "Forobda",
+        "Afshona qishlog'ida",
+        "Quvada"
+       ],
+       "answer": 2,
+       "explain": "Afshona qishlog'ida, 980-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ibn Sinoning \"Shayx ar-rais\" unvoni nimani anglatadi?",
+       "options": [
+        "Mamlakat sharafi",
+        "Vazirlar donishmandi",
+        "Ikkinchi muallim",
+        "Allomalar boshlig'i"
+       ],
+       "answer": 3,
+       "explain": "Donishmandlar sardori, allomalar boshlig'i."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Daraxtni Ibn Sino sharafiga Avitsenniya deb kim atagan?",
+       "options": [
+        "Jorj Sarton",
+        "Yan Geveliy",
+        "Regiomontan",
+        "Karl Linney"
+       ],
+       "answer": 3,
+       "explain": "Shved botanigi Karl Linney."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ibn Sino xalqaro jamg'armasi qachon tuzilgan?",
+       "options": [
+        "1999-yilda",
+        "1973-yilda",
+        "2000-yilda",
+        "2007-yilda"
+       ],
+       "answer": 0,
+       "explain": "1999-yilda."
+      }
+     ],
+     "pages": "186–188",
+     "label": "55–56",
+     "id": "7-uzb-55"
+    }
+   ]
+  }
+ ]
+}

@@ -5,6 +5,7 @@
 // =============================================================================
 import book5 from './school/5.json'
 import book6 from './school/6.json'
+import book7uzb from './school/7-uzb.json'
 
 export interface SchoolQuestion {
   kind: 'tf' | 'mcq'
@@ -50,6 +51,7 @@ export const PASS_SHARE = 0.75
 const DATA: Record<string, SchoolBookData> = {
   '5': book5 as unknown as SchoolBookData,
   '6': book6 as unknown as SchoolBookData,
+  '7-uzb': book7uzb as unknown as SchoolBookData,
 }
 
 const CATALOG: Omit<SchoolBook, 'data'>[] = [

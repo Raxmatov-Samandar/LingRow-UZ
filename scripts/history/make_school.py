@@ -34,6 +34,13 @@ BOOKS = {
         "modules": ["g6_1", "g6_2", "g6_3", "g6_4", "g6_5", "g6_6", "g6_7", "g6_8", "g6_9", "g6_10"],
         "meta": "g6_meta",  # PAGES + LABELS (qo'sh paragraflar, masalan "19–20")
     },
+    "7-uzb": {
+        "grade": 7,
+        "subject": "O'zbekiston tarixi",
+        "source": "7-sinf «O'zbekiston tarixi» darsligi (2022)",
+        "modules": ["g7u_1", "g7u_2", "g7u_3", "g7u_4", "g7u_5", "g7u_6", "g7u_7", "g7u_8", "g7u_9", "g7u_10", "g7u_11", "g7u_12", "g7u_13"],
+        "meta": "g7u_meta",
+    },
 }
 
 
