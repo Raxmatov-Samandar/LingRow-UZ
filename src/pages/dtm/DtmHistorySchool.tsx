@@ -14,6 +14,7 @@ import { NOTE_COLORS, useHistorySchool, type NoteColor, type TextNote } from '@/
 import {
   PASS_SHARE, READY_BOOKS, SCHOOL_BOOKS, TF_OPTIONS, bookById, bookTopics, findTopic, isCorrect,
   type SchoolBook, type SchoolQuestion, type SchoolTopic,
+  topicNo,
 } from '@/data/dtm/school'
 
 const BANNER = '/icons/dtm/history.svg'
@@ -132,7 +133,7 @@ function DrawerBook({ book, open, current, results, onToggle, onPick }: {
                   <Link key={tp.id} to={`/dtm/history/school/${book.id}/${tp.n}`} onClick={onPick}
                         className={`flex items-start gap-2 rounded-lg px-2 py-1.5 text-[13px] leading-snug
                                     ${active ? 'bg-cosmic-mint/15 text-cosmic-mint' : 'text-slate-200 hover:bg-white/[0.06]'}`}>
-                    <span className="w-6 shrink-0 text-right text-slate-500">{tp.n}.</span>
+                    <span className="min-w-6 shrink-0 text-right text-slate-500">{topicNo(tp)}.</span>
                     <span className="flex-1">{tp.title}</span>
                     {r && <span className={`mt-1 w-2 h-2 rounded-full shrink-0 ${passedOf(r) ? 'bg-emerald-400' : 'bg-amber-400'}`} />}
                   </Link>
@@ -215,7 +216,7 @@ export function DtmHistorySchool() {
                   return (
                     <Link key={tp.id} to={`/dtm/history/school/${book.id}/${tp.n}`}
                           className="glass-panel p-4 hover:bg-white/[0.05] transition block">
-                      <p className="text-[10px] tracking-[0.2em] text-slate-400">{t('dtm.history.school.topicN', { n: tp.n })}</p>
+                      <p className="text-[10px] tracking-[0.2em] text-slate-400">{t('dtm.history.school.topicN', { n: topicNo(tp) })}</p>
                       <p className="text-sm font-bold text-white mt-1 leading-snug">{tp.title}</p>
                       <p className={`mt-2 text-[11px] font-semibold ${passedOf(r) ? 'text-cosmic-mint' : r ? 'text-amber-300' : 'text-slate-500'}`}>
                         {r ? t('dtm.history.school.done', { c: r.correct, n: r.total })
@@ -310,7 +311,7 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
               </Link>
               {' · '}{chapter.title}
             </p>
-            <p className="text-sm font-bold text-white truncate">{topic.n}. {topic.title}</p>
+            <p className="text-sm font-bold text-white truncate">{topicNo(topic)}. {topic.title}</p>
           </div>
           {best && (
             <span className="text-[11px] text-slate-400">{t('dtm.history.school.best', { c: best.correct, n: best.total })}</span>
@@ -325,7 +326,7 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
         <section className="grid lg:grid-cols-[minmax(0,1.08fr)_minmax(0,1fr)] grid-cols-1 gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
           <article ref={textRef} className="paper-panel overflow-auto lg:!px-8">
             <p className="text-[10px] tracking-[0.25em] text-slate-500 mb-1">
-              {t('dtm.history.school.topicN', { n: topic.n }).toUpperCase()}
+              {t('dtm.history.school.topicN', { n: topicNo(topic) }).toUpperCase()}
               {topic.pages && <span className="ml-2 tracking-normal normal-case text-[11px] text-slate-500">· {t('dtm.history.school.pages', { p: topic.pages })}</span>}
             </p>
             <h2 className="text-2xl font-bold text-slate-900 mb-3">{topic.title}</h2>
@@ -336,7 +337,7 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
             <InfoTable title={t('dtm.history.school.people')} rows={topic.people} />
             <InfoTable title={t('dtm.history.school.terms')} rows={topic.terms} />
 
-            <p className="mt-5 text-[11px] text-slate-500">{t('dtm.history.school.source', { s: data.source, n: topic.n })}</p>
+            <p className="mt-5 text-[11px] text-slate-500">{t('dtm.history.school.source', { s: data.source, n: topicNo(topic) })}</p>
           </article>
 
           <aside ref={questionsRef} className="paper-panel overflow-auto flex flex-col gap-4">
@@ -386,12 +387,12 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
             <div className="flex justify-between gap-2 text-[12px] pt-1">
               {prev ? (
                 <button type="button" onClick={() => go(prev)} className="text-slate-600 hover:text-slate-900 text-left">
-                  ← {prev.n}. {prev.title}
+                  ← {topicNo(prev)}. {prev.title}
                 </button>
               ) : <span />}
               {next && (
                 <button type="button" onClick={() => go(next)} className="text-slate-600 hover:text-slate-900 text-right">
-                  {next.n}. {next.title} →
+                  {topicNo(next)}. {next.title} →
                 </button>
               )}
             </div>

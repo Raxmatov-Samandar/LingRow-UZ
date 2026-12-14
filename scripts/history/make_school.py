@@ -27,6 +27,13 @@ BOOKS = {
         "modules": ["g5_1", "g5_2", "g5_3", "g5_4", "g5_5", "g5_6", "g5_7", "g5_8"],
         "meta": "g5_meta",  # PAGES: darslikdagi betlar (bosma raqam)
     },
+    "6": {
+        "grade": 6,
+        "subject": "Qadimgi dunyo tarixi",
+        "source": "6-sinf «Qadimgi dunyo tarixi» darsligi (2022)",
+        "modules": ["g6_1", "g6_2", "g6_3", "g6_4", "g6_5", "g6_6", "g6_7", "g6_8", "g6_9", "g6_10"],
+        "meta": "g6_meta",  # PAGES + LABELS (qo'sh paragraflar, masalan "19–20")
+    },
 }
 
 
@@ -63,7 +70,9 @@ def main():
     for book, cfg in BOOKS.items():
         grade = cfg["grade"]
         chapters, numbers, total_words = [], [], 0
-        pages = importlib.import_module(cfg["meta"]).PAGES if cfg.get("meta") else {}
+        meta = importlib.import_module(cfg["meta"]) if cfg.get("meta") else None
+        pages = getattr(meta, "PAGES", {})
+        labels = getattr(meta, "LABELS", {})
         for name in cfg["modules"]:
             mod = importlib.import_module(name)
             # Modulda bitta bob (CHAPTER + TOPICS) yoki bir nechta (CHAPTERS = [(sarlavha, mavzular), ...]).
@@ -73,8 +82,14 @@ def main():
                 total_words += validate(t, book)
                 numbers.append(t["n"])
                 extra = {"pages": pages[t["n"]]} if t["n"] in pages else {}
+                if t["n"] in labels:
+                    extra["label"] = labels[t["n"]]
                 topics.append({**t, **extra, "id": f"{book}-{t['n']}", "questions": [place_answer(q) for q in t["questions"]]})
-              chapters.append({"title": title, "topics": topics})
+              # Bitta bob bir necha modulga bo'lingan bo'lsa (sarlavha bir xil) — birlashtiriladi.
+              if chapters and chapters[-1]["title"] == title:
+                  chapters[-1]["topics"].extend(topics)
+              else:
+                  chapters.append({"title": title, "topics": topics})
         assert len(numbers) == len(set(numbers)), f"{book}: takror mavzu raqami"
         assert numbers == sorted(numbers), f"{book}: mavzular tartibi buzilgan"
         data = {"book": book, "grade": grade, "subject": cfg["subject"], "source": cfg["source"], "chapters": chapters}

@@ -4,6 +4,7 @@
 // Matn va savollar LingRow uchun o'z so'zlarimiz bilan yozilgan; faktlar darslikdan.
 // =============================================================================
 import book5 from './school/5.json'
+import book6 from './school/6.json'
 
 export interface SchoolQuestion {
   kind: 'tf' | 'mcq'
@@ -18,6 +19,8 @@ export interface SchoolTopic {
   id: string
   n: number
   title: string
+  /** Ikki paragrafni qamragan dars uchun raqam o'rniga, masalan "19–20". */
+  label?: string
   /** Darslikdagi betlar, masalan "87–89". */
   pages?: string
   /** Abzaslar; "## " bilan boshlangani — kichik sarlavha. */
@@ -46,6 +49,7 @@ export const PASS_SHARE = 0.75
 
 const DATA: Record<string, SchoolBookData> = {
   '5': book5 as unknown as SchoolBookData,
+  '6': book6 as unknown as SchoolBookData,
 }
 
 const CATALOG: Omit<SchoolBook, 'data'>[] = [
@@ -79,6 +83,9 @@ export function findTopic(bookId: string | undefined, n: number) {
   const chapter = d.chapters.find(c => c.topics.some(t => t.n === n))!
   return { book, data: d, chapter, topic: all[i], prev: all[i - 1] ?? null, next: all[i + 1] ?? null }
 }
+
+/** Mavzu raqami ko'rinishi: qo'sh paragraf bo'lsa "19–20". */
+export const topicNo = (t: Pick<SchoolTopic, 'n' | 'label'>) => t.label ?? String(t.n)
 
 export const isCorrect = (q: SchoolQuestion, value: string | number | undefined) =>
   value !== undefined && value === q.answer
