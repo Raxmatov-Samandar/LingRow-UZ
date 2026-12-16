@@ -1,0 +1,3715 @@
+{
+ "book": "8-uzb",
+ "grade": 8,
+ "subject": "O'zbekiston tarixi",
+ "source": "8-sinf «O'zbekiston tarixi» darsligi (2023)",
+ "chapters": [
+  {
+   "title": "I bo'lim. XIII asrda Movarounnahr va Xorazm",
+   "topics": [
+    {
+     "n": 1,
+     "title": "XIII asr boshlarida Xorazm davlatida siyosiy vaziyat",
+     "text": [
+      "## Saltanat hududi",
+      "XIII asr boshida Xorazmshoh-anushteginiylar davlati hududining kengligi, nufuzi, xo'jaligi va madaniyati bilan ajralib turgan. Sulton Alouddin Muhammad (1200–1220) ajdodlaridan qolgan saltanatni ulkan imperiyaga aylantirdi. 1212-yilda u Movarounnahrda qoraxoniylar hukmronligiga chek qo'ydi, Kirmon, Mikron va Balujistonni egalladi, keyin Samarqandni poytaxt deb e'lon qildi. 1216-yilda G'azna, G'ur va Bomiyon olinib, davlat Sind daryosigacha yetdi va Hindiston bilan chegaradosh bo'ldi. 1217-yilga kelib saltanat Kaspiy dengizidan Hindistongacha bo'lgan yerlarni — Fors Iroqi, Mozandaron, Ozarbayjon, Shirvon, Fors, Mang'ishloq, Seyiston va boshqa viloyatlarni o'z ichiga olgan.",
+      "## Xalifa bilan nizo",
+      "Kuchaygan Xorazmshoh Bag'dod xalifasi nomini xutbadan chiqarib tashlashni buyurdi. Bu kurash xalifani Xorazmshohning sharqdagi yangi raqibi — mo'g'ullarga yaqinlashtirdi: manbalarga ko'ra, xalifa Chingizxon saroyiga maxfiy elchi yuborgan. Davlat ichida ham birlik yo'q edi: sultonning onasi Turkon Xotun katta ta'sirga ega bo'lib, qang'li urug'idan bo'lgan kelinining o'g'li Qutbiddin O'zloqshohni taxt vorisi qilib tayinlatgan edi.",
+      "## Xorazmshoh qo'shini",
+      "Saltanat asosan qang'li-qipchoq va turkmanlardan iborat muntazam qo'shinga ega bo'lib, qo'shinning katta qismini \"Lashkari berun\" deb atalgan nomuntazam armiya tashkil qilgan. Qo'shinda otliqlar ko'p bo'lgan; ular og'ir va yengil qurollangan hamda tuya mingan qismlarga bo'lingan, kamon, nayza, qilich va gurzi bilan jang qilgan. Mamluklardan iborat 10 ming kishilik tansoqchilar (xaros) qismi ham bo'lgan, urush paytida xalq lashkarlari tuzilgan. Jang tartibi avangard, o'ng qanot (maymana), so'l qanot (maysara) va markaz (qalb)dan iborat bo'lib, orqada qo'riqlovchi qism, dushmanni tor-mor etishni yakunlovchi zaxira (xofiya) turgan. Manbalar qo'shin sonini 400 mingga yetkazadi. Qal'alarni olishda manjaniq (tosh otuvchi), qamal mashinalari, \"toshbaqalar\", ko'chma minoralar va narvonlar ishlatilgan. Chegaralarda burjli devorli shahar-qal'alar qurilgan edi."
+     ],
+     "terms": [
+      [
+       "Lashkari berun",
+       "Xorazmshohning nomuntazam qo'shini"
+      ],
+      [
+       "Xaros",
+       "mamluklardan iborat tansoqchilar qismi"
+      ],
+      [
+       "Maymana / maysara",
+       "qo'shinning o'ng va so'l qanotlari"
+      ],
+      [
+       "Qalb",
+       "qo'shin markazi"
+      ],
+      [
+       "Manjaniq",
+       "tosh otuvchi qamal quroli"
+      ]
+     ],
+     "dates": [
+      [
+       "1200–1220-yillar",
+       "Alouddin Muhammad hukmronligi"
+      ],
+      [
+       "1212-yil",
+       "qoraxoniylar hukmronligi tugatildi"
+      ],
+      [
+       "1216-yil",
+       "G'azna, G'ur, Bomiyon egallandi"
+      ]
+     ],
+     "people": [
+      [
+       "Alouddin Muhammad Xorazmshoh",
+       "saltanatni imperiyaga aylantirgan sulton"
+      ],
+      [
+       "Turkon Xotun",
+       "sultonning nufuzli onasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Muhammad Xorazmshoh 1212-yilda Movarounnahrda qoraxoniylar hukmronligiga chek qo'ydi.",
+       "answer": "To'g'ri",
+       "explain": "Keyin Samarqandni poytaxt qildi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xorazmshoh Bag'dod xalifasi bilan ittifoqda mo'g'ullarga qarshi kurashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U xalifa bilan nizolashgan, xalifa esa mo'g'ullarga yaqinlashgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xorazmshoh qo'shinida mamluklardan iborat tansoqchilar qismi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "10 ming kishilik xaros qismi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xorazmshoh qo'shinida jangovar fillar bo'lmagan.",
+       "answer": "Berilmagan",
+       "explain": "Bu mavzuda bu haqda ma'lumot yo'q (keyingi mavzuda Samarqanddagi fillar tilga olinadi)."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Turkon Xotun kimni taxt vorisi qilib tayinlatgan edi?",
+       "options": [
+        "Jaloliddin",
+        "Oqshoh",
+        "G'iyosiddin",
+        "Qutbiddin O'zloqshoh"
+       ],
+       "answer": 3,
+       "explain": "Qang'li urug'idan bo'lgan kelinining o'g'lini."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xorazmshoh qo'shinining nomuntazam qismi qanday atalgan?",
+       "options": [
+        "Keshik",
+        "Xofiya",
+        "Maymana",
+        "Lashkari berun"
+       ],
+       "answer": 3,
+       "explain": "\"Lashkari berun\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'shinning o'ng qanoti qanday atalgan?",
+       "options": [
+        "Maysara",
+        "Qalb",
+        "Maymana",
+        "Xofiya"
+       ],
+       "answer": 2,
+       "explain": "Maymana — o'ng, maysara — so'l, qalb — markaz."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tosh otuvchi qamal quroli qanday atalgan?",
+       "options": [
+        "Dabbobat",
+        "Mataris",
+        "Manjaniq",
+        "Salolim"
+       ],
+       "answer": 2,
+       "explain": "Manjaniq — katapulta."
+      }
+     ],
+     "pages": "8–11",
+     "id": "8-uzb-1"
+    },
+    {
+     "n": 2,
+     "title": "Xorazm va Mo'g'ul davlati o'rtasidagi munosabatlar",
+     "text": [
+      "## Elchilik aloqalari",
+      "Markaziy Osiyoda katta zafarlarga erishgan Sulton Muhammad Xitoyni ham egallashni o'ylagan, ammo sharqda Chingizxon boshchiligida kuchaygan mo'g'ullar haqida xabarlar kela boshladi. 1216-yilda u Sayyid Bahouddin Roziy boshchiligida Xitoyga elchilar yubordi; ularning maqsadi mo'g'ullar qo'shini, soni va quroli haqida ma'lumot to'plash edi. Chingizxon elchilarni izzat bilan kutib, o'zini \"kunchiqar\", Xorazmshohni esa \"kunbotar tomon podshosi\" deb atadi va do'stlik hamda savdo aloqalarini taklif qildi. Javob tariqasida u musulmon savdogarlari orqali qimmatbaho sovg'alar va maktub yubordi. Maktubda Xorazmshohni \"o'g'lim kabi e'zozlayman\" degan ibora bo'lib, bu sultonga haqoratdek tuyulgan.",
+      "Elchilardan biri Mahmud Yalavochni (\"yalavoch\" — turkiylarda elchi, xabarchi) Xorazmshoh o'ziga xizmatga og'dirmoqchi bo'ldi. Hayotidan xavotirlangan Yalavoch sultonga yoqadigan gaplarni aytdi — mo'g'ullar kuchi siznikiga teng emas, dedi; ammo qaytgach, Xorazmshohlar davlatining kuchli va zaif tomonlari haqida bor haqiqatni Chingizxonga yetkazdi.",
+      "## O'tror voqeasi",
+      "Ko'proq ma'lumot to'plash uchun Chingizxon 100 mo'g'ul va 450 musulmon savdogaridan iborat katta karvon jo'natdi. 1218-yilda karvon chegaradagi O'tror shahriga kirib keldi. O'tror hokimi Inolchiq (G'oyirxon) ularni savdogar niqobidagi josuslar deb bilib, sultonga xabar berdi va karvon ahlini qirib, mollarini oldi; bitta odam qochib, Chingizxonga voqeani yetkazdi. Chingizxon Ibn Kafroj Bug'ro boshchiligida elchilar yuborib, Inolchiqni topshirishni talab qildi. Xorazmshoh buni haqorat deb bildi: elchi o'ldirildi, ikki mulozimining soqol-mo'ylovi qirib tashlandi. Bu voqea urushga bahona bo'ldi.",
+      "## Mo'g'ul davlati va qo'shini",
+      "1206-yilda Onon daryosi bo'yidagi qurultoyda Temuchin Chingizxon — ulug' xon deb e'lon qilingan, davlat \"Yeke mong'ol ulus\" deb atalgan. U intizomli qo'shin va 10 ming kishilik kezik (keshik) — xos soqchilar qismini tuzdi. 1218–1219-yillarda Gobi sahrosidan Tangritog'ning g'arbiy etaklarigacha bo'lgan yerlar birlashtirilib, mo'g'ullar Xorazmshoh chegarasiga yetib keldi. Jangda oldinda og'ir qurollangan otliqlar, orqada kamonchi suvoriylar turgan; ba'zi o'qlarga hushtak o'rnatilib, dushmanni vahimaga solgan. Asosiy hiyla — soxta chekinish bo'lib, ta'qibga tushgan dushman asosiy kuchlardan uzib qo'yilgan.",
+      "## Ilk to'qnashuv",
+      "Merkitlarni tor-mor etib qaytayotgan Jo'chixon qo'shini Xorazmshoh qo'shiniga duch keldi. Jo'chi jang qilish buyurilmaganini aytsa-da, sulton jang boshladi. Irg'iz daryosi bo'yidagi jangda Xorazmshohning 60 ming kishilik qo'shini mo'g'ullarning 20 ming kishilik qo'shini bilan to'qnashdi. Sulton dushman siquviga dosh berolmay qolganda, pistirmada turgan Jaloliddinning xos lashkari uni qutqardi. Kun bo'yi g'olib aniqlanmadi, kechasi mo'g'ullar gulxan yoqib qo'yib, jimgina chekinib ketdi."
+     ],
+     "terms": [
+      [
+       "Yalavoch",
+       "turkiylarda elchi, xabarchi"
+      ],
+      [
+       "Keshik (kezik)",
+       "Chingizxonning xos soqchilari"
+      ],
+      [
+       "Yeke mong'ol ulus",
+       "Chingizxon tuzgan davlat nomi"
+      ]
+     ],
+     "dates": [
+      [
+       "1206-yil",
+       "Temuchin Chingizxon deb e'lon qilindi"
+      ],
+      [
+       "1216-yil",
+       "Bahouddin Roziy elchiligi"
+      ],
+      [
+       "1218-yil",
+       "O'tror voqeasi"
+      ]
+     ],
+     "people": [
+      [
+       "Bahouddin Roziy",
+       "Xorazmshoh elchisi"
+      ],
+      [
+       "Mahmud Yalavoch",
+       "Chingizxon elchisi"
+      ],
+      [
+       "Inolchiq (G'oyirxon)",
+       "O'tror hokimi"
+      ],
+      [
+       "Jo'chixon",
+       "Chingizxonning o'g'li"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Bahouddin Roziy elchiligidan maqsad mo'g'ullar haqida ma'lumot to'plash edi.",
+       "answer": "To'g'ri",
+       "explain": "Qo'shin soni, sifati va quroli haqida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'tror hokimi karvonni sulton farmonini kutib, keyin qirdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Darslikka ko'ra, Inolchiq farmonni kutmay karvonni qirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chingizxonning elchisi Ibn Kafroj Bug'ro o'ldirilgan.",
+       "answer": "To'g'ri",
+       "explain": "Mulozimlarining soqoli qirib tashlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mahmud Yalavoch keyinchalik Xorazmshoh xizmatida qolgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U qaytib, Chingizxonga bor haqiqatni yetkazgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'tror voqeasi qaysi yili bo'lgan?",
+       "options": [
+        "1218-yil",
+        "1206-yil",
+        "1220-yil",
+        "1212-yil"
+       ],
+       "answer": 0,
+       "explain": "1218-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'tror hokimi kim edi?",
+       "options": [
+        "Inolchiq (G'oyirxon)",
+        "Temur Malik",
+        "Xumortegin",
+        "Malik Ingu"
+       ],
+       "answer": 0,
+       "explain": "Inolchiq — sultonning tog'asi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Chingizxon yuborgan karvonda nechta musulmon savdogari bo'lgan?",
+       "options": [
+        "100",
+        "450",
+        "1000",
+        "50"
+       ],
+       "answer": 1,
+       "explain": "100 mo'g'ul va 450 musulmon savdogari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mo'g'ullarning asosiy jang hiylasi qaysi?",
+       "options": [
+        "Tungi dengiz hujumi",
+        "Fillar bilan hujum",
+        "Soxta chekinish",
+        "Qal'ani suvga bostirish"
+       ],
+       "answer": 2,
+       "explain": "Soxta chekinish."
+      }
+     ],
+     "pages": "12–19",
+     "id": "8-uzb-2"
+    },
+    {
+     "n": 3,
+     "title": "Muhammad Xorazmshohning mudofaa tadbirlari va uning oqibati",
+     "text": [
+      "## Mudofaa rejasi",
+      "Chingizxon yurishga puxta tayyorlangan, savdogarlar orqali dushmanning ichki ahvolini yaxshi bilgan. Xorazmshoh saroyidagi harbiy kengashda esa birlik bo'lmadi. Jaloliddin va Xo'jand hokimi Temur Malik kuchlarni bir joyga to'plab, dushmanga zarba berishni taklif qildi. Ammo Sulton Muhammad bir joyga to'plangan qo'shin o'zini taxtdan ag'darishidan qo'rqib, kuchlarni shaharlarga bo'lib yubordi va mudofaa taktikasini tanladi; Samarqand va Buxoroni ayniqsa mustahkamlashni buyurdi.",
+      "## Yurishning boshlanishi va O'tror",
+      "1219-yilda Chingizxon o'g'illari bilan katta qo'shin tortib, sentyabrda chegaradan o'tdi; unga uyg'ur iduquti, qarluqlar xoni Arslonxon va Olmaliq hukmdori ham qo'shildi. O'tror yonida qo'shin to'rtga bo'lindi: Chig'atoy va O'qtoy O'trorni qamal qildi, Jo'chi Sirdaryo bo'yidagi Jand, Yangikent, Sig'noq shaharlariga, Aloq no'yon Xo'jand va Banokatga yuborildi, asosiy kuch Chingizxonning o'zi bilan Buxoro va Samarqand tomon yurdi. O'trorni G'oyirxon boshchiligidagi qo'shin besh oy himoya qildi, so'ng arkda yana bir oy jang qildi. Aybini his qilgan G'oyirxon oxirgi nafasigacha kurashdi: qurol tugagach, tomdagi sopollarni otib jang qildi. U tiriklayin qo'lga olinib, Chingizxon huzurida qatl etildi.",
+      "## Buxoro va Samarqand",
+      "1220-yil fevralida mo'g'ullar Buxoroga yetib keldi. Himoyachilarning bir qismi chekingach, qozi Badriddin boshchiligidagi oqsoqollar shaharni saqlab qolish uchun Chingizxon huzuriga bordi, ammo ko'p shaharliklar tunda hujumlarni davom ettirdi. Arkni qamal qilish 12 kun davom etdi; shahar talanib, yoqib yuborildi, kitoblar gulxanga tashlandi. Buxoroliklar Somoniylar maqbarasini qum bilan ko'mib, saqlab qolgani aytiladi. Mart oyida mo'g'ullar Samarqandga yurdi. Shahar katta qo'shin, jangovar fillar va bir necha yilga yetadigan zaxiraga ega edi. Uch kunlik jangdan keyin Chingizxon hiyla ishlatdi: soxta chekinish bilan shahar qo'shinining katta qismini pistirmaga tortib qirdi, so'ng Jo'yi arziz suv inshootini buzib, shaharni suvsiz qoldirdi. Omonlik va'da qilingan qang'li qo'shini taslim bo'lgach qirib tashlandi, 30 ming hunarmand asir qilib olib ketildi.",
+      "## Temur Malik jasorati",
+      "1220-yil bahorida Banokat uch kunlik qarshilikdan so'ng taslim bo'ldi, keyin mo'g'ullar Xo'jandga yurdi. Hokim Temur Malikning qal'asi Sirdaryo ikkiga ajralgan joyda, tik jarliklar orasida bo'lib, unga manjaniq toshi yetmasdi. Mo'g'ullar majburan to'plangan 50 mingga yaqin odamga tog'dan tosh tashitib, daryoni to'smoqchi bo'ldi. Temur Malik 12 ta qayiq yasatib, ularni o't olmasligi uchun namat va sirkali loy bilan qoplatdi; qayiqlardan mo'g'ullarga tinimsiz o'q yog'dirildi. Kuchlar tugagach, u daryo bo'ylab suzib, Jandgacha jang qilib bordi, keyin Jaloliddinga qo'shildi. Sulton halok bo'lgach, darvesh kiyimida Shomga ketdi, ko'p yillardan keyin vatanga qaytganda mo'g'ullar uni tanib, qatl etgan.",
+      "## Sultonning so'nggi farmoni va Urganch",
+      "Mo'g'ullar ta'qibidan qochgan Sulton Muhammad Kaspiy dengizidagi Ashura oroliga borib qoldi. U onasining tazyiqi bilan tayinlangan O'zloqshohning vorisligini bekor qilib, Jaloliddinni valiahd deb e'lon qildi va 1220-yil dekabrida vafot etdi. 1221-yil boshida Jaloliddin Urganchga keldi, lekin unga qarshi suiqasd va qipchoq sarkardalarining xiyonati sababli Temur Malik bilan Xurosonga ketdi. Urganch mudofaasi Turkon Xotunning qarindoshi Xumortegin qo'lida qoldi. Chingizxonning o'g'illari Jo'chi, Chig'atoy va O'qtoy Urganchni yetti oy qamal qildi. 76 yoshli shayx Najmiddin Kubro shaharni tark etish taklifini rad etib, \"Yo Vatan, yo sharofatli o'lim!\" deya jangga kirdi va halok bo'ldi. Har bir mahalla jang maydoniga aylandi. Oxiri tajribasiz Xumortegin taslim bo'ldi; 100 ming hunarmand asir olindi, mo'g'ullar Amudaryo to'g'onini buzib, shaharni suvga bostirdi."
+     ],
+     "terms": [
+      [
+       "Mudofaa taktikasi",
+       "kuchlarni qal'alarga bo'lib himoyalanish"
+      ],
+      [
+       "Valiahd",
+       "taxt vorisi"
+      ],
+      [
+       "Jo'yi arziz",
+       "Samarqandning bosh suv inshooti"
+      ]
+     ],
+     "dates": [
+      [
+       "1219-yil",
+       "Chingizxon yurishi boshlandi"
+      ],
+      [
+       "1220-yil fevral",
+       "Buxoro egallandi"
+      ],
+      [
+       "1220-yil mart",
+       "Samarqand qamali"
+      ],
+      [
+       "1220-yil dekabr",
+       "Muhammad Xorazmshoh vafoti"
+      ],
+      [
+       "1221-yil",
+       "Urganch qamali"
+      ]
+     ],
+     "people": [
+      [
+       "Temur Malik",
+       "Xo'jand hokimi, qahramon sarkarda"
+      ],
+      [
+       "Najmiddin Kubro",
+       "Urganch himoyasida halok bo'lgan shayx"
+      ],
+      [
+       "Xumortegin",
+       "Urganchni taslim qilgan sarkarda"
+      ],
+      [
+       "Badriddin",
+       "Buxoro qozisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Jaloliddin va Temur Malik kuchlarni bir joyga to'plashni taklif qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Sulton bu taklifni rad etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'tror bir hafta ichida taslim bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U besh oy, ark esa yana bir oy himoya qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Najmiddin Kubro Urganchni tark etish taklifini rad etgan.",
+       "answer": "To'g'ri",
+       "explain": "\"Yo Vatan, yo sharofatli o'lim!\""
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temur Malik umrining oxirigacha Shomda yashagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U vatanga qaytgan va mo'g'ullar uni qatl etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Samarqandni mo'g'ullar qaysi inshootni buzib suvsiz qoldirgan?",
+       "options": [
+        "Jo'yi arziz",
+        "Ko'ksaroy",
+        "Amudaryo to'g'oni",
+        "Registon"
+       ],
+       "answer": 0,
+       "explain": "Jo'yi arziz — Qo'rg'oshin novasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Muhammad Xorazmshoh qayerda vafot etgan?",
+       "options": [
+        "Urganchda",
+        "Samarqandda",
+        "Ashura orolida",
+        "Balxda"
+       ],
+       "answer": 2,
+       "explain": "Kaspiy dengizidagi orolda, 1220-yil dekabrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urganch qamali qancha davom etgan?",
+       "options": [
+        "Uch kun",
+        "Besh oy",
+        "Yetti oy",
+        "Bir yil"
+       ],
+       "answer": 2,
+       "explain": "Yetti oy."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urganch mudofaasi kimning qo'lida qolgan?",
+       "options": [
+        "Jaloliddin",
+        "Temur Malik",
+        "Xumortegin",
+        "Qutlug'xon"
+       ],
+       "answer": 2,
+       "explain": "Turkon Xotunning qarindoshi Xumortegin."
+      }
+     ],
+     "pages": "20–35",
+     "id": "8-uzb-3"
+    },
+    {
+     "n": 4,
+     "title": "Jaloliddin Manguberdi",
+     "text": [
+      "## Sulton Jaloliddin shaxsiyati",
+      "Jaloliddin Manguberdi mo'g'ullarga qarshi 11 yil davomida Xuroson, Hindiston, Eron, Iroq va Kavkazda kurash olib bordi, mo'g'ullar bilan 17 marta jang qilib, ularning 14 tasida g'olib chiqdi. U nafaqat mo'g'ullar, balki uning kuchidan xavotirlangan Bag'dod xalifasi, Ko'niya sultoni, xoin vazir va sarkardalar hamda ukasi G'iyosiddin Pirshohga qarshi ham kurashishga majbur bo'ldi. Kotibi Shihobiddin Nasaviy uni o'rta bo'yli, turkiy qiyofali, turkiy va forsiy tillarda so'zlashadigan, kam gapiradigan, jiddiy, adolatni ulug'laydigan, jangda esa eng botir sarkarda sifatida tasvirlagan.",
+      "## Niso va Parvon",
+      "1221-yil boshida Urganchdan chiqqan Jaloliddin 300 kishi bilan 16 kunda Xurosondagi Niso qo'rg'oni yaqiniga yetdi va pistirmada turgan 700 kishilik mo'g'ul guruhini tor-mor etdi. Bu g'alaba mo'g'ullar yengilmas degan mish-mishlarga chek qo'yib, xalqda umid uyg'otdi. Keyin u Valiyon qal'asini qamal qilayotgan mo'g'ullarni yengdi. Chingizxon unga qarshi Shiki Xutuxu no'yon boshchiligida 45 ming kishilik qo'shin yubordi, ammo G'azna yaqinidagi Parvon dashtida Jaloliddin g'alaba qozondi.",
+      "## O'lja uchun nizo",
+      "Parvon o'ljasini bo'lishda qang'li-qipchoq sarkardasi Amin Malik bilan turkmanlar boshlig'i Sayfiddin Ig'roq bir qimmatbaho arab oti ustida janjallashib, Amin Malik Ig'roqni qamchi bilan urdi. Jaloliddin qaynotasi bo'lgan Amin Malikni jazolamadi. Ranjigan Sayfiddin Ig'roq A'zam Malik va Muzaffar Malik bilan qo'shinni tark etdi va Jaloliddin qo'shini yarmiga qisqardi. Buni bilgan Chingizxon tezlik bilan ta'qibga tushdi va ajralib ketgan sarkardalarni birma-bir yengdi.",
+      "## Sind daryosi bo'yidagi jang",
+      "Jaloliddin kuch to'plash uchun Hindistonga o'tmoqchi edi, ammo 1221-yil noyabrida Sind (Hind) daryosi bo'yida Chingizxon unga yetib oldi. Sulton o'zidan uch baravar ko'p dushmanga qarshi qo'shinini yarim oy shaklida tizdi: o'ng qanotni tog' etagiga, so'l qanotni daryo bo'yiga qo'yib, qurshovga tushishning oldini oldi va soxta chekinayotgan mo'g'ullarni ta'qib qilmadi. U markazga o'zi boshchilik qilib, mo'g'ullar ilg'orini yengdi, ammo pistirmadagi 10 ming saralangan keshik jangga kirgach, tashabbus mo'g'ullarga o'tdi. Yarim kun qurshovda jang qilgan Jaloliddin oti bilan 18–20 metrli jarlikdan daryoga sakrab, narigi qirg'oqqa suzib o'tdi; 4 ming askari ham daryodan o'tib oldi. Hayratga tushgan Chingizxon unga o'q uzishni taqiqlab, o'g'illariga \"Otaning o'g'li shunday bo'lishi kerak\" degan. Daryoning bir qirg'og'i hozir ham \"Ot sakrash\", narigisi \"Cho'li Jaloliy\" deb ataladi."
+     ],
+     "terms": [
+      [
+       "Keshik",
+       "Chingizxonning tajribali zaxira qo'shini"
+      ],
+      [
+       "Rikobdor",
+       "hukmdor otini yetaklab yuruvchi"
+      ],
+      [
+       "\"Ot sakrash\"",
+       "Sind daryosining Jaloliddin sakragan qirg'og'i"
+      ]
+     ],
+     "dates": [
+      [
+       "1221-yil boshi",
+       "Niso yaqinidagi g'alaba"
+      ],
+      [
+       "1221-yil bahor-yoz",
+       "Parvon jangi"
+      ],
+      [
+       "1221-yil noyabr",
+       "Sind daryosi bo'yidagi jang"
+      ]
+     ],
+     "people": [
+      [
+       "Jaloliddin Manguberdi",
+       "so'nggi xorazmshoh, mo'g'ullarga qarshi kurashchi"
+      ],
+      [
+       "Shihobiddin Nasaviy",
+       "sultonning kotibi, tarixchi"
+      ],
+      [
+       "Amin Malik",
+       "qang'li sarkarda, Jaloliddinning qaynotasi"
+      ],
+      [
+       "Sayfiddin Ig'roq",
+       "qo'shinni tark etgan turkman sarkardasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Jaloliddin mo'g'ullar bilan 17 marta jang qilib, 14 tasida g'olib chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "11 yillik kurash davomida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Parvon jangida Jaloliddin mag'lub bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Shiki Xutuxu no'yon qo'shinini yengan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sind jangidan so'ng Chingizxon Jaloliddinga o'q uzishni taqiqlagan.",
+       "answer": "To'g'ri",
+       "explain": "Uning jasoratiga qoyil qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sayfiddin Ig'roq keyinchalik Jaloliddin qo'shiniga qaytgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bunday ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Parvon jangidan keyin sarkardalar nima sababdan ajralib ketdi?",
+       "options": [
+        "Maosh to'lanmagani",
+        "Bir arab oti ustidagi nizo",
+        "Chingizxon pora bergani",
+        "Kasallik tarqalgani"
+       ],
+       "answer": 1,
+       "explain": "O'lja bo'lishda bir ot uchun janjal chiqqan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sind daryosi bo'yidagi jang qachon bo'lgan?",
+       "options": [
+        "1220-yil fevral",
+        "1225-yil may",
+        "1231-yil avgust",
+        "1221-yil noyabr"
+       ],
+       "answer": 3,
+       "explain": "1221-yilning kech kuzida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jaloliddinning Sind jangidagi qo'shin tizilishi qanday edi?",
+       "options": [
+        "To'rtburchak shaklida",
+        "Bitta ustun bo'lib",
+        "Uch qator bo'lib",
+        "Yarim oy shaklida"
+       ],
+       "answer": 3,
+       "explain": "O'ng qanot tog'ga, so'l qanot daryoga tayangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Parvon jangida mo'g'ullarga kim boshchilik qilgan?",
+       "options": [
+        "Taynol no'yon",
+        "Aloq no'yon",
+        "Shiki Xutuxu no'yon",
+        "Jo'chi"
+       ],
+       "answer": 2,
+       "explain": "45 ming kishilik qo'shin bilan."
+      }
+     ],
+     "pages": "36–40",
+     "id": "8-uzb-4"
+    },
+    {
+     "n": 5,
+     "title": "Jaloliddin Manguberdi Xorazmshohlar davlatini tiklash yo'lida",
+     "text": [
+      "## Hindistonda",
+      "Sinddan o'tgach, Jaloliddin askarlarini to'plab, Shimoliy Hindiston hukmdorlari bilan aloqa o'rnatmoqchi bo'ldi. Unga hujum qilgan Shatra hukmdorini yengganidan so'ng uning 6 mingga yaqin askari Jaloliddin tomoniga o'tdi. Dehli sultoni Shamsuddin Eltutmish unga qarshi qilich ko'tarmasligini bildirdi. Jaloliddin Shimoliy Hindistonda uch yil hukmronlik qilib, o'z nomidan tanga zarb ettirdi, ammo mahalliy hukmdorlar unga qarshi til biriktira boshladi, ikki lashkarboshisi Eltutmish tomoniga o'tib ketdi.",
+      "## Yangi davlat barpo etish",
+      "1224-yilda Jaloliddin Iroq tomon yo'l oldi. Kirmon, Fors va Isfahon unga tobe bo'ldi: bu yerlarda ukasi G'iyosiddin Pirshohning zo'ravonligidan bezor aholi uni yaxshi kutib oldi. U mo'g'ullarga qarshi ittifoq tuzish uchun Bag'dod xalifasi Nosirga murojaat qildi, ammo xalifa mo'g'ullardan ko'ra Xorazmshoh kuchayishidan qo'rqib, unga qarshi 20 ming kishilik qo'shin yubordi; bu qo'shin Basra yaqinida tor-mor etildi. 1225-yilda Jaloliddin Ozarbayjonga yurdi. Otabek O'zbek davlat ishlarini tashlab qo'ygan, aholini gurjilar talonchiligidan himoya qila olmayotgan edi. Marog'a jangsiz, Tabriz esa malika bilan muzokaradan keyin taslim bo'ldi; keyinroq malika Jaloliddinga turmushga chiqdi. Tabriz yangi davlat poytaxtiga aylandi. 1226-yilda Ozarbayjon, Shirvon va Gurjiston uning qo'liga o'tdi.",
+      "## G'alabalar va xiyonatlar",
+      "1227-yil sentyabrida Isfahon yaqinida Jaloliddin Taynol no'yon qo'shinini yengdi; Taynol uni \"zamonasining haqiqiy bahodiri\" deb ta'riflagan. Sultonning Ko'niya, Damashq va Misr hukmdorlariga ittifoq taklif qilgan maktublari natija bermadi, aksincha, uning kuchayishi ularni xavotirga soldi. Ukasi G'iyosiddin xiyonat qilib ajralib ketdi va Kirmon hokimi tomonidan qatl etildi. Bosh vazir Sharofulmulk sultonga qarshi fitna uyushtirgani fosh bo'lib, qatl qilindi. 1230-yil avgustida Ko'niya, Jazira, Damashq va Misrning birlashgan qo'shini Arzinjon yaqinida Jaloliddinni mag'lub etdi.",
+      "## Sultonning halokati",
+      "Zaiflashgan sultonga 1231-yilda mo'g'ullar Ozarbayjonga bostirib kirib, tungi hujum bilan uning qo'shinini tor-mor etdi. Ta'qibdan qutulgan Jaloliddin tog'larda kurd qaroqchilari qo'liga tushdi. Sulton ekanini bilgan boshliq uni o'ldirmadi, ammo uning yo'qligida qarindoshi xuni uchun qasos olmoqchi bo'lgan bir kurd 1231-yil avgustida Mayaforiqin yaqinidagi Ayndor qishlog'ida Jaloliddinni nayza bilan o'ldirdi. Atigi 33 yil umr ko'rgan so'nggi xorazmshoh Mayaforiqinda dafn etildi, mo'g'ullar xorlamasin deb qabri yer bilan tekislandi. Uning ashaddiy dushmani Damashq hokimi Malik Ashraf ham bu o'lim mo'g'ullarga islom olamiga yo'l ochishini aytgan. Haqiqatan ham, mo'g'ullar O'rta Sharqni faqat 1256-yildan egalladi, 1258-yilda Bag'dodni olib, xalifalikni tugatdi. Uzoq vaqt xalq orasida \"Jaloliddin tirik\" degan gaplar yurgan.",
+      "## Xotiraning tiklanishi",
+      "Jaloliddin jasorati ko'plab Sharq xalqlari tillarida doston bo'ldi. Mustaqillik yillarida 1999-yilda uning tavalludining 800 yilligi nishonlandi, Xorazmda haykal o'rnatildi, 2000-yilda \"Jaloliddin Manguberdi\" ordeni ta'sis etildi. 2022-yil 29-avgustda Urganch markazida Jaloliddin Manguberdi yodgorlik majmuasi ochildi, Turkiyaning Silvan shahrida uning taxminiy qabri topildi. Tarixchi Sergey Tolstov fikricha, Xorazmshohlar davlati Jaloliddin timsolida Yevropani mo'g'ullar bosqinidan himoya qilgan."
+     ],
+     "terms": [
+      [
+       "Otabek",
+       "Ozarbayjon hukmdorining unvoni"
+      ],
+      [
+       "Xutba",
+       "juma va'zi, unda hukmdor nomi tilga olinadi"
+      ]
+     ],
+     "dates": [
+      [
+       "1224-yil",
+       "Jaloliddin Iroqqa yo'l oldi"
+      ],
+      [
+       "1225-yil",
+       "Ozarbayjonga yurish, Tabriz egallandi"
+      ],
+      [
+       "1227-yil",
+       "Isfahon yaqinidagi g'alaba"
+      ],
+      [
+       "1230-yil",
+       "Arzinjon jangi"
+      ],
+      [
+       "1231-yil",
+       "Jaloliddin halok bo'ldi"
+      ],
+      [
+       "2000-yil",
+       "\"Jaloliddin Manguberdi\" ordeni ta'sis etildi"
+      ]
+     ],
+     "people": [
+      [
+       "Shamsuddin Eltutmish",
+       "Dehli sultoni"
+      ],
+      [
+       "G'iyosiddin Pirshoh",
+       "Jaloliddinning xoin ukasi"
+      ],
+      [
+       "Sharofulmulk",
+       "fitna uyushtirgan bosh vazir"
+      ],
+      [
+       "Malik Ashraf",
+       "Damashq hokimi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Jaloliddin Shimoliy Hindistonda uch yil hukmronlik qilgan.",
+       "answer": "To'g'ri",
+       "explain": "O'z nomidan tanga ham zarb ettirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bag'dod xalifasi Jaloliddin bilan mo'g'ullarga qarshi ittifoq tuzgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Xalifa unga qarshi qo'shin yuborgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jaloliddin Tabrizni yangi davlatining poytaxti qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Ozarbayjon harbiy yurishlar uchun qulay edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jaloliddin mo'g'ullar bilan jangda halok bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U kurd qishlog'ida o'ldirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Isfahon yaqinida Jaloliddin yenggan mo'g'ul sarkardasi kim?",
+       "options": [
+        "Shiki Xutuxu",
+        "Taynol no'yon",
+        "Xuloku",
+        "Aloq no'yon"
+       ],
+       "answer": 1,
+       "explain": "1227-yil sentyabrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1230-yilda Jaloliddinni qayerda birlashgan qo'shin mag'lub etdi?",
+       "options": [
+        "Basra",
+        "Tabriz",
+        "Isfahon",
+        "Arzinjon"
+       ],
+       "answer": 3,
+       "explain": "Ko'niya, Jazira, Damashq va Misr qo'shini."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jaloliddin qaysi yili halok bo'lgan?",
+       "options": [
+        "1221-yil",
+        "1231-yil",
+        "1227-yil",
+        "1258-yil"
+       ],
+       "answer": 1,
+       "explain": "1231-yil avgustida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urganchdagi Jaloliddin Manguberdi yodgorlik majmuasi qachon ochilgan?",
+       "options": [
+        "2022-yil",
+        "1999-yil",
+        "2000-yil",
+        "2003-yil"
+       ],
+       "answer": 0,
+       "explain": "2022-yil 29-avgustda."
+      }
+     ],
+     "pages": "41–50",
+     "id": "8-uzb-5"
+    }
+   ]
+  },
+  {
+   "title": "II bo'lim. Chig'atoy ulusi",
+   "topics": [
+    {
+     "n": 6,
+     "title": "Chig'atoy ulusining tashkil topishi",
+     "text": [
+      "## Istilo oqibatlari",
+      "Mo'g'ullar istilosidan keyin Turonning obod dehqonchilik vohalari xarob bo'ldi. Samarqand, Buxoro, Urganch, Xo'jand, Marv, Termiz, Balx kabi qadimiy shaharlar vayron qilindi, Marvdagi Sultonband, Balxdagi Bandi amir va Samarqandning Qo'rg'oshin novasi kabi suv inshootlari Chingizxon buyrug'i bilan buzib tashlandi. Ko'plab shaharlar aholisi qirildi yoki yurtini tark etdi.",
+      "## Uluslarga bo'linish",
+      "Ulus dastlab \"davlat, xalq\" ma'nosini bildirgan, keyin Chingizxon o'g'illariga bo'lib bergan mulklar ulus deb atalgan. Chingizxon umrining oxirida Janubiy Sibirdan Xorazm va Darbandgacha bo'lgan yerlarni Jo'chiga; Sharqiy Turkiston, Yettisuv, Movarounnahr va Afg'onistonning katta qismini Chig'atoyga; Xitoy va Mo'g'ulistonni vorisi O'qtoyga; Eron va Xurosonni Tuluga berdi. Mo'g'ulistondagi oliy hukmdor \"xoqon\", uluslardagi hukmdorlar \"xon\" unvonini olgan. Chig'atoy ulusining poytaxti avval Olmaliq, keyin Qarshi bo'lgan; XIII asr ikkinchi yarmida uluslar amalda mustaqil davlatlarga aylandi.",
+      "## Chig'atoyxon va Yalavochlar",
+      "Chig'atoy Chingizxonning \"Yasoq\" qonunlarini qat'iy qo'riqlagani uchun obro'si xoqon O'qtoynikidan ham baland bo'lgan; u o'troq hayotga va shaharlarni tiklashga qarshi edi. U Olmaliq yaqinida Qutlug' qishlog'iga asos solib, Ili vodiysini markaz qildi va 1242-yilda vafot etdi. Movarounnahr boshqaruvi boy savdogar Mahmud Yalavochga topshirilgan edi: uning sa'yi bilan aholi harbiy yig'imlardan ozod qilindi, miqdori belgilanmagan \"qopchur\" solig'i qat'iy kumush soliqqa almashtirildi. 1238-yilda Buxoroda Mahmud Torobiy qo'zg'oloni ko'tarilgach, Mahmud Yalavoch Shimoliy Xitoyga noib qilib yuborildi, o'rniga o'g'li Mas'udbek (1238–1289) tayinlandi. Mas'udbek Buxoroda 1000 ga yaqin talaba o'qigan Mas'udiya madrasasini qurdirdi va 1271-yilda pul islohoti o'tkazib, 16 ta shahar va viloyatda bir xil vaznli sof kumush tangalar zarb ettirdi; shaharlarda hunarmandchilik va savdo asta jonlandi.",
+      "## Hokimiyat uchun kurash",
+      "Chig'atoy va O'qtoy vafotidan keyin taxt uchun kurash boshlandi. 1260-yilda Olg'u ulus xoni bo'lib, ulusni ulug' xondan mustaqil xonlikka aylantirdi. Undan keyin taxtga chiqqan Muborakshoh islomni qabul qilgan ilk chig'atoy xoni bo'ldi, ammo Xo'jand yonidagi jangda Baroqxon uni taxtdan ag'dardi. 1264-yilda taxtga o'tirgan Baroqxon Xubilay yuborgan qo'shinni quvib, mustaqillikni saqladi. 1271-yilda uning vafotidan keyin kurash yana avj olib, unda O'qtoy nabirasi Qayduxonning qo'li baland keldi.",
+      "## Kebekxon islohotlari",
+      "XIV asr boshida eng mashhur hukmdor Kebekxon (1318–1326) bo'ldi. U chig'atoy xonlari ichida birinchi bo'lib qarorgohini Movarounnahrga — Qashqadaryo vohasiga ko'chirdi va Nasaf yaqinida saroy qurdirdi. Turkiyda saroy \"qarshi\" deb atalgan, shahar nomi shundan kelib chiqqan. Kebekxon davlatni 10 ming askar yig'iladigan hududlarga bo'ldi: ular Movarounnahrda \"tuman\", Sharqiy Turkistonda \"o'rchin\" deb atalgan. U Balxni tikladi, o'zi ham o'troq hayotga o'tdi. Pul islohotiga ko'ra og'irligi 8 grammdan ortiq kumush dinor va kichik dirhamlar zarb etildi, 1 dinor 6 dirhamga teng edi. Xalq bu tangalarni \"kepaki\" deb atagan; rus tilidagi \"kopeyka\" so'zi shundan olingan.",
+      "## Tarmashirin va tarqoqlik",
+      "Kebekxonning ukasi Tarmashirin islomni qabul qilib, Alouddin ismini oldi va islomni ulusning rasmiy diniga aylantirdi. Arab sayyohi Ibn Battuta u besh mahal namozni masjidda jamoat bilan o'qiganini, xalq bilan bemalol muloqot qilganini yozgan. Tarmashirin ko'chmanchi mo'g'ul amirlarini dehqonchilik bilan shug'ullanishga majbur qilgani ularning noroziligini qo'zg'adi. Ulusning sharqida jiyani Buzan isyon ko'tardi, Tarmashirin qo'lga olinib, qatl etildi. Qattiqqo'l Buzan yasoq qoidalarini qayta joriy qildi va o'z amirlari tomonidan o'ldirildi. 1338–1339-yillarda sharqda vabo tarqaldi; keyinchalik u Yevropaga yetib borib, \"Qora o'lim\" deb atalgan va Yevropa aholisining 30–40 foizini nobud qilgan. 1343-yilda Qozonxon taxtga o'tirdi. Bu davrda ulusning g'arbidagi mo'g'ullar sharqdagilarni \"jete\" (qaroqchi), sharqdagilar g'arbdagilarni \"qoraunas\" (duragay) deb atay boshladi."
+     ],
+     "terms": [
+      [
+       "Ulus",
+       "Chingizxon o'g'illariga bergan mulk; keyin \"xalq\" ma'nosi"
+      ],
+      [
+       "Yasoq",
+       "Chingizxon qonunlari to'plami"
+      ],
+      [
+       "Qopchur",
+       "chorva solig'i"
+      ],
+      [
+       "Kepaki",
+       "Kebekxon zarb ettirgan tanga"
+      ],
+      [
+       "Tuman",
+       "10 ming askar yig'iladigan hudud"
+      ],
+      [
+       "Jete / qoraunas",
+       "sharqiy va g'arbiy mo'g'ullarning bir-birini atagan nomlari"
+      ]
+     ],
+     "dates": [
+      [
+       "1238-yil",
+       "Mahmud Torobiy qo'zg'oloni"
+      ],
+      [
+       "1242-yil",
+       "Chig'atoy vafot etdi"
+      ],
+      [
+       "1260-yil",
+       "Olg'u xon bo'ldi"
+      ],
+      [
+       "1271-yil",
+       "Mas'udbek pul islohoti"
+      ],
+      [
+       "1318–1326-yillar",
+       "Kebekxon hukmronligi"
+      ],
+      [
+       "1343-yil",
+       "Qozonxon taxtga chiqdi"
+      ]
+     ],
+     "people": [
+      [
+       "Chig'atoy",
+       "Chingizxonning ikkinchi o'g'li, \"Yasoq qo'riqchisi\""
+      ],
+      [
+       "Mahmud Yalavoch",
+       "Movarounnahr noibi"
+      ],
+      [
+       "Mas'udbek",
+       "noib, pul islohoti o'tkazgan"
+      ],
+      [
+       "Kebekxon",
+       "islohotchi chig'atoy xoni"
+      ],
+      [
+       "Tarmashirin",
+       "islomni rasmiy din qilgan xon"
+      ],
+      [
+       "Ibn Battuta",
+       "arab sayyohi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Movarounnahr Chingizxonning ikkinchi o'g'li Chig'atoyga ulus qilib berilgan.",
+       "answer": "To'g'ri",
+       "explain": "Sharqiy Turkiston va Yettisuv bilan birga."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chig'atoy shaharlarni qayta qurishni qo'llab-quvvatlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U buni otasining yo'liga zid deb hisoblagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muborakshoh islomni qabul qilgan ilk chig'atoy xoni bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "U Ohangaronda yangi dinga o'tganini e'lon qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tarmashirin Hindistonda vafot etgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U G'aznaga ketayotganda qo'lga olinib, qatl etilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxorodagi Mas'udiya madrasasini kim qurdirgan?",
+       "options": [
+        "Mahmud Yalavoch",
+        "Mas'udbek",
+        "Kebekxon",
+        "Baroqxon"
+       ],
+       "answer": 1,
+       "explain": "Mahmud Yalavochning o'g'li Mas'udbek."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kebekxon zarb ettirgan tangalar xalq orasida qanday atalgan?",
+       "options": [
+        "Qopchur",
+        "Kepaki",
+        "Dinor",
+        "Fals"
+       ],
+       "answer": 1,
+       "explain": "\"Kopeyka\" so'zi shundan kelib chiqqan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kebekxon qarorgohini qaysi vohaga ko'chirgan?",
+       "options": [
+        "Farg'ona",
+        "Xorazm",
+        "Qashqadaryo",
+        "Zarafshon"
+       ],
+       "answer": 2,
+       "explain": "Nasaf yaqinida saroy qurdirgan, shahar Qarshi deb atalgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kebekxon davrida Movarounnahrdagi harbiy-ma'muriy birlik qanday atalgan?",
+       "options": [
+        "O'rchin",
+        "Ulus",
+        "Ayl",
+        "Tuman"
+       ],
+       "answer": 3,
+       "explain": "Sharqiy Turkistonda esa \"o'rchin\"."
+      }
+     ],
+     "pages": "52–62",
+     "id": "8-uzb-6"
+    },
+    {
+     "n": 7,
+     "title": "Chig'atoy ulusining ikki qismga bo'linishi va ijtimoiy-iqtisodiy hayot",
+     "text": [
+      "## Ulusning ikkiga bo'linishi",
+      "Chig'atoy ulusiga shimolda Yettisuvdan janubda Amudaryogacha, g'arbda Xorazm janubidan sharqda Sharqiy Turkistongacha bo'lgan yerlar kirgan. Aholining ko'pchiligi turkiylar bo'lsa-da, umumiy holda mo'g'ullar deb atalgan. Qozonxon hokimiyatni markazlashtirmoqchi bo'lganda turk-mo'g'ul amirlari unga qarshi chiqdi. 1345-yil kuzida amir Qazag'on qo'shin to'plab, birinchi jangda yengildi, ammo qattiq qishda Qozonxon qo'shinining otlari qirilib ketgach, ikkinchi jangda xonni mag'lub etdi. Shu bilan Movarounnahrda chig'atoy xonlarining haqiqiy hukmronligi tugadi: davlatni \"ulus amiri\" boshqarib, chingiziylardan biri faqat nomigagina taxtga o'tqazila boshlandi. Qazag'on boshlagan bu an'ana tarixga \"qo'g'irchoq xon\", \"soxta xon\" tushunchalarini olib kirdi; u avval O'qtoy naslidan Donishmandchani, keyin Chig'atoy naslidan Bayonqulini taxtga ko'tardi. Tarixchi Muiniddin Natanziy Qazag'on davrini adolatli davr sifatida ta'riflagan.",
+      "Qazag'on o'limidan keyin uning o'g'li Abdullohning qattiqqo'l siyosati amirlar isyoniga sabab bo'ldi: barlos urug'idan Hoji Barlos boshchiligidagi amirlar uni taxtdan ag'dardi va Movarounnahrda boshboshdoqlik avj oldi. 1348-yilda ulusning sharqiy qismida Tug'luq Temur hukmdor bo'ldi va Chig'atoy ulusi rasman ikkiga bo'lindi. Har ikki qismda ham xonlar amirlarga qaram edi.",
+      "## Soliqlar va ijtimoiy hayot",
+      "Urushlar va talonchilik xalqni holdan toydirgach, ulug' xoqon Munke soliq va hashar ishlarini tartibga soluvchi yorliq chiqardi: yom (pochta bekati)larda ishlatiladigan otlar soni belgilandi, elchilarga aholidan ortiqcha oziq-ovqat va yem olish taqiqlandi. Soliq tizimini Mahmud Yalavoch ishlab chiqqan: hunarmand va savdogarlar \"tamg'a\", chorvadorlar \"qopchur\", dehqonlar \"kalon\" solig'ini to'lagan; ko'chmanchilar mahsulot shaklida \"shulen\" to'lagan, yana bir soliq yilda bir marta hukmdorni sharaflash uchun yig'ilgan. Xalq ham ulus xonlariga, ham mahalliy hukmdorlarga soliq to'lardi; soliqlar ko'pincha barot (ijara) tarzida oldindan yig'ilib, keyin aholidan ortig'i bilan undirilgan. Bunday og'ir sharoitda vaqf xonaqohlari kambag'al va musofirlarni ovqat bilan ta'minlab, ijtimoiy himoya maskani bo'lgan. Boshqalarning yerida ishlagan dehqonlar \"kadivar\", bog' va polizda ishlaganlar \"bog'bon\" va \"muzori\" deb atalgan.",
+      "## Ma'naviy turmush",
+      "Mo'g'ullar istilosi ilm-fan va madaniyatga og'ir zarba berdi, ammo XIII asr ikkinchi yarmidan ular asta tiklana boshladi. Kubraviya tariqati keng yoyildi; Munke xonning onasi Buxoroda qurdirgan \"Xoniya\" madrasasiga Sayfiddin Boxarziy mudarris qilib tayinlandi. Muborakshoh, keyin Tarmashirinning islomni qabul qilishi bilan islom mo'g'ul xonlarining diniga aylandi. Boshlang'ich ta'lim masjid maktablarida taxminan besh yil davom etgan: o'g'il bolalarga imomlar, qizlarga otinlar dars bergan. Madrasalarda 10 yoshdan 40 yoshgacha bo'lgan talabalar 7–12 yil o'qigan. Mo'g'ullarda yozuv bo'lmagani uchun Chingizxon uyg'ur yozuvini qabul qilgan; saroyda farmonlarni yozgan uyg'ur kotiblari \"baxshi\" deb atalgan. Keyinchalik uyg'ur yozuvi o'rnini arab yozuvi egalladi. Buxoroda \"Xoniya\" va \"Mas'udiya\", Urganchda Qutlug' Temur qurdirgan madrasalar ishlagan."
+     ],
+     "terms": [
+      [
+       "Ulus amiri",
+       "chig'atoy xonlari o'rniga amalda davlatni boshqargan amir"
+      ],
+      [
+       "Qo'g'irchoq (soxta) xon",
+       "nomigagina taxtga o'tqazilgan chingiziy"
+      ],
+      [
+       "Tamg'a, qopchur, kalon, shulen",
+       "Chig'atoy ulusidagi soliqlar"
+      ],
+      [
+       "Yom",
+       "pochta bekati"
+      ],
+      [
+       "Kadivar",
+       "boshqalar yerida ishlovchi dehqon"
+      ],
+      [
+       "Baxshi",
+       "saroydagi uyg'ur kotibi"
+      ]
+     ],
+     "dates": [
+      [
+       "1345-yil",
+       "Qazag'on Qozonxonga qarshi chiqdi"
+      ],
+      [
+       "1348-yil",
+       "Tug'luq Temur sharqda hukmdor bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Amir Qazag'on",
+       "ulus amiri, Qozonxonni yenggan"
+      ],
+      [
+       "Tug'luq Temur",
+       "sharqiy qismning hukmdori"
+      ],
+      [
+       "Hoji Barlos",
+       "barlos amiri"
+      ],
+      [
+       "Sayfiddin Boxarziy",
+       "kubraviya shayxi, Xoniya madrasasi mudarrisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Amir Qazag'on chingiziylarni nomigagina taxtga o'tqazish an'anasini boshlagan.",
+       "answer": "To'g'ri",
+       "explain": "\"Qo'g'irchoq xon\" tushunchasi shundan kelib chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chig'atoy ulusi 1348-yilda Tug'luq Temur hokimiyatga kelgach rasman ikkiga bo'lingan.",
+       "answer": "To'g'ri",
+       "explain": "U ulusning sharqiy qismida hukmdor bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chig'atoy ulusida soliq tizimini Kebekxon ishlab chiqqan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni Mahmud Yalavoch ishlab chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mo'g'ullar Chingizxon davridan boshlab arab yozuvidan foydalangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Chingizxon uyg'ur yozuvini qabul qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dehqonlar to'laydigan soliq qanday atalgan?",
+       "options": [
+        "Tamg'a",
+        "Qopchur",
+        "Kalon",
+        "Shulen"
+       ],
+       "answer": 2,
+       "explain": "Tamg'a — hunarmand va savdogarlar, qopchur — chorvadorlar solig'i."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yom nima?",
+       "options": [
+        "Soliq turi",
+        "Madrasa",
+        "Pochta bekati",
+        "Harbiy birlik"
+       ],
+       "answer": 2,
+       "explain": "Choparlar ot almashtiradigan yo'l bekati."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Abdullohni taxtdan ag'dargan amirlarga kim boshchilik qilgan?",
+       "options": [
+        "Amir Qazag'on",
+        "Tug'luq Temur",
+        "Hoji Barlos",
+        "Qozonxon"
+       ],
+       "answer": 2,
+       "explain": "Barlos urug'idan Hoji Barlos."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Saroyda farmon yozgan uyg'ur kotiblari qanday atalgan?",
+       "options": [
+        "Kadivar",
+        "Baxshi",
+        "Muzori",
+        "Yasovul"
+       ],
+       "answer": 1,
+       "explain": "Baxshi."
+      }
+     ],
+     "pages": "63–69",
+     "id": "8-uzb-7"
+    },
+    {
+     "n": 8,
+     "title": "XIII asr – XIV asr birinchi yarmida ilm-fan",
+     "text": [
+      "## Adabiyot",
+      "Chig'atoy ulusi davrida ilm-fan qo'shni o'lkalarga nisbatan sustroq rivojlangan bo'lsa-da, adabiyot, tafsir, hadis va tarixnavislik o'sib bordi. Bu davrda Jaloliddin Rumiy (1207–1272), Sa'diy Sheroziy va Amir Xusrav Dehlaviy (1253–1325) jahon adabiyotida keng tanildi. Asli balxlik Jaloliddin Rumiy arab, fors va turkiy tillarda ijod qilgan, umrining ko'p qismini Rumda (Kichik Osiyoda) o'tkazgani uchun Rumiy nisbasini olgan. U Halab, Damashq va Bag'dod madrasalarida o'qib, tasavvuf shoiri va faylasufi sifatida mashhur bo'ldi va 36 ming baytli \"Masnaviyi ma'naviy\" dostonini yaratdi. Rumiy haqidagi bir hikoyatda u bolaga shirinlik yemaslikni maslahat berishdan oldin o'zi bu odatdan voz kechgani aytiladi — donishmand boshqalarni o'zi bosmagan yo'lga undamaydi.",
+      "Sa'diy Sheroziy \"Guliston\" va \"Bo'ston\" asarlari bilan shuhrat qozongan. U 20 yil davomida Kichik Osiyo, Misr, Xuroson, Hindiston bo'ylab sayohat qilgan, asarlarida Vatanga muhabbat, insonparvarlik va hukmdorlarni adolatga chaqirish g'oyalari yetakchi. Ota-bobosi Keshdan mo'g'ul bosqinidan qochib Hindistonga borgan Amir Xusrav Dehli saroyida yashab, \"Xamsa\" va boshqa asarlarni yozgan.",
+      "## Tarixnavislik",
+      "XIII asr ikkinchi yarmidan tarixnavislik rivojlandi: Juzjoniy, Alouddin Otamalik Juvayniy, Fazlulloh Rashiduddin va Shihobiddin Nasaviy mo'g'ullar istilosi haqida muhim tarixiy asarlar yozdi.",
+      "## Pahlavon Mahmud, Rabg'uziy va Naqshband",
+      "Faylasuf va ruboiynavis Pahlavon Mahmud (1247–1326) olim, shoir, kuragi yerga tegmagan polvon va po'stindo'z hunarmand bo'lgan. Mukofot va daromadini yetim-yesir va kambag'allarga ulashgani uchun xalq uni saxovatli va adolatli inson sifatida hurmat qilgan, \"Puryovaliy\" — polvonlar boshlig'i deb atagan; maqbarasi Xivada joylashgan. Turkiy tilda ijod qilgan Nosiriddin Rabg'uziy 1309-yilda mo'g'ul beklaridan biri To'qbug'aning iltimosi bilan \"Qisasi Rabg'uziy\" asarini yozdi; 72 qismli bu asarda payg'ambarlar qissalari, rivoyat va hikoyatlar bayon etilgan. Naqshbandiya tariqati asoschisi Bahouddin Naqshband (1318–1389) halol mehnat bilan kun ko'rish g'oyasini targ'ib qilgan. Uning shiori — \"Dil ba yoru dast ba kor\" (\"Ko'ngling Allohda, qo'ling ishda bo'lsin\"). Yoshligida matoga naqsh solish hunari bilan shug'ullangani uchun Naqshband laqabini olgan, hukmdorlardan uzoq yurib, topganini muhtojlarga ulashgan."
+     ],
+     "terms": [
+      [
+       "Tasavvuf",
+       "islomdagi ma'naviy-axloqiy ta'limot"
+      ],
+      [
+       "Tariqat",
+       "tasavvufdagi yo'nalish, maktab"
+      ],
+      [
+       "Ruboiy",
+       "to'rt misrali she'r"
+      ],
+      [
+       "Tarixnavislik",
+       "tarix asarlarini yozish"
+      ]
+     ],
+     "dates": [
+      [
+       "1207–1272-yillar",
+       "Jaloliddin Rumiy"
+      ],
+      [
+       "1247–1326-yillar",
+       "Pahlavon Mahmud"
+      ],
+      [
+       "1309-yil",
+       "\"Qisasi Rabg'uziy\" yozildi"
+      ],
+      [
+       "1318–1389-yillar",
+       "Bahouddin Naqshband"
+      ]
+     ],
+     "people": [
+      [
+       "Jaloliddin Rumiy",
+       "tasavvuf shoiri, \"Masnaviy\" muallifi"
+      ],
+      [
+       "Sa'diy Sheroziy",
+       "\"Guliston\" va \"Bo'ston\" muallifi"
+      ],
+      [
+       "Amir Xusrav Dehlaviy",
+       "Dehlida ijod qilgan shoir"
+      ],
+      [
+       "Pahlavon Mahmud",
+       "shoir, polvon, hunarmand"
+      ],
+      [
+       "Nosiriddin Rabg'uziy",
+       "\"Qisasi Rabg'uziy\" muallifi"
+      ],
+      [
+       "Bahouddin Naqshband",
+       "naqshbandiya tariqati asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Masnaviyi ma'naviy\" dostonini Jaloliddin Rumiy yaratgan.",
+       "answer": "To'g'ri",
+       "explain": "36 ming baytli doston."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Guliston\" va \"Bo'ston\" asarlari Amir Xusrav Dehlaviyga tegishli.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular Sa'diy Sheroziyning asarlari."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Pahlavon Mahmud po'stindo'z hunarmand ham bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "U shoir, faylasuf va polvon ham edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bahouddin Naqshband saroyda bosh vazir bo'lib ishlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U hukmdorlardan o'zini uzoq tutgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Qisasi Rabg'uziy\" qaysi yili yozilgan?",
+       "options": [
+        "1258-yil",
+        "1370-yil",
+        "1309-yil",
+        "1220-yil"
+       ],
+       "answer": 2,
+       "explain": "Nosiriddin To'qbug'aning iltimosiga ko'ra."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Dil ba yoru dast ba kor\" shiori kimga tegishli?",
+       "options": [
+        "Bahouddin Naqshband",
+        "Najmiddin Kubro",
+        "Pahlavon Mahmud",
+        "Sa'diy Sheroziy"
+       ],
+       "answer": 0,
+       "explain": "Naqshbandiya tariqati asoschisi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jaloliddin Rumiy asli qaysi shahardan bo'lgan?",
+       "options": [
+        "Balx",
+        "Buxoro",
+        "Sheroz",
+        "Kesh"
+       ],
+       "answer": 0,
+       "explain": "Asli balxlik, umrining ko'p qismi Rumda o'tgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Pahlavon Mahmudning xalq bergan nomi qaysi?",
+       "options": [
+        "Balogardon",
+        "Rumiy",
+        "Puryovaliy",
+        "Dehlaviy"
+       ],
+       "answer": 2,
+       "explain": "Polvonlar boshlig'i."
+      }
+     ],
+     "pages": "70–74",
+     "id": "8-uzb-8"
+    }
+   ]
+  },
+  {
+   "title": "III bo'lim. Amir Temur va temuriylar davri",
+   "topics": [
+    {
+     "n": 9,
+     "title": "XIV asrning o'rtalarida Turonda yuzaga kelgan siyosiy vaziyat",
+     "text": [
+      "## Ulusning bekliklarga bo'linishi",
+      "XIV asrning 40–50-yillarida Chig'atoy ulusida o'zaro urushlar va o'zboshimchalik hukm surdi. 1346-yil bahorida Qarshi yaqinidagi jangda amir Qazag'on Qozonxonni yengdi, xon halok bo'ldi. Chingiziy bo'lmagani uchun Qazag'on taxtga o'tira olmas edi, shu sababli Donishmandchaxonni, keyin Bayonqulixonni taxtga o'tqazib, hokimiyatni o'zi boshqardi. 1358-yilda fitnachilar Qazag'onni o'ldirdi, o'g'li Abdulla hokimiyatni ushlab tura olmadi. Hisor hokimi Bayon Suldus va Kesh hokimi Hoji Barlos taxtga Temurshohni o'tqazdi, ammo uning ta'siri kam bo'lib, ulus mayda bekliklarga bo'linib ketdi.",
+      "## Tug'luq Temur yurishi va Temurbek",
+      "Ulusning sharqiy qismida — Mo'g'ulistonda xon deb e'lon qilingan Tug'luq Temur g'arbda ham chingiziylar hukmini tiklash uchun 1360-yil fevral–mart oylarida Movarounnahrga bostirib kirdi. Shu voqealar bilan bog'liq holda manbalarda ilk bor Amir Temur nomi tilga olinadi. Amir Temur 1336-yil 9-aprelda Kesh yaqinidagi Xo'ja Ilg'or qishlog'ida barlos urug'idan bo'lgan Tarag'oy bahodir oilasida tug'ilgan. U diniy va dunyoviy ilmlarni o'rgangan, tarix, tibbiyot, astronomiya, me'morchilikni yaxshi bilgan, mohir shaxmatchi bo'lgan. Hoji Barlos Xurosonga qochganda, Temur \"ikkovimiz ketsak, merosiy yurtimiz begonalarga qoladi\" deb, Tug'luq Temur xizmatiga bordi va 24 yoshida Kesh dorug'asi (hokimi) etib tayinlandi. Ammo xon Movarounnahrda noib qilib qoldirgan o'g'li Ilyosxo'ja va amir Bekchikning zo'ravonligi tufayli Temur yurtni tark etishga majbur bo'ldi.",
+      "## Amir Husayn bilan ittifoq",
+      "1360-yilda Temur Qazag'onning nabirasi, Balx hokimi Amir Husayn bilan yaqinlashib, uning singlisi O'ljoy Turkon og'oga uylandi. To'qqiz yil davomida u Husayn bilan avval yonma-yon, keyin raqib bo'lib faoliyat yuritdi. 1362-yilda Seyistonda jangda o'ng qo'li va o'ng oyog'iga o'q tegib, bir umr oqsoq bo'lib qoldi. 1363–1364-yillarda ikki amir Ilyosxo'jani Movarounnahrdan haydab chiqardi; Husayn ulug' amir bo'lib, Qobilshohni nomigagina xon qildi, Temur yana Keshni boshqardi.",
+      "## Loy jangi",
+      "1365-yil 22-mayda Chinoz bilan Toshkent oralig'ida mo'g'ullar bilan hal qiluvchi jang bo'ldi. Kuchli yomg'irdan maydon loyga aylangani uchun u \"Loy jangi\" deb ataladi; yoy iplari bo'shab, kamonchilar ojiz qoldi. Temur boshqargan so'l qanot dushmanni ortga surdi, lekin Husayn mo'g'ullarning soxta chekinish hiylasidan qo'rqib, Temurning birgalikda hujum qilish taklifiga quloq solmadi. Jang yutqazildi, amirlar o'z yurtlariga chekindi va Samarqand himoyasiz qoldi.",
+      "## Samarqanddagi sarbadorlar",
+      "Shahar mudofaasini sarbadorlar (\"boshi dorda\") o'z qo'liga oldi. Bu harakat XIV asr 30-yillarida Xurosonda mo'g'ul zulmiga qarshi paydo bo'lgan edi. Samarqandda unga madrasa mudarrisi Mavlonozoda, mergan Xurdak Buxoriy va hunarmandlar oqsoqoli Abu Bakr Kalaviy boshchilik qildi. Mo'g'ullar bosh ko'chadan kirganda kamonchilar pistirmasiga duch kelib, katta talafot ko'rdi; ot o'lati ham tarqalib, Ilyosxo'ja Movarounnahrni tark etdi. 1366-yil bahorida Amir Husayn Konigilda sarbadorlar boshliqlarini ziyofatga chaqirib, ertasiga ularni qatl ettirdi. Mavlonozodani Amir Temur himoyasiga olib qutqardi, bu Samarqand xalqining unga hurmatini oshirdi."
+     ],
+     "terms": [
+      [
+       "Dorug'a",
+       "viloyat yoki tuman hokimi"
+      ],
+      [
+       "Sarbadorlar",
+       "\"boshi dorda\" — mo'g'ul zulmiga qarshi harakat"
+      ],
+      [
+       "Loy jangi",
+       "1365-yilda mo'g'ullar bilan bo'lgan jang"
+      ]
+     ],
+     "dates": [
+      [
+       "1336-yil 9-aprel",
+       "Amir Temur tug'ildi"
+      ],
+      [
+       "1346-yil",
+       "Qazag'on Qozonxonni yengdi"
+      ],
+      [
+       "1360-yil",
+       "Tug'luq Temur yurishi, Temur Kesh dorug'asi"
+      ],
+      [
+       "1362-yil",
+       "Seyistondagi jarohat"
+      ],
+      [
+       "1365-yil 22-may",
+       "Loy jangi"
+      ],
+      [
+       "1366-yil",
+       "Konigil voqeasi"
+      ]
+     ],
+     "people": [
+      [
+       "Tug'luq Temur",
+       "Mo'g'uliston xoni"
+      ],
+      [
+       "Ilyosxo'ja",
+       "Tug'luq Temurning o'g'li, Movarounnahr noibi"
+      ],
+      [
+       "Amir Husayn",
+       "Balx hokimi, Qazag'onning nabirasi"
+      ],
+      [
+       "Mavlonozoda",
+       "sarbadorlar rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur 1336-yil 9-aprelda tug'ilgan.",
+       "answer": "To'g'ri",
+       "explain": "Kesh yaqinidagi Xo'ja Ilg'or qishlog'ida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur Seyistondagi jangda jarohatlanib, oqsoq bo'lib qolgan.",
+       "answer": "To'g'ri",
+       "explain": "1362-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Loy jangida Amir Husayn va Amir Temur g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "Jang mo'g'ullar foydasiga tugagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mavlonozodani Amir Husayn afv etgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni Amir Temur himoyasiga olib qutqargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Loy jangi qachon bo'lgan?",
+       "options": [
+        "1360-yil mart",
+        "1370-yil aprel",
+        "1365-yil 22-may",
+        "1346-yil bahor"
+       ],
+       "answer": 2,
+       "explain": "Chinoz va Toshkent oralig'ida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amir Temur 1360-yilda qaysi viloyatga dorug'a etib tayinlangan?",
+       "options": [
+        "Samarqand",
+        "Balx",
+        "Farg'ona",
+        "Kesh"
+       ],
+       "answer": 3,
+       "explain": "24 yoshida Kesh dorug'asi bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Sarbador\" so'zi nimani anglatadi?",
+       "options": [
+        "Ozod odam",
+        "Boshi dorda",
+        "Mard jangchi",
+        "Yer egasi"
+       ],
+       "answer": 1,
+       "explain": "Forscha \"boshi dorda\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Samarqand sarbadorlarining rahbarlaridan biri kim edi?",
+       "options": [
+        "Hoji Barlos",
+        "Bekchik",
+        "Bayon Suldus",
+        "Mavlonozoda"
+       ],
+       "answer": 3,
+       "explain": "Madrasa mudarrisi Mavlonozoda."
+      }
+     ],
+     "pages": "76–86",
+     "id": "8-uzb-9"
+    },
+    {
+     "n": 10,
+     "title": "Amir Temur – Movarounnahr hukmdori",
+     "text": [
+      "## Ikki amir o'rtasidagi raqobat",
+      "Konigil voqeasidan keyin Samarqand xalqi orasida Husaynga ishonch kamayib, Temurning nufuzi oshdi. Husayn amirlarga og'ir soliq solib, Temurning safdoshlarini siquvga oldi; Temur esa ularning qarzini to'lashda hatto xotinining taqinchoqlarini ham ayamadi. 1366-yilda O'ljoy Turkon og'oning vafoti ikki amir orasidagi so'nggi rishtani uzdi. 1370-yilda Husayn Balxda, Temur Termiz yaqinidagi Biyo degan joyda jangga hozirlandi. Shu yerda diniy arbob Mir Sayyid Baraka Temurga hokimiyat ramzi — nog'ora va bayroq topshirdi, Husayndan norozi amirlar Temurga qo'shila boshladi.",
+      "## Movarounnahr amiri",
+      "1370-yil aprelida Balx ikki kunlik qamaldan keyin taslim bo'ldi. Masjid minorasiga yashiringan Husayn qo'lga olinib, qasos olish maqsadida amir Kayxusrav tomonidan o'ldirildi. Qurultoy chingiziy Suyurg'atmishni (1370–1388) xon qildi, davlatni esa \"Movarounnahr amiri\" bo'lgan Amir Temur boshqardi. 34 yoshli Temur Samarqandni poytaxt qildi. Suyurg'atmish va uning o'g'li Sulton Mahmudxon nomigagina xon bo'lib, barcha hokimiyat Temur qo'lida edi. Qurultoyga bo'ysunmagan Shiburg'on hokimi Zinda Chashm mag'lub etildi, ammo Temur uni afv etdi. \"Temur tuzuklari\"da u muxoliflarning ko'nglini ovlab, ularni do'stga aylantirish tadbirlarini qo'llaganini yozadi.",
+      "## Dastlabki islohotlar",
+      "Amir Temur qonun ustuvorligini ta'minladi, maxsus qo'shin tuzib, sipohsolorlar, vazir, tuman boshliqlari va mingboshilarni tayinladi. Samarqanddagi qurultoyda amirlarga martabasiga qarab mansab va mulk ulashdi. Dastlabki farmonlarida yo'llar xavfsizligi, pochta, xarob yerlarni obod qilish, rabot va xonaqohlar, kambag'allar uchun xayrxonalar qurish buyurilgan. U sayyidlar, ulamolar, qozi va shayxlarga katta hurmat ko'rsatdi. \"Tuzuklar\"da u har ishni kengash bilan boshlaganini, ishga kirishishdan oldin undan chiqish yo'llarini ham o'ylab qo'yganini yozgan. Amir Temur Turon zaminida davlat mustaqilligini tiklab, markazlashgan davlat tizimini yaratdi.",
+      "## Suiqasd",
+      "1372-yilda Mo'g'uliston yurishidan qaytayotganda Temurni O'tror yaqinida ov paytida qo'lga olish rejasi tuzildi. Xavfsizlik xizmati fitnani fosh etdi. Ayrim fitnachilar jazolandi, Saroymulkxonimning qarindoshi Amir Muso afv etildi, payg'ambar avlodidan bo'lganlar esa hajga jo'natildi. Temur sayyidlar va ulamolarni o'limga hukm qilmay, nufuzli kishilarning iltimoslarini inobatga olib, jamiyat barqarorligini saqlashga intildi."
+     ],
+     "terms": [
+      [
+       "Qurultoy",
+       "amirlar va lashkarboshilarning kengashi"
+      ],
+      [
+       "Sipohsolor",
+       "qo'shin boshlig'i"
+      ],
+      [
+       "Rabot",
+       "yo'l bo'yidagi karvonsaroy"
+      ],
+      [
+       "\"Temur tuzuklari\"",
+       "Amir Temurning davlat boshqaruvi haqidagi o'gitlari"
+      ]
+     ],
+     "dates": [
+      [
+       "1366-yil",
+       "O'ljoy Turkon og'o vafot etdi"
+      ],
+      [
+       "1370-yil aprel",
+       "Amir Temur Movarounnahr amiri bo'ldi"
+      ],
+      [
+       "1372-yil",
+       "Temurga suiqasd fosh etildi"
+      ]
+     ],
+     "people": [
+      [
+       "Mir Sayyid Baraka",
+       "Temurning piri"
+      ],
+      [
+       "Suyurg'atmish",
+       "nomigagina xon"
+      ],
+      [
+       "Zinda Chashm",
+       "Shiburg'on hokimi"
+      ],
+      [
+       "Saroymulkxonim",
+       "Temurning rafiqasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mir Sayyid Baraka Temurga nog'ora va bayroq topshirgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu hokimiyat ramzlari edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1370-yilgi qurultoyda Amir Temur xon deb e'lon qilingan.",
+       "answer": "Noto'g'ri",
+       "explain": "Xon qilib chingiziy Suyurg'atmish ko'tarilgan, Temur \"Movarounnahr amiri\" bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur Samarqandni poytaxt qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Keshdan Samarqandga ko'chgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur Zinda Chashmni qatl ettirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Zinda Chashmni afv etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amir Husayn qaysi shaharda taslim bo'lgan?",
+       "options": [
+        "Balx",
+        "Samarqand",
+        "Termiz",
+        "Hirot"
+       ],
+       "answer": 0,
+       "explain": "1370-yil aprelida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Suyurg'atmish qaysi yillarda nomigagina xon bo'lgan?",
+       "options": [
+        "1370–1388",
+        "1388–1402",
+        "1360–1370",
+        "1346–1348"
+       ],
+       "answer": 0,
+       "explain": "Undan keyin o'g'li Sulton Mahmudxon."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amir Temur qarorlari va o'gitlari jamlangan asar qaysi?",
+       "options": [
+        "\"Zafarnoma\"",
+        "\"Temur tuzuklari\"",
+        "\"Siyosatnoma\"",
+        "\"Jome at-tavorix\""
+       ],
+       "answer": 1,
+       "explain": "\"Temur tuzuklari\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1372-yildagi suiqasd qayerda amalga oshirilishi kerak edi?",
+       "options": [
+        "Samarqandda",
+        "O'tror yaqinida",
+        "Balxda",
+        "Keshda"
+       ],
+       "answer": 1,
+       "explain": "Qarosomon mavzeyida ov paytida."
+      }
+     ],
+     "pages": "87–93",
+     "id": "8-uzb-10"
+    },
+    {
+     "n": 11,
+     "title": "Amir Temur markazlashgan davlat tuzish yo'lida",
+     "text": [
+      "## Chegaralarni mustahkamlash",
+      "XIV asr 70-yillari boshida Amir Temur Amudaryo va Sirdaryo oralig'idagi yerlarni birlashtirdi, Farg'ona vodiysi, O'tror, Yassi va Sayramni egalladi. 1376-yilda o'g'li Umarshayx Mirzoni Farg'ona hokimi qildi. Mo'g'uliston bilan kurash 1371–1390-yillarda davom etdi: Temur mo'g'ul xonlarini Irtish ortiga chekinishga majbur qilib, ularning qarorgohini egalladi va Xizirxo'jani xon qilib tayinladi. Shu bilan Sirdaryo bo'yi va Farg'onaga solinayotgan xavfga chek qo'yildi. Shimolda u Jo'chi ulusining ikki qismi — Oltin O'rda va Oq O'rda bilan ham kurashdi.",
+      "## Xorazmga yurishlar",
+      "Mo'g'ullar davrida Xorazm ikkiga bo'lingan edi: markazi Urganch (Gurganj) bo'lgan shimoliy qismi Jo'chi ulusiga, markazi Kat bo'lgan janubiy qismi Chig'atoy ulusiga qarardi. 1360-yillarda qo'ng'irot so'fiylari sulolasidan Husayn So'fi ikki qismni birlashtirib oldi. Temur yuborgan elchiga u \"Mamlakatni qilich bilan olganman, faqat qilich bilan olish mumkin\" deb javob berdi, ikkinchi elchi zindonga tashlandi. 1371-yilda Temur Xorazmga yurib, Katni oldi; Husayn So'fi yengilib, Gurganjda vafot etdi. Uning akasi Yusuf So'fi sulh tuzib, uni bir necha bor buzdi, shuning uchun yurishlar takrorlandi. Yusuf So'fining qizi Sevinchbeka (Xonzoda begim) Temurning o'g'li Jahongir Mirzoga uzatilgan, ulardan valiahd Muhammad Sulton tug'ilgan. Oxiri Sulaymon So'fi To'xtamish bilan birlashib hujum qilgach, 1388-yilgi beshinchi yurishda Gurganj egallandi va so'fiylar sulolasi tugatildi; Xorazmda Temur nomiga xutba o'qilib, tanga zarb etildi.",
+      "## Xuroson va Eron",
+      "Xurosonda kurdlar sulolasidan Hirot hukmdori Malik G'iyosiddin Pir Ali Temurning elchisini ushlab qoldi. 1381-yil fevralida Temur Xurosonga yurdi va Hirot kalitlarini topshirdi; Temur 2000 asirni ozod qilishni buyurdi. Shayx Zayniddin Toyobodiy Temurga shaharni vayron qilmaslik va xalqqa zulm qilmaslikni nasihat qilgan va uning pirlaridan biriga aylangan. Temurning katta yurishlari \"uch yillik\" (1386–1388), \"besh yillik\" (1392–1396) va \"yetti yillik\" (1399–1405) deb ataladi. Uch yillik yurishda Ozarbayjon, Mozandaron, G'ilon, Tiflis va Van qal'alari egallandi. Temur o'z ixtiyori bilan taslim bo'lgan shaharlarga ziyon yetkazmagan, ammo Isfahon aholisi u qoldirgan 3 ming askarni qirib tashlagach, aybdorlarni qattiq jazolagan. Besh yillik yurishda Erondagi muzaffariylar sulolasi tugatildi, so'nggi hukmdor Shoh Mansur jangda halok bo'ldi. 1394-yilda Mordin qamali paytida nabirasi Ulug'bek tug'ilgani haqida xabar kelgach, Temur xursandligidan qal'a aholisining gunohidan kechgan."
+     ],
+     "terms": [
+      [
+       "Oltin O'rda / Oq O'rda",
+       "Jo'chi ulusining ikki qismi"
+      ],
+      [
+       "So'fiylar",
+       "Xorazmdagi qo'ng'irot sulolasi"
+      ],
+      [
+       "Muhassil",
+       "tovon pulini yig'uvchi amaldor"
+      ]
+     ],
+     "dates": [
+      [
+       "1371-yil",
+       "Xorazmga birinchi yurish"
+      ],
+      [
+       "1376-yil",
+       "Umarshayx Farg'ona hokimi"
+      ],
+      [
+       "1381-yil",
+       "Hirot egallandi"
+      ],
+      [
+       "1386–1388-yillar",
+       "uch yillik yurish"
+      ],
+      [
+       "1388-yil",
+       "Gurganj egallandi"
+      ],
+      [
+       "1392–1396-yillar",
+       "besh yillik yurish"
+      ],
+      [
+       "1399–1405-yillar",
+       "yetti yillik yurish"
+      ]
+     ],
+     "people": [
+      [
+       "Husayn So'fi",
+       "Xorazm hukmdori"
+      ],
+      [
+       "Yusuf So'fi",
+       "sulhni buzgan Xorazm hukmdori"
+      ],
+      [
+       "Zayniddin Toyobodiy",
+       "Temurning piri"
+      ],
+      [
+       "Shoh Mansur",
+       "muzaffariylarning so'nggi hukmdori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Amir Temurning Mo'g'ulistonga qarshi kurashi yigirma yilga yaqin davom etgan.",
+       "answer": "To'g'ri",
+       "explain": "1371–1390-yillarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mo'g'ullar davrida Janubiy Xorazmning markazi Urganch bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Janubiy Xorazm markazi Kat, shimoliyniki Urganch bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xorazmdagi so'fiylar sulolasi 1388-yilda tugatilgan.",
+       "answer": "To'g'ri",
+       "explain": "Beshinchi yurishda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muzaffariylar sulolasi \"uch yillik\" yurishda tugatilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U \"besh yillik\" yurishda tugatilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Besh yillik\" yurish qaysi yillarda bo'lgan?",
+       "options": [
+        "1386–1388",
+        "1399–1405",
+        "1371–1376",
+        "1392–1396"
+       ],
+       "answer": 3,
+       "explain": "1392–1396-yillarda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kimning tug'ilgani haqidagi xabardan keyin Temur Mordin aholisini afv etgan?",
+       "options": [
+        "Shohrux",
+        "Muhammad Sulton",
+        "Boysung'ur",
+        "Ulug'bek"
+       ],
+       "answer": 3,
+       "explain": "1394-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amir Temur 1376-yilda Farg'ona hokimi qilib kimni tayinlagan?",
+       "options": [
+        "Mironshoh Mirzo",
+        "Jahongir Mirzo",
+        "Umarshayx Mirzo",
+        "Shohrux Mirzo"
+       ],
+       "answer": 2,
+       "explain": "Umarshayx Mirzoni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hirot hukmdori kim edi?",
+       "options": [
+        "Husayn So'fi",
+        "Malik G'iyosiddin Pir Ali",
+        "Shoh Mansur",
+        "Sulton Iso"
+       ],
+       "answer": 1,
+       "explain": "Kurdlar sulolasidan."
+      }
+     ],
+     "pages": "94–99",
+     "id": "8-uzb-11"
+    },
+    {
+     "n": 12,
+     "title": "Amir Temurning davlat chegaralarini mustahkamlashi",
+     "text": [
+      "## XIV asr oxiridagi xalqaro vaziyat",
+      "XIV asr oxirida Amir Temur davlati, Usmoniylar (Turkiya), Misr va Oltin O'rda eng qudratli davlatlar edi. Temur uchun eng katta xavf shimoldagi Oq O'rda va Oltin O'rda bo'lib, Jo'chi ulusi birlashsa, butun Turonga yana tahdid solishi mumkin edi. 1376-yilda Oq O'rda hokimi O'rusxon qurultoyda raqiblarini qatl ettirganda, To'xtamish Samarqandga, Temur huzuriga qochib keldi va uning yordamida taxtni egalladi. Ammo To'xtamish yaxshilikni tez unutdi: 1385-yilda Temur davlatiga qarashli Ozarbayjonni egallashga urindi va ikki hukmdor orasida urushlar boshlandi.",
+      "## Qunduzcha va Terek janglari",
+      "1391-yilda Dashti Qipchoqqa yurgan Temur Ulug'tog' yonbag'rida yurish xotirasiga turkiy yozuvli bitiktosh o'rnattirdi (hozir Sankt-Peterburgdagi Ermitajda). Shu yili Qunduzcha jangida To'xtamish yengildi. To'xtamish Misr va Usmoniylar bilan ittifoq tuzib, yana hujumga o'tdi. 1395-yil aprelida Shimoliy Kavkazdagi Terek daryosi bo'yida hal qiluvchi jang bo'ldi. Klavixoning yozishicha, Temur lashkargohda ayollarga dubulg'a kiydirib, jangchilar o'rnida qoldirgan, o'zi esa asosiy qo'shin bilan tunda daryodan kechib o'tib, dushmanning ortidan chiqqan. To'xtamish qochdi; Temur Don bo'yidagi Azoqni, Ryazan va Yelets yerlarini, Oltin O'rda poytaxti Saroy Berkani egalladi. Natijada xalqaro savdo yo'llari yana janubga, Movarounnahr orqali o'tadigan an'anaviy yo'nalishga qaytdi.",
+      "## Hindiston yurishi",
+      "1398-yil mayida Temur 92 ming askar bilan Hindistonga yurdi, Kobul va Mo'ltonni egallab, Hind daryosidan o'tdi. Dekabrda Dehli sultoni Mahmud bilan jangda hindlar 120 ta sovut kiygan jangovar fil bilan chiqdi. Temur qo'shin oldiga xandaq qazdirdi, fillarga qarshi temir tikanlar tayyorlatdi. Dushman tor-mor etildi; jangda 16 yoshli Xalil Sulton bir filni haydab keltirib, qahramonlik ko'rsatdi. Yurish 1399-yil bahorida tugadi. Shu yurishda bergan va'dasiga ko'ra Temur Samarqandda jome masjidini qurdirdi: toshlarni tashishda Hindistondan keltirilgan 95 fil ishlatildi.",
+      "## Anqara jangi",
+      "Usmoniylar sultoni Boyazid tezkor g'alabalari uchun \"Yildirim\" (chaqmoq) laqabini olgan, 1396-yilda Nikopol yaqinida Yevropa salibchilarini yengib, Konstantinopolni qamal qilgan edi. U Misr sultoni, Qoraqo'yunli Qora Yusuf va Sulton Ahmad Jaloyir bilan Temurga qarshi ittifoq tuzdi; Misr Temurning elchilarini zindonga tashladi. 1400-yil kuzida Temur Suriyada Halab va boshqa shaharlarni egalladi. Boyazid bilan to'rt marta maktub almashilgan bo'lsa-da, kelishuvga erishilmadi va 1402-yil iyulida Anqara yaqinida jang bo'ldi. Temur dushman qanotlarini qurshab oldi, Boyazid qo'shinining bir qismi muzokaralar orqali uning tomoniga o'tdi. Boyazid asirga tushdi; Temur unga izzat ko'rsatdi, 1403-yilda Boyazid vafot etgach, taxtni uning o'g'illaridan biriga qoldirdi. Usmoniylar davlati Yevropa bilan oradagi \"devor\" sifatida saqlab qolindi.",
+      "## Xitoy yurishi va Temurning vafoti",
+      "Min imperatorlari qo'shni davlatlarni o'ziga qaram deb bilib, Temurdan o'lpon talab qildi. 1404-yil oxirida Temur 200 ming qo'shin bilan Xitoyga yo'lga chiqdi. O'sha qish nihoyatda qattiq keldi, Sirdaryo qalin muzlab qoldi. O'trorda Temur qattiq shamollab qoldi va 1405-yil 18-fevralda vafot etdi. U Movarounnahrda mo'g'ul zulmini tugatib, Eron, Iroq, Kavkaz, Oltin O'rda va Shimoliy Hindistongacha cho'zilgan ulkan saltanat barpo etdi. Valiahd nabirasi Muhammad Sulton 1403-yilda vafot etgan bo'lib, Go'ri Amir maqbarasiga dafn etilgan edi."
+     ],
+     "terms": [
+      [
+       "Bitiktosh",
+       "yozuv o'yilgan yodgorlik toshi"
+      ],
+      [
+       "Hirovul",
+       "qo'shinning oldingi qismi"
+      ],
+      [
+       "Valiahd",
+       "taxt vorisi"
+      ],
+      [
+       "O'lpon",
+       "tobe davlat to'laydigan soliq"
+      ]
+     ],
+     "dates": [
+      [
+       "1391-yil",
+       "Qunduzcha jangi"
+      ],
+      [
+       "1395-yil",
+       "Terek daryosi bo'yidagi jang"
+      ],
+      [
+       "1398–1399-yillar",
+       "Hindiston yurishi"
+      ],
+      [
+       "1402-yil",
+       "Anqara jangi"
+      ],
+      [
+       "1405-yil 18-fevral",
+       "Amir Temur vafot etdi"
+      ]
+     ],
+     "people": [
+      [
+       "To'xtamish",
+       "Oltin O'rda xoni"
+      ],
+      [
+       "Boyazid Yildirim",
+       "Usmoniylar sultoni"
+      ],
+      [
+       "Xalil Sulton",
+       "Temurning nabirasi"
+      ],
+      [
+       "Muhammad Sulton",
+       "Temurning valiahd nabirasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "To'xtamish dastlab Amir Temur yordamida hokimiyatga kelgan.",
+       "answer": "To'g'ri",
+       "explain": "U O'rusxondan qochib, Samarqandga kelgan edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Terek daryosi bo'yidagi jang 1395-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1395-yil aprelida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Anqara jangida Boyazid Yildirim g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "Boyazid yengilib, asirga olingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur Xitoy yurishi paytida Pekinni egallagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U yurish boshida O'trorda vafot etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amir Temur qayerda va qachon vafot etgan?",
+       "options": [
+        "Samarqandda, 1404-yil",
+        "O'trorda, 1405-yil 18-fevral",
+        "Anqarada, 1402-yil",
+        "Keshda, 1405-yil"
+       ],
+       "answer": 1,
+       "explain": "Xitoyga yurish paytida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Boyazidning \"Yildirim\" laqabi nimani anglatadi?",
+       "options": [
+        "Chaqmoq",
+        "Arslon",
+        "Temir",
+        "Bo'ron"
+       ],
+       "answer": 0,
+       "explain": "Tezkor g'alabalari uchun berilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hindiston yurishi qaysi yillarda bo'lgan?",
+       "options": [
+        "1391–1392",
+        "1398–1399",
+        "1400–1402",
+        "1386–1388"
+       ],
+       "answer": 1,
+       "explain": "1398-yil mayida boshlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ulug'tog'dagi bitiktosh hozir qayerda saqlanadi?",
+       "options": [
+        "Samarqand muzeyida",
+        "Luvrda",
+        "Britaniya muzeyida",
+        "Ermitaj muzeyida"
+       ],
+       "answer": 3,
+       "explain": "Sankt-Peterburgdagi Ermitajda."
+      }
+     ],
+     "pages": "100–111",
+     "id": "8-uzb-12"
+    },
+    {
+     "n": 13,
+     "title": "Amir Temurning tashqi siyosati",
+     "text": [
+      "## O'sha davrdagi \"dunyo\"",
+      "XV asr boshida Amerika, Avstraliya va Okeaniya hali kashf etilmagan, \"dunyo\" deganda Yevropa, Osiyo va Shimoliy Afrika tushunilgan. Bu dunyo uchun Amir Temurning faoliyati hal qiluvchi ahamiyatga ega bo'ldi: u o'z yurtini va qo'shni mamlakatlarni mo'g'ul hukmronligidan xalos etdi, Anqaradagi g'alabasi bilan esa Bolqon va Yevropani Boyazid tajovuzidan qutqardi. Nizomiddin Shomiy \"Zafarnoma\"da Temur davrida yo'llar shunchalik xavfsiz bo'lganki, savdogarlargina emas, beva ayollar ham Xo'tandan Misrgacha qimmatbaho mollar olib yurganini yozadi.",
+      "## Yevropa bilan elchilik aloqalari",
+      "Temur Usmoniylarni yenggach ham Turkiyani mustamlaka qilmadi, boshqaruvni Usmoniylar sulolasida qoldirdi; Nikopolda asir tushgan salibchilar ozod etildi, Bosfor qamali yarim asrga to'xtadi. Angliya, Fransiya va Ispaniya qirollari Temurni g'alaba bilan tabrikladi, uni \"Yevropaning xaloskori\" deb ulug'laganlar ham bo'ldi. 1402-yil yozida Temur Fransiya qiroli Karl VI va Angliya qiroli Genrix IV ga maktublar yo'lladi. Karl VI ga yozgan maktubida u ikki mamlakat savdogarlari bir-birining yurtida erkin va xavfsiz savdo qilishini taklif etib, \"Dunyo savdo ahli bilan obod bo'ladi\" degan fikrni bildirgan. Elchilar Parijga 1403-yil mayida yetib bordi, Karl VI 15-iyunda taklifni mamnuniyat bilan qabul qilganini bildirdi. G'arbiy viloyatlar hokimi Mironshoh nasroniy savdogarlar xavfsizligini ta'minlagani uchun G'arbda \"katolik oqimining homiysi\" deb tanilgan.",
+      "## Ispaniya elchilari va Klavixo",
+      "Kastiliya (Ispaniya) qiroli Genrix III 1402-yilda Temur va Boyazid haqida ma'lumot to'plash uchun elchilar yubordi. Temur ularni qabul qilib, qirolga maktub va sovg'alar bilan birga o'z elchisi Muhammadqozini ham jo'natdi. Ikkinchi elchilar guruhi tarkibidagi Rui Gonsales de Klavixo 1404-yilda Samarqandda tantanali qabul qilindi. Uning \"Samarqandga sayohat kundaligi\" Temur saroyi va poytaxt hayoti haqidagi muhim manbadir.",
+      "## Xitoy va xalqaro savdo",
+      "Xitoyning Min imperatorlari Temur elchilarining sovg'alarini o'lpon deb hisoblagan. Klavixoning yozishicha, 1404-yilda Samarqandga kelgan Xitoy elchilari boshqa elchilardan yuqoriga o'tqazilganda, Temur ularni quyiroqqa o'tkazishni buyurgan. Temur Samarqand atrofidagi qishloqlarga Damashq, Misr, Bag'dod, Sultoniya va Sheroz nomlarini berdi — poytaxt dunyoning eng mashhur shaharlaridan ustun turishi kerak edi. Samarqandga Hindistondan qimmatbaho toshlar, Xitoydan atlas, choy va mushk keltirilgan; Klavixo Xitoy poytaxti Xonbaliqdan 800 tuyalik karvon kelganini qayd etgan. Buyuk ipak yo'lida karvonlar xavfsizligini ta'minlash Sharq bilan G'arb orasidagi savdo va elchilik aloqalarini kengaytirdi."
+     ],
+     "terms": [
+      [
+       "Diplomatiya",
+       "davlatlar o'rtasidagi elchilik munosabatlari"
+      ],
+      [
+       "Elchi",
+       "davlat nomidan boshqa davlatga yuborilgan vakil"
+      ],
+      [
+       "Mustamlaka",
+       "boshqa davlatga qaram qilingan hudud"
+      ]
+     ],
+     "dates": [
+      [
+       "1402-yil",
+       "Fransiya va Angliyaga maktublar"
+      ],
+      [
+       "1403-yil 15-iyun",
+       "Karl VI ning javob maktubi"
+      ],
+      [
+       "1404-yil",
+       "Klavixo Samarqandda"
+      ]
+     ],
+     "people": [
+      [
+       "Karl VI",
+       "Fransiya qiroli"
+      ],
+      [
+       "Genrix IV",
+       "Angliya qiroli"
+      ],
+      [
+       "Genrix III",
+       "Kastiliya qiroli"
+      ],
+      [
+       "Rui Gonsales de Klavixo",
+       "ispan elchisi, sayohatnoma muallifi"
+      ],
+      [
+       "Nizomiddin Shomiy",
+       "\"Zafarnoma\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur Anqara g'alabasidan keyin Turkiyani o'z o'g'liga topshirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U boshqaruvni Usmoniylar sulolasida qoldirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur Fransiya qiroli Karl VI bilan yozishgan.",
+       "answer": "To'g'ri",
+       "explain": "Savdo aloqalarini taklif qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Klavixo Angliya qirolining elchisi bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Kastiliya (Ispaniya) qiroli Genrix III elchilaridan biri edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur Samarqand atrofidagi qishloqlarga mashhur shaharlar nomini bergan.",
+       "answer": "To'g'ri",
+       "explain": "Damashq, Misr, Bag'dod, Sheroz kabi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "G'arbda \"katolik oqimining homiysi\" deb tanilgan temuriy kim?",
+       "options": [
+        "Shohrux",
+        "Umarshayx",
+        "Mironshoh",
+        "Xalil Sulton"
+       ],
+       "answer": 2,
+       "explain": "G'arbiy viloyatlar hokimi Mironshoh."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Temurning elchisi sifatida Ispaniyaga kim yuborilgan?",
+       "options": [
+        "Hoji Sayfiddin",
+        "Muhammadqozi",
+        "Alafa tavochi",
+        "Jaloliddin Keshiy"
+       ],
+       "answer": 1,
+       "explain": "Muhammadqozi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Klavixo Samarqandda qaysi yili bo'lgan?",
+       "options": [
+        "1395",
+        "1370",
+        "1410",
+        "1404"
+       ],
+       "answer": 3,
+       "explain": "1404-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Temur Angliyaning qaysi qiroliga maktub yo'llagan?",
+       "options": [
+        "Genrix IV",
+        "Karl VI",
+        "Genrix III",
+        "Richard I"
+       ],
+       "answer": 0,
+       "explain": "Genrix IV ga."
+      }
+     ],
+     "pages": "112–116",
+     "id": "8-uzb-13"
+    },
+    {
+     "n": 14,
+     "title": "Amir Temur davlatida qo'shin tuzilishi",
+     "text": [
+      "## Harbiy strategiya va xavfsizlik",
+      "Amir Temur qo'shinida qat'iy tartib va intizom hukm surgan: har bir jang rejasini va qismlar uchun ko'rsatmalarni uning o'zi tuzgan, qo'mondonlik o'zagini barlos urug'i vakillari tashkil etgan. U askarlarga shahar va qishloqlarni talashga ruxsat bermagan va iloji boricha masalani tinchlik yo'li bilan hal qilishga uringan. Temur davlat xavfsizligi tizimini yaratdi: savdogar, shayx yoki darvish qiyofasidagi ayg'oqchilar xorijdan ma'lumot to'plagan, bu ma'lumotlar yopiq majlislarda muhokama qilingan. Saroy va devonni 12 ming askar to'rt tomondan qo'riqlagan, har kecha ming nafar qurolli soqchi navbatchilik qilgan.",
+      "## Qo'shin tuzilishi",
+      "Harbiy siyosatning maqsadi mamlakatni ichki va tashqi xavfdan himoya qilish va mintaqada barqarorlik o'rnatish edi. Qo'shin Chingizxon davridagidek o'nlik, yuzlik, minglik va tuman (o'n minglik)larga bo'lingan, bu boshqaruv va tez saflanishni osonlashtirgan. Jang maydonida qo'shin yetti qismga bo'lib joylashtirilgan: hirovul (oldingi qism), qalb (markaz), barong'or (o'ng qanot), javong'or (so'l qanot), qanbullar (qanot himoyachilari) va izofa (zaxira). Qo'shinga 313 nafar amir rahbarlik qilgan, har birining o'rinbosari bo'lib, amir halok bo'lsa, o'rnini darhol egallagan. Temur Turonda ilk bor qo'shinga o'tochar qurol — to'p (ra'd, arabcha \"momaqaldiroq\") kiritdi; manbalarga ko'ra, to'plar birinchi marta 1379-yilda Urganch qamalida ishlatilgan. Tog'li joylarda jang qiluvchi maxsus piyoda qismlar ham tuzilgan.",
+      "## Yig'ilish, ta'minot va mukofotlar",
+      "Yurish oldidan kengash o'tkazilib, tunkal (safarbarlik buyrug'i) e'lon qilingan; uni bosh qo'mondon yordamchisi — tavochi yetkazgan. Viloyat hokimlari va beklar belgilangan ro'yxat bo'yicha askar, ot, qurol va oziq-ovqat bilan o'z vaqtida yetib kelishi shart edi. Askarlar davlat maoshi — ulufa oluvchilar ro'yxatiga kiritilgan. Qahramonlik ko'rsatgan oddiy askar o'nboshi qilingan; mamlakat egallagan yoki dushmanni yenggan amirga faxriy nom, tug' va nog'ora berilib, u \"bahodir\" deb ulug'langan. Har bir askar darajasiga qarab qurol olib yurgan: oddiy jangchida ikki ot, kamon, o'qdon, qilich va mehnat asboblari, bahodirda temir sovut va dubulg'a, yuzboshida zirh va gurzi bo'lishi kerak edi.",
+      "## Qo'shin tarkibi va jang usullari",
+      "Qo'shinda turli xalqlar vakillari xizmat qilgan, asosiy qismini esa turkiy urug'lar tashkil etgan; ayollardan tuzilgan bo'linmalar ham bo'lgan. Qismlar kiyimi, bayrog'i va tug'i bilan farqlangan. Hal qiluvchi zarbani og'ir qurollangan otliqlar bergan; qamal mashinalari, ko'prik va kema quruvchi ustalar, fil va tuyalarni boshqaruvchi yordamchi qismlar ham bo'lgan. Temur dushman qanotini aylanib o'tib, orqadan zarba berishni, tunda yaqinlashib tong saharda qo'qqisdan hujum qilishni qo'llagan. Lashkargoh aravalar va xandaqlar bilan o'ralgan, har bir bo'linmaning o'z paroli (o'ron) bo'lgan. U o'zini zaif ko'rsatib dushmanni jangga chorlash va bir necha yo'nalishda yurish boshlagani haqida ovoza tarqatish kabi hiylalardan foydalangan. Samarqand atrofida qalin istehkom devorlari qurilgan, 1392-yilda Binokat o'rnida Shohruxiya qal'asi qayta tiklangan."
+     ],
+     "terms": [
+      [
+       "Tunkal",
+       "safarbarlik buyrug'i"
+      ],
+      [
+       "Tavochi",
+       "bosh qo'mondon yordamchisi"
+      ],
+      [
+       "Ulufa",
+       "askarlarning davlat maoshi"
+      ],
+      [
+       "Hirovul",
+       "qo'shinning oldingi qismi"
+      ],
+      [
+       "Barong'or / javong'or",
+       "o'ng va so'l qanot"
+      ],
+      [
+       "Ra'd",
+       "to'p"
+      ],
+      [
+       "O'ron",
+       "bo'linma paroli"
+      ]
+     ],
+     "dates": [
+      [
+       "1379-yil",
+       "to'plar Urganch qamalida ishlatildi"
+      ],
+      [
+       "1392-yil",
+       "Shohruxiya qal'asi qayta qurildi"
+      ]
+     ],
+     "people": [
+      [
+       "Ibn Arabshoh",
+       "Temur haqida asar yozgan tarixchi"
+      ],
+      [
+       "M. Ivanin",
+       "Temur qo'shinini o'rgangan rus harbiy tarixchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur qo'shini o'nlik, yuzlik, minglik va tumanlarga bo'lingan.",
+       "answer": "To'g'ri",
+       "explain": "Bu boshqaruvni osonlashtirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur o'z askarlariga shaharlarni talashga ruxsat bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "U talonchilikka izn bermagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur qo'shinida ayollardan tuzilgan bo'linmalar ham bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Ibn Arabshoh ham buni qayd etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Barong'or qo'shinning so'l qanoti edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Barong'or — o'ng, javong'or — so'l qanot."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Ra'd\" so'zi nimani anglatadi?",
+       "options": [
+        "Momaqaldiroq",
+        "Chaqmoq",
+        "Qal'a",
+        "Bayroq"
+       ],
+       "answer": 0,
+       "explain": "Arabcha \"momaqaldiroq\" — to'p shunday atalgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Safarbarlik buyrug'i qanday atalgan?",
+       "options": [
+        "Ulufa",
+        "Tunkal",
+        "O'ron",
+        "Izofa"
+       ],
+       "answer": 1,
+       "explain": "Uni tavochi yetkazgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'shinning zaxira qismi qanday atalgan?",
+       "options": [
+        "Hirovul",
+        "Izofa",
+        "Qalb",
+        "Qanbul"
+       ],
+       "answer": 1,
+       "explain": "Izofa — zaxira."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'shinga necha nafar amir rahbarlik qilgan?",
+       "options": [
+        "100",
+        "313",
+        "1000",
+        "40"
+       ],
+       "answer": 1,
+       "explain": "Har birining o'rinbosari bo'lgan."
+      }
+     ],
+     "pages": "117–126",
+     "id": "8-uzb-14"
+    },
+    {
+     "n": 15,
+     "title": "Amir Temur davlatining boshqaruvi",
+     "text": [
+      "## Markaziy hokimiyat tamoyillari",
+      "Amir Temur davlatni adolat va qonun ustuvorligiga tayanib boshqarishga intildi va o'tmishdagi boshqaruv tajribasidan keng foydalandi. Uning tamoyillari: davlatning siyosiy mustaqilligi va yaxlitligi, jamiyatni qonun va tartiblar asosida boshqarish, iqtisodiy hayotni davlat nazoratida tutish, fan va madaniyat ravnaqi haqida doimo qayg'urish, barcha ijtimoiy tabaqalar manfaatlarini ta'minlash. Saltanat Hindiston va Xitoy chegaralaridan Qora dengizgacha, Orol dengizidan Fors ko'rfazigacha cho'zilgan. Temur Bag'dod, Darband kabi shaharlarni qayta qurdirdi va Sharq bilan G'arbni bog'lovchi karvon yo'llarini tikladi. Muhim davlat ishlari oliy tabaqa vakillaridan iborat kengashda hal qilingan, saroyda o'tirish tartibi ham qat'iy belgilangan.",
+      "## Devonxona va vazirlar",
+      "Markaziy boshqaruvni devonbegi boshchiligidagi devonxona amalga oshirgan. Unda to'rt vazir bo'lgan: mamlakat va raiyat vaziri (xo'jalik, qurilish, aholi ahvoli), sipoh vaziri (askarlar maoshi va qo'shin holati), davlat daromadlarini saqlovchi vazir (egasiz mulklar, zakot va bojlar, chorva va yaylovlar) va saltanat ishlarini yurituvchi vazir (xazina kirim-chiqimi). Bulardan tashqari uch vazirdan iborat qo'shimcha hay'at ham tuzilgan.",
+      "## Mahalliy boshqaruv",
+      "Viloyatlarni voliylar, o'lkalarni beklar, shaharlarni hokimlar boshqargan; qishloqlar tepasida arboblar turgan. Har bir viloyat va shaharda moliya ishlarini uch vazir yuritgan: xirojni belgilab yig'uvchi, tushumni navkarlarga taqsimlovchi va egasiz mulklarni boshqaruvchi. Har bir hududda xabar yozuvchilar hokimlar, aholi va qo'shni davlatlar haqida markazga xabar yuborib turgan. Shahar va qishloqlarga kutvol (qal'a boshlig'i) tayinlanib, aholini o'g'rilikdan himoya qilgan; yo'llarda kuzatuvchilar savdogar va musofirlarni qo'riqlagan. Arzbegi aholining ariza va shikoyatlarini ko'rib chiqqan. \"Tuzuklar\"da Temur o'z saltanatida bola boshida bir lagan tilla ko'tarib o'tsa ham, bir donasiga zarar yetmaydigan tartib o'rnatganini yozadi.",
+      "## Sud tizimi",
+      "Sud ishlarini qozilar yuritgan; aholi, qo'shin, ruhoniylar va xizmatchilar uchun alohida qozilar bo'lgan. Diniy martabadagi kishilarni shayxulislom sud qilgan, fuqarolik va jinoyat ishlari bo'yicha xulosani muftiy bergan. Sud jarayonida tomonlar dalil va guvohlarni o'zlari keltirgan. Qozi hukmidan norozi bo'lgan kishi faqat amirga shikoyat qilishi mumkin edi. Butun saltanatda odil sudlovni qozikalon (oliy sudya) nazorat qilgan. Shariat qozisi bilan birga odat huquqi asosida ish ko'ruvchi ahdos qozisi ham bo'lgan. Mansabni suiiste'mol qilish bilan bog'liq ishlarni adolat devoni ko'rgan, muhtasiblar esa shariat va urf-odatlarga rioya qilinishini kuzatgan."
+     ],
+     "terms": [
+      [
+       "Devonbegi",
+       "devonxona boshlig'i"
+      ],
+      [
+       "Voliy",
+       "viloyat hokimi"
+      ],
+      [
+       "Kutvol",
+       "qal'a boshlig'i"
+      ],
+      [
+       "Arzbegi",
+       "ariza va shikoyatlarni ko'ruvchi amaldor"
+      ],
+      [
+       "Qozikalon",
+       "oliy sudya"
+      ],
+      [
+       "Muhtasib",
+       "shariat va odob qoidalariga rioyani kuzatuvchi"
+      ],
+      [
+       "Muftiy",
+       "huquqiy xulosa beruvchi olim"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Amir Temur",
+       "markazlashgan davlat asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Markaziy boshqaruvni devonbegi boshchiligidagi devonxona amalga oshirgan.",
+       "answer": "To'g'ri",
+       "explain": "Unda to'rt asosiy vazir bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qozi hukmidan norozi kishi istalgan amaldorga shikoyat qila olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Faqat amirga shikoyat qilish mumkin edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kutvol shahar va qishloqlarda soqchilikni ta'minlagan.",
+       "answer": "To'g'ri",
+       "explain": "U qal'a boshlig'i edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur davlatida diniy martabadagi kishilarni harbiy qozi sud qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularni shayxulislom sud qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Butun saltanatda odil sudlovni kim nazorat qilgan?",
+       "options": [
+        "Muhtasib",
+        "Arzbegi",
+        "Qozikalon",
+        "Kutvol"
+       ],
+       "answer": 2,
+       "explain": "Qozikalon — oliy sudya."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aholining ariza va shikoyatlarini kim ko'rib chiqqan?",
+       "options": [
+        "Tavochi",
+        "Devonbegi",
+        "Muftiy",
+        "Arzbegi"
+       ],
+       "answer": 3,
+       "explain": "Arzbegi mansabini Temur ta'sis etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Odat huquqi asosida ish ko'ruvchi qozi qanday atalgan?",
+       "options": [
+        "Shariat qozisi",
+        "Qozikalon",
+        "Shayxulislom",
+        "Ahdos qozisi"
+       ],
+       "answer": 3,
+       "explain": "Ahdos qozisi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mansabni suiiste'mol qilish ishlarini qaysi organ ko'rgan?",
+       "options": [
+        "Sipoh vazirligi",
+        "Xolisa",
+        "Qurultoy",
+        "Adolat devoni"
+       ],
+       "answer": 3,
+       "explain": "Adolat devoni."
+      }
+     ],
+     "pages": "127–131",
+     "id": "8-uzb-15"
+    },
+    {
+     "n": 16,
+     "title": "Amir Temurning jahon tarixida tutgan o'rni",
+     "text": [
+      "## Yevropa uchun ahamiyati",
+      "Amir Temur Fransiya, Angliya va Kastiliya bilan bevosita savdo va diplomatik aloqalar o'rnatdi. Mamlakatda siyosiy tarqoqlikning tugatilishi mo'g'ullar davrida tanazzulga uchragan xo'jalikni tiklashga yo'l ochdi: yangi kanallar qazildi, hunarmandchilik va savdo rivojlandi, shaharlar obod bo'ldi. Rim papasi va Karl VI elchisi Ioann Grinlo 1401-yil avgustida Temur bilan uchrashgan va u haqida xotira yozgan birinchi yevropalik muallif bo'lgan. Anqarada Boyazid yengilgach, fransuzlar Temurning oltin haykalchasini quydirib, unga \"Yevropa xaloskoriga\" deb yozgani aytiladi. Rus tarixchilari B. D. Grekov va A. Y. Yakubovskiy Temurning To'xtamish ustidan g'alabasi Rus knyazliklarining birlashishi uchun ham katta ahamiyatga ega bo'lganini ta'kidlagan.",
+      "## Yevropada Temur haqidagi asarlar",
+      "Yevropa olimlarining Temurga qiziqishi XVI asrda boshlandi: 1553-yilda Florensiyada italiyalik Perondinoning Temur haqidagi asari bosildi, ispan tarixchisi Pero Meksiya ham asar yozdi, 1582-yilda Sevilyada Klavixoning kundaligi nashr etildi. Ingliz dramaturgi Kristofer Marlo \"Buyuk Temur\" sahna asarini yozdi, nemis kompozitori Georg Fridrix Hendel 1724-yilda \"Temur\" operasini yaratdi. Parijdagi Luvr muzeyida Temurning Karl VI ga yozgan maktubi va Ahmad Yassaviy maqbarasi uchun yasattirgan shamdonlardan biri saqlanadi.",
+      "## Sharq manbalari",
+      "Temur tarixi bo'yicha muhim manbalar — Nizomiddin Shomiy va Sharafuddin Ali Yazdiyning \"Zafarnoma\"lari, Ibn Arabshohning \"Amir Temur tarixi\", Hofizi Abru, Abdurazzoq Samarqandiy va Mirxondning asarlari. Ali Yazdiy Temurni ulug'lagan bo'lsa, Ibn Arabshoh uni salbiy tasvirlagan — shuning uchun manbalarni solishtirib o'qish muhim.",
+      "## Mustaqil O'zbekistonda Temur xotirasi",
+      "Mustaqillik yillarida Toshkent, Samarqand va Shahrisabzda Amir Temurga haykallar o'rnatildi. 1995-yilda Xalqaro Amir Temur jamg'armasi tuzildi, 1996-yilda Temuriylar tarixi davlat muzeyi ochildi va 26-aprelda \"Amir Temur\" ordeni ta'sis etildi. 1996-yilda YUNESKO bilan hamkorlikda Sohibqiron tavalludining 660 yilligi nishonlandi. Samarqand va Shahrisabz (1996), Termiz (2014) shaharlari \"Amir Temur\" ordeni bilan taqdirlangan. 2017-yilda harbiy-akademik litseylarga \"Temurbeklar maktabi\" nomi berildi. Hozir dunyoning 50 dan ortiq mamlakatida Temur haqida asarlar chop etilgan."
+     ],
+     "terms": [
+      [
+       "Opera",
+       "musiqali sahna asari"
+      ],
+      [
+       "Libretto",
+       "opera matni"
+      ],
+      [
+       "Bibliografiya",
+       "asarlar ro'yxati"
+      ]
+     ],
+     "dates": [
+      [
+       "1401-yil",
+       "Grinlo Temur bilan uchrashdi"
+      ],
+      [
+       "1553-yil",
+       "Perondinoning asari bosildi"
+      ],
+      [
+       "1724-yil",
+       "Hendelning \"Temur\" operasi"
+      ],
+      [
+       "1996-yil",
+       "\"Amir Temur\" ordeni, Temuriylar tarixi muzeyi"
+      ]
+     ],
+     "people": [
+      [
+       "Ioann Grinlo",
+       "Temur haqida yozgan birinchi yevropalik"
+      ],
+      [
+       "Sharafuddin Ali Yazdiy",
+       "\"Zafarnoma\" muallifi"
+      ],
+      [
+       "Kristofer Marlo",
+       "ingliz dramaturgi"
+      ],
+      [
+       "Georg Fridrix Hendel",
+       "nemis kompozitori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ioann Grinlo Temur bilan 1401-yilda uchrashgan.",
+       "answer": "To'g'ri",
+       "explain": "U Rim papasi va Karl VI ning elchisi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Temur\" operasini Georg Fridrix Hendel yaratgan.",
+       "answer": "To'g'ri",
+       "explain": "1724-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ibn Arabshoh Temurni faqat maqtab yozgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Temurni salbiy tasvirlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Amir Temur\" ordeni 2017-yilda ta'sis etilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 1996-yil 26-aprelda ta'sis etilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Buyuk Temur\" sahna asarini kim yozgan?",
+       "options": [
+        "Uilyam Shekspir",
+        "Kristofer Marlo",
+        "Klavixo",
+        "Perondino"
+       ],
+       "answer": 1,
+       "explain": "Ingliz dramaturgi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Temurning Karl VI ga maktubi qayerda saqlanadi?",
+       "options": [
+        "Ermitajda",
+        "Britaniya muzeyida",
+        "Luvr muzeyida",
+        "Prado muzeyida"
+       ],
+       "answer": 2,
+       "explain": "Parijdagi Luvrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yevropa olimlarining Temurga qiziqishi qaysi asrda boshlangan?",
+       "options": [
+        "XV asr",
+        "XVIII asr",
+        "XVI asr",
+        "XIX asr"
+       ],
+       "answer": 2,
+       "explain": "1553-yilda Perondinoning asari bosilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2014-yilda \"Amir Temur\" ordeni bilan qaysi shahar taqdirlangan?",
+       "options": [
+        "Buxoro",
+        "Xiva",
+        "Qarshi",
+        "Termiz"
+       ],
+       "answer": 3,
+       "explain": "Termiz."
+      }
+     ],
+     "pages": "132–136",
+     "id": "8-uzb-16"
+    },
+    {
+     "n": 17,
+     "title": "Amir Temur davlatida obodonlashtirish va bunyodkorlik",
+     "text": [
+      "## Obodonlashtirish ishlari",
+      "\"Temur tuzuklari\"da Amir Temur har bir shaharda masjid, madrasa, xonaqoh, hammom, yo'llarda rabot va daryolarda ko'prik qurishni buyurgani yozilgan. U tashlandiq yerni obod qilgan yoki bog' ko'kartirgan kishidan birinchi yili soliq olmaslikni, xirojni faqat uchinchi yildan qonun bo'yicha yig'ishni belgilagan. Bu imtiyoz yangi yerlar ochilishini rag'batlantirdi. Zarafshon vodiysida o'nlab sug'orish tarmoqlari qazildi, Sirdaryo va Ohangarondan kanallar chiqarildi, Zarafshon, Amudaryo va Sirdaryoga ko'priklar qurildi. Xurosondagi Murg'ob vodiysida 20 ta kanal, Qorabog'da 42 km uzunlikdagi kanal qazildi. Qashqadaryodagi Eski Anhor kanali rivoyatga ko'ra Anqara g'alabasi sharafiga qazilgan. Temurning \"Bir g'isht olsam, o'rniga o'n g'isht qo'ydirdim, bir daraxt kestirsam, o'n ko'chat ektirdim\" degan so'zlari mashhur.",
+      "## Samarqand bog'lari",
+      "Samarqand atrofida o'ndan ortiq bog' barpo etilgan. Ular ikki xil bo'lgan: to'rtburchak chorbog'lar — ariqlar bilan teng to'rt qismga bo'lingan, burchaklarida minoralar, markazida saroy; va tabiiy daraxtzorlarda qurilgan ov bog'lari. Bog'i Behisht saroyi sun'iy tepalikdagi Tabriz oq marmaridan qurilgan bo'lib, yonida hayvonot bog'i bo'lgan. Bog'i Dilkusho (1397) uch qavatli saroyining devorlariga Temur janglaridan lavhalar chizilgan, uning o'rnida hozir Dilkusho qishlog'i bor. Zarafshon tog'i etagidagi Bog'i Jahonnamo shunchalik katta bo'lganki, unda yo'qolgan ot olti oydan keyin topilgani aytiladi. Bog'i Davlatobodda Temur yurishlardan keyin dam olib, elchilarni qabul qilgan. Bog'i Maydon, Bog'i Shamol nomlari hozir ham joy nomi sifatida saqlanib qolgan.",
+      "## Shaharsozlik va me'morchilik",
+      "Temur har bir g'alabani ulug'vor bino qurish bilan nishonlashni odat qilgan. Hindiston, Sheroz, Isfahon va Damashqdan kelgan ustalar ishlagan. U Bag'dod, Darband, Baylakonni qayta tikladi, Turkistonda Ahmad Yassaviy qabri ustiga maqbara qurdirdi. Ona shahri Keshda otasi va o'g'li Jahongir uchun maqbaralar va mashhur Oqsaroy qad ko'tardi; shahar \"Qubbat ul-ilm val-adab\" (ilm va adab gumbazi) unvonini oldi. Samarqand Afrosiyobdan janubroqda yangidan qurildi, olti darvozali mustahkam devor bilan o'raldi: Ohanin, Shayxzoda, Chorsu, Korizgoh, So'zangaron va Feruza. Shaharda Bibixonim jome masjidi, Ko'ksaroy va Bo'stonsaroy, Shohizinda majmuasidagi maqbaralar barpo etildi. Bobur \"Boburnoma\"da Temurgacha bunday ulug' podshoh Samarqandni poytaxt qilmaganini yozadi.",
+      "## Hunarmandchilik",
+      "Bo'ysundirilgan yurtlardan minglab usta oilasi bilan Samarqandga keltirildi: Erondan musavvir, xattot va me'morlar, Kichik Osiyodan qurolsoz va zargarlar, Suriyadan to'quvchi va shishasozlar, Hindistondan binokor va sangtaroshlar. Mahalliy aholi ulardan yangi kasblarni o'rgandi, hunarmandchilik mahsulotlari turi ko'paydi. Ishsizlarga hunar o'rgatish va ish boshlash uchun xazinadan sarmoya berish siyosati yuritildi. O'sha davrda 500 ga yaqin hunar turi bo'lgan: harbiy (sovutsozlik, kamonsozlik), qurilish (naqqoshlik, ganch o'ymakorligi), ro'zg'or (kulolchilik, temirchilik), kiyim-kechak (to'quvchilik, zardo'zlik) va davlat ahamiyatidagi (tanga zarb etish, xattotlik, muqovasozlik). Davlat yozishmalari uchun ishlatilgan oliy navli \"Sultoniy qog'oz\" ham shu davrda mashhur edi. Karvon yo'llarida rabot va yomlar qurilib, ichki va tashqi savdo jonlandi."
+     ],
+     "terms": [
+      [
+       "Chorbog'",
+       "to'rt qismga bo'lingan to'rtburchak bog'"
+      ],
+      [
+       "Xiroj",
+       "yer solig'i"
+      ],
+      [
+       "Rabot",
+       "yo'l bo'yidagi karvonsaroy"
+      ],
+      [
+       "Musavvir",
+       "rassom"
+      ],
+      [
+       "Sangtarosh",
+       "tosh yo'nuvchi usta"
+      ]
+     ],
+     "dates": [
+      [
+       "1397-yil",
+       "Bog'i Dilkusho va Bog'i Shamol qurildi"
+      ],
+      [
+       "1404-yil",
+       "Bog'i Nav qurildi"
+      ]
+     ],
+     "people": [
+      [
+       "Sharafuddin Ali Yazdiy",
+       "Temurning obodonchilik ishlarini yozgan tarixchi"
+      ],
+      [
+       "Zahiriddin Muhammad Bobur",
+       "\"Boburnoma\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Tashlandiq yerni obod qilgan kishidan birinchi yili soliq olinmagan.",
+       "answer": "To'g'ri",
+       "explain": "Xiroj uchinchi yildan yig'ilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kesh \"Qubbat ul-ilm val-adab\" unvonini olgan.",
+       "answer": "To'g'ri",
+       "explain": "Ilm va adab gumbazi degani."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur Samarqandni Afrosiyob tepaligining ustida qayta qurgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Shahar Afrosiyobdan janubroqda yangidan qurilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur davrida 50 ga yaqin hunar turi bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "500 ga yaqin hunar turi bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Keshdagi mashhur saroy qaysi?",
+       "options": [
+        "Ko'ksaroy",
+        "Bo'stonsaroy",
+        "Chilsutun",
+        "Oqsaroy"
+       ],
+       "answer": 3,
+       "explain": "Oqsaroy."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Quyidagilardan qaysi biri Temur davridagi Samarqand darvozasi emas?",
+       "options": [
+        "Ohanin",
+        "Chorsu",
+        "Darvozai Qal'a",
+        "Feruza"
+       ],
+       "answer": 2,
+       "explain": "Olti darvoza: Ohanin, Shayxzoda, Chorsu, Korizgoh, So'zangaron, Feruza."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Davlat yozishmalari uchun ishlatilgan oliy navli qog'oz qanday atalgan?",
+       "options": [
+        "Xon qog'ozi",
+        "Samarqand ipagi",
+        "Sultoniy qog'oz",
+        "Saroy qog'ozi"
+       ],
+       "answer": 2,
+       "explain": "\"Sultoniy qog'oz\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Turkistonda Temur kimning qabri ustiga maqbara qurdirgan?",
+       "options": [
+        "Bahouddin Naqshband",
+        "Najmiddin Kubro",
+        "Ahmad Yassaviy",
+        "Qusam ibn Abbos"
+       ],
+       "answer": 2,
+       "explain": "Ahmad Yassaviy maqbarasi."
+      }
+     ],
+     "pages": "137–145",
+     "id": "8-uzb-17"
+    },
+    {
+     "n": 18,
+     "title": "Temuriylar davrida Movarounnahr va Xuroson",
+     "text": [
+      "## Taxt uchun kurash",
+      "Amir Temur 1405-yil 18-fevralda O'trorda vafot etishidan oldin nabirasi Pirmuhammad Jahongirni valiahd qilib tayinladi. Ammo u uzoqda — G'azna, Kobul va Shimoliy Hindiston hokimi edi, ko'p amirlar uni qo'llamadi. Saltanatning o'g'il va nabiralarga suyurg'ol tarzida bo'lib berilgani ham parokandalikni kuchaytirdi. 1405-yil 18-martda Mironshohning o'g'li Xalil Sulton o'zboshimchalik bilan Samarqandni egallab, o'zini hukmdor deb e'lon qildi. Unga qarshi Farg'ona va Turkiston hokimi amir Xudoydot, Shayx Nuriddin va Sulton Husayn Mirzo isyon ko'tardi. 1407-yil 22-fevralda Pirmuhammad o'z vaziri Pirali Toz uyushtirgan suiqasd natijasida o'ldirildi, 1408-yilda Mironshoh qoraqo'yunli Qora Yusuf bilan jangda halok bo'ldi.",
+      "## Shohrux hokimiyatining qaror topishi",
+      "1409-yil bahorida amir Xudoydot Xalil Sultonni yengib, asirga oldi. Xuroson hokimi, Temurning to'rtinchi o'g'li Shohrux (1377-yilda tug'ilgan) Xudoydotni yengib, Xalil Sultonni ozod qildi va unga oliyjanoblik bilan muomala qildi; Xalil Sulton taxt da'vosidan voz kechdi. Shohrux Movarounnahr va Xurosonda tinchlik o'rnatdi. Saltanat amalda ikki qismga bo'lindi: Amudaryodan janubda poytaxti Hirot bo'lgan Shohrux davlati, shimolda esa markazi Samarqand bo'lgan, uning o'g'li Ulug'bek boshqargan Movarounnahr. Shohrux qariyb 40 yil hukmronlik qilib, Temur davlatining o'zagini saqlab qoldi.",
+      "## Shohruxning diplomatik aloqalari",
+      "Shohrux davrida Xitoy, Hindiston, Misr va Usmoniylar bilan diplomatik va savdo aloqalari mustahkamlandi. 1412–1430-yillarda Xitoy bilan besh marta elchilar almashildi; 1419-yilda yuborilgan elchilar 1422-yilda Hirotga qaytdi. Tarixchi va diplomat Abdurazzoq Samarqandiy 1441–1444-yillarda Hindistonga elchi bo'lib bordi va safar taassurotlarini o'z asarida yozib qoldirdi. Misr va Suriyadagi mamluklar, Usmoniylar bilan ham do'stona munosabat o'rnatildi. 1444–1445-yillarda Makkaga Ka'ba uchun yopinchiq — ka'bapo'sh yuborildi. Shohrux 1447-yilgacha O'rta Osiyo, Afg'oniston, Eron va Kavkazni o'z ichiga olgan katta hududni boshqardi."
+     ],
+     "terms": [
+      [
+       "Suyurg'ol",
+       "xizmat evaziga beriladigan meros yer-mulk"
+      ],
+      [
+       "Valiahd",
+       "taxt vorisi"
+      ],
+      [
+       "Ka'bapo'sh",
+       "Ka'ba ustiga yopiladigan yopinchiq"
+      ]
+     ],
+     "dates": [
+      [
+       "1405-yil 18-mart",
+       "Xalil Sulton Samarqandni egalladi"
+      ],
+      [
+       "1407-yil",
+       "Pirmuhammad o'ldirildi"
+      ],
+      [
+       "1409-yil",
+       "Shohrux hokimiyati qaror topdi"
+      ],
+      [
+       "1441–1444-yillar",
+       "Abdurazzoq Samarqandiy Hindistonda"
+      ],
+      [
+       "1447-yil",
+       "Shohrux hukmronligi tugadi"
+      ]
+     ],
+     "people": [
+      [
+       "Xalil Sulton",
+       "Mironshohning o'g'li"
+      ],
+      [
+       "Pirmuhammad",
+       "Temur tayinlagan valiahd"
+      ],
+      [
+       "Shohrux",
+       "Temurning o'g'li, Hirot hukmdori"
+      ],
+      [
+       "Amir Xudoydot",
+       "Farg'ona va Turkiston hokimi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur valiahd qilib nabirasi Pirmuhammadni tayinlagan.",
+       "answer": "To'g'ri",
+       "explain": "Pirmuhammad Jahongir."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temur vafotidan keyin Samarqandni Xalil Sulton egallagan.",
+       "answer": "To'g'ri",
+       "explain": "1405-yil 18-martda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shohrux Xalil Sultonni qatl ettirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Xalil Sultonni ozod qilib, yaxshi kutib olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shohrux davlatining poytaxti Samarqand bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Poytaxt Hirot edi, Samarqand Movarounnahrning markazi bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shohrux Amir Temurning nechanchi o'g'li bo'lgan?",
+       "options": [
+        "Birinchi",
+        "To'rtinchi",
+        "Ikkinchi",
+        "Uchinchi"
+       ],
+       "answer": 1,
+       "explain": "1377-yilda tug'ilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1441–1444-yillarda Hindistonga elchi bo'lib borgan tarixchi kim?",
+       "options": [
+        "Hofizi Abru",
+        "Nizomiddin Shomiy",
+        "Mirxond",
+        "Abdurazzoq Samarqandiy"
+       ],
+       "answer": 3,
+       "explain": "Abdurazzoq Samarqandiy."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mironshoh kim bilan jangda halok bo'lgan?",
+       "options": [
+        "To'xtamish",
+        "Xudoydot",
+        "Pirali Toz",
+        "Qora Yusuf"
+       ],
+       "answer": 3,
+       "explain": "Qoraqo'yunlilar hukmdori Qora Yusuf."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Pirmuhammadni kim uyushtirgan suiqasd o'ldirgan?",
+       "options": [
+        "Pirali Toz",
+        "Xalil Sulton",
+        "Shayx Nuriddin",
+        "Qora Yusuf"
+       ],
+       "answer": 0,
+       "explain": "O'z vaziri Pirali Toz."
+      }
+     ],
+     "pages": "146–148",
+     "id": "8-uzb-18"
+    },
+    {
+     "n": 19,
+     "title": "Mirzo Ulug'bek",
+     "text": [
+      "## Movarounnahr hukmdori",
+      "Mirzo Ulug'bek (asl ismi Muhammad Tarag'ay) 1394-yil 22-martda Sultoniya shahrida Shohrux va Gavharshod begim oilasida tug'ilgan. 1409-yilda Shohrux 15 yoshli o'g'lini Movarounnahr va Turkistonga hokim qilib tayinladi; dastlab uning hokimiyati Samarqand, Buxoro va Nasaf bilan cheklangan edi. 1425-yilda u Mo'g'ulistonga yurib, Issiqko'l yaqinida g'alaba qozondi. Shu yurishda har bir jangchiga tunda besh joyda gulxan yoqishni buyurib, qo'shinni ko'p qilib ko'rsatgan — bu usul \"arg'ay o't\" deb ataladi. G'alaba xotirasi Jizzax yaqinidagi Ilono'tdi darasida qoyatoshga bitilgan. Yurishdan keltirilgan nefrit toshdan Amir Temur qabri uchun qabrtosh yasaldi.",
+      "## Taxt uchun kurash va fojia",
+      "1447-yilda Shohrux vafot etgach, Hirot taxtini nabirasi Alouddavla egalladi va temuriylar orasida yana kurash boshlandi. 1448-yilda Ulug'bek va o'g'li Abdullatif Tarnob yaqinida Alouddavlani yengib, Hirotni oldi. Ulug'bek Amir Temur davridagi tamg'a solig'ini tiklab, yer solig'ini kamaytirgan edi; bu boy mulkdorlarga yoqmadi. Ular Abdullatifni otasiga qarshi gij-gijladi. 1449-yil oktyabrida Damashq qishlog'i yaqinidagi jangda Ulug'bek yengildi, Samarqand darvozalari uning oldida yopildi va u taslim bo'ldi. Abdullatif uni hajga jo'natdi, ammo yo'lda 55 yoshli Ulug'bek fojiali tarzda o'ldirildi. Abdullatifning o'zi olti oydan keyin, 1450-yil mayida o'ldirildi; uning hukmronligi boshlanishi bilan tamg'a solig'i bekor qilingan edi.",
+      "## Samarqand — ilm markazi",
+      "Ulug'bek Buxoro (1417), Samarqand (1420) va G'ijduvonda (1433) madrasalar qurdirdi. Buxorodagi madrasa peshtoqiga ilm olish har bir musulmon erkak va ayolga farz ekanligi haqidagi hadis yozilgan. Samarqandda Registon maydoni shakllandi, Go'ri Amir va Shohizinda majmualari qurilishi yakunlandi. 100 dan ortiq olim Samarqandga to'plandi: \"zamonasining Aflotuni\" Qozizoda Rumiy, G'iyosiddin Jamshid Koshiy, keyinroq Ali Qushchi. 1420-yil sentyabrida Ulug'bek madrasasida 90 olim va talaba ishtirokida birinchi dars o'tildi. 1428–1429-yillarda Ko'hak tepaligida 31 metr balandlikdagi rasadxona qurildi; uning ichi koinot va yer tasvirlari bilan bezatilgani uchun xalq uni \"Naqshi jahon\" deb atagan. Rasadxonadagi ulkan sekstant Sharqdagi eng katta o'lchov asbobi bo'lgan, qoshida boy kutubxona ishlagan.",
+      "## Ilmiy meros",
+      "Ulug'bekdan to'rt asar qolgan: astronomiyaga oid \"Ziji jadidi Ko'ragoniy\", \"Bir daraja sinusini aniqlash haqida risola\", \"Risolayi Ulug'bek\" va \"Tarixi arba' ulus\" (To'rt ulus tarixi). \"Zij\"da 1018 yulduzning o'rni aniqlangan va 683 geografik joyning koordinatalari berilgan. Samarqand olimlari yil uzunligini, π sonini va sin 1° ni o'z davri uchun juda yuqori aniqlikda hisoblagan. Ulug'bek o'limidan keyin olimlar turli o'lkalarga tarqaldi: Ali Qushchi Istanbulga borib dars berdi va \"Zij\" Turkiya orqali Yevropaga yetib bordi. 1638-yilda Oksford professori Jon Grivs \"Zij\" nusxasini Angliyaga olib ketdi, 1648–1650-yillarda uning qismlari nashr etildi."
+     ],
+     "terms": [
+      [
+       "Zij",
+       "astronomik jadvallar to'plami"
+      ],
+      [
+       "Rasadxona",
+       "osmon jismlarini kuzatish joyi"
+      ],
+      [
+       "Sekstant",
+       "burchak o'lchaydigan astronomik asbob"
+      ],
+      [
+       "Arg'ay o't",
+       "qo'shinni ko'p qilib ko'rsatish uchun gulxan yoqish hiylasi"
+      ],
+      [
+       "Tamg'a",
+       "savdo va hunarmandchilikdan olinadigan soliq"
+      ]
+     ],
+     "dates": [
+      [
+       "1394-yil 22-mart",
+       "Ulug'bek tug'ildi"
+      ],
+      [
+       "1409-yil",
+       "Movarounnahr hokimi"
+      ],
+      [
+       "1420-yil",
+       "Samarqanddagi madrasa ochildi"
+      ],
+      [
+       "1425-yil",
+       "Mo'g'ulistonga yurish"
+      ],
+      [
+       "1428–1429-yillar",
+       "rasadxona qurildi"
+      ],
+      [
+       "1449-yil",
+       "Ulug'bek halok bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Abdullatif",
+       "Ulug'bekning o'g'li"
+      ],
+      [
+       "Qozizoda Rumiy",
+       "matematik va astronom"
+      ],
+      [
+       "G'iyosiddin Jamshid Koshiy",
+       "matematik va astronom"
+      ],
+      [
+       "Ali Qushchi",
+       "Ulug'bekning shogirdi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ulug'bekning asl ismi Muhammad Tarag'ay bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Ulug'bek — laqabi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ulug'bek 1409-yilda Movarounnahr hokimi etib tayinlangan.",
+       "answer": "To'g'ri",
+       "explain": "15 yoshida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ulug'bekni Alouddavla jangda o'ldirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U o'g'li Abdullatifga taslim bo'lgach, hajga ketayotganda o'ldirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ulug'bek rasadxonasi Registon maydonida qurilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Ko'hak tepaligida, Obirahmat anhori bo'yida qurilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Ziji jadidi Ko'ragoniy\"da nechta yulduz jadvali bor?",
+       "options": [
+        "683",
+        "1018",
+        "365",
+        "1449"
+       ],
+       "answer": 1,
+       "explain": "1018 yulduz."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ulug'bek rasadxonasi qachon qurilgan?",
+       "options": [
+        "1417–1420-yillarda",
+        "1428–1429-yillarda",
+        "1394-yilda",
+        "1447-yilda"
+       ],
+       "answer": 1,
+       "explain": "Ko'hak tepaligida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi olim \"zamonasining Aflotuni\" deb atalgan?",
+       "options": [
+        "Qozizoda Rumiy",
+        "Ali Qushchi",
+        "G'iyosiddin Koshiy",
+        "Havofiy"
+       ],
+       "answer": 0,
+       "explain": "Qozizoda Rumiy."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Zij\" nusxasini Angliyaga olib ketgan olim kim?",
+       "options": [
+        "Tixo Brage",
+        "Yan Geveliy",
+        "Jon Grivs",
+        "Klavixo"
+       ],
+       "answer": 2,
+       "explain": "Oksford professori Jon Grivs, 1638-yilda."
+      }
+     ],
+     "pages": "149–158",
+     "id": "8-uzb-19"
+    },
+    {
+     "n": 20,
+     "title": "Sulton Husayn Mirzo",
+     "text": [
+      "## Nasabi va yo'li",
+      "Sulton Husayn Mirzo (1438–1506) Umarshayx Mirzoning evarasi bo'lib, onasi Feruzabegim orqali Mironshohga ham borib taqaladi — Bobur uni \"ikki tomonlama ulug'\" deb ta'riflagan. U yoshligida Abulqosim Bobur saroyida xizmat qildi, keyin Abu Said Mirzo qamog'idan onasi tufayli qutuldi. 1458-yilda 300 kishilik qo'shin bilan Niso va Astrobodni oldi, 1463–1464-yillarda Urganch, Xiva va Hazoraspni egalladi. 1469-yilda Abu Said halok bo'lgach, Hirotni qo'lga kiritib Xuroson hukmdori bo'ldi. U do'sti Alisher Navoiyni Samarqanddan chaqirib, muhrdor qildi; Navoiy unga \"Hiloliya\" qasidasini bag'ishladi. 1470-yilda Yodgor Muhammad Mirzo poytaxtni egallaganda Navoiyning tadbirkorligi bilan u qo'lga olindi.",
+      "## Hukmronlikning so'nggi yillari",
+      "Sulton Husayn Xorazm, Seyiston, Qandahor, Balx va G'aznagacha bo'lgan yerlarni boshqardi. Biroq umrining oxirida mayxo'rlikka berilib, saroyda fitna kuchaydi: uning mastligidan foydalanib, sevimli nabirasi Mo'min Mirzoni qatl etish haqidagi farmonga muhr bostirishdi. Bu voqea o'g'li Badiuzzamon bilan nizoga sabab bo'lib, davlatni zaiflashtirdi. Sulton Husayn 1506-yil bahorida vafot etdi, 1507-yilda Hirotni shayboniylar egalladi.",
+      "## Usmoniylar bilan munosabat",
+      "Sulton Husayn Amir Temur an'analarini davom ettirib, Usmoniylar bilan yaqin aloqa o'rnatishga intildi. Istanbuldagi To'pqopi muzeyida uning 1474-yilgi farmoni saqlanadi: unda Usmoniy elchi Pahlavon Muhammadni Xurosondan Istanbulgacha yo'lda qo'riqlash buyurilgan. U ham farmonlarini Temur kabi \"so'zimiz\" iborasi bilan boshlagan.",
+      "## Hirot — madaniyat markazi",
+      "Sulton Husayn davrida Xurosonda yuzlab karvonsaroy, rabot, ko'prik, madrasa, shifoxona, yetimxona qurildi, kanallar qazildi. Hirot Sharqning ilm, adabiyot, musiqa, xattotlik va miniatyura markaziga aylandi. Sulton Husayn turkiy tilda yozishni rag'batlantirgan, o'zi \"Husayniy\" taxallusi bilan she'rlar yozgan. Undan devon va Navoiyga bag'ishlangan \"Risola\" qolgan; \"Risola\"ni 1945-yilda turk olimi Ismoil Hikmat topgan. Navoiy \"Majolis un-nafois\" tazkirasining sakkizinchi majlisini to'liq Husayniy ijodiga bag'ishlagan."
+     ],
+     "terms": [
+      [
+       "Muhrdor",
+       "hukmdor muhrini saqlovchi amaldor"
+      ],
+      [
+       "Taxallus",
+       "shoirning adabiy nomi"
+      ],
+      [
+       "Tazkira",
+       "shoirlar haqidagi asar"
+      ]
+     ],
+     "dates": [
+      [
+       "1438-yil",
+       "Sulton Husayn tug'ildi"
+      ],
+      [
+       "1469-yil",
+       "Hirot taxtiga o'tirdi"
+      ],
+      [
+       "1474-yil",
+       "elchi haqidagi farmon"
+      ],
+      [
+       "1506-yil",
+       "Sulton Husayn vafot etdi"
+      ],
+      [
+       "1507-yil",
+       "Hirotni shayboniylar egalladi"
+      ]
+     ],
+     "people": [
+      [
+       "Abu Said Mirzo",
+       "temuriy hukmdor"
+      ],
+      [
+       "Alisher Navoiy",
+       "shoir, Sulton Husaynning do'sti"
+      ],
+      [
+       "Badiuzzamon",
+       "Sulton Husaynning o'g'li"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sulton Husayn Mirzo 1469-yilda Hirotni egallagan.",
+       "answer": "To'g'ri",
+       "explain": "Abu Said halok bo'lgach."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sulton Husayn Mirzo \"Husayniy\" taxallusi bilan she'r yozgan.",
+       "answer": "To'g'ri",
+       "explain": "Undan devon va \"Risola\" qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sulton Husayn Mirzo Alisher Navoiyni qamoqqa tashlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Navoiyni muhrdor qilib tayinlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sulton Husayn vafotidan keyin Hirotni Usmoniylar egallagan.",
+       "answer": "Noto'g'ri",
+       "explain": "1507-yilda shayboniylar egallagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Navoiy Sulton Husaynning taxtga chiqishi munosabati bilan qaysi qasidani taqdim etgan?",
+       "options": [
+        "\"Xamsa\"",
+        "\"Mahbub ul-qulub\"",
+        "\"Lison ut-tayr\"",
+        "\"Hiloliya\""
+       ],
+       "answer": 3,
+       "explain": "\"Hiloliya\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sulton Husayn qaysi temuriyning evarasi?",
+       "options": [
+        "Shohrux",
+        "Jahongir",
+        "Ulug'bek",
+        "Umarshayx Mirzo"
+       ],
+       "answer": 3,
+       "explain": "Umarshayx Mirzoning evarasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Uning 1474-yilgi farmoni qayerda saqlanadi?",
+       "options": [
+        "Luvrda",
+        "Ermitajda",
+        "Hirot muzeyida",
+        "To'pqopi muzeyida"
+       ],
+       "answer": 3,
+       "explain": "Istanbuldagi To'pqopi muzeyida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mo'min Mirzo kim edi?",
+       "options": [
+        "Navoiyning o'g'li",
+        "Usmoniy elchi",
+        "Shayboniy sarkarda",
+        "Sulton Husaynning nabirasi"
+       ],
+       "answer": 3,
+       "explain": "Badiuzzamonning o'g'li."
+      }
+     ],
+     "pages": "159–162",
+     "id": "8-uzb-20"
+    },
+    {
+     "n": 21,
+     "title": "Amir Temur va temuriylar davrida iqtisodiy munosabatlar",
+     "text": [
+      "## Soliq siyosati",
+      "Amir Temur soliq siyosatini davlat boshqaruvining asosiy yo'nalishi deb bilgan. Yer solig'ining asosiy turi xiroj bo'lib, u mahsulot yoki pul bilan olingan. Doimiy suv bilan sug'oriladigan yerlardan hosilning uchdan biri xazinaga olinib, ikki hissasi egasiga qolgan; lalmi yerlarda uchdan bir yoki to'rtdan bir ulush belgilangan. Hosil pishmasdan soliq yig'ish man etilgan, soliq yilda uch muddatda — saraton (iyun–iyul), sumbula-mezon (avgust–sentyabr) va qavs (noyabr) oylarida to'plangan. \"Tuzuklar\"da Temur raiyatni xonavayron qilish xazinani kambag'allashtiradi, bu esa qo'shinni tarqatib, saltanatni zaiflashtiradi, deb yozgan. Amaldorlar oddiy aholiga zarar yetkazsa, zarar ulardan undirilib, jabrlanganga qaytarilgan. Savdodan tamg'a boji, urush paytida favqulodda soliq — avorizot olingan. Temurning shiori \"Rosti rusti\" — \"Kuch adolatdadir\" bo'lgan.",
+      "## Pul muomalasi",
+      "Temur davrida 6 grammli kumush \"tanga\" va uning to'rtdan biri — 1,5 grammli \"miri\" zarb etilgan; \"miri\" nomi \"amir\" unvonidan kelib chiqqan deb hisoblanadi. Mayda savdo uchun mis chaqalar — fulus ishlatilgan. Temur tangalarida uch halqadan iborat belgi tasvirlangan. 1428-yilda Ulug'bek pul islohoti o'tkazdi: yengil vaznli eski chaqalar muomaladan chiqarilib, Buxoro, Samarqand, Qarshi, Termiz, Toshkent, Shohruxiya va Andijon zarbxonalarida bir xil vazndagi yangi fuluslar zarb etildi. Xalq ularni \"fulusi adliya\" — \"adolatli chaqa\" deb atagan. Rivoyatga ko'ra, Isfahon qamali cho'zilib, pul tugaganda Saroymulkxonim maslahati bilan Temur muhr bosilgan suyak bo'laklarini vaqtinchalik pul sifatida muomalaga kiritgan, keyin ularni tangaga almashtirib bergan.",
+      "## Yer egaligi",
+      "Yer mulkchiligi to'rt shaklda bo'lgan: mulki devoniy (davlat yerlari), mulk (xususiy yerlar), vaqf (masjid va madrasalarga tegishli yerlar) va jamoa yerlari. Eng katta qismi davlatniki edi. Temuriylar davlat yerlarini xizmat evaziga meros qilib suyurg'ol tarzida in'om qilgan; suyurg'ol egasi amaldor tayinlash, soliq yig'ish va sud qilish huquqiga ega bo'lgan. Masalan, Shohrux davrida Xorazm, Farg'ona, Xuroson, Kobul viloyatlari turli shahzoda va amirlarning suyurg'oli edi. Bunday hukmdorlar markazga nomigagina qaram bo'lib, ko'pincha deyarli mustaqil ish yuritgan; bo'ysunmaganlarning suyurg'oli tortib olingan. Tarxonlik yorlig'ini olgan mulkdorlar barcha soliq va majburiyatlardan ozod qilingan.",
+      "## Dehqonchilik va sug'orish",
+      "Shohrux va Ulug'bek davrida sug'orish ishlari kengaydi: bo'z yerlar o'zlashtirildi, yangi yer ochganlar bir-ikki yil soliqdan ozod etildi. Murg'ob daryosidan 20 dan ortiq kanal qazilib, Marv vohasi qayta obod qilindi; mo'g'ullar buzgan Sultonband to'g'oni tiklandi. 1401-yilda Kavkazda Araks daryosidan uzunligi 60–70 km bo'lgan, kemalar qatnay oladigan Barlos kanali qazildi. Angor kanali tiklanib, Zarafshon suvining bir qismi Qashqadaryo vohasiga burildi. Navoiy tashabbusi bilan Tus viloyatida Turuqband suv ombori qurilib, Mashhadga suv keltirildi. G'allachilik, bog'dorchilik, polizchilik, chorvachilikda esa yilqichilik va qorako'lchilik rivojlandi."
+     ],
+     "terms": [
+      [
+       "Xiroj",
+       "yer solig'i"
+      ],
+      [
+       "Tamg'a",
+       "savdo boji"
+      ],
+      [
+       "Fulus",
+       "mis chaqa pul"
+      ],
+      [
+       "Avorizot",
+       "favqulodda soliq"
+      ],
+      [
+       "Suyurg'ol",
+       "meros qilib beriladigan in'om yer"
+      ],
+      [
+       "Tarxon",
+       "soliqlardan ozod mulkdor"
+      ],
+      [
+       "Vaqf",
+       "diniy muassasalarga tegishli mulk"
+      ]
+     ],
+     "dates": [
+      [
+       "1401-yil",
+       "Barlos kanali qazildi"
+      ],
+      [
+       "1428-yil",
+       "Ulug'bekning pul islohoti"
+      ]
+     ],
+     "people": [
+      [
+       "Saroymulkxonim",
+       "Temurning rafiqasi"
+      ],
+      [
+       "Abdurazzoq Samarqandiy",
+       "tarixchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Hosil pishmasdan soliq yig'ish man etilgan.",
+       "answer": "To'g'ri",
+       "explain": "Soliq yilda uch muddatda yig'ilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Fulusi adliya\" Ulug'bekning pul islohoti bilan bog'liq.",
+       "answer": "To'g'ri",
+       "explain": "1428-yilgi islohot."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tarxonlik yorlig'i egasi ikki baravar ko'p soliq to'lagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U soliq va majburiyatlardan ozod qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temuriylar davrida barcha yerlar xususiy mulk bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yerning eng katta qismi davlat mulki edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Temur davridagi 1,5 grammli kumush tanga qanday atalgan?",
+       "options": [
+        "Fulus",
+        "Dinor",
+        "Tilla",
+        "Miri"
+       ],
+       "answer": 3,
+       "explain": "\"Miri\" — \"amir\" unvonidan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urush paytida olinadigan favqulodda soliq qanday atalgan?",
+       "options": [
+        "Xiroj",
+        "Tamg'a",
+        "Zakot",
+        "Avorizot"
+       ],
+       "answer": 3,
+       "explain": "Avorizot."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xizmat evaziga meros qilib beriladigan yer qanday atalgan?",
+       "options": [
+        "Suyurg'ol",
+        "Vaqf",
+        "Mulki devoniy",
+        "Jamoa yeri"
+       ],
+       "answer": 0,
+       "explain": "Suyurg'ol."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Araks daryosidan qazilgan kanal qaysi?",
+       "options": [
+        "Angor kanali",
+        "Eski Anhor",
+        "Barlos kanali",
+        "Dargom"
+       ],
+       "answer": 2,
+       "explain": "1401-yilda qazilgan."
+      }
+     ],
+     "pages": "163–168",
+     "id": "8-uzb-21"
+    },
+    {
+     "n": 22,
+     "title": "Ikkinchi Renessans asoschilari",
+     "text": [
+      "## Temuriylar renessansi",
+      "\"Renessans\" fransuzcha so'z bo'lib, \"qayta tug'ilish, uyg'onish\" ma'nosini bildiradi. Temuriylar renessansi XIV–XV asrlarni qamrab oladi. Mo'g'ullar istilosidan keyin to'xtab qolgan ilmiy izlanishlar Chig'atoy ulusi davrida qayta uyg'ona boshlagan bo'lsa, temuriylar davrida yuksak cho'qqiga chiqdi. Samarqand qayta qurilib, ilm markaziga aylandi, Hirot Sharqning eng yirik madaniyat markazlaridan biri bo'ldi. Shohrux va Gavharshod begim, Ulug'bek, Sulton Husayn madrasalar qurib, ularga mablag' ajratdi. Amir Temur Oqsaroy peshtoqiga adolat davlatning asosi ekanligi haqidagi so'zlarni yozdirgan.",
+      "## Ilm-fanning rivojlanishi",
+      "Madrasalarda tafsir, hadis, fiqh kabi diniy fanlar bilan birga handasa, algebra, matematika, mantiq, astronomiya, tarix, adabiyot va xattotlik o'qitildi. Har bir madrasaga vaqf yerlar ajratilib, daromadi mudarrislar maoshi, kutubxona va ta'mirga yetgan. Ulug'bek davrida ta'lim uch bosqichli bo'lgan: quyi (2 yil), o'rta (3 yil) va yuqori (3 yil) — jami taxminan 8 yil. Ma'ruzalar 70 kishilik guruhlarga, amaliy mashg'ulotlar 10–15 kishiga o'tilgan. Ulug'bek mudarrislarni o'zi suhbatdan o'tkazgan. G'iyosiddin Jamshid Koshiy juda aniq sinuslar jadvalini tuzdi, rasadxona olimlari osmon koordinata tizimlari orasida o'tish jadvallarini ishlab chiqdi. Ali Qushchi astronomiyani falsafadan mustaqil fan sifatida o'rganib, Yerning aylanishi masalasini kuzatuvlarga tayanib muhokama qilgan.",
+      "## Tibbiyotning ravnaqi",
+      "Temur davrida har bir shaharda shifoxona bo'lgan; Samarqanddagi \"Dor ush-shifo\"ga taniqli tabib Mir Sayyid Sharif Sheroziy rahbarlik qilgan. Temur jamiyatni o'n ikki toifaga bo'lib, hakim, tabib, munajjim va muhandislarni \"saltanat ishlariga rivoj beruvchilar\" deb atagan. Kasalliklar tarqalishining oldini olish uchun shaharlar ozoda saqlangan, usti yopiq suv quvurlari va yo'l bo'yida sardobalar qurilgan — bunday inshootlar Samarqand va Shohruxiyada arxeologlar tomonidan topilgan. Ulug'bek Kirmondan mashhur tabib Burhoniddin Nafis Kirmoniyni taklif qildi; u dori tayyorlash haqida kitob yozgan. Jarroh Tojiddin Hakim ko'z kataraktasini operatsiya qilgan. Alisher Navoiy \"Mahbub ul-qulub\"da tabiblarga maxsus bob bag'ishlagan va Ibn Sinoni \"aql-idrok ramzi\" deb ulug'lagan."
+     ],
+     "terms": [
+      [
+       "Renessans",
+       "uyg'onish, madaniy yuksalish davri"
+      ],
+      [
+       "Mudarris",
+       "madrasa o'qituvchisi"
+      ],
+      [
+       "Sardoba",
+       "yo'l bo'yidagi gumbazli suv ombori"
+      ],
+      [
+       "Munajjim",
+       "astronom"
+      ]
+     ],
+     "dates": [
+      [
+       "XIV–XV asrlar",
+       "Temuriylar renessansi"
+      ]
+     ],
+     "people": [
+      [
+       "G'iyosiddin Jamshid Koshiy",
+       "matematik va astronom"
+      ],
+      [
+       "Ali Qushchi",
+       "astronom"
+      ],
+      [
+       "Mir Sayyid Sharif Sheroziy",
+       "tabib"
+      ],
+      [
+       "Gavharshod begim",
+       "Shohruxning rafiqasi, ilm homiysi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Renessans\" so'zi \"uyg'onish\" ma'nosini beradi.",
+       "answer": "To'g'ri",
+       "explain": "Fransuzcha so'z."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temuriylar davrida madrasalarda faqat diniy fanlar o'qitilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Matematika, astronomiya, tarix kabi dunyoviy fanlar ham o'qitilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ulug'bek davrida madrasa ta'limi uch bosqichdan iborat bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Jami taxminan 8 yil."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Samarqanddagi \"Dor ush-shifo\"ga Ibn Sino rahbarlik qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Unga Mir Sayyid Sharif Sheroziy rahbarlik qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ulug'bek Kirmondan qaysi tabibni taklif qilgan?",
+       "options": [
+        "Tojiddin Hakim",
+        "Burhoniddin Nafis Kirmoniy",
+        "Abu Bakr Roziy",
+        "Mir Sayyid Sharif"
+       ],
+       "answer": 1,
+       "explain": "U dori tayyorlash haqida kitob yozgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ko'z kataraktasini operatsiya qilgan jarroh kim?",
+       "options": [
+        "Ali Qushchi",
+        "Tojiddin Hakim",
+        "Qozizoda Rumiy",
+        "Jamshid Koshiy"
+       ],
+       "answer": 1,
+       "explain": "Tojiddin Hakim."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Navoiy tabiblar haqidagi fikrlarini qaysi asarida bayon qilgan?",
+       "options": [
+        "\"Xamsa\"",
+        "\"Majolis un-nafois\"",
+        "\"Mahbub ul-qulub\"",
+        "\"Hiloliya\""
+       ],
+       "answer": 2,
+       "explain": "Unda maxsus bob bor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ulug'bek davrida madrasada ma'ruza guruhida taxminan necha talaba bo'lgan?",
+       "options": [
+        "10",
+        "500",
+        "1000",
+        "70"
+       ],
+       "answer": 3,
+       "explain": "Amaliy darslar 10–15 kishilik bo'lgan."
+      }
+     ],
+     "pages": "169–171",
+     "id": "8-uzb-22"
+    },
+    {
+     "n": 23,
+     "title": "Temuriylar davri me'morchiligi",
+     "text": [
+      "## Temuriylar me'morchiligining xususiyatlari",
+      "Turli yurtlardan keltirilgan ustalar Samarqandni o'z davrining eng go'zal shahriga aylantirdi. 1371-yilda shahar devor va xandaq bilan o'ralib, \"hisor\" deb ataldi; uning maydoni taxminan 500 gektar bo'lib, oltita darvozasi bo'lgan. Hofizi Abru yozishicha, mahalla va ko'chalarda oqar suv, deyarli har bir hovlida hovuz va daraxt bo'lgani uchun Samarqand \"Jannat ad-dunyo\" deb atalgan. Bu davrning eng katta yutug'i — me'moriy majmualarning shakllanishi bo'ldi. Ikki qavatli gumbazlar ko'tarildi, binolar ulkanlashdi, fasadlar feruza va ko'k rangli koshinlar, murakkab geometrik naqshlar bilan bezatildi. Temur davrida ko'k va zarhal ranglar ustun bo'lsa, Ulug'bek davriga oq fonda ko'k naqshlar xos edi.",
+      "## Oqsaroy",
+      "Abdurazzoq Samarqandiyning yozishicha, 1379-yilda Xorazmdan keltirilgan ustalar Keshda yangi saroy qurishga jalb qilingan. Oqsaroy qurilishi 1380-yil bahorida boshlandi va 1404-yilda Klavixo kelganda ham davom etayotgan edi. Manbalarga ko'ra, saroyning dastlabki balandligi 70 metrdan oshgan, hozir saqlangan peshtoq qismi 38 metr. Peshtoq ravog'ining eni 22,5 metr bo'lgan. Kirish ravog'ida sher va quyosh tasviri hamda Temur davlatining ramzi — uch halqa tasvirlangan. Nizomiddin Shomiy uning ravoqlari yulduzlarga yetadi, deb ta'riflagan. Oqsaroyda 1973–1975-yillarda arxeologik tadqiqotlar o'tkazilgan, 2002-yilda Shahrisabzning 2700 yilligi munosabati bilan ta'mirlangan.",
+      "## Binokorlik va bezak",
+      "Temur qurilish sifatiga qattiq talab qo'ygan: Klavixoning guvohligicha, u Go'ri Amir gumbazidan qoniqmay, uni qayta qurdirgan, jome masjid peshtog'ini ham qayta ko'tartirgan. Bibixonim jome masjidining balandligi 33 metrga yetgan. Asosiy material ganch-ohak bilan mahkamlangan pishiq g'isht bo'lgan; gumbazlar sirli parchin, devorlar mozaika va marmar bilan qoplangan. G'isht teruvchi usta \"banno\", parchin va girih bilan pardozlovchi esa \"ustod\" deb atalgan. Bezakda kufiy yozuvlar, girih, islimiy naqshlar qo'llangan. Shams Abdulvahob Sheroziy, Tojuddin Isfahoniy kabi usta me'morlar mashhur bo'lgan. Temuriylar me'morchiligi keyinchalik Markaziy Osiyo, Eron va Hindistondagi me'morchilik maktablari uchun asos bo'ldi."
+     ],
+     "terms": [
+      [
+       "Peshtoq",
+       "binoning baland old qismi"
+      ],
+      [
+       "Girih",
+       "geometrik naqsh"
+      ],
+      [
+       "Islimiy",
+       "o'simliksimon naqsh"
+      ],
+      [
+       "Koshin",
+       "sirlangan bezak plitkasi"
+      ],
+      [
+       "Banno",
+       "g'isht teruvchi usta"
+      ],
+      [
+       "Hisor",
+       "devor bilan o'ralgan shahar qismi"
+      ]
+     ],
+     "dates": [
+      [
+       "1371-yil",
+       "Samarqand devor bilan o'raldi"
+      ],
+      [
+       "1380-yil",
+       "Oqsaroy qurilishi boshlandi"
+      ],
+      [
+       "1404-yil",
+       "Klavixo Oqsaroyni ko'rdi"
+      ]
+     ],
+     "people": [
+      [
+       "Hofizi Abru",
+       "tarixchi"
+      ],
+      [
+       "Muhammad Yusuf Tabriziy",
+       "Oqsaroy ustasi"
+      ],
+      [
+       "Shams Abdulvahob Sheroziy",
+       "me'mor"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Oqsaroy qurilishi 1380-yilda boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Keshda, 1380-yil bahorida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temur davrida Samarqand \"Jannat ad-dunyo\" deb atalgan.",
+       "answer": "To'g'ri",
+       "explain": "Hofizi Abru shunday yozgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Klavixo kelganda Oqsaroy allaqachon to'liq qurib bitkazilgan edi.",
+       "answer": "Noto'g'ri",
+       "explain": "1404-yilda ishlar hali davom etayotgan edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "G'isht teruvchi usta \"ustod\" deb atalgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U \"banno\" deb atalgan, pardozlovchi esa \"ustod\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oqsaroy qaysi shaharda joylashgan?",
+       "options": [
+        "Samarqand",
+        "Buxoro",
+        "Shahrisabz",
+        "Hirot"
+       ],
+       "answer": 2,
+       "explain": "Kesh — hozirgi Shahrisabz."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Temur davlatining ramzi qanday belgi edi?",
+       "options": [
+        "Uch halqa",
+        "Yarim oy",
+        "Ikki boshli burgut",
+        "Besh yulduz"
+       ],
+       "answer": 0,
+       "explain": "Uch halqa."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ulug'bek davri bezaklariga qaysi uslub xos?",
+       "options": [
+        "Qizil-yashil naqsh",
+        "Faqat oq ganch",
+        "Oq fonda ko'k naqsh",
+        "Qora-oltin naqsh"
+       ],
+       "answer": 2,
+       "explain": "Xitoy chinnisiga o'xshash uslub."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Temur qaysi binoning gumbazidan qoniqmay, uni qayta qurdirgan?",
+       "options": [
+        "Oqsaroy",
+        "Ko'ksaroy",
+        "Shohizinda",
+        "Go'ri Amir"
+       ],
+       "answer": 3,
+       "explain": "Klavixo shunday yozgan."
+      }
+     ],
+     "pages": "172–177",
+     "id": "8-uzb-23"
+    },
+    {
+     "n": 24,
+     "title": "Xattotlik va miniatyura",
+     "text": [
+      "## Xattotlik san'ati",
+      "Xattotlik (kalligrafiya) — chiroyli yozish, kitob ko'chirish va bino hamda buyumlar sirtiga yozuv bitish san'ati. O'rta asrlarda nasx, kufiy, suls, nasta'liq, muhaqqaq kabi o'nga yaqin asosiy xat uslubi bo'lgan. XIV–XV asrlarda temuriylar homiyligida xattotlik yuksak cho'qqiga chiqdi. Temur davrida Mavlono Shamsuddin Munshiy va sangtarosh-xattot Oltun mashhur edi. Boysung'ur Mirzo saroyida 40 xattot ishlagan, Navoiyning shaxsiy kutubxonasida ham 11 ta yirik xattot ijod qilgan. Ibrohim Sulton, Boysung'ur Mirzo, Badiuzzamon kabi temuriy shahzodalarning o'zlari ham xattotlik bilan shug'ullangan.",
+      "## Sultonali Mashhadiy",
+      "\"Qiblat ul-kuttob\" (kotiblar qiblasi) va \"Sulton ul-xattotin\" (xattotlar sultoni) deb ulug'langan Sultonali Mashhadiy yoshligidan kechayu kunduz yozuv mashq qilganini she'rida aytgan. U Nizomiy, Hofiz va Navoiy asarlarini ko'chirgan, Navoiy taklifi bilan Hirotga kelib, Sulton Husayn kutubxonasidagi xattotlarga boshchilik qilgan; u ko'chirgan 50 ga yaqin kitob bizgacha yetib kelgan. Uning \"Xat tozaligi ruh tozaligidir\" degan so'zi mashhur. U ko'z charchamasligi uchun oq emas, nimrang qog'ozga yozishni maslahat bergan. Qog'ozni sariq rangga bo'yash uchun za'faron, kerakli tus berish uchun xina ishlatilgan; Sharqda ko'k rang motamni, qizil bayramni anglatgan.",
+      "## Miniatyura maktabi",
+      "Miniatyura — kichik hajmli, juda nafis tasviriy san'at asari (nomi lotincha qizil bo'yoq so'zidan olingan). Temuriylar davrida Samarqand, Hirot, Sheroz, Tabriz kabi shaharlarda miniatyura maktablari vujudga keldi. Musavvirlar Firdavsiy, Nizomiy, Dehlaviy, Jomiy va Navoiy asarlariga rasm ishlagan: ularda Layli va Majnun, Xusrav va Shirin, Rustam, jang lavhalari tasvirlangan. 1420-yildan keyin Boysung'ur Mirzo Hirotda xattotlik va naqqoshlik ustaxonasi tashkil etdi. Amir Temurning tiriklik chog'ida chizilgan surati topilmagan; unga yaqin tasvirlar \"Zafarnoma\"ning dastlabki nusxalarida uchraydi.",
+      "## Kamoliddin Behzod",
+      "\"Sharq Rafaeli\" deb atalgan Kamoliddin Behzod taxminan 1455-yilda Hirotda tug'ilib, 1535-yilda Tabrizda vafot etgan. U Sulton Husayn saroyida kitobdor va Hirot musavvirlar ustaxonasining bosh rassomi bo'lgan; dunyoqarashi shakllanishida Navoiyning homiyligi katta rol o'ynagan. Behzod qahramonlarni kompozitsiyada o'rinli joylashtirib, kenglik hissini yaratgan, binolar, ayvon va ko'priklarni puxta tasvirlagan, har bir shaxsning o'ziga xos qiyofasini bera olgan. Sa'diyning \"Bo'ston\" asari uchun 1488-yilda ishlagan \"Yusuf va Zulayxo\" miniatyurasi uning eng mashhur asarlaridan biridir."
+     ],
+     "terms": [
+      [
+       "Xattotlik",
+       "chiroyli yozuv san'ati, kalligrafiya"
+      ],
+      [
+       "Miniatyura",
+       "kichik hajmli nafis rasm"
+      ],
+      [
+       "Musavvir",
+       "rassom"
+      ],
+      [
+       "Kitobdor",
+       "saroy kutubxonasi boshlig'i"
+      ],
+      [
+       "Nasta'liq",
+       "xat uslublaridan biri"
+      ]
+     ],
+     "dates": [
+      [
+       "1420-yildan keyin",
+       "Boysung'urning Hirotdagi ustaxonasi"
+      ],
+      [
+       "1488-yil",
+       "\"Yusuf va Zulayxo\" miniatyurasi"
+      ]
+     ],
+     "people": [
+      [
+       "Sultonali Mashhadiy",
+       "xattot"
+      ],
+      [
+       "Boysung'ur Mirzo",
+       "temuriy shahzoda, san'at homiysi"
+      ],
+      [
+       "Kamoliddin Behzod",
+       "miniatyura ustasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sultonali Mashhadiy \"Sulton ul-xattotin\" deb atalgan.",
+       "answer": "To'g'ri",
+       "explain": "Xattotlar sultoni degani."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Boysung'ur Mirzo saroyida 40 xattot ishlagan.",
+       "answer": "To'g'ri",
+       "explain": "U xattotlik ustaxonasi ham tashkil qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temurning tiriklik paytida chizilgan ko'plab surati saqlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bunday surat hali topilmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kamoliddin Behzod Samarqandda tug'ilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Hirotda tug'ilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kim \"Sharq Rafaeli\" deb atalgan?",
+       "options": [
+        "Sultonali Mashhadiy",
+        "Kamoliddin Behzod",
+        "Mirak Naqqosh",
+        "Mahmud Muzahhib"
+       ],
+       "answer": 1,
+       "explain": "Kamoliddin Behzod."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Xat tozaligi ruh tozaligidir\" degan so'z kimga tegishli?",
+       "options": [
+        "Alisher Navoiy",
+        "Ulug'bek",
+        "Jomiy",
+        "Sultonali Mashhadiy"
+       ],
+       "answer": 3,
+       "explain": "Sultonali Mashhadiy."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sharq an'anasida ko'k rangli qog'oz nimani anglatgan?",
+       "options": [
+        "Bayramni",
+        "G'alabani",
+        "To'yni",
+        "Motamni"
+       ],
+       "answer": 3,
+       "explain": "Qizil rang bayramni anglatgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Behzodning \"Yusuf va Zulayxo\" miniatyurasi qaysi asar uchun ishlangan?",
+       "options": [
+        "\"Xamsa\"",
+        "\"Shohnoma\"",
+        "\"Zafarnoma\"",
+        "\"Bo'ston\""
+       ],
+       "answer": 3,
+       "explain": "Sa'diyning \"Bo'ston\"i, 1488-yil."
+      }
+     ],
+     "pages": "178–182",
+     "id": "8-uzb-24"
+    },
+    {
+     "n": 25,
+     "title": "Temuriylar davrida hunarmandchilik",
+     "text": [
+      "## Badiiy hunarmandchilik",
+      "Temuriylar davrida madaniyatning yuksalishi badiiy hunarmandchilikda ham namoyon bo'ldi. U me'morchilik bilan birga koshinkorlik, yog'och va tosh o'ymakorligi bilan bog'liq edi. Qabrtoshlar bo'z marmar va ba'zan noyob toshlardan ishlanib, geometrik va o'simliksimon naqshlar hamda xattotlik namunalari bilan bezatilgan.",
+      "## Yog'och o'ymakorligi va kulolchilik",
+      "Go'ri Amir, Shohizinda va Ahmad Yassaviy maqbaralarining eshiklari, XV asr uy ustunlari yog'och o'ymakorligining yuksak namunalaridir. Buxorodagi Sayfiddin Boxarziy maqbarasidagi o'ymakorlik juda murakkab va nafis. Kulolchilikda yangiliklar paydo bo'ldi: oppoq idishlarga kobalt bilan ko'k naqsh berish, yashil-zangori sir ustiga qora bo'yoqda o'simliksimon naqsh chizish. Kulol-rassomlar och havorangdan to'q lojuvardgacha ranglarni qo'llagan, Xitoy uslubidagi keramika ham ishlab chiqarilgan. To'qimachilik, gilamdo'zlik va kashtachilik ham san'at darajasiga ko'tarildi.",
+      "## Metallga ishlov berish",
+      "Temur va Ulug'bek davrida metall o'ymakorligi rivojlandi: buyum va idishlar bronza, latun va qizil misdan yasalgan. Turkistondagi Ahmad Yassaviy maqbarasi uchun quyilgan ikki tonnaga yaqin bronza qozon bu san'atning eng mashhur namunasidir. Po'lat, temir, jez va bronzadan sifatli buyumlar ishlangan, kumush aralashtirib quyilgan po'lat ayniqsa qadrlangan.",
+      "## Hunarmandlarga g'amxo'rlik",
+      "Amir Temur o'gitlarida hunar va ilm ahliga davlat korxonalaridan ish berish, sarmoyasini yo'qotgan savdogarga xazinadan oltin berib, ishini tiklashga yordamlashish, qurbi yetmagan dehqonga urug' va asbob berish, uyi buzilgan fuqaroga ta'mirlashda yordam berishni buyurgan. Sharq va G'arbni bog'lovchi savdo yo'llarining Movarounnahr orqali o'tishi va siyosiy barqarorlik ishlab chiqarish va savdoning tez o'sishiga, aholi farovonligining oshishiga olib keldi."
+     ],
+     "terms": [
+      [
+       "Koshinkorlik",
+       "sirlangan bezak plitkalari ishlash"
+      ],
+      [
+       "Lojuvard",
+       "to'q ko'k rang"
+      ],
+      [
+       "Latun",
+       "mis va rux qotishmasi"
+      ],
+      [
+       "O'ymakorlik",
+       "yog'och yoki toshga naqsh o'yish"
+      ]
+     ],
+     "dates": [
+      [
+       "XIV–XV asrlar",
+       "badiiy hunarmandchilik yuksaldi"
+      ]
+     ],
+     "people": [
+      [
+       "Amir Temur",
+       "hunarmandlar homiysi"
+      ],
+      [
+       "Mirzo Ulug'bek",
+       "temuriy hukmdor"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ahmad Yassaviy maqbarasi uchun ulkan bronza qozon quyilgan.",
+       "answer": "To'g'ri",
+       "explain": "Og'irligi ikki tonnaga yaqin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temuriylar davrida oppoq idishlarga kobalt bilan naqsh berish yangilik bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Ko'k naqshli sopol idishlar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temur sarmoyasini yo'qotgan savdogarlarga yordam berishni man etgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U ularga xazinadan oltin berishni buyurgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temuriylar davrida qabrtoshlar faqat yog'ochdan yasalgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular asosan marmardan ishlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxorodagi qaysi maqbara yog'och o'ymakorligi bilan mashhur?",
+       "options": [
+        "Somoniylar maqbarasi",
+        "Chashmai Ayub",
+        "Go'ri Amir",
+        "Sayfiddin Boxarziy maqbarasi"
+       ],
+       "answer": 3,
+       "explain": "XIV asr yog'och o'ymakorligi namunalari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kumush aralashtirib quyilgan qaysi metall ayniqsa qadrlangan?",
+       "options": [
+        "Qo'rg'oshin",
+        "Qalay",
+        "Rux",
+        "Po'lat"
+       ],
+       "answer": 3,
+       "explain": "Kumush bilan quyilgan po'lat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kulolchilikda qaysi element yordamida ko'k naqsh berilgan?",
+       "options": [
+        "Oltingugurt",
+        "Kobalt",
+        "Qo'rg'oshin",
+        "Simob"
+       ],
+       "answer": 1,
+       "explain": "Kobalt."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Quyidagilardan qaysi biri badiiy hunarmandchilik turi?",
+       "options": [
+        "Qorako'lchilik",
+        "Yilqichilik",
+        "Yog'och o'ymakorligi",
+        "G'allachilik"
+       ],
+       "answer": 2,
+       "explain": "Qolganlari qishloq xo'jaligi sohalari."
+      }
+     ],
+     "pages": "183–185",
+     "id": "8-uzb-25"
+    },
+    {
+     "n": 26,
+     "title": "Alisher Navoiy",
+     "text": [
+      "## Hayot yo'li",
+      "Alisher Navoiy 1441-yil 9-fevralda Shohrux hukmronligi davrida Hirotda tug'ildi. Zamondoshlari uni \"Nizomiddin Mir Alisher\" deb atagan. Otasi G'iyosiddin Kichkina temuriylar saroyining ishonchli amaldori, bobosi esa Umarshayx Mirzoning emikdoshi bo'lgan. Yosh Alisher iste'dodini Mavlono Lutfiy yuqori baholagan, u Abdurahmon Jomiy bilan ijodiy do'stlikda bo'lgan. 1469-yilda Sulton Husayn Hirot taxtiga o'tirgach, uni Samarqanddan chaqirib, muhrdor qildi. Navoiy 1469–1472-yillarda muhrdor, 1472–1476-yillarda vazir bo'ldi, \"amiri kabir\" (ulug' amir) unvonini oldi, 1487–1488-yillarda Astrobod hokimi bo'ldi. U mansabni og'ir yuk deb bilgan, donishmandligi bilan ko'p nizolarning oldini olgan; 1470-yilgi Yodgor Mirzo isyonida Hirotda tartibni tiklagan.",
+      "## Ilm-fan homiysi",
+      "Navoiy vazirlik yillarida yangi kanallar qazdirdi, eski binolarni ta'mirlatdi. Darslik ma'lumotiga ko'ra, 1480–1500-yillarda u o'z mablag'i hisobidan bir necha madrasa, 40 rabot, 17 masjid, 10 xonaqoh, 9 ko'prik, 20 hovuz va 9 hammom qurdirgan. Hirotdagi \"Ixlosiya\" va \"Nizomiya\" madrasalari, \"Xalosiya\" xonaqohi, \"Shifoiya\" shifoxonasi, Marvdagi \"Xusraviya\" madrasasi shular jumlasidan. Iqtidorli talabalarga oylik va oziq-ovqat ajratgan, yaxshi mudarrislarni taklif qilib, ularga munosib maosh tayinlagan. Uning homiyligida Kamoliddin Behzod, tarixchilar Mirxond va Xondamir kabi siymolar yetishib chiqdi. Navoiy vazir bo'lib ham she'r yozishni to'xtatmadi, birinchi devoni \"Badoye ul-bidoya\"ni 1472–1476-yillarda tuzdi, keyin \"Xamsa\"ni yaratdi.",
+      "## \"Jilovdor podshoh\"",
+      "Zayniddin Vosifiy keltirgan rivoyatga ko'ra, Sulton Husayn Navoiyni o'ziga pir deb bilar, Navoiy esa buni rad etib kelardi. Shunda podshoh o'zining asov otini keltirtirib, Navoiyni unga mindirdi va o'zi jilovini ushlab yetakladi. Vosifiy buni hech bir zamonda shoh shoirga jilovdorlik qilmagan, deb ta'kidlaydi. Bugun Navoiyga Toshkent, Samarqand, Moskva, Boku, Tokio va boshqa shaharlarda haykallar o'rnatilgan.",
+      "## Navoiy asarlari — tarixiy manba",
+      "Navoiyning tarixiy asarlari ham muhim manba hisoblanadi. \"Tarixi muluki Ajam\" (1488) Eron shohlari tarixini afsonaviy Qayumarsdan sosoniylarning so'nggi shohigacha qisqa bayon qiladi. \"Tarixi anbiyo va hukamo\"da payg'ambarlar qissalari va Suqrot, Aflotun, Arastu, Batlimus kabi donishmandlar haqida hikoyalar bor. \"Vaqfiya\" (1481) asarida Navoiy o'z mablag'iga qurilgan xayriya muassasalari va vaqf mulklarini sanab o'tadi; bu asar uning Sulton Husayn bilan munosabatlarini o'rganishda ham qimmatlidir."
+     ],
+     "terms": [
+      [
+       "Muhrdor",
+       "davlat muhrini saqlovchi"
+      ],
+      [
+       "Amiri kabir",
+       "ulug' amir"
+      ],
+      [
+       "Devon",
+       "shoir she'rlari to'plami"
+      ],
+      [
+       "Vaqf",
+       "xayriya uchun ajratilgan mulk"
+      ]
+     ],
+     "dates": [
+      [
+       "1441-yil 9-fevral",
+       "Navoiy tug'ildi"
+      ],
+      [
+       "1469–1472-yillar",
+       "muhrdor"
+      ],
+      [
+       "1472–1476-yillar",
+       "vazir"
+      ],
+      [
+       "1481-yil",
+       "\"Vaqfiya\""
+      ],
+      [
+       "1487–1488-yillar",
+       "Astrobod hokimi"
+      ]
+     ],
+     "people": [
+      [
+       "Sulton Husayn Mirzo",
+       "Xuroson hukmdori"
+      ],
+      [
+       "Abdurahmon Jomiy",
+       "shoir, Navoiyning ustozi va do'sti"
+      ],
+      [
+       "Mirxond va Xondamir",
+       "tarixchilar"
+      ],
+      [
+       "Zayniddin Vosifiy",
+       "\"Badoye ul-vaqoye\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Alisher Navoiy 1441-yilda Hirotda tug'ilgan.",
+       "answer": "To'g'ri",
+       "explain": "9-fevralda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Navoiy 1472–1476-yillarda vazir bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "\"Amiri kabir\" unvonini olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Navoiy Samarqand hokimi bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 1487–1488-yillarda Astrobod hokimi bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Tarixi muluki Ajam\" Turkiya sultonlari tarixiga bag'ishlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Eron shohlari tarixiga bag'ishlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Navoiyning birinchi devoni qanday nomlangan?",
+       "options": [
+        "\"Xazoyin ul-maoniy\"",
+        "\"Mahbub ul-qulub\"",
+        "\"Vaqfiya\"",
+        "\"Badoye ul-bidoya\""
+       ],
+       "answer": 3,
+       "explain": "1472–1476-yillarda tuzilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Jilovdor podshoh\" rivoyatini kim yozib qoldirgan?",
+       "options": [
+        "Xondamir",
+        "Zayniddin Vosifiy",
+        "Bobur",
+        "Davlatshoh Samarqandiy"
+       ],
+       "answer": 1,
+       "explain": "\"Badoye ul-vaqoye\" asarida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Navoiy Hirotda qurdirgan shifoxona qanday nomlangan?",
+       "options": [
+        "\"Shifoiya\"",
+        "\"Dor ush-shifo\"",
+        "\"Ixlosiya\"",
+        "\"Xalosiya\""
+       ],
+       "answer": 0,
+       "explain": "\"Ixlosiya\" — madrasa, \"Xalosiya\" — xonaqoh."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Navoiy xayriya muassasalarini sanab o'tgan asari qaysi?",
+       "options": [
+        "\"Vaqfiya\"",
+        "\"Xamsa\"",
+        "\"Tarixi muluki Ajam\"",
+        "\"Hiloliya\""
+       ],
+       "answer": 0,
+       "explain": "1481-yilda yozilgan."
+      }
+     ],
+     "pages": "186–190",
+     "id": "8-uzb-26"
+    }
+   ]
+  }
+ ]
+}

@@ -7,6 +7,8 @@ import book5 from './school/5.json'
 import book6 from './school/6.json'
 import book7uzb from './school/7-uzb.json'
 import book7jahon from './school/7-jahon.json'
+import book8uzb from './school/8-uzb.json'
+import book8uzb2019 from './school/8-uzb-2019.json'
 
 export interface SchoolQuestion {
   kind: 'tf' | 'mcq'
@@ -54,19 +56,29 @@ const DATA: Record<string, SchoolBookData> = {
   '6': book6 as unknown as SchoolBookData,
   '7-uzb': book7uzb as unknown as SchoolBookData,
   '7-jahon': book7jahon as unknown as SchoolBookData,
+  '8-uzb': book8uzb as unknown as SchoolBookData,
+  '8-uzb-2019': book8uzb2019 as unknown as SchoolBookData,
 }
 
 const CATALOG: Omit<SchoolBook, 'data'>[] = [
   { id: '5', grade: 5, subject: 'Tarixdan hikoyalar', planned: 52 },
   { id: '6', grade: 6, subject: 'Qadimgi dunyo tarixi', planned: 43 },
+  { id: '6-2017', grade: 6, subject: 'Qadimgi dunyo tarixi (2017 nashri)', planned: 44 },
   { id: '7-uzb', grade: 7, subject: "O'zbekiston tarixi", planned: 30 },
   { id: '7-jahon', grade: 7, subject: 'Jahon tarixi', planned: 22 },
+  { id: '7-uzb-2017', grade: 7, subject: "O'zbekiston tarixi (2017 nashri)", planned: 42 },
+  { id: '7-jahon-2017', grade: 7, subject: 'Jahon tarixi (2017 nashri)', planned: 44 },
   { id: '8-uzb', grade: 8, subject: "O'zbekiston tarixi", planned: 26 },
   { id: '8-jahon', grade: 8, subject: 'Jahon tarixi', planned: 25 },
+  { id: '8-uzb-2019', grade: 8, subject: "O'zbekiston tarixi (2019 nashri)", planned: 40 },
+  { id: '8-jahon-2019', grade: 8, subject: 'Jahon tarixi (2019 nashri)', planned: 32 },
   { id: '9-uzb', grade: 9, subject: "O'zbekiston tarixi", planned: 39 },
   { id: '9-jahon', grade: 9, subject: 'Jahon tarixi', planned: 31 },
+  { id: '9-jahon-2019', grade: 9, subject: 'Jahon tarixi (2019 nashri)', planned: 41 },
   { id: '10-uzb', grade: 10, subject: "O'zbekiston tarixi", planned: 32 },
   { id: '10-jahon', grade: 10, subject: 'Jahon tarixi', planned: 31 },
+  { id: '10-uzb-2017', grade: 10, subject: "O'zbekiston tarixi (2017 nashri)", planned: 28 },
+  { id: '10-jahon-2017', grade: 10, subject: 'Jahon tarixi (2017 nashri)', planned: 29 },
   { id: '11-uzb', grade: 11, subject: "O'zbekiston tarixi", planned: 22 },
   { id: '11-jahon', grade: 11, subject: 'Jahon tarixi', planned: 29 },
 ]
