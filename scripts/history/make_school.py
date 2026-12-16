@@ -41,6 +41,13 @@ BOOKS = {
         "modules": ["g7u_1", "g7u_2", "g7u_3", "g7u_4", "g7u_5", "g7u_6", "g7u_7", "g7u_8", "g7u_9", "g7u_10", "g7u_11", "g7u_12", "g7u_13"],
         "meta": "g7u_meta",
     },
+    "7-jahon": {
+        "grade": 7,
+        "subject": "Jahon tarixi",
+        "source": "7-sinf «Jahon tarixi» darsligi (2022)",
+        "modules": ["g7j_1", "g7j_2", "g7j_3", "g7j_4", "g7j_5", "g7j_6", "g7j_7", "g7j_8", "g7j_9", "g7j_10"],
+        "meta": "g7j_meta",  # PAGES + LABELS ("2–3")
+    },
 }
 
 
