@@ -1,0 +1,3420 @@
+{
+ "book": "8-jahon",
+ "grade": 8,
+ "subject": "Jahon tarixi",
+ "source": "8-sinf «Jahon tarixi» darsligi (2024, yangi nashr)",
+ "chapters": [
+  {
+   "title": "I bob. XIII–XV asrlarda Yevropa davlatlari",
+   "topics": [
+    {
+     "n": 1,
+     "title": "Fransiyada markazlashgan davlatning tashkil topishi. General shtatlar",
+     "text": [
+      "## Feodal tarqoqlik",
+      "843-yilgi Verden shartnomasidan keyin Buyuk Karl imperiyasi bo'linib ketdi. 987-yilda Karolinglarning so'nggi vakili vafot etgach, Fransiya taxtiga Kapetinglar sulolasi asoschisi Gugo Kapet chiqdi. Ammo qirolning kuchi juda zaif edi: mamlakat gersog va graflar boshqargan o'nlab mustaqil mulklarga bo'lingan, Burgundiya, Normandiya, Akvitaniya hukmdorlari ba'zan qiroldan ham boyroq edi. Ular qirolni faqat \"tenglarning birinchisi\" deb bilardi. X–XI asrlarda dehqonchilik, hunarmandchilik va savdo o'sib, mehnatning hududiy taqsimoti shakllandi: Flandriya to'qimachilikka, Normandiya temirchilik va chorvachilikka, Burgundiya va Shampan movut va vinochilikka ixtisoslashdi. Eng yirik markaz Sena bo'yidagi Parij edi. Viloyatlarning savdo orqali bog'lanishi birlashuvga zamin yaratdi.",
+      "## Birlashtirishning boshlanishi",
+      "Birlashtirish Lyudovik VI davrida boshlandi: u mahalliy feodallarga qarshi kurashdi va o'g'li Lyudovik VII ni Akvitaniya malikasi Eleonoraga uylantirdi. Filipp II Avgust davrida bu siyosat izchil davom etdi: inglizlardan Normandiya, Men, Anju, Tyuren va Puatyening bir qismi tortib olindi, Fransiya Atlantika va La Manshga chiqdi. Qirol yerlarida boshqaruv qirolga hisob beradigan amaldorlarga topshirildi. Aholi huquq va majburiyatlari meros bo'lgan uch toifaga bo'lindi: ruhoniylar, zodagonlar (ikkalasi soliqdan ozod) va uchinchi toifa — boy shaharliklar, hunarmandlar, dehqonlar.",
+      "## Filipp IV va papa",
+      "Filipp IV (1285–1314) Shampan, Navarra va Lion yerlarini qo'shib, mamlakatning katta qismini birlashtirdi. Urushlar xazinani bo'shatgach, u cherkovdan ham soliq talab qildi. Papa Bonifatsiy VIII bunga qarshi chiqib, qirolni cherkovdan chiqarishga tahdid qildi. Qirol vakili yollanma askarlar bilan papa qarorgohiga bostirib kirdi va haqoratlangan papa tez orada vafot etdi. Keyin fransuz arxiyepiskopi Kliment V nomi bilan papa saylandi va Avinyonga ko'chdi. 1309–1377-yillar \"papalarning Avinyon tutqunligi\" deb ataladi.",
+      "## General shtatlar",
+      "Papaga qarshi kurashda toifalarning qo'llab-quvvatlashiga erishish uchun Filipp IV 1302-yilda Parijda ruhoniylar, dvoryanlar va shaharliklar vakillaridan iborat General shtatlarni chaqirdi. Shundan boshlab qirollar yangi soliq kerak bo'lganda ularni chaqiradigan bo'ldi. General shtatlar uch palatadan iborat bo'lib, har bir palata alohida yig'ilgan; ular muntazam chaqirilmas, qonun qabul qilmas, faqat soliqqa rozilik berardi. Ruhoniylar va dvoryanlar ikki ovoz bilan uchinchi toifani yengib qo'yardi. 1357-yilda General shtatlar soliqlarni nazorat qilish huquqini talab qildi, ammo toifalar o'rtasidagi kelishmovchilik tufayli bu amalga oshmadi. Shunday qilib, XIV asrda Fransiyada qirol toifalar yig'iniga tayanadigan toifaviy monarxiya qaror topdi."
+     ],
+     "terms": [
+      [
+       "General shtatlar",
+       "Fransiyada toifalar vakillik muassasasi (1302–1789)"
+      ],
+      [
+       "Anafema",
+       "cherkovdan chiqarish"
+      ],
+      [
+       "Toifaviy monarxiya",
+       "qirol toifalar yig'iniga tayanadigan monarxiya"
+      ],
+      [
+       "Mehnatning hududiy taqsimoti",
+       "hududlarning ma'lum sohaga ixtisoslashuvi"
+      ]
+     ],
+     "dates": [
+      [
+       "843-yil",
+       "Verden shartnomasi"
+      ],
+      [
+       "987-yil",
+       "Gugo Kapet taxtga chiqdi"
+      ],
+      [
+       "1302-yil",
+       "General shtatlar chaqirildi"
+      ],
+      [
+       "1309–1377-yillar",
+       "Avinyon tutqunligi"
+      ]
+     ],
+     "people": [
+      [
+       "Filipp II Avgust",
+       "Fransiya qiroli"
+      ],
+      [
+       "Filipp IV",
+       "Fransiya qiroli (1285–1314)"
+      ],
+      [
+       "Bonifatsiy VIII",
+       "Rim papasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "General shtatlar birinchi marta 1302-yilda chaqirilgan.",
+       "answer": "To'g'ri",
+       "explain": "Filipp IV papaga qarshi kurashda toifalar madadini izlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1309–1377-yillar \"papalarning Avinyon tutqunligi\" deb ataladi.",
+       "answer": "To'g'ri",
+       "explain": "Papalar Avinyonda yashagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "General shtatlar qonunlar qabul qilish huquqiga ega bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular faqat soliqlarga rozilik bergan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fransiyada ruhoniylar va zodagonlar asosiy soliq to'lovchilar bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu ikki toifa soliqdan ozod edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kapetinglar sulolasi asoschisi kim?",
+       "options": [
+        "Filipp II Avgust",
+        "Lyudovik VI",
+        "Gugo Kapet",
+        "Buyuk Karl"
+       ],
+       "answer": 2,
+       "explain": "U 987-yilda taxtga chiqqan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Filipp IV bilan to'qnashgan papa kim?",
+       "options": [
+        "Kliment V",
+        "Urban II",
+        "Grigoriy VII",
+        "Bonifatsiy VIII"
+       ],
+       "answer": 3,
+       "explain": "Kliment V keyin Avinyonga ko'chgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Normandiya va Anjuni inglizlardan tortib olgan qirol kim?",
+       "options": [
+        "Gugo Kapet",
+        "Filipp II Avgust",
+        "Lyudovik XI",
+        "Karl VII"
+       ],
+       "answer": 1,
+       "explain": "Fransiya Atlantikaga chiqdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "XIV asrda Fransiyada qanday boshqaruv shakli qaror topdi?",
+       "options": [
+        "Respublika",
+        "Mutlaq monarxiya",
+        "Imperiya",
+        "Toifaviy monarxiya"
+       ],
+       "answer": 3,
+       "explain": "Qirol toifalar yig'iniga tayangan."
+      }
+     ],
+     "pages": "8–13",
+     "id": "8-jahon-1"
+    },
+    {
+     "n": 2,
+     "title": "Yuz yillik urush: sabablari, yakunlari va oqibatlari",
+     "text": [
+      "## Sabablar va bahona",
+      "1337–1453-yillarda Angliya va Fransiya o'rtasida uzilishlar bilan davom etgan urush Yuz yillik urush deb ataladi. Fransiya o'z hududidagi Angliyaga qarashli boy Akvitaniyani (Gyen) qaytarib olmoqchi edi, Angliya esa vino, meva va otlar beradigan bu viloyatni bermaslikka va yo'qotgan yerlarini qaytarishga intilardi. Ingliz juniga bog'liq to'qimachilik markazi Flandriya ustidagi raqobat ham urushni yaqinlashtirdi. Bahona sulola masalasi bo'ldi: 1328-yilda Kapetinglarning to'g'ri erkak avlodi tugagach, taxtga Valua sulolasidan Filipp VI chiqdi. Filipp IV ning qizidan tug'ilgan nabirasi — ingliz qiroli Eduard III ham taxtga da'vo qildi, ammo fransuz huquqshunoslari \"Sali haqiqati\"ga tayanib, ayol tomonidan taxt meros bo'lmaydi, deb xulosa berdi.",
+      "## Kresi va Puatye",
+      "1340-yilda inglizlar fransuz flotini yengdi, 1346-yilda Kresi yonidagi jangda Eduard III to'la g'alaba qozondi. Fransuz ritsarlari intizomsiz, har biri shaxsiy shon izlab jang qilardi, inglizlarda esa erkin dehqonlar — yomenlardan iborat uzun kamonli kamonchilar safda tartibli harakat qilgan. Uzun kamon ritsarlarning ustunligini yo'qqa chiqarib, Yevropada urush uslubini o'zgartirdi. 1347-yilda inglizlar Kale portini egalladi. 1356-yilda Puatye jangida tarqoq hujum qilgan fransuzlar yana yengildi, qirol Ioann II (Saxiy) va uning o'g'li asirga tushdi.",
+      "## Jakeriya va sulh",
+      "Mag'lubiyat, bo'sh xazina va yangi soliqlar mamlakatni og'ir ahvolga soldi. 1358-yilda Bove viloyatida dehqonlar qo'zg'oloni boshlanib, tez orada qo'shni viloyatlarga tarqaldi. Zodagonlar dehqonni kamsitib \"Jak\" deb atagani uchun u Jakeriya nomini oldi. Qo'zg'olonga Gilyom Kal boshchilik qildi; qo'zg'olon uyushmagan va dasturi yo'q edi. Kal sulh bahonasida aldab asir olindi, qo'zg'olonchilar ritsarlar tomonidan shafqatsiz qirildi. 1360-yilda dofin Karl inglizlar bilan og'ir shartli sulh tuzdi. Karl V qirol bo'lgach, qo'shin va flotni isloh qildi va 1369-yildan qayta boshlangan urushda ko'p yerlarni qaytardi.",
+      "## Janna d'Ark va urush yakuni",
+      "Karl V vafotidan keyin vaziyat yomonlashdi: 1415-yilda Azenkurda fransuzlar qaqshatqich mag'lub bo'ldi, 1420-yilgi Trua shartnomasi bo'yicha Fransiya taxti ingliz qiroli avlodiga va'da qilindi. 1428-yilda inglizlar Orleanni qamal qildi. Shunda Domremi qishlog'idan dehqon qizi Janna d'Ark dofin Karl huzuriga kelib, qo'shin so'radi. 1429-yilda Orlean ozod qilindi — bu urushda burilish bo'ldi, xalq Jannani \"Orlean qizi\" deb atadi. Uning taklifi bilan Karl VII Reymsda toj kiydi. 1430-yilda Janna burgundlarga asir tushib, inglizlarga sotildi; cherkov sudi uni o'limga hukm qildi va u 1431-yil 30-mayda Ruanda gulxanda yoqildi. 1456-yilda hukm noqonuniy deb topildi. Xalq kurashi kuchayib, 1436-yilda Parij ozod qilindi, 1453-yilda inglizlar Bordoda taslim bo'ldi. Angliya qo'lida faqat Kale qoldi (1558-yilgacha).",
+      "## Amir Temur va Fransiya",
+      "Urushning qizg'in pallasida Fransiyada Karl VI, Movarounnahrda Amir Temur hukmronlik qilardi. 1403-yilda arxiyepiskop Ioann Parijga Temurning maktubini olib keldi; unda ikki tomon savdogarlari erkin borib-kelishi taklif qilingan edi. Karl VI o'sha yili do'stona javob maktubi yo'lladi."
+     ],
+     "terms": [
+      [
+       "Yomen",
+       "Angliyadagi erkin kichik yer egasi"
+      ],
+      [
+       "Dofin",
+       "Fransiya taxti vorisi"
+      ],
+      [
+       "Jakeriya",
+       "1358-yilgi dehqonlar qo'zg'oloni"
+      ],
+      [
+       "Flot",
+       "harbiy yoki savdo kemalari majmui"
+      ]
+     ],
+     "dates": [
+      [
+       "1337–1453-yillar",
+       "Yuz yillik urush"
+      ],
+      [
+       "1346-yil",
+       "Kresi jangi"
+      ],
+      [
+       "1358-yil",
+       "Jakeriya"
+      ],
+      [
+       "1429-yil",
+       "Orlean ozod qilindi"
+      ]
+     ],
+     "people": [
+      [
+       "Eduard III",
+       "Angliya qiroli"
+      ],
+      [
+       "Janna d'Ark",
+       "Fransiya xalq qahramoni"
+      ],
+      [
+       "Karl VII",
+       "Fransiya qiroli"
+      ],
+      [
+       "Gilyom Kal",
+       "Jakeriya rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Yuz yillik urush 1337-yilda boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "1453-yilda tugagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Janna d'Ark 1431-yilda Ruanda gulxanda yoqilgan.",
+       "answer": "To'g'ri",
+       "explain": "1456-yilda oqlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kresi jangida fransuz ritsarlari ingliz kamonchilarini yengan.",
+       "answer": "Noto'g'ri",
+       "explain": "Inglizlar to'la g'alaba qozongan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Urushdan keyin Angliya Akvitaniyani saqlab qolgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Angliyada faqat Kale qolgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jakeriya qo'zg'oloniga kim boshchilik qilgan?",
+       "options": [
+        "Uot Tayler",
+        "Jan Gus",
+        "Etyen Marsel",
+        "Gilyom Kal"
+       ],
+       "answer": 3,
+       "explain": "U aldov bilan asir olingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Janna d'Ark qaysi shaharni qamaldan qutqargan?",
+       "options": [
+        "Kale",
+        "Bordo",
+        "Orlean",
+        "Ruan"
+       ],
+       "answer": 2,
+       "explain": "1429-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Puatye jangida asirga tushgan fransuz qiroli kim?",
+       "options": [
+        "Ioann II",
+        "Karl V",
+        "Filipp VI",
+        "Karl VII"
+       ],
+       "answer": 0,
+       "explain": "1356-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ingliz qo'shinining g'alabasini nima ta'minlagan?",
+       "options": [
+        "To'plar",
+        "Intizomli kamonchilar",
+        "Ritsar otliqlari",
+        "Flot"
+       ],
+       "answer": 1,
+       "explain": "Yomen kamonchilar uzun kamon bilan qurollangan."
+      }
+     ],
+     "pages": "14–20",
+     "id": "8-jahon-2"
+    },
+    {
+     "n": 3,
+     "title": "Fransiyani birlashtirishning tugallanishi va uning natijalari",
+     "text": [
+      "## Urushdan keyingi Fransiya",
+      "Yuz yillik urush shahar va qishloqlarni vayron qildi, savdo va hunarmandchilikni izdan chiqardi. Ammo dehqonlar tashlab ketilgan yerlarni tezda qayta ishga soldi, temir eritish va mato to'qish tiklandi. Viloyatlar o'rtasidagi ayirboshlash jonlandi: shimoldan janubga jun, temir, tuz, janubdan shimolga zaytun moyi va vino olib borildi. Markazlashuv iqtisodiyotning o'sishiga yordam berdi.",
+      "## Lyudovik XI va Karl Jasur",
+      "Urush yillarida o'zboshimcha zodagonlar mamlakat yerlarining katta qismini bo'lib olgan edi. Qirol Lyudovik XI (1461–1483) ularga qarshi kurashga hayotini bag'ishladi. U mohir, lekin hiylakor siyosatchi edi: tahdid, aldov va diplomatiyadan birdek foydalangan. Zodagonlar unga qarshi \"Jamiyat farovonligi uchun\" ittifoqini tuzdi, uning eng kuchli a'zosi Burgundiya gersogi Karl Jasur edi. Qirol avvaliga yengilib, og'ir sulhga rozi bo'ldi, keyin esa gersogning ittifoqchi va yaqinlarini o'z tomoniga og'dirdi. Karl Jasur 1477-yilda halok bo'lgach, uning yerlarining katta qismi qirolga o'tdi; Provans va Marsel ham qo'shildi. Mustaqil qolgan Bretan Lyudovik XI vorislari davrida qo'shib olindi va XV asr oxirida birlashish yakunlandi.",
+      "## Markazlashgan davlat",
+      "Lyudovik XI ritsarlar va yollanma askarlardan doimiy qo'shin tuzdi va uning uchun yillik soliq joriy qildi. Gersog va graflar yerlarini saqlab qolgan bo'lsa ham, siyosiy mustaqillikdan mahrum bo'ldi. Ichki va tashqi siyosatni, urush va sulhni qirolning o'zi hal qildi, maosh oladigan amaldorlar unga so'zsiz bo'ysundi. U General shtatlarni faqat bir marta chaqirgan. Shu tariqa Fransiya toifaviy monarxiyadan mutlaq monarxiyaga o'ta boshladi.",
+      "## Birlashtirish natijalari",
+      "Feodal tarqoqlik va o'zaro urushlarga barham berildi, savdogarlar butun mamlakatda xavfsiz savdo qila boshladi. Yagona pul, o'lchov va og'irlik birliklari joriy etildi, savdo floti tashkil qilindi. Italiyadan ipak to'quvchi ustalar olib kelinib, Lion ipakchilik markaziga aylandi. Shu bilan birga, kuchli qirol hokimiyati feodallarning dehqonlar ustidan hukmronligini ham mustahkamladi: dehqonlar va shaharliklar qirolga soliq to'lab, noroziliklar qo'shin bilan bostirilardi."
+     ],
+     "terms": [
+      [
+       "Markazlashgan davlat",
+       "yagona hokimiyat ostida birlashgan davlat"
+      ],
+      [
+       "Mutlaq monarxiya",
+       "cheklanmagan yakka hukmronlik"
+      ],
+      [
+       "Feodal tarqoqlik",
+       "davlatning mustaqil mulklarga bo'linib ketishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1471–1475-yillar",
+       "Frank-Burgund to'qnashuvlari"
+      ],
+      [
+       "1477-yil",
+       "Karl Jasur halok bo'ldi"
+      ],
+      [
+       "XV asr oxiri",
+       "Fransiyani birlashtirish yakunlandi"
+      ]
+     ],
+     "people": [
+      [
+       "Lyudovik XI",
+       "Fransiya qiroli"
+      ],
+      [
+       "Karl Jasur",
+       "Burgundiya gersogi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Lyudovik XI doimiy qo'shin tuzgan.",
+       "answer": "To'g'ri",
+       "explain": "Uning uchun yillik soliq joriy qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Italiyalik ustalar tufayli Lion ipakchilik markaziga aylangan.",
+       "answer": "To'g'ri",
+       "explain": "Ular Lionga joylashtirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Lyudovik XI General shtatlarni har yili chaqirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U ularni faqat bir marta chaqirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Birlashuv dehqonlarni feodallarga qaramlikdan to'liq ozod qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Feodallar hukmronligi aksincha mustahkamlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lyudovik XI ning asosiy raqibi kim edi?",
+       "options": [
+        "Karl Jasur",
+        "Eduard III",
+        "Filipp VI",
+        "Gilyom Kal"
+       ],
+       "answer": 0,
+       "explain": "Burgundiya gersogi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lyudovik XI qaysi yillarda hukmronlik qilgan?",
+       "options": [
+        "1461–1483",
+        "1285–1314",
+        "1422–1461",
+        "1337–1453"
+       ],
+       "answer": 0,
+       "explain": "1461–1483."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lyudovik XI davrida mustaqil qolib, keyin qo'shilgan hudud qaysi?",
+       "options": [
+        "Burgundiya",
+        "Provans",
+        "Normandiya",
+        "Bretan"
+       ],
+       "answer": 3,
+       "explain": "Vorislari davrida qo'shilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birlashuv natijasida nima joriy etildi?",
+       "options": [
+        "Respublika",
+        "Yagona pul va o'lchovlar",
+        "Ko'p partiyalilik",
+        "Erkin saylov"
+       ],
+       "answer": 1,
+       "explain": "Savdo osonlashdi."
+      }
+     ],
+     "pages": "21–24",
+     "id": "8-jahon-3"
+    },
+    {
+     "n": 4,
+     "title": "Angliyada markazlashgan davlatning tashkil topishi",
+     "text": [
+      "## Qirol hokimiyati uchun sharoit",
+      "Angliya nomi \"angllar yeri\" degan ma'noni beradi. Normandiyalik Vilgelm I vorislari davrida yirik feodallar o'zaro urushlarga berildi, lekin Angliyada qirol hokimiyatini mustahkamlash uchun sharoit Fransiyadagidan qulayroq edi. Savdo rivojlanib, London Yevropaning muhim savdo markaziga aylandi; ko'p shaharlar qirol yerlarida joylashgani uchun shaharliklar qirolni qo'llab-quvvatlardi — ular yuzta xo'jayindan bittasini afzal ko'rardi. Feodallardan qochgan dehqonlar o'rmonlarda guruh bo'lib zodagonlar va amaldorlarga hujum qilardi, xalq ularni \"erkin merganlar\" deb atardi. Ular haqidagi balladalarning mashhur qahramoni — Shervud o'rmonidagi Robin Gud; uning tarixiy shaxs ekani isbotlanmagan.",
+      "## Qirol Ioann va papa",
+      "Genrix II davrida qirol ritsarlar va shaharliklar yordamida yirik feodallarni yengdi, ammo vorislari Richard I Sheryurak va Ioann davrida hokimiyat zaiflashdi. Ioann Kenterberi arxiyepiskopini saylash masalasida papa Innokentiy III bilan to'qnashdi. Papa qirolni cherkovdan chiqarib, butun Angliyada ibodatni taqiqladi (interdikt). Qirol taslim bo'lib, o'zini papa vassali deb tan oldi va har yili katta soliq to'lashga va'da berdi. Bu mag'lubiyat, soliqlar va Fransiyaga qarshi yangi urushga tayyorgarlik baronlar, ritsarlar va shaharliklarni qirolga qarshi qo'ydi.",
+      "## Buyuk xartiya",
+      "1215-yilda baronlar qo'zg'olon ko'tardi, London aholisi ularga darvozani ochib berdi va qirol Ioann \"Erkinlikning buyuk xartiyasi\"ni imzolashga majbur bo'ldi. Lotin tilidagi bu hujjat 63 moddadan iborat edi. Unga ko'ra qirol Buyuk kengash roziligisiz soliq yig'a olmas, erkin odam qonun va teng huquqlilar sudisiz qamalmas yoki mulkidan mahrum etilmas edi. Xartiya qirol ham qonunga bo'ysunishi, hokimiyat cheklangan bo'lishi kerakligi haqidagi g'oyalarga asos soldi.",
+      "## Parlamentning paydo bo'lishi",
+      "Ioann va uning vorisi Genrix III Xartiyaga amal qilmadi, soliqlarni oshirdi. Simon de Monfor boshchiligidagi qo'zg'olonda qirol va shahzoda Eduard asirga tushdi. 1265-yilda de Monfor baronlar, ruhoniylar, har bir graflikdan ikki ritsar va har bir shahardan ikki vakil qatnashgan majlis chaqirdi — bu parlament edi. Shahzoda Eduard qochib, qirol Eduard I bo'ldi; u otasining xatosini takrorlamadi va 1295-yildan parlamentni muntazam chaqirdi. 1297-yilda parlament soliqlarni tasdiqlash huquqini oldi. XIV asr o'rtalarida u ikki palataga bo'lindi: lordlar palatasi (yepiskoplar, abbatlar, yirik zodagonlar) va umumpalata (ritsarlar va shahar vakillari). Toifalar o'rtasida nizo kamroq bo'lgani uchun ingliz parlamenti Fransiya General shtatlaridan kuchliroq edi. XIII–XIV asrlarda Angliyada ham toifaviy monarxiya qaror topdi."
+     ],
+     "terms": [
+      [
+       "Xartiya",
+       "huquqlarni ifodalovchi hujjat"
+      ],
+      [
+       "Parlament",
+       "vakillik organi (fransuzcha \"gapirmoq\")"
+      ],
+      [
+       "Interdikt",
+       "hududda ibodatni taqiqlash"
+      ]
+     ],
+     "dates": [
+      [
+       "1215-yil",
+       "Buyuk xartiya"
+      ],
+      [
+       "1265-yil",
+       "Ilk parlament"
+      ],
+      [
+       "1295-yil",
+       "Parlament muntazam chaqiriladi"
+      ]
+     ],
+     "people": [
+      [
+       "Ioann",
+       "Angliya qiroli"
+      ],
+      [
+       "Simon de Monfor",
+       "qo'zg'olon rahbari"
+      ],
+      [
+       "Eduard I",
+       "Angliya qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Erkinlikning buyuk xartiyasi\" 1215-yilda imzolangan.",
+       "answer": "To'g'ri",
+       "explain": "Uni qirol Ioann imzolagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1265-yilgi majlisni Simon de Monfor chaqirgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu ilk parlament hisoblanadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buyuk xartiyaga ko'ra qirol kengash roziligisiz soliq yig'ishi mumkin edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Xartiya buni taqiqlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ingliz parlamenti Fransiya General shtatlaridan zaifroq bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U kuchliroq edi, chunki toifalar orasida nizo kam edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qirol Ioann bilan to'qnashgan papa kim?",
+       "options": [
+        "Bonifatsiy VIII",
+        "Innokentiy III",
+        "Grigoriy IX",
+        "Urban VI"
+       ],
+       "answer": 1,
+       "explain": "Papa Angliyada ibodatni taqiqlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Parlament qachondan muntazam chaqirila boshlagan?",
+       "options": [
+        "1215-yildan",
+        "1066-yildan",
+        "1381-yildan",
+        "1295-yildan"
+       ],
+       "answer": 3,
+       "explain": "Eduard I davrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Parlamentning quyi palatasi qanday atalgan?",
+       "options": [
+        "Lordlar palatasi",
+        "Senat",
+        "Umumpalata",
+        "Sinyoriya"
+       ],
+       "answer": 2,
+       "explain": "Unda ritsar va shahar vakillari bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ingliz balladalarining mashhur qahramoni kim?",
+       "options": [
+        "Robin Gud",
+        "Uot Tayler",
+        "Karl Jasur",
+        "Gilyom Kal"
+       ],
+       "answer": 0,
+       "explain": "Shervud o'rmonida yashagan."
+      }
+     ],
+     "pages": "25–29",
+     "id": "8-jahon-4"
+    },
+    {
+     "n": 5,
+     "title": "XIV–XV asrlarda Angliya",
+     "text": [
+      "## Iqtisodiy o'zgarishlar",
+      "XIV asrda Angliya shaharlari va qishloqlari rivojlandi, u Flandriya va Florensiyaga jun va movut sotardi. Shaharlar o'sishi qishloq xo'jaligi mahsulotlariga talabni oshirdi. Lordlar dehqonlarning ishlab berish majburiyatini pul to'loviga almashtirib, yerni ijaraga bera boshladi; qo'lida pul to'plangan qaram dehqonlar ozodlikka chiqa boshladi. Ammo Kent kabi graflikda yirik mulkdorlar yerlarni egallab olayotgan edi. Yevropaga tarqalgan qora o'lat (vabo) aholining katta qismini qirib, ishchi kuchini kamaytirdi.",
+      "## Jon Viklif va Jon Boll",
+      "1377-yilda parlament ilk bor jon solig'ini joriy qildi: 14 yoshdan katta har bir kishi, boy-kambag'alligidan qat'i nazar, uni to'lashi kerak edi; 1380-yilda soliq uch barobar oshirildi. Oksford professori Jon Viklif cherkovni isloh qilishni talab qilib, Angliyaning papaga soliq to'lashiga qarshi chiqdi va Injilni ingliz tiliga tarjima qilish g'oyasini ilgari surdi (tarjima uning tarafdorlari bilan amalga oshirilgan). Uning izdoshi, ruhoniy Jon Boll \"Odam Ato yer haydab, Momo Havo charx yigirganda kim zodagon edi?\" degan savol bilan tengsizlikni qoraladi va qamoqqa olindi.",
+      "## Uot Tayler qo'zg'oloni",
+      "1381-yilda Esseksda soliq yig'uvchilarga qarshi qo'zg'olon boshlandi, unga Yuz yillik urushda qatnashgan hunarmand Uot Tayler boshchilik qildi; qamoqdan ozod qilingan Jon Boll ham rahbarlardan biri bo'ldi. Qo'zg'olonchilar Londonga kirdi, yosh qirol Richard II Tauerga yashirindi. Mayl Endda qirol dehqonlar qaramligini bekor qilish, umumiy afv, erkin savdo va bir akr yerga 4 pens ijara haqi haqidagi talablarni qabul qildi; ko'p qo'zg'olonchilar uyga qaytdi. Smitfildda Tayler cherkov yerlarini bo'lib berish va toifalarni bekor qilishni talab qildi, ammo muzokara paytida o'ldirildi. Rahbarsiz qolgan qo'zg'olonchilar haydalib, shafqatsiz jazolandi.",
+      "## Qo'zg'olon ahamiyati",
+      "Qo'zg'olon aniq dasturi, qurol va harbiy tayyorgarlik yo'qligi, rahbarlarning va'dalarga ishonishi tufayli yengildi. Shunga qaramay, dehqonlarga qarshi qonunlar yumshatildi va XV asr davomida ingliz dehqonlarining ko'pchiligi ozodlikka chiqib, yer uchun aniq belgilangan haq to'laydigan erkin dehqonlarga aylandi.",
+      "## Oq va qizil gullar urushi",
+      "1399-yildan taxtda Lankasterlar sulolasi edi. Yorklar xonadoni hokimiyatni olishga urinib, feodallar ikki guruhga bo'lindi. 1455–1485-yillardagi bu urush Lankasterlarning qizil va Yorklarning oq atirgul ramzi tufayli \"Oq va qizil gullar urushi\" deb ataladi. Unda ko'plab yirik zodagonlar halok bo'ldi. 1485-yilda Bosvort jangida Yorklar yengildi va taxtga Genrix VII Tyudor chiqdi. U Yorklardan Eduard IV ning qiziga uylanib, gerbida ikki atirgulni birlashtirdi; Tyudorlar davri (1485–1603) boshlandi. 1403-yilda Lankasterlardan Genrix IV Amir Temurning maktubiga javob yozib, savdogarlar erkin qatnashini so'ragan."
+     ],
+     "terms": [
+      [
+       "Jon solig'i",
+       "har bir kishidan olinadigan soliq"
+      ],
+      [
+       "Akr",
+       "yer o'lchovi (taxminan 40 sotix)"
+      ],
+      [
+       "Pens",
+       "ingliz mayda tangasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1377-yil",
+       "Ilk jon solig'i"
+      ],
+      [
+       "1381-yil",
+       "Uot Tayler qo'zg'oloni"
+      ],
+      [
+       "1455–1485-yillar",
+       "Oq va qizil gullar urushi"
+      ],
+      [
+       "1485-yil",
+       "Bosvort jangi"
+      ]
+     ],
+     "people": [
+      [
+       "Uot Tayler",
+       "qo'zg'olon rahbari"
+      ],
+      [
+       "Jon Viklif",
+       "cherkov islohotchisi"
+      ],
+      [
+       "Genrix VII Tyudor",
+       "Angliya qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Uot Tayler qo'zg'oloni 1381-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Esseksda boshlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Oq va qizil gullar urushi 1485-yilda Bosvort jangi bilan tugagan.",
+       "answer": "To'g'ri",
+       "explain": "Genrix VII Tyudor taxtga chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jon Viklif papaga soliq to'lashni qo'llab-quvvatlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U bunga qarshi chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Uot Tayler qo'zg'oloni g'alaba bilan tugagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Tayler o'ldirilib, qo'zg'olon bostirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'zg'olonchilar bilan uchrashgan qirol kim?",
+       "options": [
+        "Genrix IV",
+        "Eduard III",
+        "Genrix VII",
+        "Richard II"
+       ],
+       "answer": 3,
+       "explain": "U Tauerga yashiringan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lankasterlar sulolasining ramzi qaysi?",
+       "options": [
+        "Qizil atirgul",
+        "Oq atirgul",
+        "Oq nilufar",
+        "Burgut"
+       ],
+       "answer": 0,
+       "explain": "Yorklarniki oq atirgul."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Odam Ato yer haydaganda kim zodagon edi?\" degan kim?",
+       "options": [
+        "Jon Boll",
+        "Jon Viklif",
+        "Uot Tayler",
+        "Simon de Monfor"
+       ],
+       "answer": 0,
+       "explain": "Ruhoniy, Viklif izdoshi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tyudorlar sulolasi qaysi yillarda hukm surgan?",
+       "options": [
+        "1399–1485",
+        "1455–1485",
+        "1485–1603",
+        "1066–1154"
+       ],
+       "answer": 2,
+       "explain": "Genrix VII dan boshlab."
+      }
+     ],
+     "pages": "30–34",
+     "id": "8-jahon-5"
+    },
+    {
+     "n": 6,
+     "title": "Germaniyada ijtimoiy-siyosiy va iqtisodiy hayot",
+     "text": [
+      "## Fridrix II",
+      "Shtaufenlar sulolasi davrida Janubiy Italiya va Sitsiliya Germaniya imperatorlari qo'liga o'tdi. Sulolaning eng mashhur vakili Fridrix II (1194–1250) 1212-yilda qirol, 1220-yilda imperator bo'ldi. U arab, yunon, lotin, italyan tillarini bilar, saroyida arab, vizantiyalik va yahudiy olimlar bor edi. U \"Qushlar bilan ov qilish san'ati\" kitobini yozgan va 1224-yilda Neapol universitetiga asos solgan — bu hukmdor tomonidan ochilgan ilk universitetlardan biri. Zamondoshlari uni \"Jahon hayrati\" deb atashgan.",
+      "## Shtaufenlarning tugashi",
+      "Fridrix II asosan Sitsiliyada yashab, uni markazlashgan monarxiyaga aylantirishga urindi, Germaniyada esa feodallarga yon berdi, shu bois u yerda hokimiyat amalda knyazlar qo'lida qoldi. Papalar Grigoriy IX va Innokentiy IV bilan munosabat keskinlashib, papa uni cherkovdan chiqardi va unga qarshi salib yurishi e'lon qildi. 1250-yilda imperator vafot etgach, papa vorislarini tan olmadi va Shtaufenlar hukmronligi tugadi. 1254–1273-yillarda Germaniyada umuman imperator saylanmadi.",
+      "## Siyosiy tarqoqlik",
+      "1273-yilda knyazlar Rudolf Gabsburgni sayladi. Keyin taxt turli xonadonlar o'rtasida almashdi; 1347–1437-yillarda Chexiya qiroli ham bo'lgan Lyuksemburglar hukmronlik qildi. 1356-yilgi \"Oltin bulla\" imperatorni yetti kurfyurst — to'rt dunyoviy knyaz va uch arxiyepiskop saylashini belgiladi. 1438-yildan taxt yana Gabsburglarga o'tib, 1806-yilgacha ularda qoldi. Gabsburglarning kuchi o'z meros yerlariga tayanardi, ular nikoh orqali Niderlandiya va Ispaniya tojini ham qo'lga kiritdi. Ammo imperatorda umumimperiya qo'shini, soliqlari va markaziy sudi yo'q edi — u \"tenglar ichida birinchi\" bo'lib qoldi. Tarqoqlik tufayli XV asrda Prussiya Polsha qiroliga qaram bo'ldi, Shlezvig-Golshteyn Daniyaga o'tdi, Shveytsariya amalda mustaqil bo'ldi.",
+      "## Shaharlar va savdo ittifoqlari",
+      "Daryo bo'ylari va savdo yo'llari kesishgan joylardagi nemis shaharlari urushlarga qaramay rivojlandi. XIV asr o'rtalarida Lyubek, Gamburg, Bremen va boshqa shimoliy shaharlar Ganza savdo ittifoqiga birlashdi; u Shimoliy va Boltiq dengizlarida Skandinaviya, Polsha, Angliya va Rus yerlari bilan savdo qilib, XV asrda 160 ga yaqin shaharni birlashtirdi. Ganza siyosiy kuch ham edi: 1370-yilda Daniyani yengib, unga o'z shartlarini qabul qildirdi. 1254-yilda Frankfurt, Mayns, Kyoln, Vorms, Strasburg kabi shaharlar Reyn ittifoqini tuzdi. Augsburg, Ulm, Nyurnberg kabi janubiy shaharlar Shvabiya ittifoqiga birlashib, gazlama, metall va qurol ishlab chiqarar va Venetsiya bilan savdo qilardi."
+     ],
+     "terms": [
+      [
+       "Kurfyurst",
+       "imperatorni saylovchi knyaz"
+      ],
+      [
+       "Ganza",
+       "shimoliy nemis shaharlarining savdo ittifoqi"
+      ],
+      [
+       "Oltin bulla",
+       "1356-yilgi imperator saylovi tartibi"
+      ]
+     ],
+     "dates": [
+      [
+       "1250-yil",
+       "Fridrix II vafoti"
+      ],
+      [
+       "1273-yil",
+       "Rudolf Gabsburg saylandi"
+      ],
+      [
+       "1356-yil",
+       "Oltin bulla"
+      ],
+      [
+       "1370-yil",
+       "Ganza Daniyani yengdi"
+      ]
+     ],
+     "people": [
+      [
+       "Fridrix II",
+       "Shtaufenlar imperatori"
+      ],
+      [
+       "Rudolf Gabsburg",
+       "imperator"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Fridrix II Neapol universitetiga asos solgan.",
+       "answer": "To'g'ri",
+       "explain": "1224-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1254–1273-yillarda Germaniyada imperator saylanmagan.",
+       "answer": "To'g'ri",
+       "explain": "Bu davr imperatorsiz o'tgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Germaniya imperatori kuchli umumimperiya qo'shiniga ega bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Unda umumiy qo'shin ham, soliq ham yo'q edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ganza ittifoqi Janubiy Germaniya shaharlaridan iborat bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U shimoliy port shaharlarini birlashtirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1273-yilda imperator qilib saylangan kim?",
+       "options": [
+        "Fridrix II",
+        "Otton I",
+        "Karl IV",
+        "Rudolf Gabsburg"
+       ],
+       "answer": 3,
+       "explain": "Gabsburglardan birinchisi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Imperatorni saylovchi knyazlar qanday atalgan?",
+       "options": [
+        "Kurfyurstlar",
+        "Baronlar",
+        "Dojlar",
+        "Lordlar"
+       ],
+       "answer": 0,
+       "explain": "Ular yetti kishi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ganza ittifoqining yetakchi shahri qaysi?",
+       "options": [
+        "Augsburg",
+        "Kyoln",
+        "Lyubek",
+        "Venetsiya"
+       ],
+       "answer": 2,
+       "explain": "Gamburg va Bremen ham a'zo bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gabsburglar Germaniyada qachongacha hukmronlik qilgan?",
+       "options": [
+        "1437-yilgacha",
+        "1648-yilgacha",
+        "1918-yilgacha",
+        "1806-yilgacha"
+       ],
+       "answer": 3,
+       "explain": "Napoleon davrigacha."
+      }
+     ],
+     "pages": "35–39",
+     "id": "8-jahon-6"
+    },
+    {
+     "n": 7,
+     "title": "Italiya: shahar-respublikalar va Rim papalari davlati",
+     "text": [
+      "## Italiyaning tarqoqligi",
+      "O'rta asrlarda Italiya yagona davlat emas edi. Shimolda Lombardiya va Toskaniya shaharlari — savdo markazlari Venetsiya va Genuya, sanoat markazlari Milan va Florensiya joylashgan. Markazda qoloqroq Papa davlati, janubda fransuz zodagonlari boshqargan Sitsiliya qirolligi bor edi. 1282-yilda sitsiliyaliklar qo'zg'olon ko'tarib, fransuzlarni qirib tashladi; qo'zg'olon oqshom qo'ng'irog'i bilan boshlangani uchun \"Sitsiliya oqshomi\" deb ataladi.",
+      "## Venetsiya va Genuya",
+      "\"Adriatika malikasi\" Venetsiya ulkan dengiz davlati edi: Adriatika sohillari, Krit va boshqa orollar, XV asr oxirida Kipr unga qarashli bo'lgan. U O'rta dengizning sharqidagi savdoni deyarli monopoliya qilib, Yevropa va Yaqin Sharq o'rtasida vositachilik qildi. Venetsiya movuti, ipagi, oynasi va qurollari mashhur edi, 1284-yildan zarb etilgan oltin dukat xalqaro pulga aylandi. Respublikani boy oilalardan saylanadigan doj va senat boshqargan — bu savdo-oligarxiya respublikasi edi. Raqibi — O'rta dengizning g'arbida hukmron Genuya (XI asr – 1797) edi; uning tarkibiga Korsika va boshqa orollar kirgan. 1298-yilgi dengiz jangida genuyaliklar g'olib bo'lib, venetsiyalik savdogar Marko Polo asirga tushdi va qamoqda o'z sayohatini aytib yozdirdi. 1380-yilda Venetsiya Genuya flotini yengdi.",
+      "## Florensiya",
+      "Arno daryosi bo'yidagi Florensiya \"Italiya Afinasi\" deb atalgan. 1330-yilda unda 90 mingga yaqin aholi bo'lib, asosiy boylik movut edi: XIV asrda 200 dan ortiq ustaxona chet eldan keltirilgan jundan movut to'qigan. Florensiya bank markazi ham bo'lib, papalar boyligini shu yerda saqlagan va cherkov soliqlarini yig'ishni florensiyalik bankirlarga topshirgan. 1252-yilda u oltin tanga zarb qildi. Hokimiyat boy oilalar qo'lida bo'lib, oliy organ sinyoriya, uning boshlig'i \"adolat bayroqdori\" edi. 1378-yilda yollanma ishchilar qo'zg'oloni bo'ldi. Florensiyada tug'ilgan gumanistik g'oyalar Uyg'onish davriga asos bo'ldi.",
+      "## Dehqonlar ozodligi va \"Buyuk bo'linish\"",
+      "Italiya dehqonlari feodalga shaxsan emas, yer orqali bog'langan bo'lib, xohlasa ketib qolishi mumkin edi. Shuning uchun qaramlik bu yerda erta va osonroq tugadi: shimolda XIII asrda, boshqa hududlarda XIV–XV asrlarda. Avinyon davri papalar nufuzini pasaytirgan edi. 1377-yilda papa Grigoriy XI Rimga qaytdi va 1378-yilda vafot etdi. Italiya va Fransiya kardinallari ikki papa — Rimda Urban VI ni, Avinyonda Kliment VII ni sayladi, Yevropa ham ikkiga bo'lindi. 1409-yilgi Piza sobori Aleksandr V ni saylagach, bir vaqtda uch papa bo'lib qoldi. Bu \"Buyuk bo'linish\" 1417-yilda Konstans soborida Martin V saylanishi bilan tugadi."
+     ],
+     "terms": [
+      [
+       "Doj",
+       "Venetsiya va Genuyaning saylanadigan rahbari"
+      ],
+      [
+       "Dukat",
+       "Venetsiya oltin tangasi"
+      ],
+      [
+       "Sinyoriya",
+       "Italiya shahar-davlatlaridagi boshqaruv organi"
+      ],
+      [
+       "Kardinal",
+       "papadan keyingi oliy ruhoniy"
+      ]
+     ],
+     "dates": [
+      [
+       "1252-yil",
+       "Florensiya oltin tangasi"
+      ],
+      [
+       "1282-yil",
+       "Sitsiliya oqshomi"
+      ],
+      [
+       "1378-yil",
+       "Buyuk bo'linish boshlandi"
+      ],
+      [
+       "1417-yil",
+       "Martin V saylandi"
+      ]
+     ],
+     "people": [
+      [
+       "Marko Polo",
+       "venetsiyalik sayyoh"
+      ],
+      [
+       "Urban VI",
+       "Rim papasi"
+      ],
+      [
+       "Martin V",
+       "Rim papasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Venetsiya dukati xalqaro pul vazifasini bajargan.",
+       "answer": "To'g'ri",
+       "explain": "1284-yildan zarb etilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1380-yilda Venetsiya Genuya flotini yengan.",
+       "answer": "To'g'ri",
+       "explain": "Genuyaning sharqdagi hukmronligi tugagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Italiyada dehqonlar qaramligi boshqa mamlakatlardan kechroq bekor bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U erta va osonroq tugagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Buyuk bo'linish\" davrida faqat bitta papa bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bir vaqtda ikki, keyin uch papa bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1282-yilgi Sitsiliya qo'zg'oloni qanday ataladi?",
+       "options": [
+        "Sitsiliya oqshomi",
+        "Jakeriya",
+        "Chompi",
+        "Varfolomey kechasi"
+       ],
+       "answer": 0,
+       "explain": "Oqshom qo'ng'irog'i bilan boshlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Venetsiyani kim boshqargan?",
+       "options": [
+        "Saylanadigan doj",
+        "Qirol",
+        "Papa",
+        "Imperator"
+       ],
+       "answer": 0,
+       "explain": "Doj va senat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Italiya Afinasi\" deb qaysi shahar atalgan?",
+       "options": [
+        "Venetsiya",
+        "Florensiya",
+        "Genuya",
+        "Milan"
+       ],
+       "answer": 1,
+       "explain": "Arno bo'yida joylashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Buyuk bo'linish\"ni tugatgan papa kim?",
+       "options": [
+        "Aleksandr V",
+        "Martin V",
+        "Urban VI",
+        "Kliment VII"
+       ],
+       "answer": 1,
+       "explain": "Konstans soborida saylangan."
+      }
+     ],
+     "pages": "40–44",
+     "id": "8-jahon-7"
+    },
+    {
+     "n": 8,
+     "title": "Pireney yarimoroli mamlakatlari: Ispaniya va Portugaliya",
+     "text": [
+      "## Pireney yarimoroli va rekonkista",
+      "711–714-yillarda arablar Pireney yarimorolidagi Vestgot qirolligini bo'ysundirdi; 756-yilda bu yerda xalifalikdan mustaqil Qurdoba amirligi tuzildi. Shimoldagi xristian davlatlari — Kastiliya, Navarra, Aragon va Portugaliya — asrlar davomida yerlarni qaytarib olish uchun kurashdi. Bu jarayon rekonkista deb ataladi (VIII–XV asrlar). Janubdagi Granada amirligi (1238–1492) yarimoroldagi so'nggi musulmon davlati bo'lib, Al-Hamro saroyi bilan mashhur madaniyat markazi edi. 1492-yilda u qulab, Kastiliyaga qo'shildi va rekonkista yakunlandi. Poytaxti Pamplona bo'lgan kichik va qoloqroq Navarra qirolligi 1512-yilda Ferdinand tomonidan bosib olindi.",
+      "## Kastiliya va Aragon",
+      "Kastiliya yarimoroldagi eng katta qirollik bo'lib, rekonkistada faol qatnashdi; arablarga qarshi kurashgan dehqonlar bu yerda nisbatan erta qaramlikdan qutuldi. Toifa vakillari yig'ini — kortes Pireneyda juda erta paydo bo'ldi: 1188-yilda Leonda shaharliklar vakillari ham qatnashgan kortes chaqirilgan. Qirol Alfonso X (1252–1284) Rim huquqiga tayangan \"Yetti bo'lim\" qonunlar to'plamini yaratdi, ispan tilida tarix yozdirdi va Toledo tarjima maktabini Yevropa ilmining markaziga aylantirdi — bu yerda Markaziy Osiyo olimlarining asarlari ham arab tilidan lotinchaga tarjima qilingan. Sitsiliya, Sardiniya, Neapol va Balear orollarini o'z ichiga olgan Aragon esa zaif markaziy hokimiyatli davlat edi.",
+      "## Ispaniyaning birlashuvi",
+      "1469-yilda aragonlik Ferdinand va kastiliyalik Izabella turmush qurdi. Ikki qirollik alohida kengash va kortesini saqlagan bo'lsa ham, yagona siyosiy ittifoqqa aylandi — yagona Ispaniya shu tariqa vujudga keldi. 1492-yilda Granada, 1512-yilda Navarra qo'shilib, Portugaliyadan tashqari butun yarimorol Ispaniya tarkibiga kirdi.",
+      "## Portugaliya",
+      "868-yilda rekonkista jarayonida Portugaliya grafligi tuzildi, 1139-yilda Afonso Enrikesh o'zini qirol deb e'lon qildi. XIII asrda Portugaliya bugungi chegaralariga ega bo'ldi, poytaxt Lissabonga ko'chdi, kortes ishlay boshladi. Qirol Dinish flotni kuchaytirdi va universitetga asos soldi (keyin Koimbraga ko'chirilgan). XV asrda Avislar sulolasidan Joan I davrida dengiz ekspeditsiyalari va mustamlakachilik boshlandi. 1498-yilda Vasko da Gama Hindistonga dengiz yo'lini ochdi, 1500-yilda Pedru Kabral Braziliyaga yetib bordi.",
+      "## Kastiliya va Amir Temur",
+      "Kastiliya qiroli Enrike III 1402-yilda Payo de Sotomayor va Ernan Sanches boshchiligidagi elchilarni Amir Temur huzuriga yubordi. Temur ularni yaxshi kutib olib, o'z elchisi Muhammad Qozi orqali maktub va sovg'alar jo'natdi. Javoban 1403-yilda Rui Gonsales de Klavixo boshchiligidagi elchilik yo'lga chiqdi va Konstantinopol, Trapezund orqali 1404-yilda Samarqandga yetdi. Klavixo 1406-yilda vataniga qaytib, safar kundaligini yozdi. Unda Samarqand binolari, Temur saroyi tartiblari, savdo aloqalari tasvirlangan; asar ilk bor 1582-yilda Sevilyada nashr etilgan."
+     ],
+     "terms": [
+      [
+       "Rekonkista",
+       "Pireneyni arablardan qaytarib olish"
+      ],
+      [
+       "Kortes",
+       "Ispaniya va Portugaliyadagi vakillik yig'ini"
+      ]
+     ],
+     "dates": [
+      [
+       "1139-yil",
+       "Portugaliya qirolligi"
+      ],
+      [
+       "1469-yil",
+       "Ferdinand va Izabella nikohi"
+      ],
+      [
+       "1492-yil",
+       "Granada qulashi"
+      ],
+      [
+       "1403–1406-yillar",
+       "Klavixo elchiligi"
+      ]
+     ],
+     "people": [
+      [
+       "Alfonso X",
+       "Kastiliya qiroli"
+      ],
+      [
+       "Rui Gonsales de Klavixo",
+       "Kastiliya elchisi"
+      ],
+      [
+       "Vasko da Gama",
+       "portugal dengizchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Granada amirligi 1492-yilda qulagan.",
+       "answer": "To'g'ri",
+       "explain": "Shu bilan rekonkista yakunlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ferdinand va Izabellaning nikohi 1469-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu Ispaniya birlashuviga asos bo'ldi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Portugaliya 1492-yilda Ispaniyaga qo'shib olingan.",
+       "answer": "Noto'g'ri",
+       "explain": "U mustaqil qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Klavixo Amir Temur huzuriga Fransiya qiroli tomonidan yuborilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni Kastiliya qiroli Enrike III yuborgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Pireney yarimorolini arablardan qaytarib olish jarayoni qanday ataladi?",
+       "options": [
+        "Reformatsiya",
+        "Rekonkista",
+        "Renessans",
+        "Inkvizitsiya"
+       ],
+       "answer": 1,
+       "explain": "VIII–XV asrlarda davom etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ispaniyadagi vakillik yig'ini qanday atalgan?",
+       "options": [
+        "Seym",
+        "Kortes",
+        "Veche",
+        "Parlament"
+       ],
+       "answer": 1,
+       "explain": "Ispancha \"o'rin, joy\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Yetti bo'lim\" qonunlar to'plamini yaratgan qirol kim?",
+       "options": [
+        "Ferdinand",
+        "Alfonso X",
+        "Enrike III",
+        "Pedro I"
+       ],
+       "answer": 1,
+       "explain": "1252–1284-yillarda hukm surgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hindistonga dengiz yo'lini ochgan dengizchi kim?",
+       "options": [
+        "Pedru Kabral",
+        "Kolumb",
+        "Magellan",
+        "Vasko da Gama"
+       ],
+       "answer": 3,
+       "explain": "1498-yilda."
+      }
+     ],
+     "pages": "45–51",
+     "id": "8-jahon-8"
+    },
+    {
+     "n": 9,
+     "title": "Rus knyazliklarida ijtimoiy-siyosiy hayot",
+     "text": [
+      "## Kiyev Rusining parchalanishi",
+      "XII asrning birinchi yarmida Mstislav I vafotidan keyin Kiyev Rusi o'ndan ortiq mustaqil knyazlikka bo'linib ketdi: Kiyev, Galich-Volin, Vladimir-Suzdal, Smolensk, Ryazan, Tver, Novgorod va boshqalar. Hamma joyda knyaz, uning qo'shini va shahar yig'ini bor edi, ammo kuchlar nisbati turlicha bo'lgan: janubda zodagonlar kuchli monarxiya, shimoli-sharqda kuchli knyaz hokimiyati, shimoli-g'arbda zodagonlar respublikasi qaror topdi. 1136-yilda Novgorodda knyaz haydalib, respublika o'rnatildi: oliy hokimiyat xalq yig'ini — vechega tegishli bo'lib, u shahar hokimini, yepiskopni saylar va knyazni shartnoma asosida taklif qilardi. Amalda hokimiyat boy zodagonlar qo'lida edi. Vladimir-Suzdal knyazi Yuriy Dolgorukiy davrida, 1147-yilda Moskva ilk bor yilnomada tilga olingan.",
+      "## Mo'g'ullar bosqini",
+      "Tarqoqlik mudofaa qobiliyatini pasaytirdi. 1237-yilda Chingizxonning nabirasi Botuxon rus yerlariga yurish boshladi: Ryazan, Vladimir va boshqa shaharlar egallandi, 1240-yilda Kiyev bosib olindi. Rus yerlari Oltin O'rdaga bo'ysundirildi: knyazliklar har yili soliq to'lab, knyazlar xondan hukmronlik yorlig'ini olishi kerak edi.",
+      "## Shved va nemis ritsarlari",
+      "1240-yilda Novgorod yerlariga shvedlar hujum qildi. Yosh knyaz Aleksandr Yaroslavich ularni Neva daryosi bo'yida yengib, Aleksandr Nevskiy nomini oldi. O'sha yili Livoniya ritsarlari Izborsk va Pskovni egalladi. Nevskiyning nufuzidan cho'chigan zodagonlar uni shahardan chiqarib yuborgan edi, ammo xalq talabi bilan u qaytarildi. U Pskovni ozod qildi va 1242-yil 5-aprelda Chud ko'li muzi ustidagi jangda ritsarlarni tor-mor etdi.",
+      "## Moskvaning yuksalishi",
+      "XIII asr oxirida Aleksandr Nevskiyning o'g'li Daniil Moskva knyazligiga asos soldi. Mitropolit Pyotrning Moskvaga ko'chishi uning mavqeini oshirdi. Ivan Kalita (1325–1340) Oltin O'rdadan rus yerlarida soliq yig'ish huquqini olib, boyidi va qo'shni yerlarni qo'shib oldi. Dmitriy Ivanovich davrida Moskva kuchaygach, Oltin O'rda beklarbegi Mamay unga qarshi yurish qildi, ammo 1380-yilda Don bo'yidagi Kulikovo maydonida yengildi; knyaz Dmitriy Donskoy nomini oldi. 1382-yilda To'xtamishxon Moskvani yoqib, soliqni qayta tikladi.",
+      "## Ozodlik va birlashuv",
+      "Amir Temur To'xtamishxonni 1391 va 1395-yillarda tor-mor etdi; 1395-yilgi Terek bo'yidagi jangdan keyin Oltin O'rda qattiq zaiflashdi. Bu rus yerlarining ozod bo'lishini tezlashtirgan omillardan biri bo'ldi. Ivan III davrida Novgorod (1478), Tver va boshqa yerlar qo'shildi; 1480-yilda Moskva O'rdaga soliq to'lashni butunlay to'xtatdi va ikki asrlik qaramlik tugadi. 1547-yilda Ivan IV podsho unvonini oldi."
+     ],
+     "terms": [
+      [
+       "Veche",
+       "slavyanlarda xalq yig'ini"
+      ],
+      [
+       "Yorliq",
+       "xon bergan hukmronlik hujjati"
+      ],
+      [
+       "Knyaz",
+       "rus yerlari hukmdori"
+      ]
+     ],
+     "dates": [
+      [
+       "1136-yil",
+       "Novgorod respublikasi"
+      ],
+      [
+       "1237–1240-yillar",
+       "Botuxon yurishi"
+      ],
+      [
+       "1380-yil",
+       "Kulikovo jangi"
+      ],
+      [
+       "1395-yil",
+       "Amir Temur To'xtamishni yengdi"
+      ]
+     ],
+     "people": [
+      [
+       "Aleksandr Nevskiy",
+       "Novgorod knyazi"
+      ],
+      [
+       "Dmitriy Donskoy",
+       "Moskva knyazi"
+      ],
+      [
+       "Ivan III",
+       "Moskva buyuk knyazi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Muz ustidagi jang\" 1242-yilda Chud ko'lida bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Aleksandr Nevskiy g'olib chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kulikovo jangi 1380-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Dmitriy Donskoy g'alaba qozongan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Novgorodda oliy hokimiyat merosxo'r knyazga tegishli bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Oliy hokimiyat vechega tegishli edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kulikovo g'alabasidan keyin ruslar O'rdaga soliq to'lashni darhol to'xtatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1382-yilda To'xtamish soliqni qayta tiklagan; to'liq ozodlik 1480-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kiyevni 1240-yilda egallagan kim?",
+       "options": [
+        "Mamay",
+        "To'xtamishxon",
+        "Chingizxon",
+        "Botuxon"
+       ],
+       "answer": 3,
+       "explain": "Chingizxonning nabirasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oltin O'rdadan soliq yig'ish huquqini olgan Moskva knyazi kim?",
+       "options": [
+        "Ivan III",
+        "Dmitriy Donskoy",
+        "Yuriy Dolgorukiy",
+        "Ivan Kalita"
+       ],
+       "answer": 3,
+       "explain": "1325–1340-yillarda hukm surgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shvedlarni Neva bo'yida yengan knyaz kim?",
+       "options": [
+        "Aleksandr Nevskiy",
+        "Dmitriy Donskoy",
+        "Ivan III",
+        "Mstislav I"
+       ],
+       "answer": 0,
+       "explain": "1240-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rus yerlarining O'rdaga qaramligi qaysi yili tugagan?",
+       "options": [
+        "1380",
+        "1480",
+        "1240",
+        "1547"
+       ],
+       "answer": 1,
+       "explain": "Ivan III davrida."
+      }
+     ],
+     "pages": "52–57",
+     "id": "8-jahon-9"
+    },
+    {
+     "n": 10,
+     "title": "Bolqon mamlakatlari, Markaziy va Sharqiy Yevropa",
+     "text": [
+      "## Bolgariya va Serbiya",
+      "Bolgariya 1018-yildan Vizantiyaga qaram edi. 1185-yilda aka-uka Asen va Pyotr qo'zg'olon ko'tarib, Ikkinchi Bolgariya podshohligini tikladi. Ivan Asen II davrida u Bolqondagi eng katta davlatga aylandi: Frakiya, Makedoniya va Epirning bir qismi qo'shildi, oltin tanga zarb qilindi. Bolgar charmidan tikilgan poyabzallar G'arbda xaridorgir, bolgar savdogarlari Shampan yarmarkalarida ham qatnashgan. Zodagonlar nizosi va tashqi hujumlar mamlakatni zaiflashtirib, XIII asr oxirida dehqonlar qo'zg'oloni bo'ldi; XIV asrda Bolgariya uch qismga bo'linib, 1396-yilda Usmoniylar qo'liga o'tdi. Serbiya XIII asr boshida Nemanya sulolasi davrida qirollikka aylandi. Stefan Dushan (1331–1355) davrida u Bolqonning eng qudratli davlati bo'lib, qonunlar to'plami qabul qilindi. Undan keyin davlat parchalandi. 1389-yilgi Kosovo jangida sulton Murod I serb jangchisi Milosh Obilich qo'lida halok bo'ldi, ammo serblar yengildi; 1459-yilda Serbiya butunlay Usmoniylarga o'tdi.",
+      "## Chexiya va guschilar",
+      "Bogemiya deb ham atalgan Chexiyaning o'z qiroli bo'lsa ham, u Germaniya imperiyasi tarkibida edi. Pshemisl Otakar II davrida uning hududi Adriatikagacha kengaydi, u imperator taxtiga ham da'vo qildi. Lyuksemburglar davrida seym muntazam chaqirildi, Praga Yevropaning yirik savdo markaziga aylandi. Cherkovga katta soliqlar va indulgensiya savdosi noroziliklarga sabab bo'ldi. Praga universiteti rektori Yan Gus bu illatlarni tanqid qilib, ibodatni chex tilida o'tkazishni taklif etdi. Uni Konstans soboriga chaqirishdi va daxlsizlik va'da qilinganiga qaramay, 1415-yilda gulxanda yoqishdi. 1419-yilda Pragada qo'zg'olon boshlandi; o'zlarini guschilar deb atagan qo'zg'olonchilar imperator Sigizmundning salib yurishlarini qaytardi, ammo ikki oqimga bo'linib, 1434-yilda yengildi. Guschilar harakati keyingi cherkov islohotlariga yo'l ochdi.",
+      "## Polsha",
+      "960–1370-yillarda Polshani Piastlar sulolasi boshqargan. Boleslav III dan keyin mamlakat ko'plab viloyatlarga bo'linib, qirol unvoni ham deyarli yo'qoldi. Tevton ordeni Prussiya va Pomoryeni egallab, Polshaning Boltiq dengiziga chiqishini to'sdi. XIV asr boshida Vladislav I mamlakatni birlashtirib, qirollikni tikladi; uning o'g'li Kazimir III markaziy boshqaruvni kuchaytirdi, yangi shahar va qo'rg'onlar qurdi, pul tizimini tartibga soldi. XV asrda ikki palatali umumdavlat seymi shakllandi. Polyak dehqonlarining ko'pchiligi shaxsan erkin bo'lsa ham, panlar ularni sud qilish huquqiga ega edi.",
+      "## Vengriya",
+      "Ugro-fin tillari guruhiga mansub vengerlar (mojorlar) IX asr oxirida Dunay havzasiga kelib, davlat tuzdi. Arpadlar sulolasidan Ishtvan (Stefan) 1000-yilda qirol toji kiyib, xristianlikni qabul qildi va mamlakatni birlashtirdi. 1222-yilda Andrash II \"Oltin bulla\"ni chiqardi: u Angliyaning Buyuk xartiyasiga qiyoslanadi, ishpanlar vakolatini cheklab, ritsarlarga soliqdan ozodlik va yig'inlarda qatnashish huquqini berdi. 1241-yilda Botuxon qo'shinlari Vengriyani vayron qildi. 1301-yilda Arpadlar sulolasi tugadi, 1308-yildan Anjuylar hukm surdi; Layosh I davrida Vengriya qudratli davlatga aylandi. Keyinchalik u Usmoniylar va Gabsburglar o'rtasida bo'lib olindi."
+     ],
+     "terms": [
+      [
+       "Pan",
+       "Polsha va Chexiyada yirik yer egasi"
+      ],
+      [
+       "Seym",
+       "Polsha va Chexiyadagi vakillik yig'ini"
+      ],
+      [
+       "Indulgensiya",
+       "gunohlar kechirilishi haqidagi pullik yorliq"
+      ],
+      [
+       "Ishpan",
+       "Vengriyadagi viloyat boshlig'i"
+      ]
+     ],
+     "dates": [
+      [
+       "1185-yil",
+       "Bolgarlar qo'zg'oloni"
+      ],
+      [
+       "1222-yil",
+       "Vengriya Oltin bullasi"
+      ],
+      [
+       "1389-yil",
+       "Kosovo jangi"
+      ],
+      [
+       "1415-yil",
+       "Yan Gus qatl etildi"
+      ]
+     ],
+     "people": [
+      [
+       "Yan Gus",
+       "chex islohotchisi"
+      ],
+      [
+       "Stefan Dushan",
+       "Serbiya qiroli"
+      ],
+      [
+       "Kazimir III",
+       "Polsha qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kosovo jangi 1389-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Sulton Murod I halok bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yan Gus 1415-yilda Konstansda gulxanda yoqilgan.",
+       "answer": "To'g'ri",
+       "explain": "Daxlsizlik va'dasiga qaramay."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vengriya \"Oltin bulla\"si 1222-yilda Angliyada qabul qilingan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni Vengriya qiroli Andrash II chiqargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Polshaning Boltiq dengiziga chiqishini Ganza ittifoqi to'sgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Tevton ordeni to'sgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Serbiyani eng qudratli davlatga aylantirgan qirol kim?",
+       "options": [
+        "Ivan Asen II",
+        "Stefan Dushan",
+        "Kazimir III",
+        "Ishtvan"
+       ],
+       "answer": 1,
+       "explain": "1331–1355-yillarda hukm surgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vengriyaning birinchi qiroli kim?",
+       "options": [
+        "Ishtvan",
+        "Layosh I",
+        "Andrash II",
+        "Arpad"
+       ],
+       "answer": 0,
+       "explain": "1000-yilda toj kiygan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Polsha va Chexiyadagi vakillik yig'ini qanday atalgan?",
+       "options": [
+        "Seym",
+        "Kortes",
+        "Veche",
+        "Sinyoriya"
+       ],
+       "answer": 0,
+       "explain": "Seym."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikkinchi Bolgariya podshohligi qachon tugatilgan?",
+       "options": [
+        "1185",
+        "1459",
+        "1018",
+        "1396"
+       ],
+       "answer": 3,
+       "explain": "Usmoniylar qo'liga o'tgan."
+      }
+     ],
+     "pages": "58–65",
+     "id": "8-jahon-10"
+    }
+   ]
+  },
+  {
+   "title": "II bob. Osiyo, Afrika va Amerika xalqlari",
+   "topics": [
+    {
+     "n": 11,
+     "title": "Uch qit'ani birlashtirgan sultonlik (Usmoniy turklar davlati)",
+     "text": [
+      "## Beylikdan davlatga",
+      "Saljuqiylar davlati parchalangach, Anatoliyada mayda beyliklar paydo bo'ldi. O'g'uzlardan bo'lgan Erto'g'rul qabilasi saljuqiy sulton ruxsati bilan Vizantiya chegarasidagi Sog'ut atrofiga joylashdi. Uning o'g'li Usmon I (1299–1326) Vizantiya yerlariga yurishlar qilib, beylikni mustaqil davlatga aylantirdi — davlat uning nomi bilan Usmoniylar deb ataldi. Vizantiyadagi taxt kurashi turklarga qo'l keldi: 1326-yilda Bursa olinib poytaxt bo'ldi, O'rxon davrida Nikeya va Nikomediya egallandi. O'rxon davrida ilk vazir tayinlandi, 1327-yilda birinchi kumush tanga zarb etildi, ulamolar qozi va boshqaruvchi sifatida jalb qilindi.",
+      "## Qo'shin va yanicharlar",
+      "O'rxon piyoda (yayov) va otliq (musallam) doimiy qo'shin tuzdi. Otliq jangchilar xizmati uchun daromad keltiradigan yer — timar olardi. Murod I (1362–1389) davrida zarbdor qo'shin — yanicharlar (\"yangi qo'shin\") tuzildi. Ular bolqonlik xristian oilalardan olingan bolalardan tarbiyalanib, islomni qabul qilgan, turk tili, harbiy ish, ba'zan xattotlik va huquqni o'rgangan, kazarmada yashab, xazinadan maosh olgan. Sultonga sodiq yanicharlar ko'p janglarda g'alabani hal qilgan. Usmoniylarda kuchli flot ham bor edi.",
+      "## Bolqon istilosi va Anqara jangi",
+      "Siyosiy tarqoqlik Bolqon davlatlariga birlashishga imkon bermadi. XIV asr o'rtalarida turklar Yevropaga o'tib, egallangan yerlardan Rumeliya viloyatini tuzdi. 1360-yillarda Adrianopol olinib, Edirna nomi bilan poytaxtga aylandi. 1389-yilgi Kosovo jangidan keyin turklar Bolqonda hukmron bo'ldi. Boyazid I (1389–1402) Bolgariyani bo'ysundirdi, Anatoliya beyliklarini qo'shib, Konstantinopolni qamal qildi. Ammo u Amir Temurga qarshi kuchlarni qo'llab-quvvatlagani sababli to'qnashuv muqarrar bo'ldi: 1402-yil iyulida Anqara jangida Boyazid yengilib, asirga tushdi. Temur Usmoniylar yerlarini Boyazidning o'g'illariga bo'lib berdi.",
+      "## Konstantinopolning qulashi",
+      "Mehmed I (1413–1421) davlat qudratini tikladi, Murod II Konstantinopolni bir necha bor qamal qildi. Shaharni egallash Mehmed II (1451–1481) ga nasib etdi: u og'ir to'plar va katta flot tayyorladi. Ikki oylik qamaldan so'ng 1453-yil 29-mayda shahar olindi, so'nggi imperator Konstantin XI halok bo'ldi va Vizantiya imperiyasi qulab tushdi. Shahar Istanbul deb atalib, poytaxtga aylandi, Avliyo Sofiya ibodatxonasi Ayasofya masjidiga aylantirildi.",
+      "## Boshqaruv va yer egaligi",
+      "Murod I dan boshlab hukmdorlar sulton deb atalgan; sulton hukumat boshlig'i, bosh qo'mondon va oliy qozi edi. 1517-yilda Salim I Misrni egallagach, xalifalik Usmoniylarga o'tdi va sultonlar musulmon olamining xalifasi hisoblana boshladi. Yerlar davlat yerlari, harbiylarga berilgan mulklar va vaqf yerlariga bo'lingan; vaqf ekin yerlarining uchdan biriga yetgan. Dehqonlar harbiy yer egalariga qaram bo'lib, hosilning bir qismini va yer, chorva, tegirmon soliqlarini to'lagan. XV asr oxiri – XVI asr boshida Usmoniylar Bolqon, Arabiston va Shimoliy Afrikani egallab, uch qit'ani birlashtirgan imperiyaga aylandi."
+     ],
+     "terms": [
+      [
+       "Yanichar",
+       "sultonning muntazam piyoda qo'shini"
+      ],
+      [
+       "Rumeliya",
+       "Bolqondagi Usmoniy yerlari"
+      ],
+      [
+       "Bey",
+       "turk qabila va beylik boshlig'i"
+      ],
+      [
+       "Vaqf",
+       "diniy muassasaga berilgan mulk"
+      ]
+     ],
+     "dates": [
+      [
+       "1299-yil",
+       "Usmoniylar davlati"
+      ],
+      [
+       "1389-yil",
+       "Kosovo jangi"
+      ],
+      [
+       "1402-yil",
+       "Anqara jangi"
+      ],
+      [
+       "1453-yil",
+       "Konstantinopol olindi"
+      ]
+     ],
+     "people": [
+      [
+       "Usmon I",
+       "Usmoniylar asoschisi"
+      ],
+      [
+       "Boyazid I",
+       "Usmoniy sultoni"
+      ],
+      [
+       "Mehmed II",
+       "Usmoniy sultoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Konstantinopol 1453-yil 29-mayda egallangan.",
+       "answer": "To'g'ri",
+       "explain": "Mehmed II davrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yanicharlar qo'shini Murod I davrida tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "\"Yangi qo'shin\" degani."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Anqara jangida Boyazid Amir Temurni yengan.",
+       "answer": "Noto'g'ri",
+       "explain": "Boyazid yengilib, asirga tushgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Usmoniylarning birinchi poytaxti Istanbul bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Avval Bursa, keyin Edirna poytaxt bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Usmoniylar davlatining asoschisi kim?",
+       "options": [
+        "Erto'g'rul",
+        "Usmon I",
+        "O'rxon",
+        "Murod I"
+       ],
+       "answer": 1,
+       "explain": "1299–1326-yillarda hukm surgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Konstantinopolni egallagan sulton kim?",
+       "options": [
+        "Boyazid I",
+        "Salim I",
+        "Mehmed II",
+        "Murod II"
+       ],
+       "answer": 2,
+       "explain": "1451–1481-yillarda hukm surgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Anqara jangi qaysi yili bo'lgan?",
+       "options": [
+        "1389",
+        "1402",
+        "1453",
+        "1395"
+       ],
+       "answer": 1,
+       "explain": "1402-yil iyulida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Usmoniylar Bolqonda tuzgan viloyat qanday atalgan?",
+       "options": [
+        "Rumeliya",
+        "Anatoliya",
+        "Bosniya",
+        "Frakiya"
+       ],
+       "answer": 0,
+       "explain": "Rum eli."
+      }
+     ],
+     "pages": "66–71",
+     "id": "8-jahon-11"
+    },
+    {
+     "n": 12,
+     "title": "O'rta asrlarda Eron",
+     "text": [
+      "## Mo'g'ullar istilosi",
+      "Arab xalifaligidan keyin Eronda Tohiriylar, Safforiylar, XI asrdan Saljuqiylar hukm surdi; 1194-yilda Eronni Xorazmshohlar egalladi. Movarounnahrdan keyin Chingizxonning o'g'li Tulu boshchiligidagi mo'g'ullar Marv, Niso, Nishopur, Tusni bosib oldi, ammo Jaloliddin Manguberdi qattiq qarshilik ko'rsatdi; u vafot etgach Tabriz va Isfahon ham olindi. 1256-yilda ulug' xon Munke topshirig'i bilan Huloku Eronni to'liq egallab, Hulokuiylar davlatiga asos soldi. Hukmdorlar elxon (ulus xoni) deb atalgani uchun u Elxoniylar davlati deb ham ataladi; unga Eron, Afg'oniston, Turkmaniston va Kavkazortining katta qismi, Iroq kirgan. Istilo shaharlar va sug'orish inshootlarini vayron qildi, ekinzorlar yaylovga aylandi.",
+      "## G'ozonxon islohotlari",
+      "Xo'jalik inqirozi va norozilik elxonlarni islohotga undadi. G'ozonxon (1295–1304) va uning vaziri, qomusiy olim Rashiduddin ma'muriyat va soliq tizimini tartibga soldi. G'ozonxon islomni qabul qilib, uni davlat dini deb e'lon qildi va musulmon a'yonlarining madadini oldi. U pul islohoti o'tkazdi; bu pul tizimi qulayligi tufayli keyin Chig'atoy ulusida ham qo'llandi. Ammo yirik yer egalarining mustaqillikka intilishi davlatni zaiflashtirdi va 1335-yilda Abu Said vafotidan keyin u parchalanib ketdi.",
+      "## Sarbadorlar",
+      "Og'ir soliqlar tufayli qarzdorlar qul qilib sotilar, dehqonlar yerini tashlab ketardi. 1337-yilda Sabzavor yaqinidagi Boshtin qishlog'ida mo'g'ullar va yirik mulkdorlar zulmiga qarshi qo'zg'olon boshlandi. Isyonchilar o'zlarini \"sarbadorlar\" — boshini dorga tikkanlar deb atadi va Sabzavor atrofida davlat tuzdi. Ular soliqlarni kamaytirdi, Vojihiddin Mas'ud dehqonlardan maosh oladigan qo'shin tuzdi. Ammo sarbadorlar zodagonlar tarafdorlari va tenglik tarafdorlariga bo'linib ketdi, rahbarlar o'rtasida taxt talashuvi boshlandi. 1381-yilda Amir Temur Sabzavorni egallab, bu davlatga barham berdi.",
+      "## Jaloyiriylar, Muzaffariylar, qo'yunlilar",
+      "Elxoniylar o'rnida bir nechta davlat paydo bo'ldi. Shayx Hasan Buzurg 1340-yilda poytaxti Bag'dod bo'lgan Jaloyiriylar davlatini tuzdi; u Sulton Uvays I davrida yuksaldi, Amir Temur Bag'dod va Tabrizni olgach unga tobe bo'ldi va 1430-yillarda Qora qo'yunlilar tomonidan tugatildi. Yazddagi mo'g'ul noibi Muboriziddin Muhammad poytaxti Sheroz bo'lgan Muzaffariylar davlatini tuzib, Kirmon, Fors va Isfahonni egalladi; 1393-yilda Amir Temur uni tugatdi. Turkman qabilalari ittifoqi — Qora qo'yunlilar Qora Yusuf boshchiligida Temur vafotidan keyin temuriylarni yengib, 1410-yilda Tabriz va Bag'dodni oldi; Shohrux ularni bir necha bor yengib, tobe qildi. 1468-yilga kelib Oq qo'yunlilar hukmdori Uzun Hasan Qora qo'yunlilarni tugatib, poytaxti Tabriz bo'lgan davlat tuzdi; 1469-yilda temuriy Abu Said unga qarshi yurishda halok bo'ldi. Oq qo'yunlilar Usmoniylardan yengilib, ikkiga bo'lindi va XVI asr boshida Ardabildan chiqqan Safaviylar Eronni yagona davlatga birlashtirdi."
+     ],
+     "terms": [
+      [
+       "Elxon",
+       "ulus xoni"
+      ],
+      [
+       "Sarbadorlar",
+       "\"boshini dorga tikkanlar\""
+      ],
+      [
+       "Xiroj",
+       "yer solig'i"
+      ]
+     ],
+     "dates": [
+      [
+       "1256-yil",
+       "Hulokuiylar davlati"
+      ],
+      [
+       "1337-yil",
+       "Sarbadorlar qo'zg'oloni"
+      ],
+      [
+       "1381-yil",
+       "Temur Sabzavorni oldi"
+      ],
+      [
+       "1469-yil",
+       "Abu Said halok bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Huloku",
+       "elxon"
+      ],
+      [
+       "G'ozonxon",
+       "elxon, islohotchi"
+      ],
+      [
+       "Uzun Hasan",
+       "Oq qo'yunlilar hukmdori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Hulokuiylar davlati hukmdorlari elxon deb atalgan.",
+       "answer": "To'g'ri",
+       "explain": "Shuning uchun Elxoniylar davlati ham deyiladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sarbadorlar qo'zg'oloni 1337-yilda boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Sabzavor yaqinida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "G'ozonxon buddizmni davlat dini deb e'lon qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U islomni davlat dini qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sarbadorlar davlatini Usmoniylar tugatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni 1381-yilda Amir Temur tugatgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hulokuiylar davlatiga kim asos solgan?",
+       "options": [
+        "Tulu",
+        "G'ozonxon",
+        "Huloku",
+        "Munke"
+       ],
+       "answer": 2,
+       "explain": "1256-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "G'ozonxonning vaziri, qomusiy olim kim?",
+       "options": [
+        "Nasiriddin Tusiy",
+        "Juvayniy",
+        "Hofiz",
+        "Rashiduddin"
+       ],
+       "answer": 3,
+       "explain": "U islohotlarda qatnashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jaloyiriylar davlatining poytaxti qaysi shahar?",
+       "options": [
+        "Sheroz",
+        "Tabriz",
+        "Isfahon",
+        "Bag'dod"
+       ],
+       "answer": 3,
+       "explain": "Shayx Hasan Buzurg tuzgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oq qo'yunlilar davlatining asoschisi kim?",
+       "options": [
+        "Qora Yusuf",
+        "Muboriziddin",
+        "Abu Said",
+        "Uzun Hasan"
+       ],
+       "answer": 3,
+       "explain": "1453–1478-yillarda hukm surgan."
+      }
+     ],
+     "pages": "72–76",
+     "id": "8-jahon-12"
+    },
+    {
+     "n": 13,
+     "title": "Oltin O'rda xonligi",
+     "text": [
+      "## Jo'ji ulusidan Oltin O'rdaga",
+      "Chingizxon davlatni o'g'illariga bo'lganda to'ng'ich o'g'li Jo'jiga eng katta ulus tegdi: u sharqda Irtishdan g'arbda Volgagacha cho'zilib, Dashti Qipchoq, Shimoliy Xorazm, Amudaryo va Sirdaryo quyi oqimini o'z ichiga olgan. Jo'jining o'g'li Botuxon 1237–1242-yillarda Rus yerlarini istilo qilib, Polsha, Vengriya va Bolqonga yurishlar qildi. XIII asr 40-yillari boshida u Volga bulg'orlari yerlari, Dashti Qipchoq, Qrim va G'arbiy Sibirni o'z ichiga olgan Oltin O'rdaga asos soldi. Sharq manbalarida u Jo'ji ulusi deb atalgan; \"O'rda\" — qarorgoh, chodir degani, \"oltin\" nomi esa xonlarning hashamatli oltin chodirlaridan kelib chiqqan.",
+      "## Boshqaruv va xo'jalik",
+      "Xon faqat Jo'ji avlodidan bo'lishi mumkin edi va uni zodagonlar qurultoyi saylab, oq kigizda ko'tarib taxtga o'tqazgan. Qurultoy urush va tinchlik, ulus chegaralari masalalarini ham hal qilgan. Ijro hokimiyati va qo'shinni beklarbegi, devon va soliqlarni vazir boshqargan; viloyatlarga dorug'alar yuborilgan. Xizmat evaziga suyurg'ol yerlar berilgan. Aholining asosini qipchoqlar, bulg'orlar kabi turkiy xalqlar tashkil etib, mo'g'ullar ular orasida singib ketgan. Volga bo'yidagi Saroy Botu va Saroy Berka yirik shaharlar edi. Buyuk ipak yo'lining shimoliy tarmog'i Oltin O'rda orqali o'tgani uchun savdo bojlari xazinaning asosiy daromadi bo'lgan; bo'ysundirilgan xalqlardan olinadigan o'lpon ham muhim edi.",
+      "## Mustaqillik va tashqi siyosat",
+      "Botuxon dastlab ulug' xonga bo'ysungan, ammo Munkening ulug' xon bo'lishiga yordam berib, imperiyadagi eng nufuzli chingiziyga aylandi. Berkaxon (1257–1266) davrida Qoraqurum bilan munosabat sovidi, Mangu Temur esa 1269-yildan o'z nomidan tanga zarb qilib, amalda to'la mustaqil bo'ldi. Oltin O'rda Kavkazorti uchun Hulokuiylar bilan raqobatlashib, ularga qarshi Misr sultonlari bilan ittifoq tuzdi. Rus knyazliklari Oltin O'rda tarkibiga kirmagan, ammo vassal sifatida o'lpon to'lab, xondan yorliq olgan. 1480-yilda Ivan III ni bo'ysundirish urinishi muvaffaqiyatsiz tugab, rus yerlarida mo'g'ul hukmronligi barham topdi.",
+      "## Yuksalish va inqiroz",
+      "Oltin O'rda O'zbekxon (1313–1341) va Jonibekxon (1342–1357) davrida eng qudratli bo'ldi. O'zbekxon ma'muriy islohot o'tkazib, ayirmachilikni bostirdi va islomni davlat dini deb e'lon qildi, boshqa dinlarga ham erkinlik berdi. Jonibekdan keyin taxt uchun kurash boshlanib, qisqa vaqtda yigirmaga yaqin xon almashdi. Amir Temur yordamida taxtga chiqqan To'xtamishxon (1380–1395) davlat birligini tikladi, ammo keyin Temurga qarshi chiqdi va 1395-yilda tor-mor etildi. XV asrda Oltin O'rda Qozon, Qrim, Astraxan, Sibir, Qozoq xonliklari va No'g'ay O'rdasiga bo'linib ketdi; 1502-yilda Qrim xoni Mengli Garay uning qoldig'i — Katta O'rdani tugatdi."
+     ],
+     "terms": [
+      [
+       "Ulus",
+       "chingiziyga berilgan hudud va aholi"
+      ],
+      [
+       "Qurultoy",
+       "zodagonlar yig'ini"
+      ],
+      [
+       "Suyurg'ol",
+       "xizmat uchun in'om etilgan yer-mulk"
+      ],
+      [
+       "Beklarbegi",
+       "ijro va qo'shin boshlig'i"
+      ]
+     ],
+     "dates": [
+      [
+       "1237–1242-yillar",
+       "Botuxon yurishlari"
+      ],
+      [
+       "1269-yil",
+       "Oltin O'rda mustaqilligi"
+      ],
+      [
+       "1395-yil",
+       "To'xtamish yengildi"
+      ],
+      [
+       "1502-yil",
+       "Oltin O'rda tugadi"
+      ]
+     ],
+     "people": [
+      [
+       "Botuxon",
+       "Oltin O'rda asoschisi"
+      ],
+      [
+       "O'zbekxon",
+       "Oltin O'rda xoni"
+      ],
+      [
+       "To'xtamishxon",
+       "Oltin O'rda xoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Oltin O'rda Jo'ji ulusi hududida tashkil topgan.",
+       "answer": "To'g'ri",
+       "explain": "Jo'ji — Chingizxonning to'ng'ich o'g'li."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekxon islomni davlat dini deb e'lon qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Boshqa dinlarga ham ruxsat berilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rus knyazliklari Oltin O'rda tarkibiga to'g'ridan-to'g'ri kiritilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular vassal bo'lib, o'lpon to'lagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "To'xtamishxon Amir Temur bilan umrbod ittifoqchi bo'lib qolgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Temurga qarshi chiqib, 1395-yilda yengilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oltin O'rdaga kim asos solgan?",
+       "options": [
+        "Botuxon",
+        "Berkaxon",
+        "O'zbekxon",
+        "Jo'ji"
+       ],
+       "answer": 0,
+       "explain": "XIII asr 40-yillarida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oltin O'rdada ijro hokimiyati boshlig'i kim edi?",
+       "options": [
+        "Beklarbegi",
+        "Vazir",
+        "Dorug'a",
+        "Ulusbegi"
+       ],
+       "answer": 0,
+       "explain": "U qo'shinni ham boshqargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oltin O'rdaning dastlabki poytaxti qaysi?",
+       "options": [
+        "Saroy Berka",
+        "Saroy Botu",
+        "Qozon",
+        "Qoraqurum"
+       ],
+       "answer": 1,
+       "explain": "Volga quyi oqimida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oltin O'rdani 1502-yilda yakuniy mag'lub etgan kim?",
+       "options": [
+        "Ivan III",
+        "Amir Temur",
+        "Uzun Hasan",
+        "Mengli Garay"
+       ],
+       "answer": 3,
+       "explain": "Qrim xoni."
+      }
+     ],
+     "pages": "77–83",
+     "id": "8-jahon-13"
+    },
+    {
+     "n": 14,
+     "title": "O'rta asrlarda Hindiston",
+     "text": [
+      "## Dehli sultonligining tashkil topishi",
+      "Mahalliy hukmdorlarning o'zaro urushlari Shimoliy Hindistonni zaiflashtirdi va turk-afg'on qo'shinlari bu yerga kirib keldi. 1206-yilda Qutbiddin Oybek (1206–1210) Dehli sultonligiga asos soldi. Undan keyin taxtga chiqqan sobiq turk g'ulomi Shamsiddin Eltutmish (1211–1236) Panjob, Sind va Bengaliyani qo'shib oldi; 1229-yilda Bag'dod xalifasi uni mustaqil hukmdor deb tan oldi. Eltutmish o'g'illari layoqatsiz bo'lgani uchun qizi Roziyani voris qilgan. 1236-yilda Roziya taxtga chiqib, Janubiy Osiyodagi birinchi musulmon ayol hukmdor bo'ldi: u isyonlarni bostirdi, tanga zarb ettirdi, ilm va san'atga homiylik qildi. Ammo turk zodagonlari bilan nizo tufayli 1240-yilda taxtdan ag'darildi.",
+      "## Xiljiylar va boshqaruv",
+      "1290-yilda Jaloliddin Feruzshoh Xiljiylar sulolasiga asos soldi. Alouddin Xiljiy kuchli qo'shin tuzib, Gujarot, Rajastan va Dekanni egalladi hamda mo'g'ullar hujumlarini qaytardi. U bozorda narxlarni belgilab, ayg'oqchilar orqali nazorat qilgan, narx oshsa davlat omboridan don chiqarib, narxni tushirgan. Sultonlik shariatga asoslangan edi: sulton oliy hukmdor va bosh qo'mondon bo'lib, oliy amaldorlar kengashiga tayangan; devonlarni bosh vazir boshqargan. Islom davlat dini bo'lib, musulmon bo'lmaganlardan jizya olingan.",
+      "## Yer egaligi va Tug'luqlar",
+      "Barcha yer sultonniki hisoblangan. Musulmon harbiylar xizmati uchun iqto — vaqtincha yoki umrbod foydalanadigan yer olib, zarur bo'lganda qo'shin berishgan. Hind knyazlari — rojalar o'z viloyatlarini amalda mustaqil boshqarib, sultonga boj to'lagan; rajputlar yerga harbiy xizmat muddatida egalik qilgan. Xolisa yerlar daromadi to'g'ridan-to'g'ri xazinaga tushgan. Muhammad Tug'luq (1325–1351) davrida sultonlik eng katta hududga yetdi. Feruzshoh Tug'luq soliqlarni kamaytirib, ortiqcha yig'imlarni bekor qildi, ko'p qurilish ishlari olib bordi va \"xalq homiysi\" nomini oldi.",
+      "## Inqiroz va Boburning kelishi",
+      "XIV asr oxirida viloyatlar ajralib chiqa boshladi. 1398-yilda Amir Temur Dehli qo'shinini yengib, shaharni egalladi va ko'plab usta va me'morlarni Samarqandga olib ketdi. U Panjobga hokim qilib qoldirgan Xizr Xon 1414-yilda Dehlini olib, Sayyidlar sulolasini tuzdi, ammo ularning kuchi poytaxt atrofidan nariga o'tmadi — \"Sulton Shoh Olamning kuchi Dehlidan Palamgacha\" degan ibora shundan. 1451-yilda afg'on Bahlul Lo'diy taxtni egalladi; o'g'li Iskandar (1489–1517) poytaxtni Agraga ko'chirdi. So'nggi sulton Ibrohim Lo'diy zodagonlarga qattiq qo'l bo'lgani uchun ular Kobul hukmdori Boburdan yordam so'radi. 1526-yil 21-aprelda Panipat jangida Bobur Ibrohim Lo'diyni yengdi va Dehli sultonligi tugadi."
+     ],
+     "terms": [
+      [
+       "G'ulom",
+       "turkiy qullardan bo'lgan navkar"
+      ],
+      [
+       "Iqto",
+       "xizmat uchun berilgan yer"
+      ],
+      [
+       "Roja",
+       "hind knyazi"
+      ],
+      [
+       "Jizya",
+       "musulmon bo'lmaganlardan olinadigan soliq"
+      ]
+     ],
+     "dates": [
+      [
+       "1206–1526-yillar",
+       "Dehli sultonligi"
+      ],
+      [
+       "1236-yil",
+       "Roziya taxtga chiqdi"
+      ],
+      [
+       "1398-yil",
+       "Amir Temur Dehlini oldi"
+      ],
+      [
+       "1526-yil",
+       "Panipat jangi"
+      ]
+     ],
+     "people": [
+      [
+       "Qutbiddin Oybek",
+       "sultonlik asoschisi"
+      ],
+      [
+       "Roziya",
+       "Dehli sultoni"
+      ],
+      [
+       "Alouddin Xiljiy",
+       "Dehli sultoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Dehli sultonligi 1206-yilda tashkil topgan.",
+       "answer": "To'g'ri",
+       "explain": "Qutbiddin Oybek asos solgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Roziya Janubiy Osiyodagi birinchi musulmon ayol hukmdor bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1236–1240-yillarda hukm surgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dehli sultonligida musulmon bo'lmaganlar soliqdan ozod bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ulardan jizya olingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dehli sultonligini Amir Temur 1398-yilda tugatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 1526-yilda Bobur g'alabasi bilan tugagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bozor narxlarini belgilagan sulton kim?",
+       "options": [
+        "Muhammad Tug'luq",
+        "Eltutmish",
+        "Bahlul Lo'diy",
+        "Alouddin Xiljiy"
+       ],
+       "answer": 3,
+       "explain": "U narxlarni ayg'oqchilar orqali nazorat qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Poytaxtni Agraga ko'chirgan sulton kim?",
+       "options": [
+        "Ibrohim Lo'diy",
+        "Iskandar Lo'diy",
+        "Feruzshoh Tug'luq",
+        "Xizr Xon"
+       ],
+       "answer": 1,
+       "explain": "1489–1517-yillarda hukm surgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Panipat jangi qachon bo'lgan?",
+       "options": [
+        "1398-yil",
+        "1451-yil",
+        "1526-yil 21-aprel",
+        "1206-yil"
+       ],
+       "answer": 2,
+       "explain": "Bobur g'olib chiqqan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xizmat evaziga beriladigan yer qanday atalgan?",
+       "options": [
+        "Iqto",
+        "Xolisa",
+        "Vaqf",
+        "Suyurg'ol"
+       ],
+       "answer": 0,
+       "explain": "Vaqtincha yoki umrbod beriladi."
+      }
+     ],
+     "pages": "84–88",
+     "id": "8-jahon-14"
+    },
+    {
+     "n": 15,
+     "title": "O'rta asrlarda Xitoy",
+     "text": [
+      "## Mo'g'ullar va Yuan sulolasi",
+      "Chingizxon Shimoliy Xitoyni egallagan edi. 1260-yilda Tuluning o'g'li Xubilay ulug' xoqon bo'lib, 1271-yilda sulolasini Yuan deb atadi va 1279-yilda janubdagi Sun imperiyasini tugatib, butun Xitoyni egalladi. Poytaxt Xonbaliq (hozirgi Pekin) bo'ldi. Koreya vassalga aylandi, Birma, Vyetnam va Yaponiyaga yurishlar qilindi. Xubilay o'zini Osmon o'g'li deb atab, Xitoy boshqaruv an'analarini saqlab qoldi, ammo mahalliy amaldorlarga ishonmay, saroyda turli xalq vakillarini ishlatdi. Venetsiyalik Marko Polo kitobida Xubilay xizmatida bo'lganini yozgan. Vaqt o'tib mo'g'ullar Xitoy madaniyatini o'zlashtirib, xitoy tilida gaplasha boshladi.",
+      "## Inqiroz va qo'zg'olon",
+      "Sug'oriladigan yerlarning ko'pi mo'g'ul zodagonlariga o'tdi, dehqonlar ularga qaram bo'lib, hatto sotilar va yashash joyini tark eta olmas edi. XIV asr 40-yillarida Xuanxe toshqini Buyuk kanalni buzib, shimolda ochlik boshlandi; muvaffaqiyatsiz harbiy yurishlar moliyaviy inqirozni chuqurlashtirdi. 1351-yilda \"Oq nilufar\" jamiyati \"Qizil peshonabog'lilar\" qo'zg'olonini boshladi. Unga qo'shilgan sobiq rohib Chju Yuanchjan 1368-yilda o'zini imperator deb e'lon qilib, Min (\"yorug'lik\") sulolasiga asos soldi va mo'g'ullarni Xitoydan haydadi.",
+      "## Min sulolasi islohotlari",
+      "Yangi sulola aholini ro'yxatga olib, soliqlarni kamaytirdi, qullarni ozod qilish haqida qonun chiqardi, musodara qilingan yerlarni yersiz dehqonlarga bo'lib berdi va ochlik yillari uchun don zaxiralarini yaratdi. Poraxo'r amaldorlar qattiq jazolangan. Uch bosqichli davlat imtihonlari tiklanib, kambag'al oilalarning iqtidorli farzandlari ham yuqori lavozimlarga ko'tarila oldi. Imperator Yunle (1402–1424) davrida Buyuk kanal qayta qurildi, 1408-yilda ulkan \"Yunle ensiklopediyasi\" tuzildi, 1421-yilda poytaxt Nankindan Pekinga ko'chirildi.",
+      "## Tashqi siyosat",
+      "Mo'g'ullar Mo'g'ulistonda kuchini saqlab, shimolga hujum qilardi; 1388-yilda ularga katta zarba berildi. Sohillarni yapon qaroqchilari talardi. XV asr ikkinchi yarmidan Buyuk Xitoy devori qayta tiklana boshladi va u hozirgi ko'rinishini asosan Min davrida oldi. Min imperatorlari qo'shni davlatlarni o'z vassallari deb bilardi, bu Amir Temur bilan munosabatni buzdi: 1404-yil oxirida Temur Xitoyga yurish boshladi, ammo 1405-yilda yo'lda vafot etdi. Yunle keyin Shohrux va Ulug'bek bilan elchilik aloqalari o'rnatdi. 1405–1433-yillarda admiral Chjan Xe boshchiligidagi ulkan flot Janubi-Sharqiy Osiyo, Hindiston, Fors ko'rfazi, Arabiston va Sharqiy Afrikaga yetib bordi. Chjan Xening asl ismi Ma Xe bo'lib, u musulmon edi; ajdodi mo'g'ullar xizmatida bo'lgan buxorolik Sayyid Ajall Shamsuddin Umar hisoblanadi."
+     ],
+     "terms": [
+      [
+       "Yuan",
+       "Xitoydagi mo'g'ul sulolasi (1271–1368)"
+      ],
+      [
+       "Min",
+       "\"yorug'lik\" sulolasi (1368–1644)"
+      ],
+      [
+       "Buyuk kanal",
+       "shimol va janubni bog'lovchi suv yo'li"
+      ]
+     ],
+     "dates": [
+      [
+       "1279-yil",
+       "Sun imperiyasi tugatildi"
+      ],
+      [
+       "1351-yil",
+       "Qizil peshonabog'lilar qo'zg'oloni"
+      ],
+      [
+       "1368-yil",
+       "Min sulolasi"
+      ],
+      [
+       "1405–1433-yillar",
+       "Chjan Xe ekspeditsiyalari"
+      ]
+     ],
+     "people": [
+      [
+       "Xubilay",
+       "Yuan asoschisi"
+      ],
+      [
+       "Chju Yuanchjan",
+       "Min asoschisi"
+      ],
+      [
+       "Yunle",
+       "Min imperatori"
+      ],
+      [
+       "Chjan Xe",
+       "admiral"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Min sulolasi 1368-yilda o'rnatilgan.",
+       "answer": "To'g'ri",
+       "explain": "Chju Yuanchjan asos solgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yunle davrida poytaxt Pekinga ko'chirilgan.",
+       "answer": "To'g'ri",
+       "explain": "1421-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xubilay Xitoy boshqaruv an'analarini butunlay bekor qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U ularni saqlab qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temurning Xitoyga yurishi g'alaba bilan tugagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Temur 1405-yilda yo'lda vafot etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yuan sulolasining asoschisi kim?",
+       "options": [
+        "Chingizxon",
+        "Xubilay",
+        "Munke",
+        "Yunle"
+       ],
+       "answer": 1,
+       "explain": "Sulola 1271-yilda Yuan deb atalgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mo'g'ullarga qarshi 1351-yilgi qo'zg'olon qanday ataladi?",
+       "options": [
+        "Sariq sallalilar",
+        "Boksyorlar",
+        "Taypinlar",
+        "Qizil peshonabog'lilar"
+       ],
+       "answer": 3,
+       "explain": "\"Oq nilufar\" jamiyati boshlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ulkan dengiz ekspeditsiyalariga boshchilik qilgan admiral kim?",
+       "options": [
+        "Marko Polo",
+        "Chju Yuanchjan",
+        "Xubilay",
+        "Chjan Xe"
+       ],
+       "answer": 3,
+       "explain": "1405–1433-yillarda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yuan sulolasi poytaxti qanday atalgan?",
+       "options": [
+        "Nankin",
+        "Xonbaliq",
+        "Qoraqurum",
+        "Sian"
+       ],
+       "answer": 1,
+       "explain": "Hozirgi Pekin."
+      }
+     ],
+     "pages": "89–95",
+     "id": "8-jahon-15"
+    },
+    {
+     "n": 16,
+     "title": "O'rta asrlarda Yaponiya va Koreya",
+     "text": [
+      "## Imperator va syogun",
+      "Yaponiyada imperator — mikado quyosh ma'budasi Amaterasu avlodi va muqaddas hisoblangan, ammo amalda davlatni zodagonlar boshqargan. XII asrda kuchli Tayra va Minamoto xonadonlari hokimiyat uchun urushdi. 1185-yilda Minamoto Yoritomo raqiblarini yengdi va 1192-yilda imperator nomidan mamlakatni boshqaruvchi harbiy qo'mondon — syogun unvonini oldi. Kamakura syogunligi (1192–1333) davrida imperator nomigagina hukmdor bo'lib, haqiqiy hokimiyat samuraylarga tayangan syogun va keyinchalik uning Xojo urug'idan bo'lgan regentlari qo'lida edi.",
+      "## Mo'g'ullarga qarshi kurash",
+      "Xubilay Yaponiyadan bo'ysunishni talab qildi, ammo yaponlar rad etdi. 1274-yilda mo'g'ul-koreys floti qo'shin tushirdi, lekin kuchli tayfun kemalarni cho'ktirdi. 1281-yilda Xakata ko'rfaziga yanada katta flot keldi; yaponlar qirg'oq bo'ylab tosh devor qurib, hujumni qaytardi, keyin yana tayfun mo'g'ul flotini halok qildi. Yaponlar bu shamolni \"kamikadze\" — ilohiy shamol deb atadi. Urush og'irligi va mukofotdan norozilik syogunlikni zaiflashtirdi: 1333-yilda Kamakura syogunligi ag'darildi, 1338-yilda Asikaga Takauji syogun bo'lib, Kioto (Muromachi) syogunligini tuzdi.",
+      "## Daymyolar va Onin urushi",
+      "Asikaga davrida markaziy hokimiyat zaiflashdi: imperator ham, viloyatlardagi yirik feodallar — daymyolar ham syogundan mustaqillikka intildi. Har bir daymyo o'z viloyatida qonun chiqarib, soliq yig'ib, samuraylardan qo'shin tutgan. 1467–1477-yillardagi Onin urushi syogunlik taxti uchun kurashdan boshlanib, poytaxt Kiotoni vayron qildi va mamlakatni uzoq tarqoqlikka olib keldi.",
+      "## Koryo va mo'g'ullar",
+      "1231-yildan mo'g'ullar Koreyaga bostirib kirdi. Koryo hukumati poytaxtni otliqlar yeta olmaydigan Kanxva oroliga ko'chirib, uzoq kurashdi, ammo oxiri Yuan imperiyasining vassaliga aylandi: o'lpon to'lab, mo'g'ul qo'shinini boqdi, Yaponiyaga yurishlar uchun kema va askar berdi. Yuan zaiflashgach, qirol Kongmin 1356-yilda mo'g'ul tarafdorlarini lavozimlardan chetlatdi va 1368-yildan Koryo qaramlikdan qutuldi.",
+      "## Choson qirolligi",
+      "Min imperiyasi Koryodan yer talab qilgach, sarkarda Li Songe 1392-yilda to'ntarish qilib, Li sulolasiga asos soldi va qirol Txejo nomi bilan taxtga chiqdi. Davlat Choson deb atalib, poytaxt Xanson (hozirgi Seul) bo'ldi. Txejon (1400–1418) zodagonlarning xususiy qo'shinlarini tarqatdi, davlat kengashi tuzdi va 1413-yilda har bir kattaga ismi yozilgan yog'och yorliq olib yurishni majburiy qildi. Buyuk Sejon (1418–1450) davrida ekin maydonlari kengaydi, soliq hosilga qarab belgilandi, don zaxiralari yaratildi va koreys alifbosi — hangul yaratildi. Sejon yapon qaroqchilariga qarshi Yaponiya bilan hamkorlik qildi, shimolda qal'alar qurdi. Sonjon (1469–1494) davrida davlat boshqaruvi haqidagi Katta kodeks yakunlandi."
+     ],
+     "terms": [
+      [
+       "Syogun",
+       "imperator nomidan boshqaruvchi harbiy hukmdor"
+      ],
+      [
+       "Samuray",
+       "yapon jangchi zodagoni"
+      ],
+      [
+       "Daymyo",
+       "yirik yapon feodali"
+      ],
+      [
+       "Tayfun",
+       "dengizdagi kuchli bo'ron"
+      ]
+     ],
+     "dates": [
+      [
+       "1192-yil",
+       "Kamakura syogunligi"
+      ],
+      [
+       "1274, 1281-yillar",
+       "Mo'g'ullarning Yaponiyaga yurishlari"
+      ],
+      [
+       "1392-yil",
+       "Choson qirolligi"
+      ],
+      [
+       "1467–1477-yillar",
+       "Onin urushi"
+      ]
+     ],
+     "people": [
+      [
+       "Minamoto Yoritomo",
+       "birinchi syogun"
+      ],
+      [
+       "Li Songe (Txejo)",
+       "Choson asoschisi"
+      ],
+      [
+       "Sejon",
+       "Choson qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Minamoto Yoritomo 1192-yilda syogun unvonini olgan.",
+       "answer": "To'g'ri",
+       "explain": "Kamakura syogunligi boshlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Choson qirolligiga 1392-yilda asos solingan.",
+       "answer": "To'g'ri",
+       "explain": "Li Songe tomonidan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mo'g'ullar 1281-yilda Yaponiyani bosib olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Tayfun mo'g'ul flotini halok qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Syogunlik davrida imperator amalda butun hokimiyatga ega bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Haqiqiy hokimiyat syogun qo'lida edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yaponlar mo'g'ul flotini cho'ktirgan tayfunni qanday atagan?",
+       "options": [
+        "Bushido",
+        "Daymyo",
+        "Kamikadze",
+        "Mikado"
+       ],
+       "answer": 2,
+       "explain": "\"Ilohiy shamol\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Viloyatlardagi yirik yapon feodallari qanday atalgan?",
+       "options": [
+        "Samuraylar",
+        "Syogunlar",
+        "Rojalar",
+        "Daymyolar"
+       ],
+       "answer": 3,
+       "explain": "Ular o'z qo'shiniga ega edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Koreys alifbosi qaysi qirol davrida yaratilgan?",
+       "options": [
+        "Sejon",
+        "Txejo",
+        "Txejon",
+        "Kongmin"
+       ],
+       "answer": 0,
+       "explain": "Buyuk Sejon (1418–1450)."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kioto syogunligiga qaysi xonadon asos solgan?",
+       "options": [
+        "Minamoto",
+        "Asikaga",
+        "Tayra",
+        "Li"
+       ],
+       "answer": 1,
+       "explain": "1338-yilda."
+      }
+     ],
+     "pages": "96–101",
+     "id": "8-jahon-16"
+    },
+    {
+     "n": 17,
+     "title": "O'rta asrlarda Afrika",
+     "text": [
+      "## Qit'a va xalqlar",
+      "Afrika kattaligi va aholisi bo'yicha dunyoda ikkinchi qit'a. Unumdor Nil vodiysida eng qadimgi sivilizatsiyalardan biri tug'ilgan. G'arbiy Afrika unumdor yerlar, oltin va temirga boy edi. Xo'jalik xilma-xil bo'lgan: shimoli-sharqdagi nilot qabilalari chorvachilik, Sahroyi Kabir janubidagi berberlar ko'chmanchilik, Markaziy va Janubiy Afrikadagi bantu xalqlari dehqonchilik, metall, sopol va to'qimachilik bilan shug'ullangan, janubdagi bushmenlar esa ovchilik va terimchilik bilan yashagan.",
+      "## Misr mamluklari",
+      "Salibchilarga qarshi kurashgan Salohiddin Ayyubiy XII asrda Ayyubiylar sulolasini tuzdi. Ayyubiylar turkiy va kavkazlik qul-o'smirlardan tarbiyalangan mamluk jangchilarni xizmatga oldi. Kuchayib ketgan mamluklar 1250-yilda hokimiyatni egalladi. 1260-yilda Sayfiddin Qutuz boshchiligida ular Ayn Jolutda mo'g'ullarni to'xtatdi, keyin salibchilarni Falastindan haydadi. Makka va Madinaning himoyachisi bo'lgan Mamluklar davlati 1517-yilgacha mavjud bo'ldi.",
+      "## G'arbiy Sudan: Gana, Mali, Songay",
+      "Arablar Sahroyi Kabir janubini \"Sudan\" — qora tanlilar mamlakati deb atagan. Ular sahro orqali karvon yo'llari ochib, tuzni oltinga ayirboshlardi; G'arbiy Sudandan oltin, fil suyagi va qimmatbaho buyumlar olib ketilardi. Savdodan boyigan qabila boshliqlari hukmdorga aylanib, davlatlar paydo bo'ldi. Gana oltin savdosini nazorat qilib, karvonlardan boj olardi, hukmdori \"oltin egasi\" deb atalgan. 1076-yilda murobitlar Ganaga yurish qildi; uzoq urushlar va oltin konlarining kamayishi uni zaiflashtirdi. XIII asrda Sundiata Keyta Malini kuchaytirib, Gana yerlari va oltinga boy Bambukni egalladi. Mansa Muso (1312–1337) davrida Mali eng qudratli bo'lib, Timbuktu, Gao, Jenne savdo va ilm markazlariga aylandi. XV asrda Mali zaiflashdi va Songay davlati ko'tarildi: Sunni Ali va Askiya Muhammad I davrida u Mali yerlarini qo'shib oldi, ammo 1591-yilda Marokash qo'shinlaridan yengildi.",
+      "## Janubiy Afrika va qoloqlik sabablari",
+      "Zambezi va Limpopo oralig'ida toshdan qurilgan Buyuk Zimbabve shahri XI–XV asrlarda oltin savdosi markazi bo'lib, unda 10–15 mingga yaqin aholi yashagan. XV asrda shona xalqining Monomotapa (Mutapa) davlati kuchaydi; u oltin qazib olish va savdodan boyidi, hukmdori lashkarboshi va oliy ruhoniy ham edi. Afrikaning taraqqiyotda orqada qolishining asosiy sabablari: qit'aning okeanlar va Sahroyi Kabir bilan boshqa sivilizatsiyalardan ajralib qolgani, shu bois Yevropa va Osiyodagi ixtirolar — yozuv, temirchilik usullari, qog'oz, porox kech yetib kelgani; issiq iqlimda oziq-ovqat mo'l bo'lgani uchun dehqonchilikka o'tishning kechikishi; tabiiy boyliklarni qayta ishlash usullarining sustligi; qabila va davlatlar o'rtasidagi tinimsiz urushlar."
+     ],
+     "terms": [
+      [
+       "Mamluk",
+       "qul-o'smirlardan tarbiyalangan jangchi"
+      ],
+      [
+       "Mansa",
+       "Mali hukmdori unvoni"
+      ],
+      [
+       "Sudan",
+       "arabcha \"qora tanlilar mamlakati\""
+      ]
+     ],
+     "dates": [
+      [
+       "1250-yil",
+       "Mamluklar davlati"
+      ],
+      [
+       "1260-yil",
+       "Ayn Jolut jangi"
+      ],
+      [
+       "1312–1337-yillar",
+       "Mansa Muso"
+      ],
+      [
+       "1591-yil",
+       "Songay yengildi"
+      ]
+     ],
+     "people": [
+      [
+       "Salohiddin Ayyubiy",
+       "Ayyubiylar asoschisi"
+      ],
+      [
+       "Sundiata Keyta",
+       "Mali hukmdori"
+      ],
+      [
+       "Mansa Muso",
+       "Mali hukmdori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mamluklar 1250-yilda Misrda hokimiyatni egallagan.",
+       "answer": "To'g'ri",
+       "explain": "Ayyubiylarni ag'darib."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mansa Muso davrida Mali eng qudratli bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1312–1337-yillarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "G'arbiy Sudanga arab savdogarlari oltin olib kelib, tuz sotib olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular tuz olib kelib, oltin sotib olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afrika sivilizatsiyalari Yevropa ixtirolaridan juda erta foydalangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Qit'aning ajralib qolgani tufayli ular kech yetib kelgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1260-yilda mo'g'ullarni to'xtatgan mamluk sarkardasi kim?",
+       "options": [
+        "Salohiddin Ayyubiy",
+        "Sundiata Keyta",
+        "Sunni Ali",
+        "Sayfiddin Qutuz"
+       ],
+       "answer": 3,
+       "explain": "Ayn Jolut jangida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Malining kuchayishini boshlagan hukmdor kim?",
+       "options": [
+        "Sundiata Keyta",
+        "Mansa Muso",
+        "Askiya Muhammad",
+        "Abu Bakr"
+       ],
+       "answer": 0,
+       "explain": "XIII asrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mali hukmdorlarining unvoni qanday?",
+       "options": [
+        "Sulton",
+        "Inka",
+        "Tlatoani",
+        "Mansa"
+       ],
+       "answer": 3,
+       "explain": "Siyosiy va diniy oliy unvon."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Janubiy Afrikadagi toshdan qurilgan mashhur shahar qaysi?",
+       "options": [
+        "Buyuk Zimbabve",
+        "Timbuktu",
+        "Gao",
+        "Jenne"
+       ],
+       "answer": 0,
+       "explain": "Oltin savdosi markazi."
+      }
+     ],
+     "pages": "102–107",
+     "id": "8-jahon-17"
+    },
+    {
+     "n": 18,
+     "title": "O'rta asrlarda Amerika xalqlari",
+     "text": [
+      "## Shimoliy Amerika xalqlari",
+      "Amerika qit'asining tub aholisi Osiyodan ko'chib kelgan va mongoloid irqiga yaqin belgilarga ega. Kolumb bu yerni Hindiston deb o'ylagani uchun ularni hindular deb atagan; \"qizil tanlilar\" iborasi jangchilarning badanini qizil bo'yoq bilan bo'yash odatidan chiqqan. Shimoliy Amerika xalqlarining ko'pchiligi ovchilik, terimchilik va baliqchilik bilan yashab, urug'-qabila tuzumida qolgan va yirik davlat tuzmagan. Uchta madaniy markaz ajralib turadi: janubi-g'arbdagi pueblo va pima qabilalari sug'orma dehqonchilik qilib, tosh va xom g'ishtdan ko'p qavatli uylar qurgan, paxtadan gazlama to'qigan; Missisipi havzasidagi krik, chiroki, natchez kabi qabilalar o'troq dehqonchilik qilib, tepaliklar ustida ibodatxonalar qurgan; Buyuk ko'llar atrofidagi irokezlar o'rmonni kuydirib ekin ekkan, 20 tagacha oila sig'adigan uzun uylarda yashagan va Besh qabila ittifoqi — Irokezlar ligasini tuzgan.",
+      "## Kaliforniya hindulari, eskimoslar, aleutlar",
+      "Kaliforniya hindulari dehqonchilikni bilmay, o'q-yoy bilan ov qilgan, baliq tutgan, yengil chaylalarda yashagan. Grenlandiyadan Alyaska va Chukotkagacha bo'lgan sovuq hududlarda eskimoslar kit, morj, tyulen va oq ayiq ovlagan: go'shti va yog'ini yeb, terisidan kiyim va qayiq, suyagidan asbob yasagan, yog' bilan uyini isitib yoritgan. Aleut orollari va Alyaska sohilidagi aleutlar ov, baliqchilik bilan shug'ullangan va suv o'tkazmaydigan kiyimlari bilan mashhur bo'lgan.",
+      "## Mayyalar",
+      "Mayyalar hozirgi Meksika (Yukatan), Gvatemala, Beliz hududida mustaqil shahar-davlatlar tuzgan — shuning uchun ularni \"Yangi dunyo yunonlari\" ham deyishadi. Tikal, Kopan, Chichen-Itsa, Uxmal, Mayyapan kabi yuzdan ortiq shaharlari bo'lgan; XIII asrdan Mayyapan Yukatanning asosiy markaziga aylandi. Shahar-davlatni cheklanmagan hokimiyatli hukmdor boshqarib, oliy kohin uning bosh maslahatchisi edi. Mayyalar o'rmonni tosh bolta bilan kesib, kuydirib ekin ekkan, kakaoni birinchilardan o'stirgan; kakao donlari pul vazifasini o'tagan. Ularning iyeroglif yozuvi va kalendari bo'lgan. Ispanlar 1520-yillardan Yukatanni bosib ola boshlab, so'nggi mayya shahrini faqat 1697-yilda egalladi.",
+      "## Atsteklar va inklar",
+      "Atsteklar Mexiko vodiysidagi Teskoko ko'li orollariga joylashib, 1325-yilda Tenochtitlanga asos soldi. Avval ular kuchli tepaneklarga tobe bo'lib, yollanma askar sifatida xizmat qilgan. 1376-yilda birinchi tlatoani (oliy hukmdor) saylandi. Teskoko va Tlakopan bilan ittifoq tuzgan atsteklar 1428-yilda tepaneklarni yengib, vodiyning eng kuchli davlatiga aylandi. Montezuma I to'g'onlar, saroylar qurdirib, Buyuk ibodatxonani qayta tikladi. Atsteklarda martaba asir olingan dushmanlar soniga bog'liq edi. 1521-yilda Ernan Kortes boshchiligidagi ispan konkistadorlari Tenochtitlanni egallab, Montezuma II davlatini tugatdi. Janubiy Amerikadagi eng yirik davlat — Inklar imperiyasining markazi Kusko edi. XV asrda Pachakutek davrida inklar ko'plab qabilalarni bo'ysundirib, Kolumbiyadan Chiligacha cho'zilgan to'rt viloyatli imperiya tuzdi. Oliy Inka barcha hokimiyatni qo'lida tutgan, bo'ysundirilganlar kechua tilini o'rganishi kerak edi. Inklar tog' yonbag'irlarida sug'orish tizimlari qurib, 40 ga yaqin ekin, jumladan, kartoshkaning ko'p navlarini o'stirgan. Taxt uchun kurash imperiyani zaiflashtirdi; 1532-yilda ispanlar Oliy Inkani asir oldi, 1572-yilda so'nggi inka hukmdori qatl etildi."
+     ],
+     "terms": [
+      [
+       "Hindu",
+       "Amerika tub aholisining nomi"
+      ],
+      [
+       "Konkistador",
+       "Amerikani bosib olgan ispan va portugal bosqinchisi"
+      ],
+      [
+       "Tlatoani",
+       "atsteklarning oliy hukmdori"
+      ],
+      [
+       "Irq",
+       "tashqi irsiy belgilar bilan farqlanadigan guruh"
+      ]
+     ],
+     "dates": [
+      [
+       "1325-yil",
+       "Tenochtitlan"
+      ],
+      [
+       "1428-yil",
+       "Atsteklar mustaqilligi"
+      ],
+      [
+       "1521-yil",
+       "Tenochtitlan qulashi"
+      ],
+      [
+       "1532-yil",
+       "Oliy Inka asir olindi"
+      ]
+     ],
+     "people": [
+      [
+       "Montezuma II",
+       "atsteklarning so'nggi hukmdori"
+      ],
+      [
+       "Pachakutek",
+       "inka hukmdori"
+      ],
+      [
+       "Ernan Kortes",
+       "ispan konkistadori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Tenochtitlanga 1325-yilda asos solingan.",
+       "answer": "To'g'ri",
+       "explain": "Teskoko ko'li orollarida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Inklar imperiyasining markazi Kusko bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Quyosh shahri."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shimoliy Amerika hindulari yirik imperiyalar tuzgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular asosan urug'-qabila tuzumida qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mayyalar yagona markazlashgan imperiya bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular mustaqil shahar-davlatlar tuzgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Atsteklar davlatini tugatgan konkistador kim?",
+       "options": [
+        "Fransisko Pisarro",
+        "Kolumb",
+        "Ernan Kortes",
+        "Vasko da Gama"
+       ],
+       "answer": 2,
+       "explain": "1521-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mayyalarda pul vazifasini nima bajargan?",
+       "options": [
+        "Oltin tangalar",
+        "Tuz",
+        "Kakao donlari",
+        "Chig'anoqlar"
+       ],
+       "answer": 2,
+       "explain": "Loviya ham ishlatilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Inklar imperiyasini kengaytirgan hukmdor kim?",
+       "options": [
+        "Pachakutek",
+        "Montezuma II",
+        "Kortes",
+        "Atauallpa"
+       ],
+       "answer": 0,
+       "explain": "XV asrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Irokezlar qanday ittifoq tuzgan?",
+       "options": [
+        "Ganza",
+        "Uch shahar ittifoqi",
+        "Mayyapan ligasi",
+        "Besh qabila ligasi"
+       ],
+       "answer": 3,
+       "explain": "Irokezlar ligasi."
+      }
+     ],
+     "pages": "108–115",
+     "id": "8-jahon-18"
+    }
+   ]
+  },
+  {
+   "title": "III bob. XIII–XV asrlarda jahon xalqlarining ijtimoiy-iqtisodiy va madaniy hayoti",
+   "topics": [
+    {
+     "n": 19,
+     "title": "O'rta asrlar Yevropa aholisining kundalik hayoti",
+     "text": [
+      "## Tabaqalar va uy-joy",
+      "O'rta asrlar Yevropasida aholi ruhoniylar, yirik zodagonlar, ritsarlar, erkin va qaram dehqonlar, hunarmand va savdogarlarga bo'lingan. Zodagonning yerlari va qasri birga manor deb atalgan; xo'jayin urushga ketganda manorni xotini yoki qizi boshqargan. Dastlab yog'ochdan, keyin toshdan qurilgan qasrning pastki qavatida oshxona va katta zal — ovqatlanish, mehmon kutish va sud joyi, yuqori qavatda bazm zali va yotoqxonalar bo'lgan. Dehqonlar loy suvalgan yoki yog'och, ko'pincha bir xonali uylarda yashagan. Ularning yili ish bilan to'la edi: avgust-sentyabrda g'alla o'rish, oktyabrda kuzgi ekinga yer tayyorlash, noyabrda mol so'yib go'shtni tuzlash, bahorda shudgor va ekish, yozda o'toq va qo'y qirqimi. O'tin qimmat bo'lgani uchun kambag'allar ko'pincha isitilmagan suv bilan yuvinardi.",
+      "## Kiyim, bazm va taom",
+      "Kiyim tabaqani ko'rsatgan va bu qonun bilan tartibga solingan: oltin, kumush va binafsha ipakni faqat qirol oilasi kiyishi mumkin edi. Boylar baxmal va qimmatbaho matolardan tikuvchilarga kiyim tiktirib, mo'yna va toshlar bilan bezatgan; kambag'allar uyda to'qilgan qo'pol jun va zig'ir mato kiygan. Qirol va zodagonlar to'y, toj kiyish, g'alaba munosabati bilan dabdabali ziyofatlar berib, ularda sozanda, masxaraboz va hikoyachilar qatnashgan. Qaynatilgan bug'doydan tayyorlanadigan frumentiy dastlab dehqon taomi bo'lib, keyin go'sht, tuxum, bodom, ziravorlar qo'shilgan bazm taomiga aylandi. Oddiy xalqning asosiy taomi javdar, arpa yoki suli noni edi, go'sht kam yeyilgan — lord o'rmonida ov qilish taqiqlangan.",
+      "## Ritsarlar va turnirlar",
+      "Yigitlar o'n olti yoshdan ritsar bo'lishi mumkin edi: qirol yoki senyor qilich bilan yelkasiga sekin urib ritsarlikka qabul qilgan. Ritsar sovut, dubulg'a, qalqon, nayza va qilich bilan otda jang qilgan va ritsarlik kodeksiga — halollik, jasorat, ayollarni va cherkovni hurmat qilish, kuchsizlarni himoya qilishga amal qilishi kerak edi. Tinchlik paytida turnirlar o'tkazilib, ritsarlar nayza bilan raqibni otdan yiqitishga urinardi; g'oliblar taqdirlangan.",
+      "## Tibbiyot, til va din",
+      "Shifokorlar kam edi. Italiyadagi Salerno maktabi Yevropaning tibbiyot markaziga aylandi; u yerda Gippokrat va Galen bilan birga XII asrdan lotinchaga tarjima qilingan Ibn Sino va ar-Roziy asarlari o'rganilgan. Kasallik dorivor o'tlar va qon olish bilan davolangan, asboblar tozalanmagan, og'riqsizlantirish deyarli yo'q edi. XIV asr oxirida Adriatika port shaharlarida karantin — kemalar va odamlarni 40 kun ushlab turish joriy qilindi. G'arbiy Yevropada xalq roman (fransuz, italyan, ispan, portugal) va german (ingliz, nemis) tillarida, Sharqiy Yevropada slavyan tillarida gaplashgan; cherkov, hujjatlar va ilm tili lotin edi. Kundalik hayot katolik cherkovi bilan chambarchas bog'liq: ruhoniylar maktab va kasalxonalarni boshqarib, nikoh, dafn marosimlarini o'tkazgan, tug'ilish va o'limni qayd etgan."
+     ],
+     "terms": [
+      [
+       "Manor",
+       "zodagon yerlari va qasri"
+      ],
+      [
+       "Lord",
+       "yirik yer egasiga hurmat bilan murojaat"
+      ],
+      [
+       "Karantin",
+       "kasallikdan saqlash uchun 40 kun ushlab turish"
+      ],
+      [
+       "Ritsarlik kodeksi",
+       "ritsar xulq qoidalari"
+      ]
+     ],
+     "dates": [
+      [
+       "XII asr",
+       "Ibn Sino asarlari lotinchaga tarjima qilindi"
+      ],
+      [
+       "1377-yil",
+       "ilk karantin (Raguza)"
+      ]
+     ],
+     "people": [
+      [
+       "Ibn Sino",
+       "Yevropada o'rganilgan tabib"
+      ],
+      [
+       "Abu Bakr ar-Roziy",
+       "tabib"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Zodagonning yerlari va qasri birga manor deb atalgan.",
+       "answer": "To'g'ri",
+       "explain": "Manorning markazi qasr edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Karantin so'zi \"qirq kun\" degan ma'noni beradi.",
+       "answer": "To'g'ri",
+       "explain": "Italyan tilidan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'rta asrlarda har kim istagan kiyimini kiya olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Kiyim qonun bilan tabaqaga qarab tartibga solingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ingliz va nemis tillari roman tillari guruhiga kiradi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular german tillari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'rta asrlarda cherkov va ilm tili qaysi edi?",
+       "options": [
+        "Lotin",
+        "Yunon",
+        "Fransuz",
+        "Arab"
+       ],
+       "answer": 0,
+       "explain": "Hujjatlar ham lotincha yozilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ritsarlar musobaqasi qanday atalgan?",
+       "options": [
+        "Turnir",
+        "Yarmarka",
+        "Bazm",
+        "Gildiya"
+       ],
+       "answer": 0,
+       "explain": "Tinchlik paytida o'tkazilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Italiyadagi mashhur tibbiyot maktabi qaysi?",
+       "options": [
+        "Oksford",
+        "Salerno",
+        "Sorbonna",
+        "Praga"
+       ],
+       "answer": 1,
+       "explain": "Ibn Sino asarlari ham o'rganilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaynatilgan bug'doydan tayyorlangan taom qanday atalgan?",
+       "options": [
+        "Manor",
+        "Veksel",
+        "Chinampa",
+        "Frumentiy"
+       ],
+       "answer": 3,
+       "explain": "Keyin bazm taomiga aylangan."
+      }
+     ],
+     "pages": "116–121",
+     "id": "8-jahon-19"
+    },
+    {
+     "n": 20,
+     "title": "XIII–XV asrlarda Yevropa iqtisodiy rivojlanishining o'ziga xos jihatlari",
+     "text": [
+      "## O'rta asr shaharlari",
+      "Feodal urushlardan himoyalanish ehtiyoji va savdo-hunarmandchilikning o'sishi yangi shaharlarni vujudga keltirdi. Shaharlar feodal yerlarida paydo bo'lgani uchun aholisi dastlab senyorga bo'ysungan; ularda hunarmandlar, savdogarlar va qochgan qaram dehqonlar yashagan. Ko'p shaharlar 1–5 ming kishilik bo'lib, XIV–XV asrlarda 20–30 ming aholili shahar yirik hisoblangan; Konstantinopol, Parij, Milan, Florensiya kabi shaharlarda 80–100 mingdan ortiq kishi yashagan. Joy torligidan uylar yuqoriga o'sgan, yuqori qavatlar ko'chaga osilib turgan; yog'och uylar ko'p bo'lgani uchun yong'inlar katta talafot keltirgan. Ko'chalarga axlat tashlangani sababli havo va suv ifloslangan, odamlar quduq suvini ichgan.",
+      "## Qora o'lat",
+      "O'rta asrlar Yevropasining eng dahshatli ofati — bubon vabosi kalamushlardagi burgalar orqali tarqalgan. 1347-yil oktyabrida italyan savdogarlari uni Qora dengizdagi Kaffadan Sitsiliyaga olib keldi va 1351-yilga qadar u butun Yevropaga, Shimoliy Afrikaga, hatto Skandinaviyaga yoyildi. Zich shaharlar va tibbiyotning ojizligi tufayli Yevropa aholisining uchdan biridan yarmigacha qismi halok bo'ldi, Angliyada mingga yaqin qishloq bo'shab qoldi. Aholi o'z sonini ikki asrga yaqin vaqtda tikladi. Ishchi qo'l kamaygani uchun ish haqi oshdi, oziq-ovqat narxi tushdi, erkin dehqonlar ko'paydi — vabo feodal tuzumni zaiflashtirdi.",
+      "## Gildiyalar",
+      "XI asrdan hunarmandlar va savdogarlar o'z kasbi bo'yicha uyushmalar — gildiyalar (sexlar) tuzdi. Gildiya mahsulot miqdori, sifati va narxini belgilab, a'zolarini begona va o'zaro raqobatdan himoya qilgan. Usta uyining pastki qavatida ustaxona va do'kon bo'lgan. Shogird maoshsiz, ovqat va joy evaziga ishlagan, muddat tugagach maosh oladigan xalfa bo'lgan; usta bo'lish uchun xalfa imtihon topshirgan. Dastlab gildiyalar hunarmandchilik rivojiga yordam berdi, ammo XIV asr o'rtalaridan ularning qat'iy qoidalari ishlab chiqarishni ko'paytirish va yangi dastgohlarga to'sqinlik qila boshladi. XVI asrda boylar ochgan yirik ustaxonalar — manufakturalar bilan raqobatlasha olmagan gildiyalar asta-sekin yo'qoldi.",
+      "## Yarmarka, bank va birja",
+      "X–XII asrlarda ulgurji va chakana savdo uchun yarmarkalar paydo bo'ldi. Eng mashhuri XII–XIV asrlardagi Shampan yarmarkalari bo'lib, ular Trua, Provan va boshqa shaharlarda navbatma-navbat deyarli yil bo'yi o'tgan. Turli pullarni almashtiradigan sarroflar boylik to'plab, foiz evaziga qarz bera boshladi va ilk bankirlarga aylandi — \"bank\" so'zi italyancha sarrof peshtaxtasidan kelib chiqqan. 1407-yilda Genuyada ilk zamonaviy banklardan biri ochildi; XV asrda Italiyada Medichilar, Germaniyada Fuggerlar, Fransiyada Jak Kyor yirik bank ishini olib bordi. Pul ko'chirish uchun veksel — boshqa joyda naqd pul olish huquqini beruvchi yozma hujjat ishlatildi. XV asr boshida Bryuggeda Van der Byurse oilasi uyi oldida savdogarlar yig'ila boshlab, \"birja\" so'zi shundan kelib chiqqan."
+     ],
+     "terms": [
+      [
+       "Gildiya",
+       "hunarmand yoki savdogarlar uyushmasi"
+      ],
+      [
+       "Yarmarka",
+       "davriy yirik savdo"
+      ],
+      [
+       "Bank",
+       "italyancha \"sarrof peshtaxtasi\""
+      ],
+      [
+       "Veksel",
+       "pulni boshqa joyda olish hujjati"
+      ]
+     ],
+     "dates": [
+      [
+       "1347–1351-yillar",
+       "Qora o'lat"
+      ],
+      [
+       "1407-yil",
+       "Genuyada ilk zamonaviy bank"
+      ],
+      [
+       "XII–XIV asrlar",
+       "Shampan yarmarkalari"
+      ]
+     ],
+     "people": [
+      [
+       "Medichilar",
+       "Florensiya bankirlari"
+      ],
+      [
+       "Fuggerlar",
+       "nemis bankirlari"
+      ],
+      [
+       "Jak Kyor",
+       "fransuz savdogar-bankiri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Qora o'lat 1347-yilda Kaffadan Sitsiliyaga keltirilgan.",
+       "answer": "To'g'ri",
+       "explain": "Italyan savdogarlari orqali."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shogird usta bo'lish uchun avval xalfa bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Keyin imtihon topshirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qora o'latdan keyin ish haqi keskin pasaygan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ishchi qo'l kamaygani uchun oshgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gildiyalar o'z a'zolarini erkin raqobatga undagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular raqobatdan himoya qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hunarmandlar uyushmasi qanday atalgan?",
+       "options": [
+        "Birja",
+        "Gildiya",
+        "Yarmarka",
+        "Manor"
+       ],
+       "answer": 1,
+       "explain": "XI asrdan paydo bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'rta asrlarning eng mashhur yarmarkasi qaysi?",
+       "options": [
+        "Shampan yarmarkasi",
+        "Ganza yarmarkasi",
+        "London yarmarkasi",
+        "Kordova yarmarkasi"
+       ],
+       "answer": 0,
+       "explain": "XII–XIV asrlarda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Pul ko'chirish uchun ishlatilgan hujjat nima?",
+       "options": [
+        "Xartiya",
+        "Bulla",
+        "Veksel",
+        "Yorliq"
+       ],
+       "answer": 2,
+       "explain": "Nemischa \"almashtirish\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Birja\" so'zi qaysi shahar bilan bog'liq?",
+       "options": [
+        "Bryugge",
+        "Venetsiya",
+        "Parij",
+        "Lyubek"
+       ],
+       "answer": 0,
+       "explain": "Van der Byurse oilasi nomidan."
+      }
+     ],
+     "pages": "122–127",
+     "id": "8-jahon-20"
+    },
+    {
+     "n": 21,
+     "title": "Osiyo, Afrika va Amerika xalqlari iqtisodiy hayoti",
+     "text": [
+      "## Osiyo",
+      "XIII asrda mo'g'ullar Buxoro, Samarqand, Nishopur, Ray, Isfahon kabi shaharlarni vayron qilib, Osiyoni chuqur inqirozga soldi. Ammo Buyuk ipak yo'li ahamiyatini anglagan mo'g'ullar asta-sekin yo'llar xavfsizligini tikladi va tajribali turkistonlik savdogarlardan foydalandi. Dengiz savdosi ham o'sdi: Yaponiya Xitoydan ipak, paxta, mis va qurol olib kelgan, Xakata va Sakay yirik portlarga aylangan. Xitoy Indoneziya, Hindiston, Fors ko'rfazi va arab mamlakatlari bilan savdo qilgan; Chjan Xe yetti marta safarga chiqib, ipak, choy va chinni sotgan. Mo'g'ullardan keyin O'rta Osiyo va Eronda ipak mato va gilam ishlab chiqarish jonlandi, qurol va sovut yasovchilarga talab katta edi. Xitoyda sholi, ipak, qog'oz, shisha va chinni ishlab chiqarish rivojlanib, Min davrida chinni tayyorlaydigan yirik ustaxonalar paydo bo'ldi.",
+      "## Afrika",
+      "Niger va Senegal daryolari oralig'idagi Gana oltin va tuz savdosining markazi edi: oltin janubdagi konlardan, tuz shimoldagi Sahrodan keltirilgan. Oltin konlari joyini sir saqlash uchun \"so'zsiz\" savdo qilingan: tuz savdogarlari tuzni daryo bo'yiga terib, nog'ora chalib uzoqlashgan, konchilar tuz yoniga oltin qo'yib ketgan; ikki tomon rozi bo'lguncha bu takrorlangan. Gananing poytaxti Kumbi-Sale yirik bozor shahri edi. Mali ham shu savdoni nazorat qilib boyidi. 1324-yilda Mansa Muso hajga borayotib, yo'lda shunchalik ko'p oltin tarqatdiki, Mali dovrug'i Osiyo va Yevropaga yetdi.",
+      "## Amerika",
+      "Atsteklar bo'ysundirilgan qabilalardan oltin, paxta va oziq-ovqat bilan o'lpon olgan, savdodan boj undirgan. Tenochtitlanning ulkan bozorida oltin, kumush, qimmatbaho toshlar va oziq-ovqat sotilgan. Orol-shaharni qirg'oq bilan uchta dambali yo'l bog'lagan, ichimlik suvi tosh suv o'tkazgich orqali keltirilgan, shahar ichida kanallar bo'lgan. Yer yetishmagani uchun atsteklar ko'lning sayoz joylarida qamish va loydan \"suzuvchi dalalar\" — chinampalar yasab, yil bo'yi hosil olgan. Inklar tog' yonbag'irlarida sug'oriladigan dalalar qurib, vodiylarda makkajo'xori, yuqorida kartoshka o'stirgan, baland tog'larda lama boqqan. Inklarda bozor va pul bo'lmagan: fuqarolar soliq o'rniga mita — davlat belgilagan mehnat majburiyatini o'tagan (dalada, konda, yo'l qurilishida ishlagan); yig'ilgan mahsulot aholiga tarqatilgan yoki omborlarda saqlangan."
+     ],
+     "terms": [
+      [
+       "Chinampa",
+       "atsteklarning suzuvchi dalasi"
+      ],
+      [
+       "Mita",
+       "inklardagi mehnat majburiyati"
+      ],
+      [
+       "\"So'zsiz\" savdo",
+       "tomonlar ko'rishmasdan mol almashishi"
+      ],
+      [
+       "Pud",
+       "og'irlik o'lchovi (16,38 kg)"
+      ]
+     ],
+     "dates": [
+      [
+       "1324-yil",
+       "Mansa Musoning haj safari"
+      ],
+      [
+       "1405–1433-yillar",
+       "Chjan Xe safarlari"
+      ]
+     ],
+     "people": [
+      [
+       "Mansa Muso",
+       "Mali hukmdori"
+      ],
+      [
+       "Chjan Xe",
+       "Xitoy admirali"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ganada oltin va tuz \"so'zsiz\" ayirboshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Konlar joyini sir saqlash uchun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Inklarda fuqarolar soliq o'rniga mehnat majburiyatini o'tagan.",
+       "answer": "To'g'ri",
+       "explain": "Bu mita deb atalgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Atsteklar \"suzuvchi dalalar\"ni Tinch okeanda qurgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular ko'lning sayoz joylarida qurilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Inklar davlatida katta bozorlar bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Inklarda bozor bo'lmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Atsteklarning \"suzuvchi dalalari\" qanday atalgan?",
+       "options": [
+        "Mita",
+        "Chinampa",
+        "Manor",
+        "Iqto"
+       ],
+       "answer": 1,
+       "explain": "Yil bo'yi hosil berardi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gananing poytaxti qaysi?",
+       "options": [
+        "Timbuktu",
+        "Kusko",
+        "Gao",
+        "Kumbi-Sale"
+       ],
+       "answer": 3,
+       "explain": "Yirik bozor shahri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1324-yilda hajga borib, ko'p oltin tarqatgan hukmdor kim?",
+       "options": [
+        "Sundiata Keyta",
+        "Sunni Ali",
+        "Mansa Muso",
+        "Montezuma"
+       ],
+       "answer": 2,
+       "explain": "Mali hukmdori."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Inklar baland tog'larda qaysi hayvonni boqqan?",
+       "options": [
+        "Lama",
+        "Tuya",
+        "Ot",
+        "Qo'y"
+       ],
+       "answer": 0,
+       "explain": "Go'sht va jun uchun."
+      }
+     ],
+     "pages": "128–133",
+     "id": "8-jahon-21"
+    },
+    {
+     "n": 22,
+     "title": "Yevropada ilm-fan",
+     "text": [
+      "## Cherkov va dunyo haqidagi tasavvur",
+      "O'rta asrlarda ta'lim va fan cherkov ta'sirida edi. Ilmiy tafakkur Injil va cherkov otalarining qarashlariga tayangan, eng muhim fan ilohiyot (teologiya) hisoblangan. Cherkov ta'limotiga ko'ra olamning markazida Yer turgan, ko'pchilik Yerni okean bilan o'ralgan tekis doira deb tasavvur qilgan. XIII asrdan tajribaga asoslangan bilim kuchaya boshladi. Venetsiyalik Marko Polo 1271–1295-yillarda Yaqin Sharq, Eron va O'rta Osiyo orqali Xitoyga borib, Xubilay xizmatida bo'lgani va Osiyo bo'ylab sayohatlarini kitobida hikoya qildi. U yevropaliklarga qog'oz pul va yoqilg'i sifatida ko'mir haqida birinchilardan bo'lib xabar berdi, kitobi Osiyoga qiziqishni oshirdi.",
+      "## Maktab va universitetlar",
+      "Maktablarda diniy ta'lim bilan birga \"Yetti erkin san'at\" o'qitilgan: birinchi bosqich — trivium (grammatika, ritorika, dialektika), ikkinchisi — kvadrivium (arifmetika, geometriya, astronomiya, musiqa). Bu fanlar ham cherkovga xizmat qilgan: masalan, astronomiya diniy bayramlar sanasini hisoblash uchun kerak edi. Iqtisodiyot va davlat boshqaruvi o'sgani sari yirik cherkov maktablari universitetlarga aylandi: Bolonya, Parij, Oksford, Kembrij. Universitet o'zini o'zi boshqargan, o'qituvchilar fakultetlarga birlashgan, dekan va rektor saylangan. Odatda san'at, huquq, tibbiyot va ilohiyot fakultetlari bo'lgan; tibbiyot va huquq 5–6, ilohiyot kamida 8 yil o'qitilgan. Darslar lotin tilida ma'ruza va bahs shaklida o'tgan, qimmat kitoblar ijaraga olinib ko'chirilgan. XV asrga kelib Yevropada 80 ga yaqin universitet bor edi: Bolonya huquq, Salerno va Monpelye tibbiyot, Parij ilohiyot bilan mashhur bo'lgan.",
+      "## Fan va adabiyot",
+      "XIII asrda Foma Akvinskiy Arastu falsafasini xristian ta'limoti bilan birlashtirdi. Alkimyogarlar oddiy metallni oltinga aylantiradigan moddani izlab, ko'p tajribalar o'tkazdi va bu bilan kimyoga asos qo'ydi. Rojer Bekon va Buyuk Albert tajribaga e'tibor qaratdi; Bekon yorug'lik va rangni o'rganib, linzalar ustida ishladi. XV asr oxirida matematik Luka Pacholi algebra va geometriyani rivojlantirdi. Lotin bilan bir qatorda xalq tillarida adabiyot yaratildi: \"Sid haqida qo'shiq\", \"Nibelunglar qo'shig'i\", Robin Gud haqidagi balladalar. Shaharlarda zodagon va ruhoniylarni masxara qiluvchi hajviy janrlar — Fransiyada fablio, Germaniyada shvank paydo bo'ldi; \"Tulki haqida roman\"da ayyor tulki Renar bo'ri, ayiq va hatto sher-qirol ustidan g'alaba qiladi.",
+      "## Kitob bosish",
+      "Maorif yoyilgani sari kitobga talab oshdi. 1440-yillarda Maynslik Iogann Gutenberg alohida quyilgan metall harflardan sahifa terib, siyoh surtib bosadigan dastgoh yaratdi. Harflarni qayta terib, istalgan sahifani tez chop etish mumkin bo'ldi, kitob arzonlashdi. Taxminan 1455-yilda uning bosmaxonasida mashhur Injil chop etildi. Bu ixtiro ilm va yangi g'oyalarning Yevropa bo'ylab tez tarqalishiga yo'l ochdi."
+     ],
+     "terms": [
+      [
+       "Ilohiyot (teologiya)",
+       "din haqidagi ta'limot"
+      ],
+      [
+       "Trivium",
+       "grammatika, ritorika, dialektika"
+      ],
+      [
+       "Kvadrivium",
+       "arifmetika, geometriya, astronomiya, musiqa"
+      ],
+      [
+       "Fablio",
+       "hajviy qisqa hikoya"
+      ]
+     ],
+     "dates": [
+      [
+       "1271–1295-yillar",
+       "Marko Polo sayohati"
+      ],
+      [
+       "1440-yillar",
+       "Gutenberg bosma dastgohi"
+      ],
+      [
+       "XV asr",
+       "Yevropada 80 ga yaqin universitet"
+      ]
+     ],
+     "people": [
+      [
+       "Marko Polo",
+       "venetsiyalik sayyoh"
+      ],
+      [
+       "Foma Akvinskiy",
+       "ilohiyotchi"
+      ],
+      [
+       "Rojer Bekon",
+       "olim"
+      ],
+      [
+       "Iogann Gutenberg",
+       "kitob bosish ixtirochisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'rta asrlarda eng muhim fan ilohiyot hisoblangan.",
+       "answer": "To'g'ri",
+       "explain": "Boshqa fanlar unga xizmat qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kvadriviumga arifmetika, geometriya, astronomiya va musiqa kirgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu ikkinchi bosqich edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'rta asr universitetlarida darslar asosan xalq tillarida o'tgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Lotin tilida o'tgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gutenberg bosma dastgohni XIII asrda ixtiro qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "XV asrning 40-yillarida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kitob bosishni Yevropada kim joriy qilgan?",
+       "options": [
+        "Iogann Gutenberg",
+        "Rojer Bekon",
+        "Luka Pacholi",
+        "Foma Akvinskiy"
+       ],
+       "answer": 0,
+       "explain": "Alohida metall harflar bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Arastu falsafasini xristian ta'limoti bilan birlashtirgan olim kim?",
+       "options": [
+        "Marko Polo",
+        "Buyuk Albert",
+        "Foma Akvinskiy",
+        "Gutenberg"
+       ],
+       "answer": 2,
+       "explain": "XIII asrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Triviumga qaysi fan kirmagan?",
+       "options": [
+        "Geometriya",
+        "Grammatika",
+        "Ritorika",
+        "Dialektika"
+       ],
+       "answer": 0,
+       "explain": "Geometriya kvadriviumda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi universitet huquq bilan mashhur bo'lgan?",
+       "options": [
+        "Bolonya",
+        "Salerno",
+        "Monpelye",
+        "Kembrij"
+       ],
+       "answer": 0,
+       "explain": "Italiyada."
+      }
+     ],
+     "pages": "134–139",
+     "id": "8-jahon-22"
+    },
+    {
+     "n": 23,
+     "title": "Yevropada me'morchilik va san'at",
+     "text": [
+      "## Roman uslubi",
+      "O'rta asrlar Yevropasida me'morchilik, ayniqsa cherkov qurilishi yuksaldi. X–XII asrlardagi roman uslubida og'ir tosh tom va gumbazni ushlab turish uchun qalin devor va yo'g'on ustunlar kerak bo'lgan, derazalar kichik bo'lgani uchun ichi qorong'i, tashqi ko'rinishi qal'aga o'xshash edi. Puatye, Tuluza, Vorms, Mayns soborlari shu uslubning mashhur namunalari.",
+      "## Gotika",
+      "XII asrda Fransiyada paydo bo'lib, XIII asrda yuksalgan gotika uslubida uchli ravoqlar, qovurg'ali gumbazlar va binoning tashqarisidagi ravoqsimon tayanchlar (kontrforslar) tom og'irligini taqsimlagan. Shuning uchun devorlar yupqalashib, ulkan rangli oynali derazalar — vitrajlar bilan to'ldirildi, bino yengil va ko'kka intilgandek bo'ldi. Ichkariga tushadigan rangli yorug'lik ilohiy nur timsoli sanalgan. Shaharlar eng baland sobor qurishda bellashgan, qurilish ba'zan bir asrga cho'zilgan. Tosh kam joylarda, masalan, Lyubekda g'ishtdan gotika ibodatxonalari qurildi. Mashhur yodgorliklar: Parijdagi Notr-Dam, Reyms va Shartr soborlari, Vestminster abbatligi, Milan sobori, Bryussel shahar ratushasi.",
+      "## Qal'alar",
+      "Feodal qal'alari avval yog'ochdan, keyin toshdan qurildi. Ular baland qalin devor, suvli xandaq bilan o'ralgan; darvozani oldinga chiqib turgan istehkom — barbakan himoya qilgan, devor tepasidagi mashikuli tirqishlaridan dushmanga tosh, o'q va qaynoq suyuqlik tashlangan. XIII asr boshida qurilgan Kusi qal'asining (Fransiya) markaziy minorasi 60 metrdan baland, devorlari 7 metrgacha qalin edi.",
+      "## Tasviriy san'at va teatr",
+      "Aholining ko'pchiligi savodsiz bo'lgani uchun cherkov dinni haykal, rasm, freska, vitraj va ikonalar orqali tushuntirgan — \"tasvir savodsizlar uchun kitob\" deyilgan. Gotika haykallari qahramonlarning azob yoki quvonchini ifodalay boshladi, Shartr soborida minglab haykal bor. Cherkov dastlab teatrni yoqtirmasa ham, keyin Injil voqealarini ibodatxona ayvonida sahnalashtirdi; tomoshalar asta-sekin bozor maydoniga ko'chib, ularni shaharliklar o'ynay boshladi. Sayyor artistlar — Fransiyada jonglyorlar, Germaniyada shpilmanlar, Angliyada menestrellar — XIII–XV asrlarda yarmarka va bayramlarda qo'shiq, raqs, ko'zbo'yamachilik va hayvonlar bilan tomosha ko'rsatgan, keyin qo'g'irchoq teatri paydo bo'ldi."
+     ],
+     "terms": [
+      [
+       "Sobor",
+       "yirik bosh ibodatxona"
+      ],
+      [
+       "Barbakan",
+       "darvoza oldidagi istehkom"
+      ],
+      [
+       "Mashikuli",
+       "devor tepasidagi otish tirqishi"
+      ],
+      [
+       "Vitraj",
+       "rangli oynali deraza"
+      ]
+     ],
+     "dates": [
+      [
+       "X–XII asrlar",
+       "roman uslubi"
+      ],
+      [
+       "XII–XV asrlar",
+       "gotika uslubi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Gotika uslubi XII asrda Fransiyada paydo bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "XIII asrda yuksalgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vitraj — rangli oynali deraza.",
+       "answer": "To'g'ri",
+       "explain": "Gotika soborlarining bezagi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Roman uslubidagi cherkovlar katta derazali va yorug' bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular qalin devorli va qorong'i edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Cherkov hech qachon teatrdan foydalanmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Injil voqealarini sahnalashtirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qal'a darvozasini himoyalovchi istehkom qanday atalgan?",
+       "options": [
+        "Mashikuli",
+        "Barbakan",
+        "Vitraj",
+        "Sobor"
+       ],
+       "answer": 1,
+       "explain": "Oldinga chiqib turgan minora."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi yodgorlik gotika uslubida?",
+       "options": [
+        "Panteon",
+        "Notr-Dam sobori",
+        "Kolizey",
+        "Go'ri Amir"
+       ],
+       "answer": 1,
+       "explain": "Parijda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Angliyadagi sayyor artistlar qanday atalgan?",
+       "options": [
+        "Jonglyorlar",
+        "Shpilmanlar",
+        "Menestrellar",
+        "Gildiyalar"
+       ],
+       "answer": 2,
+       "explain": "Fransiyada jonglyorlar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tom og'irligini tashqariga taqsimlagan gotika tayanchi qanday?",
+       "options": [
+        "Ravoqsimon tayanch (kontrfors)",
+        "Mashikuli",
+        "Barbakan",
+        "Xandaq"
+       ],
+       "answer": 0,
+       "explain": "Devorlarni yupqa qilishga imkon bergan."
+      }
+     ],
+     "pages": "140–145",
+     "id": "8-jahon-23"
+    },
+    {
+     "n": 24,
+     "title": "Ilk Uyg'onish davri madaniyati",
+     "text": [
+      "## Uyg'onish nima va qayerda boshlandi",
+      "Renessans — \"qayta tug'ilish\", qadimgi yunon va rim madaniyatiga qiziqishning tiklanishi bilan boshlangan madaniy harakat. XIV asrda Florensiya, Venetsiya, Genuya, Milan Osiyo bilan savdo orqali boyidi; boy savdogarlar va bankirlar san'at homiylariga aylandi. Italiya qadimgi Rim merosiga — Panteon, Kolizey xarobalari, haykallarga eng yaqin joy edi. Cherkovning hamma sohani nazorat qilishiga qarshi kayfiyat ham yangi dunyoqarashga turtki berdi. Odatda Uyg'onish uch bosqichga bo'linadi: Ilk Uyg'onish (XV asr), Yuksak Uyg'onish (XVI asr boshi) va So'nggi Uyg'onish (XVI asr).",
+      "## Gumanizm",
+      "XIV asr oxiridan grammatika, notiqlik, she'riyat, tarix, yunon va lotin tillari kabi gumanitar fanlar qadrlandi va insonparvarlik — gumanizm dunyoqarashi shakllandi: diqqat markazida xudo emas, inson va uning qadr-qimmati turdi. Olimlar unutilgan qadimiy qo'lyozmalarni topib o'rgandi. Dante Aligyeri asarlarini lotincha emas, italyan tilida yozdi; Franchesko Petrarka va Jovanni Bokkachcho ham xalq tilida yozib, yangi adabiyotga yo'l ochdi.",
+      "## Ilk Uyg'onish san'ati",
+      "Florensiyalik Filippo Brunelleski (1377–1446) Uyg'onish me'morchiligining asoschisi bo'ldi: u Santa-Mariya-del-Fyore soborining ulkan gumbazini va Yetimlar uyi galereyasini qurdi. Tommazo Mazachcho (1401–1428) Ilk Uyg'onishning birinchi buyuk rassomi hisoblanadi, uning \"Statir mo'jizasi\" (\"Soliq tangasi\") freskasi hajm va makonni jonli ko'rsatadi. Andrea Mantenya, Jovanni Bellini, Pyetro Perujino turli shaharlarda ijod qildi. Haykaltarosh va rassom Andrea del Verrokkio ustaxonasida Bottichelli, Perujino va Leonardo da Vinchi tahsil oldi; uning Venetsiyadagi sarkarda Kolleoni otliq haykali namunaga aylandi.",
+      "## Shimoliy Yevropa va musiqa",
+      "Italiyada o'qigan talabalar, sayohatchilar va kitob bosish yangi g'oyalarni Fransiya, Germaniya va Niderlandiyaga olib bordi. Shimollik rassomlar oddiy odamlar va kundalik hayotni juda aniq, real tasvirladi. Flamand rassomi Yan van Eyk moybo'yoq texnikasini takomillashtirib, yorug'lik va eng mayda detallarni ajoyib aniqlikda tasvirladi (\"Arnolfini portreti\"). Musiqa ham o'zgardi: odamlar faqat cherkovda emas, uyda ham musiqa tinglay boshladi, gumanistlar uni barkamol inson uchun zarur deb bildi. Bosma notalar tarqaldi, bastakorlar diniy va dunyoviy asarlar yozdi."
+     ],
+     "terms": [
+      [
+       "Renessans",
+       "Uyg'onish, qayta tug'ilish"
+      ],
+      [
+       "Gumanizm",
+       "insonparvarlik dunyoqarashi"
+      ],
+      [
+       "Statir",
+       "antik davr tangasi"
+      ]
+     ],
+     "dates": [
+      [
+       "XV asr",
+       "Ilk Uyg'onish"
+      ]
+     ],
+     "people": [
+      [
+       "Dante Aligyeri",
+       "italyan shoiri"
+      ],
+      [
+       "Franchesko Petrarka",
+       "gumanist shoir"
+      ],
+      [
+       "Filippo Brunelleski",
+       "me'mor"
+      ],
+      [
+       "Yan van Eyk",
+       "flamand rassomi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Uyg'onish davri Italiyada boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Keyin Yevropaga tarqalgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dante asarlarini italyan tilida yozgan.",
+       "answer": "To'g'ri",
+       "explain": "Lotincha emas."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gumanizm markazida inson emas, faqat xudo turgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Markazda inson va uning qadr-qimmati turgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shimollik rassomlar faqat Injil voqealarini chizgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular kundalik hayotni ham chizgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Uyg'onish me'morchiligining asoschisi kim?",
+       "options": [
+        "Mazachcho",
+        "Filippo Brunelleski",
+        "Van Eyk",
+        "Verrokkio"
+       ],
+       "answer": 1,
+       "explain": "Florensiya sobori gumbazi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ilk Uyg'onishning birinchi buyuk rassomi kim?",
+       "options": [
+        "Leonardo da Vinchi",
+        "Rafael",
+        "Tommazo Mazachcho",
+        "Bellini"
+       ],
+       "answer": 2,
+       "explain": "1401–1428."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Moybo'yoq texnikasini takomillashtirgan flamand rassomi kim?",
+       "options": [
+        "Bottichelli",
+        "Perujino",
+        "Mantenya",
+        "Yan van Eyk"
+       ],
+       "answer": 3,
+       "explain": "\"Arnolfini portreti\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Leonardo da Vinchi kimning ustaxonasida o'qigan?",
+       "options": [
+        "Brunelleski",
+        "Petrarka",
+        "Dante",
+        "Andrea del Verrokkio"
+       ],
+       "answer": 3,
+       "explain": "Bottichelli ham u yerda o'qigan."
+      }
+     ],
+     "pages": "146–151",
+     "id": "8-jahon-24"
+    },
+    {
+     "n": 25,
+     "title": "Osiyo, Afrika va Amerika xalqlari madaniyati",
+     "text": [
+      "## Osiyoda ilm-fan",
+      "XIII–XV asrlarda Osiyoda astronomiya, geografiya, matematika va falsafa rivojlandi; islom olamida umumiy ilm tili — arab tili olimlarning hamkorligini osonlashtirdi. Marog'a, Samarqand va Istanbulda rasadxonalar ishladi. XIII asrda Nosiriddin at-Tusiy boshchiligidagi Marog'a maktabi (Qutbiddin Sheroziy, Muayyaddin al-Urdiy, keyinroq Ibn ash-Shotir) Ptolemey tizimining kamchiliklarini ko'rsatib, yangi geometrik modellar yaratdi; ularning bir qismi keyinchalik Kopernik asarlarida uchraydi. Ibn Battuta XIV asrda Afrika, O'rta Osiyo, Hindiston va Xitoygacha sayohat qildi. XV asrda Mirzo Ulug'bek Samarqandda rasadxona, madrasa va kutubxonadan iborat ilmiy markaz tuzdi. Koreyada Sejon davrida olimlar akademiyasi ishlab, 28 harfli koreys alifbosi yaratildi.",
+      "## Osiyo me'morchiligi",
+      "Osiyo me'morlari matematik hisob asosida loy, tosh, g'isht va gipsdan murakkab geometrik naqshlarga boy binolar qurdi. Mashhur yodgorliklar: Dehlidagi Qutb minor, Ko'nyo yaqinidagi Sulton Xon karvonsaroyi, Pekindagi Oq pagoda, Kiotodagi Oltin pavilyon (1397, syogun Asikaga Yoshimitsu) va Kumush pavilyon, Samarqanddagi Go'ri Amir, Turkistondagi Xo'ja Ahmad Yassaviy maqbarasi, Istanbuldagi To'pqopi saroyi. Buyuk Xitoy devorining bugun saqlangan qismlari asosan Min davrida g'isht va toshdan qurilgan.",
+      "## Afrika madaniyati",
+      "Mali va Songayda islom madaniyat rivojiga katta ta'sir qildi. Mansa Muso (XIV asr) masjid va madrasalar qurdirib, ta'limni qo'llab-quvvatladi. Timbuktu, Jenne va Gao ilm markazlariga aylandi: madrasalarda diniy fanlar bilan birga grammatika, matematika, astronomiya, tibbiyot va huquq o'qitilgan, bitiruvchilar qozi va mudarris bo'lgan. Songay hukmdori Askiya Muhammad davrida Timbuktudagi Sankore madrasasiga butun G'arbiy Afrikadan talabalar kelgan, u yerda ko'plab qo'lyozmalar to'plangan. G'arbiy Afrikada yog'och, bronza, loy va fil suyagidan ajdodlar va xudolarni tasvirlovchi haykallar yasalgan, marosim raqslarida hayvon qiyofasidagi bo'yalgan yog'och niqoblar taqilgan.",
+      "## Amerika madaniyati",
+      "Atsteklar quyosh, yomg'ir va urush xudolariga sig'inib, Tenochtitlan markazida ulkan zinapoyali ibodatxona qurgan va qurbonliklar keltirgan. Ular mayyalarnikiga o'xshash kalendar tuzib, ekish va marosim vaqtini belgilagan, 100 dan ortiq dorivor o'simlikni bilgan, zodagon bolalari amaldor, harbiy va ruhoniy tayyorlaydigan maktablarda o'qigan. Inklar Quyosh xudosiga sig'ingan, ammo bo'ysundirilgan xalqlarning mahalliy xudolarini taqiqlamagan. Ularda yozuv bo'lmay, ma'lumot kipu — tugunli iplar yordamida saqlangan, tarix esa qo'shiq va dostonlar orqali yod olingan. Inka me'morlari toshlarni shunchalik aniq yo'nganki, devorlar qorishmasiz terilib, orasiga pichoq tig'i ham sig'magan."
+     ],
+     "terms": [
+      [
+       "Rasadxona",
+       "osmon jismlarini kuzatish joyi"
+      ],
+      [
+       "Kipu",
+       "inklarning tugunli iplari"
+      ],
+      [
+       "Astrolyabiya",
+       "yulduzlar holatini o'lchash asbobi"
+      ]
+     ],
+     "dates": [
+      [
+       "XIII asr",
+       "Marog'a rasadxonasi"
+      ],
+      [
+       "1397-yil",
+       "Oltin pavilyon"
+      ],
+      [
+       "1446-yil",
+       "koreys alifbosi e'lon qilindi"
+      ]
+     ],
+     "people": [
+      [
+       "Nosiriddin at-Tusiy",
+       "astronom"
+      ],
+      [
+       "Ibn Battuta",
+       "sayyoh"
+      ],
+      [
+       "Mirzo Ulug'bek",
+       "astronom hukmdor"
+      ],
+      [
+       "Askiya Muhammad",
+       "Songay hukmdori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kiotodagi Oltin pavilyon 1397-yilda qurilgan.",
+       "answer": "To'g'ri",
+       "explain": "Syogun Asikaga Yoshimitsu qurdirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Inklar ma'lumotni kipu — tugunli iplar bilan saqlagan.",
+       "answer": "To'g'ri",
+       "explain": "Ularda yozuv bo'lmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ulug'bek ilmiy markazi XIII asrda tuzilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "XV asrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Inklar bo'ysundirilgan xalqlarga mahalliy xudolarga sig'inishni qat'iyan taqiqlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Taqiqlamagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Marog'a astronomiya maktabining boshlig'i kim?",
+       "options": [
+        "Ulug'bek",
+        "Nosiriddin at-Tusiy",
+        "Ibn Battuta",
+        "Ibn Sino"
+       ],
+       "answer": 1,
+       "explain": "XIII asrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Timbuktudagi mashhur madrasa qaysi?",
+       "options": [
+        "Al-Azhar",
+        "Nizomiya",
+        "Sankore",
+        "Ulug'bek"
+       ],
+       "answer": 2,
+       "explain": "Askiya Muhammad davrida gullagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Turkistondagi mashhur maqbara kimga atalgan?",
+       "options": [
+        "Amir Temur",
+        "Xo'ja Ahmad Yassaviy",
+        "Ulug'bek",
+        "Bahouddin Naqshband"
+       ],
+       "answer": 1,
+       "explain": "XIV–XV asr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Butun Afrika va Osiyoni kezgan arab sayyohi kim?",
+       "options": [
+        "Marko Polo",
+        "Ibn Battuta",
+        "Chjan Xe",
+        "Ibn Sino"
+       ],
+       "answer": 1,
+       "explain": "XIV asrda."
+      }
+     ],
+     "pages": "152–157",
+     "id": "8-jahon-25"
+    }
+   ]
+  }
+ ]
+}
