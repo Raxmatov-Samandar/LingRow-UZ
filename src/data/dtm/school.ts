@@ -10,6 +10,7 @@ import book7jahon from './school/7-jahon.json'
 import book8uzb from './school/8-uzb.json'
 import book8uzb2019 from './school/8-uzb-2019.json'
 import book8jahon from './school/8-jahon.json'
+import book9uzb from './school/9-uzb.json'
 
 export interface SchoolQuestion {
   kind: 'tf' | 'mcq'
@@ -60,6 +61,7 @@ const DATA: Record<string, SchoolBookData> = {
   '8-uzb': book8uzb as unknown as SchoolBookData,
   '8-uzb-2019': book8uzb2019 as unknown as SchoolBookData,
   '8-jahon': book8jahon as unknown as SchoolBookData,
+  '9-uzb': book9uzb as unknown as SchoolBookData,
 }
 
 const CATALOG: Omit<SchoolBook, 'data'>[] = [
