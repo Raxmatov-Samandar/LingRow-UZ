@@ -1,0 +1,4218 @@
+{
+ "book": "9-jahon",
+ "grade": 9,
+ "subject": "Jahon tarixi",
+ "source": "9-sinf «Jahon tarixi» darsligi (2024, yangi nashr)",
+ "chapters": [
+  {
+   "title": "I bob. Yevropada Yangi davrning boshlanishi",
+   "topics": [
+    {
+     "n": 1,
+     "title": "Buyuk geografik kashfiyotlar. Mustamlaka tizimining shakllanishi",
+     "text": [
+      "## Sabablari",
+      "XV asrda Hind okeani gavjum savdo maydoni edi: Gujarot savdogarlari Adan va Malakka orasida mato, ziravor va chinni tashir, xitoyliklar Okinava orqali Yaponiya, Koreya va Janubi-Sharqiy Osiyo bilan savdo qilardi. 1453-yilda Usmoniylar Konstantinopolni olgach, Sharq tovarlari yo'li ularning nazoratiga o'tdi va yevropaliklar uchun ziravor, qand, bo'yoq qimmatlashdi. Kompas, usturlob, yaxshiroq xaritalar va yelkanli karavellalar uzoq suzish imkonini berdi. Yevropaliklar Hindistonga yangi dengiz yo'lini izlay boshladi.",
+      "## Kolumb va Vasko da Gama",
+      "Ispaniya xizmatidagi Xristofor Kolumb 1492-yil 3-avgustda uch kema — \"Santa-Mariya\", \"Pinta\" va \"Ninya\" bilan yo'lga chiqib, 12-oktabrda San Salvador oroliga yetdi, keyin Kuba va Gaitini ochdi. U yerni Hindiston deb o'ylagani uchun aholini hindular deb atadi. Portugaliyalik Vasko da Gama Ezgu umid burnini aylanib o'tib, 1498-yilda tajribali lotsman yordamida Hindistonning Kalikut portiga yetdi. Amerigo Vespuchchi Kolumb ochgan yerlar yangi qit'a ekanini aytdi va qit'a uning nomi bilan ataldi.",
+      "## Dunyo bo'ylab birinchi sayohat",
+      "1519-yilda Fernando Magellan Ispaniya bayrog'i ostida yo'lga chiqdi, Janubiy Amerika janubidagi bo'g'ozdan o'tib, ulkan okeanga chiqdi va uni Tinch deb atadi. O'zi 1521-yilda Filippinda jangda halok bo'ldi, 1522-yilda Ispaniyaga 18 kishi qaytdi. Yerning sharsimonligi amalda isbotlandi. 1606-yilda gollandiyalik Villem Yanszon Avstraliya qirg'og'iga yetdi, 1642-yilda Abel Tasman uning alohida qit'a ekanini ko'rsatib, Yangi Zelandiyani ochdi.",
+      "## Oqibatlari",
+      "Amerikaning bosib olinishi konkista deb ataladi. Uning oltin va kumush konlari Yevropaga oqib keldi, tub aholi esa urush, og'ir mehnat va kasalliklardan qirildi. Savdo yo'llari O'rtayer dengizidan Atlantikaga ko'chdi, jahon bozori va mustamlaka tizimi shakllandi, kapitalning dastlabki jamg'arilishi tezlashdi."
+     ],
+     "terms": [
+      [
+       "Karavella",
+       "XV–XVII asrlardagi yelkanli kema"
+      ],
+      [
+       "Konkista",
+       "Amerikaning ispanlar tomonidan bosib olinishi"
+      ],
+      [
+       "Metis",
+       "yevropalik va hindu nikohidan tug'ilgan kishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1492-yil 12-oktabr",
+       "Kolumb Amerikaga yetdi"
+      ],
+      [
+       "1498-yil",
+       "Vasko da Gama Hindistonda"
+      ],
+      [
+       "1519–1522-yillar",
+       "dunyo bo'ylab birinchi sayohat"
+      ],
+      [
+       "1642-yil",
+       "Tasman sayohati"
+      ]
+     ],
+     "people": [
+      [
+       "Xristofor Kolumb",
+       "Amerikani ochgan dengizchi"
+      ],
+      [
+       "Vasko da Gama",
+       "Hindistonga dengiz yo'lini ochgan"
+      ],
+      [
+       "Fernando Magellan",
+       "dunyo bo'ylab ekspeditsiya boshlig'i"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kolumb 1492-yilda uchta kema bilan yo'lga chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "\"Santa-Mariya\", \"Pinta\" va \"Ninya\"."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Magellan dunyo aylanib, Ispaniyaga o'zi qaytib kelgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 1521-yilda Filippinda halok bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kashfiyotlardan keyin savdo yo'llari Atlantika okeaniga ko'chgan.",
+       "answer": "To'g'ri",
+       "explain": "O'rtayer dengizi ahamiyati pasaydi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kolumb o'zi ochgan yerlarni yangi qit'a deb e'lon qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Hindistonga yetdim deb o'ylagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hindistonga dengiz yo'lini kim ochgan?",
+       "options": [
+        "Vasko da Gama",
+        "Amerigo Vespuchchi",
+        "Abel Tasman",
+        "Villem Yanszon"
+       ],
+       "answer": 0,
+       "explain": "1498-yilda Kalikutga yetgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tinch okeaniga nom bergan dengizchi kim?",
+       "options": [
+        "Xristofor Kolumb",
+        "Vasko da Gama",
+        "Luis Torres",
+        "Fernando Magellan"
+       ],
+       "answer": 3,
+       "explain": "Suzish davrida bo'ron bo'lmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amerikaning ispanlar tomonidan bosib olinishi qanday ataladi?",
+       "options": [
+        "Rekonkista",
+        "Reformatsiya",
+        "Konkista",
+        "Uniya"
+       ],
+       "answer": 2,
+       "explain": "Ispancha \"bosib olish\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Avstraliyaning alohida qit'a ekanini kim ko'rsatgan?",
+       "options": [
+        "Fernando Magellan",
+        "Ahmad ibn Majid",
+        "Amerigo Vespuchchi",
+        "Abel Tasman"
+       ],
+       "answer": 3,
+       "explain": "1642-yilda."
+      }
+     ],
+     "pages": "8–11",
+     "id": "9-jahon-1"
+    },
+    {
+     "n": 2,
+     "title": "G'arbiy Yevropa mamlakatlarida industrial jamiyat asoslarining yaratilishi",
+     "text": [
+      "## Narx-navo inqilobi",
+      "Amerikadan kelgan oltin va kumush Yevropada pulni ko'paytirdi, tovar esa unchalik ko'paymadi. Natijada asrlar davomida deyarli o'zgarmagan narxlar keskin oshdi. Bu jarayon narx-navo inqilobi deb ataldi. Oilalar natural xo'jalik bilan kun ko'ra olmay, bozor uchun mahsulot ishlab chiqarishga o'tdi.",
+      "## Birja, bank va aksiya",
+      "Angliya, Niderland va Fransiyada savdogarlar yarmarkalar o'rniga birjalarda ulgurji shartnoma tuza boshladi. Genuyadagi Avliyo Georgiy banki zamonaviy banklarning ilk namunalaridan bo'ldi. Uzoq va xavfli savdo uchun savdogarlar aksionerlik kompaniyalariga birlashdi: har bir a'zo mablag' qo'shib, foydadan ulush beradigan aksiya olardi.",
+      "## Manufaktura",
+      "Raqobat mahsulotni tez, arzon va sifatli tayyorlashni talab qildi. Dehqonlar ko'p dalali ekishga o'tdi, suv charxpalagi va shamol tegirmoni keng ishlatildi. Boy savdogar ustaxonasini yo'qotgan hunarmandlarni bir bino ostiga yig'ib, har biriga ishning bir qismini topshirdi. Mehnat taqsimotiga va qo'l hunariga asoslangan bunday korxona manufaktura deb ataladi. Mahsulot va foyda egasiga, ish haqi esa yollanma ishchiga tegardi — kapitalistik munosabatlar shunday shakllandi.",
+      "## Yangi jamiyat",
+      "Jamiyatda tadbirkorlar — burjuaziya va mol-mulksiz yollanma ishchilar — proletariat paydo bo'ldi. Boyigan tadbirkorlar zodagonlar bilan qarindosh tutinib, yangi zodagonlarga aylandi. Odamlar endi tabaqaga emas, kapitali va daromadiga qarab ajraladigan sinfiy jamiyatga o'tdi.",
+      "## Shaharlar",
+      "Okean savdosi avval Lissabon va Sevilyani boyitdi, Italiya shaharlari esa ahamiyatini yo'qotdi. XVI asrda savdo markazi Antverpenga, keyin Amsterdam va Londonga ko'chdi. Parij markazlashgan Fransiyaning poytaxti sifatida o'sdi, ammo diniy urushlar va vabo uning rivojini sekinlashtirdi."
+     ],
+     "terms": [
+      [
+       "Kapital",
+       "foyda keltiradigan mulk va mablag'"
+      ],
+      [
+       "Birja",
+       "ulgurji savdo va qimmatli qog'ozlar maydoni"
+      ],
+      [
+       "Manufaktura",
+       "mehnat taqsimoti bor qo'l mehnati korxonasi"
+      ],
+      [
+       "Burjuaziya",
+       "kapital egalari sinfi"
+      ]
+     ],
+     "dates": [
+      [
+       "XV asr",
+       "Avliyo Georgiy banki"
+      ],
+      [
+       "XVI asr",
+       "narx-navo inqilobi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Narx-navo inqilobiga Amerikadan kelgan oltin va kumush sabab bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Pul ko'payib, uning qadri tushgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Manufakturada mehnat taqsimoti bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Har kim ishning bir qismini bajargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Manufaktura mashinalarga asoslangan korxona edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U qo'l hunariga asoslangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Okean savdosi Italiya shaharlarining ahamiyatini oshirdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Aksincha, ular chetda qoldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aksiya nima?",
+       "options": [
+        "Savdo kemasi",
+        "Foydadan ulush beruvchi qimmatbaho qog'oz",
+        "Soliq turi",
+        "Hunarmandlar uyushmasi"
+       ],
+       "answer": 1,
+       "explain": "Aksionerlik kompaniyasi chiqaradi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yollanma ishchilar sinfi qanday ataladi?",
+       "options": [
+        "Burjuaziya",
+        "Yangi zodagonlar",
+        "Proletariat",
+        "Gildiya"
+       ],
+       "answer": 2,
+       "explain": "Ular faqat mehnatini sotadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Antverpendan keyin savdo markazi qaysi shaharlarga ko'chdi?",
+       "options": [
+        "Venetsiya va Genuya",
+        "Lissabon va Sevilya",
+        "Parij va Vena",
+        "Amsterdam va London"
+       ],
+       "answer": 3,
+       "explain": "Shimoliy dengiz bo'yidagi markazlar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Avliyo Georgiy banki qaysi shaharda bo'lgan?",
+       "options": [
+        "London",
+        "Antverpen",
+        "Sevilya",
+        "Genuya"
+       ],
+       "answer": 3,
+       "explain": "XV asrda paydo bo'lgan."
+      }
+     ],
+     "pages": "12–15",
+     "id": "9-jahon-2"
+    },
+    {
+     "n": 3,
+     "title": "Gumanizm: G'arbiy Yevropada Yangi davr madaniyati va fani",
+     "text": [
+      "## Gumanizm",
+      "Yangi davr boshida Yevropa madaniyati misli ko'rilmagan darajada yuksaldi. Ijodkorlar antik davr merosiga murojaat qildi, lotin tili yonida italyan, ispan, fransuz tillarida asarlar yozildi. Insonni olamning markaziga qo'ygan, uning qadri va noyobligini ulug'lagan oqim gumanizm deb ataldi. U XIV–XV asrlarda Italiyada paydo bo'ldi. Ingliz davlat arbobi Tomas Mor \"Utopiya\" asarida adolatli jamiyatni tasvirladi; shundan beri ro'yobga chiqmaydigan orzu utopiya deyiladi.",
+      "## Adabiyot",
+      "Uilyam Shekspir (1564–1616) \"Hamlet\", \"Otello\", \"Qirol Lir\" va \"Romeo va Julyetta\" asarlarini yozdi; ular Londonning \"Globus\" teatrida qo'yilgan. Ispan yozuvchisi Migel de Servantes \"Don Kixot\"da adolatsizlikka qarshi kurashgan so'nggi oliyjanob ritsar obrazini yaratdi.",
+      "## San'at",
+      "Leonardo da Vinchi (1452–1519) rassom, muhandis va olim edi, uning \"Mona Liza\"si dunyoga mashhur. Rafael Santi \"Sikstin madonnasi\"ni, gollandiyalik Rembrandt \"Adashgan o'g'ilning qaytishi\"ni chizdi. Mikelanjelo Buonarroti yaxlit marmardan balandligi 5 metrdan oshiq \"David\" haykalini yo'ndi.",
+      "## Fan inqilobi",
+      "Polyak astronomi Nikolay Kopernik Yer Quyosh atrofida va o'z o'qi atrofida aylanishini isbotlab, geliotsentrik ta'limotga asos soldi. Jordano Bruno olamning cheksizligi haqidagi fikri uchun 1600-yilda gulxanda yoqildi. Galileo Galiley osmonni teleskopda kuzatib, Kopernikni tasdiqladi. Isaak Nyuton butun olam tortishish qonunini kashf etdi. Faylasuf Jon Lokk insonning yashash, erkinlik va mulkka bo'lgan tabiiy huquqlari hamda hokimiyatni bo'lish g'oyasini ilgari surdi."
+     ],
+     "terms": [
+      [
+       "Gumanizm",
+       "insonni oliy qadriyat deb biluvchi qarash"
+      ],
+      [
+       "Utopiya",
+       "ro'yobga chiqmaydigan orzu"
+      ],
+      [
+       "Geliotsentrizm",
+       "Quyosh markazda degan ta'limot"
+      ]
+     ],
+     "dates": [
+      [
+       "1452–1519-yillar",
+       "Leonardo da Vinchi"
+      ],
+      [
+       "1564–1616-yillar",
+       "Uilyam Shekspir"
+      ],
+      [
+       "1600-yil",
+       "Jordano Bruno qatl etildi"
+      ]
+     ],
+     "people": [
+      [
+       "Tomas Mor",
+       "ingliz gumanisti, \"Utopiya\" muallifi"
+      ],
+      [
+       "Galileo Galiley",
+       "osmonni teleskopda kuzatgan olim"
+      ],
+      [
+       "Isaak Nyuton",
+       "tortishish qonunini kashf etgan"
+      ],
+      [
+       "Jon Lokk",
+       "tabiiy huquqlar faylasufi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Gumanizm dastlab Italiyada paydo bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "XIV–XV asrlarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Don Kixot\" muallifi Shekspir.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni Servantes yozgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jordano Bruno gulxanda yoqilgan.",
+       "answer": "To'g'ri",
+       "explain": "Olam cheksiz degan fikri uchun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rembrandt italiyalik haykaltarosh edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U gollandiyalik rassom."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Utopiya\" asarini kim yozgan?",
+       "options": [
+        "Jon Lokk",
+        "Isaak Nyuton",
+        "Migel de Servantes",
+        "Tomas Mor"
+       ],
+       "answer": 3,
+       "explain": "Ideal davlat tasvirlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Geliotsentrik ta'limotga kim asos solgan?",
+       "options": [
+        "Nikolay Kopernik",
+        "Leonardo da Vinchi",
+        "Isaak Nyuton",
+        "Rafael Santi"
+       ],
+       "answer": 0,
+       "explain": "Yer Quyosh atrofida aylanadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"David\" haykalining muallifi kim?",
+       "options": [
+        "Mikelanjelo",
+        "Rafael",
+        "Leonardo da Vinchi",
+        "Rembrandt"
+       ],
+       "answer": 0,
+       "explain": "Yaxlit marmardan yo'nilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tabiiy huquqlar ta'limotini kim ilgari surgan?",
+       "options": [
+        "Galileo Galiley",
+        "Nikolay Kopernik",
+        "Jon Lokk",
+        "Uilyam Shekspir"
+       ],
+       "answer": 2,
+       "explain": "Yashash, erkinlik, mulk huquqi."
+      }
+     ],
+     "pages": "16–19",
+     "id": "9-jahon-3"
+    },
+    {
+     "n": 4,
+     "title": "Yevropada Reformatsiya: Yangi davr qadriyatlarining shakllanishi",
+     "text": [
+      "## Sabablari",
+      "XVI asr boshida yevropaliklar katolik cherkovidan norozi edi. Ibodat tushunarsiz lotin tilida o'tar, ruhoniylar hashamatda yashar, cherkov soliqlar va gunohni kechirish yorlig'i — indulgensiya sotib boyirdi. Hukmdorlarga papaning davlat ishlariga aralashuvi yoqmasdi. Cherkovni isloh qilish harakati Reformatsiya deb ataldi.",
+      "## Martin Lyuter",
+      "1517-yilda Vittenberg universiteti professori Martin Lyuter indulgensiyalarga qarshi 95 tezisini e'lon qildi. Nemischaga tarjima qilingan tezislar butun Germaniyaga tarqaldi. 1521-yilda Vormsdagi reyxstagda u fikridan qaytishdan bosh tortdi. 1524-yilda Tomas Myunser qatnashgan Buyuk dehqonlar urushi boshlandi; qo'zg'olon bostirilib, Myunser qatl etildi. 1529-yilda katoliklar cheklovlariga norozilik bildirgan lyuteranlar protestantlar deb atala boshladi.",
+      "## Kalvinizm va kontrreformatsiya",
+      "Jenevada Jan Kalvin mehnat va tejamkorlikni ulug'laydigan ta'limot yaratdi, u tadbirkorlarga ma'qul keldi. Protestantlar Injilni o'zi o'qishi kerak bo'lgani uchun savodxonlik oshdi. Katolik cherkovi qarshi kurash — kontrreformatsiya boshladi: Ignatiy Loyola tuzgan Iso jamiyati (iyezuitlar) 1540-yilda tasdiqlandi, inkvizitsiya kuchaydi, taqiqlangan kitoblar ro'yxati tuzildi. G'arbiy Yevropa katolik va protestant qismlariga bo'lindi.",
+      "## Niderland inqilobi",
+      "Ispaniyaga qaram Niderlandda kalvinistlar ta'qib qilinar, soliqlar og'ir edi. Filipp II siyosatiga qarshi qo'zg'olonga Villem van Oranye boshchilik qildi, kurashchilar o'zini gyozlar deb atadi. 1579-yilda shimoliy viloyatlar Utrext uniyasini tuzdi, 1581-yilda Filipp II hokimiyatidan voz kechdi. Gollandiya Respublikasi bilan Ispaniya 1609-yilda yarash tuzdi, 1648-yilda uning mustaqilligini rasman tan oldi. U Yevropadagi birinchi burjua respublikasi bo'ldi."
+     ],
+     "terms": [
+      [
+       "Reformatsiya",
+       "katolik cherkovini isloh qilish harakati"
+      ],
+      [
+       "Kontrreformatsiya",
+       "katolik cherkovining Reformatsiyaga qarshi kurashi"
+      ],
+      [
+       "Inkvizitsiya",
+       "cherkov sudi"
+      ],
+      [
+       "Gyozlar",
+       "Niderlandda ispanlarga qarshi kurashchilar"
+      ]
+     ],
+     "dates": [
+      [
+       "1517-yil",
+       "Lyuterning 95 tezisi"
+      ],
+      [
+       "1524–1526-yillar",
+       "Germaniyada dehqonlar urushi"
+      ],
+      [
+       "1579-yil",
+       "Utrext uniyasi"
+      ],
+      [
+       "1648-yil",
+       "Ispaniya Gollandiyani tan oldi"
+      ]
+     ],
+     "people": [
+      [
+       "Martin Lyuter",
+       "nemis Reformatsiyasi asoschisi"
+      ],
+      [
+       "Jan Kalvin",
+       "kalvinizm asoschisi"
+      ],
+      [
+       "Villem van Oranye",
+       "Niderland inqilobi yetakchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Lyuter 95 tezisini indulgensiyalarga qarshi yozgan.",
+       "answer": "To'g'ri",
+       "explain": "1517-yilda Vittenbergda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Iyezuitlar Reformatsiyani qo'llab-quvvatlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular katolik cherkovini himoya qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Niderland Ispaniyaga qarshi kurashgan.",
+       "answer": "To'g'ri",
+       "explain": "Natijada Gollandiya Respublikasi tuzildi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dehqonlar urushi Tomas Myunser g'alabasi bilan tugagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Qo'zg'olon bostirilib, u qatl etilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kalvinizmga qaysi shaharda asos solingan?",
+       "options": [
+        "Jeneva",
+        "Vittenberg",
+        "Vorms",
+        "Rim"
+       ],
+       "answer": 0,
+       "explain": "Jan Kalvin ta'limoti."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Iso jamiyatining asoschisi kim?",
+       "options": [
+        "Filipp II",
+        "Ignatiy Loyola",
+        "Martin Lyuter",
+        "Villem van Oranye"
+       ],
+       "answer": 1,
+       "explain": "Ispan zodagoni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Utrext uniyasi qachon tuzilgan?",
+       "options": [
+        "1517-yil",
+        "1540-yil",
+        "1579-yil",
+        "1648-yil"
+       ],
+       "answer": 2,
+       "explain": "Shimoliy viloyatlar ittifoqi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Indulgensiya nima?",
+       "options": [
+        "Cherkov sudi",
+        "Ibodat kitobi",
+        "Gunohni kechirish yorlig'i",
+        "Harbiy ittifoq"
+       ],
+       "answer": 2,
+       "explain": "Cherkov uni pulga sotgan."
+      }
+     ],
+     "pages": "20–24",
+     "id": "9-jahon-4"
+    }
+   ]
+  },
+  {
+   "title": "II bob. XVI–XVIII asrlarda Yevropa va Amerika mamlakatlari",
+   "topics": [
+    {
+     "n": 5,
+     "title": "Angliyada qirol hokimiyatining kuchayishi. Absolyutizm",
+     "text": [
+      "## Tyudorlar davri",
+      "XVI asrda Angliyada absolyutizm — qirolning cheklanmagan hokimiyati shakllandi. Genrix VIII Tyudor cherkovni ham, parlamentni ham o'ziga bo'ysundirdi. Yelizaveta I (1558–1603) davrida mamlakat kuchli dengiz davlatiga aylandi: 1588-yilda Ispaniyaning \"Yengilmas armada\"si yengildi. 1607-yilda Amerikada birinchi ingliz manzilgohi — Virjiniyadagi Jeymstaun barpo etildi.",
+      "## Inqilob sabablari",
+      "1603-yilda taxtga Styuartlar sulolasi keldi. Savdogar va yangi zodagonlar erkin tadbirkorlikni istar, qirollar esa eski tartib va monopoliyalarni himoya qilardi. Cherkovni hashamatdan tozalashni talab qilgan puritanlar ta'qib qilindi. Karl I parlamentni tarqatib, mamlakatni yakka o'zi boshqardi. Xazina bo'shab, Shotlandiya bilan urush boshlangach, u 1640-yilda parlamentni chaqirishga majbur bo'ldi. Bu \"Uzoq muddatli parlament\" inqilobni boshlab berdi.",
+      "## Fuqarolar urushi va respublika",
+      "1642-yilda qirol tarafdorlari — kavalerlar va parlament tarafdorlari — \"dumaloq boshlar\" o'rtasida urush boshlandi. Parlamentga Oliver Kromvel otliqlari g'alaba keltirdi. 1649-yil yanvarda Karl I qatl etildi, may oyida Angliya respublika deb e'lon qilindi. Kromvel Irlandiya va Shotlandiyani bo'ysundirdi, 1653–1658-yillarda esa protektor sifatida yakka hukmronlik qildi.",
+      "## \"Shonli inqilob\"",
+      "1660-yilda monarxiya tiklanib, Karl II taxtga chiqdi. Uning vorisi Yakov II katoliklikni tiklamoqchi bo'lgach, 1688-yilda ag'darildi va taxt Villem van Oranyega berildi. Parlament 1689-yilda qirol hokimiyatini qonun bilan chekladi. Angliya konstitutsiyaviy monarxiyaga aylandi: muhim masalalarni endi parlament hal qilardi."
+     ],
+     "terms": [
+      [
+       "Absolyutizm",
+       "hukmdorning cheklanmagan hokimiyati"
+      ],
+      [
+       "Puritanlar",
+       "cherkovni soddalashtirish tarafdorlari"
+      ],
+      [
+       "Konstitutsiyaviy monarxiya",
+       "qonun bilan cheklangan monarxiya"
+      ]
+     ],
+     "dates": [
+      [
+       "1588-yil",
+       "\"Yengilmas armada\" mag'lubiyati"
+      ],
+      [
+       "1640-yil",
+       "inqilob boshlanishi"
+      ],
+      [
+       "1649-yil",
+       "Karl I qatli, respublika"
+      ],
+      [
+       "1688-yil",
+       "\"Shonli inqilob\""
+      ]
+     ],
+     "people": [
+      [
+       "Yelizaveta I",
+       "Tyudorlarning so'nggi qirolichasi"
+      ],
+      [
+       "Karl I",
+       "qatl etilgan ingliz qiroli"
+      ],
+      [
+       "Oliver Kromvel",
+       "parlament sarkardasi, lord-protektor"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Yengilmas armada\" 1588-yilda mag'lub bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Yelizaveta I davrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kavalerlar parlament tarafdorlari edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular qirol tarafida bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Karl I 1649-yilda qatl etilgan.",
+       "answer": "To'g'ri",
+       "explain": "Keyin respublika e'lon qilindi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Shonli inqilob\"dan keyin qirol cheklanmagan hokimiyat oldi.",
+       "answer": "Noto'g'ri",
+       "explain": "Hokimiyati parlament tomonidan cheklandi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1653–1658-yillarda Angliyani protektor sifatida kim boshqargan?",
+       "options": [
+        "Oliver Kromvel",
+        "Karl II",
+        "Yakov II",
+        "Villem van Oranye"
+       ],
+       "answer": 0,
+       "explain": "Parlament armiyasi sarkardasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Uzoq muddatli parlament\" qachon yig'ilgan?",
+       "options": [
+        "1603-yil",
+        "1660-yil",
+        "1688-yil",
+        "1640-yil"
+       ],
+       "answer": 3,
+       "explain": "Inqilob boshlanishi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tyudorlardan keyin qaysi sulola taxtga keldi?",
+       "options": [
+        "Gannoverlar",
+        "Yorklar",
+        "Vindzorlar",
+        "Styuartlar"
+       ],
+       "answer": 3,
+       "explain": "1603-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1688-yilda qaysi qirol ag'darildi?",
+       "options": [
+        "Karl I",
+        "Yakov II",
+        "Karl II",
+        "Genrix VIII"
+       ],
+       "answer": 1,
+       "explain": "U katoliklikni tiklamoqchi edi."
+      }
+     ],
+     "pages": "26–30",
+     "id": "9-jahon-5"
+    },
+    {
+     "n": 6,
+     "title": "Buyuk Britaniya: imperiya quyoshining porlashi",
+     "text": [
+      "## Parlament va hukumat",
+      "\"Shonli inqilob\"dan keyin hokimiyat ikki palatali parlament qo'lida jamlandi. Unda qirol huquqlarini yoqlovchi torilar va islohot tarafdori viglar bahslashardi. 1707-yilda Angliya va Shotlandiya uniya tuzib, Buyuk Britaniya paydo bo'ldi. Gannoverlik qirollar davrida parlamentda ko'pchilikni olgan partiya hukumat — Ministrlar kabinetini tuzishi odatga aylandi. Qirol taxtda o'tirar, lekin mamlakatni boshqarmasdi.",
+      "## Mustamlaka imperiyasi",
+      "Britaniyaning bosh raqibi Fransiya edi. Ispan taxti uchun urushni tugatgan Utrext sulhi (1713) unga Gibraltarni va ispan mustamlakalariga qul yetkazib berish huquqini berdi. Yetti yillik urushdan so'ng, 1763-yilda Kanada inglizlarga o'tdi, Hindistonda \"Ost Indiya\" kompaniyasi Bengaliyani egalladi. Shimoliy Amerikada 13 ta mustamlaka, Karib orollari ham inglizlarniki edi.",
+      "## Sanoat to'ntarishi",
+      "Qishloqda yer yirik mulkdorlar qo'lida to'planib, yersiz dehqonlar shaharga ishchi bo'lib bordi. Savdo va qul savdosidan katta mablag' yig'ildi. Shu sharoitda XVIII asr o'rtalarida manufakturadan mashinali fabrikaga o'tish — sanoat to'ntarishi boshlandi. U to'qimachilikdan boshlandi: 1733-yilda Jon Key to'quv mokisini takomillashtirdi, 1765-yilda Jeyms Xargrivs \"Jenni\" yigiruv mashinasini, keyin Edmund Kartrayt mexanik to'quv dastgohini yaratdi. Jeyms Uattning bug' mashinasi fabrikalarni daryodan uzoqda ham qurish imkonini berdi.",
+      "## Luddchilar",
+      "Mashinalar tufayli ishsiz qolgan yoki maoshi kamaygan ishchilar dastgohlarni buza boshladi. Ular afsonaviy Ned Ludd nomidan luddchilar deb ataldi. 1812-yilda parlament mashina buzganlik uchun o'lim jazosini belgiladi. XVIII asr oxirida Britaniya dunyoning birinchi sanoat mamlakatiga aylangan edi."
+     ],
+     "terms": [
+      [
+       "Uniya",
+       "davlatlar ittifoqi"
+      ],
+      [
+       "Fabrika",
+       "mashinalar ishlatiladigan korxona"
+      ],
+      [
+       "Luddchilar",
+       "mashinalarni buzgan ishchilar"
+      ]
+     ],
+     "dates": [
+      [
+       "1707-yil",
+       "Angliya–Shotlandiya uniyasi"
+      ],
+      [
+       "1713-yil",
+       "Utrext sulhi"
+      ],
+      [
+       "1763-yil",
+       "Kanada Britaniyaga o'tdi"
+      ],
+      [
+       "1765-yil",
+       "\"Jenni\" mashinasi"
+      ]
+     ],
+     "people": [
+      [
+       "Jeyms Xargrivs",
+       "\"Jenni\" ixtirochisi"
+      ],
+      [
+       "Edmund Kartrayt",
+       "mexanik to'quv dastgohi ixtirochisi"
+      ],
+      [
+       "Jeyms Uatt",
+       "universal bug' mashinasi yaratuvchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Buyuk Britaniya 1707-yilgi uniya bilan paydo bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Angliya va Shotlandiya birlashdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sanoat to'ntarishi metallurgiyadan boshlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "U to'qimachilikdan boshlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Luddchilar mashinalarni buzgan.",
+       "answer": "To'g'ri",
+       "explain": "Ular ishsizlikda mashinalarni ayblagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kanada 1763-yilda Fransiyaga o'tgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Aksincha, inglizlarga o'tgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Jenni\" yigiruv mashinasini kim yaratgan?",
+       "options": [
+        "Jeyms Uatt",
+        "Edmund Kartrayt",
+        "Jon Key",
+        "Jeyms Xargrivs"
+       ],
+       "answer": 3,
+       "explain": "1765-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Universal bug' mashinasini kim yaratgan?",
+       "options": [
+        "Jon Key",
+        "Jeyms Uatt",
+        "Ned Ludd",
+        "Jeyms Xargrivs"
+       ],
+       "answer": 1,
+       "explain": "Fabrika daryoga bog'liq bo'lmay qoldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Parlamentda islohot tarafdorlari qanday atalgan?",
+       "options": [
+        "Torilar",
+        "Kavalerlar",
+        "Puritanlar",
+        "Viglar"
+       ],
+       "answer": 3,
+       "explain": "Torilar esa qirol huquqlarini yoqlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sanoat to'ntarishi nima?",
+       "options": [
+        "Ishchilar qo'zg'oloni",
+        "Yerlarni bo'lib berish",
+        "Manufakturadan mashinali fabrikaga o'tish",
+        "Yangi mustamlaka ochish"
+       ],
+       "answer": 2,
+       "explain": "XVIII asr o'rtalarida boshlangan."
+      }
+     ],
+     "pages": "31–35",
+     "id": "9-jahon-6"
+    },
+    {
+     "n": 7,
+     "title": "“Davlat – bu men!”: Fransiyada mutlaq monarxiya",
+     "text": [
+      "## Absolyutizmning mustahkamlanishi",
+      "Genrix IV davrida Fransiya iqtisodiyoti tiklandi: soliqlar kamaytirildi, manufakturalar qo'llab-quvvatlandi. Kardinal Rishelyo birinchi ministr bo'lgan 1624–1642-yillarda mutlaq monarxiya uzil-kesil mustahkamlandi: protestant gugenotlar siyosiy mustaqilligidan ayrildi, zodagonlar isyonlari bostirildi.",
+      "## \"Qirol-Quyosh\"",
+      "Lyudovik XIV besh yoshida taxtga chiqqan, 1661-yildan esa mamlakatni birinchi ministrsiz o'zi boshqardi. Unga \"Davlat — bu men\" degan so'z nisbat beriladi. U parlament huquqlarini chekladi, san'at va me'morchilikka homiylik qildi, ammo ularni o'z shon-shuhratiga xizmat qildirdi. Saroy dabdabasi va urushlar og'ir soliqlar bilan qoplandi. Uzoq urushlar, ocharchilik va kasalliklar ko'plab odamlarning umriga zomin bo'ldi.",
+      "## Qishloq va sanoat",
+      "Fransiyada feodal munosabatlar mustahkam edi. Burjuaziya boyligini sanoatga emas, ko'pincha unvon, lavozim va yer sotib olishga sarflardi. Moliya nazoratchisi Jan Batist Kolber manufakturalarni qo'llab-quvvatladi, boj bilan ichki bozorni himoya qildi va mustamlakalarni kengaytirdi.",
+      "## XVIII asr",
+      "Fransuz kemalari Afrikadan qul, Vest Indiyadan shakar, kofe va paxta tashidi; savdo hajmi bo'yicha Fransiya Angliyadan keyin ikkinchi edi. Yetti yillik urushda (1756–1763) u Kanadani va Hindistondagi yerlarining ko'pini yo'qotdi. Ichki bojxonalar va sexlar bozor rivojiga to'siq bo'ldi. 1778-yilda Fransiya Amerikadagi mustaqillik kurashini qo'llab, Angliya bilan urushga kirdi. Tenglik va hokimiyatni cheklash g'oyalari mamlakatda inqilobga zamin tayyorladi."
+     ],
+     "terms": [
+      [
+       "Gugenotlar",
+       "fransuz protestantlari"
+      ],
+      [
+       "Proteksionizm",
+       "boj orqali ichki bozorni himoyalash"
+      ],
+      [
+       "Dvoryan",
+       "imtiyozli zodagon"
+      ]
+     ],
+     "dates": [
+      [
+       "1624–1642-yillar",
+       "Rishelyo birinchi ministr"
+      ],
+      [
+       "1661-yil",
+       "Lyudovik XIV ning yakka boshqaruvi"
+      ],
+      [
+       "1756–1763-yillar",
+       "Yetti yillik urush"
+      ],
+      [
+       "1778-yil",
+       "Fransiya–Amerika ittifoqi"
+      ]
+     ],
+     "people": [
+      [
+       "Lyudovik XIV",
+       "\"Qirol-Quyosh\" (1643–1715)"
+      ],
+      [
+       "Rishelyo",
+       "kardinal, birinchi ministr"
+      ],
+      [
+       "Jan Batist Kolber",
+       "moliya bosh nazoratchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Lyudovik XIV 1661-yildan mamlakatni birinchi ministrsiz boshqargan.",
+       "answer": "To'g'ri",
+       "explain": "Bu vazifani o'ziga oldi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gugenotlar fransuz katoliklari edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular protestantlar (kalvinistlar)."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kolber manufakturalarni qo'llab-quvvatlagan.",
+       "answer": "To'g'ri",
+       "explain": "U moliya bosh nazoratchisi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yetti yillik urush Fransiyaga Kanadani olib bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Fransiya Kanadadan ayrilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1624–1642-yillarda Fransiyaning birinchi ministri kim edi?",
+       "options": [
+        "Jan Batist Kolber",
+        "Genrix IV",
+        "Kardinal Rishelyo",
+        "Volter"
+       ],
+       "answer": 2,
+       "explain": "U absolyutizmni mustahkamladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Qirol-Quyosh\" deb kim atalgan?",
+       "options": [
+        "Lyudovik XVI",
+        "Genrix IV",
+        "Karl I",
+        "Lyudovik XIV"
+       ],
+       "answer": 3,
+       "explain": "72 yil taxtda bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fransuz burjuaziyasi boyligini ko'pincha nimaga sarflagan?",
+       "options": [
+        "Fabrikalar qurishga",
+        "Armiya tuzishga",
+        "Unvon va yer sotib olishga",
+        "Maktablar ochishga"
+       ],
+       "answer": 2,
+       "explain": "Shu sababli sanoat sekin o'sgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yetti yillik urush qaysi yillarda bo'lgan?",
+       "options": [
+        "1756–1763",
+        "1618–1648",
+        "1701–1714",
+        "1789–1799"
+       ],
+       "answer": 0,
+       "explain": "Fransiya mustamlakalarini yo'qotdi."
+      }
+     ],
+     "pages": "36–39",
+     "id": "9-jahon-7"
+    },
+    {
+     "n": 8,
+     "title": "Fransiya burjua inqilobi",
+     "text": [
+      "## Sabablari",
+      "XVIII asr oxirida Fransiya xazinasi bo'sh, qarzi ulkan edi. Aholi uch tabaqaga bo'lingan: ruhoniylar va dvoryanlar deyarli soliq to'lamas, butun yuk uchinchi tabaqa — dehqon, ishchi va burjuaziya zimmasida edi. Monteskyo, Volter va Russo tenglik va erkinlik g'oyalarini yoydi. Hosilsizlik non narxini oshirdi. Lyudovik XVI 1789-yil 5-mayda 175 yildan beri chaqirilmagan General shtatlarni yig'di.",
+      "## 1789-yil",
+      "Uchinchi tabaqa deputatlari o'zlarini Milliy majlis, keyin Ta'sis majlisi deb e'lon qildi. 14-iyulda parijliklar Bastiliya qal'a-qamoqxonasini egalladi — inqilob boshlandi. \"Inson va fuqaro huquqlari deklaratsiyasi\" qabul qilindi; inqilob shiori \"Ozodlik, Tenglik, Birodarlik\" bo'ldi. 1791-yilgi konstitutsiya qirol hokimiyatini chekladi.",
+      "## Respublika va terror",
+      "1792-yilda Avstriya va Prussiya bilan urush boshlandi. Avgustda qirol ag'darildi, sentabrda Valmi yonidagi g'alabadan so'ng Konvent respublika e'lon qildi. 1793-yil yanvarda Lyudovik XVI qatl etildi. Hokimiyat Robespyer, Danton va Marat yetakchiligidagi yakobinchilarga o'tdi, ular raqiblarini terror bilan yo'q qildi. 1794-yil iyulda Robespyerning o'zi ag'darilib, gilyotinada qatl etildi.",
+      "## Direktoriya va Napoleon",
+      "1795-yilgi konstitutsiya hokimiyatni besh kishilik Direktoriyaga berdi. Italiyadagi g'alabalari bilan mashhur bo'lgan general Napoleon Bonapart 1798-yilda Misrga yurish qildi. 1799-yil 9–10-noyabrda (18–19-bryumer) u davlat to'ntarishi qilib, Konsullikni o'rnatdi. Inqilob feodal tartiblarni tugatdi va dunyoga fuqarolar tengligi g'oyasini tarqatdi."
+     ],
+     "terms": [
+      [
+       "General shtatlar",
+       "uch tabaqa vakillari yig'ini"
+      ],
+      [
+       "Yakobinchilar",
+       "eng keskin inqilobchilar oqimi"
+      ],
+      [
+       "Terror",
+       "raqiblarni zo'ravonlik bilan qo'rqitish"
+      ],
+      [
+       "Gilyotina",
+       "boshni kesadigan qatl mexanizmi"
+      ]
+     ],
+     "dates": [
+      [
+       "1789-yil 14-iyul",
+       "Bastiliyaning olinishi"
+      ],
+      [
+       "1792-yil sentabr",
+       "respublika e'lon qilindi"
+      ],
+      [
+       "1794-yil iyul",
+       "yakobinchilar quladi"
+      ],
+      [
+       "1799-yil noyabr",
+       "Napoleon to'ntarishi"
+      ]
+     ],
+     "people": [
+      [
+       "Lyudovik XVI",
+       "qatl etilgan fransuz qiroli"
+      ],
+      [
+       "Robespyer",
+       "yakobinchilar yetakchisi"
+      ],
+      [
+       "Napoleon Bonapart",
+       "general, birinchi konsul"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Bastiliya 1789-yil 14-iyulda olingan.",
+       "answer": "To'g'ri",
+       "explain": "Bu kun Fransiya milliy bayrami."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Uchinchi tabaqa soliqdan ozod edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Soliq yuki aynan uning zimmasida edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Robespyer yakobinchilar yetakchisi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1794-yilda o'zi ham qatl etilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Direktoriya uch konsuldan iborat edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U besh direktordan iborat bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Inqilob shiori qaysi?",
+       "options": [
+        "Tinchlik, Non, Yer",
+        "Ozodlik, Tenglik, Birodarlik",
+        "Duo o'qi va ishla",
+        "Davlat — bu men"
+       ],
+       "answer": 1,
+       "explain": "Deklaratsiya g'oyalarini ifodalagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Napoleon hokimiyatga qachon keldi?",
+       "options": [
+        "1789-yil iyul",
+        "1799-yil noyabr",
+        "1793-yil yanvar",
+        "1795-yil avgust"
+       ],
+       "answer": 1,
+       "explain": "18–19-bryumer to'ntarishi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lyudovik XVI qachon qatl etildi?",
+       "options": [
+        "1793-yil yanvar",
+        "1789-yil may",
+        "1791-yil sentabr",
+        "1794-yil iyul"
+       ],
+       "answer": 0,
+       "explain": "Konvent qarori bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1792–1795-yillarda oliy qonun chiqaruvchi organ qanday atalgan?",
+       "options": [
+        "General shtatlar",
+        "Reyxstag",
+        "Konsullik",
+        "Konvent"
+       ],
+       "answer": 3,
+       "explain": "U respublikani e'lon qildi."
+      }
+     ],
+     "pages": "40–45",
+     "id": "9-jahon-8"
+    },
+    {
+     "n": 9,
+     "title": "Germaniya imperiyasidagi siyosiy-iqtisodiy jarayonlar",
+     "text": [
+      "## Tarqoq imperiya",
+      "XVI–XVIII asrlarda nemis yerlari Muqaddas Rim imperiyasi tarkibida edi. Imperator odatda Gabsburglardan saylanar, qonunchilik yig'ini reyxstag deb atalardi. O'ttiz yillik urush (1618–1648) Germaniyani vayron qildi. Uni tugatgan Vestfal sulhi tarqoqlikni mustahkamladi: imperiya 250 dan ortiq deyarli mustaqil knyazlik va shahardan iborat bo'lib qoldi, imperator hokimiyati ramziy bo'lib bordi.",
+      "## Prussiya va Saksoniya",
+      "1701-yilda Prussiya qirollik deb e'lon qilindi. \"Qirol-askar\" laqabli Fridrix Vilgelm I (1713–1740) daromadning katta qismini qattiq intizomli armiyaga sarfladi, Fridrix II davrida qo'shin 200 mingga yetdi. Saksoniya esa armiyani qisqartirib, savdo va madaniyatni rivojlantirdi: Drezden \"Elbadagi Florensiya\", Leypsig \"Kichik Parij\" deb ataldi.",
+      "## Iqtisodiy qoloqlik",
+      "Yagona bozorning yo'qligi, savdo yo'llarining Atlantikaga ko'chishi va urush talafoti Germaniyani Angliya va Gollandiyadan orqada qoldirdi. Shunga qaramay XVIII asrda manufakturalar ko'paydi: Berlin to'qimachilik markaziga aylandi, Meysenda Yevropadagi birinchi chinni manufakturasi ochildi. Leypsig va Gamburg xalqaro savdo markazlari edi.",
+      "## Tashqi ahvol",
+      "Fransiya Strasburg va Reyn bo'yidagi yerlarni egalladi. 1683-yilda nemis knyazlari va polyak qiroli Yan Sobeskiyning birlashgan qo'shini Vena yonida Usmoniylarni tor-mor qildi. 1699-yilgi Karlovits sulhi bilan Vengriyaning katta qismi va Transilvaniya Gabsburglarga o'tdi."
+     ],
+     "terms": [
+      [
+       "Reyxstag",
+       "Muqaddas Rim imperiyasi yig'ini"
+      ],
+      [
+       "Kurfyurst",
+       "imperatorni saylash huquqiga ega knyaz"
+      ],
+      [
+       "Gegemonlik",
+       "yetakchilik, hukmronlik"
+      ]
+     ],
+     "dates": [
+      [
+       "1618–1648-yillar",
+       "O'ttiz yillik urush"
+      ],
+      [
+       "1683-yil",
+       "Vena jangi"
+      ],
+      [
+       "1699-yil",
+       "Karlovits sulhi"
+      ],
+      [
+       "1701-yil",
+       "Prussiya qirolligi"
+      ]
+     ],
+     "people": [
+      [
+       "Fridrix Vilgelm I",
+       "Prussiya qiroli (1713–1740)"
+      ],
+      [
+       "Fridrix II",
+       "Prussiya qiroli (1740–1786)"
+      ],
+      [
+       "Yan Sobeskiy",
+       "Vena yonida g'alaba qozongan polyak qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Vestfal sulhi O'ttiz yillik urushni tugatgan.",
+       "answer": "To'g'ri",
+       "explain": "1648-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "XVIII asrda Germaniya yagona markazlashgan davlat edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U yuzlab knyazliklarga bo'lingan edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Meysenda Yevropadagi birinchi chinni manufakturasi ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "Saksoniyada."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Usmoniylar 1683-yilda Venani egallagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular Vena yonida yengilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Qirol-askar\" deb kim atalgan?",
+       "options": [
+        "Fridrix II",
+        "Fridrix Vilgelm I",
+        "Yan Sobeskiy",
+        "Karl V"
+       ],
+       "answer": 1,
+       "explain": "Prussiya armiyasini kuchaytirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Prussiya qachon qirollik bo'ldi?",
+       "options": [
+        "1648-yil",
+        "1683-yil",
+        "1740-yil",
+        "1701-yil"
+       ],
+       "answer": 3,
+       "explain": "Imperiya ichidagi kuchli davlat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi shahar \"Elbadagi Florensiya\" deb atalgan?",
+       "options": [
+        "Leypsig",
+        "Berlin",
+        "Gamburg",
+        "Drezden"
+       ],
+       "answer": 3,
+       "explain": "Saksoniya poytaxti."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Karlovits sulhi qachon tuzildi?",
+       "options": [
+        "1699-yil",
+        "1648-yil",
+        "1618-yil",
+        "1763-yil"
+       ],
+       "answer": 0,
+       "explain": "Usmoniylar Vengriyaning ko'p qismidan ayrildi."
+      }
+     ],
+     "pages": "46–50",
+     "id": "9-jahon-9"
+    },
+    {
+     "n": 10,
+     "title": "Rossiya — Buyuk knyazlikdan imperiya sari",
+     "text": [
+      "## Ivan Grozniy davri",
+      "XVI asr boshida rus yerlari Moskva atrofida birlashdi. 1547-yilda Ivan IV birinchi bo'lib podsho tojini kiydi. U boyarlar ta'sirini kamaytirib, dvoryanlarga tayandi, 1549-yilda tabaqalar vakillari yig'ini — Zemstvo soborini chaqirdi. 1565–1572-yillarda podsho yerlarning bir qismini oprichnina deb ajratib, raqiblarini terror bilan yo'q qildi. Shu sababli u \"Grozniy\" — dahshatli deb ataldi.",
+      "## Notinchlik va Romanovlar",
+      "1598-yilda Ryuriklar sulolasi tugadi. Boris Godunovdan keyin podsholar tez-tez almashdi, Polsha qo'shini Moskvani egalladi. 1612-yilda Kuzma Minin va Dmitriy Pojarskiy boshchiligidagi xalq lashkari shaharni ozod qildi. 1613-yilda Mixail Romanov podsho etib saylandi; uning sulolasi 1917-yilgacha hukm surdi.",
+      "## Pyotr I va imperiya",
+      "Pyotr I muntazam armiya va flot tuzdi, 1703-yilda Sankt-Peterburgga asos soldi. Shimoliy urushda (1700–1721) Shvetsiyani yengib, Rossiya Boltiqqa chiqdi. 1721-yilda Rossiya imperiya deb e'lon qilindi. XVIII asrda krepostnoy zulm kuchaydi, unga qarshi Yemelyan Pugachyov boshchiligida dehqonlar urushi (1773–1775) bo'lib o'tdi.",
+      "## Hududning kengayishi",
+      "Rossiya 1552-yilda Qozon, 1556-yilda Astraxon xonligini bosib oldi, Sibirga yurdi. 1654-yildan Ukrainaning chap qirg'og'i Rossiya tasarrufiga o'ta boshladi. 1772, 1793 va 1795-yillarda Rossiya, Prussiya va Avstriya Rech Pospolitayani bo'lib oldi.",
+      "## Madaniyat",
+      "Peterburgda Fanlar akademiyasi ochildi, 1755-yilda Mixail Lomonosov tashabbusi bilan Moskva universiteti tashkil etildi. Ivan Polzunov bug' mashinasi yaratdi, Ivan Kulibin ko'plab ixtirolar qildi. Biroq aholining ko'pi savodsiz edi va mamlakat iqtisodiyotda G'arbdan orqada edi."
+     ],
+     "terms": [
+      [
+       "Boyar",
+       "yirik merosiy yer egasi, rus zodagoni"
+      ],
+      [
+       "Oprichnina",
+       "Ivan IV ning alohida yerlari va terror siyosati"
+      ],
+      [
+       "Zemstvo sobori",
+       "tabaqalar vakillari yig'ini"
+      ],
+      [
+       "Krepostnoylik",
+       "dehqonning yerga va egasiga biriktirilishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1547-yil",
+       "Ivan IV — birinchi podsho"
+      ],
+      [
+       "1613-yil",
+       "Romanovlar sulolasi"
+      ],
+      [
+       "1700–1721-yillar",
+       "Shimoliy urush"
+      ],
+      [
+       "1721-yil",
+       "Rossiya imperiyasi"
+      ]
+     ],
+     "people": [
+      [
+       "Ivan IV Grozniy",
+       "birinchi rus podshosi"
+      ],
+      [
+       "Pyotr I",
+       "birinchi rus imperatori"
+      ],
+      [
+       "Yekaterina II",
+       "imperatritsa (1762–1796)"
+      ],
+      [
+       "Mixail Lomonosov",
+       "rus olimi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ivan IV 1547-yilda podsho tojini kiygan.",
+       "answer": "To'g'ri",
+       "explain": "Undan oldin hukmdorlar buyuk knyaz deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Romanovlar sulolasi 1613-yildan boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Mixail Romanov saylangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shimoliy urushda Shvetsiya g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "Rossiya g'alaba qozonib, Boltiqqa chiqdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Oprichnina dehqonlarga yer berish islohoti edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U raqiblarga qarshi terror quroli bo'ldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rossiya qachon imperiya deb e'lon qilindi?",
+       "options": [
+        "1547-yil",
+        "1613-yil",
+        "1721-yil",
+        "1703-yil"
+       ],
+       "answer": 2,
+       "explain": "Nishtadt sulhidan keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1773–1775-yillardagi dehqonlar urushiga kim boshchilik qilgan?",
+       "options": [
+        "Kuzma Minin",
+        "Dmitriy Pojarskiy",
+        "Yemelyan Pugachyov",
+        "Boris Godunov"
+       ],
+       "answer": 2,
+       "explain": "Yekaterina II davrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Moskva universiteti kimning tashabbusi bilan ochilgan?",
+       "options": [
+        "Ivan Kulibin",
+        "Mixail Lomonosov",
+        "Pyotr I",
+        "Ivan Polzunov"
+       ],
+       "answer": 1,
+       "explain": "1755-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qozon xonligi qachon bosib olindi?",
+       "options": [
+        "1556-yil",
+        "1552-yil",
+        "1654-yil",
+        "1721-yil"
+       ],
+       "answer": 1,
+       "explain": "Astraxon esa 1556-yilda."
+      }
+     ],
+     "pages": "51–56",
+     "id": "9-jahon-10"
+    },
+    {
+     "n": 11,
+     "title": "XVII–XVIII asrlarda Shimoliy Amerika: yangi davlatning vujudga kelishi",
+     "text": [
+      "## Ingliz mustamlakalari",
+      "1607-yilda Virjiniyada Jeymstaun, 1620-yilda Massachusetsda Plimut manzilgohlari paydo bo'ldi. Bu yerlarga puritanlar, yersiz dehqonlar va surgun qilinganlar ko'chib keldi. Hindular yevropaliklar olib kelgan kasalliklar va urushlardan qirildi. Shimolda fermer xo'jaliklari va manufakturalar, janubda esa afrikalik qullar mehnatiga asoslangan plantatsiyalar rivojlandi. XVIII asr o'rtasida umumiy til, bozor va turmush ko'chmanchilarni amerikaliklar millatiga aylantirdi.",
+      "## Mustaqillik uchun urush",
+      "Britaniya mustamlakalarga savdo cheklovlari va yangi soliqlar joriy qildi. Norozilik belgisi sifatida 1773-yilda Bostonda ingliz choyi dengizga tashlandi — \"Boston choyxo'rligi\". 1774-yilda Filadelfiyada Birinchi Qit'a kongressi yig'ildi, 1775-yilda urush boshlandi va Jorj Vashington bosh qo'mondon bo'ldi. 1776-yil 4-iyulda Tomas Jefferson yozgan Mustaqillik deklaratsiyasi qabul qilindi: unda odamlarning tengligi, yashash va erkinlik huquqi e'lon qilindi.",
+      "## G'alaba",
+      "Vashington armiyasi yomon qurollangan edi, lekin 1778-yilda Fransiya amerikaliklar bilan ittifoq tuzib, yordam berdi. 1781-yilda Yorktaunda inglizlarning asosiy qo'shini taslim bo'ldi. 1783-yilgi Parij sulhi bilan Britaniya AQSH mustaqilligini tan oldi. Bu urush ayni paytda burjua inqilobi ham edi.",
+      "## Konstitutsiya",
+      "1787-yil 17-sentabrda Filadelfiyada AQSH Konstitutsiyasi qabul qilindi. U respublika tuzumini, Kongress, prezident va Oliy sud o'rtasida hokimiyat bo'linishini belgiladi. 1789-yilda Jorj Vashington birinchi prezident etib saylandi. Olim va diplomat Benjamin Franklin yashinqaytargichni ixtiro qilgani bilan ham mashhur."
+     ],
+     "terms": [
+      [
+       "Deklaratsiya",
+       "tantanali rasmiy bayonot"
+      ],
+      [
+       "Plantatsiya",
+       "qullar ishlagan yirik ekin xo'jaligi"
+      ],
+      [
+       "Kongress",
+       "AQSH parlamenti"
+      ]
+     ],
+     "dates": [
+      [
+       "1607-yil",
+       "Jeymstaun"
+      ],
+      [
+       "1776-yil 4-iyul",
+       "Mustaqillik deklaratsiyasi"
+      ],
+      [
+       "1783-yil",
+       "Parij sulhi"
+      ],
+      [
+       "1787-yil",
+       "AQSH Konstitutsiyasi"
+      ]
+     ],
+     "people": [
+      [
+       "Jorj Vashington",
+       "bosh qo'mondon, birinchi prezident"
+      ],
+      [
+       "Tomas Jefferson",
+       "Deklaratsiya muallifi"
+      ],
+      [
+       "Benjamin Franklin",
+       "olim, diplomat"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mustaqillik deklaratsiyasi 1776-yil 4-iyulda qabul qilingan.",
+       "answer": "To'g'ri",
+       "explain": "AQSH mustaqillik kuni."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fransiya urushda Britaniyaga yordam bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "U amerikaliklarni qo'llagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Deklaratsiyaning asosiy muallifi Tomas Jefferson.",
+       "answer": "To'g'ri",
+       "explain": "U komissiyaga boshchilik qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSH Konstitutsiyasi monarxiya o'rnatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Respublika tuzumi o'rnatilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Angliyaning Amerikadagi birinchi manzilgohi qaysi?",
+       "options": [
+        "Plimut",
+        "Jeymstaun",
+        "Boston",
+        "Filadelfiya"
+       ],
+       "answer": 1,
+       "explain": "1607-yil, Virjiniya."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "AQSHning birinchi prezidenti kim?",
+       "options": [
+        "Jorj Vashington",
+        "Tomas Jefferson",
+        "Benjamin Franklin",
+        "Jeyms Medison"
+       ],
+       "answer": 0,
+       "explain": "1789-yilda saylangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Boston choyxo'rligi\" nima edi?",
+       "options": [
+        "Soliqqa qarshi choyni dengizga tashlash",
+        "Tinchlik muzokarasi",
+        "Qit'a kongressi yig'ini",
+        "Choy savdosi bayrami"
+       ],
+       "answer": 0,
+       "explain": "1773-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Britaniya AQSH mustaqilligini qachon tan oldi?",
+       "options": [
+        "1783-yil",
+        "1776-yil",
+        "1787-yil",
+        "1789-yil"
+       ],
+       "answer": 0,
+       "explain": "Parij sulhi bilan."
+      }
+     ],
+     "pages": "57–62",
+     "id": "9-jahon-11"
+    },
+    {
+     "n": 12,
+     "title": "Lotin Amerikasi mustamlakachilik zulmi ostida",
+     "text": [
+      "## Bosib olinishi",
+      "1519-yilda Ernan Kortes Meksikaga tushib, atsteklarga dushman qabilalar yordamida 1521-yilda ularning poytaxtini egalladi. Fransisko Pisarro 1530-yillarda Andlardagi inklar davlatini qulatdi. O'tochar qurol, otlar va ayniqsa yevropaliklar olib kelgan chechak kabi kasalliklar bosqinchilarga yo'l ochdi. Braziliya Portugaliyaga, qolgan yerlarning ko'pi Ispaniyaga o'tdi.",
+      "## Boshqaruv va xo'jalik",
+      "Ispan yerlarini qirol nomidan vitse-qirollar va general-kapitanlar boshqardi. Mustamlakalar faqat oltin, kumush, shakar kabi mahsulot manbai hisoblanardi: metropoliya bilan raqobat qilmasligi uchun uzum yetishtirish, ipakchilik va manufakturalar cheklandi, boshqa davlatlar bilan savdo taqiqlandi.",
+      "## Hindular va qullar",
+      "Hindular konlar va latifundiyalarda majburiy ishlatildi. Og'ir mehnat va kasalliklardan Markaziy Meksikada aholi XVI asrda o'n marta kamaydi. Ishchi kuchi yetishmagani uchun Afrikadan millionlab qullar olib kelindi; ular shakarqamish va paxta plantatsiyalarida ishladi. Jamiyatda yangi guruhlar paydo bo'ldi: metislar (yevropalik va hindu avlodi), mulatlar (yevropalik va afrikalik), sambolar (hindu va afrikalik), shuningdek Amerikada tug'ilgan yevropaliklar — kreollar.",
+      "## Ozodlik harakatlari",
+      "1511–1512-yillarda Kubada hindular qo'zg'oloniga Atuey boshchilik qildi. XVII asrda Braziliyada qochoq qullar Palmares degan erkin davlat tuzdi, u qariyb bir asr yashadi. Fransuz inqilobi ta'sirida 1791-yilda San-Domingo (Gaiti) qullari ommaviy qo'zg'olon ko'tardi. Bu Lotin Amerikasidagi mustaqillik kurashining boshlanishi edi."
+     ],
+     "terms": [
+      [
+       "Latifundiya",
+       "yirik yer mulki"
+      ],
+      [
+       "Vitse-qirol",
+       "mustamlakadagi qirol noibi"
+      ],
+      [
+       "Metropoliya",
+       "mustamlakalarga ega davlat"
+      ],
+      [
+       "Kreol",
+       "Amerikada tug'ilgan yevropalik avlodi"
+      ]
+     ],
+     "dates": [
+      [
+       "1511–1512-yillar",
+       "Atuey qo'zg'oloni"
+      ],
+      [
+       "1521-yil",
+       "atsteklar poytaxti olindi"
+      ],
+      [
+       "1791-yil",
+       "San-Domingoda qullar qo'zg'oloni"
+      ]
+     ],
+     "people": [
+      [
+       "Ernan Kortes",
+       "Meksikani bosib olgan konkistador"
+      ],
+      [
+       "Fransisko Pisarro",
+       "inklar davlatini bosib olgan konkistador"
+      ],
+      [
+       "Atuey",
+       "Kubadagi hindular yetakchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Atsteklar davlatini Kortes bosib olgan.",
+       "answer": "To'g'ri",
+       "explain": "Poytaxt 1521-yilda qulagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mustamlakalar istagan davlat bilan erkin savdo qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu metropoliya tomonidan taqiqlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Palmaresni qochoq qullar tuzgan.",
+       "answer": "To'g'ri",
+       "explain": "Braziliya hududida, XVII asrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Braziliya Ispaniya mustamlakasi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U Portugaliyaga tegishli bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Inklar davlatini kim bosib olgan?",
+       "options": [
+        "Ernan Kortes",
+        "Atuey",
+        "Fransisko Pisarro",
+        "Xristofor Kolumb"
+       ],
+       "answer": 2,
+       "explain": "1530-yillarda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yevropalik va hindu nikohidan tug'ilganlar qanday atalgan?",
+       "options": [
+        "Metis",
+        "Mulat",
+        "Sambo",
+        "Kreol"
+       ],
+       "answer": 0,
+       "explain": "Mulat — yevropalik va afrikalik avlodi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kubadagi birinchi qo'zg'olonga kim boshchilik qilgan?",
+       "options": [
+        "Pisarro",
+        "Monteskyo",
+        "Kortes",
+        "Atuey"
+       ],
+       "answer": 3,
+       "explain": "1511–1512-yillarda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1791-yilda qullar qo'zg'oloni qayerda boshlandi?",
+       "options": [
+        "Kuba",
+        "Peru",
+        "Meksika",
+        "San-Domingo (Gaiti)"
+       ],
+       "answer": 3,
+       "explain": "Fransuz inqilobi ta'sirida."
+      }
+     ],
+     "pages": "63–69",
+     "id": "9-jahon-12"
+    },
+    {
+     "n": 13,
+     "title": "Ma'rifat asri: ilm-fan va madaniyat rivoji",
+     "text": [
+      "## Ma'rifatparvarlik g'oyalari",
+      "XVIII asr Yevropa tarixiga Ma'rifat asri nomi bilan kirdi. Volter, Sharl Monteskyo, Jan Jak Russo, Deni Didro va Adam Smit inson aqli va bilimga ishondi, absolyutizm va cherkov zulmini tanqid qildi. Ular har bir insonga tabiatan yashash, erkinlik va tenglik huquqi berilgan, hokimiyat esa bo'linishi kerak deb hisobladi. Ko'plari jamiyatni inqilob emas, bilim o'zgartiradi deb ishonardi.",
+      "## Fan",
+      "Fransiyada 1751–1780-yillarda 35 jildli \"Ensiklopediya\" nashr etildi. Isaak Nyuton va Gotfrid Leybnis matematik tahlilni yaratdi, Leybnis ikkilik sanoq tizimini tasvirladi, Leonard Eyler matematikaning ko'p sohalarini rivojlantirdi. Kimyo mustaqil fanga aylandi. Fan ishlab chiqarishga kirib, texnik ixtirolarni tezlashtirdi.",
+      "## Adabiyot",
+      "Daniel Defo \"Robinzon Kruzo\"da mehnat va irodani ulug'ladi. Jonatan Svift \"Gulliverning sayohati\"da jamiyat illatlarini hajv qildi. Nemis shoiri Iogann Volfgang Gyote \"Faust\" dramasida haqiqat izlagan inson obrazini yaratdi.",
+      "## Tasviriy san'at va musiqa",
+      "Fransuz rassomlari Fransua Bushe va Antuan Vatto saroy didiga mos nafis asarlar chizdi. Iogann Sebastyan Baxning musiqasi tirikligida yetarli qadrlanmagan. Zalsburgda tug'ilgan Volfgang Amadey Motsart bolaligidan mashhur bo'ldi, \"Figaroning uylanishi\" operasi va \"Rekviyem\"ni yozdi. Lyudvig van Betxoven eshitish qobiliyatini yo'qotsa ham ijodni to'xtatmadi; \"Qahramonona\" simfoniyasini avval Napoleonga bag'ishlab, u imperator bo'lgach, fikridan qaytdi."
+     ],
+     "terms": [
+      [
+       "Ma'rifatparvarlik",
+       "bilim orqali jamiyatni o'zgartirish harakati"
+      ],
+      [
+       "Tabiiy huquq",
+       "insonga tug'ilishdan tegishli huquqlar"
+      ],
+      [
+       "Ensiklopediya",
+       "barcha sohalar bo'yicha bilimlar to'plami"
+      ]
+     ],
+     "dates": [
+      [
+       "1751–1780-yillar",
+       "\"Ensiklopediya\" nashri"
+      ],
+      [
+       "1755-yil",
+       "Moskva universiteti"
+      ],
+      [
+       "1756–1791-yillar",
+       "Motsart hayoti"
+      ]
+     ],
+     "people": [
+      [
+       "Volter",
+       "fransuz ma'rifatparvari"
+      ],
+      [
+       "Deni Didro",
+       "\"Ensiklopediya\" tashkilotchisi"
+      ],
+      [
+       "Daniel Defo",
+       "\"Robinzon Kruzo\" muallifi"
+      ],
+      [
+       "Iogann Sebastyan Bax",
+       "nemis kompozitori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "XVIII asr Ma'rifat asri deb ataladi.",
+       "answer": "To'g'ri",
+       "explain": "Aql va bilimga ishonch davri."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Ensiklopediya\" Germaniyada nashr etilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Fransiyada, 35 jildda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Betxoven kar bo'lib qolgach ham asar yozgan.",
+       "answer": "To'g'ri",
+       "explain": "U ijodini to'xtatmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Robinzon Kruzo\" muallifi Jonatan Svift.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni Daniel Defo yozgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Faust\" asarining muallifi kim?",
+       "options": [
+        "Gyote",
+        "Volter",
+        "Defo",
+        "Didro"
+       ],
+       "answer": 0,
+       "explain": "Buyuk nemis shoiri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikkilik sanoq tizimini kim tasvirlagan?",
+       "options": [
+        "Leonard Eyler",
+        "Adam Smit",
+        "Isaak Nyuton",
+        "Gotfrid Leybnis"
+       ],
+       "answer": 3,
+       "explain": "0 va 1 raqamlari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Figaroning uylanishi\" operasini kim yozgan?",
+       "options": [
+        "Bax",
+        "Betxoven",
+        "Vatto",
+        "Motsart"
+       ],
+       "answer": 3,
+       "explain": "U Zalsburgda tug'ilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi biri fransuz ma'rifatparvari?",
+       "options": [
+        "Jan Jak Russo",
+        "Adam Smit",
+        "Iogann Bax",
+        "Jonatan Svift"
+       ],
+       "answer": 0,
+       "explain": "Tenglik g'oyasi tarafdori."
+      }
+     ],
+     "pages": "70–76",
+     "id": "9-jahon-13"
+    }
+   ]
+  },
+  {
+   "title": "III bob. XVI–XVIII asrlarda Osiyo va Afrika mamlakatlari",
+   "topics": [
+    {
+     "n": 14,
+     "title": "Osiyo va Afrika mamlakatlari: an'anaviy jamiyatlarda taraqqiyot muammolari",
+     "text": [
+      "## An'anaviy jamiyat",
+      "Qishloq xo'jaligiga, urf-odat va dinga tayangan, o'zgarishlar sekin kechadigan jamiyat an'anaviy jamiyat deb ataladi. Yevropada kapitalizm shakllanayotgan paytda Osiyo va Afrikaning ko'p mamlakatlarida shunday tuzum saqlanib qoldi. Sharqda yer ko'pincha davlat mulki hisoblanar, davlat odamlar hayotini qat'iy tartibga solardi.",
+      "## Kuch nisbati qanday o'zgardi",
+      "XVI–XVIII asrlarda Xitoy, Usmoniylar, Safaviylar va Boburiylar kuchli davlatlar edi. Sharq mamlakatlari savdosining asosiy qismi o'zaro olib borilar, G'arb savdosi kichik ulushga ega edi. Biroq asta-sekin orqada qolish boshlandi. Bunga katta harbiy xarajatlar, transport va kitob chop etishning sekin rivojlanishi, \"yopiq eshiklar\" siyosati va savdo yo'llarining okeanga ko'chishi sabab bo'ldi. Yevropaliklar bosqini esa ko'p hollarda talonchilikka aylandi.",
+      "## Sharq sivilizatsiyalari",
+      "Xitoy sivilizatsiyasi konfutsiylikka tayangan: oila — kichik davlat, davlat — katta oila deb qaralgan. Yaponiya Xitoydan yozuv va boshqa yutuqlarni olgan, ammo o'ziga xos samuraylar tabaqasini yaratgan. Hindistonda insonning o'rni tug'ilgan kastasi bilan belgilangan. Islom dunyosida din ham e'tiqod, ham hayot tartibi bo'lgan; o'rta asrlarda u fan va madaniyatda Yevropadan oldinda edi.",
+      "## Afrika",
+      "Afrikaning shimolida dehqonchilik va savdo qadimdan rivojlangan. Sahroyi Kabirdan janubda davlatlar bilan birga qabila tuzumidagi xalqlar ham yashardi. Qul savdosi qit'a taraqqiyotiga og'ir zarba berdi. Sharq mamlakatlarining keyingi tarixi an'anaviy jamiyatdan sanoatga tayangan industrial jamiyatga o'tish bilan bog'liq."
+     ],
+     "terms": [
+      [
+       "An'anaviy jamiyat",
+       "qishloq xo'jaligi va urf-odatga tayangan jamiyat"
+      ],
+      [
+       "Industrial jamiyat",
+       "sanoatga asoslangan jamiyat"
+      ],
+      [
+       "Kasta",
+       "hind jamiyatidagi yopiq tabaqa"
+      ]
+     ],
+     "dates": [
+      [
+       "XVI–XVIII asrlar",
+       "Sharq imperiyalari qudrati va inqirozi"
+      ]
+     ],
+     "people": [
+      [
+       "Konfutsiy",
+       "qadimgi Xitoy mutafakkiri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "An'anaviy jamiyat asosan qishloq xo'jaligiga tayanadi.",
+       "answer": "To'g'ri",
+       "explain": "Urf-odat va din ham katta o'rin tutadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "XVI asrda Sharq mamlakatlari savdosining asosiy qismi G'arb bilan bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Asosiy savdo o'zaro edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Hindistonda jamiyat kastalarga bo'lingan.",
+       "answer": "To'g'ri",
+       "explain": "Insonning o'rni tug'ilishi bilan belgilangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Okean yo'llarining ochilishi eski karvon yo'llarini kuchaytirdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Aksincha, ularni inqirozga uchratdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xitoy jamiyati qaysi ta'limotga tayangan?",
+       "options": [
+        "Sintoizm",
+        "Konfutsiylik",
+        "Kalvinizm",
+        "Hinduiylik"
+       ],
+       "answer": 1,
+       "explain": "Oila va davlatga itoatni o'rgatadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Asosi sanoat bo'lgan jamiyat qanday ataladi?",
+       "options": [
+        "An'anaviy",
+        "Industrial",
+        "Postindustrial",
+        "Agrar"
+       ],
+       "answer": 1,
+       "explain": "Mashina jamiyati."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Samuraylar tabaqasi qaysi mamlakatga xos?",
+       "options": [
+        "Yaponiya",
+        "Xitoy",
+        "Hindiston",
+        "Eron"
+       ],
+       "answer": 0,
+       "explain": "Yapon harbiy zodagonlari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sharqning orqada qolishiga nima sabab bo'lgan?",
+       "options": [
+        "Yakkalanish siyosati",
+        "Bosma kitoblar ko'pligi",
+        "Sanoatning tez o'sishi",
+        "Aholining yo'qligi"
+       ],
+       "answer": 0,
+       "explain": "\"Yopiq eshiklar\" aloqalarni cheklagan."
+      }
+     ],
+     "pages": "78–83",
+     "id": "9-jahon-14"
+    },
+    {
+     "n": 15,
+     "title": "Xitoy: yuksalish va inqiroz orasida",
+     "text": [
+      "## Min sulolasining qulashi",
+      "XVII asr boshida Xitoyni Min sulolasi (1368–1644) boshqarardi. Amaldorlar xazinani talar, dehqonlarning yeri tortib olinar, soliqlar oshardi. Islohotchilar hokimiyatga kelgan bo'lsa-da, saroy zodagonlari ularni chetlatdi. Mamlakatni dehqonlar qo'zg'oloni qamrab oldi.",
+      "## Chin (Sin) davlati",
+      "Shimoli-sharqda manchjurlar kuchaydi. 1636-yilda ularning hukmdori Abaxay davlatiga Chin (Sin) — \"sof\" nomini berdi. 1644-yilda qo'zg'olonchilar Pekinni egallagach, manchjurlar poytaxtga kirdi va Shunchji imperator bo'ldi. Xitoylik erkaklarga itoat belgisi sifatida soch o'rish buyurildi. Keyinchalik Tayvan, Mo'g'uliston va Koshg'ar bo'ysundirildi. Sulola 1911–1912-yillardagi inqilobgacha hukm surdi.",
+      "## Xo'jalik",
+      "Dehqonlar sholidan yuqori hosil olar, paxta ekardi, ammo yerning ko'pi amaldor va yer egalariga o'tgan, ijara haqi hosilning yarmiga yetardi. Shaharlarda ipak, chinni va mato ishlab chiqarildi, suv kuchi bilan aylanadigan dastgohlar ishlatildi. XVIII asr oxirida aholi 300 millionga yetdi. Biroq texnik yangilanish sekinlashdi.",
+      "## Yevropaliklar va madaniyat",
+      "Portugal, golland va inglizlar ipak, choy va chinni olish uchun keldi. Missionerlar faoliyati va afyun savdosidan xavotirlangan hukumat 1757-yilda yevropaliklar savdosini bitta Guanchjou porti bilan chekladi. Madaniyatda tabib Li Shichjen 1900 ga yaqin dori haqidagi asar yozdi, \"G'arbga sayohat\" romani yaratildi, teatrdan keyinchalik Pekin operasi o'sib chiqdi."
+     ],
+     "terms": [
+      [
+       "Manchjurlar",
+       "shimoli-sharqdagi xalq, Chin sulolasi asoschilari"
+      ],
+      [
+       "Mandarin",
+       "xitoy yuqori amaldorining yevropacha nomi"
+      ],
+      [
+       "Izolyatsiya",
+       "mamlakatning o'zini ajratib qo'yishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1368–1644-yillar",
+       "Min sulolasi"
+      ],
+      [
+       "1636-yil",
+       "Chin davlati e'lon qilindi"
+      ],
+      [
+       "1644-yil",
+       "Pekinning egallanishi"
+      ]
+     ],
+     "people": [
+      [
+       "Abaxay",
+       "Chin davlati hukmdori"
+      ],
+      [
+       "Shunchji",
+       "Pekindagi birinchi Chin imperatori"
+      ],
+      [
+       "Li Shichjen",
+       "tabib, dorishunos olim"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Chin (Sin) sulolasiga manchjurlar asos solgan.",
+       "answer": "To'g'ri",
+       "explain": "1644-yilda Pekinni egallashgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Min sulolasi 1911-yilgacha hukm surgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 1644-yilda qulagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "XVIII asrda yevropaliklar savdosi Guanchjou bilan cheklangan.",
+       "answer": "To'g'ri",
+       "explain": "Yakkalanish siyosati."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Manchjurlar Xitoyni bosib olmagan, unga qo'shilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular uni urushlar bilan egallagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Manchjurlar davlatiga Chin nomini kim bergan?",
+       "options": [
+        "Shunchji",
+        "Li Shichjen",
+        "Konfutsiy",
+        "Abaxay"
+       ],
+       "answer": 3,
+       "explain": "1636-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Manchjurlar Pekinga qachon kirdi?",
+       "options": [
+        "1644-yil",
+        "1368-yil",
+        "1636-yil",
+        "1757-yil"
+       ],
+       "answer": 0,
+       "explain": "Min sulolasi qulagan yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dorilar haqidagi yirik asarni kim yozgan?",
+       "options": [
+        "Li Shichjen",
+        "Van Yanmin",
+        "Abaxay",
+        "Shunchji"
+       ],
+       "answer": 0,
+       "explain": "1900 ga yaqin dori tasvirlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "XVIII asr oxirida Xitoy aholisi qancha edi?",
+       "options": [
+        "30 million",
+        "300 million",
+        "100 million",
+        "700 million"
+       ],
+       "answer": 1,
+       "explain": "Yevropadagidan ko'p."
+      }
+     ],
+     "pages": "84–87",
+     "id": "9-jahon-15"
+    },
+    {
+     "n": 16,
+     "title": "Hindiston Boburiylar imperiyasi davrida",
+     "text": [
+      "## Imperiyaning tuzilishi",
+      "XVI asr boshida Hindiston tarqoq edi. 1526-yil 21-aprelda Zahiriddin Muhammad Bobur Panipat jangida Dehli sultoni Ibrohim Lo'diyni yengib, Boburiylar davlatiga asos soldi. Yevropada uni \"Buyuk Mo'g'ullar imperiyasi\" deb atashgan. 1530-yilda Bobur vafot etgach, o'g'li Humoyun taxtni afg'on Suriylarga boy berdi va faqat 1555-yilda qaytarib oldi.",
+      "## Akbarshoh islohotlari",
+      "Akbarshoh (1556–1605) imperiyani viloyatlarga bo'lib, kuchli markaziy hokimiyat yaratdi, yagona o'lchovlar va taqvim joriy etdi. Hindlarni boshqaruvga jalb qildi, musulmon bo'lmaganlardan olinadigan jizya solig'ini bekor qilib, diniy bag'rikenglikni e'lon qildi. Shohjahon davrida imperiya gullab-yashnadi, Agrada Mumtoz Mahal xotirasiga Toj Mahal maqbarasi qurildi.",
+      "## Inqiroz",
+      "Avrangzeb (1658–1707) jizyani qayta tikladi va hind ibodatxonalarini buzdirdi. Bu qo'zg'olonlarga sabab bo'lib, u vafot etgach imperiya parchalana boshladi. 1739-yilda Eron shohi Nodirshoh Dehlini taladi.",
+      "## Inglizlarning kelishi",
+      "Hindistonga avval portugallar keldi. 1600-yilda tuzilgan ingliz \"Ost Indiya\" kompaniyasi savdodan asta-sekin bosqinga o'tdi: 1757-yildagi Plessi jangidan so'ng Bengaliya uning qo'liga o'tdi. Kompaniya mahalliy aholidan yollangan sipohiylardan foydalandi. Shu davrda Hindistonda matematika va tabobat rivojlandi, shoir Mirzo Abdulqodir Bedil ijod qildi."
+     ],
+     "terms": [
+      [
+       "Jizya",
+       "musulmon bo'lmaganlardan olinadigan soliq"
+      ],
+      [
+       "Sipohiy",
+       "inglizlar yollagan mahalliy askar"
+      ],
+      [
+       "Tolerantlik",
+       "bag'rikenglik"
+      ]
+     ],
+     "dates": [
+      [
+       "1526-yil",
+       "Panipat jangi"
+      ],
+      [
+       "1556–1605-yillar",
+       "Akbarshoh hukmronligi"
+      ],
+      [
+       "1739-yil",
+       "Nodirshoh Dehlida"
+      ],
+      [
+       "1757-yil",
+       "Plessi jangi"
+      ]
+     ],
+     "people": [
+      [
+       "Zahiriddin Muhammad Bobur",
+       "Boburiylar davlati asoschisi"
+      ],
+      [
+       "Akbarshoh",
+       "islohotchi hukmdor"
+      ],
+      [
+       "Shohjahon",
+       "Toj Mahalni qurdirgan hukmdor"
+      ],
+      [
+       "Avrangzeb",
+       "jizyani tiklagan hukmdor"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Panipat jangida Bobur g'alaba qozongan.",
+       "answer": "To'g'ri",
+       "explain": "1526-yil 21-aprel."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jizyani Akbarshoh joriy etgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U bu soliqni bekor qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toj Mahalni Shohjahon qurdirgan.",
+       "answer": "To'g'ri",
+       "explain": "Xotini Mumtoz Mahal xotirasiga."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Ost Indiya\" kompaniyasi Fransiyaniki bo'lib, 1757-yilda tuzilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ingliz kompaniyasi 1600-yilda tuzilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Diniy bag'rikenglik siyosatini kim yuritgan?",
+       "options": [
+        "Akbarshoh",
+        "Avrangzeb",
+        "Nodirshoh",
+        "Ibrohim Lo'diy"
+       ],
+       "answer": 0,
+       "explain": "Hindlarni boshqaruvga jalb qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1739-yilda Dehlini kim talagan?",
+       "options": [
+        "Humoyun",
+        "Inglizlar",
+        "Nodirshoh",
+        "Portugallar"
+       ],
+       "answer": 2,
+       "explain": "Eron shohi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sipohiylar kimlar?",
+       "options": [
+        "Hind ruhoniylari",
+        "Boburiy amaldorlar",
+        "Portugal savdogarlari",
+        "Inglizlar yollagan mahalliy askarlar"
+       ],
+       "answer": 3,
+       "explain": "Ular kompaniya armiyasining asosi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Plessi jangidan keyin inglizlarga qaysi o'lka o'tdi?",
+       "options": [
+        "Bengaliya",
+        "Kashmir",
+        "Panjob",
+        "Gujarot"
+       ],
+       "answer": 0,
+       "explain": "1757-yilda."
+      }
+     ],
+     "pages": "88–93",
+     "id": "9-jahon-16"
+    },
+    {
+     "n": 17,
+     "title": "Yaponiya va Koreyada ijtimoiy-siyosiy jarayonlar",
+     "text": [
+      "## Yaponiyaning birlashishi",
+      "XVI asrda Yaponiya yirik feodallar — daymyolar urushlaridan parchalangan edi. Uni Oda Nobunaga, Toyotomi Xideyosi va Tokugava Ieyasu birlashtirdi. 1603-yilda Ieyasu syogun unvonini oldi va Edo (hozirgi Tokio)ni markaz qildi. Imperator — mikado Kiotoda taxtda o'tirar, amaldagi hokimiyat esa 1867-yilgacha Tokugava syogunlari qo'lida edi. Aholi samuray, dehqon, hunarmand va savdogar tabaqalariga bo'lingan.",
+      "## Mamlakatning yopilishi",
+      "Missionerlar mustamlakachilikka yo'l ochadi, deb qo'rqqan syogunlar 1614-yilda xristianlikni taqiqladi, so'ng portugal va ispanlarni chiqarib yubordi, yaponlarning chetga chiqishini man etdi. Faqat Nagasakida gollandlar va xitoylar bilan cheklangan savdo qoldi. Bu o'zini ajratish siyosati 200 yildan ortiq davom etdi.",
+      "## Yosimune islohotlari",
+      "Sakkizinchi syogun Yosimune (1716–1745) tejamkorlikni joriy etdi, poraxo'rlikka qarshi kurashdi, yangi sholi maydonlari ochdi va qonunlar to'plamini chiqardi. Yevropa ilmiy kitoblariga ruxsat berildi. Madaniyatda kabuki teatri rivojlandi, Matsuo Basyo uch qatorli xokku she'rlarini yozdi.",
+      "## Koreya",
+      "1592-yilda yapon qo'shini Koreyaga bostirib kirdi. Admiral Li Sun Sin floti va Xitoy yordami bilan bosqin qaytarildi. 1627 va 1636-yillarda manchjurlar hujum qildi, 1637-yilda Koreya ularning vassali bo'ldi. Qirol Yeongjo (1725–1776) soliqlarni kamaytirdi, don omborlari qurdi va og'ir qiynoqlarni taqiqladi, ammo tuzum inqirozi davom etdi."
+     ],
+     "terms": [
+      [
+       "Mikado",
+       "Yaponiya imperatorining qadimgi unvoni"
+      ],
+      [
+       "Syogun",
+       "Yaponiyaning harbiy hukmdori"
+      ],
+      [
+       "Daymyo",
+       "yirik yapon feodali"
+      ],
+      [
+       "Samuray",
+       "yapon harbiy tabaqasi vakili"
+      ]
+     ],
+     "dates": [
+      [
+       "1592-yil",
+       "Yaponiyaning Koreyaga bosqini"
+      ],
+      [
+       "1603-yil",
+       "Tokugava syogunligi"
+      ],
+      [
+       "1614-yil",
+       "xristianlik taqiqlandi"
+      ],
+      [
+       "1637-yil",
+       "Koreya vassal bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Tokugava Ieyasu",
+       "syogunlik asoschisi"
+      ],
+      [
+       "Yosimune",
+       "islohotchi syogun"
+      ],
+      [
+       "Li Sun Sin",
+       "koreys admirali"
+      ],
+      [
+       "Yeongjo",
+       "islohotchi koreys qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Yaponiyada amaldagi hokimiyat syogun qo'lida bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Mikado faqat nomigagina hukmdor edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tokugava syogunlari xristianlikni qo'llab-quvvatlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "1614-yilda taqiqlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1637-yilda Koreya manchjurlarning vassaliga aylangan.",
+       "answer": "To'g'ri",
+       "explain": "Ikkinchi bosqindan so'ng."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kabuki — koreys she'r janri.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu yapon teatri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tokugava syogunligiga kim asos solgan?",
+       "options": [
+        "Oda Nobunaga",
+        "Tokugava Ieyasu",
+        "Yosimune",
+        "Li Sun Sin"
+       ],
+       "answer": 1,
+       "explain": "1603-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yapon flotini yenggan koreys sarkardasi kim?",
+       "options": [
+        "Yeongjo",
+        "Matsuo Basyo",
+        "Toyotomi Xideyosi",
+        "Li Sun Sin"
+       ],
+       "answer": 3,
+       "explain": "1592-yildan boshlangan urushda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Syogunlar qarorgohi qaysi shahar edi?",
+       "options": [
+        "Edo",
+        "Kioto",
+        "Nagasaki",
+        "Seul"
+       ],
+       "answer": 0,
+       "explain": "Hozirgi Tokio."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yaponiya yopilgach, qaysi yevropaliklar bilan savdo qoldi?",
+       "options": [
+        "Portugallar",
+        "Ispanlar",
+        "Gollandlar",
+        "Fransuzlar"
+       ],
+       "answer": 2,
+       "explain": "Nagasaki porti orqali."
+      }
+     ],
+     "pages": "94–98",
+     "id": "9-jahon-17"
+    },
+    {
+     "n": 18,
+     "title": "Usmoniylar imperiyasi: yuksalish, inqiroz va islohot",
+     "text": [
+      "## Yuksalish",
+      "Usmoniylar davlati viloyatlarga bo'lingan, uning tayanchi qo'shin edi: yer evaziga xizmat qiladigan otliq sipohiylar va doimiy piyoda yanicharlar. 1514-yilda Salim I Chaldiron jangida Eron Safaviylarini yengdi, 1516–1517-yillarda Suriya va Misrni, Makka va Madinani bo'ysundirdi.",
+      "## Sulaymon Qonunchi",
+      "Sulaymon I (1520–1566) davrida imperiya eng qudratli pallasiga yetdi. Belgrad va Vengriyaning katta qismi egallandi, Shimoliy Afrikaning Marokashgacha bo'lgan qirg'oqlari bo'ysundirildi. 1529-yilda Vena qamal qilindi, ammo olinmadi. 1683-yilda Vena yonidagi ikkinchi mag'lubiyat burilish nuqtasi bo'ldi: shundan keyin imperiya chekina boshladi.",
+      "## Xo'jalik va qaramlik",
+      "Aholining ko'pi qishloqda yashardi. Shaharlarda mato, gilam, qurol va kulolchilik rivojlandi, lekin ishlab chiqarish qo'l mehnatiga asoslangan edi. Yevropalik savdogarlarga imtiyozlar berildi, past boj tufayli bozor chet el mollari bilan to'ldi va mahalliy hunarmandchilik zarar ko'rdi. XVIII asrda Rossiya bilan bir necha urush talafot keltirdi.",
+      "## Salim III islohotlari",
+      "1789-yilda taxtga kelgan Salim III \"Yangi tuzum\" — Nizom-i jadid islohotlarini boshladi: yevropacha qo'shin, harbiy bilim yurtlari va yangi flot tuzildi. Yirik yer egalari, ruhoniylar va yanicharlar bunga qarshi chiqdi. 1807-yilda yanicharlar sultonni ag'dardi, islohotlar to'xtadi.",
+      "## Madaniyat",
+      "XVI asrning buyuk me'mori Sinon Istanbuldagi Sulaymoniya masjidi kabi yuzlab binolar qurdi. Kotib Chalabiy ilmiy asarlar, Avliyo Chalabiy esa mashhur \"Sayohatnoma\"ni yozdi."
+     ],
+     "terms": [
+      [
+       "Yanichar",
+       "usmoniylarning doimiy piyoda askari"
+      ],
+      [
+       "Sanjoq",
+       "viloyat ichidagi okrug"
+      ],
+      [
+       "Nizom-i jadid",
+       "Salim III ning \"Yangi tuzum\" islohotlari"
+      ]
+     ],
+     "dates": [
+      [
+       "1514-yil",
+       "Chaldiron jangi"
+      ],
+      [
+       "1517-yil",
+       "Qohiraning olinishi"
+      ],
+      [
+       "1683-yil",
+       "Vena yonidagi mag'lubiyat"
+      ],
+      [
+       "1789-yil",
+       "Salim III taxtda"
+      ]
+     ],
+     "people": [
+      [
+       "Salim I",
+       "Suriya va Misrni bosib olgan sulton"
+      ],
+      [
+       "Sulaymon I Qonunchi",
+       "imperiya cho'qqisi davri sultoni"
+      ],
+      [
+       "Sinon",
+       "buyuk me'mor"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Misr Salim I davrida bo'ysundirilgan.",
+       "answer": "To'g'ri",
+       "explain": "1517-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Usmoniylar 1529-yilda Venani egallagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Qamal muvaffaqiyatsiz tugagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Salim III islohotlari \"Nizom-i jadid\" deb atalgan.",
+       "answer": "To'g'ri",
+       "explain": "\"Yangi tuzum\" degani."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yanicharlar islohotlarni qo'llab-quvvatlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular sultonni ag'dargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Imperiya qaysi sulton davrida eng qudratli bo'lgan?",
+       "options": [
+        "Sulaymon I",
+        "Salim III",
+        "Salim I",
+        "Abbos I"
+       ],
+       "answer": 0,
+       "explain": "Qonunchi, 1520–1566."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Chaldiron jangida kimlar yengilgan?",
+       "options": [
+        "Mamluklar",
+        "Safaviylar",
+        "Vengerlar",
+        "Ruslar"
+       ],
+       "answer": 1,
+       "explain": "1514-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Istanbuldagi Sulaymoniya masjidini kim qurgan?",
+       "options": [
+        "Kotib Chalabiy",
+        "Behzod",
+        "Avliyo Chalabiy",
+        "Sinon"
+       ],
+       "answer": 3,
+       "explain": "XVI asr me'mori."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yanicharlar kimlar?",
+       "options": [
+        "Dengiz savdogarlari",
+        "Doimiy piyoda qo'shin",
+        "Viloyat hokimlari",
+        "Ruhoniylar"
+       ],
+       "answer": 1,
+       "explain": "Sipohiylar esa otliq edi."
+      }
+     ],
+     "pages": "99–103",
+     "id": "9-jahon-18"
+    },
+    {
+     "n": 19,
+     "title": "Eron rivojlanish va qaramlik arafasida",
+     "text": [
+      "## Safaviylar",
+      "XV asr oxirida Eron mustaqil hududlarga bo'linib ketgan edi. Ismoil Safaviy 1501-yilda Tabrizni egallab, o'zini shoh deb e'lon qildi. Shialik davlat diniga aylandi. U meros bo'lib o'tadigan suyurg'ol yerlari o'rniga xizmat evaziga vaqtincha beriladigan tiyulni kengaytirdi.",
+      "## Shoh Abbos I",
+      "Abbos I (1587–1629) davrida davlat eng kuchli bo'ldi. U doimiy qo'shin tuzdi, Usmoniylardan Iroq, Ozarbayjon va Kavkazortini tortib oldi, poytaxtni Isfahonga ko'chirdi. Soliqlar kamaydi, karvonsaroylar va yo'llar qurildi, savdo gullab-yashnadi.",
+      "## Inqiroz va Nodirshoh",
+      "XVIII asr boshida soliqlar oshib, dehqonlar qashshoqlashdi. 1722-yilda afg'onlar Mir Mahmud boshchiligida Isfahonni egalladi. Ularga qarshi kurashga afshar qabilasidan chiqqan sarkarda Nodir boshchilik qildi. U afg'on va turklarni quvib, 1736-yilda shoh bo'ldi, Hindiston, Xiva va Buxoroga yurishlar qildi. 1747-yilda fitnachilar uni o'ldirgach, ulkan imperiya parchalandi.",
+      "## Qojarlar",
+      "Zand va qojar qabilalari kurashidan so'ng 1796-yilda qojar Og'a Muhammad shoh bo'ldi, Tehron poytaxtga aylandi. Qojarlar 1925-yilgacha hukm surdi.",
+      "## Yevropaliklar va madaniyat",
+      "1507-yilda portugallar Hurmuz orolini egalladi. XVII asrda ingliz va golland \"Ost Indiya\" kompaniyalari faktoriyalar ochdi, kumush chetga oqib ketdi, mahalliy hunarmandchilik raqobatdan zarar ko'rdi. Eron Angliya, Fransiya va Rossiya raqobati maydoniga aylandi. Isfahonda Shoh masjidi va Chexel Sutun saroyi qurildi, miniatura san'ati yuksaldi; unga Kamoliddin Behzod maktabi kuchli ta'sir ko'rsatdi."
+     ],
+     "terms": [
+      [
+       "Suyurg'ol",
+       "meros bo'lib o'tadigan yer in'omi"
+      ],
+      [
+       "Tiyul",
+       "xizmat evaziga vaqtincha beriladigan yer"
+      ],
+      [
+       "Faktoriya",
+       "savdogarlarning chet eldagi savdo maskani"
+      ]
+     ],
+     "dates": [
+      [
+       "1587–1629-yillar",
+       "Shoh Abbos I hukmronligi"
+      ],
+      [
+       "1722-yil",
+       "afg'onlar istilosi"
+      ],
+      [
+       "1736–1747-yillar",
+       "Nodirshoh hukmronligi"
+      ],
+      [
+       "1796-yil",
+       "qojarlar sulolasi"
+      ]
+     ],
+     "people": [
+      [
+       "Ismoil I Safaviy",
+       "Safaviylar davlati asoschisi"
+      ],
+      [
+       "Shoh Abbos I",
+       "islohotchi va sarkarda hukmdor"
+      ],
+      [
+       "Nodirshoh",
+       "afshariylar sulolasi asoschisi"
+      ],
+      [
+       "Kamoliddin Behzod",
+       "Hirot miniatura maktabi ustasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Safaviylar davrida shialik davlat dini bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Ismoil I joriy etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shoh Abbos I poytaxtni Tehronga ko'chirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Isfahonni poytaxt qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nodirshoh afshar qabilasidan chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "1736-yilda shoh bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qojarlar 1747-yilgacha hukm surgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular 1796–1925-yillarda hukmron edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Safaviylar davlatiga kim asos solgan?",
+       "options": [
+        "Abbos I",
+        "Nodirshoh",
+        "Og'a Muhammad",
+        "Ismoil I"
+       ],
+       "answer": 3,
+       "explain": "Tabrizda shoh deb e'lon qilingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1722-yilda Isfahonni kimlar egalladi?",
+       "options": [
+        "Afg'onlar",
+        "Turklar",
+        "Ruslar",
+        "Inglizlar"
+       ],
+       "answer": 0,
+       "explain": "Mir Mahmud boshchiligida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qojarlar poytaxti qaysi shahar edi?",
+       "options": [
+        "Isfahon",
+        "Tehron",
+        "Tabriz",
+        "Sheroz"
+       ],
+       "answer": 1,
+       "explain": "Hozir ham poytaxt."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1507-yilda Hurmuzni kimlar egallagan?",
+       "options": [
+        "Gollandlar",
+        "Fransuzlar",
+        "Inglizlar",
+        "Portugallar"
+       ],
+       "answer": 3,
+       "explain": "Fors ko'rfaziga birinchi bo'lib kelishgan."
+      }
+     ],
+     "pages": "104–107",
+     "id": "9-jahon-19"
+    },
+    {
+     "n": 20,
+     "title": "Afrika: mustamlakachilikning boshlanishi",
+     "text": [
+      "## Shimoliy Afrika",
+      "XVI asrda Shimoliy Afrikaning ko'p qismi Usmoniylarga o'tdi. 1517-yilda Salim I Qohirani egalladi, ammo mamluk zodagonlari yer va ta'sirini saqlab qoldi. 1798-yilda Napoleon qo'shini Misrga bostirib kirdi, Qohiradagi Al-Azhar masjidi qarshilik markaziga aylandi. Jazoirda dengizchi Xayriddin Barbarossa turklar yordamida ispanlarni siqib chiqardi. Tunis 1574-yilda bosib olindi, XVIII asr boshidan uni husayniylar sulolasi boshqardi.",
+      "## Marokash va Sudan",
+      "Marokash mustaqilligini saqladi. Sulton Ahmad al-Mansur savdo va diplomatiyani rivojlantirdi, Mulay Ismoil 55 yil hukmronlik qilib, mamlakatni kuchaytirdi. Sudanda Sennar va Darfur sultonliklari, shimoli-sharqda esa mustaqil Efiopiya mavjud edi.",
+      "## Tropik va Janubiy Afrika",
+      "Sahroyi Kabirdan janubda davlatlar bilan bir qatorda qabila tuzumidagi xalqlar yashardi. XV asrdan portugallar g'arbiy qirg'oqqa o'rnashdi. Ular sohil qismlarini olib ketiladigan \"mol\" nomi bilan atashgan: \"Fil suyagi qirg'og'i\", \"Oltin qirg'oq\", \"Qul qirg'og'i\".",
+      "## Qul savdosi",
+      "Amerikadagi plantatsiyalar ishchi kuchi talab qilgani sayin odam savdosi o'sdi. Unda Portugaliyadan keyin Gollandiya, Angliya va Fransiya ham qatnashdi. Tarixchilar hisobicha, Atlantika okeani orqali 12 milliondan ortiq afrikalik olib ketilgan, millionlab odam yo'lda va urushlarda halok bo'lgan. Qit'a eng yosh va kuchli aholisini yo'qotdi, qabilalar o'rtasidagi urushlar kuchaydi. Savdo maskanlari — faktoriyalar keyinchalik mustamlakachilikning tayanch nuqtalariga aylandi."
+     ],
+     "terms": [
+      [
+       "Mamluklar",
+       "Misrdagi harbiy zodagonlar"
+      ],
+      [
+       "Korsar",
+       "dengiz qaroqchisi"
+      ],
+      [
+       "Negus",
+       "Efiopiya hukmdori unvoni"
+      ]
+     ],
+     "dates": [
+      [
+       "1517-yil",
+       "Misr usmoniylarga o'tdi"
+      ],
+      [
+       "1574-yil",
+       "Tunis bosib olindi"
+      ],
+      [
+       "1798-yil",
+       "Napoleonning Misrga yurishi"
+      ]
+     ],
+     "people": [
+      [
+       "Xayriddin Barbarossa",
+       "Jazoir hukmdori, dengizchi"
+      ],
+      [
+       "Ahmad al-Mansur",
+       "Marokash sultoni"
+      ],
+      [
+       "Mulay Ismoil",
+       "Marokash sultoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Marokash XVI–XVIII asrlarda mustaqilligini saqlagan.",
+       "answer": "To'g'ri",
+       "explain": "Usmoniylar uni bosib ololmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qul savdosini Afrikada birinchi bo'lib inglizlar boshlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yevropaliklardan birinchilari portugallar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Al-Azhar fransuzlarga qarshi kurash markazi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Qohirada, 1798-yildan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qul savdosi Afrika aholisi va xo'jaligiga foyda keltirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U qit'aga og'ir zarar yetkazgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jazoirni ispanlardan ozod qilishga kim boshchilik qilgan?",
+       "options": [
+        "Xayriddin Barbarossa",
+        "Mulay Ismoil",
+        "Ahmad al-Mansur",
+        "Salim III"
+       ],
+       "answer": 0,
+       "explain": "Turklar yordamida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Afrikadan qullar asosan qayerga olib ketilgan?",
+       "options": [
+        "Avstraliyaga",
+        "Xitoyga",
+        "Rossiyaga",
+        "Amerikaga"
+       ],
+       "answer": 3,
+       "explain": "Plantatsiyalarda ishlash uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tunis usmoniylarga qachon o'tdi?",
+       "options": [
+        "1517-yil",
+        "1798-yil",
+        "1504-yil",
+        "1574-yil"
+       ],
+       "answer": 3,
+       "explain": "Ispaniya bilan raqobatdan so'ng."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mulay Ismoil qaysi davlat hukmdori edi?",
+       "options": [
+        "Misr",
+        "Tunis",
+        "Efiopiya",
+        "Marokash"
+       ],
+       "answer": 3,
+       "explain": "55 yil hukmronlik qilgan."
+      }
+     ],
+     "pages": "108–113",
+     "id": "9-jahon-20"
+    }
+   ]
+  },
+  {
+   "title": "IV bob. 1800–1870-yillarda Yevropa va Amerika mamlakatlari",
+   "topics": [
+    {
+     "n": 21,
+     "title": "Buyuk Britaniyaning yuksalishi",
+     "text": [
+      "## \"Dunyo ustaxonasi\"",
+      "XIX asrning birinchi yarmida Buyuk Britaniyada sanoat to'ntarishi yakunlandi. Paxtani qayta ishlash 1820–1848-yillarda qariyb besh marta o'sdi, bug' mashinalari va metallurgiya tez rivojlandi. 1825-yilda Jorj Stefenson parovozi yuradigan birinchi jamoat temiryo'li ochildi. Britaniya jahon sanoati va savdosida birinchi o'ringa chiqib, \"dunyo ustaxonasi\" deb ataldi. 1870-yillardan AQSH va Germaniya unga yetib ola boshladi.",
+      "## Ishchilar va chartizm",
+      "Ishchilar uzoq ish kuni, kam maosh va ovoz huquqining yo'qligidan norozi edi. 1824-yilda kasaba uyushmalari — tred-yunionlarga ruxsat berildi. 1830–1840-yillarda chartistlar barcha erkaklarga saylov huquqi berilishini talab qilib, parlamentga petitsiyalar topshirdi.",
+      "## Parlament islohotlari",
+      "1832-yilgi islohot yirik sanoat shaharlariga deputatlik o'rinlarini berdi va sanoat burjuaziyasining ta'sirini oshirdi. Keyingi yili 9 yoshgacha bo'lgan bolalarning fabrikada ishlashi taqiqlandi. 1867-yilgi ikkinchi islohot shahar ishchilarining katta qismiga ovoz huquqini berdi. Hukumat quyi palata oldida javobgar bo'ldi.",
+      "## Mustamlaka imperiyasi",
+      "1805-yilda Trafalgar jangida fransuz-ispan floti yengilib, Britaniya dengizlar hukmdoriga aylandi. Birinchi afyun urushidan (1839–1842) keyin Xitoydan Gonkongni oldi, Hindistonda Sind va Panjobni bosib oldi, Yangi Zelandiyani qo'shib oldi. Aholisi asosan ko'chmanchi bo'lgan \"oq koloniyalar\" o'zini o'zi boshqarishga intildi, 1867-yilda Kanada dominion maqomini oldi. 1875-yilda Britaniya Suvaysh kanali aksiyalarining katta qismini sotib oldi."
+     ],
+     "terms": [
+      [
+       "Chartizm",
+       "ingliz ishchilarining saylov huquqi uchun harakati"
+      ],
+      [
+       "Dominion",
+       "Britaniya imperiyasidagi o'zini o'zi boshqaruvchi davlat"
+      ],
+      [
+       "Tred-yunion",
+       "ingliz kasaba uyushmasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1805-yil",
+       "Trafalgar jangi"
+      ],
+      [
+       "1825-yil",
+       "birinchi jamoat temiryo'li"
+      ],
+      [
+       "1832-yil",
+       "parlament islohoti"
+      ],
+      [
+       "1867-yil",
+       "ikkinchi islohot, Kanada — dominion"
+      ]
+     ],
+     "people": [
+      [
+       "Jorj Stefenson",
+       "parovoz va temiryo'l muhandisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "XIX asrda Britaniya \"dunyo ustaxonasi\" deb atalgan.",
+       "answer": "To'g'ri",
+       "explain": "Sanoatda birinchi o'rinda edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Trafalgar jangida fransuz floti g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "Inglizlar g'alaba qozongan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chartistlar saylov huquqini kengaytirishni talab qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu ishchilar harakati edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kanada 1867-yilda Britaniyadan butunlay ajralgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U dominion maqomini olgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi parlament islohoti qachon o'tkazildi?",
+       "options": [
+        "1805-yil",
+        "1832-yil",
+        "1825-yil",
+        "1867-yil"
+       ],
+       "answer": 1,
+       "explain": "Sanoat shaharlari o'rin oldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi temiryo'l parovozi yaratuvchisi kim?",
+       "options": [
+        "Robert Fulton",
+        "Jeyms Uatt",
+        "Charlz Dilk",
+        "Jorj Stefenson"
+       ],
+       "answer": 3,
+       "explain": "1825-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi afyun urushidan keyin inglizlarga nima o'tdi?",
+       "options": [
+        "Suvaysh",
+        "Malta",
+        "Kanada",
+        "Gonkong"
+       ],
+       "answer": 3,
+       "explain": "1842-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tred-yunion nima?",
+       "options": [
+        "Kasaba uyushmasi",
+        "Savdo kompaniyasi",
+        "Parlament palatasi",
+        "Temiryo'l idorasi"
+       ],
+       "answer": 0,
+       "explain": "Ishchilar huquqini himoya qiladi."
+      }
+     ],
+     "pages": "115–119",
+     "id": "9-jahon-21"
+    },
+    {
+     "n": 22,
+     "title": "Fransiya inqilob va imperiyalar davrida",
+     "text": [
+      "## Birinchi imperiya",
+      "1804-yilda Napoleon Bonapart imperator bo'ldi. U Fuqarolik kodeksini joriy etib, xususiy mulk va qonun oldida tenglikni mustahkamladi. 1805-yilda Austerlisda Rossiya va Avstriyani yengdi. Britaniyani savdo bilan bo'g'ish uchun qit'a qamalini e'lon qildi, 1807-yilda Rossiya Tilzit sulhi bilan unga qo'shildi.",
+      "## Qulash",
+      "1812-yilda Napoleon Rossiyaga bostirib kirdi. Borodino jangidan so'ng Moskvani egalladi, biroq chekinishga majbur bo'lib, armiyasining asosiy qismini yo'qotdi. 1813-yilda Leypsig yonidagi \"Xalqlar jangi\"da yengildi, 1814-yilda taxtdan voz kechib, Elba oroliga surgun qilindi. 1815-yilda qaytib, yuz kun hukmronlik qildi va Vaterlooda uzil-kesil yengildi. Vena kongressi (1814–1815) Yevropa xaritasini g'oliblar foydasiga o'zgartirdi, Rossiya, Avstriya va Prussiya inqiloblarga qarshi \"Muqaddas ittifoq\" tuzdi.",
+      "## Inqiloblar",
+      "Burbonlarning erkinliklarni cheklashi 1830-yil iyul inqilobiga olib keldi, taxtga Lui Filipp o'tirdi. Hosilsizlik va ishsizlik 1848-yil fevral inqilobini keltirib chiqardi: Ikkinchi respublika e'lon qilindi, barcha erkaklar ovoz huquqini oldi. Prezident etib Lui Napoleon Bonapart saylandi.",
+      "## Ikkinchi imperiya",
+      "1851-yilda Lui Napoleon to'ntarish qildi, 1852-yilda Napoleon III nomi bilan imperator bo'ldi. Sanoat, banklar va temiryo'llar o'sdi, ishchilar hayoti esa og'irligicha qoldi. 1870-yilda Prussiya bilan urushda Sedan yonida fransuz qo'shini taslim bo'ldi, imperiya quladi va respublika tiklandi. 1871-yilda Parij Kommunasi 72 kun yashadi."
+     ],
+     "terms": [
+      [
+       "Qit'a qamali",
+       "Britaniya bilan savdo qilishni taqiqlash"
+      ],
+      [
+       "Vena kongressi",
+       "Napoleondan keyingi Yevropa tartibini belgilagan yig'in"
+      ],
+      [
+       "Parij Kommunasi",
+       "1871-yilgi ishchilar hokimiyati"
+      ]
+     ],
+     "dates": [
+      [
+       "1805-yil",
+       "Austerlis jangi"
+      ],
+      [
+       "1812-yil",
+       "Rossiyaga yurish"
+      ],
+      [
+       "1815-yil",
+       "Vaterloo jangi"
+      ],
+      [
+       "1852–1870-yillar",
+       "Ikkinchi imperiya"
+      ]
+     ],
+     "people": [
+      [
+       "Napoleon I",
+       "fransuzlar imperatori"
+      ],
+      [
+       "Lui Filipp",
+       "Iyul monarxiyasi qiroli"
+      ],
+      [
+       "Napoleon III",
+       "Ikkinchi imperiya hukmdori"
+      ],
+      [
+       "Mixail Kutuzov",
+       "rus armiyasi bosh qo'mondoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Napoleon 1804-yilda imperator bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Birinchi imperiya boshlandi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vaterlooda Napoleon g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "U uzil-kesil yengilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1848-yilda Fransiyada Ikkinchi respublika e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Fevral inqilobidan so'ng."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Muqaddas ittifoq\"ni Britaniya va Fransiya tuzgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Rossiya, Avstriya va Prussiya tuzgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Xalqlar jangi\" qayerda bo'lgan?",
+       "options": [
+        "Leypsig",
+        "Borodino",
+        "Austerlis",
+        "Sedan"
+       ],
+       "answer": 0,
+       "explain": "1813-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikkinchi imperiya hukmdori kim edi?",
+       "options": [
+        "Napoleon III",
+        "Lui Filipp",
+        "Karl X",
+        "Lyudovik XVIII"
+       ],
+       "answer": 0,
+       "explain": "1852–1870-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qit'a qamali qaysi davlatga qarshi qaratilgan?",
+       "options": [
+        "Rossiya",
+        "Prussiya",
+        "Ispaniya",
+        "Buyuk Britaniya"
+       ],
+       "answer": 3,
+       "explain": "Savdoni taqiqlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1830-yil iyul inqilobidan keyin kim taxtga keldi?",
+       "options": [
+        "Karl X",
+        "Napoleon I",
+        "Lyudovik XVIII",
+        "Lui Filipp"
+       ],
+       "answer": 3,
+       "explain": "\"Iyul monarxiyasi\"."
+      }
+     ],
+     "pages": "120–125",
+     "id": "9-jahon-22"
+    },
+    {
+     "n": 23,
+     "title": "Germaniya va Italiyada mamlakatni birlashtirish uchun kurash",
+     "text": [
+      "## German ittifoqi",
+      "1815-yilda Vena kongressi qariyb 39 davlatdan iborat German ittifoqini tuzdi. Uning umumiy qonuni, armiyasi va puli yo'q edi, eng kuchli a'zolari Avstriya va Prussiya edi. Bojxona to'siqlari bozor va sanoatga xalaqit berardi.",
+      "## 1848-yil inqilobi",
+      "Iqtisodiy inqiroz va Parijdagi voqealar ta'sirida 1848-yil martda Berlinda qo'zg'olon boshlandi. Inqilob maqsadi Germaniyani birlashtirish va feodal tartiblarni tugatish edi. Qirol uni bostirdi, ammo Prussiyada konstitutsiya joriy etildi. Qishloqda pomeshchiklar yerini saqlagan holda kapitalistik xo'jalikka asta-sekin o'tildi — bu \"prusscha yo'l\" deb ataladi. Krupp va Simens kabi yirik korxonalar paydo bo'ldi.",
+      "## Bismark va birlashish",
+      "Prussiya hukumati boshlig'i Otto fon Bismark birlashishga \"temir va qon\" bilan — urushlar orqali erishdi. 1866-yilda Avstriya yengilib, Shimoliy Germaniya ittifoqi tuzildi. Fransiya ustidan g'alabadan so'ng, 1871-yil yanvarda Versalda Prussiya qiroli Vilgelm I Germaniya imperatori deb e'lon qilindi.",
+      "## Italiyaning birlashishi",
+      "Italiya mayda davlatlarga bo'lingan, shimoli Avstriyaga qaram edi. Birlashish harakati Risorjimento deb ataldi. Karbonariylar va Juzeppe Madzinining \"Yosh Italiya\" tashkiloti qo'zg'olonlari yengildi. Sardiniya bosh vaziri Kamillo Kavur Fransiya yordamida Avstriyaga qarshi kurashdi, 1860-yilda Juzeppe Garibaldi ko'ngillilari Sitsiliya va Neapolni ozod qildi. 1861-yil 17-martda Viktor Emmanuil II boshchiligida Italiya qirolligi tuzildi. 1866-yilda Venetsiya, 1870-yilda Rim qo'shildi."
+     ],
+     "terms": [
+      [
+       "Konfederatsiya",
+       "mustaqil davlatlarning erkin ittifoqi"
+      ],
+      [
+       "Yunker",
+       "Prussiyadagi yirik yer egasi"
+      ],
+      [
+       "Karbonariylar",
+       "Italiyadagi maxfiy inqilobiy jamiyat"
+      ]
+     ],
+     "dates": [
+      [
+       "1848-yil",
+       "Berlinda inqilob"
+      ],
+      [
+       "1861-yil 17-mart",
+       "Italiya qirolligi"
+      ],
+      [
+       "1866-yil",
+       "Avstriya–Prussiya urushi"
+      ],
+      [
+       "1871-yil yanvar",
+       "Germaniya imperiyasi"
+      ]
+     ],
+     "people": [
+      [
+       "Otto fon Bismark",
+       "Germaniya imperiyasining birinchi kansleri"
+      ],
+      [
+       "Vilgelm I",
+       "Germaniya imperatori"
+      ],
+      [
+       "Juzeppe Garibaldi",
+       "Italiya xalq qahramoni"
+      ],
+      [
+       "Kamillo Kavur",
+       "Italiyaning birinchi bosh vaziri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Germaniya imperiyasi 1871-yilda Versalda e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Vilgelm I imperator bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Germaniyani Avstriya birlashtirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Birlashishga Prussiya boshchilik qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Garibaldi Sitsiliya va Neapolni ozod qilgan.",
+       "answer": "To'g'ri",
+       "explain": "1860-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rim 1861-yilda Italiya tarkibiga kirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1870-yilda kirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Germaniyaning birlashishiga kim rahbarlik qilgan?",
+       "options": [
+        "Alfred Krupp",
+        "Otto fon Bismark",
+        "Kamillo Kavur",
+        "Juzeppe Madzini"
+       ],
+       "answer": 1,
+       "explain": "\"Temir kansler\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Italiyani birlashtirish harakati qanday atalgan?",
+       "options": [
+        "Konkista",
+        "Reformatsiya",
+        "Risorjimento",
+        "Chartizm"
+       ],
+       "answer": 2,
+       "explain": "\"Uyg'onish\" degani."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Yosh Italiya\" tashkilotini kim tuzgan?",
+       "options": [
+        "Juzeppe Garibaldi",
+        "Viktor Emmanuil II",
+        "Juzeppe Madzini",
+        "Kamillo Kavur"
+       ],
+       "answer": 2,
+       "explain": "Respublikachi inqilobchi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1866-yilda Prussiya kimni yengdi?",
+       "options": [
+        "Fransiyani",
+        "Rossiyani",
+        "Avstriyani",
+        "Italiyani"
+       ],
+       "answer": 2,
+       "explain": "Shimoliy Germaniya ittifoqi tuzildi."
+      }
+     ],
+     "pages": "126–130",
+     "id": "9-jahon-23"
+    },
+    {
+     "n": 24,
+     "title": "Rossiya: taraqqiyotning o'zgacha yo'li",
+     "text": [
+      "## Krepostnoylik iqtisodiyoti",
+      "XIX asr boshida Rossiyada manufaktura va krepostnoy mehnat hukmron edi. Dehqonlarning majburiy mehnati unumsiz, yo'llar yomon edi; birinchi temiryo'l Peterburg va Sarskoye Selo o'rtasida 1837-yilda ochildi. Aleksandr I davrida cheklangan islohotlar o'tkazildi, masalan, 1803-yilda pomeshchiklarga dehqonni to'lov evaziga ozod qilishga ruxsat berildi.",
+      "## Ijtimoiy harakatlar",
+      "1825-yil 14-dekabrda ilg'or zodagonlar — dekabristlar Peterburgda Senat maydoniga chiqib, samoderjaviye va krepostnoylikni tugatishni talab qildi. Qo'zg'olon bostirilib, besh kishi qatl etildi, ko'pchiligi Sibirga surgun qilindi. Keyinroq Belinskiy va Gersen inqilobiy-demokratik g'oyalarni yoydi, 1860–1870-yillarda dehqonlarga tayangan narodniklar harakati paydo bo'ldi.",
+      "## 1861-yilgi islohot",
+      "Qrim urushidagi (1853–1856) mag'lubiyat mamlakat qoloqligini ko'rsatdi. 1861-yil 19-fevralda Aleksandr II krepostnoylik huquqini bekor qildi. Dehqonlar shaxsan ozod bo'ldi, ammo yer uchun davlatga 49 yil davomida to'lov to'lashi kerak edi. Sud, maktab va armiya islohotlari ham o'tkazildi, kapitalizm tez rivojlandi.",
+      "## Tashqi siyosat va madaniyat",
+      "Rossiya Gruziyani, Ozarbayjonning shimolini, Polshaning katta qismini qo'shib oldi, 1817–1864-yillarda Kavkaz urushini olib bordi, so'ng O'rta Osiyoga bostirib kirdi. XIX asr rus madaniyati dunyoga Pushkin, Gogol, Dostoyevskiy, Tolstoy va Chaykovskiy kabi ijodkorlarni berdi."
+     ],
+     "terms": [
+      [
+       "Samoderjaviye",
+       "rus podshosining cheklanmagan hokimiyati"
+      ],
+      [
+       "Dekabristlar",
+       "1825-yil dekabr qo'zg'oloni qatnashchilari"
+      ],
+      [
+       "Narodniklar",
+       "dehqonlarga tayangan inqilobiy harakat"
+      ]
+     ],
+     "dates": [
+      [
+       "1825-yil 14-dekabr",
+       "dekabristlar qo'zg'oloni"
+      ],
+      [
+       "1853–1856-yillar",
+       "Qrim urushi"
+      ],
+      [
+       "1861-yil 19-fevral",
+       "krepostnoylik bekor qilindi"
+      ]
+     ],
+     "people": [
+      [
+       "Aleksandr I",
+       "imperator (1801–1825)"
+      ],
+      [
+       "Aleksandr II",
+       "islohotchi imperator"
+      ],
+      [
+       "Aleksandr Pushkin",
+       "buyuk rus shoiri"
+      ],
+      [
+       "Aleksandr Gersen",
+       "inqilobiy-demokrat yozuvchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Krepostnoylik 1861-yilda bekor qilingan.",
+       "answer": "To'g'ri",
+       "explain": "19-fevral manifesti bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dekabristlar qo'zg'oloni g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "U bostirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dehqonlar yer uchun 49 yil to'lov to'lashi kerak edi.",
+       "answer": "To'g'ri",
+       "explain": "Qarz davlatga qaytarilardi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rossiya Qrim urushida g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "U mag'lub bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Krepostnoylikni qaysi imperator bekor qilgan?",
+       "options": [
+        "Aleksandr I",
+        "Aleksandr II",
+        "Nikolay I",
+        "Pyotr I"
+       ],
+       "answer": 1,
+       "explain": "Islohotchi imperator."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dekabristlar qachon qo'zg'olon ko'targan?",
+       "options": [
+        "1812-yil",
+        "1837-yil",
+        "1825-yil",
+        "1861-yil"
+       ],
+       "answer": 2,
+       "explain": "14-dekabr, Senat maydoni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rossiyadagi birinchi temiryo'l qayerda qurilgan?",
+       "options": [
+        "Moskva – Peterburg",
+        "Peterburg – Sarskoye Selo",
+        "Moskva – Qozon",
+        "Kiyev – Odessa"
+       ],
+       "answer": 1,
+       "explain": "1837-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kavkaz urushi qaysi yillarda bo'lgan?",
+       "options": [
+        "1853–1856",
+        "1804–1813",
+        "1817–1864",
+        "1806–1812"
+       ],
+       "answer": 2,
+       "explain": "Tog' xalqlari uzoq qarshilik ko'rsatgan."
+      }
+     ],
+     "pages": "131–137",
+     "id": "9-jahon-24"
+    },
+    {
+     "n": 25,
+     "title": "1800–1870-yillarda AQSH: fuqarolar urushi va keyingi taraqqiyot",
+     "text": [
+      "## Hududning kengayishi",
+      "1803-yilda AQSH Fransiyadan Luizianani 15 million dollarga sotib olib, hududini ikki baravar kengaytirdi. 1845-yilda Texas qo'shildi. Meksika bilan urushdan (1846–1848) so'ng Kaliforniya va boshqa yerlar olindi, 1867-yilda Rossiyadan Alyaska 7,2 million dollarga sotib olindi. G'arbga siljish hindularni yeridan ayirdi.",
+      "## Shimol va Janub",
+      "Shimolda sanoat to'ntarishi boshlandi: 1807-yilda Robert Fulton paroxodi suzdi, kanallar va temiryo'llar qurildi, Morze telegrafi tarqaldi. Janub esa qullar mehnati bilan paxta yetishtirib, Yevropaga sotardi. Qullikni bekor qilish tarafdorlari — abolitsionistlarga Uilyam Garrison yetakchilik qildi. 1859-yilda Jon Braun qo'zg'oloni bostirildi.",
+      "## Fuqarolar urushi",
+      "1860-yilda qullikning yoyilishiga qarshi bo'lgan Avraam Linkoln prezident etib saylandi. Janubning 11 shtati ajralib, Konfederatsiya tuzdi. 1861-yil aprelda Samter fortiga hujum bilan urush boshlandi. Linkoln 1863-yil 1-yanvarda qullarni ozod qilish proklamatsiyasini e'lon qildi. Aholisi va sanoati kuchli bo'lgan Shimol 1865-yilda g'alaba qozondi. Urushda kamida 620 ming kishi halok bo'ldi.",
+      "## Urushdan keyin",
+      "1865-yilda Konstitutsiyaga kiritilgan 13-tuzatish qullikni bekor qildi. Shu yili Linkoln teatrda otib o'ldirildi. 14-tuzatish sobiq qullarga fuqarolik berdi, lekin ular yer olmadi, Janubda esa irqiy ajratish — segregatsiya shakllandi. 1869-yilda Atlantika va Tinch okeanini bog'lagan temiryo'l bitdi, AQSH tez sanoatlashdi."
+     ],
+     "terms": [
+      [
+       "Abolitsionist",
+       "qullikni bekor qilish tarafdori"
+      ],
+      [
+       "Konfederatsiya",
+       "1861-yilda ajralgan janubiy shtatlar ittifoqi"
+      ],
+      [
+       "Segregatsiya",
+       "irqiga qarab ajratish"
+      ]
+     ],
+     "dates": [
+      [
+       "1803-yil",
+       "Luiziana sotib olindi"
+      ],
+      [
+       "1861–1865-yillar",
+       "fuqarolar urushi"
+      ],
+      [
+       "1863-yil",
+       "qullarni ozod qilish proklamatsiyasi"
+      ],
+      [
+       "1867-yil",
+       "Alyaska sotib olindi"
+      ]
+     ],
+     "people": [
+      [
+       "Avraam Linkoln",
+       "AQSHning 16-prezidenti"
+      ],
+      [
+       "Jon Braun",
+       "qullikka qarshi qo'zg'olon yetakchisi"
+      ],
+      [
+       "Uilyam Garrison",
+       "\"Xaloskor\" gazetasi noshiri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Luiziana Fransiyadan sotib olingan.",
+       "answer": "To'g'ri",
+       "explain": "1803-yil, 15 million dollar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSH janubida sanoat Shimoldagidan kuchli edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Janub qullar mehnati bilan paxta yetishtirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "13-tuzatish qullikni bekor qilgan.",
+       "answer": "To'g'ri",
+       "explain": "1865-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fuqarolar urushida Konfederatsiya yengib chiqqan.",
+       "answer": "Noto'g'ri",
+       "explain": "Shimol g'alaba qozongan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fuqarolar urushi davrida AQSH prezidenti kim edi?",
+       "options": [
+        "Jorj Vashington",
+        "Avraam Linkoln",
+        "Jon Braun",
+        "Uilyam Garrison"
+       ],
+       "answer": 1,
+       "explain": "1861–1865-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qullikni bekor qilish tarafdorlari qanday atalgan?",
+       "options": [
+        "Plantatorlar",
+        "Abolitsionistlar",
+        "Luddchilar",
+        "Yunkerlar"
+       ],
+       "answer": 1,
+       "explain": "Lotincha \"bekor qilish\" so'zidan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Alyaska qaysi davlatdan sotib olingan?",
+       "options": [
+        "Fransiya",
+        "Meksika",
+        "Ispaniya",
+        "Rossiya"
+       ],
+       "answer": 3,
+       "explain": "1867-yil, 7,2 million dollar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi amaliy paroxodni kim qurgan?",
+       "options": [
+        "Semyuel Morze",
+        "Jorj Stefenson",
+        "Robert Fulton",
+        "Jon Braun"
+       ],
+       "answer": 2,
+       "explain": "1807-yilda Gudzon daryosida suzgan."
+      }
+     ],
+     "pages": "138–143",
+     "id": "9-jahon-25"
+    }
+   ]
+  },
+  {
+   "title": "V bob. 1800–1870-yillarda Osiyo va Afrika mamlakatlari",
+   "topics": [
+    {
+     "n": 26,
+     "title": "Yaponiya va Koreya: ma'rifatli boshqaruv va mustaqil taraqqiyot uchun kurash",
+     "text": [
+      "## Yaponiyaning majburan ochilishi",
+      "Yaponiya ikki asrdan ortiq vaqt yopiq yashagan edi. 1853-yilda AQSH harbiy kemalari keldi, 1854-yilda Yaponiya ikki portini ochishga majbur bo'ldi. Keyin Yevropa davlatlari ham teng bo'lmagan shartnomalar tuzdi. Syogunning zaifligi noroziliklarni kuchaytirdi.",
+      "## Meydzi islohotlari",
+      "1868-yilda syogunat ag'darilib, hokimiyat imperator Musuxitoga qaytdi. Uning davri Meydzi — \"ma'rifatli boshqaruv\" deb ataldi. Knyazliklar tugatilib, viloyatlarga gubernatorlar tayinlandi. Yer xususiy mulkka aylandi, ammo og'ir yer solig'i ko'p dehqonni ijarachiga aylantirdi. Umumiy harbiy majburiyat joriy etilib, samuraylar imtiyozini yo'qotdi. Qo'shin yevropacha qurollantirildi, lekin imperatorga sodiqlik ruhida tarbiyalandi.",
+      "## Sanoatlashish",
+      "Yagona bozor va pul birligi — iyena paydo bo'ldi. Davlat fabrikalar qurib, so'ng ularni firmalarga sotdi. Yaponiya G'arb texnikasini o'zlashtirib, milliy an'analari va mustaqilligini saqlab qoldi. U Osiyoda sanoat taraqqiyoti yo'liga kirgan birinchi davlat bo'ldi.",
+      "## Koreya",
+      "Li sulolasi boshqargan Koreyada amaldorlar zulmi, ocharchilik va dehqonlar qo'zg'olonlari kuchaydi. Hukumat G'arb missionerlari va savdogarlaridan qo'rqib, mamlakatni yanada qattiq yopdi. 1860-yillarda regent Li Xa In (tevongun) amaldorlar guruhini cheklab, soliqni barcha qatlamlarga yoydi va saroyni tikladi. Ammo iqtisodiyot isloh qilinmadi. Orqada qolgan Koreya keyinchalik Yaponiya mustamlakasiga aylandi."
+     ],
+     "terms": [
+      [
+       "Meydzi",
+       "1868-yildan boshlangan islohotlar davri"
+      ],
+      [
+       "Busido",
+       "samuraylar odob kodeksi"
+      ],
+      [
+       "Modernizatsiya",
+       "jamiyat va davlatni yangilash"
+      ]
+     ],
+     "dates": [
+      [
+       "1854-yil",
+       "Yaponiya portlari ochildi"
+      ],
+      [
+       "1868-yil",
+       "Meydzi inqilobi"
+      ]
+     ],
+     "people": [
+      [
+       "Musuxito",
+       "Meydzi davri imperatori"
+      ],
+      [
+       "Li Xa In",
+       "Koreya regenti (tevongun)"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1854-yilda Yaponiya portlarini AQSH bosimi bilan ochgan.",
+       "answer": "To'g'ri",
+       "explain": "Yopiqlik davri tugadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Meydzi islohotlari samuraylar imtiyozini kuchaytirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Umumiy harbiy majburiyat ularni tugatgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Meydzi\" \"ma'rifatli boshqaruv\" degani.",
+       "answer": "To'g'ri",
+       "explain": "Imperator Musuxito davri nomi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Koreya G'arb bilan savdoni o'zi taklif qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U mamlakatni qattiq yopgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yaponiyada syogunat qachon ag'darildi?",
+       "options": [
+        "1854-yil",
+        "1868-yil",
+        "1603-yil",
+        "1848-yil"
+       ],
+       "answer": 1,
+       "explain": "Meydzi inqilobi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yaponiyaning yagona pul birligi nima?",
+       "options": [
+        "Iyena",
+        "Yuan",
+        "Dollar",
+        "Frank"
+       ],
+       "answer": 0,
+       "explain": "Meydzi davrida joriy etilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Koreyada tevongun nomi bilan kim mashhur?",
+       "options": [
+        "Li Sun Sin",
+        "Musuxito",
+        "Li Xa In",
+        "Lin Szesyuy"
+       ],
+       "answer": 2,
+       "explain": "Regent bo'lib boshqargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Meydzi davrida viloyatlarni kimlar boshqargan?",
+       "options": [
+        "Daymyolar",
+        "Gubernatorlar",
+        "Syogunlar",
+        "Missionerlar"
+       ],
+       "answer": 1,
+       "explain": "Ularni imperator tayinlagan."
+      }
+     ],
+     "pages": "145–150",
+     "id": "9-jahon-26"
+    },
+    {
+     "n": 27,
+     "title": "Xitoy qo'zg'olon va urushlar davrida",
+     "text": [
+      "## Imperiya inqirozi",
+      "XIX asr boshida Chin (Sin) imperiyasida poraxo'rlik avj olgan, qo'shin eski qurollangan edi. 1757-yildan tashqi savdo faqat Guanchjou porti orqali olib borilardi. Inglizlar ipak va choy uchun kumush to'lashdan qutulish maqsadida Hindistondan afyun keltira boshladi. Bu aholi sog'lig'ini yemirdi va kumushni chetga oqizdi.",
+      "## Afyun urushlari",
+      "1839-yilda amaldor Lin Szesyuy Guanchjouda chet ellik savdogarlarning afyunini musodara qilib, yo'q qildi. Bunga javoban Britaniya urush boshladi (1839–1842). Nankin shartnomasiga ko'ra Xitoy Gonkongni berdi, besh portini ochdi va tovon to'ladi. Ikkinchi afyun urushida (1856–1860) Britaniya va Fransiya yana g'alaba qozonib, yangi imtiyozlar oldi.",
+      "## Taypinlar qo'zg'oloni",
+      "1850-yilda qishloq o'qituvchisi Xun Syusyuan boshchiligida ulkan dehqonlar qo'zg'oloni boshlandi. Qo'zg'olonchilar Taypin tyango — \"Buyuk farovonlik samo davlati\"ni e'lon qilib, 1853-yilda Nankinni poytaxt qildi. Ular yerni teng bo'lishni, erkak va ayollar tengligini, afyun va qimorni taqiqlashni va'da qildi. Yetakchilar nizosi va bajarilmagan va'dalar harakatni zaiflashtirdi. 1864-yilda hukumat chet elliklar yordamida Nankinni qaytarib oldi, urushda millionlab odam halok bo'ldi.",
+      "## Oqibatlar",
+      "Xitoy rasman mustaqil qolsa-da, amalda G'arb davlatlarining yarimmustamlakasiga aylandi. Shunga qaramay teatr, xattotlik va rassomlik rivojlandi."
+     ],
+     "terms": [
+      [
+       "Yopiq eshiklar siyosati",
+       "mamlakatni tashqi dunyodan ajratish"
+      ],
+      [
+       "Taypin tyango",
+       "taypinlar davlati nomi"
+      ],
+      [
+       "Yarimmustamlaka",
+       "rasman mustaqil, amalda qaram davlat"
+      ]
+     ],
+     "dates": [
+      [
+       "1839–1842-yillar",
+       "birinchi afyun urushi"
+      ],
+      [
+       "1850–1864-yillar",
+       "taypinlar qo'zg'oloni"
+      ],
+      [
+       "1856–1860-yillar",
+       "ikkinchi afyun urushi"
+      ]
+     ],
+     "people": [
+      [
+       "Lin Szesyuy",
+       "afyunga qarshi kurashgan amaldor"
+      ],
+      [
+       "Xun Syusyuan",
+       "taypinlar yetakchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Birinchi afyun urushi 1839–1842-yillarda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Britaniya g'alaba qozongan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afyunni Xitoyga asosan ruslar keltirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni inglizlar Hindistondan keltirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Taypinlar Nankinni poytaxt qilgan.",
+       "answer": "To'g'ri",
+       "explain": "1853–1864-yillarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "G'arb davlatlari taypinlarga yordam bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular Chin hukumatiga yordam bergan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Afyunni musodara qilgan xitoy amaldori kim?",
+       "options": [
+        "Lin Szesyuy",
+        "Xun Syusyuan",
+        "Li Shichjen",
+        "Abaxay"
+       ],
+       "answer": 0,
+       "explain": "Guanchjouda, 1839-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Taypinlar qo'zg'oloniga kim boshchilik qilgan?",
+       "options": [
+        "Lin Szesyuy",
+        "Shunchji",
+        "Li Xa In",
+        "Xun Syusyuan"
+       ],
+       "answer": 3,
+       "explain": "Qishloq o'qituvchisi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Taypinlar qo'zg'oloni qaysi yillarda bo'lgan?",
+       "options": [
+        "1839–1842",
+        "1856–1860",
+        "1850–1864",
+        "1826–1828"
+       ],
+       "answer": 2,
+       "explain": "XIX asrning eng yirik qo'zg'olonlaridan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1842-yilda Britaniya nimani oldi?",
+       "options": [
+        "Gonkongni",
+        "Tayvanni",
+        "Pekinni",
+        "Koreyani"
+       ],
+       "answer": 0,
+       "explain": "Nankin shartnomasi bilan."
+      }
+     ],
+     "pages": "151–156",
+     "id": "9-jahon-27"
+    },
+    {
+     "n": 28,
+     "title": "Hindistonning Buyuk Britaniya mustamlakasiga aylanishi",
+     "text": [
+      "## Mustamlaka tizimi",
+      "1849-yilda Panjob bosib olingach, butun Hindiston inglizlar nazoratiga o'tdi. Yerning bir qismini \"Ost Indiya\" kompaniyasi bevosita boshqardi, qariyb 600 knyazlik esa inglizlarga qaram hukmdorlar qo'lida qoldi. Ulkan soliqlar yig'ildi, hind matolari Yevropaga kiritilmadi, ingliz mollari esa bojsiz kirdi. Minglab to'quvchi ishsiz qoldi, Hindiston xomashyo manbai va bozorga aylandi.",
+      "## Sipohiylar qo'zg'oloni",
+      "Norozilik yerlari tortib olingan knyazlar, dehqonlar va qo'shinda yig'ildi. 1857-yilda yangi miltiq patronlariga sigir va cho'chqa yog'i surtilgan, degan xabar tarqaldi; bu hind va musulmon askarlarning diniy tuyg'ularini haqorat qilardi. Qo'zg'olonchi sipohiylar Dehlini egallab, keksa boburiy hukmdor Bahodirshoh II ni rahbar deb e'lon qildi. Jansi malikasi Lakshmi Bay jasorat bilan jang qilib halok bo'ldi. Hindistonda bu voqea mustaqillik uchun birinchi urush deb ham ataladi.",
+      "## Mag'lubiyat va natijalar",
+      "Harakatning tarqoqligi va inglizlarning yaxshi qurollangani uchun qo'zg'olon 1858–1859-yillarda bostirildi. Boburiylar sulolasi tugatildi, \"Ost Indiya\" kompaniyasining boshqaruvi bekor qilinib, Hindiston 1858-yildan bevosita ingliz taxtiga bo'ysundirildi. Knyazlarning mulkiga tegilmasligi va'da qilindi.",
+      "## Ta'lim va uyg'onish",
+      "Inglizlar o'zlariga xodim tayyorlash uchun maktablar, 1857-yilda Kalkutta, Bombay va Madrasda universitetlar ochdi. Bu yerda o'qigan hind ziyolilari keyinchalik milliy madaniyatni tiklash va ozodlik harakatiga yetakchilik qildi."
+     ],
+     "terms": [
+      [
+       "Sipohiylar",
+       "inglizlar yollagan hind askarlari"
+      ],
+      [
+       "Roja",
+       "hind knyazi"
+      ],
+      [
+       "General-gubernator",
+       "mustamlakani boshqaruvchi oliy amaldor"
+      ]
+     ],
+     "dates": [
+      [
+       "1849-yil",
+       "Panjobning bosib olinishi"
+      ],
+      [
+       "1857–1859-yillar",
+       "sipohiylar qo'zg'oloni"
+      ],
+      [
+       "1858-yil",
+       "Hindiston ingliz taxtiga bo'ysundirildi"
+      ]
+     ],
+     "people": [
+      [
+       "Bahodirshoh II",
+       "so'nggi boburiy hukmdor"
+      ],
+      [
+       "Lakshmi Bay",
+       "qo'zg'olon qahramoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sipohiylar qo'zg'oloni 1857-yilda boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Patronlar voqeasi turtki bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'zg'olondan keyin Hindiston mustaqil bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ingliz taxtiga bevosita bo'ysundirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'zg'olonchilar Bahodirshoh II ni rahbar deb e'lon qilgan.",
+       "answer": "To'g'ri",
+       "explain": "U so'nggi boburiy hukmdor edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ingliz mollari hind hunarmandlariga foyda keltirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Minglab to'quvchi ishsiz qolgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1849-yilda qaysi o'lka bosib olindi?",
+       "options": [
+        "Bengaliya",
+        "Kashmir",
+        "Sind",
+        "Panjob"
+       ],
+       "answer": 3,
+       "explain": "Mustaqil qolgan so'nggi yirik o'lka."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'zg'olonda jang qilgan Jansi malikasi kim?",
+       "options": [
+        "Lakshmi Bay",
+        "Mumtoz Mahal",
+        "Yelizaveta I",
+        "Nur Jahon"
+       ],
+       "answer": 0,
+       "explain": "Hindiston milliy qahramoni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1858-yilda nima tugatildi?",
+       "options": [
+        "Ingliz hukmronligi",
+        "\"Ost Indiya\" kompaniyasi boshqaruvi",
+        "Hind knyazliklari",
+        "Universitetlar"
+       ],
+       "answer": 1,
+       "explain": "Hokimiyat ingliz taxtiga o'tdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hindistonda dastlabki uchta universitet qachon ochildi?",
+       "options": [
+        "1857-yil",
+        "1849-yil",
+        "1757-yil",
+        "1864-yil"
+       ],
+       "answer": 0,
+       "explain": "Kalkutta, Bombay, Madras."
+      }
+     ],
+     "pages": "157–161",
+     "id": "9-jahon-28"
+    },
+    {
+     "n": 29,
+     "title": "Usmoniylar imperiyasi inqiroz va islohotlar davrida",
+     "text": [
+      "## Zaiflashuv",
+      "XIX asr boshida Usmoniylar imperiyasi chekka viloyatlarini nazorat qila olmay qoldi: Misrda 1805-yildan Muhammad Ali mustaqil siyosat yuritdi, 1830-yilda Gretsiya mustaqil bo'ldi, Fransiya esa Jazoirga bostirib kirdi.",
+      "## Mahmud II islohotlari",
+      "Sulton Mahmud II (1808–1839) 1826-yilda islohotlarga qarshi chiqqan yanicharlar qo'shinini yo'q qildi va yevropacha armiya tuza boshladi. Vazirliklar, harbiy-tibbiyot maktabi tashkil etildi, turk tilida birinchi gazeta chiqdi. Biroq 1838-yilgi ingliz-turk savdo bitimi chet el mollariga yo'l ochib, hunarmandlarni qiyin ahvolga soldi.",
+      "## Tanzimat",
+      "1839-yilda Mustafo Rashid posho tashabbusi bilan Tanzimat — tartib o'rnatish islohotlari boshlandi. Barcha fuqarolarning jon va mol daxlsizligi e'lon qilindi, yangi qonunlar, dunyoviy maktablar, telegraf va temiryo'llar paydo bo'ldi. Zodagon va ruhoniylar qarshiligi tufayli islohotlar chala qoldi.",
+      "## Qrim urushi va qaramlik",
+      "Qrim urushida (1853–1856) Usmoniylar Britaniya va Fransiya bilan birga Rossiyani yengdi. Ammo g'alaba imperiyani ularga yanada qaram qildi: chet eldan olingan qarz tez o'sdi.",
+      "## Yangi usmoniylar va madaniyat",
+      "1865-yilda konstitutsiya tarafdorlari \"Yangi usmoniylar\" maxfiy jamiyatini tuzdi. Ular orasida yozuvchi Namiq Kemal bor edi. U va Ibrohim Shinasi vatan, millat, erkinlik g'oyalarini yoydi; roman, dramaturgiya va zamonaviy teatr shakllandi."
+     ],
+     "terms": [
+      [
+       "Tanzimat",
+       "1839–1876-yillardagi islohotlar"
+      ],
+      [
+       "Konvensiya",
+       "maxsus masala bo'yicha xalqaro bitim"
+      ],
+      [
+       "Konsessiya",
+       "davlat mulkini chet el kapitaliga vaqtincha berish"
+      ]
+     ],
+     "dates": [
+      [
+       "1826-yil",
+       "yanicharlar tugatildi"
+      ],
+      [
+       "1839-yil",
+       "Tanzimat boshlandi"
+      ],
+      [
+       "1853–1856-yillar",
+       "Qrim urushi"
+      ],
+      [
+       "1865-yil",
+       "\"Yangi usmoniylar\""
+      ]
+     ],
+     "people": [
+      [
+       "Mahmud II",
+       "islohotchi sulton"
+      ],
+      [
+       "Mustafo Rashid posho",
+       "Tanzimat tashabbuskori"
+      ],
+      [
+       "Namiq Kemal",
+       "yozuvchi, ma'rifatparvar"
+      ],
+      [
+       "Ibrohim Shinasi",
+       "yozuvchi, noshir"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mahmud II yanicharlar qo'shinini tugatgan.",
+       "answer": "To'g'ri",
+       "explain": "1826-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qrim urushida Usmoniylar Rossiya tomonida bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular Rossiyaga qarshi jang qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tanzimat 1839-yilda boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "\"Tartib o'rnatish\" islohotlari."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Yangi usmoniylar\" konstitutsiyaga qarshi bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular konstitutsiya tarafdori edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tanzimat tashabbuskori kim?",
+       "options": [
+        "Namiq Kemal",
+        "Muhammad Ali",
+        "Salim III",
+        "Mustafo Rashid posho"
+       ],
+       "answer": 3,
+       "explain": "Yevropacha bilimli davlat arbobi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qrim urushi qaysi yillarda bo'lgan?",
+       "options": [
+        "1853–1856",
+        "1839–1842",
+        "1828–1829",
+        "1861–1865"
+       ],
+       "answer": 0,
+       "explain": "Parij sulhi bilan tugadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Yangi usmoniylar\" qachon tashkil topgan?",
+       "options": [
+        "1826-yil",
+        "1839-yil",
+        "1865-yil",
+        "1853-yil"
+       ],
+       "answer": 2,
+       "explain": "Istanbulda maxfiy jamiyat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vatan va millat g'oyalarini yoygan turk yozuvchisi kim?",
+       "options": [
+        "Namiq Kemal",
+        "Sinon",
+        "Kotib Chalabiy",
+        "Mahmud II"
+       ],
+       "answer": 0,
+       "explain": "U dramalar ham yozgan."
+      }
+     ],
+     "pages": "162–167",
+     "id": "9-jahon-29"
+    },
+    {
+     "n": 30,
+     "title": "G'arb mamlakatlarining Eron va Afg'onistonni egallash uchun urinishlari",
+     "text": [
+      "## Buyuk davlatlar raqobati",
+      "XIX asr boshida Eronda qojarlar hukmron edi. Uni Britaniya, Fransiya va Rossiya o'z ta'siriga olishga urindi. Rossiya va Britaniyaning Osiyodagi raqobati \"Katta o'yin\" deb ataldi.",
+      "## Rus–eron urushlari",
+      "Kavkazorti uchun boshlangan birinchi urush (1804–1813) Guliston shartnomasi bilan tugadi: Eron Gruziya, Dog'iston va Shimoliy Ozarbayjondan voz kechdi. Ikkinchi urushdan (1826–1828) keyin Turkmanchoy shartnomasiga ko'ra Yerevan va Naxichevan ham Rossiyaga o'tdi, chegara Araks daryosi bo'ylab belgilandi. Eron chet davlatlarga savdo imtiyozlari berishga majbur bo'ldi.",
+      "## Bobiylar va Amir Nizom",
+      "1844-yilda Said Ali Muhammad o'zini Bob — haqiqatga olib boradigan \"darvoza\" deb e'lon qildi va tenglik g'oyasini yoydi. 1848–1850-yillardagi bobiylar qo'zg'olonlari bostirilib, Bob 1850-yilda otib tashlandi. Birinchi vazir Amir Nizom (Amir Kabir) qo'shin, soliq va ta'limni isloh qildi, Tehronda Dor ul-funun maktabini ochdi. Saroy fitnasi oqibatida 1852-yilda o'ldirildi.",
+      "## Afg'oniston",
+      "Afg'onistonda Do'st Muhammad parchalangan mamlakatni birlashtira boshladi. Inglizlar taxtga o'zlariga bo'ysunadigan Shuja al-Mulkni qo'yish uchun 1838–1839-yillarda bostirib kirdi (birinchi ingliz–afg'on urushi, 1838–1842). Xalq qo'zg'oloni natijasida 1842-yil boshida Kobuldan chekingan ingliz kolonnasi deyarli butunlay qirildi. Do'st Muhammad taxtga qaytdi, Afg'oniston mustaqilligini saqlab qoldi."
+     ],
+     "terms": [
+      [
+       "Katta o'yin",
+       "Rossiya va Britaniyaning Osiyodagi raqobati"
+      ],
+      [
+       "Bobiylar",
+       "Eronda tenglik uchun chiqqan diniy harakat"
+      ],
+      [
+       "Sardor",
+       "afg'on harbiy boshlig'i"
+      ]
+     ],
+     "dates": [
+      [
+       "1813-yil",
+       "Guliston shartnomasi"
+      ],
+      [
+       "1828-yil",
+       "Turkmanchoy shartnomasi"
+      ],
+      [
+       "1838–1842-yillar",
+       "birinchi ingliz–afg'on urushi"
+      ],
+      [
+       "1848–1850-yillar",
+       "bobiylar qo'zg'olonlari"
+      ]
+     ],
+     "people": [
+      [
+       "Said Ali Muhammad (Bob)",
+       "bobiylar yetakchisi"
+      ],
+      [
+       "Amir Nizom",
+       "islohotchi vazir"
+      ],
+      [
+       "Do'st Muhammad",
+       "Afg'oniston amiri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Guliston shartnomasi 1813-yilda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "Birinchi rus–eron urushini tugatgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkmanchoy shartnomasi Eronga Yerevanni bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yerevan Rossiyaga o'tgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bobiylar harakatiga Said Ali Muhammad asos solgan.",
+       "answer": "To'g'ri",
+       "explain": "U o'zini Bob deb atagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Birinchi ingliz–afg'on urushi Afg'onistonni mustamlakaga aylantirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Inglizlar chekinishga majbur bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Afg'oniston hukmdori sifatida inglizlarga kim qarshi kurashgan?",
+       "options": [
+        "Shuja al-Mulk",
+        "Do'st Muhammad",
+        "Fotih Ali",
+        "Amir Nizom"
+       ],
+       "answer": 1,
+       "explain": "1842-yildan keyin taxtga qaytgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rus–ingliz raqobati qanday nomlangan?",
+       "options": [
+        "Qit'a qamali",
+        "Muqaddas ittifoq",
+        "Yopiq eshiklar",
+        "Katta o'yin"
+       ],
+       "answer": 3,
+       "explain": "Osiyo uchun raqobat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Eronda qo'shin va ta'limni isloh qilgan vazir kim?",
+       "options": [
+        "Fathxon",
+        "Amir Nizom",
+        "Said Ali Muhammad",
+        "Mustafo Rashid posho"
+       ],
+       "answer": 1,
+       "explain": "1852-yilda o'ldirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikkinchi rus–eron urushi qaysi yillarda bo'lgan?",
+       "options": [
+        "1804–1813",
+        "1838–1842",
+        "1853–1856",
+        "1826–1828"
+       ],
+       "answer": 3,
+       "explain": "Turkmanchoy sulhi bilan tugagan."
+      }
+     ],
+     "pages": "168–173",
+     "id": "9-jahon-30"
+    },
+    {
+     "n": 31,
+     "title": "Afrika: qul savdosi va mustamlakachilikning kuchayishi",
+     "text": [
+      "## Misr va Suvaysh kanali",
+      "1805-yilda Misr hokimi bo'lgan Muhammad Ali mamluklar hokimiyatini tugatdi, yevropacha armiya va flot, zavodlar, dunyoviy maktablar va birinchi arab gazetasini yaratdi. 1820–1822-yillarda Sudan bosib olindi. 1859–1869-yillarda Suvaysh kanali qazildi. U Yevropadan Osiyoga yo'lni juda qisqartirdi, ammo katta qarz Misrni Britaniya va Fransiyaga qaram qildi.",
+      "## Jazoir",
+      "1830-yilda Fransiya Jazoir shahrini egalladi. 1832-yildan qarshilikka amir Abdulqodir boshchilik qildi: u qabilalarni birlashtirib, davlat, qo'shin va soliq tizimini tuzdi. Uzoq urushdan keyin 1847-yilda taslim bo'ldi. 1848-yilda Jazoir Fransiya hududi deb e'lon qilindi.",
+      "## Qit'aning o'rganilishi",
+      "Sayohatchilar Niger, Chad ko'li, Tanganika va Viktoriya ko'llarini tadqiq qildi. Yangi ma'lumotlar yevropaliklarga xomashyo manbalarini topish va keyingi bosqinga tayyorlanishda xizmat qildi. Mustaqilligini saqlagan davlatlar qatorida Efiopiya va 1847-yilda sobiq qullar tuzgan Liberiya bor edi.",
+      "## Qul savdosi va uning tugatilishi",
+      "Abolitsionistlar harakati ta'sirida Britaniya 1807-yilda, AQSH 1808-yilda qul savdosini taqiqladi. Fransiya o'z mustamlakalarida qullikni 1848-yilda, AQSH esa 1865-yilda bekor qildi. Qariyb to'rt asrlik savdo natijasida Afrika millionlab odamini yo'qotdi, hunarmandchilik va davlatlar zaiflashdi. Quldorlikni oqlash uchun irqchilik — bir irqni boshqasidan ustun qo'yuvchi g'ayriilmiy qarash tarqatildi. Uning zarari hozirgacha seziladi."
+     ],
+     "terms": [
+      [
+       "Intervensiya",
+       "boshqa davlat ishiga zo'rlik bilan aralashish"
+      ],
+      [
+       "Rasizm",
+       "irqiy ustunlik haqidagi g'ayriilmiy qarash"
+      ],
+      [
+       "Abolitsionizm",
+       "qullikni bekor qilish harakati"
+      ]
+     ],
+     "dates": [
+      [
+       "1807-yil",
+       "Britaniya qul savdosini taqiqladi"
+      ],
+      [
+       "1830-yil",
+       "Fransiya Jazoirga bostirib kirdi"
+      ],
+      [
+       "1847-yil",
+       "Liberiya mustaqil davlat"
+      ],
+      [
+       "1869-yil",
+       "Suvaysh kanali ochildi"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad Ali",
+       "Misr hukmdori, islohotchi"
+      ],
+      [
+       "Abdulqodir",
+       "Jazoir ozodlik harakati yetakchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Suvaysh kanali 1869-yilda ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "O'rtayer va Qizil dengizlarni bog'ladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jazoirni Britaniya bosib olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Fransiya 1830-yildan boshlab bosib olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muhammad Ali Misrda armiya va ta'limni isloh qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Zavod va maktablar ochgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Liberiya fransuz mustamlakasi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U 1847-yilda mustaqil davlat bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jazoirda fransuzlarga qarshi kurashga kim boshchilik qilgan?",
+       "options": [
+        "Abdulqodir",
+        "Muhammad Ali",
+        "Mulay Ismoil",
+        "Xayriddin Barbarossa"
+       ],
+       "answer": 0,
+       "explain": "1832–1847-yillarda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Britaniya qul savdosini qachon taqiqladi?",
+       "options": [
+        "1807-yil",
+        "1848-yil",
+        "1865-yil",
+        "1830-yil"
+       ],
+       "answer": 0,
+       "explain": "Bir yildan so'ng AQSH ham taqiqladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Misr 1820–1822-yillarda qayerni bosib oldi?",
+       "options": [
+        "Tunis",
+        "Sudan",
+        "Marokash",
+        "Efiopiya"
+       ],
+       "answer": 1,
+       "explain": "Muhammad Ali qo'shinlari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rasizm nima?",
+       "options": [
+        "Qullikni bekor qilish",
+        "Savdo monopoliyasi",
+        "Bir irqni boshqasidan ustun qo'yish",
+        "Diniy islohot"
+       ],
+       "answer": 2,
+       "explain": "G'ayriilmiy va zararli qarash."
+      }
+     ],
+     "pages": "174–178",
+     "id": "9-jahon-31"
+    }
+   ]
+  }
+ ]
+}
