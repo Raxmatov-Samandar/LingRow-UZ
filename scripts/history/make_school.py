@@ -58,6 +58,7 @@ BOOKS = {
     "8-jahon": {"grade": 8, "subject": "Jahon tarixi", "source": "8-sinf «Jahon tarixi» darsligi (2024, yangi nashr)", "modules": ["g8j_1", "g8j_2", "g8j_3", "g8j_4", "g8j_5", "g8j_6", "g8j_7", "g8j_8"], "meta": "g8j_meta"},
     "9-uzb": {"grade": 9, "subject": "O'zbekiston tarixi", "source": "9-sinf «O'zbekiston tarixi» darsligi (2019, 3-nashr)", "modules": ["g9u_1", "g9u_2", "g9u_3", "g9u_4", "g9u_5", "g9u_6", "g9u_7", "g9u_8", "g9u_9"], "meta": "g9u_meta"},
     "9-jahon": {"grade": 9, "subject": "Jahon tarixi", "source": "9-sinf «Jahon tarixi» darsligi (2024, yangi nashr)", "modules": ["g9j_1", "g9j_2", "g9j_3", "g9j_4", "g9j_5", "g9j_6", "g9j_7"], "meta": "g9j_meta"},
+    "9-jahon-2019": {"grade": 9, "subject": "Jahon tarixi (2019 nashri)", "source": "9-sinf «Jahon tarixi» darsligi (2019, 4-nashr)", "modules": ["g9j19_1", "g9j19_2", "g9j19_3", "g9j19_4", "g9j19_5", "g9j19_6", "g9j19_7", "g9j19_8", "g9j19_9", "g9j19_10"], "meta": "g9j19_meta"},
     "8-uzb-2019": {"grade": 8, "subject": "O'zbekiston tarixi (2019 nashri)", "source": "8-sinf «O'zbekiston tarixi» darsligi (2019, 4-nashr)", "modules": ["g8u19_1", "g8u19_2", "g8u19_3", "g8u19_4", "g8u19_5", "g8u19_6", "g8u19_7", "g8u19_8", "g8u19_9", "g8u19_10", "g8u19_11"], "meta": "g8u19_meta"},
 }
 

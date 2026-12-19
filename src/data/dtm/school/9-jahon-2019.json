@@ -1,0 +1,5172 @@
+{
+ "book": "9-jahon-2019",
+ "grade": 9,
+ "subject": "Jahon tarixi (2019 nashri)",
+ "source": "9-sinf «Jahon tarixi» darsligi (2019, 4-nashr)",
+ "chapters": [
+  {
+   "title": "I bob. Dunyoning ijtimoiy-iqtisodiy va siyosiy manzarasi",
+   "topics": [
+    {
+     "n": 1,
+     "title": "XIX asr oxiri – XX asr boshlarida kapitalizm taraqqiyotidagi tub o'zgarishlar",
+     "text": [
+      "## Monopoliyalar davri",
+      "XIX asr oxirida erkin raqobatga asoslangan kapitalizm o'rnini monopolistik kapitalizm egalladi. Kichik korxonalar raqobatda sinib, yiriklari birlashdi: kartel, sindikat, trest va konsernlar paydo bo'ldi. Masalan, Germaniyada Reyn-Vestfaliya sindikati ko'mirning asosiy qismini nazorat qilardi.",
+      "## Moliya oligarxiyasi",
+      "Banklar ham yiriklashib, ularning kapitali sanoat kapitali bilan qo'shildi va moliya kapitali vujudga keldi. AQSHda neft \"qiroli\" Rokfeller, moliyachi Morgan va po'lat \"qiroli\" Karnegi ulkan boylik to'pladi. Ular hukumat siyosatiga ham ta'sir o'tkazardi.",
+      "## Chetga kapital chiqarish",
+      "Monopoliyalar endi tovar bilan birga kapital ham chiqara boshladi: boshqa mamlakatlarga foizli qarz berdi, arzon xomashyo va ishchi kuchi bor joylarda korxona qurdi. 1910-yilga kelib xalqaro monopoliyalar soni 100 taga yetdi va ular jahon bozorini o'zaro bo'lishdi.",
+      "## Dunyoni bo'lib olish",
+      "XIX asr oxirida yer yuzi sanoati rivojlangan davlatlar o'rtasida deyarli bo'lib olindi. Iqtisodiy qudrati oshgan, ammo mustamlakasi kam Germaniya yerlarni qayta taqsimlashni talab qildi. Raqobat qurollanish poygasini boshlab berdi. Bosqinchilikka asoslangan bunday siyosat \"imperializm\" deb ataldi.",
+      "## Oqibatlari",
+      "Monopoliyalar yangi texnikani joriy etib, mehnat unumdorligini oshirdi. Ammo ulkan hokimiyat ozchilik qo'lida to'plandi, mustamlaka urushlari kuchaydi."
+     ],
+     "terms": [
+      [
+       "Monopoliya",
+       "iqtisodning bir sohasidagi yakka hukmronlik"
+      ],
+      [
+       "Kartel",
+       "narx va bozor bo'yicha kelishgan mustaqil firmalar"
+      ],
+      [
+       "Trest",
+       "yagona boshqaruvga birlashgan korxonalar"
+      ],
+      [
+       "Imperializm",
+       "boshqa yerlarni bo'ysundirishga intilish siyosati"
+      ]
+     ],
+     "dates": [
+      [
+       "1907-yil",
+       "AQSH va Germaniya kompaniyalari elektr bozorini bo'lishdi"
+      ],
+      [
+       "1910-yil",
+       "xalqaro monopoliyalar soni 100 taga yetdi"
+      ]
+     ],
+     "people": [
+      [
+       "Rokfeller",
+       "neft magnati"
+      ],
+      [
+       "Morgan",
+       "moliyachi"
+      ],
+      [
+       "Karnegi",
+       "po'lat magnati"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Moliya kapitali bank va sanoat kapitalining qo'shilishidan paydo bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Shu asosda moliya oligarxiyasi shakllandi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Monopoliyalar faqat Germaniyada bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular barcha sanoatlashgan davlatlarda paydo bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Germaniya mustamlakalar taqsimotidan mamnun edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U qayta taqsimlashni talab qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Monopoliyalar chetga kapital ham chiqargan.",
+       "answer": "To'g'ri",
+       "explain": "Qarz berib, korxonalar qurgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "AQSHda neft \"qiroli\" deb kim atalgan?",
+       "options": [
+        "Rokfeller",
+        "Morgan",
+        "Karnegi",
+        "Ford"
+       ],
+       "answer": 0,
+       "explain": "Uning tresti neft bozorini nazorat qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi biri monopoliya shakli emas?",
+       "options": [
+        "Kartel",
+        "Trest",
+        "Sindikat",
+        "Manufaktura"
+       ],
+       "answer": 3,
+       "explain": "Manufaktura — qo'l mehnatiga asoslangan korxona."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Karnegi qaysi sohada boyigan?",
+       "options": [
+        "Po'lat",
+        "Neft",
+        "Avtomobil",
+        "Kema qurilishi"
+       ],
+       "answer": 0,
+       "explain": "U \"po'lat qiroli\" edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Anneksiya nima?",
+       "options": [
+        "Boshqa davlat hududini egallab olish",
+        "Savdo bitimi",
+        "Qarz berish",
+        "Korxonalar birlashuvi"
+       ],
+       "answer": 0,
+       "explain": "Hududni zo'rlik bilan qo'shib olish."
+      }
+     ],
+     "pages": "4–10",
+     "id": "9-jahon-2019-1"
+    },
+    {
+     "n": 2,
+     "title": "Industrial sivilizatsiya",
+     "text": [
+      "## Industrial jamiyat",
+      "XIX asrning 50–60-yillarida G'arbiy Yevropa va AQSHda sanoat to'ntarishi yakunlanib, texnika taraqqiyotini asosiy qadriyat deb biluvchi industrial sivilizatsiya qaror topdi.",
+      "## Shaharlarning o'sishi",
+      "Qishloqqa texnika kirgach, ortib qolgan ishchi kuchi shaharga ko'chdi. Zavodlar va temiryo'l markazlari atrofida shaharlar tez kengaydi, bu jarayon urbanizatsiya deyiladi. Parij aholisi 1850-yildagi 1 milliondan 1880-yilda 2 millionga yetdi. U 1853-yildan boshlab qayta qurilib, keng ko'chalar, bog'lar, suv tarmog'i va keyinroq metroga ega bo'ldi. Ko'plab odamlar boshqa mamlakatlarga ham ko'chib ketdi.",
+      "## Aristokratiya va burjuaziya",
+      "Yer egasi bo'lgan aristokratlar avvalgi hukmronligini yo'qota bordi: ular bank va kompaniyalarda ishlay boshladi, boy burjuaziya bilan qarindoshlashdi. Iqtisod va siyosatda burjuaziyaning o'rni oshdi.",
+      "## O'rta qatlam",
+      "Muhandis, shifokor, o'qituvchi, ofitser va huquqshunoslar o'rta qatlamni tashkil etdi. Ular inqilobdan ko'ra islohotni afzal ko'rgani uchun jamiyatga barqarorlik berdi.",
+      "## Ishchilar va ayollar",
+      "Malakali ishchilar yaxshi haq olardi, ammo ko'pchilik qashshoqlikda yashardi. Ish kuni 10–16 soat davom etar, ayol va bolalarga kam haq to'lanardi. Xotin-qizlar teng huquq uchun kurash boshladi. 1889-yilda ishchi partiyalarini birlashtirgan II Internatsional tuzildi, biroq ichki bo'linish tufayli 1914-yilda parchalandi."
+     ],
+     "terms": [
+      [
+       "Urbanizatsiya",
+       "shaharlar rolining ortishi"
+      ],
+      [
+       "Immigrant",
+       "boshqa davlatdan ko'chib kelgan kishi"
+      ],
+      [
+       "Migratsiya",
+       "aholining ko'chishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1853-yil",
+       "Parijni qayta qurish boshlandi"
+      ],
+      [
+       "1889-yil",
+       "II Internatsional tuzildi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Urbanizatsiya — shahar aholisi va shaharlar rolining ortishi.",
+       "answer": "To'g'ri",
+       "explain": "Sanoat o'sishi bilan bog'liq."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'rta qatlam inqiloblarni islohotdan afzal ko'rgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Aksincha, islohotni afzal ko'rgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ayollar erkaklar bilan teng haq olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularga kam haq to'langan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Parij XIX asr o'rtasidan boshlab qayta qurilgan.",
+       "answer": "To'g'ri",
+       "explain": "1853-yildan keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "II Internatsional qachon tuzilgan?",
+       "options": [
+        "1871-yil",
+        "1900-yil",
+        "1889-yil",
+        "1914-yil"
+       ],
+       "answer": 2,
+       "explain": "Ishchi partiyalari xalqaro uyushmasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1880-yilda Parij aholisi qancha edi?",
+       "options": [
+        "500 ming",
+        "2 million",
+        "5 million",
+        "10 million"
+       ],
+       "answer": 1,
+       "explain": "30 yilda ikki baravar oshgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'rta qatlamga kimlar kirgan?",
+       "options": [
+        "Yirik bankirlar",
+        "Shifokor va huquqshunoslar",
+        "Krepostnoy dehqonlar",
+        "Qirol xonadoni"
+       ],
+       "answer": 1,
+       "explain": "\"Erkin kasb\" egalari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Migratsiya nima?",
+       "options": [
+        "Shaharning o'sishi",
+        "Savdo boji",
+        "Ish tashlash",
+        "Aholining ko'chishi"
+       ],
+       "answer": 3,
+       "explain": "Mamlakat ichida yoki tashqariga."
+      }
+     ],
+     "pages": "11–15",
+     "id": "9-jahon-2019-2"
+    }
+   ]
+  },
+  {
+   "title": "II bob. G'arbiy Yevropa davlatlari XIX asr oxiri va XX asr boshlarida",
+   "topics": [
+    {
+     "n": 3,
+     "title": "Fransiya–Prussiya urushi va uning yakunlari",
+     "text": [
+      "## Urush sabablari",
+      "1860-yillar oxirida Fransiya iqtisodda Buyuk Britaniya va german davlatlaridan orqada qola boshladi, imperator Napoleon III ning obro'si tushdi. U g'alabali urush bilan hokimiyatini mustahkamlashni va Germaniyaning birlashishiga to'sqinlik qilishni o'yladi. Prussiya esa Fransiyani yengib, Germaniyani o'z atrofida birlashtirishni yakunlamoqchi edi.",
+      "## Ems depeshasi",
+      "Ispaniyada 1868-yilgi inqilobdan keyin taxt bo'sh qoldi. Unga german shahzodasining nomzodi qo'yilishi Fransiyani tashvishlantirdi. Qirol Vilgelm I nomzoddan voz kechishga rozi bo'ldi, biroq Fransiya bu kelajakda ham takrorlanmasligiga kafolat so'radi. Kansler Bismark qirolning elchi bilan suhbati haqidagi xabarni — Ems depeshasini — atayin qisqartirib, haqoratli ohangda matbuotga berdi.",
+      "## Urushning borishi",
+      "1870-yil 19-iyulda Fransiya urush e'lon qildi, ammo armiyasi tayyor emas edi. Prussiya qo'shini tez safarbar etildi va yaxshi qurollangan edi. 1–2-sentabrda Sedan yonida fransuz armiyasi qurshab olindi, Napoleon III qo'shini bilan asir tushdi. Yana bir yirik qo'shin Mets qal'asida qamalda qoldi.",
+      "## Natija",
+      "Sedan halokati Ikkinchi imperiyaning qulashiga olib keldi. Fransiya endi Germaniyaning birlashishiga to'sqinlik qila olmas edi. Mets garnizoni ham oktabr oyida taslim bo'ldi, german qo'shini Parij tomon yurdi."
+     ],
+     "terms": [
+      [
+       "Depesha",
+       "shoshilinch xabar"
+      ],
+      [
+       "Kansler",
+       "Germaniyada hukumat boshlig'i"
+      ]
+     ],
+     "dates": [
+      [
+       "1870-yil 19-iyul",
+       "urush boshlandi"
+      ],
+      [
+       "1870-yil 1–2-sentabr",
+       "Sedan jangi"
+      ]
+     ],
+     "people": [
+      [
+       "Napoleon III",
+       "Fransiya imperatori"
+      ],
+      [
+       "Bismark",
+       "Prussiya kansleri"
+      ],
+      [
+       "Vilgelm I",
+       "Prussiya qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Urush Ispaniya taxti masalasi bahonasida boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Asl sabab — Germaniyaning birlashishi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fransiya urushga Prussiyadan yaxshiroq tayyor edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Uning armiyasi tayyor emas edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Napoleon III Sedanda asir tushgan.",
+       "answer": "To'g'ri",
+       "explain": "1870-yil sentabrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ems depeshasini Bismark o'zgarishsiz e'lon qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U matnni qisqartirib, haqoratli qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fransiya urushni qachon e'lon qildi?",
+       "options": [
+        "1870-yil iyul",
+        "1868-yil sentabr",
+        "1871-yil yanvar",
+        "1871-yil may"
+       ],
+       "answer": 0,
+       "explain": "19-iyulda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Prussiya kansleri kim edi?",
+       "options": [
+        "Tyer",
+        "Bismark",
+        "Vilgelm II",
+        "Napoleon III"
+       ],
+       "answer": 1,
+       "explain": "\"Temir kansler\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sedan jangidan keyin nima quladi?",
+       "options": [
+        "Uchinchi Respublika",
+        "Prussiya qirolligi",
+        "Parij Kommunasi",
+        "Ikkinchi imperiya"
+       ],
+       "answer": 3,
+       "explain": "Napoleon III hokimiyati tugadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikkinchi yirik fransuz qo'shini qayerda qurshovda qoldi?",
+       "options": [
+        "Versal",
+        "Mets",
+        "Frankfurt",
+        "Parij"
+       ],
+       "answer": 1,
+       "explain": "Mets qal'asida."
+      }
+     ],
+     "pages": "16–17",
+     "id": "9-jahon-2019-3"
+    },
+    {
+     "n": 4,
+     "title": "Fransiyada Uchinchi Respublika va 1871-yil 18-mart voqealari",
+     "text": [
+      "## Uchinchi Respublika",
+      "Sedandagi mag'lubiyat xabari Parijni oyoqqa turg'azdi. 1870-yil 4-sentabrda imperator hokimiyati ag'darilib, Fransiya tarixda uchinchi marta respublika deb e'lon qilindi. Prussiya qo'shini 19-sentabrda Parijni qamal qildi, 1871-yil yanvarida yarash bitimi tuzildi. Fevralda saylangan Milliy Majlis Tyer boshchiligida hukumat tuzdi.",
+      "## 18-mart qo'zg'oloni",
+      "Og'ir sulh shartlari, ishsizlik va qimmatchilik parijliklarni g'azablantirdi. 1871-yil 18-martda hukumat Milliy gvardiyaning to'plarini tortib olishga urindi. Qo'zg'olon ko'tarilib, Tyer hukumati Versalga qochdi.",
+      "## Parij Kommunasi",
+      "26-martda shahar kengashi — Kommuna saylandi. U cherkovni davlatdan ajratdi, bepul majburiy ta'limni joriy etdi, uy-joy haqini kechiktirdi, egasi tashlab ketgan korxonalarni ishchilarga berdi. Biroq Kommuna Versalga hujum qilmadi, bankni qo'lga olmadi, uning ichida birlik bo'lmadi, qishloq esa uni qo'llamadi.",
+      "## Tor-mor etilishi",
+      "Bismark fransuz asirlarini ozod qilib, Tyerga yordam berdi. 21–28-may janglarida Kommuna shafqatsiz bostirildi, minglab kishi otildi yoki qamaldi. U 72 kun yashadi.",
+      "## Frankfurt sulhi",
+      "10-mayda imzolangan sulhga ko'ra Fransiya Elzas va Lotaringiyaning bir qismini berdi, 5 milliard frank tovon to'lashni zimmasiga oldi. Bu yerlarni qaytarish istagi — revanshizm keyingi o'n yilliklarda fransuz siyosatiga kuchli ta'sir ko'rsatdi."
+     ],
+     "terms": [
+      [
+       "Parij Kommunasi",
+       "1871-yilda Parijda saylangan hokimiyat"
+      ],
+      [
+       "Milliy gvardiya",
+       "qurollangan shaharliklar qo'shini"
+      ]
+     ],
+     "dates": [
+      [
+       "1870-yil 4-sentabr",
+       "Uchinchi Respublika"
+      ],
+      [
+       "1871-yil 18-mart",
+       "Parij qo'zg'oloni"
+      ],
+      [
+       "1871-yil 10-may",
+       "Frankfurt sulhi"
+      ]
+     ],
+     "people": [
+      [
+       "Tyer",
+       "Fransiya hukumati boshlig'i"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Uchinchi Respublika 1870-yil 4-sentabrda e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Sedandan keyin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Parij Kommunasi 72 kun yashagan.",
+       "answer": "To'g'ri",
+       "explain": "Marttan maygacha."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kommunani butun Fransiya qo'llab-quvvatlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Qishloq uni qo'llamagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Frankfurt sulhi Fransiyaga yangi yerlar bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Elzas va Lotaringiyani yo'qotgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kommunaga qarshi hukumatga kim boshchilik qilgan?",
+       "options": [
+        "Troshyu",
+        "Mak-Magon",
+        "Tyer",
+        "Ferri"
+       ],
+       "answer": 2,
+       "explain": "Hukumati Versalga ko'chgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fransiya qancha tovon to'lashi kerak edi?",
+       "options": [
+        "5 milliard frank",
+        "1 milliard frank",
+        "13 milliard frank",
+        "20 million frank"
+       ],
+       "answer": 0,
+       "explain": "Frankfurt sulhi bo'yicha."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kommuna qaysi sohada islohot o'tkazgan?",
+       "options": [
+        "Kanal qurilishi",
+        "Bepul majburiy ta'lim",
+        "Mustamlakalar",
+        "Harbiy flot"
+       ],
+       "answer": 1,
+       "explain": "Cherkov ham davlatdan ajratilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tyer hukumati qayerga ko'chdi?",
+       "options": [
+        "Metsga",
+        "Sedanga",
+        "Versalga",
+        "Lionga"
+       ],
+       "answer": 2,
+       "explain": "18-mart qo'zg'olonidan keyin."
+      }
+     ],
+     "pages": "18–21",
+     "id": "9-jahon-2019-4"
+    },
+    {
+     "n": 5,
+     "title": "XIX asr oxiri – XX asr boshlarida Fransiyada iqtisodiy va siyosiy hayot",
+     "text": [
+      "## Iqtisodning sekinlashuvi",
+      "XIX asr oxirgi choragida Fransiya sanoat hajmi bo'yicha dunyoda ikkinchi o'rindan to'rtinchi o'ringa tushdi. Buning bir necha sababi bor edi: urush zarari va 5 milliard frank tovon, ko'mir kabi tabiiy boyliklarning kamligi, mayda korxonalarning ko'pligi va ichki bozorning torligi. Sarmoyadorlar pulini vatanidagi sanoatga emas, yuqori foiz evaziga chet elga berishni afzal ko'rardi.",
+      "## Hokimiyat uchun kurash",
+      "Urushdan keyin siyosatda monarxiya va respublika tarafdorlari kurashdi. Milliy Majlisda monarxiyachilar ko'pchilik edi, ammo ular o'zaro kelisha olmadi, xalqning katta qismi esa monarxiyani istamadi. 1873-yilda tovon to'lab bo'linib, german qo'shini mamlakatdan chiqib ketdi.",
+      "## 1875-yil Konstitutsiyasi",
+      "1875-yilda Uchinchi Respublikaning konstitutsion qonunlari qabul qilindi. Parlament Deputatlar palatasi va Senatdan iborat bo'ldi. Deputatlar 4 yilga saylanardi, ikki palata birgalikda prezidentni 7 yilga saylardi. Prezident vazirlarni tayinlar, sulh tuzar edi, lekin hukumat parlament oldida javob berardi.",
+      "## Ramzlar va erkinliklar",
+      "\"Marselyeza\" davlat madhiyasi, Bastiliya olingan 14-iyul milliy bayram bo'ldi. Matbuot va yig'ilish erkinligi kafolatlandi. Biroq ayollar saylov huquqini olmadi. Shunday bo'lsa-da, Uchinchi Respublika mustahkam bo'lib chiqdi va 1940-yilgacha yashadi."
+     ],
+     "terms": [
+      [
+       "Respublika",
+       "oliy hokimiyat saylanadigan davlat"
+      ],
+      [
+       "Senat",
+       "parlamentning yuqori palatasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1873-yil",
+       "tovon to'lab bo'lindi"
+      ],
+      [
+       "1875-yil",
+       "Uchinchi Respublika Konstitutsiyasi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Fransiya sanoat hajmi bo'yicha to'rtinchi o'ringa tushgan.",
+       "answer": "To'g'ri",
+       "explain": "Ilgari ikkinchi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1875-yilda Fransiyada monarxiya tiklangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Respublika konstitutsiyasi qabul qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Prezidentni parlament palatalari birgalikda saylagan.",
+       "answer": "To'g'ri",
+       "explain": "7 yil muddatga."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ayollar 1875-yilda saylov huquqini olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu huquq ularga berilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Deputatlar palatasi necha yilga saylangan?",
+       "options": [
+        "5",
+        "7",
+        "4",
+        "9"
+       ],
+       "answer": 2,
+       "explain": "Prezident esa 7 yilga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fransiya madhiyasi nima?",
+       "options": [
+        "Internatsional",
+        "Oda Quvonchga",
+        "Karmanyola",
+        "Marselyeza"
+       ],
+       "answer": 3,
+       "explain": "Inqilob davri qo'shig'i."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Germaniyaga tovon qachon to'lab bo'lindi?",
+       "options": [
+        "1871-yil",
+        "1873-yil",
+        "1875-yil",
+        "1881-yil"
+       ],
+       "answer": 1,
+       "explain": "Shundan so'ng qo'shin chiqib ketdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "14-iyul nega milliy bayram bo'lgan?",
+       "options": [
+        "Bastiliya olingan kun",
+        "Kommuna tashkil topgan",
+        "Sedan jangi",
+        "Konstitutsiya qabul qilingan"
+       ],
+       "answer": 0,
+       "explain": "1789-yilgi inqilob boshlanishi."
+      }
+     ],
+     "pages": "21–23",
+     "id": "9-jahon-2019-5"
+    },
+    {
+     "n": 6,
+     "title": "Fransiyaning ichki siyosati",
+     "text": [
+      "## Islohotlar",
+      "1881–1882-yillarda 13 yoshgacha bo'lgan bolalar uchun bepul, majburiy va dunyoviy ta'lim joriy etildi. Qizlar uchun litseylar ochildi. 1884-yilda kasaba uyushmalari va ish tashlash erkinligi qonunlashtirildi, mahalliy kengashlar o'z rahbarini saylaydigan bo'ldi.",
+      "## Siyosiy kurash",
+      "Respublikachilar saylovlarda ustun keldi va monarxiyachi prezident Mak-Magon 1879-yilda iste'fo berdi. Mamlakatda ko'ppartiyaviylik qaror topdi. Shu bilan birga Elzas va Lotaringiya uchun qasos olishni istagan millatchilar kuchaydi. Anarxistlar terror yo'lini tanladi: 1894-yilda prezident Sadi Karno o'ldirildi.",
+      "## Dreyfus ishi",
+      "1894-yilda bosh shtab kapitani, yahudiy Alfred Dreyfus Germaniya foydasiga josuslikda ayblanib, soxta hujjatlar asosida umrbod surgun qilindi. Haqiqiy josus mayor Estergazi ekani ma'lum bo'lsa ham, harbiylar xatoni tan olmadi. Yozuvchi Emil Zolya va demokratik kuchlar ishni qayta ko'rishni talab qildi. Dreyfus 1899-yilda ozod etildi, 1906-yilda to'la oqlandi. Bu ish Fransiyada adolat va millatchilik o'rtasidagi kurash ramziga aylandi.",
+      "## Iqtisod va ijtimoiy qonunlar",
+      "1890-yillardan elektrotexnika, avtomobil va kimyo sanoati o'sdi. Kapital chiqarishda Fransiya faqat Buyuk Britaniyadan keyin turardi. Ishchilar kurashi natijasida haftalik dam olish kuni va 1910-yilda 65 yoshdan pensiya joriy etildi."
+     ],
+     "terms": [
+      [
+       "Anarxizm",
+       "har qanday davlat hokimiyatini rad etuvchi oqim"
+      ],
+      [
+       "Shovinizm",
+       "o'ta ketgan millatchilik"
+      ]
+     ],
+     "dates": [
+      [
+       "1881–1882-yillar",
+       "ta'lim qonunlari"
+      ],
+      [
+       "1894-yil",
+       "Dreyfus hukm qilindi"
+      ],
+      [
+       "1906-yil",
+       "Dreyfus oqlandi"
+      ]
+     ],
+     "people": [
+      [
+       "Alfred Dreyfus",
+       "nohaq ayblangan kapitan"
+      ],
+      [
+       "Estergazi",
+       "haqiqiy josus"
+      ],
+      [
+       "Emil Zolya",
+       "Dreyfus himoyachisi, yozuvchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1881–1882-yillarda bepul dunyoviy ta'lim joriy etilgan.",
+       "answer": "To'g'ri",
+       "explain": "13 yoshgacha majburiy edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dreyfus haqiqatan ham josus bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Asl josus Estergazi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dreyfus 1906-yilda to'la oqlangan.",
+       "answer": "To'g'ri",
+       "explain": "Ish 12 yil davom etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1884-yilgi qonun kasaba uyushmalarini taqiqlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularga erkin faoliyatga ruxsat bergan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1894-yilda qaysi prezident o'ldirilgan?",
+       "options": [
+        "Mak-Magon",
+        "Tyer",
+        "Puankare",
+        "Sadi Karno"
+       ],
+       "answer": 3,
+       "explain": "Anarxist tomonidan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dreyfusni himoya qilgan yozuvchi kim?",
+       "options": [
+        "Viktor Gyugo",
+        "Emil Zolya",
+        "Jyul Vern",
+        "Balzak"
+       ],
+       "answer": 1,
+       "explain": "\"Ayblayman\" ochiq xati muallifi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1910-yilgi qonunda pensiya yoshi nechada edi?",
+       "options": [
+        "60",
+        "65",
+        "70",
+        "55"
+       ],
+       "answer": 1,
+       "explain": "Keyingi yillarda o'zgargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shovinizm nima?",
+       "options": [
+        "Erkin savdo",
+        "Davlatsizlik",
+        "Ish tashlash",
+        "O'ta ketgan millatchilik"
+       ],
+       "answer": 3,
+       "explain": "Milliy nizoni avj oldiradi."
+      }
+     ],
+     "pages": "23–26",
+     "id": "9-jahon-2019-6"
+    },
+    {
+     "n": 7,
+     "title": "Fransiyaning tashqi siyosati",
+     "text": [
+      "## Xalqaro yakkalanish",
+      "1871-yilgi mag'lubiyatdan keyin Fransiya Yevropadagi yetakchiligini yo'qotdi va Germaniyaning yangi hujumidan xavfsiradi. Germaniya va Avstriya-Vengriyaning 1879-yilgi ittifoqi vaziyatni og'irlashtirdi.",
+      "## Mustamlaka imperiyasi",
+      "Fransiya 1881-yilda Tunisni egalladi. Uni o'ziniki deb bilgan Italiya xafa bo'lib, 1882-yilda Germaniya va Avstriya-Vengriyaga qo'shildi — Uchlar ittifoqi tuzildi. Afrikada Senegal, Gvineya, Madagaskar, Osiyoda Vyetnam va Laos Fransiya qo'l ostiga o'tdi. 1912-yilda Marokash ustidan protektorat o'rnatildi.",
+      "## Rossiya bilan ittifoq",
+      "Rossiya ham Germaniya kuchayishidan xavotirda edi, Bolqonda esa Avstriya-Vengriya bilan raqobatlashardi. 1891-yilda ikki davlat yaqinlashdi, keyin harbiy bitim tuzildi: biriga hujum bo'lsa, ikkinchisi yordam berishi lozim edi.",
+      "## Britaniya bilan kelishuv",
+      "Germaniya Buyuk Britaniyaning ham asosiy raqibiga aylandi. 1904-yilda London va Parij mustamlaka nizolarini hal qilib, kelishuv tuzdi: Fransiya Misrda Britaniya ustunligini, Britaniya esa Marokashda Fransiya manfaatini tan oldi.",
+      "## Antanta",
+      "1907-yilda Rossiya va Britaniya ham kelishuv imzoladi. Shunday qilib, Antanta shakllandi va Yevropa ikki qarama-qarshi guruhga bo'lindi. Antanta so'zi fransuzcha \"kelishuv\" degan ma'noni anglatadi. Marokash uchun 1905 va 1911-yillarda yuz bergan inqirozlarda Britaniya Fransiyani qo'llab, Germaniyani chekinishga majbur qildi."
+     ],
+     "terms": [
+      [
+       "Antanta",
+       "Fransiya, Britaniya va Rossiya guruhi"
+      ],
+      [
+       "Protektorat",
+       "kuchli davlat himoyasidagi qaram davlat"
+      ]
+     ],
+     "dates": [
+      [
+       "1881-yil",
+       "Tunis egallandi"
+      ],
+      [
+       "1882-yil",
+       "Uchlar ittifoqi"
+      ],
+      [
+       "1904-yil",
+       "Britaniya–Fransiya kelishuvi"
+      ],
+      [
+       "1907-yil",
+       "Antanta shakllandi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Tunis masalasi Italiyani Germaniyaga yaqinlashtirgan.",
+       "answer": "To'g'ri",
+       "explain": "1882-yilda Uchlar ittifoqi tuzilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fransiya Uchlar ittifoqiga a'zo bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu ittifoq unga qarshi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1904-yilda Britaniya va Fransiya kelishgan.",
+       "answer": "To'g'ri",
+       "explain": "Misr va Marokash masalasida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fransiya Germaniyadan xavfsiramagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yangi hujumdan doim xavotirda edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fransiya Tunisni qachon egalladi?",
+       "options": [
+        "1871-yil",
+        "1904-yil",
+        "1881-yil",
+        "1912-yil"
+       ],
+       "answer": 2,
+       "explain": "Shimoliy Afrikadagi yangi qadam."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Uchlar ittifoqiga kimlar kirgan?",
+       "options": [
+        "Fransiya, Rossiya, Britaniya",
+        "Germaniya, Rossiya, Italiya",
+        "AQSH, Britaniya, Yaponiya",
+        "Germaniya, Avstriya-Vengriya, Italiya"
+       ],
+       "answer": 3,
+       "explain": "1882-yilda shakllangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1912-yilda Fransiya qayerda protektorat o'rnatdi?",
+       "options": [
+        "Marokashda",
+        "Misrda",
+        "Laosda",
+        "Kongoda"
+       ],
+       "answer": 0,
+       "explain": "Shimoliy Afrikada."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Antanta qachon uzil-kesil shakllandi?",
+       "options": [
+        "1882-yil",
+        "1891-yil",
+        "1914-yil",
+        "1907-yil"
+       ],
+       "answer": 3,
+       "explain": "Rossiya–Britaniya kelishuvi bilan."
+      }
+     ],
+     "pages": "27–29",
+     "id": "9-jahon-2019-7"
+    },
+    {
+     "n": 8,
+     "title": "XIX asr oxiri – XX asr boshlarida Germaniya. Imperiyaning tashkil topishi",
+     "text": [
+      "## Birlashuvning yakuni",
+      "1871-yil 18-yanvarda Versal saroyida Prussiya qiroli Vilgelm I Germaniya imperatori deb e'lon qilindi. Germaniya Prussiya yetakchiligida \"yuqoridan\", urushlar yo'li bilan birlashdi. Prussiya imperiya hududining uchdan ikki qismini egallardi.",
+      "## Davlat tuzumi",
+      "1871-yil konstitutsiyasiga ko'ra Germaniya 25 hududdan iborat ittifoq davlat bo'ldi. Qonunlarni Ittifoq kengashi (Bundesrat) va Reyxstag qabul qilardi. Imperator qo'shinga qo'mondonlik qilar, kanslerni tayinlar, parlamentni tarqata olardi. Reyxstagga 25 yoshdan oshgan erkaklar ovoz berardi. Elzas va Lotaringiya imperator hokimi boshqaradigan alohida viloyat bo'ldi.",
+      "## \"Temir kansler\"",
+      "Birinchi kansler Otto fon Bismark 1871–1890-yillarda mamlakatni qattiqqo'llik bilan boshqardi va \"Temir kansler\" laqabini oldi.",
+      "## Iqtisodiy yuksalish",
+      "Germaniya qisqa vaqtda agrar mamlakatdan sanoat davlatiga aylandi. Bunga yagona bozor, pul va o'lchovlar, Fransiyadan olingan tovon, Lotaringiyaning temir rudasi, ilg'or texnologiyalar va harbiy buyurtmalar yordam berdi. Ingliz ixtirochisi Tomas usuli fosforli rudadan sifatli po'lat olish imkonini berdi. Germaniya kimyo sanoatida dunyoda birinchi, po'lat ishlab chiqarishda AQSHdan keyin ikkinchi o'ringa chiqdi. Ko'mir va po'lat bir necha yirik monopoliya qo'lida to'plandi. Banklar ham sanoat bilan chambarchas bog'landi."
+     ],
+     "terms": [
+      [
+       "Reyxstag",
+       "Germaniya imperiyasi parlamenti"
+      ],
+      [
+       "Bundesrat",
+       "german davlatlari vakillari kengashi"
+      ],
+      [
+       "Landtag",
+       "ayrim german yerlari parlamenti"
+      ]
+     ],
+     "dates": [
+      [
+       "1871-yil 18-yanvar",
+       "Germaniya imperiyasi e'lon qilindi"
+      ],
+      [
+       "1871–1890-yillar",
+       "Bismark kansler"
+      ]
+     ],
+     "people": [
+      [
+       "Otto fon Bismark",
+       "imperiyaning birinchi kansleri"
+      ],
+      [
+       "Vilgelm I",
+       "imperator"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Germaniya imperiyasi Versalda e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "1871-yil 18-yanvarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Imperiyada Prussiya yetakchi o'rin tutgan.",
+       "answer": "To'g'ri",
+       "explain": "Prussiya qiroli imperator bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ayollar ham Reyxstagga ovoz bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Faqat 25 yoshdan oshgan erkaklar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Germaniya bu davrda agrar davlat bo'lib qolgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Qudratli sanoat davlatiga aylangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Temir kansler\" kim?",
+       "options": [
+        "Bismark",
+        "Vilgelm I",
+        "Moltke",
+        "Simens"
+       ],
+       "answer": 0,
+       "explain": "1871–1890-yillarda kansler."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Germaniya qaysi sanoatda dunyoda birinchi bo'lgan?",
+       "options": [
+        "Neft",
+        "To'qimachilik",
+        "Avtomobil",
+        "Kimyo"
+       ],
+       "answer": 3,
+       "explain": "Bo'yoq va dori ishlab chiqarish."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Imperiya parlamenti qanday nomlangan?",
+       "options": [
+        "Senat",
+        "Duma",
+        "Reyxstag",
+        "Kortes"
+       ],
+       "answer": 2,
+       "explain": "Bundesrat bilan qonun qabul qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Germaniyaning birinchi imperatori kim?",
+       "options": [
+        "Bismark",
+        "Vilgelm I",
+        "Vilgelm II",
+        "Napoleon III"
+       ],
+       "answer": 1,
+       "explain": "Prussiya qiroli."
+      }
+     ],
+     "pages": "30–32",
+     "id": "9-jahon-2019-8"
+    },
+    {
+     "n": 9,
+     "title": "Germaniya imperiyasining ichki siyosati",
+     "text": [
+      "## Prusslashtirish va Kulturkampf",
+      "Hukumat bosib olingan polyak va fransuz yerlarida nemis tili va tartiblarini majburan joriy qildi. 1906-yilda 100 mingga yaqin polyak bolasi norozilik bildirib, maktabga bormadi. Bismark katolik cherkovi ta'sirini cheklash uchun maktab va nikohni davlat nazoratiga oldi. Bu siyosat Kulturkampf — \"madaniyat uchun kurash\" deb ataldi.",
+      "## Sotsialistlarga qarshi qonun",
+      "1875-yilda birlashgan sotsial-demokratik partiya tez kuchaydi. Imperatorga uyushtirilgan suiqasdlar bahonasida 1878-yilda partiya faoliyatini cheklovchi favqulodda qonun qabul qilindi va 1890-yilgacha amal qildi. Ayni paytda Bismark ishchilarni tinchlantirish uchun kasallik, jarohat va qarilik sug'urtasini joriy etdi. Bu dunyodagi ilk davlat ijtimoiy sug'urtasi edi.",
+      "## Bismark iste'fosi",
+      "1888-yilda taxtga chiqqan Vilgelm II hokimiyatni hech kim bilan bo'lishmoqchi emas edi. 1890-yilda Bismark iste'foga chiqdi. Sotsial-demokratlar ochiq ishlay boshladi, bolalar mehnati cheklandi, yakshanba dam olish kuni bo'ldi.",
+      "## Qishloq va ishchilar",
+      "Yirik yer egalari — yunkerlar mashina va mineral o'g'it qo'lladi, bo'shagan dehqonlar shaharga ketdi. Ishchilar manfaatini parlament yo'li bilan himoya qilgan sotsial-demokratlar 1912-yilgi saylovda 34,8 foiz ovoz oldi. Ular Reyxstagdagi eng katta partiyaga aylandi, ammo hukumatni baribir imperator tayinlardi."
+     ],
+     "terms": [
+      [
+       "Kulturkampf",
+       "Bismarkning katolik cherkoviga qarshi siyosati"
+      ],
+      [
+       "Yunkerlar",
+       "Prussiya yirik yer egalari"
+      ],
+      [
+       "GSDP",
+       "Germaniya sotsial-demokratik partiyasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1878–1890-yillar",
+       "sotsialistlarga qarshi qonun"
+      ],
+      [
+       "1890-yil",
+       "Bismark iste'fosi"
+      ]
+     ],
+     "people": [
+      [
+       "Vilgelm II",
+       "Germaniyaning so'nggi imperatori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kulturkampf katolik cherkovi ta'siriga qarshi qaratilgan.",
+       "answer": "To'g'ri",
+       "explain": "\"Madaniyat uchun kurash\"."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sotsialistlarga qarshi qonun 1890-yilgacha amal qilgan.",
+       "answer": "To'g'ri",
+       "explain": "1878-yilda qabul qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bismark ishchilar sug'urtasiga qarshi bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni o'zi joriy etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vilgelm II Bismarkni umrining oxirigacha kansler qilib qoldirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bismark 1890-yilda iste'fo bergan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yunkerlar kim?",
+       "options": [
+        "Zavod ishchilari",
+        "Yirik yer egalari",
+        "Bankirlar",
+        "Katolik ruhoniylar"
+       ],
+       "answer": 1,
+       "explain": "Prussiya zodagonlari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sotsial-demokratlar 1912-yilda necha foiz ovoz oldi?",
+       "options": [
+        "34,8",
+        "12",
+        "50,5",
+        "60"
+       ],
+       "answer": 0,
+       "explain": "Eng yirik partiyaga aylandi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vilgelm II taxtga qachon chiqdi?",
+       "options": [
+        "1871-yil",
+        "1890-yil",
+        "1900-yil",
+        "1888-yil"
+       ],
+       "answer": 3,
+       "explain": "1918-yilgacha hukmronlik qildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Prusslashtirish kimlarga qarshi edi?",
+       "options": [
+        "Inglizlarga",
+        "Yunkerlarga",
+        "Bankirlarga",
+        "Polyak va fransuz aholisiga"
+       ],
+       "answer": 3,
+       "explain": "Til va maktabda cheklovlar bo'lgan."
+      }
+     ],
+     "pages": "33–35",
+     "id": "9-jahon-2019-9"
+    },
+    {
+     "n": 10,
+     "title": "Germaniya imperiyasining tashqi siyosati",
+     "text": [
+      "## Ittifoqchi izlash",
+      "Bismark Fransiyaning qasos olishidan xavotirda edi va ikki frontda urushdan qochdi. 1879-yilda Avstriya-Vengriya bilan ittifoq tuzdi, 1882-yilda unga Italiya qo'shildi. Shu tariqa Uchlar ittifoqi paydo bo'ldi.",
+      "## Mustamlakalar",
+      "1884–1885-yillarda Germaniya Janubi-G'arbiy Afrika, Togo, Kamerun va Sharqiy Afrikani egalladi. Tinch okeanidagi bir qator orollar va Xitoyning Shandun viloyatidagi bandargoh ham uning qo'liga o'tdi. Vilgelm II davrida bu siyosat kuchaydi: Germaniya \"quyosh ostidan joy\" talab qildi.",
+      "## Bag'dod temiryo'li",
+      "Nemis banki Berlinni Fors qo'ltig'i bilan bog'laydigan temiryo'l loyihasini boshladi. Usmonlilar davlati Germaniyani o'z yeriga da'vo qilmaydigan yagona buyuk davlat deb ko'rib, unga yaqinlashdi. Britaniya esa Hindiston yo'liga xavf sezib, Quvaytda o'z nazoratini o'rnatdi.",
+      "## Flot va qurollanish",
+      "Vilgelm II \"Germaniyaning kelajagi dengizda\" degan shior bilan kuchli flot qurdirdi. Kil kanali Shimoliy va Boltiq dengizlarini bog'ladi. Bu Britaniya bilan raqobatni keskinlashtirdi, Marokashga da'vo esa Fransiyani qarshi qo'ydi. 1905-yilda Bosh shtab bir vaqtda Fransiya va Rossiyaga qarshi urush rejasini ishlab chiqdi. Natijada raqiblar Antantaga birlashdi. Yevropa tinchligi endi har bir mahalliy mojaroga bog'liq bo'lib qoldi."
+     ],
+     "terms": [
+      [
+       "Koalitsiya",
+       "davlatlarning birgalikda harakat qilish ittifoqi"
+      ],
+      [
+       "Ekspansiya",
+       "hudud va ta'sirni kengaytirish siyosati"
+      ]
+     ],
+     "dates": [
+      [
+       "1879-yil",
+       "Avstriya-Vengriya bilan ittifoq"
+      ],
+      [
+       "1882-yil",
+       "Uchlar ittifoqi"
+      ],
+      [
+       "1895-yil",
+       "Kil kanali ochildi"
+      ]
+     ],
+     "people": [
+      [
+       "Vilgelm II",
+       "faol mustamlaka siyosati tarafdori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Germaniya 1879-yilda Avstriya-Vengriya bilan ittifoq tuzgan.",
+       "answer": "To'g'ri",
+       "explain": "Keyin Italiya qo'shilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Usmonlilar davlati Germaniyaga yaqinlashgan.",
+       "answer": "To'g'ri",
+       "explain": "Boshqa davlatlar uning yeriga da'vogar edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bag'dod temiryo'li Britaniyani quvontirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Hindiston yo'liga xavf deb bilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Germaniya Afrikada mustamlaka olmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Togo, Kamerun va boshqalarni egallagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vilgelm II shiori qaysi?",
+       "options": [
+        "\"Amerika amerikaliklar uchun\"",
+        "\"Ochiq eshiklar\"",
+        "\"Biz o'zimiz\"",
+        "\"Germaniyaning kelajagi dengizda\""
+       ],
+       "answer": 3,
+       "explain": "Flot qurish dasturi bilan bog'liq."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kil kanali nimalarni bog'lagan?",
+       "options": [
+        "Shimoliy va Boltiq dengizlarini",
+        "O'rtayer va Qizil dengizni",
+        "Qora va Marmara dengizini",
+        "Atlantika va Tinch okeanni"
+       ],
+       "answer": 0,
+       "explain": "1895-yilda ochilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikki frontda urush rejasi qachon tayyorlangan?",
+       "options": [
+        "1879-yil",
+        "1890-yil",
+        "1914-yil",
+        "1905-yil"
+       ],
+       "answer": 3,
+       "explain": "Shliffen rejasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Germaniya mustamlakasi qaysi edi?",
+       "options": [
+        "Kamerun",
+        "Nigeriya",
+        "Jazoir",
+        "Kongo"
+       ],
+       "answer": 0,
+       "explain": "1884-yildan."
+      }
+     ],
+     "pages": "35–39",
+     "id": "9-jahon-2019-10"
+    },
+    {
+     "n": 11,
+     "title": "XIX asr oxiri – XX asr boshlarida Buyuk Britaniyaning siyosiy va iqtisodiy ahvoli",
+     "text": [
+      "## Siyosiy tuzum",
+      "Buyuk Britaniya cheklangan monarxiya edi: qirol davlat boshlig'i hisoblansa-da, mamlakatni parlament saylovida g'olib chiqqan partiya hukumati boshqarardi. Ikki asosiy partiya hokimiyatni navbatma-navbat egallardi. Konservatorlar an'analarga sodiq bo'lib, yirik yer egalari va cherkovga tayanardi. Liberallar o'rta sinfga suyanib, islohotlar tarafdori edi.",
+      "## Islohotlar",
+      "1867-yilgi parlament islohoti mulk talabini kamaytirib, shahar ishchilarining bir qismiga ham ovoz berdi. Liberal bosh vazir Gladston davrida kasaba uyushmalari (tred-yunionlar) qonuniy tan olindi, boshlang'ich maktablar tizimi yaratildi va yashirin ovoz berish joriy etildi. Konservator Dizraeli hukumati ish vaqtini qisqartirdi va bolalar mehnatini chekladi.",
+      "## \"Jahon ustaxonasi\" orqada",
+      "XIX asr oxirida Britaniya sanoatda AQSH va Germaniyadan keyingi uchinchi o'ringa tushdi. Sarmoyadorlar kapitalni katta foyda keltiradigan mustamlakalarga chiqardi, mahalliy zavodlar esa eskirib qoldi. Raqiblar arzon va sifatli mollari bilan bozorlarni egalladi, ular o'z bozorini baland boj bilan himoya qildi, Britaniya esa erkin savdoga sodiq qoldi.",
+      "## Saqlanib qolgan ustunlik",
+      "Shunga qaramay London jahon moliya markazi, funt sterling asosiy xalqaro pul, ingliz savdo floti esa eng yirigi bo'lib qolaverdi. Dunyo savdosining katta qismi ingliz kemalarida tashilardi."
+     ],
+     "terms": [
+      [
+       "Cheklangan monarxiya",
+       "monarx hokimiyati qonun bilan chegaralangan tuzum"
+      ],
+      [
+       "Mulk senzi",
+       "ovoz berish uchun mulk talabi"
+      ],
+      [
+       "Tred-yunion",
+       "ingliz kasaba uyushmasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1867-yil",
+       "parlament islohoti"
+      ]
+     ],
+     "people": [
+      [
+       "Uilyam Gladston",
+       "Liberallar bosh vaziri"
+      ],
+      [
+       "Benjamin Dizraeli",
+       "Konservatorlar bosh vaziri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Buyuk Britaniya cheklangan monarxiya bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Amalda parlament hukumati boshqargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Konservatorlar o'rta sinfga tayangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu Liberallar tayanchi; Konservatorlar yer egalariga tayangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Britaniya kapitali ko'proq chetga chiqarilgan.",
+       "answer": "To'g'ri",
+       "explain": "Mahalliy zavodlar eskirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "XX asr boshida Britaniya sanoatda birinchi bo'lib qolgan.",
+       "answer": "Noto'g'ri",
+       "explain": "AQSH va Germaniya o'zib ketgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Liberallar rahbari kim edi?",
+       "options": [
+        "Dizraeli",
+        "Parnell",
+        "Griffit",
+        "Gladston"
+       ],
+       "answer": 3,
+       "explain": "Maktab va saylov islohotlari muallifi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tred-yunion nima?",
+       "options": [
+        "Kasaba uyushmasi",
+        "Savdo boji",
+        "Parlament palatasi",
+        "Harbiy ittifoq"
+       ],
+       "answer": 0,
+       "explain": "Ishchilar tashkiloti."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jahon moliya markazi qaysi shahar edi?",
+       "options": [
+        "Parij",
+        "Berlin",
+        "London",
+        "Nyu-York"
+       ],
+       "answer": 2,
+       "explain": "Hisob-kitob funt sterlingda edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1867-yilda nima o'tkazilgan?",
+       "options": [
+        "Parlament islohoti",
+        "Sanoat to'ntarishi",
+        "Gomrul qonuni",
+        "Bur urushi"
+       ],
+       "answer": 0,
+       "explain": "Saylovchilar soni oshdi."
+      }
+     ],
+     "pages": "39–42",
+     "id": "9-jahon-2019-11"
+    },
+    {
+     "n": 12,
+     "title": "Buyuk Britaniyaning ichki siyosati",
+     "text": [
+      "## Irlandiya muammosi",
+      "Irland dehqonlari ingliz lendlordlaridan yer ijaraga olib, qashshoq yashardi. Ocharchilikdan so'ng ko'plab irlandlar Amerikaga ketdi. Parlament deputati Parnell gomrul — Irlandiyaga o'zini o'zi boshqarish huquqini berishni talab qildi. U boshqargan \"Yer ligasi\" adolatli ijara uchun kurashdi.",
+      "## Kurashning keskinlashuvi",
+      "1881-yilgi yer qonuni ijara haqini tartibga soldi, ammo noroziliklar to'xtamadi. Parnell qamaldi, 1882-yilda Dublinda ingliz amaldorlari o'ldirildi. Gomrul loyihasi 1886 va 1893-yillarda rad etildi. 1905-yilda Griffit \"Shinfeyn\" (\"Biz o'zimiz\") partiyasiga asos soldi. Gomrul qonuni 1914-yilda qabul qilindi, lekin jahon urushi sabab kechiktirildi.",
+      "## 1911-yilgi parlament islohoti",
+      "Lordlar palatasining veto huquqi cheklandi: jamoalar palatasi uch marta ma'qullagan qonun lordlarsiz ham kuchga kirardi. Moliya qonunlariga lordlar aralasha olmay qoldi, parlament muddati 5 yil bo'ldi, deputatlarga maosh belgilandi.",
+      "## Leyboristlar va ijtimoiy qonunlar",
+      "Kasaba uyushmalari 1900-yilda o'z siyosiy tashkilotini tuzdi, u 1906-yildan Leyboristlar partiyasi deb ataldi va 29 o'rin oldi. Yirik ish tashlashlar ta'sirida 70 yoshdan pensiya, konchilarga 8 soatlik ish kuni, kasallik va ishsizlik sug'urtasi, eng kam ish haqi joriy etildi. Bu choralar keyingi ijtimoiy davlatga asos bo'ldi."
+     ],
+     "terms": [
+      [
+       "Gomrul",
+       "Irlandiyaga o'z-o'zini boshqarish huquqi"
+      ],
+      [
+       "Lendlord",
+       "ingliz yirik yer egasi"
+      ],
+      [
+       "Boykot",
+       "munosabatni to'xtatish orqali norozilik"
+      ]
+     ],
+     "dates": [
+      [
+       "1905-yil",
+       "\"Shinfeyn\" tuzildi"
+      ],
+      [
+       "1911-yil",
+       "parlament islohoti"
+      ],
+      [
+       "1914-yil",
+       "Gomrul qonuni qabul qilinib, kechiktirildi"
+      ]
+     ],
+     "people": [
+      [
+       "Charlz Parnell",
+       "irland harakati rahbari"
+      ],
+      [
+       "Artur Griffit",
+       "\"Shinfeyn\" asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Gomrul — Irlandiyaning o'zini o'zi boshqarishi.",
+       "answer": "To'g'ri",
+       "explain": "Parnell shuni talab qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1911-yilda Lordlar palatasi huquqi kengaytirilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uning veto huquqi cheklangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Leyboristlar partiyasi ishchilar manfaatini himoya qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Tred-yunionlar tuzgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gomrul loyihasi birinchi urinishdayoq qabul qilingan.",
+       "answer": "Noto'g'ri",
+       "explain": "1886 va 1893-yillarda rad etilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Shinfeyn\" partiyasiga kim asos solgan?",
+       "options": [
+        "Parnell",
+        "Griffit",
+        "Gladston",
+        "Lloyd-Jorj"
+       ],
+       "answer": 1,
+       "explain": "1905-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Leyboristlar nomi qachondan ishlatilgan?",
+       "options": [
+        "1886-yil",
+        "1906-yil",
+        "1911-yil",
+        "1914-yil"
+       ],
+       "answer": 1,
+       "explain": "Shu yili 29 o'rin oldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Pensiya necha yoshdan berilgan?",
+       "options": [
+        "60",
+        "65",
+        "70",
+        "55"
+       ],
+       "answer": 2,
+       "explain": "1908-yilgi qonun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Boykot nima?",
+       "options": [
+        "Saylov islohoti",
+        "Tovar yoki munosabatdan voz kechish",
+        "Ijara haqi",
+        "Harbiy ittifoq"
+       ],
+       "answer": 1,
+       "explain": "Norozilik usuli."
+      }
+     ],
+     "pages": "42–45",
+     "id": "9-jahon-2019-12"
+    },
+    {
+     "n": 13,
+     "title": "Buyuk Britaniyaning tashqi siyosati",
+     "text": [
+      "## Dengizlar hukmdori",
+      "XIX asr oxirida Britaniya mustamlakalari 33 million kv. km maydonni egallab, ularda qariyb 370 million kishi yashardi. Bu imperiya kuchli harbiy flotga tayanardi. Hindiston eng boy mustamlaka hisoblanardi.",
+      "## Suvaysh va Hindiston",
+      "1875-yilda hukumat Suvaysh kanali aksiyalarining qariyb yarmini sotib olib, Hindiston yo'lini nazoratga oldi. 1876-yilda qirolicha Viktoriyaga Hindiston imperatori unvoni berildi. 1882-yilda Misr, so'ng Nigeriya, Keniya va Uganda egallandi.",
+      "## Rossiya bilan raqobat",
+      "O'rta Osiyo va Bolqonda ikki imperiya manfaati to'qnashdi. Rossiya 1877–1878-yillarda Usmonlilarni yenggach, Britaniya Berlin kongressida San-Stefano shartnomasini qayta ko'rishga erishdi va Kiprni oldi. Afg'oniston ikki davlat o'rtasida oraliq hudud bo'lib qoldi.",
+      "## Janubiy Afrika va dominionlar",
+      "1899–1902-yillardagi urushda Bur respublikalari — Transvaal va Oranj bosib olindi. 1910-yilda Janubiy Afrika Ittifoqi tuzildi. Inglizlar ko'p yashaydigan Kanada, Avstraliya, Yangi Zelandiya va shu ittifoq ichki ishlarda mustaqil dominion bo'ldi.",
+      "## Ittifoqlarga burilish",
+      "Germaniya xavfi Britaniyani eski raqiblari bilan kelishishga undadi: 1902-yilda Yaponiya, 1904-yilda Fransiya, 1907-yilda Rossiya bilan bitim tuzildi. Shu tariqa Britaniya uzoq yillar saqlab kelgan \"porloq yakkalanish\" siyosatidan, ya'ni doimiy ittifoqlarga kirmaslikdan voz kechdi va Antanta a'zosiga aylandi."
+     ],
+     "terms": [
+      [
+       "Dominion",
+       "ichki ishlarda mustaqil Britaniya hududi"
+      ],
+      [
+       "Burlar",
+       "Janubiy Afrikadagi golland ko'chmanchilari avlodi"
+      ]
+     ],
+     "dates": [
+      [
+       "1876-yil",
+       "Viktoriya — Hindiston imperatori"
+      ],
+      [
+       "1878-yil",
+       "Berlin kongressi"
+      ],
+      [
+       "1899–1902-yillar",
+       "ingliz–bur urushi"
+      ],
+      [
+       "1907-yil",
+       "Rossiya bilan kelishuv"
+      ]
+     ],
+     "people": [
+      [
+       "Viktoriya",
+       "Buyuk Britaniya qirolichasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Britaniya 1875-yilda Suvaysh kanali aksiyalarini sotib olgan.",
+       "answer": "To'g'ri",
+       "explain": "Hindiston yo'li uchun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Berlin kongressi Rossiya yutuqlarini kengaytirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "San-Stefano shartlari qisqartirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bur respublikalari Britaniyani yenggan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular 1902-yilda taslim bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dominionlar ichki ishlarda mustaqil edi.",
+       "answer": "To'g'ri",
+       "explain": "Masalan, Kanada va Avstraliya."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Viktoriyaga qaysi unvon berildi?",
+       "options": [
+        "Misr malikasi",
+        "Xitoy imperatori",
+        "Hindiston imperatori",
+        "Kanada prezidenti"
+       ],
+       "answer": 2,
+       "explain": "1876-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Britaniya Misrni qachon egalladi?",
+       "options": [
+        "1875-yil",
+        "1899-yil",
+        "1904-yil",
+        "1882-yil"
+       ],
+       "answer": 3,
+       "explain": "Kanal uchun muhim edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Janubiy Afrika Ittifoqi qachon tuzildi?",
+       "options": [
+        "1910-yil",
+        "1902-yil",
+        "1899-yil",
+        "1867-yil"
+       ],
+       "answer": 0,
+       "explain": "Bur urushidan keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Britaniya va Rossiya o'rtasida oraliq hudud qaysi edi?",
+       "options": [
+        "Kipr",
+        "Afg'oniston",
+        "Misr",
+        "Marokash"
+       ],
+       "answer": 1,
+       "explain": "O'rta Osiyo va Hindiston orasida."
+      }
+     ],
+     "pages": "45–48",
+     "id": "9-jahon-2019-13"
+    }
+   ]
+  },
+  {
+   "title": "III bob. XIX asr oxiri – XX asr boshlarida Amerika davlatlari",
+   "topics": [
+    {
+     "n": 14,
+     "title": "Amerika Qo'shma Shtatlari",
+     "text": [
+      "## Yuksalish omillari",
+      "Fuqarolar urushidan keyin qullik tugatilib, yagona ichki bozor paydo bo'ldi. Unumdor yer, foydali qazilmalar, kuchsiz qo'shnilar va kam harbiy xarajat AQSHga qo'l keldi. 1870–1914-yillarda 25 millionga yaqin ko'chmanchi keldi, temiryo'llar butun mamlakatni bog'ladi. Ishchi kuchi qimmat bo'lgani uchun yangi texnika tez joriy etildi.",
+      "## Birinchi o'rin",
+      "1860-yilda sanoati bo'yicha dunyoda to'rtinchi bo'lgan AQSH 1894-yilda birinchi o'ringa chiqdi. 1901-yilda Morgan 1 milliard dollardan ortiq kapitalga ega \"Po'lat korporatsiyasi\"ni tuzdi, Rokfellerning \"Standart oyl\" tresti neftning 90 foizini nazorat qildi, Ford esa \"avtomobil qiroli\"ga aylandi. Boylikning katta qismi aholining ozgina qatlami qo'lida to'plandi.",
+      "## Qishloq xo'jaligi",
+      "Fermerlar kombayn, ekish va yanchish mashinalaridan foydalandi. Yangi yerlarni ochish hisobiga hosilni oshirish \"amerikacha yo'l\" deb ataldi.",
+      "## Janub va irqchilik",
+      "1870-yilgi tuzatish irqi sabab ovozdan mahrum qilishni taqiqladi. Biroq 1877-yildan keyin sobiq quldorlar hokimiyatni qaytarib oldi, \"Ku-kluks-klan\" terrori va sudsiz jazolash — Linch sudi qora tanlilarni qo'rquvda ushlab turdi.",
+      "## Ikki partiyali tizim",
+      "Hokimiyat Respublikachilar va Demokratlar partiyalari o'rtasida almashib turdi. Kuchli prezidentlik boshqaruvi saqlandi. Janub esa Shimoldan iqtisodiy jihatdan ancha orqada qoldi."
+     ],
+     "terms": [
+      [
+       "Korporatsiya",
+       "aksiyadorlarning yirik birlashmasi"
+      ],
+      [
+       "Linch sudi",
+       "olomonning sudsiz jazolashi"
+      ],
+      [
+       "Ku-kluks-klan",
+       "irqchi terror tashkiloti"
+      ]
+     ],
+     "dates": [
+      [
+       "1870-yil",
+       "irqi sabab ovozdan mahrum qilish taqiqlandi"
+      ],
+      [
+       "1894-yil",
+       "sanoatda dunyoda birinchi o'rin"
+      ],
+      [
+       "1901-yil",
+       "\"Po'lat korporatsiyasi\" tuzildi"
+      ]
+     ],
+     "people": [
+      [
+       "Genri Ford",
+       "avtomobil sanoatchisi"
+      ],
+      [
+       "Morgan",
+       "\"Po'lat korporatsiyasi\" asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1894-yilda AQSH sanoatda dunyoda birinchi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1860-yilda to'rtinchi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Amerikacha yo'l\" yangi yerlarni ochishga asoslangan.",
+       "answer": "To'g'ri",
+       "explain": "Fermer xo'jaliklari kengaygan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSHda uch partiya navbat bilan hukmronlik qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ikki partiya: Respublikachilar va Demokratlar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Urushdan keyin janubda irqchilik yo'qolgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Terror va kamsitish davom etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Po'lat korporatsiyasi\"ni kim tuzdi?",
+       "options": [
+        "Rokfeller",
+        "Morgan",
+        "Ford",
+        "Linch"
+       ],
+       "answer": 1,
+       "explain": "1901-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Standart oyl\" qaysi sohani nazorat qilgan?",
+       "options": [
+        "Ko'mir",
+        "Avtomobil",
+        "Neft",
+        "Temiryo'l"
+       ],
+       "answer": 2,
+       "explain": "Bozorning 90 foizini."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1870–1914-yillarda qancha ko'chmanchi kelgan?",
+       "options": [
+        "25 million",
+        "2 million",
+        "5 million",
+        "80 million"
+       ],
+       "answer": 0,
+       "explain": "Asosan Yevropadan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Irqchi terror tashkiloti qaysi?",
+       "options": [
+        "Ku-kluks-klan",
+        "Shinfeyn",
+        "Yunkerlar",
+        "Kartel"
+       ],
+       "answer": 0,
+       "explain": "Janubda faoliyat yuritgan."
+      }
+     ],
+     "pages": "49–52",
+     "id": "9-jahon-2019-14"
+    },
+    {
+     "n": 15,
+     "title": "AQSHning ichki siyosati",
+     "text": [
+      "## Ishchilar harakati",
+      "Ishchilarning asosiy talabi 8 soatlik ish kuni edi. 1886-yil 1-mayda 350 mingdan ortiq kishi ish tashladi. Chikagoda politsiya o'q uzdi, 4-maydagi mitingda bomba portladi. Sud aybi isbotlanmagan bo'lsa-da, to'rt rahbarni o'limga hukm qildi. Keyinchalik 1-may ishchilarning xalqaro birdamlik kuniga aylandi. Shu yili Amerika Mehnat Federatsiyasi tuzildi, 1894-yilda Mehnat kuni bayrami joriy etildi. 1914-yilda Koloradoda ish tashlagan konchilar o'qqa tutildi.",
+      "## Qora tanlilar va hindular",
+      "Qullikdan ozod bo'lgan qora tanlilar tenglikka erishmadi. Segregatsiya tufayli maktab, transport, hatto qabristonlar alohida edi, janubda ular ovoz berishdan mahrum qilindi. Hindular yerlaridan haydalib, unumsiz rezervatsiyalarga joylashtirildi. Ularning qarshiligi 1890-yilda butunlay bostirildi.",
+      "## Teodor Ruzvelt",
+      "1900–1914-yillar \"taraqqiyparvar davr\" deb ataladi. 1901-yilda prezident bo'lgan Teodor Ruzvelt \"Adolatli yo'l\" siyosati bilan trestlarni sudga berdi, Morganning temiryo'l kompaniyasini bo'lib yubordi, mehnat nizolarida hakam bo'ldi.",
+      "## Vudro Vilson",
+      "1912-yilda saylangan Vilson bojlarni pasaytirdi va daromad solig'ini joriy etdi. Senatorlar xalq ovozi bilan saylanadigan bo'ldi. 1914-yilda trestlarga qarshi yangi qonun qabul qilindi. Federal zaxira tizimi tuzilib, banklar faoliyati davlat nazorati ostiga olindi va pul muomalasi barqarorlashdi."
+     ],
+     "terms": [
+      [
+       "Segregatsiya",
+       "aholini irqiga qarab majburan ajratish"
+      ],
+      [
+       "Rezervatsiya",
+       "tub aholi uchun ajratilgan hudud"
+      ]
+     ],
+     "dates": [
+      [
+       "1886-yil 1-may",
+       "umumiy ish tashlash"
+      ],
+      [
+       "1901-yil",
+       "T. Ruzvelt prezident bo'ldi"
+      ],
+      [
+       "1912-yil",
+       "Vilson saylandi"
+      ]
+     ],
+     "people": [
+      [
+       "Teodor Ruzvelt",
+       "AQSH prezidenti, 1901–1909"
+      ],
+      [
+       "Vudro Vilson",
+       "AQSH prezidenti, 1913–1921"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1886-yil 1-mayda ishchilar 8 soatlik ish kunini talab qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Chikagoda keskin tus olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Segregatsiya irqlarni tenglashtirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U odamlarni irqiga qarab ajratgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "T. Ruzvelt trestlarga qarshi sud jarayonlarini boshlagan.",
+       "answer": "To'g'ri",
+       "explain": "\"Adolatli yo'l\" siyosati."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Hindularga eng unumdor yerlar berilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Unumsiz rezervatsiyalarga surilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amerika Mehnat Federatsiyasi qachon tuzildi?",
+       "options": [
+        "1870-yil",
+        "1886-yil",
+        "1901-yil",
+        "1914-yil"
+       ],
+       "answer": 1,
+       "explain": "Malakali ishchilarni birlashtirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1912-yilgi saylovda kim g'olib chiqdi?",
+       "options": [
+        "Teodor Ruzvelt",
+        "Taft",
+        "Linkoln",
+        "Vudro Vilson"
+       ],
+       "answer": 3,
+       "explain": "Demokratlar vakili."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rezervatsiya nima?",
+       "options": [
+        "Zavod shahri",
+        "Saylov okrugi",
+        "Savdo porti",
+        "Hindular joylashtirilgan hudud"
+       ],
+       "answer": 3,
+       "explain": "Ko'pincha unumsiz yerlar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Adolatli yo'l\" kimning siyosati?",
+       "options": [
+        "Teodor Ruzvelt",
+        "Rokfeller",
+        "Vilson",
+        "Xey"
+       ],
+       "answer": 0,
+       "explain": "1901–1909-yillar prezidenti."
+      }
+     ],
+     "pages": "52–55",
+     "id": "9-jahon-2019-15"
+    },
+    {
+     "n": 16,
+     "title": "AQSHning tashqi siyosati",
+     "text": [
+      "## Panamerikanizm",
+      "Alyaskani sotib olgan va G'arbni o'zlashtirgan AQSH XIX asr oxirida tashqi ekspansiyaga o'tdi. 1889-yilda Vashingtonda birinchi Panamerika konferensiyasi o'tkazildi. AQSH Monro doktrinasiga tayanib, G'arbiy yarimsharda yakka ta'sirga intildi.",
+      "## Ispaniya bilan urush",
+      "1898-yilda Gavana portida Amerika kemasi portladi va bunda Ispaniya ayblandi. Uch oylik urushda AQSH g'olib chiqdi. Parij sulhiga ko'ra Puerto-Riko va Guamni oldi, Filippin uchun 20 million dollar to'ladi. Kuba rasman mustaqil bo'ldi, amalda esa AQSHga qaram qoldi. Shu yili Gavayi ham qo'shib olindi.",
+      "## Panama kanali",
+      "AQSH kanal qurish huquqini olish uchun 1903-yilda Panamaning Kolumbiyadan ajralishini qo'lladi. 1914-yilda ochilgan kanal Atlantika va Tinch okeanlari orasidagi yo'lni keskin qisqartirdi.",
+      "## \"Yo'g'on kaltak\" va \"dollar diplomatiyasi\"",
+      "Teodor Ruzvelt AQSH mintaqada \"politsiyachi\" bo'lishi kerak deb hisobladi — bu \"yo'g'on kaltak\" siyosati edi. Prezident Taft esa qarz va sarmoya orqali ta'sir o'tkazishni, ya'ni \"dollar diplomatiyasi\"ni afzal ko'rdi.",
+      "## Ochiq eshiklar",
+      "1899-yilda davlat kotibi Xey Xitoyda barcha davlatlarga teng savdo imkoniyati berishni talab qilgan \"ochiq eshiklar\" doktrinasini e'lon qildi. Bu siyosat Xitoyni bo'lib olgan davlatlar bozoriga Amerika mollari kirishini ta'minlashi kerak edi."
+     ],
+     "terms": [
+      [
+       "Panamerikanizm",
+       "Amerika davlatlarini AQSH yetakchiligida birlashtirish siyosati"
+      ],
+      [
+       "\"Yo'g'on kaltak\"",
+       "kuch bilan aralashish siyosati"
+      ],
+      [
+       "Monro doktrinasi",
+       "\"Amerika amerikaliklar uchun\" tamoyili"
+      ]
+     ],
+     "dates": [
+      [
+       "1889-yil",
+       "birinchi Panamerika konferensiyasi"
+      ],
+      [
+       "1898-yil",
+       "AQSH–Ispaniya urushi"
+      ],
+      [
+       "1914-yil",
+       "Panama kanali ochildi"
+      ]
+     ],
+     "people": [
+      [
+       "Jon Xey",
+       "davlat kotibi"
+      ],
+      [
+       "Uilyam Taft",
+       "AQSH prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1898-yilgi urushda AQSH Ispaniyani yenggan.",
+       "answer": "To'g'ri",
+       "explain": "Urush uch oycha davom etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Panama kanali 1914-yilda ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "Ikki okeanni bog'lagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kuba urushdan keyin AQSHdan butunlay mustaqil bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Amalda qaram qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Ochiq eshiklar\" doktrinasi Yaponiya haqida edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U Xitoydagi savdoga tegishli."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Dollar diplomatiyasi\" qaysi prezidentga tegishli?",
+       "options": [
+        "Vilson",
+        "Taft",
+        "Linkoln",
+        "Monro"
+       ],
+       "answer": 1,
+       "explain": "Qarz va sarmoya orqali ta'sir."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Filippin uchun AQSH qancha to'ladi?",
+       "options": [
+        "20 million dollar",
+        "10 million dollar",
+        "7 million dollar",
+        "1 milliard dollar"
+       ],
+       "answer": 0,
+       "explain": "Parij sulhi, 1898-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Panama qaysi davlatdan ajralib chiqdi?",
+       "options": [
+        "Meksika",
+        "Venesuela",
+        "Peru",
+        "Kolumbiya"
+       ],
+       "answer": 3,
+       "explain": "1903-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Ochiq eshiklar\" doktrinasini kim e'lon qildi?",
+       "options": [
+        "Xey",
+        "Morgan",
+        "Taft",
+        "Shpis"
+       ],
+       "answer": 0,
+       "explain": "AQSH davlat kotibi, 1899-yil."
+      }
+     ],
+     "pages": "55–59",
+     "id": "9-jahon-2019-16"
+    },
+    {
+     "n": 17,
+     "title": "XIX asr oxiri va XX asr boshlarida Lotin Amerikasi davlatlari",
+     "text": [
+      "## Mintaqaning umumiy ahvoli",
+      "Meksikadan Argentinagacha cho'zilgan, ispan va portugal tillarida so'zlashadigan mamlakatlar Lotin Amerikasi deb ataladi. Ular siyosiy mustaqil bo'lsa-da, yirik yer egaligi (latifundiya) saqlanib qolgani uchun sekin rivojlandi. Buyuk Britaniya, keyinroq AQSH kapitali port, temiryo'l, kon va banklarni egallab, mamlakatlarni iqtisodiy jihatdan qaram qildi.",
+      "## Kuba",
+      "Kubaliklar 1868–1878-yillarda Ispaniyaga qarshi kurashdi, ammo mustaqillikka erisha olmadi. 1895-yilda shoir Xose Marti va Maksimo Gomes boshchiligida yangi qo'zg'olon ko'tarildi. 1898-yilgi AQSH–Ispaniya urushidan so'ng Kuba rasman mustaqil, amalda AQSHga qaram bo'ldi.",
+      "## Meksikada Dias diktaturasi",
+      "General Porfirio Dias 1876-yilda hokimiyatni egallab, 1911-yilgacha deyarli uzluksiz hukmronlik qildi. U chet el kapitaliga keng yo'l ochdi, hindular yeri latifundistlarga o'tdi.",
+      "## Meksika inqilobi (1910–1917)",
+      "1910-yilda saylov natijasi soxtalashtirilgach, Fransisko Madero xalqni qo'zg'olonga chaqirdi va Dias qochdi. Madero jiddiy yer islohotini o'tkaza olmadi. 1913-yilda general Uerta uni ag'darib, o'ldirtirdi, lekin bir yildan so'ng o'zi ham mag'lub bo'ldi. Dehqonlarga janubda Emiliano Sapata, shimolda Fransisko Vilya boshchilik qildi, ularning shiori \"Yer va ozodlik\" edi. 1917-yilda yer islohoti va ishchilar huquqini e'tirof etgan ilg'or konstitutsiya qabul qilindi."
+     ],
+     "terms": [
+      [
+       "Diktatura",
+       "qonun bilan cheklanmagan, zo'rlikka tayanuvchi hokimiyat"
+      ],
+      [
+       "Muxolifat",
+       "hukumat siyosatiga qarshi kuchlar"
+      ]
+     ],
+     "dates": [
+      [
+       "1895-yil",
+       "Kuba qo'zg'oloni"
+      ],
+      [
+       "1910–1917-yillar",
+       "Meksika inqilobi"
+      ],
+      [
+       "1917-yil",
+       "Meksika konstitutsiyasi"
+      ]
+     ],
+     "people": [
+      [
+       "Porfirio Dias",
+       "Meksika diktatori"
+      ],
+      [
+       "Fransisko Madero",
+       "inqilob rahbari, prezident"
+      ],
+      [
+       "Emiliano Sapata",
+       "janub dehqonlari rahbari"
+      ],
+      [
+       "Fransisko Vilya",
+       "shimol dehqonlari rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Meksika Lotin Amerikasiga kiradi.",
+       "answer": "To'g'ri",
+       "explain": "Unda ispan tilida so'zlashiladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Porfirio Dias Meksikada demokratiya o'rnatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U diktator edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sapata dehqonlarga yer berishni talab qilgan.",
+       "answer": "To'g'ri",
+       "explain": "\"Yer va ozodlik\" shiori."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kuba 1878-yilda Ispaniyadan mustaqil bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Birinchi urush mustaqillik keltirmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1895-yilgi Kuba qo'zg'oloni rahbari kim?",
+       "options": [
+        "Xose Marti",
+        "Emiliano Sapata",
+        "Madero",
+        "Simon Bolivar"
+       ],
+       "answer": 0,
+       "explain": "Kuba milliy qahramoni, shoir."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Meksika inqilobi qaysi yillarda bo'lgan?",
+       "options": [
+        "1868–1878",
+        "1910–1917",
+        "1895–1898",
+        "1876–1911"
+       ],
+       "answer": 1,
+       "explain": "Yangi konstitutsiya bilan yakunlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Maderoni kim ag'dardi?",
+       "options": [
+        "Dias",
+        "Vilya",
+        "Gomes",
+        "Uerta"
+       ],
+       "answer": 3,
+       "explain": "1913-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Latifundiya nima?",
+       "options": [
+        "Saylov okrugi",
+        "Katta yer mulki",
+        "Temiryo'l kompaniyasi",
+        "Harbiy lager"
+       ],
+       "answer": 1,
+       "explain": "Lotin Amerikasi qishlog'ida asosiy mulk shakli."
+      }
+     ],
+     "pages": "59–63",
+     "id": "9-jahon-2019-17"
+    },
+    {
+     "n": 18,
+     "title": "Lotin Amerikasining boshqa davlatlari",
+     "text": [
+      "## Braziliyada qullikning tugashi",
+      "Braziliya qit'aning eng katta davlati edi va qullik unda boshqa joylardan uzoqroq saqlandi. Qullar shakarqamish va kofe plantatsiyalarida ishlardi. Abolitsionistlar harakati kuchayib, ayrim plantatorlar ham qullarini ozod qildi. 1888-yilda otasi Pedru II o'rniga davlatni boshqarib turgan malika Izabel \"Oltin qonun\"ga imzo chekdi va 750 mingga yaqin qul ozod bo'ldi.",
+      "## Respublika",
+      "1889-yil noyabrda harbiylar imperator Pedru II ni ag'darib, respublika e'lon qildi. 1891-yilgi konstitutsiya fuqarolarning qonun oldida tengligini mustahkamladi, saylov huquqi esa faqat savodli erkaklarga berildi.",
+      "## Argentina",
+      "Argentina immigratsiyani rag'batlantirdi: 1876-yilgi qonun ko'chmanchilarga yer berishni osonlashtirdi. Millionlab yevropalik ko'chib keldi, g'alla va go'sht eksporti o'sdi, shaharlar va maktablar ko'paydi. Ammo bu yerlarning bir qismi hindulardan tortib olingan edi. Ishchilar 8 soatlik ish kuni uchun kurashdi, Sotsialistik partiya tuzildi, 1912-yilda erkaklarga umumiy yashirin saylov huquqi berildi.",
+      "## Markaziy Amerika",
+      "1890-yillarda Gonduras, Salvador va Nikaragua birlashishga urindi, lekin bu ittifoq uzoq yashamadi. AQSH kompaniyalari va Panama kanalidagi harbiy kuchlar mintaqani uning ta'siri ostida ushlab turdi. Mahalliy hukumatlar ko'pincha shu kompaniyalarga bog'liq edi."
+     ],
+     "terms": [
+      [
+       "Abolitsionizm",
+       "qullikni bekor qilish harakati"
+      ],
+      [
+       "Plantatsiya",
+       "yirik ekin xo'jaligi"
+      ]
+     ],
+     "dates": [
+      [
+       "1876-yil",
+       "Argentina immigratsiya qonuni"
+      ],
+      [
+       "1888-yil",
+       "\"Oltin qonun\""
+      ],
+      [
+       "1889-yil",
+       "Braziliya respublikasi"
+      ]
+     ],
+     "people": [
+      [
+       "Izabel",
+       "Braziliya malikasi"
+      ],
+      [
+       "Pedru II",
+       "Braziliya imperatori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Braziliyada qullik 1888-yilda bekor qilingan.",
+       "answer": "To'g'ri",
+       "explain": "\"Oltin qonun\" bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1889-yilda Braziliya respublika bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Imperator taxtdan tushirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Argentina ko'chmanchilar kelishini taqiqlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Immigratsiyani rag'batlantirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Braziliyada hamma, jumladan, savodsizlar ham ovoz bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Savodlilik talab qilingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Oltin qonun\"ni kim imzolagan?",
+       "options": [
+        "Pedru II",
+        "Antonio Predo",
+        "Malika Izabel",
+        "Bonifatsio"
+       ],
+       "answer": 2,
+       "explain": "Otasi o'rniga davlatni boshqarib turgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Argentina immigratsiya qonuni qachon qabul qilindi?",
+       "options": [
+        "1888-yil",
+        "1891-yil",
+        "1876-yil",
+        "1912-yil"
+       ],
+       "answer": 2,
+       "explain": "Ko'chmanchilarga yer berildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Braziliyaning so'nggi imperatori kim?",
+       "options": [
+        "Porfirio Dias",
+        "Izabel",
+        "Pedru II",
+        "Maksimilian"
+       ],
+       "answer": 2,
+       "explain": "1889-yilda ag'darilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Markaziy Amerikada qaysi davlat ta'siri kuchli edi?",
+       "options": [
+        "AQSH",
+        "Rossiya",
+        "Italiya",
+        "Yaponiya"
+       ],
+       "answer": 0,
+       "explain": "Panama kanali orqali ham."
+      }
+     ],
+     "pages": "63–66",
+     "id": "9-jahon-2019-18"
+    }
+   ]
+  },
+  {
+   "title": "IV bob. XIX asr oxiri – XX asr boshlarida Rossiya imperiyasi, Markaziy va Janubi-Sharqiy Yevropa davlatlari",
+   "topics": [
+    {
+     "n": 19,
+     "title": "XIX asr oxiri – XX asr boshlarida Rossiya imperiyasining ijtimoiy-siyosiy va iqtisodiy ahvoli",
+     "text": [
+      "## Mutlaq hokimiyat",
+      "Rossiyada imperator hokimiyati hech narsa bilan cheklanmagan edi. U yirik yer egalari — pomeshiklar va pravoslav cherkoviga tayanardi. Burjuaziya boyib borsa-da, siyosatda deyarli ishtirok etmasdi.",
+      "## Iqtisodiyot",
+      "Rossiya agrar-industrial davlat bo'lib, aholining ko'pchiligi qishloqda yashardi. Shunga qaramay metallurgiya, mashinasozlik, ko'mir va neft sanoati tez o'sdi. XIX–XX asrlar chegarasida neft qazishda Rossiya hatto qisqa muddat dunyoda birinchi bo'ldi. Metallurgiyada \"Prodamet\", ko'mirda \"Produgol\" monopoliyalari paydo bo'ldi. Sanoatga, ayniqsa, fransuz kapitali ko'p kiritildi, asosiy eksport g'alla edi.",
+      "## Milliy siyosat",
+      "Imperiyada yuzdan ortiq xalq yashar, hukumat esa ruslashtirish siyosatini yuritar, ozodlik harakatlarini bostirar edi. Og'ir hayot va Yaponiya bilan urush 1905-yilgi inqilobga olib keldi.",
+      "## Stolipin islohoti",
+      "1906-yildan bosh vazir Pyotr Stolipin agrar islohot o'tkazdi. Dehqonga jamoadan chiqib, yerni xususiy mulk qilib olish huquqi berildi, Dehqonlar banki yer sotib olishga qarz berdi, yersizlar Sibir va Turkistonga ko'chirildi. Badavlat dehqonlar mustahkamlandi, ammo pomeshik yerlariga tegilmadi. Turkistonda eng yaxshi yerlar ko'chmanchilarga berilib, mahalliy aholi siqib chiqarildi. 1911-yilda Stolipin otib o'ldirildi. Islohot oxiriga yetkazilmay qoldi."
+     ],
+     "terms": [
+      [
+       "Samoderjaviye",
+       "Rossiyadagi cheklanmagan monarxiya"
+      ],
+      [
+       "Pomeshik",
+       "yirik yer egasi"
+      ],
+      [
+       "Agrar islohot",
+       "yerga egalik tartibini o'zgartirish"
+      ]
+     ],
+     "dates": [
+      [
+       "1906-yil",
+       "Stolipin agrar islohoti"
+      ],
+      [
+       "1911-yil",
+       "Stolipin o'ldirildi"
+      ]
+     ],
+     "people": [
+      [
+       "Pyotr Stolipin",
+       "bosh vazir, islohotchi"
+      ],
+      [
+       "Nikolay II",
+       "so'nggi rus imperatori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Rossiyada imperator hokimiyati cheklanmagan edi.",
+       "answer": "To'g'ri",
+       "explain": "1905-yilgacha parlament bo'lmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rossiya sanoatiga eng ko'p fransuz kapitali kiritilgan.",
+       "answer": "To'g'ri",
+       "explain": "Chet el kapitalining asosiy qismi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Stolipin islohoti pomeshik yerlarini dehqonlarga bo'lib bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Pomeshik yerlariga tegilmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Imperiyada barcha xalqlar madaniyati teng rivojlantirilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ruslashtirish siyosati olib borilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Stolipin islohoti qachon boshlangan?",
+       "options": [
+        "1861-yil",
+        "1906-yil",
+        "1898-yil",
+        "1911-yil"
+       ],
+       "answer": 1,
+       "explain": "Birinchi rus inqilobi davrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rossiyaning asosiy eksport mahsuloti nima edi?",
+       "options": [
+        "G'alla",
+        "Avtomobil",
+        "Ko'mir",
+        "Choy"
+       ],
+       "answer": 0,
+       "explain": "Qishloq xo'jaligi yetakchi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Produgol\" qaysi soha monopoliyasi?",
+       "options": [
+        "Neft",
+        "Metallurgiya",
+        "Shakar",
+        "Ko'mir"
+       ],
+       "answer": 3,
+       "explain": "Nomi ham shundan olingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ko'chmanchi dehqonlar qayerga yuborilgan?",
+       "options": [
+        "Polshaga",
+        "Finlyandiyaga",
+        "Kavkazortiga",
+        "Sibir va Turkistonga"
+       ],
+       "answer": 3,
+       "explain": "Markazda yer yetishmagani uchun."
+      }
+     ],
+     "pages": "66–69",
+     "id": "9-jahon-2019-19"
+    },
+    {
+     "n": 20,
+     "title": "Rossiya imperiyasining tashqi siyosati",
+     "text": [
+      "## Quruqlikdagi imperiya",
+      "Britaniya yoki Fransiyadan farqli ravishda Rossiya qo'shni yerlarni bosib olib, bevosita o'z tarkibiga qo'shardi. 1873-yilda Xiva xonligi qaram bo'ldi, 1885-yilga kelib turkman yerlarining bosib olinishi yakunlandi.",
+      "## 1877–1878-yillardagi urush",
+      "Bolqonda slavyan xalqlarining qo'zg'oloni shafqatsiz bostirilgach, Rossiya 1877-yil aprelda Usmonlilar davlatiga urush e'lon qildi va g'alaba qozondi. San-Stefano shartnomasiga ko'ra Serbiya, Chernogoriya va Ruminiya to'la mustaqil, Bolgariya esa katta muxtor davlat bo'ldi.",
+      "## Berlin kongressi",
+      "Britaniya va Avstriya-Vengriya Rossiyaning kuchayishidan cho'chib, 1878-yilda Berlinda kongress chaqirtirdi. Bolgariya bo'lindi, Bosniya va Gersegovina Avstriya-Vengriya, Kipr Britaniya nazoratiga o'tdi. Rossiya Kars, Ardahon va Botumini oldi.",
+      "## O'rta Osiyo masalasi",
+      "1873-yilgi bitim bilan Afg'oniston Rossiya ta'siridan tashqarida deb tan olindi. 1885-yilgi Kushka to'qnashuvidan keyin chegaralar belgilandi.",
+      "## Rossiya–Yaponiya urushi",
+      "Manjuriya va Koreya uchun raqobat 1904-yilda urushga aylandi. Yaponiya Port-Arturga to'satdan hujum qildi va uni egalladi, 1905-yil mayda Susimada rus flotini tor-mor etdi. Portsmut sulhiga ko'ra Rossiya Janubiy Saxalin va Port-Arturni berdi, Koreyani Yaponiya ta'sir doirasi deb tan oldi. Bu mag'lubiyat podsho hokimiyati obro'siga qattiq putur yetkazdi va mamlakatdagi inqilobni yanada kuchaytirdi."
+     ],
+     "terms": [
+      [
+       "Vassal",
+       "kuchli davlatga qaram hukmdor yoki davlat"
+      ],
+      [
+       "Demobilizatsiya",
+       "qo'shinni urush holatidan tinch holatga o'tkazish"
+      ]
+     ],
+     "dates": [
+      [
+       "1877–1878-yillar",
+       "Rossiya–Usmonlilar urushi"
+      ],
+      [
+       "1878-yil",
+       "San-Stefano va Berlin"
+      ],
+      [
+       "1904–1905-yillar",
+       "Rossiya–Yaponiya urushi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "San-Stefano shartnomasi Rossiya g'alabasidan keyin tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "1878-yil."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Berlin kongressi Rossiya yutuqlarini kamaytirgan.",
+       "answer": "To'g'ri",
+       "explain": "Bolgariya bo'lingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yaponiya bilan urushda Rossiya yengan.",
+       "answer": "Noto'g'ri",
+       "explain": "Port-Artur va Susimada mag'lub bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rossiyaning okeanortida ko'p mustamlakasi bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U qo'shni yerlarni o'ziga qo'shgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Susima jangi qachon bo'lgan?",
+       "options": [
+        "1904-yil",
+        "1878-yil",
+        "1885-yil",
+        "1905-yil"
+       ],
+       "answer": 3,
+       "explain": "Rus floti halok bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Berlin kongressida Kipr kimga berildi?",
+       "options": [
+        "Britaniyaga",
+        "Rossiyaga",
+        "Gretsiyaga",
+        "Avstriya-Vengriyaga"
+       ],
+       "answer": 0,
+       "explain": "Boshqaruv huquqi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Portsmut sulhida Rossiya nimani berdi?",
+       "options": [
+        "Janubiy Saxalinni",
+        "Botumini",
+        "Xivani",
+        "Karsni"
+       ],
+       "answer": 0,
+       "explain": "Port-Artur ijarasi bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1877-yilda Rossiya kimga urush e'lon qildi?",
+       "options": [
+        "Yaponiyaga",
+        "Usmonlilar davlatiga",
+        "Afg'onistonga",
+        "Britaniyaga"
+       ],
+       "answer": 1,
+       "explain": "Bolqon xalqlarini himoya bahonasida."
+      }
+     ],
+     "pages": "69–73",
+     "id": "9-jahon-2019-20"
+    },
+    {
+     "n": 21,
+     "title": "Rossiyada Davlat dumasining tashkil etilishi",
+     "text": [
+      "## Ishchilar va partiyalar",
+      "Korxonalarda ish kuni 12–14 soat davom etar, haq kam edi. 1883-yilda Plexanov \"Mehnatni ozod qilish\" guruhini tuzdi. 1898-yilda Rossiya sotsial-demokratik ishchi partiyasi tashkil topdi va 1903-yilda bolsheviklar hamda mensheviklarga bo'lindi. Bolsheviklar rahbari Lenin hokimiyatni qurolli qo'zg'olon bilan olish tarafdori edi.",
+      "## \"Qonli yakshanba\"",
+      "1905-yil 9-yanvarda Peterburg ishchilari podshoga iltimosnoma topshirish uchun tinch yurish qildi. Ular 8 soatlik ish kuni va erkinlik so'radi, ammo qo'shin ularni o'qqa tutdi. Bu voqea birinchi rus inqilobini boshlab berdi. Ish tashlashlar, dehqonlar qo'zg'oloni boshlandi, yozda \"Potyomkin\" kemasi matroslari isyon ko'tardi.",
+      "## 17-oktabr Manifesti",
+      "Nikolay II yon berishga majbur bo'ldi: Manifest so'z, matbuot, yig'ilish erkinligi va qonun chiqaruvchi Davlat dumasini va'da qildi.",
+      "## Dumalar",
+      "Birinchi (1906) va Ikkinchi (1907) Duma pomeshik yerlarini dehqonlarga bo'lib berishni talab qilgani uchun tarqatib yuborildi. 1907-yil 3-iyundagi yangi saylov qonuni yer egalariga katta ustunlik berdi: bitta pomeshik ovozi yuzlab ishchi ovoziga teng edi.",
+      "## Natija",
+      "Inqilob mag'lub bo'ldi, lekin Rossiyada parlament va qonuniy kasaba uyushmalari paydo bo'ldi, dehqonlarning yer uchun to'lovlari bekor qilindi."
+     ],
+     "terms": [
+      [
+       "Davlat dumasi",
+       "Rossiya parlamenti quyi palatasi"
+      ],
+      [
+       "Manifest",
+       "hukmdorning xalqqa tantanali murojaati"
+      ],
+      [
+       "Bolsheviklar",
+       "qurolli inqilob tarafdori bo'lgan oqim"
+      ]
+     ],
+     "dates": [
+      [
+       "1898-yil",
+       "RSDRP tuzildi"
+      ],
+      [
+       "1905–1907-yillar",
+       "birinchi rus inqilobi"
+      ],
+      [
+       "1906-yil",
+       "Birinchi Duma"
+      ]
+     ],
+     "people": [
+      [
+       "Georgiy Plexanov",
+       "rus sotsial-demokrati"
+      ],
+      [
+       "Vladimir Lenin",
+       "bolsheviklar rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Qonli yakshanba\" 1905-yil 9-yanvarda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Birinchi inqilobning boshlanishi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Birinchi Duma 5 yil to'liq ishlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bir necha oyda tarqatib yuborilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bolsheviklarga Lenin rahbarlik qilgan.",
+       "answer": "To'g'ri",
+       "explain": "1903-yilgi bo'linishdan keyin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1907-yilgi saylov qonuni hammaga teng ovoz bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Pomeshiklarga katta ustunlik bergan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Manifest qachon e'lon qilingan?",
+       "options": [
+        "1905-yil 9-yanvar",
+        "1905-yil 17-oktabr",
+        "1907-yil 3-iyun",
+        "1906-yil aprel"
+       ],
+       "answer": 1,
+       "explain": "Duma va erkinliklar va'da qilingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi kemada qo'zg'olon ko'tarilgan?",
+       "options": [
+        "Avrora",
+        "Varyag",
+        "Potyomkin",
+        "Petropavlovsk"
+       ],
+       "answer": 2,
+       "explain": "Qora dengiz flotida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dumalarda asosiy masala qaysi edi?",
+       "options": [
+        "Koloniyalar",
+        "Yer masalasi",
+        "Maktab",
+        "Flot"
+       ],
+       "answer": 1,
+       "explain": "Dehqonlar yer talab qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Mehnatni ozod qilish\" guruhini kim tuzgan?",
+       "options": [
+        "Lenin",
+        "Stolipin",
+        "Plexanov",
+        "Nikolay II"
+       ],
+       "answer": 2,
+       "explain": "1883-yilda."
+      }
+     ],
+     "pages": "73–76",
+     "id": "9-jahon-2019-21"
+    },
+    {
+     "n": 22,
+     "title": "XIX asr oxiri – XX asr boshlarida Avstriya-Vengriya imperiyasi",
+     "text": [
+      "## Ikki qismli monarxiya",
+      "1867-yilda Avstriya imperatori va venger zodagonlari kelishib, Avstriya-Vengriya imperiyasini tuzdi. Umumiy hukmdor Gabsburglar sulolasidan bo'lib, tashqi ishlar, harbiy va moliya vazirligi ham umumiy edi. Qolgan ishlarda Avstriya va Vengriyaning o'z parlamenti va hukumati bor edi. Chexlar, slovaklar, xorvatlar, polyaklar va boshqa slavyan xalqlari esa teng huquqdan mahrum edi.",
+      "## Iqtisodiyot",
+      "Feodal qoldiqlar tufayli imperiya Yevropaning rivojlangan mamlakatlaridan orqada qoldi. Avstriya va Chexiyada sanoat, Vengriyada oziq-ovqat ishlab chiqarish rivojlandi. Germaniya va Fransiya kapitaliga qaramlik kuchli edi.",
+      "## Ishchilar harakati",
+      "1884-yilda ishchilarga qarshi favqulodda qonun joriy etildi, biroq 1889-yilga kelib sotsial-demokratik partiya shakllandi. Uzoq kurash natijasida 1907-yilda erkaklarga umumiy saylov huquqi berildi.",
+      "## Milliy harakat",
+      "Chexlar ona tilining teng bo'lishini talab qildi; Praga universiteti nemis va chex bo'limlariga ajraldi. Xorvatiya va Galitsiyada ham norozilik kuchaydi. Ba'zi siyosatchilar slavyan yerlarini uchinchi teng qism qilish — trializmni taklif etdi, lekin hukmron doiralar rad qildi. 1912-yilgi iqtisodiy inqiroz va Budapeshtdagi barrikada janglari imperiya inqirozi chuqurligini ko'rsatdi. Milliy masala hal etilmagani keyinchalik imperiyaning parchalanishiga olib keldi."
+     ],
+     "terms": [
+      [
+       "Trializm",
+       "imperiyani uch teng qismga aylantirish g'oyasi"
+      ],
+      [
+       "Federatsiya",
+       "teng huquqli hududlardan iborat ittifoq davlat"
+      ]
+     ],
+     "dates": [
+      [
+       "1867-yil",
+       "Avstriya-Vengriya tuzildi"
+      ],
+      [
+       "1907-yil",
+       "saylov islohoti"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Avstriya-Vengriya 1867-yildagi kelishuv bilan tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "Umumiy monarx bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Imperiyadagi slavyan xalqlari vengerlar bilan teng huquqli edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular mustaqil boshqaruvga ega emas edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Trializm g'oyasi amalga oshgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Hukmron doiralar rad etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1907-yilda erkaklarga umumiy saylov huquqi berilgan.",
+       "answer": "To'g'ri",
+       "explain": "Ishchilar kurashi natijasida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Imperiyani qaysi sulola boshqargan?",
+       "options": [
+        "Romanovlar",
+        "Gabsburglar",
+        "Gogensollernlar",
+        "Burbonlar"
+       ],
+       "answer": 1,
+       "explain": "1918-yilgacha."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Umumiy vazirliklar qaysi edi?",
+       "options": [
+        "Tashqi ishlar, harbiy, moliya",
+        "Ta'lim, sog'liq, savdo",
+        "Adliya, politsiya, pochta",
+        "Dehqonchilik, yo'l, sanoat"
+       ],
+       "answer": 0,
+       "explain": "Uchta umumiy vazirlik."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Trializm nima?",
+       "options": [
+        "Slavyan yerlarini uchinchi teng qism qilish",
+        "Uch partiya ittifoqi",
+        "Uch tilda o'qitish",
+        "Uchlar ittifoqi"
+       ],
+       "answer": 0,
+       "explain": "Federatsiya g'oyasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Praga universitetida qaysi ikki til ishlatilgan?",
+       "options": [
+        "Venger va polyak",
+        "Nemis va chex",
+        "Rus va chex",
+        "Nemis va italyan"
+       ],
+       "answer": 1,
+       "explain": "Chex harakati yutug'i."
+      }
+     ],
+     "pages": "76–80",
+     "id": "9-jahon-2019-22"
+    },
+    {
+     "n": 23,
+     "title": "Avstriya-Vengriya imperiyasining tashqi siyosati",
+     "text": [
+      "## Bolqonga intilish",
+      "Germaniya birlashgach, Avstriya-Vengriya ta'sirini faqat Bolqonda kengaytira olardi. Bu yerda uning manfaati Rossiya va Usmonlilar davlati bilan to'qnashdi. 1879-yilda u Germaniya bilan ittifoq tuzdi.",
+      "## Bosniya inqirozi",
+      "Berlin kongressidan beri Bosniya va Gersegovina Avstriya-Vengriya boshqaruvida edi. 1908-yilda imperiya uni rasman qo'shib oldi. Serbiya va Rossiya norozi bo'ldi, ammo Germaniya tahdidi ularni chekinishga majbur qildi.",
+      "## Birinchi Bolqon urushi",
+      "1912-yilda Bolgariya, Serbiya, Gretsiya va Chernogoriya ittifoq tuzib, Usmonlilar davlatiga urush ochdi. Usmonlilar Yevropadagi yerlarining deyarli hammasini yo'qotdi.",
+      "## Ikkinchi Bolqon urushi",
+      "G'oliblar yerni bo'lishda kelisha olmadi. 1913-yilda Bolgariya Serbiya va Gretsiyaga hujum qildi, ammo Ruminiya va Usmonlilar ham unga qarshi chiqqach, mag'lub bo'ldi. Serbiya mintaqaning eng kuchli davlatiga aylandi.",
+      "## Sarayevo voqeasi",
+      "Avstriya-Vengriya kuchaygan Serbiyani yo'q qilishga intildi. 1914-yil 28-iyunda Sarayevoda serb millatchisi taxt vorisi Frans Ferdinandni o'ldirdi. Vena buni urush boshlash uchun bahona qildi va bir oydan so'ng Serbiyaga urush e'lon qildi. Ittifoqlar tizimi ishga tushib, bir necha kun ichida Yevropaning deyarli barcha yirik davlatlari mojaroga tortildi. Shuning uchun Bolqon o'sha davrda \"Yevropaning porox bochkasi\" deb atalgan edi."
+     ],
+     "terms": [
+      [
+       "Bolqon ittifoqi",
+       "Bolgariya, Serbiya, Gretsiya va Chernogoriya birligi"
+      ],
+      [
+       "Voris",
+       "taxtga navbatdagi da'vogar"
+      ]
+     ],
+     "dates": [
+      [
+       "1908-yil",
+       "Bosniya inqirozi"
+      ],
+      [
+       "1912–1913-yillar",
+       "Bolqon urushlari"
+      ],
+      [
+       "1914-yil 28-iyun",
+       "Sarayevo suiqasdi"
+      ]
+     ],
+     "people": [
+      [
+       "Frans Ferdinand",
+       "Avstriya-Vengriya taxti vorisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1908-yilda Bosniya va Gersegovina rasman qo'shib olingan.",
+       "answer": "To'g'ri",
+       "explain": "Rossiya norozi bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Birinchi Bolqon urushi Usmonlilarga qarshi edi.",
+       "answer": "To'g'ri",
+       "explain": "Bolqon ittifoqi g'alaba qozongan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ikkinchi Bolqon urushida Bolgariya yutgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U mag'lub bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Frans Ferdinand Venada o'ldirilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Sarayevoda o'ldirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Frans Ferdinand qachon o'ldirildi?",
+       "options": [
+        "1914-yil 28-iyul",
+        "1913-yil iyun",
+        "1908-yil oktabr",
+        "1914-yil 28-iyun"
+       ],
+       "answer": 3,
+       "explain": "Bir oydan keyin urush boshlandi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bolqon urushlaridan keyin qaysi davlat kuchaydi?",
+       "options": [
+        "Bolgariya",
+        "Usmonlilar davlati",
+        "Albaniya",
+        "Serbiya"
+       ],
+       "answer": 3,
+       "explain": "Bu Venani tashvishga soldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi Bolqon urushi qachon boshlandi?",
+       "options": [
+        "1912-yil",
+        "1908-yil",
+        "1913-yil",
+        "1878-yil"
+       ],
+       "answer": 0,
+       "explain": "Ikkinchisi 1913-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Avstriya-Vengriyaning asosiy ittifoqchisi kim?",
+       "options": [
+        "Rossiya",
+        "Serbiya",
+        "Fransiya",
+        "Germaniya"
+       ],
+       "answer": 3,
+       "explain": "1879-yildan."
+      }
+     ],
+     "pages": "80–82",
+     "id": "9-jahon-2019-23"
+    },
+    {
+     "n": 24,
+     "title": "XIX asr oxiri – XX asr boshlarida Italiya",
+     "text": [
+      "## Birlashuvning yakuni",
+      "Fransiya Prussiya bilan urushda yengilib, Rimdagi qo'shinini olib ketgach, 1870-yil sentabrda italyan qo'shini Rimni egalladi. 1871-yilda u qirollik poytaxti bo'ldi. Papa hokimiyati Vatikan bilan cheklandi. Italiya qirol Viktor Emmanuil II boshchiligidagi konstitutsiyaviy monarxiya edi.",
+      "## Iqtisodiyot",
+      "Italiya agrar davlat bo'lib qoldi. Janubda yirik yer egalari dehqonlarni og'ir shartda ijaraga oldirar, hosilning katta qismini tortib olardi. Davlat qarzi o'sdi. Shimolda esa sanoat rivojlandi: temiryo'llar, savdo floti, 1899-yilda tashkil topgan \"Fiat\" zavodi tez kengaydi. Millionlab italyanlar ish izlab chet elga ketdi.",
+      "## Jolitti davri",
+      "1898-yilda Milandagi qo'zg'olon qo'shin kuchi bilan bostirildi. 1903–1914-yillarda uzilishlar bilan bosh vazir bo'lgan Jolitti yon berish yo'lini tanladi: kasaba uyushmalari va ish tashlashga ruxsat berdi, ayol va bolalar tungi mehnatini chekladi, erkaklarning deyarli barchasiga saylov huquqini berdi.",
+      "## Tashqi siyosat",
+      "Millatchilar italyanlar yashaydigan qo'shni yerlarni qo'shib olishni — irredentizmni talab qildi. Tunis masalasida Fransiyadan xafa bo'lgan Italiya 1882-yilda Uchlar ittifoqiga qo'shildi. 1896-yilda Efiopiyada, Adua yonida og'ir mag'lub bo'ldi. 1911–1912-yillarda Usmonlilardan Liviyani tortib oldi. Natijada Uchlar ittifoqi bilan aloqasi asta-sekin zaiflashdi."
+     ],
+     "terms": [
+      [
+       "Irredentizm",
+       "qo'shni italyan yerlarini qo'shib olish harakati"
+      ],
+      [
+       "Vatikan",
+       "Rim papasi davlati"
+      ]
+     ],
+     "dates": [
+      [
+       "1871-yil",
+       "Rim — Italiya poytaxti"
+      ],
+      [
+       "1896-yil",
+       "Adua jangi"
+      ],
+      [
+       "1911–1912-yillar",
+       "Italiya–Usmonlilar urushi"
+      ]
+     ],
+     "people": [
+      [
+       "Jovanni Jolitti",
+       "islohotchi bosh vazir"
+      ],
+      [
+       "Viktor Emmanuil II",
+       "Italiya qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Rim 1870-yilda italyan qo'shini tomonidan egallangan.",
+       "answer": "To'g'ri",
+       "explain": "Fransuzlar chiqib ketgach."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jolitti kasaba uyushmalarini taqiqlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularga va ish tashlashga ruxsat bergan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Italiya Aduada Efiopiyani yenggan.",
+       "answer": "Noto'g'ri",
+       "explain": "Efiopiya g'alaba qozongan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1912-yilda Liviya Italiya qo'liga o'tgan.",
+       "answer": "To'g'ri",
+       "explain": "Usmonlilardan tortib olingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Adua jangi qachon bo'lgan?",
+       "options": [
+        "1882-yil",
+        "1911-yil",
+        "1896-yil",
+        "1870-yil"
+       ],
+       "answer": 2,
+       "explain": "Italiya uchun og'ir mag'lubiyat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Fiat\" qaysi sohada mashhur?",
+       "options": [
+        "Avtomobil",
+        "Neft",
+        "Choy",
+        "Kema"
+       ],
+       "answer": 0,
+       "explain": "Turin zavodi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Irredentizm nima?",
+       "options": [
+        "Qullikni bekor qilish",
+        "Cherkov islohoti",
+        "Italyanlar yashaydigan yerlarni qo'shib olish g'oyasi",
+        "Erkin savdo siyosati"
+       ],
+       "answer": 2,
+       "explain": "Millatchilar harakati."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birlashgan Italiyaning birinchi qiroli kim?",
+       "options": [
+        "Piy IX",
+        "Garibaldi",
+        "Viktor Emmanuil II",
+        "Jolitti"
+       ],
+       "answer": 2,
+       "explain": "Konstitutsiyaviy monarxiya."
+      }
+     ],
+     "pages": "83–85",
+     "id": "9-jahon-2019-24"
+    },
+    {
+     "n": 25,
+     "title": "XIX asr oxiri – XX asr boshlarida Bolqon davlatlari",
+     "text": [
+      "## Usmonlilar hukmronligi ostida",
+      "1870-yillarda bolgarlar, makedonlar, bosniyaliklar va serblarning bir qismi hali Usmonlilar davlati tarkibida edi. Polyak, chex, slovak va xorvatlar esa boshqa imperiyalarga bo'ysunardi.",
+      "## Bolgariya ozodligi",
+      "Vasil Levskiy yashirin inqilobiy qo'mitalar tuzdi va 1873-yilda qatl etildi. 1876-yil aprel qo'zg'oloni shafqatsiz bostirildi, shoir Xristo Botev jangda halok bo'ldi. 1877–1878-yillardagi Rossiya–Usmonlilar urushidan so'ng Bolgariya davlati tiklandi, 1879-yilda konstitutsiya qabul qilindi.",
+      "## Knyaz Battenberg",
+      "Rossiya taklifi bilan knyaz bo'lgan Aleksandr Battenberg mustaqil siyosat yurita boshladi. 1885-yilda Shimoliy va Janubiy Bolgariya birlashdi. Rossiya norozi bo'lib zobitlarini chaqirib oldi, 1886-yilda knyaz taxtdan ketdi. Keyingi hukmdor Ferdinand Koburg 1908-yilda to'la mustaqillik e'lon qildi. Ikkinchi Bolqon urushidagi mag'lubiyat Bolgariyani Germaniya tomoniga burdi.",
+      "## Serbiya va Albaniya",
+      "Berlin kongressi Serbiya mustaqilligini tan oldi. U barcha serb yerlarini birlashtirishga intilib, Rossiyaga tayandi. Albaniyada 1909–1911-yillardagi qo'zg'olonlardan keyin, Birinchi Bolqon urushi vaqtida — 1912-yil 28-noyabrda mustaqillik e'lon qilindi. Ismoil Qamali boshchiligida muvaqqat hukumat tuzildi, 1913-yilda buyuk davlatlar Albaniya mustaqilligini tan oldi. Biroq albanlar yashaydigan Kosovo Serbiya tarkibida qoldi va bu keyingi nizolarga sabab bo'ldi."
+     ],
+     "terms": [
+      [
+       "Muxtoriyat",
+       "ichki ishlarda o'zini o'zi boshqarish"
+      ]
+     ],
+     "dates": [
+      [
+       "1876-yil",
+       "Bolgariyada aprel qo'zg'oloni"
+      ],
+      [
+       "1885-yil",
+       "Bolgariya birlashuvi"
+      ],
+      [
+       "1912-yil 28-noyabr",
+       "Albaniya mustaqilligi"
+      ]
+     ],
+     "people": [
+      [
+       "Vasil Levskiy",
+       "bolgar inqilobchisi"
+      ],
+      [
+       "Xristo Botev",
+       "shoir, qo'zg'olon qahramoni"
+      ],
+      [
+       "Aleksandr Battenberg",
+       "Bolgariya knyazi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xristo Botev Bolgariya ozodligi uchun kurashgan.",
+       "answer": "To'g'ri",
+       "explain": "1876-yilda halok bo'lgan shoir."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bolgariya 1908-yilda to'la mustaqillik e'lon qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Ferdinand davrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Albaniya Birinchi jahon urushidan keyin mustaqil bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1912-yil 28-noyabrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Serbiya Rossiyaga dushman bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Rossiyaga tayangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yashirin inqilobiy qo'mitalarni kim tuzgan?",
+       "options": [
+        "Ferdinand Koburg",
+        "Vasil Levskiy",
+        "Aleksandr Battenberg",
+        "Xristo Botev"
+       ],
+       "answer": 1,
+       "explain": "1873-yilda qatl etilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bolgariyaning ikki qismi qachon birlashdi?",
+       "options": [
+        "1878-yil",
+        "1908-yil",
+        "1912-yil",
+        "1885-yil"
+       ],
+       "answer": 3,
+       "explain": "Battenberg davrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aprel qo'zg'oloni qaysi yilda bo'lgan?",
+       "options": [
+        "1873-yil",
+        "1879-yil",
+        "1876-yil",
+        "1909-yil"
+       ],
+       "answer": 2,
+       "explain": "Shafqatsiz bostirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Serbiya mustaqilligini nima tasdiqladi?",
+       "options": [
+        "Parij sulhi",
+        "Ikkinchi Bolqon urushi",
+        "Berlin kongressi",
+        "Antanta"
+       ],
+       "answer": 2,
+       "explain": "1878-yilda."
+      }
+     ],
+     "pages": "86–89",
+     "id": "9-jahon-2019-25"
+    }
+   ]
+  },
+  {
+   "title": "V bob. XIX asr oxiri – XX asr boshlarida Osiyo davlatlari",
+   "topics": [
+    {
+     "n": 26,
+     "title": "XIX asrning oxiri va XX asr boshlarida Yaponiya",
+     "text": [
+      "## Meydzi islohotlari",
+      "1868-yildan imperator Musuxito davrida Yaponiya G'arb tajribasi asosida yangilana boshladi, lekin milliy an'analarini saqladi. Yagona pul — iyena joriy etildi, ichki bojxonalar olib tashlandi, tabaqalar rasman tenglashtirildi, umumiy harbiy xizmat kiritildi. Yer erkin sotiladigan bo'ldi, soliq pul bilan olindi.",
+      "## Sanoatlashish",
+      "Davlat Yevropadan tayyor texnika sotib olib, zavodlar qurdi va keyin ularni arzon narxda xususiy kompaniyalarga sotdi. Avval to'qimachilik, so'ng og'ir sanoat rivojlandi, yirik monopoliyalar paydo bo'ldi. Ammo ishchilar kam haq olar, yer solig'ini to'lay olmagan dehqonlar ijarachiga aylanardi.",
+      "## 1889-yil konstitutsiyasi",
+      "Prussiya namunasidagi konstitutsiya ikki palatali parlament tuzdi. Biroq asosiy hokimiyat imperatorda qoldi, saylov huquqi mulk bilan cheklandi.",
+      "## Bosqinchilik siyosati",
+      "Yaponiya 1876-yilda Koreyaga teng bo'lmagan shartnomani qabul qildirdi, 1894–1895-yillardagi urushda Xitoyni yengib, Tayvanni oldi. Lyaodun yarimorolini esa Rossiya, Germaniya va Fransiya bosimi ostida qaytarishga majbur bo'ldi. 1904–1905-yillarda Rossiyani ham mag'lub etdi va 1910-yilda Koreyani bosib oldi. Shu tariqa Yaponiya Sharqdagi yagona mustamlakachi davlatga aylandi. U G'arb davlatlari bilan ilgari tuzilgan teng bo'lmagan shartnomalarni ham bekor qilishga erishdi."
+     ],
+     "terms": [
+      [
+       "Anneksiya",
+       "boshqa davlat yerini zo'rlik bilan qo'shib olish"
+      ],
+      [
+       "Tovon",
+       "yengilgan davlat to'laydigan haq"
+      ]
+     ],
+     "dates": [
+      [
+       "1889-yil",
+       "Yaponiya konstitutsiyasi"
+      ],
+      [
+       "1894–1895-yillar",
+       "yapon–xitoy urushi"
+      ],
+      [
+       "1910-yil",
+       "Koreya bosib olindi"
+      ]
+     ],
+     "people": [
+      [
+       "Musuxito",
+       "Meydzi davri imperatori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1889-yilda Yaponiyada konstitutsiya qabul qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Prussiya namunasi asosida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yaponiyada hokimiyat to'liq parlamentga o'tgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Asosiy vakolatlar imperatorda qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Davlat qurgan zavodlarni xususiy kompaniyalarga sotgan.",
+       "answer": "To'g'ri",
+       "explain": "Arzon narxda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yaponiya Koreyani 1910-yilda mustaqil deb e'lon qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni o'ziga qo'shib olgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yaponiya Xitoydan qaysi orolni oldi?",
+       "options": [
+        "Saxalin",
+        "Gonkong",
+        "Filippin",
+        "Tayvan"
+       ],
+       "answer": 3,
+       "explain": "1895-yilgi Simonoseki sulhi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yapon–Xitoy urushi qachon bo'lgan?",
+       "options": [
+        "1894–1895",
+        "1904–1905",
+        "1877–1878",
+        "1911–1912"
+       ],
+       "answer": 0,
+       "explain": "Koreya uchun raqobat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Konstitutsiyaga qaysi davlat namuna bo'lgan?",
+       "options": [
+        "AQSH",
+        "Prussiya",
+        "Fransiya",
+        "Shveytsariya"
+       ],
+       "answer": 1,
+       "explain": "Kuchli monarx hokimiyati tufayli."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yaponiya 1905-yilda kimni yengdi?",
+       "options": [
+        "Germaniyani",
+        "Britaniyani",
+        "Rossiyani",
+        "AQSHni"
+       ],
+       "answer": 2,
+       "explain": "Port-Artur va Susimada."
+      }
+     ],
+     "pages": "90–94",
+     "id": "9-jahon-2019-26"
+    },
+    {
+     "n": 27,
+     "title": "XIX asrning oxirida Xitoy",
+     "text": [
+      "## Yarimmustamlaka",
+      "XIX asr oxirida Sin imperiyasi qoloq agrar davlat bo'lib, yer asosan zamindorlar qo'lida edi. Kompradorlar — chet el firmalari bilan ishlaydigan savdogarlar boyidi. 1894–1895-yillarda Yaponiyaga yutqazgandan so'ng buyuk davlatlar Xitoyni ta'sir doiralariga bo'lib oldi: Germaniya Shandunda, Rossiya Port-Arturda, Britaniya Yanszi vodiysida, Fransiya janubda o'rnashdi. 1884–1885-yillarda Xitoy Vyetnamdan ham voz kechgan edi.",
+      "## Islohot g'oyasi",
+      "Milliy ziyolilar mamlakatni yangilashga chaqirdi. Sun Yatsen 1894-yilda \"Xitoy uyg'onish jamiyati\"ni tuzib, manjur Sin sulolasini ag'darishni maqsad qildi.",
+      "## Ixetuanlar qo'zg'oloni",
+      "1899-yilda \"Adolat va totuvlik musht\" yashirin jamiyati a'zolari — ixetuanlar chet elliklar va missionerlarga qarshi qo'zg'oldi. 1900-yilda ular Pekinga kirib, elchixonalarni qamal qildi. Malika Sisi ham ularni qo'lladi. Sakkiz davlat — Germaniya, Yaponiya, Italiya, Britaniya, AQSH, Fransiya, Rossiya va Avstriya-Vengriya qo'shin yuborib, Pekinni egalladi va taladi.",
+      "## 1901-yilgi shartnoma",
+      "Xitoy juda katta tovon to'lashga, chet el qo'shinlarini poytaxt yo'lida saqlashga rozi bo'ldi. Imperiya yanada qaram bo'ldi, ammo qo'zg'olon mustamlakachilarni Xitoyni ochiqdan-ochiq bo'lib olishdan tiyib turdi. Mag'lubiyat ko'pchilikni Sin sulolasi bilan mamlakatni qutqarib bo'lmaydi degan xulosaga olib keldi."
+     ],
+     "terms": [
+      [
+       "Komprador",
+       "chet el kapitali vositachisi"
+      ],
+      [
+       "Intervensiya",
+       "boshqa davlat ishiga qurol bilan aralashish"
+      ],
+      [
+       "Ta'sir doirasi",
+       "kuchli davlat manfaati ustun hudud"
+      ]
+     ],
+     "dates": [
+      [
+       "1899–1901-yillar",
+       "ixetuanlar qo'zg'oloni"
+      ]
+     ],
+     "people": [
+      [
+       "Sun Yatsen",
+       "xitoy inqilobchisi"
+      ],
+      [
+       "Sisi",
+       "Sin saroyidagi hukmron malika"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ixetuanlar chet elliklarga qarshi qo'zg'olgan.",
+       "answer": "To'g'ri",
+       "explain": "1899-yilda boshlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ixetuanlarga qarshi sakkiz davlat qo'shin yuborgan.",
+       "answer": "To'g'ri",
+       "explain": "Pekin egallangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1901-yilgi shartnoma Xitoyga mustaqillik bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "U og'ir tovon va qaramlik keltirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xitoy hech qaysi davlatga ta'sir doirasi bermagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U bir necha davlat o'rtasida bo'lingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Komprador kim?",
+       "options": [
+        "Dehqon",
+        "Manjur askari",
+        "Chet el firmalari vositachisi",
+        "Missioner"
+       ],
+       "answer": 2,
+       "explain": "Xorijiy savdoga xizmat qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shandunda qaysi davlat ta'sirini o'rnatdi?",
+       "options": [
+        "Germaniya",
+        "Italiya",
+        "Yaponiya",
+        "AQSH"
+       ],
+       "answer": 0,
+       "explain": "1897-yildan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Xitoy uyg'onish jamiyati\"ni kim tuzgan?",
+       "options": [
+        "Sisi",
+        "Sun Yatsen",
+        "Yuan Shikay",
+        "Lin Szesyuy"
+       ],
+       "answer": 1,
+       "explain": "1894-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Pekin qachon chet el qo'shini tomonidan egallandi?",
+       "options": [
+        "1895-yil",
+        "1900-yil",
+        "1911-yil",
+        "1884-yil"
+       ],
+       "answer": 1,
+       "explain": "Sakkiz davlat aralashuvi."
+      }
+     ],
+     "pages": "94–97",
+     "id": "9-jahon-2019-27"
+    },
+    {
+     "n": 28,
+     "title": "XX asr boshlarida Xitoyning ijtimoiy-iqtisodiy va siyosiy ahvoli",
+     "text": [
+      "## Inqiroz kuchayishi",
+      "XX asr boshida Sin hukumati kechikib islohotlar boshladi, lekin manjur sulolasiga ishonch qolmagan edi. Chet el qarzi o'sib, temiryo'llar xorijiylar qo'liga o'tdi.",
+      "## Sun Yatsen",
+      "Shifokor va inqilobchi Sun Yatsen 1905-yilda turli guruhlarni \"Birlashgan ittifoq\"qa (Tunmenxoy) jamladi. Uning dasturi uch tamoyilga asoslandi: milliy mustaqillik, respublika boshqaruvi va xalq farovonligi, ya'ni yerga teng huquq.",
+      "## Sinxay inqilobi",
+      "1911-yil oktabrda Uchan shahrida askarlar qo'zg'olon ko'tardi, ko'plab viloyatlar Sin hokimiyatidan ajraldi. 1912-yil 1-yanvarda Nankinda Xitoy Respublikasi e'lon qilindi, Sun Yatsen vaqtincha prezident bo'ldi. Fevralda so'nggi imperator taxtdan voz kechdi. 1644-yildan hukmronlik qilgan Sin sulolasi va ming yillar davom etgan imperatorlik tuzumi tugadi.",
+      "## Yuan Shikay diktaturasi",
+      "Fuqarolar urushi va chet el aralashuvidan qochish uchun Sun Yatsen prezidentlikni general Yuan Shikayga topshirdi. Yuan erkinliklarni bekor qilib, parlamentni tarqatdi. Demokratlar Gomindan partiyasini tuzdi, 1913-yilda \"ikkinchi inqilob\" boshlandi, biroq chet el yordamiga tayangan hukumat uni bostirdi. 1914-yilda harbiy diktatura o'rnatildi. Yuan hatto o'zini imperator deb e'lon qilishga urindi, ammo qattiq qarshilikka uchrab, 1916-yilda vafot etdi. Shundan keyin mamlakat harbiy hokimlar o'rtasida bo'linib ketdi."
+     ],
+     "terms": [
+      [
+       "Sinxay inqilobi",
+       "1911–1912-yillarda Sinni ag'dargan inqilob"
+      ],
+      [
+       "Gomindan",
+       "1912-yilda tuzilgan Milliy partiya"
+      ]
+     ],
+     "dates": [
+      [
+       "1905-yil",
+       "\"Birlashgan ittifoq\" tuzildi"
+      ],
+      [
+       "1911-yil oktabr",
+       "Uchan qo'zg'oloni"
+      ],
+      [
+       "1912-yil 1-yanvar",
+       "Xitoy Respublikasi"
+      ]
+     ],
+     "people": [
+      [
+       "Sun Yatsen",
+       "respublika asoschisi"
+      ],
+      [
+       "Yuan Shikay",
+       "general, diktator"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sin sulolasi 1912-yilda taxtdan tushgan.",
+       "answer": "To'g'ri",
+       "explain": "Imperatorlik tuzumi tugagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sun Yatsen Xitoyning birinchi vaqtincha prezidenti bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1912-yil 1-yanvardan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yuan Shikay parlament huquqlarini kengaytirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U parlamentni tarqatgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sinxay inqilobi Pekinda dehqonlar qo'zg'oloni bilan boshlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uchanda askarlar boshlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'zg'olon 1911-yilda qaysi shaharda boshlangan?",
+       "options": [
+        "Uchan",
+        "Shanxay",
+        "Pekin",
+        "Gonkong"
+       ],
+       "answer": 0,
+       "explain": "Oktabr oyida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1912-yilda qaysi partiya tuzilgan?",
+       "options": [
+        "Gomindan",
+        "Ixetuan",
+        "Svaraj",
+        "Majlis"
+       ],
+       "answer": 0,
+       "explain": "Milliy partiya."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sun Yatsen hokimiyatni kimga topshirdi?",
+       "options": [
+        "Sisiga",
+        "Lin Szesyuyga",
+        "Yuan Shikayga",
+        "Musuxitoga"
+       ],
+       "answer": 2,
+       "explain": "Urushdan qochish uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sin sulolasi qachondan hukmron edi?",
+       "options": [
+        "1368-yildan",
+        "1800-yildan",
+        "1644-yildan",
+        "1840-yildan"
+       ],
+       "answer": 2,
+       "explain": "Manjurlar sulolasi."
+      }
+     ],
+     "pages": "97–100",
+     "id": "9-jahon-2019-28"
+    },
+    {
+     "n": 29,
+     "title": "XIX asr oxiri – XX asr boshlarida Hindiston",
+     "text": [
+      "## Mustamlaka iqtisodi",
+      "Hindistonni ingliz vitse-qiroli boshqarardi. Temiryo'llar, port shaharlaridagi fabrikalar asosan xomashyoni olib chiqish uchun qurildi. Viloyatlar bitta ekinga ixtisoslashtirildi: Bengaliya kanop, Assam choy, Bombay atrofi paxta yetishtirdi. Og'ir soliqlar va ocharchilikdan millionlab odam nobud bo'ldi.",
+      "## Hindiston Milliy Kongressi",
+      "1885-yilda Bombayda Hindiston Milliy Kongressi tuzildi. Dastlab u faqat yumshoq islohotlar so'radi. Radikal qanotga Bal Tilak boshchilik qildi: u hindlarning milliy g'ururini uyg'otdi, ingliz mollariga boykot e'lon qilishga chaqirdi. 1906-yilda Musulmonlar ligasi ham tashkil topdi.",
+      "## Bengaliyaning bo'linishi",
+      "1905-yilda vitse-qirol Bengaliyani ikkiga bo'ldi. Norozilik butun mamlakatga yoyildi: \"svaraj\" — o'z boshqaruvi, \"svadeshi\" — o'z mahsuloti shiorlari tarqaldi. 1907-yilda Kongress mo'tadillar va radikallarga bo'linib ketdi, Tilak esa olti yilga qamaldi.",
+      "## Yon berishlar",
+      "1909-yilgi qonun hindlarning juda oz qismiga, hindu va musulmonlar uchun alohida saylov huquqini berdi; bu diniy bo'linishni kuchaytirdi. 1911-yilda Bengaliya qayta birlashtirildi, poytaxt Kalkuttadan Dehliga ko'chirildi. Bu ozodlik harakatining birinchi katta yutug'i edi, lekin asosiy maqsad — mustaqillik hali oldinda turardi. Mustamlaka hokimiyati yon berish bilan birga matbuotni cheklab, faollarni qamashda davom etdi."
+     ],
+     "terms": [
+      [
+       "Svaraj",
+       "o'z boshqaruvimiz"
+      ],
+      [
+       "Svadeshi",
+       "o'z mahsulotimiz"
+      ],
+      [
+       "Monokultura",
+       "faqat bitta ekin yetishtirish"
+      ]
+     ],
+     "dates": [
+      [
+       "1885-yil",
+       "Hindiston Milliy Kongressi"
+      ],
+      [
+       "1905–1911-yillar",
+       "Bengaliyaning bo'linishi"
+      ]
+     ],
+     "people": [
+      [
+       "Bal Gangadhar Tilak",
+       "radikal oqim yetakchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Hindiston Milliy Kongressi 1885-yilda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "Bombayda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bengaliyaning bo'linishi noroziliklarni tinchitgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularni kuchaytirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Svaraj\" o'zini o'zi boshqarish degani.",
+       "answer": "To'g'ri",
+       "explain": "Kongress shiori."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1909-yilgi qonun barcha hindlarga saylov huquqi bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Juda oz qismiga bergan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kongressning radikal qanotiga kim boshchilik qilgan?",
+       "options": [
+        "Tilak",
+        "Dafferin",
+        "Tagor",
+        "Dyurand"
+       ],
+       "answer": 0,
+       "explain": "Boykot tarafdori."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Poytaxt 1911-yilda qayerga ko'chirildi?",
+       "options": [
+        "Bombayga",
+        "Dehliga",
+        "Madrasga",
+        "Panjobga"
+       ],
+       "answer": 1,
+       "explain": "Kalkuttadan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Svadeshi\" nima?",
+       "options": [
+        "O'z mahsulotimiz",
+        "O'z hokimiyatimiz",
+        "Yer solig'i",
+        "Harbiy xizmat"
+       ],
+       "answer": 0,
+       "explain": "Ingliz mollaridan voz kechish."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Musulmonlar ligasi qachon tuzilgan?",
+       "options": [
+        "1885-yil",
+        "1857-yil",
+        "1911-yil",
+        "1906-yil"
+       ],
+       "answer": 3,
+       "explain": "Kongressdan keyin."
+      }
+     ],
+     "pages": "101–105",
+     "id": "9-jahon-2019-29"
+    },
+    {
+     "n": 30,
+     "title": "XIX asr oxiri – XX asr boshlarida Eron",
+     "text": [
+      "## Ikki imperiya orasida",
+      "XIX asr oxirida qojarlar Eroni Britaniya va Rossiyaga qaram bo'ldi. Chet elliklar konsessiyalar oldi: inglizlarning \"Shahanshoh banki\" pul chiqarish huquqiga ega edi, Rossiya shimolda ta'sirini o'tkazdi. Mamlakat qarzga botdi, dehqon va hunarmandlar qashshoqlashdi.",
+      "## Inqilobning boshlanishi",
+      "1905-yilda Tehronda savdogar va ruhoniylar noroziligi boshlandi. Odamlar masjid va maqbaralarda \"best\"da o'tirib, adolat va qonunli boshqaruv talab qildi. 1906-yilda shoh Muzaffariddin konstitutsiya haqida farmon chiqardi va Tehronda birinchi Majlis — parlament yig'ildi. Konstitutsiya shoh hokimiyatini chekladi, fuqarolar tengligi va shaxs daxlsizligini e'lon qildi.",
+      "## Aksilinqilob",
+      "Yangi shoh Muhammad Ali 1908-yilda rus zobitlari boshqargan kazak brigadasi bilan Majlisni to'pga tutdi. Kurash markazi Tabrizga ko'chdi. 1909-yilda inqilobchilar Tehronni egallab, shohni taxtdan tushirdi va yosh Ahmadshohni qo'ydi.",
+      "## Inqilobning bostirilishi",
+      "1907-yilda Britaniya va Rossiya Eronni shimoliy rus, janubiy ingliz va betaraf mintaqalarga bo'lib olgan edi. 1911-yilda rus qo'shini kirib, Majlis tarqatildi va inqilob tugadi. U Eronda konstitutsiyaviy boshqaruvga yo'l ochgan muhim voqea bo'ldi. Shundan keyin mamlakat amalda chet davlatlar nazoratida qoldi, Birinchi jahon urushida esa jang maydoniga aylandi."
+     ],
+     "terms": [
+      [
+       "Best",
+       "muqaddas joyda o'tirib norozilik bildirish"
+      ],
+      [
+       "Konsessiya",
+       "chet elga boylikdan foydalanish huquqini berish"
+      ],
+      [
+       "Majlis",
+       "Eron parlamenti"
+      ]
+     ],
+     "dates": [
+      [
+       "1905–1911-yillar",
+       "Eron inqilobi"
+      ],
+      [
+       "1907-yil",
+       "Britaniya–Rossiya bitimi"
+      ]
+     ],
+     "people": [
+      [
+       "Muzaffariddin",
+       "konstitutsiyaga rozi bo'lgan shoh"
+      ],
+      [
+       "Muhammad Ali",
+       "aksilinqilobchi shoh"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Eron inqilobi 1905–1911-yillarda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Konstitutsiyaviy inqilob."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1907-yilda Eron Britaniya va Rossiya ta'sir doiralariga bo'lingan.",
+       "answer": "To'g'ri",
+       "explain": "O'rtasi betaraf edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shoh Muhammad Ali Majlis tarafdori edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U 1908-yilda Majlisni to'pga tutgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Inqilob butunlay natijasiz qolgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Konstitutsiya va parlament paydo bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi Majlis qayerda ochilgan?",
+       "options": [
+        "Tehronda",
+        "Tabrizda",
+        "Isfahonda",
+        "Sherozda"
+       ],
+       "answer": 0,
+       "explain": "1906-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Best\" nima?",
+       "options": [
+        "Soliq turi",
+        "Harbiy qism",
+        "Muqaddas joyda o'tirib norozilik bildirish",
+        "Yer islohoti"
+       ],
+       "answer": 2,
+       "explain": "Unda jazolash mumkin emas edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Inqilobni bostirgan qo'shin qaysi davlatniki edi?",
+       "options": [
+        "Yaponiyaniki",
+        "AQSHniki",
+        "Rossiyaniki",
+        "Usmonlilarniki"
+       ],
+       "answer": 2,
+       "explain": "1911-yilda kirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Konstitutsiya farmonini qaysi shoh chiqardi?",
+       "options": [
+        "Ahmadshoh",
+        "Muhammad Ali",
+        "Muzaffariddin",
+        "Nosiriddin"
+       ],
+       "answer": 2,
+       "explain": "1906-yilda."
+      }
+     ],
+     "pages": "105–108",
+     "id": "9-jahon-2019-30"
+    },
+    {
+     "n": 31,
+     "title": "XIX asr oxiri – XX asr boshlarida Afg'oniston",
+     "text": [
+      "## Ikkinchi ingliz–afg'on urushi",
+      "Rossiya Kobulga elchilar yuborgach, Britaniya ham o'z missiyasini qabul qilishni talab qildi. Amir Sheralixon rad etgach, 1878-yilda urush boshlandi. 1879-yilda uning o'g'li Yoqubxon Gandamak bitimini imzolab, tashqi siyosatni inglizlarga topshirdi. Tez orada Kobulda qo'zg'olon ko'tarilib, ingliz vakili o'ldirildi. 1880-yilda Ayubxon Mayvandda ingliz qo'shinini tor-mor etdi.",
+      "## Amir Abdurahmon",
+      "Inglizlar qo'shinini olib chiqib, taxtni Abdurahmonga qoldirdi, lekin tashqi siyosat nazoratini saqlab qoldi. Abdurahmon (1880–1901) qattiqqo'l usullar bilan mamlakatni birlashtirdi, qaroqchilikni tugatdi, yagona pul va o'lchovlarni joriy etdi, yevropaliklar kirishini chekladi.",
+      "## Dyurand chizig'i",
+      "Rossiya bilan shimoliy chegara 1880-yillarda belgilandi. 1893-yilda ingliz vakili Dyurand bilan bitim tuzildi: janubdagi ko'plab pushtun qabilalari Britaniya Hindistoni tomonida qoldi. Bu chegara hanuz bahsli.",
+      "## Habibulloxon va yosh afg'onlar",
+      "1901-yilda taxtga o'tirgan Habibulloxon otasining siyosatini davom ettirdi. 1907-yilgi ingliz-rus bitimi Afg'onistonni Britaniya ta'sir doirasi deb tan oldi. Mahmud Tarziy rahbarligidagi \"Yosh afg'onlar\" gazeta chiqarib, maktab, fan va konstitutsiyani targ'ib qildi. Ularga shahzoda Omonulloxon xayrixoh edi. U 1919-yilda taxtga chiqib, uchinchi ingliz–afg'on urushidan so'ng mamlakatning to'la mustaqilligiga erishdi va islohotlar boshladi."
+     ],
+     "terms": [
+      [
+       "Missiya",
+       "elchilar vakilligi"
+      ],
+      [
+       "Dyurand chizig'i",
+       "Afg'oniston va Britaniya Hindistoni chegarasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1878–1880-yillar",
+       "ikkinchi ingliz–afg'on urushi"
+      ],
+      [
+       "1893-yil",
+       "Dyurand bitimi"
+      ]
+     ],
+     "people": [
+      [
+       "Abdurahmon",
+       "afg'on amiri, 1880–1901"
+      ],
+      [
+       "Habibulloxon",
+       "afg'on amiri"
+      ],
+      [
+       "Mahmud Tarziy",
+       "ma'rifatparvar"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Gandamak bitimi Afg'onistonni inglizlarga qaram qilgan.",
+       "answer": "To'g'ri",
+       "explain": "1879-yilda imzolangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dyurand chizig'i Rossiya bilan chegara edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U Britaniya Hindistoni bilan chegara."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Abdurahmon mamlakatni birlashtirishga intilgan.",
+       "answer": "To'g'ri",
+       "explain": "Yagona pul va o'lchov joriy etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yosh afg'onlar maktab va fanni targ'ib qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Mahmud Tarziy gazetasi orqali."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikkinchi ingliz–afg'on urushi qachon boshlandi?",
+       "options": [
+        "1878-yil",
+        "1838-yil",
+        "1893-yil",
+        "1907-yil"
+       ],
+       "answer": 0,
+       "explain": "1880-yilgacha davom etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dyurand bitimi qachon tuzildi?",
+       "options": [
+        "1879-yil",
+        "1893-yil",
+        "1885-yil",
+        "1901-yil"
+       ],
+       "answer": 1,
+       "explain": "Abdurahmon davrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yosh afg'onlar rahbari kim?",
+       "options": [
+        "Mahmud Tarziy",
+        "Ayubxon",
+        "Sheralixon",
+        "Yoqubxon"
+       ],
+       "answer": 0,
+       "explain": "Gazeta muharriri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1901-yilda taxtga kim chiqdi?",
+       "options": [
+        "Habibulloxon",
+        "Omonulloxon",
+        "Do'st Muhammad",
+        "Ayubxon"
+       ],
+       "answer": 0,
+       "explain": "Abdurahmonning o'g'li."
+      }
+     ],
+     "pages": "108–112",
+     "id": "9-jahon-2019-31"
+    },
+    {
+     "n": 32,
+     "title": "XIX asr oxiri – XX asr boshlarida Usmonli davlati",
+     "text": [
+      "## Qarz va qaramlik",
+      "Usmonlilar davlati asosan agrar bo'lib, sanoati zaif edi. Hukumat chet eldan ko'p qarz oldi va 1875-yilda uni to'lashga qurbi yetmay qoldi. Moliya Yevropa nazoratiga o'tdi. Germaniya imperiya yerlariga da'vo qilmagani uchun ittifoqchi deb ko'rildi va Bag'dod temiryo'li huquqini oldi.",
+      "## Birinchi konstitutsiya",
+      "\"Yangi usmonlilar\" konstitutsiya uchun kurashdi. 1876-yilda sulton Abdulaziz ag'darildi, yil oxirida Abdulhamid II konstitutsiyani e'lon qildi. Ammo 1878-yilda u parlamentni tarqatib, uzoq davom etgan mustabid boshqaruvni o'rnatdi. Bu yillar xalq xotirasida \"zulm davri\" bo'lib qoldi.",
+      "## Yosh turklar",
+      "1889-yilda Istanbul harbiy tibbiyot maktabida \"Birlik va taraqqiyot\" yashirin tashkiloti tuzildi. Uning a'zolari va maslakdoshlari \"Yosh turklar\" deb ataldi. 1908-yil iyulda Makedoniyadagi zobitlar qo'zg'olonidan so'ng sulton konstitutsiyani tikladi.",
+      "## Taxt almashuvi va \"Uchlik\"",
+      "1909-yilda eski tuzum tarafdorlarining isyoni bostirilib, Abdulhamid II taxtdan tushirildi. Imperiya Liviyadan va Bolqon urushlarida Yevropadagi yerlarining deyarli hammasidan ajraldi. 1913-yilda hokimiyat Anvar, Tal'at va Jamol poshsholar \"uchligi\"ga o'tdi. 1914-yil 2-avgustda ular Germaniya bilan maxfiy ittifoq tuzdi. Bu qadam davlatni Birinchi jahon urushiga tortdi va oxir-oqibat imperiyaning qulashiga olib keldi."
+     ],
+     "terms": [
+      [
+       "Yosh turklar",
+       "konstitutsiya tarafdorlari harakati"
+      ],
+      [
+       "Zulm davri",
+       "Abdulhamid II mustabidligi davri"
+      ]
+     ],
+     "dates": [
+      [
+       "1876-yil",
+       "birinchi konstitutsiya"
+      ],
+      [
+       "1908-yil",
+       "Yosh turklar inqilobi"
+      ],
+      [
+       "1914-yil 2-avgust",
+       "Germaniya bilan maxfiy ittifoq"
+      ]
+     ],
+     "people": [
+      [
+       "Abdulhamid II",
+       "sulton, 1876–1909"
+      ],
+      [
+       "Anvar poshsho",
+       "Yosh turklar yetakchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Birinchi usmonli konstitutsiyasi 1876-yilda e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Dekabr oyida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Abdulhamid II parlamentni tarqatib yuborgan.",
+       "answer": "To'g'ri",
+       "explain": "Mustabid boshqaruv o'rnatgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yosh turklar konstitutsiyani bekor qilishni talab qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni tiklashni talab qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1914-yilda Usmonlilar Antanta bilan ittifoq tuzgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Germaniya bilan tuzgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Konstitutsiya qachon tiklandi?",
+       "options": [
+        "1889-yil",
+        "1908-yil",
+        "1909-yil",
+        "1913-yil"
+       ],
+       "answer": 1,
+       "explain": "Zobitlar qo'zg'olonidan keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Uchlik\" a'zosi kim?",
+       "options": [
+        "Abdulaziz",
+        "Namiq Kemal",
+        "Anvar poshsho",
+        "Mahmud II"
+       ],
+       "answer": 2,
+       "explain": "Tal'at va Jamol bilan birga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yashirin tashkilot nomi nima edi?",
+       "options": [
+        "Hurriyat va birdamlik",
+        "Birlik va taraqqiyot",
+        "Xalq majlisi",
+        "Vatan partiyasi"
+       ],
+       "answer": 1,
+       "explain": "1889-yilda tuzilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1909-yilda kim taxtdan tushirildi?",
+       "options": [
+        "Abdulaziz",
+        "Murod V",
+        "Mahmud II",
+        "Abdulhamid II"
+       ],
+       "answer": 3,
+       "explain": "Isyon bostirilgandan so'ng."
+      }
+     ],
+     "pages": "112–116",
+     "id": "9-jahon-2019-32"
+    }
+   ]
+  },
+  {
+   "title": "VI bob. XIX asr oxiri – XX asr boshlarida Afrika mamlakatlari",
+   "topics": [
+    {
+     "n": 33,
+     "title": "Shimoliy Afrika mamlakatlari",
+     "text": [
+      "## Misr: \"Misr misrliklarniki\"",
+      "Suvaysh kanali qarzlari sabab Misr moliyasi Britaniya va Fransiya nazoratiga o'tdi. Jamoliddin al-Afg'oniy musulmonlarni birlashishga va konstitutsiyaga chaqirdi. Vatanparvarlar \"Misr misrliklarniki\" shiori ostida kurashdi, harakatga polkovnik Ahmad Orabi boshchilik qildi. 1882-yilda ingliz floti Iskandariyani to'pga tutdi, qo'shin Qohirani egalladi. Orabi surgun qilindi, Misr amalda Britaniya mustamlakasiga aylandi. 1888-yilgi xalqaro bitim Suvaysh kanalini barcha davlat kemalari uchun ochiq deb e'lon qildi.",
+      "## Sudanda mahdiylar davlati",
+      "1881-yilda Muhammad Ahmad o'zini Mahdiy deb e'lon qilib, Misr va yevropaliklar zulmiga qarshi qo'zg'olon boshladi. 1885-yilda qo'zg'olonchilar Xartumni olib, general Gordon qo'shinini yengdi. Mustaqil davlat tuzildi, Mahdiy vafotidan so'ng uni xalifa Abdulloh boshqardi. 1898-yilda Omdurman jangida inglizlar pulemyot va to'plar yordamida uni tor-mor etdi.",
+      "## Fransiya va Italiya bosqini",
+      "Fransiya 1881-yilda Tunisni, 1912-yilda Marokashni o'z protektoratiga aylantirdi; Marokashning kichik qismi Ispaniyaga tegdi. Jazoirda unumdor yerlar fransuz ko'chmanchilariga berildi, mahalliy aholi kamsituvchi qonunlarga bo'ysunardi. \"Yosh jazoirliklar\" teng huquq talab qildi. 1911–1912-yillarda Italiya Liviyani Usmonlilardan tortib oldi. Shunday qilib, Birinchi jahon urushi arafasida butun Shimoliy Afrika Yevropa davlatlari qo'l ostida edi."
+     ],
+     "terms": [
+      [
+       "Mahdiy",
+       "oxirzamonda keladigan adolatli rahbar haqidagi tushuncha"
+      ],
+      [
+       "Protektorat",
+       "kuchli davlat himoyasidagi qaram davlat"
+      ],
+      [
+       "Xadiv",
+       "Misr hukmdori unvoni"
+      ]
+     ],
+     "dates": [
+      [
+       "1882-yil",
+       "Britaniya Misrni egalladi"
+      ],
+      [
+       "1881–1898-yillar",
+       "Sudanda mahdiylar harakati"
+      ],
+      [
+       "1912-yil",
+       "Marokash protektorati"
+      ]
+     ],
+     "people": [
+      [
+       "Ahmad Orabi",
+       "Misr polkovnigi, vatanparvar"
+      ],
+      [
+       "Jamoliddin al-Afg'oniy",
+       "musulmonlarni birlikka chaqirgan mutafakkir"
+      ],
+      [
+       "Muhammad Ahmad",
+       "Mahdiy"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1882-yilda Britaniya Misrni egallagan.",
+       "answer": "To'g'ri",
+       "explain": "Orabi qo'shini yengilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mahdiylar Xartumni qo'lga kiritgan.",
+       "answer": "To'g'ri",
+       "explain": "1885-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Marokash 1912-yilda Fransiya protektorati bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Bir qismi Ispaniyaga tegdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Suvaysh kanali faqat ingliz kemalari uchun ochiq edi.",
+       "answer": "Noto'g'ri",
+       "explain": "1888-yilgi bitim uni hammaga ochiq qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Misr vatanparvar qo'shiniga kim boshchilik qilgan?",
+       "options": [
+        "Muhammad Ali",
+        "Gordon",
+        "Ahmad Orabi",
+        "Abdulqodir"
+       ],
+       "answer": 2,
+       "explain": "Seylonga surgun qilingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sudan qo'zg'oloni rahbari kim?",
+       "options": [
+        "Muhammad Ahmad",
+        "Jamoliddin al-Afg'oniy",
+        "Samori Ture",
+        "Menelik II"
+       ],
+       "answer": 0,
+       "explain": "O'zini Mahdiy deb e'lon qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mahdiylar davlati qaysi jangda yengildi?",
+       "options": [
+        "Adua",
+        "Susima",
+        "Mayvand",
+        "Omdurman"
+       ],
+       "answer": 3,
+       "explain": "1898-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Liviyani kim bosib oldi?",
+       "options": [
+        "Fransiya",
+        "Britaniya",
+        "Germaniya",
+        "Italiya"
+       ],
+       "answer": 3,
+       "explain": "1911–1912-yillarda."
+      }
+     ],
+     "pages": "116–119",
+     "id": "9-jahon-2019-33"
+    },
+    {
+     "n": 34,
+     "title": "Tropik va Janubiy Afrika mamlakatlari",
+     "text": [
+      "## Afrikaning bo'lib olinishi",
+      "Olmos va oltin konlari topilgach, Yevropa davlatlari qit'aga yopirildi. 1884–1885-yillarda Berlin konferensiyasi mustamlakalarni bo'lish qoidalarini belgiladi, afrikaliklarning fikri so'ralmadi. Fransiya G'arbiy Afrikani, Britaniya Nigeriya, Uganda va Janubni, Germaniya Togo, Kamerun, Sharqiy va Janubi-G'arbiy Afrikani, Portugaliya Angola va Mozambikni egalladi. Kongo Belgiya qiroli Leopold II mulkiga aylandi, aholi kauchuk yig'ishga shafqatsiz majburlandi.",
+      "## Janubiy Afrika",
+      "Ingliz sarmoyadori Sesil Rods olmos va oltin konlarini qo'lga kiritib, Keyptaundan Qohiragacha ingliz mulki bo'lishini orzu qildi. 1899–1902-yillardagi urushdan keyin Bur respublikalari bosib olindi, 1910-yilda Janubiy Afrika Ittifoqi tuzildi.",
+      "## Qarshilik",
+      "Samori Ture G'arbiy Afrikada fransuzlarga uzoq qarshilik ko'rsatdi. Zulus hukmdori Ketchvayo 1879-yilda ingliz qo'shinini bir jangda yengdi, lekin oxirida mag'lub bo'ldi. Janubi-G'arbiy Afrikada gerero va nama xalqlari 1904–1908-yillarda nemislarga qarshi qo'zg'oldi; Samuel Magarero va Xendrik Vitboy yetakchi edi. Germaniya qo'shini ularning katta qismini qirib tashladi. Bu XX asrning birinchi genotsidi deb ataladi.",
+      "## Efiopiya va Madagaskar",
+      "1896-yilda Madagaskar Fransiya mustamlakasi bo'ldi. Efiopiya esa Menelik II boshchiligida Aduada Italiyani yengib, mustaqilligini saqladi. Undan tashqari faqat Liberiya mustaqil qoldi."
+     ],
+     "terms": [
+      [
+       "Genotsid",
+       "xalqni ataylab qirib tashlash"
+      ],
+      [
+       "Tropik Afrika",
+       "Sahroi Kabirdan janubdagi issiq iqlimli Afrika"
+      ]
+     ],
+     "dates": [
+      [
+       "1884–1885-yillar",
+       "Berlin konferensiyasi"
+      ],
+      [
+       "1896-yil",
+       "Adua jangi"
+      ],
+      [
+       "1904–1908-yillar",
+       "gerero va nama qo'zg'olonlari"
+      ]
+     ],
+     "people": [
+      [
+       "Sesil Rods",
+       "ingliz sarmoyadori va siyosatchisi"
+      ],
+      [
+       "Ketchvayo",
+       "zuluslar hukmdori"
+      ],
+      [
+       "Menelik II",
+       "Efiopiya imperatori"
+      ],
+      [
+       "Samori Ture",
+       "G'arbiy Afrika qarshilik rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Berlin konferensiyasida afrikaliklar ishtirok etmagan.",
+       "answer": "To'g'ri",
+       "explain": "Yevropa davlatlari qaror qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Efiopiya o'z mustaqilligini saqlab qolgan.",
+       "answer": "To'g'ri",
+       "explain": "1896-yilda Italiyani yenggan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nigeriya Germaniya mustamlakasi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U Britaniya mustamlakasi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gerero va nama xalqlari nemislarga qarshi qo'zg'olgan.",
+       "answer": "To'g'ri",
+       "explain": "1904–1908-yillarda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Keyptaundan Qohiragacha\" g'oyasi kimniki edi?",
+       "options": [
+        "Leopold II",
+        "Gordon",
+        "Sesil Rods",
+        "Ketchvayo"
+       ],
+       "answer": 2,
+       "explain": "Olmos konlari egasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kongo kimning mulkiga aylangan?",
+       "options": [
+        "Viktoriya",
+        "Vilgelm II",
+        "Menelik II",
+        "Leopold II"
+       ],
+       "answer": 3,
+       "explain": "Belgiya qiroli."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zuluslarga kim boshchilik qilgan?",
+       "options": [
+        "Samori Ture",
+        "Vitboy",
+        "Ketchvayo",
+        "Magarero"
+       ],
+       "answer": 2,
+       "explain": "1879-yilgi urushda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Janubiy Afrika Ittifoqi qachon tuzildi?",
+       "options": [
+        "1910-yil",
+        "1884-yil",
+        "1896-yil",
+        "1902-yil"
+       ],
+       "answer": 0,
+       "explain": "To'rt mustamlaka birlashtirildi."
+      }
+     ],
+     "pages": "120–124",
+     "id": "9-jahon-2019-34"
+    }
+   ]
+  },
+  {
+   "title": "VII bob. 1914–1918-yillardagi Birinchi jahon urushi",
+   "topics": [
+    {
+     "n": 35,
+     "title": "Birinchi jahon urushining boshlanishi va borishi",
+     "text": [
+      "## Sabab va bahona",
+      "Urushning asosiy sababi ikki harbiy blok — Antanta va Uchlar ittifoqining mustamlaka, bozor va ta'sir uchun raqobati edi. 1914-yil 28-iyunda Sarayevoda Gavrilo Prinsip Avstriya-Vengriya taxti vorisi Frans Ferdinandni o'ldirdi. 28-iyulda Vena Serbiyaga urush e'lon qildi. Rossiya safarbarlik boshlagach, Germaniya 1-avgustda unga, 3-avgustda Fransiyaga urush ochdi. Betaraf Belgiyaga bostirib kirilgach, 4-avgustda Britaniya ham urushga qo'shildi.",
+      "## Shliffen rejasining barbod bo'lishi",
+      "Germaniya Belgiya orqali tez yurib, Fransiyani bir necha haftada yengmoqchi edi. Biroq Rossiya sharqda hujum boshladi, sentabrda esa Marna jangida fransuz-ingliz qo'shini nemislarni to'xtatdi. G'arbda uzoq xandaq urushi boshlandi.",
+      "## Yangi ishtirokchilar",
+      "1914-yil kuzida Usmonlilar davlati Germaniya tomonida urushga kirdi. 1915-yilda Italiya Antantaga o'tdi, Bolgariya esa Germaniyaga qo'shildi va To'rtlar ittifoqi tuzildi. Yaponiya Germaniyaning Osiyodagi mulklarini egalladi.",
+      "## 1915-yil: \"Buyuk chekinish\"",
+      "Germaniya zarbasi ostida rus qo'shini Polsha, Galitsiya va Boltiqbo'yining bir qismini tashlab chiqdi. G'arbda Ipr yonida nemislar keng miqyosda birinchi marta zaharli gaz qo'lladi. Nemis suvosti kemasi \"Luzitaniya\" yo'lovchi kemasini cho'ktirdi. Yuzlab begunoh yo'lovchi, jumladan, 128 amerikalik halok bo'ldi va bu AQSHda kuchli g'azab uyg'otdi."
+     ],
+     "terms": [
+      [
+       "Ultimatum",
+       "rad etilsa urush tahdidi bo'lgan qat'iy talab"
+      ],
+      [
+       "Antanta",
+       "Fransiya, Rossiya va Britaniya bloki"
+      ],
+      [
+       "To'rtlar ittifoqi",
+       "Germaniya, Avstriya-Vengriya, Usmonlilar, Bolgariya"
+      ]
+     ],
+     "dates": [
+      [
+       "1914-yil 28-iyun",
+       "Sarayevo suiqasdi"
+      ],
+      [
+       "1914-yil 28-iyul",
+       "Serbiyaga urush e'lon qilindi"
+      ],
+      [
+       "1914-yil sentabr",
+       "Marna jangi"
+      ],
+      [
+       "1915-yil",
+       "Buyuk chekinish"
+      ]
+     ],
+     "people": [
+      [
+       "Gavrilo Prinsip",
+       "Sarayevo suiqasdini qilgan"
+      ],
+      [
+       "Shliffen",
+       "nemis generali, reja muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Marna jangi Germaniyaning tez g'alaba rejasini buzgan.",
+       "answer": "To'g'ri",
+       "explain": "1914-yil sentabrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Britaniya Belgiyaga hujumdan so'ng urushga kirgan.",
+       "answer": "To'g'ri",
+       "explain": "1914-yil 4-avgustda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Italiya urushda Germaniya tomonida jang qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1915-yilda Antantaga o'tgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Zaharli gaz birinchi marta keng miqyosda Ipr yonida qo'llangan.",
+       "answer": "To'g'ri",
+       "explain": "1915-yil aprelida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Frans Ferdinandni kim o'ldirgan?",
+       "options": [
+        "Shliffen",
+        "Anvar poshsho",
+        "Brusilov",
+        "Gavrilo Prinsip"
+       ],
+       "answer": 3,
+       "explain": "Sarayevoda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nemis rejasini kim ishlab chiqqan?",
+       "options": [
+        "Fosh",
+        "Shliffen",
+        "Nevel",
+        "Gindenburg"
+       ],
+       "answer": 1,
+       "explain": "Belgiya orqali tez yurish rejasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "To'rtlar ittifoqiga kim kirmagan?",
+       "options": [
+        "Italiya",
+        "Bolgariya",
+        "Usmonlilar davlati",
+        "Germaniya"
+       ],
+       "answer": 0,
+       "explain": "U Antantaga o'tgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Buyuk chekinish\" qaysi qo'shinga tegishli?",
+       "options": [
+        "Nemis qo'shiniga",
+        "Ingliz qo'shiniga",
+        "Yapon qo'shiniga",
+        "Rus qo'shiniga"
+       ],
+       "answer": 3,
+       "explain": "1915-yilda."
+      }
+     ],
+     "pages": "125–130",
+     "id": "9-jahon-2019-35"
+    },
+    {
+     "n": 36,
+     "title": "1916–1917-yillardagi urush harakatlari",
+     "text": [
+      "## Verden",
+      "1916-yil fevralda Germaniya Parij yo'lidagi Verden qal'asiga katta hujum boshladi. Fransuzlar qattiq qarshilik ko'rsatdi. Jang dekabrgacha davom etdi, ikki tomon yuz minglab odam yo'qotdi, front esa deyarli o'zgarmadi. Tarixda u \"Verden qirg'ini\" deb ataladi.",
+      "## Somma jangi",
+      "Verdenga bosimni kamaytirish uchun iyulda inglizlar va fransuzlar Somma daryosida hujumga o'tdi. Sentabrda ingliz qo'shini tarixda birinchi marta tank qo'lladi. Noyabrgacha davom etgan janglarda bir milliondan ortiq kishi o'ldi, yaralandi yoki asir tushdi.",
+      "## Brusilov hujumi",
+      "1916-yil iyunda general Brusilov boshchiligidagi rus armiyasi Galitsiyada Avstriya-Vengriya frontini yorib o'tdi. Avstriya-Vengriya juda katta talafot ko'rdi. Avgustda Ruminiya Antanta tomonida urushga kirdi, ammo tez yengildi.",
+      "## AQSHning urushga kirishi",
+      "Dastlab betaraf bo'lgan AQSH Antantaga qarz va qurol berib boyidi. 1917-yil fevralda Germaniya cheklanmagan suvosti urushini e'lon qildi va Amerika kemalari ham cho'ktirila boshladi. 1917-yil 6-aprelda AQSH Germaniyaga urush e'lon qildi. Yangi kuch va resurslar Antantaning g'alabasini tezlashtirdi. Ayni yili G'arbiy frontda fransuz generali Nevel boshlagan hujum katta qurbonlar bilan barbod bo'ldi, askarlar orasida isyonlar chiqdi. Har ikki tomon urushdan holdan toygan edi."
+     ],
+     "terms": [
+      [
+       "Betaraflik",
+       "urushda qatnashmaslik"
+      ],
+      [
+       "Cheklanmagan suvosti urushi",
+       "barcha kemalarni ogohlantirmay cho'ktirish"
+      ]
+     ],
+     "dates": [
+      [
+       "1916-yil fevral–dekabr",
+       "Verden jangi"
+      ],
+      [
+       "1916-yil iyul–noyabr",
+       "Somma jangi"
+      ],
+      [
+       "1917-yil 6-aprel",
+       "AQSH urushga kirdi"
+      ]
+     ],
+     "people": [
+      [
+       "Aleksey Brusilov",
+       "rus generali"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Tank birinchi marta Somma jangida qo'llangan.",
+       "answer": "To'g'ri",
+       "explain": "Inglizlar tomonidan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Verden jangi bir haftada tugagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Fevraldan dekabrgacha davom etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSH 1917-yil aprelda urushga kirgan.",
+       "answer": "To'g'ri",
+       "explain": "Suvosti urushi sabab."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ruminiya urushda tez g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "U tez mag'lub bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Verden jangi qachon boshlandi?",
+       "options": [
+        "1916-yil fevral",
+        "1914-yil avgust",
+        "1915-yil aprel",
+        "1917-yil iyun"
+       ],
+       "answer": 0,
+       "explain": "21-fevralda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Galitsiyada hujumga kim boshchilik qilgan?",
+       "options": [
+        "Fosh",
+        "Petain",
+        "Nevel",
+        "Brusilov"
+       ],
+       "answer": 3,
+       "explain": "1916-yil yozida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Somma qaysi frontda?",
+       "options": [
+        "Sharqiy front",
+        "Kavkaz fronti",
+        "G'arbiy front",
+        "Italiya fronti"
+       ],
+       "answer": 2,
+       "explain": "Fransiyada."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "AQSHni urushga nima undadi?",
+       "options": [
+        "Verden jangi",
+        "Brest sulhi",
+        "Kompyen bitimi",
+        "Cheklanmagan suvosti urushi"
+       ],
+       "answer": 3,
+       "explain": "Amerika kemalari cho'ktirildi."
+      }
+     ],
+     "pages": "130–132",
+     "id": "9-jahon-2019-36"
+    },
+    {
+     "n": 37,
+     "title": "Birinchi jahon urushining yakunlari va oqibatlari",
+     "text": [
+      "## Urushning jamiyatga ta'siri",
+      "Iqtisod harbiy ehtiyojga bo'ysundirildi, oziq-ovqat kartochka bilan tarqatildi. Charchagan aholi va askarlar tinchlik talab qila boshladi.",
+      "## Rossiyaning urushdan chiqishi",
+      "1917-yil fevral inqilobi imperatorni taxtdan ketkazdi. Muvaqqat hukumat urushni davom ettirdi. Noyabrda bolsheviklar hokimiyatni egallab, sulh taklif qildi. 1918-yil 3-martda Brest sulhi imzolandi: Rossiya Boltiqbo'yi, Polsha va Ukrainadan voz kechdi.",
+      "## So'nggi janglar",
+      "1918-yil yanvarda AQSH prezidenti Vilson tinchlikning 14 bandini e'lon qildi. Bahorda Germaniya G'arbda so'nggi hujumini boshladi, ammo marshal Fosh boshchiligidagi ittifoqchilar qarshi hujumga o'tdi. Kuzda Bolgariya, Usmonlilar va Avstriya-Vengriya taslim bo'ldi.",
+      "## Kompyen yarash bitimi",
+      "9-noyabrda Germaniyada inqilob yuz berib, Vilgelm II taxtdan voz kechdi. 11-noyabrda Kompyen o'rmonida yarash bitimi imzolandi va urush tugadi.",
+      "## Oqibatlar",
+      "1919-yil 28-iyundagi Versal sulhi Germaniyani aybdor deb topdi: u yerlaridan, mustamlakalaridan va kuchli armiyasidan ayrildi, katta tovon to'laydigan bo'ldi. Urushda 38 davlat qatnashdi, 10 millionga yaqin askar halok bo'ldi, 20 milliondan ortig'i yaralandi. To'rt imperiya — Rossiya, Germaniya, Avstriya-Vengriya va Usmonlilar davlati yo'q bo'ldi. Ularning o'rnida Polsha, Chexoslovakiya, Finlyandiya kabi yangi davlatlar tuzildi yoki qayta tiklandi."
+     ],
+     "terms": [
+      [
+       "Reparatsiya",
+       "yengilgan davlat to'laydigan tovon"
+      ],
+      [
+       "Dekret",
+       "oliy hokimiyatning qonun kuchidagi qarori"
+      ],
+      [
+       "Separat sulh",
+       "ittifoqchilarsiz alohida tuzilgan sulh"
+      ]
+     ],
+     "dates": [
+      [
+       "1917-yil",
+       "Rossiyada ikki to'ntarish"
+      ],
+      [
+       "1918-yil 3-mart",
+       "Brest sulhi"
+      ],
+      [
+       "1918-yil 11-noyabr",
+       "Kompyen yarash bitimi"
+      ],
+      [
+       "1919-yil 28-iyun",
+       "Versal sulhi"
+      ]
+     ],
+     "people": [
+      [
+       "Ferdinand Fosh",
+       "ittifoqchilar qo'mondoni"
+      ],
+      [
+       "Vudro Vilson",
+       "AQSH prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sovet Rossiyasi Brest sulhi bilan urushdan chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "1918-yil 3-martda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kompyen bitimi 1918-yil 11-noyabrda imzolangan.",
+       "answer": "To'g'ri",
+       "explain": "Urush tugagan kun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Urushda To'rtlar ittifoqi g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "Antanta g'alaba qozongan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Versal sulhi Germaniya mustamlakalarini saqlab qolgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularning hammasi olib qo'yilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ittifoqchilarning yagona qo'mondoni kim edi?",
+       "options": [
+        "Gindenburg",
+        "Fosh",
+        "Brusilov",
+        "Ebert"
+       ],
+       "answer": 1,
+       "explain": "Fransiya marshali."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Versal sulhi qachon imzolandi?",
+       "options": [
+        "1918-yil 11-noyabr",
+        "1918-yil 3-mart",
+        "1920-yil 10-yanvar",
+        "1919-yil 28-iyun"
+       ],
+       "answer": 3,
+       "explain": "Suiqasddan roppa-rosa 5 yil o'tib."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "14 bandlik dasturni kim e'lon qildi?",
+       "options": [
+        "Vilson",
+        "Lenin",
+        "Fosh",
+        "Lloyd-Jorj"
+       ],
+       "answer": 0,
+       "explain": "AQSH prezidenti."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi imperiya urushdan keyin yo'qolmagan?",
+       "options": [
+        "Germaniya",
+        "Avstriya-Vengriya",
+        "Rossiya",
+        "Britaniya"
+       ],
+       "answer": 3,
+       "explain": "Britaniya g'oliblar safida edi."
+      }
+     ],
+     "pages": "132–136",
+     "id": "9-jahon-2019-37"
+    }
+   ]
+  },
+  {
+   "title": "VIII bob. XIX asr oxiri – XX asr boshlarida fan va madaniyatning rivojlanishi",
+   "topics": [
+    {
+     "n": 38,
+     "title": "Moddiy ishlab chiqarishda texnika va fan taraqqiyoti",
+     "text": [
+      "## Elektr davri",
+      "XIX asr oxirida bug' mashinasi yonida elektr va ichki yonuv dvigatellari paydo bo'ldi. Rus muhandisi Yablochkov 1876-yilda \"elektr sham\"ini, amerikalik Edison esa uzoq yonadigan cho'g'lanma lampa va elektr stansiyasini yaratdi. Shaharlarda tramvay qatnay boshladi.",
+      "## Qurilish va metallurgiya",
+      "Arzon po'lat, oyna, sement va temir-beton yangi inshootlarga yo'l ochdi. 1889-yilda Parijda Eyfel loyihasi bilan 300 metrlik metall minora qurildi, AQSHda osmono'par binolar, Alp tog'larida 15 kilometrlik tunnel paydo bo'ldi. Alyuminiyni elektroliz bilan olish usuli topildi, Bakeland ilk sun'iy plastmassani yaratdi.",
+      "## Avtomobil va samolyot",
+      "Daymler va Bens benzin dvigatelli avtomobil yaratdi, Dizel 1897-yilda yangi tejamkor dvigatel qurdi. 1903-yilda AQSHda aka-uka Uilber va Orvill Raytlar boshqariladigan samolyotda birinchi marta uchdi.",
+      "## Aloqa",
+      "1876-yilda Bell telefon uchun patent oldi. Gers elektromagnit to'lqinlarni tajribada isbotladi, Popov va Markoni simsiz aloqa — radioga asos soldi. Edison tovush yozadigan fonografni ixtiro qildi.",
+      "## Harbiy texnika",
+      "Tutunsiz porox, pulemyot, tezotar to'p, suvosti kemasi va zirhli kemalar paydo bo'ldi. Fan yutuqlari urushlarni ham dahshatliroq qildi. Samolyotlar ham tez orada razvedka va bombardimon uchun ishlatildi."
+     ],
+     "terms": [
+      [
+       "Temir-beton",
+       "ichiga po'lat solingan beton"
+      ],
+      [
+       "Fonograf",
+       "tovush yozadigan apparat"
+      ],
+      [
+       "Patent",
+       "ixtiroga bo'lgan rasmiy huquq"
+      ]
+     ],
+     "dates": [
+      [
+       "1876-yil",
+       "telefon patenti"
+      ],
+      [
+       "1889-yil",
+       "Eyfel minorasi"
+      ],
+      [
+       "1897-yil",
+       "Dizel dvigateli"
+      ],
+      [
+       "1903-yil",
+       "Raytlar samolyoti"
+      ]
+     ],
+     "people": [
+      [
+       "Tomas Edison",
+       "lampa, elektr stansiyasi, fonograf"
+      ],
+      [
+       "Aleksandr Bell",
+       "telefon ixtirochisi"
+      ],
+      [
+       "Aleksandr Popov",
+       "radio ixtirochilaridan"
+      ],
+      [
+       "Rudolf Dizel",
+       "dizel dvigateli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Aka-uka Raytlar 1903-yilda samolyotda uchgan.",
+       "answer": "To'g'ri",
+       "explain": "AQSHda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Eyfel minorasi Londonda qurilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Parijda, 1889-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bell telefon uchun patent olgan.",
+       "answer": "To'g'ri",
+       "explain": "1876-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dizel dvigateli bug' bilan ishlaydi.",
+       "answer": "Noto'g'ri",
+       "explain": "U ichki yonuv dvigateli."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fonografni kim yaratgan?",
+       "options": [
+        "Bell",
+        "Popov",
+        "Daymler",
+        "Edison"
+       ],
+       "answer": 3,
+       "explain": "Tovushni yozib, qayta eshittirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Eyfel minorasining balandligi qancha edi?",
+       "options": [
+        "300 metr",
+        "100 metr",
+        "400 metr",
+        "150 metr"
+       ],
+       "answer": 0,
+       "explain": "O'sha davrda dunyodagi eng baland inshoot."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Radioga asos solganlardan biri kim?",
+       "options": [
+        "Monye",
+        "Popov",
+        "Eyfel",
+        "Bakeland"
+       ],
+       "answer": 1,
+       "explain": "Markoni bilan bir davrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gers nimani isbotlagan?",
+       "options": [
+        "Radioaktivlikni",
+        "Evolutsiyani",
+        "Elektromagnit to'lqinlarni",
+        "Mikroblarni"
+       ],
+       "answer": 2,
+       "explain": "Radioning ilmiy asosi."
+      }
+     ],
+     "pages": "137–141",
+     "id": "9-jahon-2019-38"
+    },
+    {
+     "n": 39,
+     "title": "Aniq va tabiiy fanlar rivoji",
+     "text": [
+      "## Fizikadagi inqilob",
+      "Asr oxirida olamning tuzilishi haqidagi tasavvur o'zgardi. 1895-yilda nemis olimi Vilgelm Rentgen ko'rinmas nurlarni kashf etdi; ular tibbiyotda suyak sinishini ko'rishga yordam berdi va unga fizika bo'yicha birinchi Nobel mukofoti berildi. Bekkerel radioaktivlikni ochdi, Mariya Sklodovskaya-Kyuri va Pyer Kyuri poloniy va radiy elementlarini topdi. Tomson elektronni kashf etdi, Rezerford atom yadrosini isbotladi, Bor atom modelini takomillashtirdi.",
+      "## Nisbiylik nazariyasi",
+      "1905-yilda Albert Eynshteyn fazo va vaqt harakatga bog'liqligini ko'rsatuvchi nisbiylik nazariyasini e'lon qildi.",
+      "## Kimyo va biologiya",
+      "Rus olimi Mendeleyev 1869-yilda kimyoviy elementlar davriy jadvalini tuzdi. Darvinning evolutsiya ta'limoti keng tarqaldi, Mendel kashf etgan irsiyat qonunlari genetikaga asos bo'ldi. Pavlov miya faoliyati va shartli reflekslarni o'rgandi.",
+      "## Tibbiyot",
+      "Lui Paster mikroblar kasallik va bijg'ish sababi ekanini isbotladi, quturishga qarshi emlashni yaratdi va mahsulotni qizdirib zararsizlantirish — pasterlash usulini topdi. Robert Kox 1882-yilda sil tayoqchasini aniqladi. Mechnikov organizmning mikroblarga qarshi himoyasini — immunitetni o'rgandi. Yangi dorilar va sterillash ko'plab hayotni saqlab qoldi. Natijada Yevropada o'lim kamayib, odamlarning o'rtacha umri uzaya boshladi."
+     ],
+     "terms": [
+      [
+       "Radioaktivlik",
+       "atomlarning o'z-o'zidan nur chiqarishi"
+      ],
+      [
+       "Pasterlash",
+       "mahsulotni qizdirib zararsizlantirish"
+      ],
+      [
+       "Genetika",
+       "irsiyat haqidagi fan"
+      ],
+      [
+       "Immunitet",
+       "organizmning kasallikka qarshi himoyasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1869-yil",
+       "davriy jadval"
+      ],
+      [
+       "1895-yil",
+       "rentgen nurlari"
+      ],
+      [
+       "1905-yil",
+       "nisbiylik nazariyasi"
+      ]
+     ],
+     "people": [
+      [
+       "Albert Eynshteyn",
+       "nisbiylik nazariyasi"
+      ],
+      [
+       "Mariya Sklodovskaya-Kyuri",
+       "radioaktivlik tadqiqotchisi"
+      ],
+      [
+       "Lui Paster",
+       "mikrobiolog"
+      ],
+      [
+       "Robert Kox",
+       "sil qo'zg'atuvchisini topgan"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Rentgen nurlari suyakni ko'rishga yordam bergan.",
+       "answer": "To'g'ri",
+       "explain": "1895-yilda kashf etilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nisbiylik nazariyasini Nyuton yaratgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni Eynshteyn yaratgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Paster quturishga qarshi emlashni yaratgan.",
+       "answer": "To'g'ri",
+       "explain": "Mikrobiologiya asoschisi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mendeleyev elektronni kashf etgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Elektronni Tomson kashf etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Poloniy va radiyni kimlar topgan?",
+       "options": [
+        "Rentgen va Bor",
+        "Paster va Kox",
+        "Kyurilar",
+        "Darvin va Mendel"
+       ],
+       "answer": 2,
+       "explain": "Mariya va Pyer Kyuri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sil tayoqchasini kim aniqlagan?",
+       "options": [
+        "Robert Kox",
+        "Lui Paster",
+        "Ilya Mechnikov",
+        "Ivan Pavlov"
+       ],
+       "answer": 0,
+       "explain": "1882-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Davriy jadval muallifi kim?",
+       "options": [
+        "Rezerford",
+        "Bekkerel",
+        "Arrenius",
+        "Mendeleyev"
+       ],
+       "answer": 3,
+       "explain": "1869-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Atom yadrosini kim isbotlagan?",
+       "options": [
+        "Darvin",
+        "Gers",
+        "Rezerford",
+        "Mendel"
+       ],
+       "answer": 2,
+       "explain": "Ingliz fizigi."
+      }
+     ],
+     "pages": "141–146",
+     "id": "9-jahon-2019-39"
+    },
+    {
+     "n": 40,
+     "title": "Xalq ta'limi. Gumanitar fanlar. San'at",
+     "text": [
+      "## Ta'lim",
+      "Sanoat savodli ishchilarni talab qilardi, shuning uchun rivojlangan mamlakatlarda majburiy va bepul boshlang'ich ta'lim joriy etildi. Ammo qashshoqlik ko'p bolani maktabni erta tashlashga majbur qildi. AQSHda qora tanli bolalar uchun alohida, ancha kambag'al maktablar bor edi.",
+      "## Falsafa va psixologiya",
+      "Fridrix Nitsshe kuchli iroda va shaxs haqida yozdi, \"Zardusht tavallosi\" asari mashhur bo'ldi. Zigmund Freyd inson ruhiyatida ong osti istaklarining rolini ko'rsatib, psixoanalizga asos soldi. Shpengler har bir madaniyatning o'ziga xosligini ta'kidladi. Shu bilan birga Kipling kabi yozuvchilar \"oq tanlining burchi\" g'oyasi bilan mustamlakachilikni oqlashga urindi.",
+      "## Musiqa",
+      "Nemis bastakori Rixard Shtraus operalari, Gustav Malerning simfoniyalari, rus bastakorlari Skryabin va Raxmaninov asarlari keng tanildi.",
+      "## Tasviriy san'at",
+      "Impressionistlar — Eduard Mane, Klod Mone, Ogyust Renuar, Kamil Pissarro ustaxonadan ochiq havoga chiqib, yorug'lik va lahzalik taassurotni tasvirladi. Pol Sezann, Pol Gogen va Vinsent van Gog o'z uslubini yaratib, rassomlikka kuchli his va yangi shakl olib kirdi. Haykaltarosh Rodenning \"Mutafakkir\" asari inson aqlining ramziga aylandi. Yangi oqimlar XX asr san'atining rivojiga yo'l ochdi."
+     ],
+     "terms": [
+      [
+       "Impressionizm",
+       "lahzalik taassurotni tasvirlovchi oqim"
+      ],
+      [
+       "Psixoanaliz",
+       "ruhiy hayotning ong osti qismini o'rganish"
+      ],
+      [
+       "Yevrosentrizm",
+       "Yevropa madaniyatini eng yuqori deb bilish"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Zigmund Freyd",
+       "psixoanaliz asoschisi"
+      ],
+      [
+       "Fridrix Nitsshe",
+       "faylasuf"
+      ],
+      [
+       "Vinsent van Gog",
+       "rassom"
+      ],
+      [
+       "Ogyust Roden",
+       "haykaltarosh"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Impressionistlar lahzalik taassurotni tasvirlagan.",
+       "answer": "To'g'ri",
+       "explain": "Yorug'lik va rangga e'tibor bergan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Freyd psixoanalizga asos solgan.",
+       "answer": "To'g'ri",
+       "explain": "Ong osti istaklarini o'rgangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSHda barcha bolalar bir xil maktabda o'qigan.",
+       "answer": "Noto'g'ri",
+       "explain": "Qora tanlilar uchun alohida maktablar bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Mutafakkir\" Van Gogning rasmi.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu Roden haykali."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi rassom impressionist?",
+       "options": [
+        "Rembrandt",
+        "Klod Mone",
+        "Goyya",
+        "Rafael"
+       ],
+       "answer": 1,
+       "explain": "Renuar va Pissarro bilan birga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Zardusht tavallosi\" muallifi kim?",
+       "options": [
+        "Freyd",
+        "Shpengler",
+        "Kipling",
+        "Nitsshe"
+       ],
+       "answer": 3,
+       "explain": "Nemis faylasufi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Mutafakkir\" haykali muallifi kim?",
+       "options": [
+        "Roden",
+        "Sezann",
+        "Mane",
+        "Maler"
+       ],
+       "answer": 0,
+       "explain": "Fransuz haykaltaroshi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gustav Maler kim?",
+       "options": [
+        "Rassom",
+        "Faylasuf",
+        "Haykaltarosh",
+        "Bastakor"
+       ],
+       "answer": 3,
+       "explain": "Simfoniyalar muallifi."
+      }
+     ],
+     "pages": "146–150",
+     "id": "9-jahon-2019-40"
+    },
+    {
+     "n": 41,
+     "title": "Adabiyot",
+     "text": [
+      "## Tanqidiy realizm",
+      "Bu davr yozuvchilari hayotni ziynatlamay, jamiyat kamchiliklarini ko'rsatib tasvirladi. Rus adabiyotida Dostoyevskiy, Lev Tolstoy va Chexov, Fransiyada Gi de Mopassan va Anatol Frans shu yo'nalishda ijod qildi. AQSHda Mark Tven o'tkir satirasi, Jek London esa kuchli irodali qahramonlari va \"Marten Iden\" romani bilan mashhur bo'ldi. Nemis adibi Genrix Mann \"Sodiq fuqaro\" romanida imperiya tartiblarini fosh qildi.",
+      "## Demokratik adabiyot",
+      "Viktor Gyugo xo'rlangan odamlarga hamdardlikni, ingliz dramaturgi Bernard Shou jamiyatdagi munofiqlikni yozdi. Bicher-Stouning 1852-yilda chiqqan \"Tom tog'aning kulbasi\" romani qullikka qarshi kurashga katta ta'sir ko'rsatgan edi. Hind adibi Robindranat Tagor milliy uyg'onish g'oyasini kuyladi va 1913-yilda adabiyot bo'yicha Nobel mukofotini olgan birinchi osiyolik bo'ldi. Xitoyda Lu Sin oddiy xalq taqdirini yoritdi.",
+      "## Fantastika",
+      "Fransuz yozuvchisi Jyul Vern \"O'n besh yoshli kapitan\", \"Kapitan Grant bolalari\" kabi sarguzasht asarlari bilan ilmiy fantastikaga yo'l ochdi.",
+      "## Naturalizm va dekadentlik",
+      "Emil Zolya hayotni olimdek aniq o'rganib tasvirlashga intildi. Uning \"Rugon-Makkarlar\" turkumi 20 romandan iborat, \"Jerminal\" konchilar hayotiga bag'ishlangan. Verlen va Mallarme kabi shoirlar esa umidsizlik va nafis ramzlarni ifodaladi; bu kayfiyat dekadentlik deb ataldi."
+     ],
+     "terms": [
+      [
+       "Tanqidiy realizm",
+       "hayotni kamchiliklari bilan haqqoniy tasvirlash"
+      ],
+      [
+       "Naturalizm",
+       "hayotni hujjatdek aniq tasvirlovchi oqim"
+      ],
+      [
+       "Dekadentlik",
+       "tanazzul va umidsizlik kayfiyatidagi oqim"
+      ]
+     ],
+     "dates": [
+      [
+       "1913-yil",
+       "Tagorga Nobel mukofoti"
+      ]
+     ],
+     "people": [
+      [
+       "Emil Zolya",
+       "naturalizm vakili"
+      ],
+      [
+       "Jek London",
+       "amerikalik yozuvchi"
+      ],
+      [
+       "Robindranat Tagor",
+       "hind adibi"
+      ],
+      [
+       "Jyul Vern",
+       "fransuz fantast yozuvchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Tagor Nobel mukofotini olgan birinchi osiyolik adib.",
+       "answer": "To'g'ri",
+       "explain": "1913-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jyul Vern ilmiy fantastika yozgan.",
+       "answer": "To'g'ri",
+       "explain": "Sarguzasht romanlari bilan mashhur."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Tom tog'aning kulbasi\" qullikni maqtaydi.",
+       "answer": "Noto'g'ri",
+       "explain": "U qullikka qarshi yozilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Naturalistlar hayotni bezab tasvirlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular aniq va haqqoniy tasvirga intilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Jerminal\" muallifi kim?",
+       "options": [
+        "Viktor Gyugo",
+        "Mark Tven",
+        "Emil Zolya",
+        "Bernard Shou"
+       ],
+       "answer": 2,
+       "explain": "Konchilar haqida roman."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mark Tven qaysi adabiyot vakili?",
+       "options": [
+        "Ingliz",
+        "Fransuz",
+        "Amerika",
+        "Nemis"
+       ],
+       "answer": 2,
+       "explain": "O'tkir satirik."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Marten Iden\" romanini kim yozgan?",
+       "options": [
+        "Chexov",
+        "Jek London",
+        "Mopassan",
+        "Lu Sin"
+       ],
+       "answer": 1,
+       "explain": "Qisman o'z hayoti asosida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dekadentlik nimani anglatadi?",
+       "options": [
+        "Umidsizlik va tanazzul kayfiyatini",
+        "Fantastik sarguzashtni",
+        "Xalq ertaklarini",
+        "Tarixiy dostonni"
+       ],
+       "answer": 0,
+       "explain": "Adabiyot va san'atdagi oqim."
+      }
+     ],
+     "pages": "150–153",
+     "id": "9-jahon-2019-41"
+    }
+   ]
+  }
+ ]
+}
