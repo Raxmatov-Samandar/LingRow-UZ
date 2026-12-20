@@ -66,6 +66,8 @@ BOOKS = {
     "10-jahon-2017": {"grade": 10, "subject": "Jahon tarixi (2017 nashri)", "source": "10-sinf «Jahon tarixi» darsligi (2017)", "modules": ["g10j17_1", "g10j17_2", "g10j17_3", "g10j17_4", "g10j17_5"], "meta": "g10j17_meta"},
     "11-uzb": {"grade": 11, "subject": "O'zbekiston tarixi", "source": "11-sinf «O'zbekiston tarixi» darsligi (2025)", "modules": ["g11u_1", "g11u_2", "g11u_3", "g11u_4", "g11u_5", "g11u_6"], "meta": "g11u_meta"},
     "11-jahon": {"grade": 11, "subject": "Jahon tarixi", "source": "11-sinf «Jahon tarixi» darsligi (2025)", "modules": ["g11j_1", "g11j_2", "g11j_3", "g11j_4", "g11j_5", "g11j_6"], "meta": "g11j_meta"},
+    "11-uzb-2018": {"grade": 11, "subject": "O'zbekiston tarixi (2018 nashri)", "source": "11-sinf «O'zbekiston tarixi» darsligi (2018)", "modules": ["g11u18_1", "g11u18_2", "g11u18_3", "g11u18_4", "g11u18_5", "g11u18_6", "g11u18_7", "g11u18_8", "g11u18_9"], "meta": "g11u18_meta"},
+    "11-jahon-2018": {"grade": 11, "subject": "Jahon tarixi (2018 nashri)", "source": "11-sinf «Jahon tarixi» darsligi (2018)", "modules": ["g11j18_1", "g11j18_2", "g11j18_3", "g11j18_4", "g11j18_5", "g11j18_6"], "meta": "g11j18_meta"},
 }
 
 

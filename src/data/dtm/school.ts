@@ -19,6 +19,8 @@ import book10uzb2017 from './school/10-uzb-2017.json'
 import book10jahon2017 from './school/10-jahon-2017.json'
 import book11uzb from './school/11-uzb.json'
 import book11jahon from './school/11-jahon.json'
+import book11uzb2018 from './school/11-uzb-2018.json'
+import book11jahon2018 from './school/11-jahon-2018.json'
 
 export interface SchoolQuestion {
   kind: 'tf' | 'mcq'
@@ -78,6 +80,8 @@ const DATA: Record<string, SchoolBookData> = {
   '10-jahon-2017': book10jahon2017 as unknown as SchoolBookData,
   '11-uzb': book11uzb as unknown as SchoolBookData,
   '11-jahon': book11jahon as unknown as SchoolBookData,
+  '11-uzb-2018': book11uzb2018 as unknown as SchoolBookData,
+  '11-jahon-2018': book11jahon2018 as unknown as SchoolBookData,
 }
 
 const CATALOG: Omit<SchoolBook, 'data'>[] = [
@@ -101,6 +105,8 @@ const CATALOG: Omit<SchoolBook, 'data'>[] = [
   { id: '10-jahon-2017', grade: 10, subject: 'Jahon tarixi (2017 nashri)', planned: 29 },
   { id: '11-uzb', grade: 11, subject: "O'zbekiston tarixi", planned: 22 },
   { id: '11-jahon', grade: 11, subject: 'Jahon tarixi', planned: 29 },
+  { id: '11-uzb-2018', grade: 11, subject: "O'zbekiston tarixi (2018 nashri)", planned: 22 },
+  { id: '11-jahon-2018', grade: 11, subject: 'Jahon tarixi (2018 nashri)', planned: 29 },
 ]
 
 export const SCHOOL_BOOKS: SchoolBook[] = CATALOG.map(b => ({ ...b, data: DATA[b.id] }))

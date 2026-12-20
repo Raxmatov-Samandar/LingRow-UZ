@@ -1,0 +1,2898 @@
+{
+ "book": "11-uzb-2018",
+ "grade": 11,
+ "subject": "O'zbekiston tarixi (2018 nashri)",
+ "source": "11-sinf «O'zbekiston tarixi» darsligi (2018)",
+ "chapters": [
+  {
+   "title": "1-bob. Mustaqillikning e'lon qilinishi va ijtimoiy-siyosiy islohotlarning boshlanishi",
+   "topics": [
+    {
+     "n": 1,
+     "title": "O'zbekiston Respublikasi mustaqilligining qo'lga kiritilishi",
+     "text": [
+      "## Mustaqillik Deklaratsiyasi",
+      "1990-yil 20-iyunda Oliy Kengashning II sessiyasi Mustaqillik Deklaratsiyasini qabul qildi. Hujjatda har bir millat o'z taqdirini o'zi belgilashi aytilgan edi. Bu to'liq mustaqillik sari birinchi katta qadam bo'ldi.",
+      "## 1991-yil avgusti",
+      "19–21-avgustda Moskvada davlat to'ntarishiga urinish bo'ldi. Hokimiyatni Favqulodda holat davlat komiteti — GKChP egallamoqchi edi. O'zbekiston rahbariyati komitetning respublika qonunlariga zid hujjatlari bu yerda amal qilmasligini e'lon qildi. 25-avgustda Ichki ishlar vazirligi va Davlat xavfsizligi komiteti respublika ixtiyoriga olindi.",
+      "## Mustaqillik e'lon qilinishi",
+      "31-avgustda Oliy Kengashning navbatdan tashqari VI sessiyasi ochildi. Islom Karimov davlat mustaqilligini e'lon qildi. Deputatlar 17 moddali mustaqillik asoslari haqidagi qonunni qabul qildi. Davlat O'zbekiston Respublikasi deb ataldi, 1-sentabr Mustaqillik kuni bo'ldi.",
+      "## Konstitutsiya",
+      "Konstitutsiya loyihasini 64 kishilik komissiya ikki yarim yil tayyorladi. Dastlabki variantda 158, ikkinchisida 149 modda bor edi. Xalq muhokamasida olti mingdan ortiq taklif tushdi. 1992-yil 8-dekabrda 128 moddali Konstitutsiya qabul qilindi. Loyiha xalq muhokamasidan o'tdi.",
+      "## Davlat ramzlari",
+      "Bayroq 1991-yil 18-noyabrda, gerb 1992-yil 2-iyulda, madhiya 1992-yil 10-dekabrda tasdiqlandi. Madhiya so'zini Abdulla Oripov, musiqasini Mutal Burhonov yozgan. U birinchi marta 1992-yil dekabrda tasdiqlangan."
+     ],
+     "terms": [
+      [
+       "Sessiya",
+       "vakolatli organning ish olib boradigan davri, yig'ilishi"
+      ],
+      [
+       "Deputat",
+       "davlat organiga saylangan xalq vakili"
+      ],
+      [
+       "Deklaratsiya",
+       "muhim tamoyillar e'lon qilingan hujjat"
+      ]
+     ],
+     "dates": [
+      [
+       "1990-yil 20-iyun",
+       "Mustaqillik Deklaratsiyasi"
+      ],
+      [
+       "1991-yil 31-avgust",
+       "davlat mustaqilligi e'lon qilindi"
+      ],
+      [
+       "1991-yil 18-noyabr",
+       "davlat bayrog'i tasdiqlandi"
+      ],
+      [
+       "1992-yil 8-dekabr",
+       "Konstitutsiya qabul qilindi"
+      ]
+     ],
+     "people": [
+      [
+       "Islom Karimov",
+       "O'zbekistonning Birinchi Prezidenti"
+      ],
+      [
+       "Abdulla Oripov",
+       "madhiya matni muallifi"
+      ],
+      [
+       "Mutal Burhonov",
+       "madhiya musiqasi muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mustaqillik Deklaratsiyasi 1990-yil 20-iyunda qabul qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Oliy Kengashning II sessiyasida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston rahbariyati GKChP hujjatlarining respublika qonunlariga zidlarini ham bajargan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bunday hujjatlar amal qilmaydi deb e'lon qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Konstitutsiya loyihasi xalq muhokamasiga qo'yilgan.",
+       "answer": "To'g'ri",
+       "explain": "Olti mingdan ortiq taklif tushgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Davlat gerbi davlat bayrog'idan oldin tasdiqlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bayroq 1991-yilda, gerb 1992-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "GKChP nima edi?",
+       "options": [
+        "Konstitutsiya komissiyasi",
+        "Favqulodda holat davlat komiteti",
+        "Markaziy saylov komissiyasi",
+        "Harbiy okrug"
+       ],
+       "answer": 1,
+       "explain": "1991-yil avgustda hokimiyatni egallamoqchi bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1992-yilgi Konstitutsiya necha moddadan iborat edi?",
+       "options": [
+        "128",
+        "158",
+        "149",
+        "17"
+       ],
+       "answer": 0,
+       "explain": "Olti bo'lim, 26 bob."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mustaqillik Oliy Kengashning qaysi sessiyasida e'lon qilindi?",
+       "options": [
+        "II sessiya",
+        "VIII sessiya",
+        "XI sessiya",
+        "Navbatdan tashqari VI sessiya"
+       ],
+       "answer": 3,
+       "explain": "1991-yil 31-avgust."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Davlat madhiyasi musiqasini kim yozgan?",
+       "options": [
+        "Mutal Burhonov",
+        "Abdulla Oripov",
+        "Erkin Vohidov",
+        "Sharof Rashidov"
+       ],
+       "answer": 0,
+       "explain": "So'zi Abdulla Oripovniki."
+      }
+     ],
+     "pages": "5–10",
+     "id": "11-uzb-2018-1"
+    },
+    {
+     "n": 2,
+     "title": "Milliy davlatchilikning shakllanishi va rivojlanishi",
+     "text": [
+      "## Prezidentlik instituti",
+      "Prezident lavozimi 1990-yil 24-martda joriy qilindi. 1991-yil 29-dekabrda ikki nomzod ishtirokida birinchi umumxalq saylovi o'tdi. Islom Karimov 86 foiz, \"Erk\" partiyasi vakili Muhammad Solih 12,3 foiz ovoz oldi. 2016-yil 4-dekabrda Shavkat Mirziyoyev 88,61 foiz ovoz bilan Prezident etib saylandi.",
+      "## Parlamentning uch davri",
+      "1994-yilgacha parlament Oliy Kengash deb atalgan. 1995–2004-yillarda 250 deputatli bir palatali Oliy Majlis ishladi. 2005-yildan parlament ikki palatali: Qonunchilik palatasi va Senat. Darslik yozilgan paytda ularda 150 deputat va 100 senator bor edi.",
+      "## Hukumat",
+      "1990-yilda Vazirlar Mahkamasi tuzildi va unga Prezidentning o'zi raislik qildi. 1992-yil 4-yanvarda vitse-prezident lavozimi tugatilib, Bosh vazir lavozimi kiritildi. 2003-yildan hukumatni Bosh vazir boshqaradi.",
+      "## Sud",
+      "2008-yil 1-yanvardan o'lim jazosi bekor qilindi. Qamoqqa olishga ruxsat berish huquqi prokuraturadan sudga o'tdi. 2017-yilda Oliy sud va Oliy xo'jalik sudi bitta organga birlashtirildi.",
+      "## Qurolli Kuchlar",
+      "1991-yil 6-sentabrda Mudofaa ishlari vazirligi tuzildi. 1992-yil 14-yanvarda hududdagi harbiy qismlar O'zbekiston ixtiyoriga olindi. Shu kun Vatan himoyachilari kuni bo'ldi. 1995-yilda Xavfsizlik kengashi tashkil etildi. Mamlakatda beshta harbiy okrug bor. 2018-yil yanvarda yangi Mudofaa doktrinasi qabul qilindi."
+     ],
+     "terms": [
+      [
+       "Referendum",
+       "muhim masala bo'yicha umumxalq ovoz berishi"
+      ],
+      [
+       "Doktrina",
+       "davlat siyosatining asosiy qarashlari belgilangan hujjat"
+      ],
+      [
+       "Afv etish",
+       "mahkumni jazodan ozod qilish yoki jazosini yengillashtirish"
+      ]
+     ],
+     "dates": [
+      [
+       "1990-yil 24-mart",
+       "prezidentlik instituti joriy qilindi"
+      ],
+      [
+       "1992-yil 14-yanvar",
+       "harbiy qismlar O'zbekiston ixtiyoriga olindi"
+      ],
+      [
+       "2005-yil",
+       "ikki palatali parlament ish boshladi"
+      ],
+      [
+       "2017-yil",
+       "Oliy sud va Oliy xo'jalik sudi birlashtirildi"
+      ]
+     ],
+     "people": [
+      [
+       "Shavkat Mirziyoyev",
+       "2016-yildan O'zbekiston Prezidenti"
+      ],
+      [
+       "Muhammad Solih",
+       "1991-yilgi saylovda \"Erk\" partiyasi nomzodi"
+      ],
+      [
+       "Shukrullo Mirsaidov",
+       "vitse-prezident, 1990–1992"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1991-yilgi Prezident saylovida ikki nomzod qatnashgan.",
+       "answer": "To'g'ri",
+       "explain": "Islom Karimov va Muhammad Solih."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Oliy Majlis 1995-yildan ikki palatali bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "2005-yildan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'lim jazosi 2008-yildan bekor qilingan.",
+       "answer": "To'g'ri",
+       "explain": "1-yanvardan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vatan himoyachilari kuni 6-sentabrda nishonlanadi.",
+       "answer": "Noto'g'ri",
+       "explain": "14-yanvarda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1995–2004-yillarda Oliy Majlisda nechta deputat bor edi?",
+       "options": [
+        "150",
+        "100",
+        "250",
+        "500"
+       ],
+       "answer": 2,
+       "explain": "Bir palatali parlament."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi yildan hukumatni Bosh vazir boshqaradi?",
+       "options": [
+        "1990-yil",
+        "2003-yil",
+        "1992-yil",
+        "2016-yil"
+       ],
+       "answer": 1,
+       "explain": "Shungacha hukumat raisi Prezident edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1992-yil yanvarda qaysi lavozim tugatildi?",
+       "options": [
+        "Bosh vazir",
+        "Hokim",
+        "Vitse-prezident",
+        "Senat raisi"
+       ],
+       "answer": 2,
+       "explain": "O'rniga Bosh vazir lavozimi kiritildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mamlakatda nechta harbiy okrug bor?",
+       "options": [
+        "3",
+        "5",
+        "12",
+        "14"
+       ],
+       "answer": 1,
+       "explain": "Toshkent, Markaziy, Sharqiy va boshqalar."
+      }
+     ],
+     "pages": "11–21",
+     "id": "11-uzb-2018-2"
+    }
+   ]
+  },
+  {
+   "title": "2-bob. O'zbekistonda fuqarolik jamiyatining shakllanishi va rivojlanishi",
+   "topics": [
+    {
+     "n": 3,
+     "title": "Mahalliy hokimiyat, saylov tizimi va partiyalar",
+     "text": [
+      "## Mahalliy hokimiyat",
+      "1992-yil 4-yanvarda mahalliy hokimiyatni qayta tashkil etish haqida qonun qabul qilindi. Shu qonun bilan hokim lavozimi joriy qilindi. Mahalliy hokimiyat ikki qismdan iborat: xalq deputatlari Kengashlari vakillik organi, hokim va uning apparati esa ijro organidir. Kengashlarga 21 yoshga to'lgan fuqarolar besh yilga saylanadi.",
+      "## Mahalla",
+      "Shaharcha, qishloq, ovul va mahallalarda fuqarolar yig'ini ishlaydi. Yig'in raisi oqsoqol deb ataladi. Bu organlar haqida 1999-yilda alohida qonun chiqdi. 2017-yilda mahallada yoshlar masalalari bo'yicha maslahatchi lavozimi paydo bo'ldi.",
+      "## Saylov tizimi",
+      "Saylovlarni Markaziy saylov komissiyasi o'tkazadi, u 2014-yildan doimiy ishlaydi. Ovoz berish huquqi 18 yoshdan boshlanadi. Prezidentlikka nomzod 35 yoshdan, Oliy Majlis deputatligiga nomzod 25 yoshdan kichik bo'lmasligi kerak. Ovoz berish yashirin, har bir saylovchida bitta ovoz bor.",
+      "## Siyosiy partiyalar",
+      "Xalq demokratik partiyasi 1991-yil noyabrda tuzildi. 1995-yilda \"Adolat\" va \"Milliy tiklanish\", 2003-yilda O'zLiDeP paydo bo'ldi. \"Vatan taraqqiyoti\" 2000-yilda \"Fidokorlar\" bilan, \"Fidokorlar\" esa 2008-yilda \"Milliy tiklanish\" bilan birlashdi.",
+      "## Ekologik harakat",
+      "Bu harakat 2008-yil avgustda tuzildi. O'shanda unga Qonunchilik palatasidan 15 o'rin ajratilgan edi. 2019-yilda harakat Ekologik partiyaga aylandi va boshqalar bilan teng raqobatga kirdi."
+     ],
+     "terms": [
+      [
+       "Partiya",
+       "qarashlari va manfaati bir bo'lgan kishilarning siyosiy tashkiloti"
+      ],
+      [
+       "Fuqarolar yig'ini",
+       "mahalla va qishloqda o'zini o'zi boshqarish organi"
+      ],
+      [
+       "Ko'ppartiyaviylik",
+       "jamiyatda ikki yoki undan ortiq partiya faoliyati"
+      ]
+     ],
+     "dates": [
+      [
+       "1992-yil 4-yanvar",
+       "hokimlik instituti joriy qilindi"
+      ],
+      [
+       "1995-yil",
+       "\"Adolat\" va \"Milliy tiklanish\" partiyalari"
+      ],
+      [
+       "2003-yil noyabr",
+       "O'zLiDeP tuzildi"
+      ],
+      [
+       "2008-yil avgust",
+       "Ekologik harakat tuzildi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Hokim lavozimi 1992-yilda joriy qilingan.",
+       "answer": "To'g'ri",
+       "explain": "4-yanvardagi qonun bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fuqarolar ovoz berish huquqiga 21 yoshdan ega bo'ladi.",
+       "answer": "Noto'g'ri",
+       "explain": "18 yoshdan; 21 yoshdan Kengashga saylanish mumkin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Fidokorlar\" partiyasi \"Milliy tiklanish\" bilan birlashgan.",
+       "answer": "To'g'ri",
+       "explain": "2008-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Hokim mahalliy vakillik organi hisoblanadi.",
+       "answer": "Noto'g'ri",
+       "explain": "U ijro organi; vakillik organi — Kengash."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mustaqillik davrida tuzilgan ilk partiya qaysi?",
+       "options": [
+        "Xalq demokratik partiyasi",
+        "\"Adolat\"",
+        "O'zLiDeP",
+        "\"Milliy tiklanish\""
+       ],
+       "answer": 0,
+       "explain": "1991-yil noyabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Prezidentlikka nomzod kamida necha yoshda bo'lishi kerak?",
+       "options": [
+        "25",
+        "21",
+        "35",
+        "18"
+       ],
+       "answer": 2,
+       "explain": "Deputatlikka — 25 yosh."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ekologik harakat qachon tashkil topgan?",
+       "options": [
+        "1995-yil",
+        "2008-yil",
+        "2003-yil",
+        "2017-yil"
+       ],
+       "answer": 1,
+       "explain": "Keyin partiyaga aylandi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Markaziy saylov komissiyasi qaysi yildan doimiy organ bo'ldi?",
+       "options": [
+        "1998-yil",
+        "2014-yil",
+        "1991-yil",
+        "2005-yil"
+       ],
+       "answer": 1,
+       "explain": "Undan oldin muvaqqat edi."
+      }
+     ],
+     "pages": "22–29",
+     "id": "11-uzb-2018-3"
+    },
+    {
+     "n": 4,
+     "title": "Fuqarolik jamiyati rivojlanishining bosqichlari va istiqbollari",
+     "text": [
+      "## Kuchli davlatdan kuchli jamiyatga",
+      "2000-yildan keyin davlat ayrim vazifalarini asta-sekin jamiyatga topshirishni maqsad qildi. Bu yo'l \"Kuchli davlatdan — kuchli jamiyat sari\" deb ataldi. 2002-yilda Oliy Majlis sessiyasida islohotlarning yettita ustuvor yo'nalishi belgilandi.",
+      "## 2010-yilgi Konsepsiya",
+      "2010-yil 12-noyabrda Islom Karimov demokratik islohotlarni chuqurlashtirish va fuqarolik jamiyatini rivojlantirish konsepsiyasini taqdim etdi. U olti qismdan iborat edi. Shundan keyin Bosh vazir nomzodini saylovda eng ko'p o'rin olgan partiya taklif qiladigan bo'ldi.",
+      "## Nodavlat tashkilotlar",
+      "2018-yilda mamlakatda to'qqiz mingdan ortiq nodavlat notijorat tashkiloti ishlardi. \"Nuroniy\" jamg'armasi, Yoshlar ittifoqi, Savdo-sanoat palatasi shular jumlasidan. Ular davlat bilan aholi o'rtasida ko'prik vazifasini bajaradi.",
+      "## Xalq bilan muloqot",
+      "2016-yil sentabrda Bosh vazirning virtual qabulxonasi ochildi. Odamlar murojaatini internet orqali yubora boshladi. Shu yil 28-dekabrdagi farmon bilan joylarda Xalq qabulxonalari tashkil etildi. 2017-yil \"Xalq bilan muloqot va inson manfaatlari yili\" deb nomlandi.",
+      "## Harakatlar strategiyasi",
+      "2017-yil 7-fevralda 2017–2021-yillarga mo'ljallangan Harakatlar strategiyasi tasdiqlandi. Uning beshta yo'nalishi bor: davlat qurilishi, qonun ustuvorligi, iqtisodiyot, ijtimoiy soha, xavfsizlik va tashqi siyosat. Har yili alohida davlat dasturi tuzildi. Ishni Prezident boshchiligidagi Milliy komissiya nazorat qildi."
+     ],
+     "terms": [
+      [
+       "Konsepsiya",
+       "biror sohani rivojlantirishga oid qarashlar tizimi"
+      ],
+      [
+       "Strategiya",
+       "uzoq muddatli maqsad va vazifalar rejasi"
+      ],
+      [
+       "Virtual qabulxona",
+       "murojaatni internet orqali qabul qiladigan xizmat"
+      ]
+     ],
+     "dates": [
+      [
+       "2010-yil 12-noyabr",
+       "demokratik islohotlar konsepsiyasi"
+      ],
+      [
+       "2016-yil 28-dekabr",
+       "Xalq qabulxonalari haqidagi farmon"
+      ],
+      [
+       "2017-yil 7-fevral",
+       "Harakatlar strategiyasi tasdiqlandi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "2010-yilgi Konsepsiya olti qismdan iborat edi.",
+       "answer": "To'g'ri",
+       "explain": "Davlat boshqaruvi, sud, axborot, saylov va boshqalar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Harakatlar strategiyasi 2010-yilda tasdiqlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "2017-yil 7-fevralda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bosh vazirning virtual qabulxonasi 2016-yilda ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "Sentabr oyida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Harakatlar strategiyasi o'n yilga mo'ljallangan edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Besh yilga: 2017–2021."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2017-yil qanday nomlandi?",
+       "options": [
+        "Keksalarni e'zozlash yili",
+        "Ijtimoiy himoya yili",
+        "Yoshlar yili",
+        "Xalq bilan muloqot va inson manfaatlari yili"
+       ],
+       "answer": 3,
+       "explain": "Xalq qabulxonalari faol ishlagan yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2010-yildan keyin Bosh vazir nomzodini kim taklif qiladi?",
+       "options": [
+        "Senat",
+        "Eng ko'p o'rin olgan partiya",
+        "Oliy sud",
+        "Viloyat hokimlari"
+       ],
+       "answer": 1,
+       "explain": "Konstitutsiyaga shunday o'zgartirish kiritildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Harakatlar strategiyasida nechta yo'nalish bor?",
+       "options": [
+        "7",
+        "5",
+        "6",
+        "14"
+       ],
+       "answer": 1,
+       "explain": "Beshinchisi — xavfsizlik va tashqi siyosat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xalq qabulxonalari nima uchun ochildi?",
+       "options": [
+        "Soliq yig'ish uchun",
+        "Saylov o'tkazish uchun",
+        "Murojaatlar bilan ishlash uchun",
+        "Kredit berish uchun"
+       ],
+       "answer": 2,
+       "explain": "Har bir hududda tashkil etilgan."
+      }
+     ],
+     "pages": "30–34",
+     "id": "11-uzb-2018-4"
+    }
+   ]
+  },
+  {
+   "title": "3-bob. O'zbekistonda iqtisodiy islohotlar va ijtimoiy siyosat",
+   "topics": [
+    {
+     "n": 5,
+     "title": "O'zbek modeli. Iqtisodiy islohotlarning boshlanishi",
+     "text": [
+      "## O'zbek modeli",
+      "Mustaqil O'zbekiston rejali iqtisodiyotdan voz kechib, bozor iqtisodiyotini tanladi. Islom Karimov besh tamoyilni ishlab chiqdi: iqtisodiyot siyosatdan ustun, davlat bosh islohotchi, qonun hammadan ustun, kuchli ijtimoiy siyosat va islohotni bosqichma-bosqich o'tkazish.",
+      "## Xususiylashtirish va valyuta",
+      "Mulkni xususiylashtirish haqidagi qonun 1991-yil 18-noyabrda qabul qilindi. Mulk chek orqali tarqatilmadi, faqat sotildi. Kichik xususiylashtirish 1994-yilda tugadi. 1993-yil noyabrda so'm-kupon, 1994-yil 1-iyulda milliy valyuta — so'm muomalaga kiritildi.",
+      "## Transport",
+      "1992-yilda \"O'zbekiston havo yo'llari\" kompaniyasi tuzildi. Navoiy–Uchquduq–Nukus va G'uzor–Boysun–Qumqo'rg'on temir yo'llari qurildi. 2011-yildan Toshkent va Samarqand orasida \"Afrosiyob\" tezyurar poyezdi qatnaydi. 2016-yilda 123 kilometrlik Angren–Pop temir yo'li ochildi. Undagi Qamchiq tunneli 19,2 kilometr.",
+      "## Avtomobil sanoati",
+      "1992-yilda Janubiy Koreyaning DAEWOO kompaniyasi bilan shartnoma tuzildi. 1996-yilda Asakada zavod ochildi. Bu Markaziy Osiyodagi birinchi avtomobil zavodi edi. Dastlab Damas, Tico va Nexia ishlab chiqarildi. Keyin yuk mashinasi va avtobus ham yig'ildi.",
+      "## Qishloq xo'jaligi",
+      "Fermer xo'jaliklari haqida 1998-yilda qonun chiqdi. Paxta yakkahokimligi tugatildi, g'alla ekini ko'paytirildi va don mustaqilligiga erishildi. Tomchilatib sug'orish va intensiv bog'lar joriy qilindi. Sho'rlangan yerlarning holati yaxshilandi."
+     ],
+     "terms": [
+      [
+       "Xususiylashtirish",
+       "davlat mulkini xususiy mulkka aylantirish"
+      ],
+      [
+       "So'm-kupon",
+       "milliy valyutadan oldingi vaqtinchalik pul"
+      ],
+      [
+       "Magistral",
+       "asosiy, bosh yo'l"
+      ]
+     ],
+     "dates": [
+      [
+       "1991-yil 18-noyabr",
+       "xususiylashtirish qonuni"
+      ],
+      [
+       "1994-yil 1-iyul",
+       "so'm muomalaga kiritildi"
+      ],
+      [
+       "1996-yil iyul",
+       "Asakadagi avtomobil zavodi"
+      ],
+      [
+       "2016-yil iyun",
+       "Angren–Pop temir yo'li"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonda davlat mulki chek orqali tarqatilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Chek usulidan voz kechilgan, mulk sotilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Milliy valyuta so'm 1994-yil 1-iyulda muomalaga kiritilgan.",
+       "answer": "To'g'ri",
+       "explain": "Undan oldin so'm-kupon ishlatilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Asakadagi zavod Markaziy Osiyodagi birinchi avtomobil zavodi.",
+       "answer": "To'g'ri",
+       "explain": "1996-yilda ochilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Afrosiyob\" poyezdi 1994-yildan qatnaydi.",
+       "answer": "Noto'g'ri",
+       "explain": "2011-yildan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Iqtisodiy o'zgarishlarda davlatning o'rni besh tamoyilda qanday belgilangan?",
+       "options": [
+        "Faqat kuzatuvchi",
+        "Yagona mulkdor",
+        "Bosh islohotchi",
+        "Soliq yig'uvchi"
+       ],
+       "answer": 2,
+       "explain": "Ikkinchi tamoyil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qamchiq tunneli qaysi temir yo'lda joylashgan?",
+       "options": [
+        "Navoiy–Uchquduq",
+        "Angren–Pop",
+        "G'uzor–Boysun",
+        "Toshkent–Samarqand"
+       ],
+       "answer": 1,
+       "explain": "Farg'ona vodiysini boshqa hududlar bilan bog'laydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Avtomobil zavodi qaysi davlat kompaniyasi bilan qurilgan?",
+       "options": [
+        "Yaponiya",
+        "Germaniya",
+        "Fransiya",
+        "Janubiy Koreya"
+       ],
+       "answer": 3,
+       "explain": "DAEWOO kompaniyasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Fermer xo'jaliklari to'g'risida\"gi qonun qachon qabul qilindi?",
+       "options": [
+        "1991-yil",
+        "1998-yil",
+        "2003-yil",
+        "2008-yil"
+       ],
+       "answer": 1,
+       "explain": "Sohaning huquqiy asosi."
+      }
+     ],
+     "pages": "35–45",
+     "id": "11-uzb-2018-5"
+    },
+    {
+     "n": 6,
+     "title": "Ishlab chiqarish salohiyatini oshirish va jahon iqtisodiyotiga kirish",
+     "text": [
+      "## Iqtisodiyotni yangilash",
+      "2000-yildan davlatning iqtisodiyotga aralashuvi kamaytirila boshladi. 2002-yildan mahalliylashtirish dasturi ishladi: chetdan olinadigan mahsulotlar o'rniga o'zimizda ishlab chiqarish ko'paytirildi.",
+      "## Tadbirkorlik bosqichlari",
+      "Kichik biznes to'rt bosqichda rivojlandi. 1991–1996-yillarda kichik mulkdorlar paydo bo'ldi. 1996–2000-yillarda yirik xususiylashtirish o'tdi. 2000-yilda tadbirkorlik erkinligi kafolatlari haqidagi qonun qabul qilindi. 2016-yildan to'rtinchi bosqich boshlandi. 2018-yilda tadbirkorlarni tekshirish ikki yilga to'xtatildi.",
+      "## Erkin iqtisodiy zonalar",
+      "Erkin iqtisodiy zona — sarmoya jalb qilish uchun alohida imtiyoz berilgan hudud. Bu haqdagi qonun 1996-yilda chiqdi. 2008-yilda \"Navoiy\" zonasi tuzildi. Keyin \"Angren\" va \"Jizzax\", 2017-yildan boshlab \"Urgut\", \"G'ijduvon\", \"Qo'qon\" va \"Hazorasp\" zonalari ishga tushdi. Investorlar uch yildan yetti yilgacha soliq va bojdan ozod qilinardi. 2018-yilda 14 ta zona bor edi.",
+      "## Valyuta erkinligi",
+      "2017-yil 5-sentabrdan odamlar va korxonalar chet el valyutasini cheklovsiz almashtira boshladi. Bu konvertatsiya deyiladi. Islohot xorijiy sarmoyadorlar uchun juda muhim edi.",
+      "## Soliq tizimi",
+      "Soliq organlari 1991-yilda tashkil topdi. 2008-yilda yangi Soliq kodeksi kuchga kirdi. Kichik korxonalar uchun yagona soliq to'lovi bir necha bosqichda 5 foizgacha tushirildi. 2018-yildan soliq monitoringi joriy etildi: halol to'lovchilar bilan organlar o'zaro axborot almashadi."
+     ],
+     "terms": [
+      [
+       "Erkin iqtisodiy zona",
+       "investorlarga imtiyoz berilgan alohida hudud"
+      ],
+      [
+       "Konvertatsiya",
+       "milliy valyutani boshqa valyutaga almashtirish"
+      ],
+      [
+       "Moratoriy",
+       "biror ishni vaqtincha to'xtatish"
+      ],
+      [
+       "Logistika",
+       "yuk va moddiy ta'minotni boshqarish tizimi"
+      ]
+     ],
+     "dates": [
+      [
+       "1996-yil",
+       "erkin iqtisodiy zonalar qonuni"
+      ],
+      [
+       "2008-yil",
+       "\"Navoiy\" zonasi"
+      ],
+      [
+       "2017-yil 5-sentabr",
+       "valyuta erkinlashtirildi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mahalliylashtirish dasturi 2002-yildan ishlagan.",
+       "answer": "To'g'ri",
+       "explain": "Import o'rnini bosuvchi mahsulotlar uchun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Valyutani erkin almashtirish 1996-yilda boshlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "2017-yil 5-sentabrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2018-yilda tadbirkorlarni tekshirishga ikki yillik moratoriy e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Davlat dasturi asosida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Erkin iqtisodiy zonada investorlar ko'proq soliq to'laydi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular ma'lum muddat soliqdan ozod qilinadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2008-yilda qaysi zona tashkil etildi?",
+       "options": [
+        "\"Urgut\"",
+        "\"Angren\"",
+        "\"Navoiy\"",
+        "\"Hazorasp\""
+       ],
+       "answer": 2,
+       "explain": "Erkin industrial-iqtisodiy zona."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Konvertatsiya nima?",
+       "options": [
+        "Soliqni kamaytirish",
+        "Korxonani sotish",
+        "Yer ijarasi",
+        "Milliy pulni chet el valyutasiga almashtirish"
+       ],
+       "answer": 3,
+       "explain": "2017-yilda erkinlashtirildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yangi Soliq kodeksi qachon kuchga kirdi?",
+       "options": [
+        "2008-yil",
+        "1991-yil",
+        "1998-yil",
+        "2018-yil"
+       ],
+       "answer": 0,
+       "explain": "Tadbirkorlikni rag'batlantirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kichik biznes rivojining to'rtinchi bosqichi qachon boshlandi?",
+       "options": [
+        "1991-yil",
+        "2000-yil",
+        "2008-yil",
+        "2016-yil"
+       ],
+       "answer": 3,
+       "explain": "Tadbirkorlikni himoya qilish kuchaydi."
+      }
+     ],
+     "pages": "46–51",
+     "id": "11-uzb-2018-6"
+    },
+    {
+     "n": 7,
+     "title": "Ijtimoiy siyosat va uning bosqichlari",
+     "text": [
+      "## Mustaqillik arafasidagi ahvol",
+      "1980-yillar oxirida aholi tez ko'payar, ish joyi esa yetishmasdi. 1991-yilda O'zbekistonda 20,7 million kishi yashardi. Maktab va kasalxonalarning 60 foizi noqulay binolarda edi. Qishloqlarda gaz va ichimlik suvi yetarli emasdi.",
+      "## Ijtimoiy himoya",
+      "O'tish davrida davlat ish haqi va nafaqalarni oshirib bordi, ichki bozorni himoya qildi, kam ta'minlangan oilalarga yordam berdi. 1994-yil sentabrdan bolali oilalarga yagona nafaqa joriy qilindi. Uni mahalla yig'inlari tarqatdi. 1997-yildan birinchi sinf o'quvchilariga o'quv anjomlari bepul berildi. Yordam eng muhtojlarga yo'naltirildi.",
+      "## Keksalarga g'amxo'rlik",
+      "Yolg'iz keksalar uylari ta'mirlandi, \"Nuroniy\" jamg'armasi ularga dori va davolanishda yordam berdi. 2015-yil \"Keksalarni e'zozlash yili\" bo'ldi. Har yili 9-may — Xotira va qadrlash kunida urush qatnashchilari mukofotlanadi.",
+      "## Ona va bola salomatligi",
+      "\"Ona va bola skriningi\" tizimi kasalliklarni erta aniqlaydi. Qishloqlarda uch mingga yaqin vrachlik punkti ochildi. Bolalar deyarli to'liq emlanadi. O'rtacha umr 1990-yilda 67 yosh edi, 2015-yilda 74 yoshga yetdi.",
+      "## Uy-joy qurilishi",
+      "1989–1990-yillarda bir yarim milliondan ortiq oilaga qo'shimcha yer berildi. 2009–2016-yillarda qishloqlarda 70 mingga yaqin namunaviy uy qurildi. 2017-yildan arzon, imtiyozli kreditli uylar dasturi boshlandi."
+     ],
+     "terms": [
+      [
+       "Ijtimoiy himoya",
+       "muhtoj aholiga davlat yordami"
+      ],
+      [
+       "Skrining",
+       "kasallikni erta topish uchun ommaviy tekshiruv"
+      ],
+      [
+       "Infratuzilma",
+       "hayot va ishlab chiqarish uchun zarur xizmatlar majmui"
+      ]
+     ],
+     "dates": [
+      [
+       "1994-yil sentabr",
+       "bolali oilalarga yagona nafaqa"
+      ],
+      [
+       "2007-yil",
+       "Ijtimoiy himoya yili"
+      ],
+      [
+       "2016-yil",
+       "Sog'lom ona va bola yili"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "2015-yil \"Keksalarni e'zozlash yili\" deb nomlangan.",
+       "answer": "To'g'ri",
+       "explain": "Faxriylarga e'tibor kuchaygan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1994-yildan yagona nafaqani banklar taqsimlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Mahalla fuqarolar yig'inlari."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'rtacha umr 2015-yilda 74 yoshga yetgan.",
+       "answer": "To'g'ri",
+       "explain": "1990-yilda 67 yosh edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mustaqillik arafasida maktablarning hammasi yangi binolarda edi.",
+       "answer": "Noto'g'ri",
+       "explain": "60 foizi noqulay binolarda joylashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1991-yilda O'zbekiston aholisi qancha edi?",
+       "options": [
+        "32,6 million",
+        "10 million",
+        "45 million",
+        "20,7 million"
+       ],
+       "answer": 3,
+       "explain": "Aholi tez o'sayotgan edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xotira va qadrlash kuni qachon?",
+       "options": [
+        "1-sentabr",
+        "9-may",
+        "14-yanvar",
+        "1-oktabr"
+       ],
+       "answer": 1,
+       "explain": "Urush qatnashchilari e'zozlanadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Skrining nima uchun o'tkaziladi?",
+       "options": [
+        "Uy qurish uchun",
+        "Nafaqa berish uchun",
+        "Kasallikni erta aniqlash uchun",
+        "Ro'yxat tuzish uchun"
+       ],
+       "answer": 2,
+       "explain": "Onalar va chaqaloqlar tekshiriladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2009–2016-yillarda qishloqlarda qancha namunaviy uy qurildi?",
+       "options": [
+        "5 mingga yaqin",
+        "1 million",
+        "70 mingga yaqin",
+        "700 ming"
+       ],
+       "answer": 2,
+       "explain": "Yangi loyihalar asosida."
+      }
+     ],
+     "pages": "52–60",
+     "id": "11-uzb-2018-7"
+    }
+   ]
+  },
+  {
+   "title": "4-bob. O'zbekistonda etnik va konfessiyalararo munosabatlar",
+   "topics": [
+    {
+     "n": 8,
+     "title": "Millatlararo munosabatlar va bag'rikenglik",
+     "text": [
+      "## Ko'pmillatli mamlakat",
+      "O'zbekistonda 130 dan ortiq millat va elat vakillari yashaydi. 2018-yilgi ma'lumotga ko'ra, aholining 80 foizi o'zbek, 4,9 foizi tojik, 3,8 foizi rus, 3,6 foizi qozoq edi. Konstitutsiyaga ko'ra, millatidan qat'i nazar, hamma fuqarolar O'zbekiston xalqini tashkil etadi.",
+      "## Bag'rikeng diyor",
+      "Qatag'on va Ikkinchi jahon urushi yillarida koreys, nemis, qrim-tatar, polyak va boshqa xalqlar shu yerga keldi. O'zbek oilalari ularga boshpana berdi. Shomahmudovlar oilasi turli millatga mansub yetim bolalarni tarbiyalab oldi. Ularga Toshkentda haykal qo'yilgan.",
+      "## Milliy-madaniy markazlar",
+      "Ilk milliy-madaniy markazlar 1989-yilda tuzildi. 1992-yilda ular o'nta edi, 2018-yilga kelib 138 taga yetdi. Markazlar xalqlarning tili, urf-odati va bayramlarini saqlaydi. 1992-yilda ularning ishini birlashtiradigan Respublika Baynalmilal madaniyat markazi ochildi.",
+      "## Tillar",
+      "Maktablarda ta'lim yetti tilda beriladi: o'zbek, qoraqalpoq, rus, qozoq, turkman, tojik va qirg'iz. Teleradio dasturlari 12 tilda efirga chiqadi. 21-fevral Xalqaro ona tili kuni, 16-noyabr Xalqaro bag'rikenglik kuni sifatida nishonlanadi.",
+      "## Yangi davr",
+      "Harakatlar strategiyasining beshinchi yo'nalishi millatlararo totuvlikka ham bag'ishlangan. 2017-yil 19-maydagi farmon bilan Baynalmilal markaz asosida Millatlararo munosabatlar va xorijiy mamlakatlar bilan do'stlik aloqalari qo'mitasi tuzildi. U milliy markazlar va do'stlik jamiyatlariga yordam beradi."
+     ],
+     "terms": [
+      [
+       "Baynalmilal",
+       "millatlararo, xalqaro"
+      ],
+      [
+       "Bag'rikenglik",
+       "boshqalarning tili, dini va urf-odatini hurmat qilish"
+      ],
+      [
+       "Milliy-madaniy markaz",
+       "bir millat tili va madaniyatini saqlaydigan jamoat tashkiloti"
+      ]
+     ],
+     "dates": [
+      [
+       "1989-yil",
+       "ilk milliy-madaniy markazlar"
+      ],
+      [
+       "1992-yil",
+       "Baynalmilal madaniyat markazi"
+      ],
+      [
+       "2017-yil 19-may",
+       "Millatlararo munosabatlar qo'mitasi haqidagi farmon"
+      ]
+     ],
+     "people": [
+      [
+       "Shomahmudovlar oilasi",
+       "turli millatga mansub yetimlarni asrab olgan oila"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonda 130 dan ortiq millat va elat vakillari yashaydi.",
+       "answer": "To'g'ri",
+       "explain": "Ularning huquqlari teng."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ilk milliy-madaniy markazlar 2017-yilda tuzilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1989-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonda ta'lim yetti tilda beriladi.",
+       "answer": "To'g'ri",
+       "explain": "O'zbek, qoraqalpoq, rus va boshqalar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xalqaro bag'rikenglik kuni 21-fevralda nishonlanadi.",
+       "answer": "Noto'g'ri",
+       "explain": "16-noyabrda; 21-fevral — ona tili kuni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shomahmudovlar oilasi nimasi bilan mashhur?",
+       "options": [
+        "Birinchi teatrni ochgani bilan",
+        "Urushda yetim bolalarni asrab olgani bilan",
+        "Zavod qurgani bilan",
+        "Madhiya yozgani bilan"
+       ],
+       "answer": 1,
+       "explain": "Toshkentda ularga haykal bor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2018-yilda nechta milliy-madaniy markaz bor edi?",
+       "options": [
+        "10",
+        "16",
+        "138",
+        "45"
+       ],
+       "answer": 2,
+       "explain": "1992-yilda o'nta edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2017-yilda Baynalmilal markaz asosida nima tuzildi?",
+       "options": [
+        "Millatlararo munosabatlar qo'mitasi",
+        "Yoshlar ittifoqi",
+        "Din ishlari qo'mitasi",
+        "Islom akademiyasi"
+       ],
+       "answer": 0,
+       "explain": "19-maydagi farmon."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aholining necha foizini o'zbeklar tashkil etgan (2018)?",
+       "options": [
+        "50",
+        "95",
+        "80",
+        "65"
+       ],
+       "answer": 2,
+       "explain": "Keyin tojiklar, ruslar, qozoqlar."
+      }
+     ],
+     "pages": "61–64",
+     "id": "11-uzb-2018-8"
+    },
+    {
+     "n": 9,
+     "title": "Konfessiyalararo munosabatlar",
+     "text": [
+      "## Din va davlat",
+      "O'zbekistonda din davlatdan ajratilgan. Konstitutsiya har kimga istagan dinga e'tiqod qilish yoki hech qaysi dinga e'tiqod qilmaslik huquqini beradi. Sovet davrida respublikada 89 masjid va ikkita madrasa bo'lgan. 2017-yilga kelib masjidlar ikki mingdan oshdi.",
+      "## Qonun",
+      "Vijdon erkinligi va diniy tashkilotlar haqidagi qonun 1991-yilda chiqdi, 1998-yilda yangilandi. Qonun odamlarni bir dindan boshqasiga majburan o'tkazish va missionerlikni taqiqlaydi. 1992-yilda Vazirlar Mahkamasi qoshida Din ishlari bo'yicha qo'mita tuzildi.",
+      "## Turli dinlar",
+      "Aholining 88 foizi islom diniga e'tiqod qiladi. Pravoslav, katolik, baptist, yahudiy, buddaviy va boshqa jamoalar ham bor. Jami 16 ta diniy konfessiya qayd etilgan. Qadimda ham bu yurtda zardushtiylik, buddaviylik, yahudiylik va nasroniylik yonma-yon yashagan. Mitropolit Vladimir \"Do'stlik\" ordeni bilan taqdirlangan.",
+      "## Diniy ta'lim",
+      "1999-yilda Toshkent Islom universiteti ochildi. Imom Buxoriy nomidagi Islom instituti va to'qqizta o'rta maxsus islom bilim yurti ishlaydi. 2007-yilda Toshkent islom madaniyati poytaxti deb e'lon qilindi. 2014-yilda Minor masjidi ochildi.",
+      "## 2017-yilgi qadamlar",
+      "Samarqandda Imom Buxoriy xalqaro ilmiy-tadqiqot markazi, Toshkentda Islom madaniyati markazi va Islom akademiyasi tashkil etildi. Shavkat Mirziyoyev BMTda \"Ma'rifat va diniy bag'rikenglik\" rezolyutsiyasini qabul qilishni taklif etdi."
+     ],
+     "terms": [
+      [
+       "Konfessiya",
+       "diniy e'tiqod, mazhab"
+      ],
+      [
+       "Missionerlik",
+       "boshqa din vakillarini o'z diniga o'tkazishga urinish"
+      ],
+      [
+       "Seminariya",
+       "xristian ruhoniylarini tayyorlaydigan o'quv yurti"
+      ],
+      [
+       "Tolerantlik",
+       "boshqacha fikr va e'tiqodga sabr-toqat"
+      ]
+     ],
+     "dates": [
+      [
+       "1991-yil",
+       "vijdon erkinligi haqidagi qonun"
+      ],
+      [
+       "1999-yil",
+       "Toshkent Islom universiteti"
+      ],
+      [
+       "2017-yil",
+       "Islom madaniyati markazi haqidagi qaror"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonda din davlatdan ajratilgan.",
+       "answer": "To'g'ri",
+       "explain": "Lekin vijdon erkinligi kafolatlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Missionerlik qonun bilan qo'llab-quvvatlanadi.",
+       "answer": "Noto'g'ri",
+       "explain": "Qonun uni taqiqlaydi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkent 2007-yilda islom madaniyati poytaxti deb e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "AYSESKO tomonidan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sovet davrida respublikada ikki mingdan ortiq masjid bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Atigi 89 ta."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekistonda nechta diniy konfessiya qayd etilgan?",
+       "options": [
+        "5",
+        "16",
+        "130",
+        "88"
+       ],
+       "answer": 1,
+       "explain": "Islom, xristianlik, yahudiylik va boshqalar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkent Islom universiteti qachon ochildi?",
+       "options": [
+        "1991-yil",
+        "2007-yil",
+        "1999-yil",
+        "2017-yil"
+       ],
+       "answer": 2,
+       "explain": "Dunyoviy fanlar ham o'qitilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Imom Buxoriy xalqaro ilmiy-tadqiqot markazi qaysi shaharda?",
+       "options": [
+        "Buxoro",
+        "Toshkent",
+        "Termiz",
+        "Samarqand"
+       ],
+       "answer": 3,
+       "explain": "2017-yilda tashkil etilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Din ishlari bo'yicha qo'mita qachon tuzildi?",
+       "options": [
+        "1998-yil",
+        "2005-yil",
+        "2014-yil",
+        "1992-yil"
+       ],
+       "answer": 3,
+       "explain": "Vazirlar Mahkamasi qoshida."
+      }
+     ],
+     "pages": "65–70",
+     "id": "11-uzb-2018-9"
+    }
+   ]
+  },
+  {
+   "title": "5-bob. Ta'lim tizimi islohotlari va kadrlar tayyorlash",
+   "topics": [
+    {
+     "n": 10,
+     "title": "Umumiy va o'rta maxsus ta'lim tizimi",
+     "text": [
+      "## Birinchi qonun",
+      "\"Ta'lim to'g'risida\"gi birinchi qonun 1992-yil 2-iyulda qabul qilindi. Maktab uch bosqichga bo'lindi: boshlang'ich 1–4-sinflar, asosiy 5–9-sinflar va yuqori 10–11-sinflar. O'qituvchilarga uy va yer ajratildi, kommunal to'lovda yengillik berildi. 1997-yildan 1-oktabr O'qituvchilar va murabbiylar kuni sifatida nishonlanadi.",
+      "## Kadrlar tayyorlash milliy dasturi",
+      "1997-yil 29-avgustda yangi ta'lim qonuni va Kadrlar tayyorlash milliy dasturi qabul qilindi. 1996–1997-o'quv yilidan birinchi sinflar lotin alifbosida o'qiy boshladi. Dastur uch bosqichda bajarildi. 2004–2009-yillarda maktablar qurildi, ta'mirlandi va laboratoriyalar jihozlandi.",
+      "## Litsey va kollejlar",
+      "To'qqizinchi sinfni tugatganlar akademik litsey yoki kasb-hunar kollejida o'qishi kerak edi. Shu maqsadda 1400 dan ortiq kollej va 200 ga yaqin litsey ochildi. 2009-yildan 12 yillik majburiy ta'lim to'liq joriy qilindi. Ammo kollej bitiruvchilarining ko'pi ish topa olmadi.",
+      "## 11 yillik ta'limga qaytish",
+      "2017-yilda ota-onalar o'rtasida so'rov o'tkazildi. Ularning 70 foizdan ortig'i 11 yillik ta'limni yoqladi. Shu yili maktablarda 10-sinflar yana ochildi. 288 ming o'quvchi 10-sinfda o'qishni davom ettirdi.",
+      "## Bog'chalar",
+      "Yigirma yilda bog'chalar soni 45 foizga kamaygan edi. 2017-yilda bolalarning atigi 30 foizi bog'chaga borardi. Shu yil 30-sentabrda Maktabgacha ta'lim vazirligi tuzildi."
+     ],
+     "terms": [
+      [
+       "Akademik litsey",
+       "fanlar chuqur o'qitiladigan o'rta maxsus o'quv yurti"
+      ],
+      [
+       "Kasb-hunar kolleji",
+       "o'rta ta'lim bilan birga kasb beradigan o'quv yurti"
+      ],
+      [
+       "Uzluksiz ta'lim",
+       "bog'chadan malaka oshirishgacha bog'langan ta'lim tizimi"
+      ]
+     ],
+     "dates": [
+      [
+       "1992-yil 2-iyul",
+       "birinchi ta'lim qonuni"
+      ],
+      [
+       "1997-yil 29-avgust",
+       "Kadrlar tayyorlash milliy dasturi"
+      ],
+      [
+       "2009-yil",
+       "12 yillik majburiy ta'lim"
+      ],
+      [
+       "2017-yil",
+       "11 yillik ta'limga qaytildi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kadrlar tayyorlash milliy dasturi 1997-yilda qabul qilingan.",
+       "answer": "To'g'ri",
+       "explain": "29-avgustda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2017-yilda 11 yillik ta'limdan 12 yillikka o'tilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Aksincha, 11 yillikka qaytildi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Birinchi sinflar 1996–1997-o'quv yilidan lotin alifbosida o'qigan.",
+       "answer": "To'g'ri",
+       "explain": "Yangi darsliklar yaratilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ota-onalarning ko'pi 12 yillik ta'limni yoqlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "70 foizdan ortig'i 11 yillik ta'lim tarafdori edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'qituvchilar va murabbiylar kuni qachon?",
+       "options": [
+        "1-sentabr",
+        "2-iyul",
+        "29-avgust",
+        "1-oktabr"
+       ],
+       "answer": 3,
+       "explain": "1997-yildan nishonlanadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Maktabgacha ta'lim vazirligi qachon tuzildi?",
+       "options": [
+        "1992-yil",
+        "1997-yil",
+        "2009-yil",
+        "2017-yil"
+       ],
+       "answer": 3,
+       "explain": "30-sentabrdagi farmon."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi \"Ta'lim to'g'risida\"gi qonun qachon qabul qilingan?",
+       "options": [
+        "1992-yil 2-iyul",
+        "1991-yil 18-noyabr",
+        "1997-yil 29-avgust",
+        "2004-yil may"
+       ],
+       "answer": 0,
+       "explain": "Gerb qabul qilingan kun bilan bir kunda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kollej tizimining asosiy kamchiligi nima edi?",
+       "options": [
+        "Bino yo'q edi",
+        "Hamma chet elga ketgan",
+        "Bitiruvchilar ish topishi qiyin bo'lgan",
+        "Darslar faqat kechqurun bo'lgan"
+       ],
+       "answer": 2,
+       "explain": "Shu sabab 10-sinflar qaytarildi."
+      }
+     ],
+     "pages": "71–74",
+     "id": "11-uzb-2018-10"
+    },
+    {
+     "n": 11,
+     "title": "Oliy ta'lim va undan keyingi ta'lim",
+     "text": [
+      "## Yangi universitetlar",
+      "1992-yilda Andijon, Buxoro, Termiz, Urganch, Qarshi va boshqa shaharlardagi pedagogika institutlari universitetga aylantirildi. Jahon iqtisodiyoti va diplomatiya universiteti, Bank-moliya akademiyasi kabi yangi oliygohlar ochildi. 2017-yilda mamlakatda 80 dan ortiq oliy o'quv yurti bor edi.",
+      "## Test va kontrakt",
+      "Test orqali qabul 1992-yilda oltita oliygohda sinab ko'rildi. 1994-yilda Davlat test markazi tuzilib, test hamma joyda joriy etildi. 1996-yildan kontrakt asosida o'qish boshlandi. 1997-yilgi qonundan keyin to'rt yillik bakalavriat va ikki yillik magistratura joriy qilindi.",
+      "## Xorijiy filiallar",
+      "Toshkentda 2002-yilda Vestminster universiteti, 2006-yilda Lomonosov nomidagi Moskva davlat universiteti filiali ochildi. Keyin Gubkin nomidagi neft va gaz universiteti, Singapur menejment instituti, Turin politexnika universiteti va Koreyaning Inha universiteti ish boshladi. Yoshlar xorijiy diplomni o'z yurtida olish imkoniga ega bo'ldi.",
+      "## 2017-yilgi islohotlar",
+      "Sirtqi ta'lim o'n yildan ortiq tanaffusdan keyin tiklandi. 2018-yildan test bir kunda emas, 15 kun davomida o'tkaziladigan, natija ertasiga e'lon qilinadigan bo'ldi. San'at va sport yo'nalishlariga ijodiy imtihon orqali qabul qilindi.",
+      "## Ilmiy darajalar",
+      "2012–2017-yillarda doktorantura bir bosqichli edi va olimlar soni kam ko'paydi. 2017-yil 1-iyuldan ikki bosqich joriy etildi. Birinchisida falsafa doktori — PhD, ikkinchisida fan doktori — DSc darajasi beriladi."
+     ],
+     "terms": [
+      [
+       "Bakalavr",
+       "oliy ta'limning birinchi bosqichini tugatgan mutaxassis"
+      ],
+      [
+       "Magistr",
+       "bakalavriatdan keyingi ikki yillik bosqich darajasi"
+      ],
+      [
+       "Dissertatsiya",
+       "ilmiy daraja olish uchun himoya qilinadigan ish"
+      ]
+     ],
+     "dates": [
+      [
+       "1994-yil",
+       "Davlat test markazi"
+      ],
+      [
+       "2002-yil",
+       "Vestminster universiteti"
+      ],
+      [
+       "2017-yil 1-iyul",
+       "ikki bosqichli doktorantura"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Davlat test markazi 1994-yilda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shundan keyin test hamma joyda joriy qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bakalavriat ikki yil davom etadi.",
+       "answer": "Noto'g'ri",
+       "explain": "To'rt yil; ikki yil — magistratura."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vestminster universiteti Toshkentda 2002-yilda ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "Buyuk Britaniya oliygohi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sirtqi ta'lim 2017-yilda tugatilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Aksincha, qayta tiklangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2017-yildan doktoranturaning birinchi bosqichida qaysi daraja beriladi?",
+       "options": [
+        "PhD",
+        "DSc",
+        "Bakalavr",
+        "Professor"
+       ],
+       "answer": 0,
+       "explain": "Falsafa doktori."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kontrakt asosida o'qish qachon boshlandi?",
+       "options": [
+        "1992-yil",
+        "2002-yil",
+        "2017-yil",
+        "1996-yil"
+       ],
+       "answer": 3,
+       "explain": "Shartnoma to'lovi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Inha universiteti qaysi davlatniki?",
+       "options": [
+        "Koreya Respublikasi",
+        "Italiya",
+        "Singapur",
+        "Rossiya"
+       ],
+       "answer": 0,
+       "explain": "Axborot texnologiyalari o'qitiladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1992-yilda viloyat universitetlari nima asosida tuzildi?",
+       "options": [
+        "Kollejlar",
+        "Zavodlar",
+        "Harbiy bilim yurtlari",
+        "Pedagogika institutlari"
+       ],
+       "answer": 3,
+       "explain": "Andijon, Buxoro, Termiz va boshqalar."
+      }
+     ],
+     "pages": "75–80",
+     "id": "11-uzb-2018-11"
+    }
+   ]
+  },
+  {
+   "title": "6-bob. Mustaqillik yillarida ilm-fan va sportning rivojlanishi",
+   "topics": [
+    {
+     "n": 12,
+     "title": "O'zbekistonda ilm-fan",
+     "text": [
+      "## Dastlabki qadamlar",
+      "1992-yilda Oliy attestatsiya komissiyasi — OAK tuzildi. U ilmiy darajalar berilishini nazorat qiladi. Olimlar chet elga tajriba orttirishga yuborila boshladi. 1997-yilda Xorazm Ma'mun akademiyasi qayta tiklandi. 2000-yilda Sharqshunoslik institutining qo'lyozmalar fondi YuNESKO ro'yxatiga kiritildi.",
+      "## Innovatsiya yarmarkalari",
+      "2008-yildan Toshkentda innovatsion g'oyalar va texnologiyalar yarmarkasi o'tkaziladi. Sakkiz yilda to'rt mingdan ortiq ishlanma ko'rsatildi, uch mingdan ortiq shartnoma tuzildi. Olimlar kimyo, qishloq xo'jaligi, tibbiyot va seysmologiyada yutuqlarga erishdi. O'simlik moddalari haqidagi o'n jildlik ma'lumotnoma Londonda chop etildi.",
+      "## Fan va ta'lim",
+      "2012-yildan Fanlar akademiyasining bir necha instituti universitetlarga o'tkazildi. Maqsad fan bilan ta'limni yaqinlashtirish edi, ammo ilmiy salohiyat pasaydi. 2017-yilda to'qqizta ilmiy muassasa akademiya tarkibiga qaytarildi.",
+      "## Yangi akademiklar",
+      "2016-yil 30-dekabrda Shavkat Mirziyoyev yetakchi olimlar bilan uchrashdi. 1995-yildan beri akademiklar saylanmagan edi, 2017-yilga kelib ularning atigi 63 nafari qolgandi. 2017-yil 29-dekabrda 32 nafar yangi akademik tasdiqlandi.",
+      "## Innovatsion rivojlanish vazirligi",
+      "Bu vazirlik 2017-yilda tashkil etildi. U iqtisodiyot, qishloq xo'jaligi va ijtimoiy sohaga yangi texnologiyalarni olib kirish bilan shug'ullandi. O'sha davrda mamlakatda 400 ta ilmiy muassasa va 36 ming ilmiy xodim bor edi."
+     ],
+     "terms": [
+      [
+       "Innovatsiya",
+       "amalda qo'llanadigan yangilik"
+      ],
+      [
+       "Akademik",
+       "Fanlar akademiyasining haqiqiy a'zosi"
+      ],
+      [
+       "Integratsiya",
+       "qismlarning birlashishi, yaqinlashishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1992-yil mart",
+       "Oliy attestatsiya komissiyasi"
+      ],
+      [
+       "1997-yil",
+       "Xorazm Ma'mun akademiyasi tiklandi"
+      ],
+      [
+       "2017-yil 29-dekabr",
+       "32 nafar yangi akademik"
+      ]
+     ],
+     "people": [
+      [
+       "Edvard Rtveladze",
+       "tarixchi va arxeolog, akademik"
+      ],
+      [
+       "Ahmadali Asqarov",
+       "arxeolog, akademik"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xorazm Ma'mun akademiyasi 1997-yilda qayta tiklangan.",
+       "answer": "To'g'ri",
+       "explain": "Fanlar akademiyasining mintaqaviy bo'limi sifatida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2017-yilda 63 nafar yangi akademik tasdiqlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "32 nafar; 63 nafar avvalgi akademiklardan qolgan edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Innovatsion rivojlanish vazirligi 2017-yilda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "Yangi texnologiyalarni joriy qilish uchun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Innovatsiya yarmarkalari 1992-yildan o'tkaziladi.",
+       "answer": "Noto'g'ri",
+       "explain": "2008-yildan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "OAK nima bilan shug'ullanadi?",
+       "options": [
+        "Maktab qurish",
+        "Soliq yig'ish",
+        "Ilmiy darajalar berilishini nazorat qilish",
+        "Musobaqa o'tkazish"
+       ],
+       "answer": 2,
+       "explain": "Oliy attestatsiya komissiyasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yangi akademiklar saylanmagan tanaffus necha yil davom etdi?",
+       "options": [
+        "5 yil",
+        "10 yil",
+        "30 yil",
+        "22 yil"
+       ],
+       "answer": 3,
+       "explain": "1995-yildan 2017-yilgacha."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi fond 2000-yilda YuNESKO ro'yxatiga kirgan?",
+       "options": [
+        "Temuriylar muzeyi",
+        "Sharqshunoslik instituti qo'lyozmalari",
+        "Navoiy teatri arxivi",
+        "Olimpiya muzeyi"
+       ],
+       "answer": 1,
+       "explain": "Dunyodagi boy xazinalardan biri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2012-yildan ba'zi akademiya institutlari qayerga o'tkazildi?",
+       "options": [
+        "Vazirlik arxiviga",
+        "Oliy ta'lim muassasalariga",
+        "Xorijiy filiallarga",
+        "Viloyat hokimliklariga"
+       ],
+       "answer": 1,
+       "explain": "2017-yilda ko'pi qaytarildi."
+      }
+     ],
+     "pages": "81–84",
+     "id": "11-uzb-2018-12"
+    },
+    {
+     "n": 13,
+     "title": "Jismoniy tarbiya va sportning rivojlanishi",
+     "text": [
+      "## Davlat qo'llovi",
+      "\"Jismoniy tarbiya va sport to'g'risida\"gi qonun 1992-yilda qabul qilindi, 2015-yilda yangilandi. Ko'p shaharlarda zamonaviy sport majmualari qurildi. 2000-yildan maktab o'quvchilari uchun \"Umid nihollari\", kollej o'quvchilari uchun \"Barkamol avlod\", talabalar uchun \"Universiada\" musobaqalari o'tkaziladi.",
+      "## Kurash",
+      "O'zbek kurashi dunyoga tanildi. 1992-yilda Termiz va Shahrisabzda birinchi xalqaro musobaqa bo'ldi. 1998-yilda Toshkentda 28 davlat ishtirokida Xalqaro kurash assotsiatsiyasi tuzildi. 2003-yilda kurash Osiyo o'yinlari dasturiga kiritildi. Bu sport turi bugun ko'p davlatlarda rivojlangan.",
+      "## Olimpiada",
+      "Milliy Olimpiya qo'mitasi 1993-yilda xalqaro miqyosda to'la tan olindi. 1996-yilda Toshkentda Olimpiya shon-shuhrati muzeyi ochildi. 2016-yilgi Rio-de-Janeyro Olimpiadasida bokschilar yettita medal oldi. Hasanboy Do'stmatov, Shahobiddin Zoirov va Fazliddin G'oyibnazarov oltin medalga sazovor bo'ldi. Og'ir atletikachi Ruslan Nuriddinov ham chempion bo'ldi.",
+      "## Futbol",
+      "O'zbekiston terma jamoasi 1994-yilgi Osiyo o'yinlarida g'olib chiqdi. 2012-yilda 17 yoshgacha bo'lganlar, 2018-yilda Xitoyda 23 yoshgacha bo'lganlar jamoasi Osiyo chempioni bo'ldi.",
+      "## Ravshan Ermatov",
+      "Hakam Ravshan Ermatov besh marta Osiyoning eng yaxshi hakami deb topildi. U 2018-yilgacha jahon chempionatlarida 11 ta o'yinni boshqarib, rekord o'rnatgan. Unga \"O'zbekiston iftixori\" unvoni berilgan."
+     ],
+     "terms": [
+      [
+       "Universiada",
+       "talabalar o'rtasidagi sport musobaqalari"
+      ],
+      [
+       "Assotsiatsiya",
+       "tashkilotlar yoki shaxslar birlashmasi"
+      ],
+      [
+       "Terma jamoa",
+       "mamlakatning eng yaxshi sportchilaridan tuzilgan jamoa"
+      ]
+     ],
+     "dates": [
+      [
+       "1993-yil",
+       "Milliy Olimpiya qo'mitasi to'la tan olindi"
+      ],
+      [
+       "1998-yil sentabr",
+       "Xalqaro kurash assotsiatsiyasi"
+      ],
+      [
+       "2016-yil",
+       "Rio-de-Janeyro Olimpiadasi"
+      ],
+      [
+       "2018-yil",
+       "23 yoshgacha bo'lganlar Osiyo chempioni"
+      ]
+     ],
+     "people": [
+      [
+       "Ravshan Ermatov",
+       "xalqaro toifadagi futbol hakami"
+      ],
+      [
+       "Hasanboy Do'stmatov",
+       "2016-yilgi Olimpiya chempioni, bokschi"
+      ],
+      [
+       "Ruslan Nuriddinov",
+       "2016-yilgi Olimpiya chempioni, og'ir atletikachi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xalqaro kurash assotsiatsiyasi Toshkentda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "1998-yilda, 28 davlat ishtirokida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Umid nihollari\" musobaqasi talabalar uchun o'tkaziladi.",
+       "answer": "Noto'g'ri",
+       "explain": "Maktab o'quvchilari uchun; talabalarga — \"Universiada\"."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2016-yilgi Olimpiadada o'zbek bokschilari yettita medal olgan.",
+       "answer": "To'g'ri",
+       "explain": "Uchtasi oltin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston 23 yoshgacha bo'lganlar jamoasi 1994-yilda Osiyo chempioni bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "2018-yilda; 1994-yilda Osiyo o'yinlari yutilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ravshan Ermatov kim?",
+       "options": [
+        "Bokschi",
+        "Kurashchi",
+        "Futbol hakami",
+        "Shaxmatchi"
+       ],
+       "answer": 2,
+       "explain": "Besh marta Osiyoning eng yaxshi hakami."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kurash Osiyo o'yinlari dasturiga qachon kiritildi?",
+       "options": [
+        "1992-yil",
+        "2003-yil",
+        "1998-yil",
+        "2016-yil"
+       ],
+       "answer": 1,
+       "explain": "Quvaytdagi assambleyada."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rio Olimpiadasida og'ir atletika bo'yicha kim chempion bo'ldi?",
+       "options": [
+        "Hasanboy Do'stmatov",
+        "Ruslan Nuriddinov",
+        "Shahobiddin Zoirov",
+        "Bektemir Meliqo'ziyev"
+       ],
+       "answer": 1,
+       "explain": "Olimpiada rekordini ham o'rnatgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Olimpiya shon-shuhrati muzeyi qachon ochildi?",
+       "options": [
+        "1996-yil",
+        "1993-yil",
+        "2000-yil",
+        "2018-yil"
+       ],
+       "answer": 0,
+       "explain": "Toshkentda."
+      }
+     ],
+     "pages": "85–89",
+     "id": "11-uzb-2018-13"
+    },
+    {
+     "n": 14,
+     "title": "O'zbekistonda yoshlar siyosati",
+     "text": [
+      "## Yoshlar tashkilotlari",
+      "Mustaqillikning boshida Yoshlar ittifoqi tuzildi. 1996-yilda uning o'rniga \"Kamolot\" jamg'armasi paydo bo'ldi. 2001-yilda u \"Kamolot\" yoshlar ijtimoiy harakatiga aylandi. Harakat 14 yoshdan 28 yoshgacha bo'lgan yoshlarni ixtiyoriy birlashtirdi.",
+      "## O'zbekiston yoshlar ittifoqi",
+      "2017-yil 30-iyunda \"Kamolot\" tugatilib, O'zbekiston yoshlar ittifoqi tuzildi. Uning raisi bir vaqtda Prezidentning Davlat maslahatchisi ham bo'ldi. 30-iyun Yoshlar kuni deb belgilandi.",
+      "## Qonunlar va imtiyozlar",
+      "Yoshlarga oid davlat siyosati haqidagi birinchi qonun 1991-yil noyabrda chiqdi. 2016-yilda yangisi qabul qilindi. Unga ko'ra, 30 yoshgacha bo'lganlar yoshlar hisoblanadi. Ular aholining 60 foizidan ko'pini tashkil etadi. 1997-yilda iqtidorli yoshlarni chet elda o'qitish uchun \"Umid\" jamg'armasi ochildi. Harbiy xizmatni o'taganlarga oliygohga kirishda qo'shimcha ball berildi.",
+      "## Mukofotlar",
+      "1999-yilda iqtidorli qizlar uchun Zulfiya nomidagi davlat mukofoti ta'sis etildi. Yosh san'atkorlarga \"Nihol\" mukofoti beriladi. 2017-yilda jasur yoshlar uchun \"Mard o'g'lon\" mukofoti paydo bo'ldi.",
+      "## Yangi maktablar",
+      "2017-yilda harbiy litseylar \"Temurbeklar maktabi\" deb nomlandi. Axborot texnologiyalari chuqur o'qitiladigan al-Xorazmiy maktabi ochildi. U yerga o'quvchilar beshinchi sinfdan tanlov bilan olinadi. Shavkat Mirziyoyev BMTda yoshlar huquqlari haqidagi xalqaro konvensiyani ishlab chiqishni taklif qildi."
+     ],
+     "terms": [
+      [
+       "Yoshlar siyosati",
+       "davlatning yoshlarga sharoit yaratishga qaratilgan ishlari"
+      ],
+      [
+       "Konvensiya",
+       "biror masala bo'yicha xalqaro shartnoma"
+      ],
+      [
+       "Jamg'arma",
+       "ma'lum maqsad uchun mablag' to'playdigan tashkilot"
+      ]
+     ],
+     "dates": [
+      [
+       "1996-yil",
+       "\"Kamolot\" jamg'armasi"
+      ],
+      [
+       "1999-yil",
+       "Zulfiya nomidagi davlat mukofoti"
+      ],
+      [
+       "2016-yil",
+       "yoshlar siyosati haqidagi yangi qonun"
+      ],
+      [
+       "2017-yil 30-iyun",
+       "O'zbekiston yoshlar ittifoqi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston yoshlar ittifoqi 2017-yilda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "\"Kamolot\" o'rnida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2016-yilgi qonunga ko'ra 40 yoshgacha bo'lganlar yoshlar hisoblanadi.",
+       "answer": "Noto'g'ri",
+       "explain": "30 yoshgacha."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Umid\" jamg'armasi yoshlarni chet elda o'qitish uchun ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "1997-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Zulfiya mukofoti iqtidorli yigitlarga beriladi.",
+       "answer": "Noto'g'ri",
+       "explain": "Qizlarga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yoshlar kuni qachon nishonlanadi?",
+       "options": [
+        "1-sentabr",
+        "30-iyun",
+        "14-yanvar",
+        "8-mart"
+       ],
+       "answer": 1,
+       "explain": "Yoshlar ittifoqi tuzilgan kun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Al-Xorazmiy maktabida nima chuqur o'qitiladi?",
+       "options": [
+        "Harbiy ish",
+        "Musiqa",
+        "Diniy fanlar",
+        "Axborot texnologiyalari"
+       ],
+       "answer": 3,
+       "explain": "2017-yilda ochilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Harbiy litseylar 2017-yilda qanday nomlandi?",
+       "options": [
+        "Temurbeklar maktabi",
+        "Ijod maktabi",
+        "Prezident maktabi",
+        "Kamolot maktabi"
+       ],
+       "answer": 0,
+       "explain": "Iyul oyidagi farmon."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Kamolot\" harakati qachon tuzildi?",
+       "options": [
+        "1991-yil",
+        "2001-yil",
+        "2008-yil",
+        "2017-yil"
+       ],
+       "answer": 1,
+       "explain": "Undan oldin jamg'arma edi."
+      }
+     ],
+     "pages": "90–94",
+     "id": "11-uzb-2018-14"
+    }
+   ]
+  },
+  {
+   "title": "7-bob. Mustaqillik yillarida ma'naviy va madaniy taraqqiyot",
+   "topics": [
+    {
+     "n": 15,
+     "title": "Ma'naviy va tarixiy merosning tiklanishi",
+     "text": [
+      "## Buyuk ajdodlar xotirasi",
+      "1991-yilda Alisher Navoiyning 550 yilligi, 1994-yilda Mirzo Ulug'bekning 600 yilligi nishonlandi. 1996-yil Amir Temur yili deb e'lon qilindi: uning 660 yilligi Parijda ham o'tkazildi. Toshkent, Samarqand va Shahrisabzda Amir Temur haykallari o'rnatildi, Toshkentda Temuriylar tarixi davlat muzeyi ochildi.",
+      "## Alloma va shaharlar yubileylari",
+      "Imom Buxoriy, Imom Termiziy, Bahouddin Naqshband, Ahmad al-Farg'oniy kabi allomalar yubileylari keng nishonlandi. 1997-yilda Buxoro va Xivaning 2500, 2007-yilda Samarqandning 2750, 2009-yilda Toshkentning 2200 yilligi bo'ldi.",
+      "## Yaqin o'tmish",
+      "Sharof Rashidovning nomi oqlandi, 2017-yilda Jizzaxda uning 100 yilligi nishonlandi. Islom Karimov uchun Samarqandda yodgorlik majmuasi qurildi, Toshkent va Qarshida haykal qo'yildi. Erkin Vohidov, Abdulla Oripov va Muhammad Yusuf nomidagi ijod maktablari ochildi.",
+      "## Qadriyatlar",
+      "1991-yildan 21-mart — Navro'z umumxalq bayrami bo'ldi. 1992-yildan Ramazon va Qurbon hayitlari dam olish kuni qilindi. Haj ziyoratiga yo'l ochildi. Qur'oni Karim o'zbek tiliga tarjima qilinib, chop etildi. 2016-yilda o'zbek palovi YuNESKO ro'yxatiga kiritildi.",
+      "## Xotira kunlari",
+      "9-may — Xotira va qadrlash kuni, 31-avgust — Qatag'on qurbonlarini yod etish kuni. 1994-yilda tashkil etilgan \"Ma'naviyat va ma'rifat\" markazi targ'ibot ishlarini olib boradi."
+     ],
+     "terms": [
+      [
+       "Tarixiy xotira",
+       "xalqning o'z o'tmishi haqidagi bilimi va hurmati"
+      ],
+      [
+       "Qadriyat",
+       "xalq e'zozlaydigan urf-odat, meros va tushunchalar"
+      ],
+      [
+       "Qatag'on",
+       "begunoh odamlarni ommaviy jazolash"
+      ]
+     ],
+     "dates": [
+      [
+       "1991-yil",
+       "Alisher Navoiyning 550 yilligi"
+      ],
+      [
+       "1994-yil",
+       "Mirzo Ulug'bekning 600 yilligi"
+      ],
+      [
+       "1996-yil",
+       "Amir Temur yili"
+      ],
+      [
+       "2017-yil",
+       "Sharof Rashidovning 100 yilligi"
+      ]
+     ],
+     "people": [
+      [
+       "Sharof Rashidov",
+       "davlat arbobi va yozuvchi"
+      ],
+      [
+       "Amir Temur",
+       "buyuk davlat arbobi va sarkarda"
+      ],
+      [
+       "Imom Buxoriy",
+       "mashhur hadis olimi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1996-yil Amir Temur yili deb e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "660 yilligi munosabati bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mirzo Ulug'bekning 600 yilligi 1991-yilda nishonlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "1994-yilda; 1991-yilda Navoiy yubileyi bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbek palovi YuNESKO ro'yxatiga kiritilgan.",
+       "answer": "To'g'ri",
+       "explain": "2016-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkentning 2750 yilligi nishonlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "2200 yilligi; 2750 — Samarqand."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qatag'on qurbonlarini yod etish kuni qachon?",
+       "options": [
+        "9-may",
+        "21-mart",
+        "2-sentabr",
+        "31-avgust"
+       ],
+       "answer": 3,
+       "explain": "2001-yildan nishonlanadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Navro'z qaysi yildan umumxalq bayrami bo'ldi?",
+       "options": [
+        "1996-yil",
+        "2001-yil",
+        "1991-yil",
+        "2009-yil"
+       ],
+       "answer": 2,
+       "explain": "21-mart."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sharof Rashidovning 100 yilligi qaysi shaharda nishonlandi?",
+       "options": [
+        "Samarqand",
+        "Qarshi",
+        "Namangan",
+        "Jizzax"
+       ],
+       "answer": 3,
+       "explain": "2017-yil noyabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Temuriylar tarixi davlat muzeyi qaysi shaharda?",
+       "options": [
+        "Samarqand",
+        "Shahrisabz",
+        "Buxoro",
+        "Toshkent"
+       ],
+       "answer": 3,
+       "explain": "1996-yilda ochilgan."
+      }
+     ],
+     "pages": "95–101",
+     "id": "11-uzb-2018-15"
+    },
+    {
+     "n": 16,
+     "title": "Madaniyat va san'at",
+     "text": [
+      "## Teatr",
+      "Viloyatlarda yangi qo'g'irchoq teatrlari ochildi. 2001-yilda O'zbek davlat akademik drama teatriga \"Milliy teatr\" maqomi berildi. 2015-yilda Alisher Navoiy nomidagi katta teatr ta'mirdan keyin qayta ochildi. 2018-yilda Mudofaa vazirligi qoshida \"Turon\" teatr-studiyasi tuzildi. Mamlakatda o'sha paytda 37 ta teatr ishlardi.",
+      "## Musiqa va raqs",
+      "1996-yildan \"O'zbekiston — Vatanim manim\" qo'shiq tanlovi o'tkaziladi. 1997-yildan har ikki yilda Samarqandda \"Sharq taronalari\" festivali bo'ladi. Birinchisida 31 mamlakat, 2015-yilda 66 mamlakat qatnashdi. 2018-yildan Shahrisabzda maqom san'ati festivali boshlandi. Shashmaqom, Katta ashula va Askiya YuNESKO ro'yxatiga kirgan.",
+      "## Tasviriy san'at va kino",
+      "1997-yilda Badiiy akademiya ochildi. Hunarmandlar soliqdan ozod qilindi, \"Xalq ustasi\" unvoni ta'sis etildi. 2004-yilda \"O'zbekkino\" milliy agentligi tuzildi.",
+      "## Adabiyot",
+      "Yozuvchilar Amir Temur, Ulug'bek va Bobur obrazini yangicha yoritdi. Said Ahmad, Abdulla Oripov va Erkin Vohidov O'zbekiston Qahramoni bo'ldi. 2010-yilda \"Ijod\" fondi tuzildi, yosh ijodkorlarning ilk kitoblari davlat hisobidan chiqarildi. 2017-yilda \"Yosh kitobxon\" tanlovi boshlandi.",
+      "## Muzeylar",
+      "1990-yillar boshida 73 ta muzey bor edi, 2017-yilda ularning soni 450 ga yaqinlashdi. 2002-yilda Toshkentda Qatag'on qurbonlari xotirasi, Termizda Arxeologiya muzeyi ochildi. \"Moziydan sado\" jurnali uch tilda chiqadi."
+     ],
+     "terms": [
+      [
+       "Nomoddiy madaniy meros",
+       "qo'shiq, raqs, urf-odat kabi ko'zga ko'rinmas boylik"
+      ],
+      [
+       "Festival",
+       "san'at yutuqlari ko'rsatiladigan bayram, tanlov"
+      ],
+      [
+       "Maqom",
+       "sharq mumtoz musiqasining yirik turkumi"
+      ]
+     ],
+     "dates": [
+      [
+       "1997-yil",
+       "birinchi \"Sharq taronalari\" festivali"
+      ],
+      [
+       "2001-yil",
+       "\"Milliy teatr\" maqomi"
+      ],
+      [
+       "2015-yil",
+       "Navoiy teatri qayta ochildi"
+      ]
+     ],
+     "people": [
+      [
+       "Erkin Vohidov",
+       "shoir, O'zbekiston Qahramoni"
+      ],
+      [
+       "Said Ahmad",
+       "yozuvchi, O'zbekiston Qahramoni"
+      ],
+      [
+       "Muhammad Yusuf",
+       "O'zbekiston xalq shoiri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Sharq taronalari\" festivali Samarqandda o'tkaziladi.",
+       "answer": "To'g'ri",
+       "explain": "Har ikki yilda bir marta."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Turon\" teatr-studiyasi Madaniyat vazirligi qoshida tuzilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Mudofaa vazirligi qoshida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Badiiy akademiya 1997-yilda ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "O'zbekistonda birinchi marta."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mustaqillik yillarida muzeylar soni kamaygan.",
+       "answer": "Noto'g'ri",
+       "explain": "73 tadan 450 taga yaqinlashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Milliy teatr\" maqomi 2001-yilda qaysi teatrga berildi?",
+       "options": [
+        "Ilhom teatri",
+        "O'zbek davlat akademik drama teatri",
+        "Yoshlar teatri",
+        "\"Eski masjid\" teatri"
+       ],
+       "answer": 1,
+       "explain": "2014-yilda 100 yilligi nishonlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"O'zbekkino\" milliy agentligi qachon tuzildi?",
+       "options": [
+        "1991-yil",
+        "1997-yil",
+        "2017-yil",
+        "2004-yil"
+       ],
+       "answer": 3,
+       "explain": "Kino san'atini rivojlantirish uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Maqom san'ati festivali qaysi shaharda o'tkaziladi?",
+       "options": [
+        "Jizzax",
+        "Nukus",
+        "Shahrisabz",
+        "Farg'ona"
+       ],
+       "answer": 2,
+       "explain": "2018-yildan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Moziydan sado\" nima?",
+       "options": [
+        "Muzeyshunoslik jurnali",
+        "Teatr",
+        "Qo'shiq tanlovi",
+        "Kinofilm"
+       ],
+       "answer": 0,
+       "explain": "O'zbek, rus va ingliz tillarida chiqadi."
+      }
+     ],
+     "pages": "102–108",
+     "id": "11-uzb-2018-16"
+    }
+   ]
+  },
+  {
+   "title": "8-bob. O'zbekistonning tashqi siyosati va ikki tomonlama munosabatlari",
+   "topics": [
+    {
+     "n": 17,
+     "title": "Tashqi siyosatning shakllanishi va ustuvor yo'nalishlari",
+     "text": [
+      "## Qulay tomonlar",
+      "O'zbekiston Markaziy Osiyoning o'rtasida joylashgan. Qadimda bu yerdan Buyuk ipak yo'li o'tgan. Mamlakat mintaqadagi transport, energetika va suv tizimining markazida turadi. Gaz, rangli metallar va unumdor yerlar bor.",
+      "## Qiyin tomonlar",
+      "Mamlakat dengizga chiqa olmaydi, eng yaqin portlargacha uch ming kilometrga yaqin yo'l bor. Suv zaxirasi cheklangan, Orol dengizi qurigan. Afg'onistondagi urush va narkotik savdosi xavf tug'dirgan. Kuchli davlatlarning manfaatlari ham shu mintaqada to'qnashadi.",
+      "## Huquqiy asos",
+      "Konstitutsiyaning 17-moddasi tashqi siyosat qoidalarini belgilagan. 1996-yilda tashqi siyosat prinsiplari haqida qonun chiqdi. 2012-yil sentabrda Tashqi siyosiy faoliyat konsepsiyasi e'lon qilindi. Unga ko'ra, O'zbekiston harbiy bloklarga qo'shilmaydi, o'z yerida chet el harbiy bazalariga ruxsat bermaydi va xorijga qo'shin yubormaydi.",
+      "## Tamoyillar",
+      "Davlatlar teng, chegaralar daxlsiz, nizolar tinch yo'l bilan hal qilinadi. Boshqa davlatning ichki ishiga aralashilmaydi. Bir davlat bilan yaqinlashish boshqasidan uzoqlashish hisobiga bo'lmasligi kerak.",
+      "## Natijalar",
+      "2018-yilga kelib 133 davlat bilan diplomatik aloqa o'rnatildi, Toshkentda 45 ta elchixona ishladi. 2018-yil yanvarda Prezident birinchi marta O'zbekistonning chet eldagi elchilari bilan ochiq yig'ilish o'tkazdi."
+     ],
+     "terms": [
+      [
+       "Geosiyosat",
+       "geografik joylashuvning davlat siyosatiga ta'siri"
+      ],
+      [
+       "Diplomatiya",
+       "davlatlararo muzokara va aloqalarni olib borish"
+      ],
+      [
+       "Suverenitet",
+       "davlatning to'liq mustaqilligi"
+      ]
+     ],
+     "dates": [
+      [
+       "1996-yil",
+       "tashqi siyosat prinsiplari haqidagi qonun"
+      ],
+      [
+       "2012-yil sentabr",
+       "Tashqi siyosiy faoliyat konsepsiyasi"
+      ],
+      [
+       "2018-yil yanvar",
+       "elchilar bilan birinchi ochiq yig'ilish"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston Markaziy Osiyoning o'rtasida joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "Qadimda Buyuk ipak yo'li shu yerdan o'tgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonning ochiq dengizga chiqish yo'li bor.",
+       "answer": "Noto'g'ri",
+       "explain": "Eng yaqin portlar uch ming kilometrga yaqin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Konsepsiyaga ko'ra, mamlakatda chet el harbiy bazalari joylashtirilmaydi.",
+       "answer": "To'g'ri",
+       "explain": "2012-yilgi hujjat."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston harbiy bloklarga kirishni maqsad qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Harbiy-siyosiy bloklarda qatnashmaydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tashqi siyosiy faoliyat konsepsiyasi qachon e'lon qilindi?",
+       "options": [
+        "2012-yil",
+        "1992-yil",
+        "1996-yil",
+        "2018-yil"
+       ],
+       "answer": 0,
+       "explain": "Sentabr oyida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tashqi siyosat qoidalari Konstitutsiyaning qaysi moddasida edi?",
+       "options": [
+        "17",
+        "31",
+        "93",
+        "105"
+       ],
+       "answer": 0,
+       "explain": "Suveren tenglik, kuch ishlatmaslik va boshqalar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi holat geosiyosiy noqulaylik hisoblanadi?",
+       "options": [
+        "Unumdor yerlar",
+        "Suv zaxirasining cheklangani",
+        "Gaz konlari",
+        "Markaziy joylashuv"
+       ],
+       "answer": 1,
+       "explain": "Orol fojiasi ham shu jumladan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2018-yilga kelib nechta davlat bilan diplomatik aloqa bor edi?",
+       "options": [
+        "45",
+        "133",
+        "193",
+        "60"
+       ],
+       "answer": 1,
+       "explain": "Toshkentda 45 ta elchixona ishlagan."
+      }
+     ],
+     "pages": "109–112",
+     "id": "11-uzb-2018-17"
+    },
+    {
+     "n": 18,
+     "title": "Markaziy Osiyo mamlakatlari bilan hamkorlik",
+     "text": [
+      "## Umumiy yo'l",
+      "Markaziy Osiyoning besh davlatini tarix, madaniyat va qo'shnichilik bog'laydi. 1993-yil yanvarda ularning rahbarlari Toshkentda uchrashdi. Orol muammosi Qizil O'rda, Nukus va boshqa shaharlardagi uchrashuvlarda muhokama qilindi. 2017-yildan qo'shnilar bilan munosabatda yangi davr boshlandi. Chegaralar ochildi, savdo ko'paydi, odamlar qarindoshlarinikiga osonroq boradigan bo'ldi.",
+      "## Qozog'iston",
+      "1992-yilda Turkistonda do'stlik, 1998-yilda abadiy do'stlik shartnomasi imzolandi. 2001–2002-yillarda ikki davlat chegarasi kelishib olindi. 2013-yilda strategik sheriklik shartnomasi tuzildi. 2018-yil Qozog'istonda O'zbekiston yili bo'ldi.",
+      "## Qirg'iziston",
+      "2010-yil iyundagi qonli voqealar paytida O'zbekiston 100 mingdan ortiq qochqinni qabul qildi. 2017-yil sentabrda chegaraning 85 foizi bo'yicha bitim imzolandi. Yetti yil yopiq turgan chegara postlari ochildi. Odamlar yana bemalol borib-kela boshladi.",
+      "## Tojikiston",
+      "1992–1997-yillardagi fuqarolar urushi hamkorlikka xalaqit berdi. 2017-yil aprelda 25 yillik tanaffusdan keyin Toshkent–Dushanbe samolyot qatnovi tiklandi. 2018-yil martda Shavkat Mirziyoyev Tojikistonga tashrif buyurdi. Viza masalasi yengillashdi va yangi kelishuvlar imzolandi.",
+      "## Turkmaniston",
+      "Shavkat Mirziyoyev Prezident sifatida birinchi rasmiy tashrifini 2017-yil mart oyida Turkmanistonga qildi. O'shanda strategik sheriklik shartnomasi imzolandi. Iqtisodiyot, transport va madaniyat bo'yicha ham kelishuvlar tuzildi."
+     ],
+     "terms": [
+      [
+       "Delimitatsiya",
+       "davlat chegarasini shartnoma va xarita asosida belgilash"
+      ],
+      [
+       "Sammit",
+       "davlat rahbarlarining uchrashuvi"
+      ],
+      [
+       "Strategik sheriklik",
+       "davlatlarning uzoq muddatli yaqin hamkorligi"
+      ]
+     ],
+     "dates": [
+      [
+       "1998-yil oktabr",
+       "Qozog'iston bilan abadiy do'stlik shartnomasi"
+      ],
+      [
+       "2017-yil mart",
+       "Turkmaniston bilan strategik sheriklik"
+      ],
+      [
+       "2017-yil sentabr",
+       "Qirg'iziston bilan chegara bitimi"
+      ],
+      [
+       "2018-yil mart",
+       "Tojikistonga tashrif"
+      ]
+     ],
+     "people": [
+      [
+       "Nursulton Nazarboyev",
+       "Qozog'iston Prezidenti"
+      ],
+      [
+       "Imomali Rahmon",
+       "Tojikiston Prezidenti"
+      ],
+      [
+       "Gurbanguli Berdimuhamedov",
+       "Turkmaniston Prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Shavkat Mirziyoyevning birinchi rasmiy tashrifi Turkmanistonga bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "2017-yil mart."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston va Qozog'iston abadiy do'stlik shartnomasini 2017-yilda imzolagan.",
+       "answer": "Noto'g'ri",
+       "explain": "1998-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2017-yilda Qirg'iziston bilan chegara postlari ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "Ular yetti yil yopiq edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkent–Dushanbe samolyot qatnovi hech qachon to'xtamagan.",
+       "answer": "Noto'g'ri",
+       "explain": "25 yillik tanaffusdan keyin tiklangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2010-yilda O'zbekiston qaysi davlatdan 100 mingdan ortiq qochqinni qabul qildi?",
+       "options": [
+        "Qirg'iziston",
+        "Tojikiston",
+        "Afg'oniston",
+        "Turkmaniston"
+       ],
+       "answer": 0,
+       "explain": "Iyun voqealari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi yillarda Tojikistonda fuqarolar urushi bo'ldi?",
+       "options": [
+        "1986–1990",
+        "2001–2005",
+        "2010–2012",
+        "1992–1997"
+       ],
+       "answer": 3,
+       "explain": "1997-yilda milliy murosaga erishilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qozog'istonda O'zbekiston yili qachon bo'ldi?",
+       "options": [
+        "2013-yil",
+        "2001-yil",
+        "2018-yil",
+        "1998-yil"
+       ],
+       "answer": 2,
+       "explain": "Keyingi yil O'zbekistonda Qozog'iston yili o'tdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1993-yilda mintaqa rahbarlari qaysi shaharda uchrashdi?",
+       "options": [
+        "Toshkent",
+        "Ostona",
+        "Bishkek",
+        "Moskva"
+       ],
+       "answer": 0,
+       "explain": "Yanvar oyida."
+      }
+     ],
+     "pages": "113–119",
+     "id": "11-uzb-2018-18"
+    },
+    {
+     "n": 19,
+     "title": "Rossiya, Xitoy va AQSh bilan munosabatlar",
+     "text": [
+      "## Rossiya",
+      "Davlatlararo munosabatlar asoslari haqidagi shartnoma 1992-yilda imzolandi. 2004-yilda strategik sheriklik, 2005-yilda ittifoqchilik munosabatlari haqida shartnoma tuzildi. 2017-yil aprelda Shavkat Mirziyoyev Moskvaga bordi. Tashrifda 16 milliard dollarlik 55 ta hujjat imzolandi.",
+      "## Xitoy",
+      "Xitoy O'zbekiston mustaqilligini 1991-yil 27-dekabrda tan oldi. 1992-yil yanvarda diplomatik aloqa o'rnatildi. 2012-yilda munosabatlar strategik sheriklik darajasiga ko'tarildi. 2017-yil maydagi tashrifda 23 milliard dollarlik 105 ta hujjat imzolandi. O'sha yilgi barcha xorijiy kelishuvlarning uchdan biridan ko'pi Xitoyga to'g'ri keldi.",
+      "## AQSh",
+      "1992-yil fevralda AQSh bilan diplomatik aloqa o'rnatildi, martda Toshkentda AQSh elchixonasi ochildi. 1996-yilda Islom Karimov Prezident Bill Klinton bilan uchrashdi, shu yili O'zbekistonning Vashingtondagi elchixonasi ochildi. 2002-yilda ham davlat rahbari AQShga tashrif buyurdi.",
+      "## Ar-Riyod uchrashuvi",
+      "2017-yil mayda Ar-Riyodda AQSh va arab-musulmon davlatlari sammiti bo'ldi. Shu yerda Shavkat Mirziyoyev Prezident Donald Tramp bilan ilk bor uchrashdi.",
+      "## Nyu-York safari",
+      "2017-yil sentabrda Prezident BMT sessiyasi uchun Nyu-Yorkka bordi. U BMT Bosh kotibi Antoniu Guterrish, Xalqaro valyuta jamg'armasi va Jahon banki rahbarlari bilan suhbatlashdi. U yerda yashaydigan vatandoshlar bilan ham uchrashdi."
+     ],
+     "terms": [
+      [
+       "Elchixona",
+       "davlatning boshqa mamlakatdagi rasmiy vakolatxonasi"
+      ],
+      [
+       "Bayonot",
+       "tomonlarning rasmiy e'loni"
+      ],
+      [
+       "Deklaratsiya",
+       "umumiy tamoyillar yozilgan hujjat"
+      ]
+     ],
+     "dates": [
+      [
+       "1992-yil",
+       "Rossiya, Xitoy va AQSh bilan diplomatik aloqalar"
+      ],
+      [
+       "2012-yil",
+       "Xitoy bilan strategik sheriklik"
+      ],
+      [
+       "2017-yil may",
+       "Ar-Riyod sammiti"
+      ]
+     ],
+     "people": [
+      [
+       "Si Szinpin",
+       "Xitoy Xalq Respublikasi Raisi"
+      ],
+      [
+       "Vladimir Putin",
+       "Rossiya Prezidenti"
+      ],
+      [
+       "Donald Tramp",
+       "AQSh Prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Rossiya bilan strategik sheriklik shartnomasi 2004-yilda imzolangan.",
+       "answer": "To'g'ri",
+       "explain": "Keyingi yili ittifoqchilik shartnomasi tuzilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xitoy O'zbekiston mustaqilligini 2001-yilda tan olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1991-yil 27-dekabrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSh elchixonasi Toshkentda 1992-yilda ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "Mart oyida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shavkat Mirziyoyev Donald Tramp bilan ilk bor Moskvada uchrashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ar-Riyodda, 2017-yil mayda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2017-yildagi Xitoy tashrifida necha dollarlik hujjatlar imzolandi?",
+       "options": [
+        "23 milliard",
+        "16 milliard",
+        "60 milliard",
+        "8,5 milliard"
+       ],
+       "answer": 0,
+       "explain": "Jami 105 ta hujjat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1996-yilda Islom Karimov AQShning qaysi prezidenti bilan uchrashdi?",
+       "options": [
+        "Bill Klinton",
+        "Jorj Bush",
+        "Barak Obama",
+        "Donald Tramp"
+       ],
+       "answer": 0,
+       "explain": "Shu yili elchixona ham ochildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rossiya bilan ittifoqchilik shartnomasi qachon tuzildi?",
+       "options": [
+        "1992-yil",
+        "1998-yil",
+        "2017-yil",
+        "2005-yil"
+       ],
+       "answer": 3,
+       "explain": "Moskvada."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2017-yil Nyu-York safari nima bilan bog'liq edi?",
+       "options": [
+        "Olimpiada",
+        "BMT Bosh Assambleyasi sessiyasi",
+        "ShHT sammiti",
+        "Savdo ko'rgazmasi"
+       ],
+       "answer": 1,
+       "explain": "72-sessiya."
+      }
+     ],
+     "pages": "120–123",
+     "id": "11-uzb-2018-19"
+    },
+    {
+     "n": 20,
+     "title": "Yaponiya, Hindiston va Koreya Respublikasi bilan aloqalar",
+     "text": [
+      "## Yaponiya",
+      "Diplomatik aloqalar 1992-yil yanvarda o'rnatildi. 2002-yilda Islom Karimov Tokioda Bosh vazir Dzyunitiro Koidzumi bilan uchrashdi va strategik sheriklik haqida bayonot imzolandi. 2004-yilda Soka universitetida Alisher Navoiyga haykal qo'yildi. 2015-yilda Bosh vazir Sindzo Abe O'zbekistonga keldi. O'shanda 8,5 milliard dollarlik loyihalar kelishildi.",
+      "## Hindiston",
+      "Islom Karimov birinchi rasmiy tashrifini 1991-yil avgustda Hindistonga qilgan. 1992-yil martda diplomatik aloqa o'rnatildi. 1993-yilda davlatlararo munosabatlar shartnomasi tuzildi. 2015-yilda Hindiston Bosh vaziri Narendra Modi O'zbekistonga keldi. Hind sarmoyasi bilan 60 dan ortiq korxona ishladi.",
+      "## Koreya Respublikasi",
+      "Diplomatik aloqa 1992-yil yanvarda boshlangan. Shu yildan Toshkentda Koreya ta'lim markazi ishlaydi. 2018-yilga kelib Koreya sarmoyasi bilan 400 dan ortiq korxona ochildi. 2017-yil noyabrda Shavkat Mirziyoyev Seulga davlat tashrifi bilan bordi va Prezident Mun Chje In bilan uchrashdi.",
+      "## Janubi-Sharqiy Osiyo",
+      "Bu mintaqada o'nta rivojlanayotgan mamlakat bor edi. Indoneziya, Malayziya, Singapur va Tailand ayniqsa tez o'sgan. Ularning islohot tajribasi yosh mustaqil davlat uchun foydali bo'ldi.",
+      "## Yo'l xaritalari",
+      "2017-yildan kelishuvlar qog'ozda qolmasligi uchun 40 ta \"yo'l xaritasi\" tuzildi. Ularda har bir ish, muddat va mas'ullar aniq yozildi."
+     ],
+     "terms": [
+      [
+       "Ikki tomonlama aloqalar",
+       "ikki davlat o'rtasidagi munosabatlar"
+      ],
+      [
+       "Sarmoya",
+       "foyda olish uchun ishlab chiqarishga qo'yilgan mablag'"
+      ],
+      [
+       "Pragmatik siyosat",
+       "amaliy foydaga tayanadigan siyosat"
+      ]
+     ],
+     "dates": [
+      [
+       "1991-yil avgust",
+       "Hindistonga birinchi tashrif"
+      ],
+      [
+       "2002-yil",
+       "Yaponiya bilan strategik sheriklik bayonoti"
+      ],
+      [
+       "2017-yil noyabr",
+       "Koreya Respublikasiga davlat tashrifi"
+      ]
+     ],
+     "people": [
+      [
+       "Sindzo Abe",
+       "Yaponiya Bosh vaziri"
+      ],
+      [
+       "Narendra Modi",
+       "Hindiston Bosh vaziri"
+      ],
+      [
+       "Mun Chje In",
+       "Koreya Respublikasi Prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Soka universitetida Alisher Navoiyga haykal o'rnatilgan.",
+       "answer": "To'g'ri",
+       "explain": "2004-yilda, Tokioda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Islom Karimovning birinchi rasmiy tashrifi Yaponiyaga bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Hindistonga, 1991-yil avgustda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkentda Koreya ta'lim markazi ishlaydi.",
+       "answer": "To'g'ri",
+       "explain": "1992-yildan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Koreya sarmoyasi bilan atigi oltita korxona ochilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "400 dan ortiq."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2015-yilda O'zbekistonga kelgan Yaponiya Bosh vaziri kim?",
+       "options": [
+        "Sindzo Abe",
+        "Dzyunitiro Koidzumi",
+        "Narendra Modi",
+        "Mun Chje In"
+       ],
+       "answer": 0,
+       "explain": "8,5 milliard dollarlik loyihalar kelishilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Narendra Modi qaysi davlat rahbari?",
+       "options": [
+        "Koreya Respublikasi",
+        "Indoneziya",
+        "Hindiston",
+        "Singapur"
+       ],
+       "answer": 2,
+       "explain": "O'zbekistonga 2015-yilda kelgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Yo'l xaritasi\" nima?",
+       "options": [
+        "Geografik atlas",
+        "Temir yo'l jadvali",
+        "Ish, muddat va mas'ullar yozilgan reja",
+        "Chegara chizig'i"
+       ],
+       "answer": 2,
+       "explain": "Kelishuvlarni bajarish uchun tuziladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2017-yil noyabrda Prezident qaysi davlatga davlat tashrifi qildi?",
+       "options": [
+        "Yaponiya",
+        "Hindiston",
+        "Malayziya",
+        "Koreya Respublikasi"
+       ],
+       "answer": 3,
+       "explain": "Mun Chje In taklifi bilan."
+      }
+     ],
+     "pages": "124–128",
+     "id": "11-uzb-2018-20"
+    }
+   ]
+  },
+  {
+   "title": "9-bob. Ko'p tomonlama hamkorlik aloqalarining rivojlanishi",
+   "topics": [
+    {
+     "n": 21,
+     "title": "BMT doirasidagi faoliyat va tinchlikparvar siyosat",
+     "text": [
+      "## BMTga a'zolik",
+      "O'zbekiston 1992-yil 2-martda BMTga qabul qilindi. 1993-yil sentabrda Islom Karimov Bosh Assambleyada ilk bor nutq so'zladi. U Markaziy Osiyoni yadro qurolidan xoli hudud deb e'lon qilishni taklif etdi. Orol muammosini ham ko'tardi. Shavkat Mirziyoyevning ilk nutqi 2017-yil 19-sentabrda, 72-sessiyada bo'ldi.",
+      "## YuNESKO",
+      "O'zbekiston 1993-yil 29-oktabrda YuNESKOga kirdi. Xiva, Buxoro, Shahrisabz va Samarqand jahon merosi ro'yxatidan joy oldi. 1995-yilda Samarqandda Markaziy Osiyo tadqiqotlari xalqaro instituti ochildi.",
+      "## Afg'oniston",
+      "1997-yilda O'zbekiston \"6+2\" guruhini tuzishni taklif qildi. Unga Afg'onistonning olti qo'shnisi, AQSh va Rossiya kirdi. 1999-yilda Toshkentda urushayotgan tomonlar bir stolga o'tirdi. 2010-yilda O'zbekiston Hayraton–Mozori Sharif temir yo'lini qurib berdi. Qobulga elektr energiyasi ham yetkazildi.",
+      "## Orol",
+      "1993-yilda besh davlat Orolni qutqarish xalqaro jamg'armasini tuzdi. 2013-yilda Orolbo'yiga yordam dasturi BMTda tarqatildi. Dengizning qurishi iqlim va sog'liqqa zarar yetkazadi.",
+      "## Chegarani kesib o'tuvchi daryolar",
+      "Amudaryo va Sirdaryo bir necha davlatdan oqib o'tadi. O'zbekiston Rog'un GESi qurilishi suvni kamaytirishidan xavotirda edi va xalqaro tekshiruv talab qildi. 2017-yilda uning fikri yumshadi: qurilishda barcha davlatlar manfaati hisobga olinishi kerak."
+     ],
+     "terms": [
+      [
+       "Transchegaraviy daryo",
+       "bir necha davlat hududidan o'tadigan daryo"
+      ],
+      [
+       "Bosh Assambleya",
+       "BMTning barcha a'zolari qatnashadigan asosiy organi"
+      ],
+      [
+       "YuNESKO",
+       "BMTning ta'lim, fan va madaniyat tashkiloti"
+      ]
+     ],
+     "dates": [
+      [
+       "1992-yil 2-mart",
+       "BMTga a'zolik"
+      ],
+      [
+       "1993-yil",
+       "YuNESKOga a'zolik; Orol jamg'armasi"
+      ],
+      [
+       "1999-yil",
+       "Toshkentda \"6+2\" uchrashuvi"
+      ],
+      [
+       "2017-yil 19-sentabr",
+       "Shavkat Mirziyoyevning BMTdagi ilk nutqi"
+      ]
+     ],
+     "people": [
+      [
+       "Antoniu Guterrish",
+       "BMT Bosh kotibi, 2017-yilda Samarqandga kelgan"
+      ],
+      [
+       "Muhammad Ashraf G'ani",
+       "Afg'oniston Prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston BMTga 1992-yil 2-martda qabul qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Teng huquqli a'zo bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"6+2\" guruhi Orol muammosi uchun tuzilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Afg'oniston muammosi uchun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston Hayraton–Mozori Sharif temir yo'lini qurgan.",
+       "answer": "To'g'ri",
+       "explain": "2010-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amudaryo faqat O'zbekiston hududida oqadi.",
+       "answer": "Noto'g'ri",
+       "explain": "Bir necha davlatdan o'tadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1993-yilda Islom Karimov BMTda nimani taklif qildi?",
+       "options": [
+        "Yangi valyuta kiritish",
+        "Kurashni Olimpiadaga qo'shish",
+        "ShHTni tuzish",
+        "Markaziy Osiyoni yadro qurolidan xoli hudud qilish"
+       ],
+       "answer": 3,
+       "explain": "48-sessiyada."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Orolni qutqarish xalqaro jamg'armasi qachon tuzildi?",
+       "options": [
+        "1985-yil",
+        "2001-yil",
+        "1993-yil",
+        "2017-yil"
+       ],
+       "answer": 2,
+       "explain": "Besh davlat ta'sis etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"6+2\" guruhidagi \"ikki\" kim?",
+       "options": [
+        "Xitoy va Eron",
+        "Hindiston va Yaponiya",
+        "AQSh va Rossiya",
+        "Pokiston va Turkiya"
+       ],
+       "answer": 2,
+       "explain": "Olti — Afg'onistonning qo'shnilari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Markaziy Osiyo tadqiqotlari xalqaro instituti qaysi shaharda?",
+       "options": [
+        "Samarqand",
+        "Toshkent",
+        "Buxoro",
+        "Parij"
+       ],
+       "answer": 0,
+       "explain": "1995-yilda ochilgan."
+      }
+     ],
+     "pages": "129–135",
+     "id": "11-uzb-2018-21"
+    },
+    {
+     "n": 22,
+     "title": "Mintaqaviy tashkilotlar doirasidagi hamkorlik",
+     "text": [
+      "## MDHning tug'ilishi",
+      "1991-yil 8-dekabrda Rossiya, Ukraina va Belarus rahbarlari Mustaqil Davlatlar Hamdo'stligiga asos soldi. 21-dekabrda Almatida 11 davlat, jumladan, O'zbekiston qo'shildi. Maqsad uzoq yillar bir davlat bo'lgan mamlakatlarning aloqalarini teng huquqli asosda davom ettirish edi.",
+      "## MDH tarixi",
+      "1993-yilda Nizom qabul qilindi, Gruziya ham a'zo bo'ldi. 1994-yilda Davlatlararo iqtisodiy qo'mita tuzildi. 2005-yilda Turkmaniston to'liq a'zolikdan voz kechdi. 2008-yilgi urushdan keyin Gruziya chiqishini e'lon qildi va 2009-yilda tashkilotni tark etdi.",
+      "## Shanxay beshligi",
+      "1996-yilda Xitoy, Rossiya, Qozog'iston, Qirg'iziston va Tojikiston chegaralarda harbiy ishonch haqida shartnoma tuzdi. Shundan \"Shanxay beshligi\" paydo bo'ldi.",
+      "## Shanxay hamkorlik tashkiloti",
+      "2001-yilda O'zbekiston qo'shildi va guruh Shanxay hamkorlik tashkiloti — ShHTga aylandi. Uning Kotibiyati Pekinda joylashgan, rasmiy tillari rus va xitoy. 2002-yilda Xartiya va Mintaqaviy antiterror tuzilmasi haqida hujjatlar imzolandi. 2017-yilda Ostonada Hindiston va Pokiston a'zo bo'ldi.",
+      "## Maqsad va moliyaviy aloqalar",
+      "ShHT terrorizm, ayirmachilik va ekstremizmga qarshi kurashadi, savdoni rivojlantiradi. Tashkilot sammitlari 2004, 2010 va 2016-yillarda Toshkentda o'tdi. O'zbekiston Jahon banki va Xalqaro valyuta jamg'armasi bilan ham hamkorlik qiladi. Ular islohotlarga kredit va maslahat beradi."
+     ],
+     "terms": [
+      [
+       "MDH",
+       "Mustaqil Davlatlar Hamdo'stligi"
+      ],
+      [
+       "ShHT",
+       "Shanxay hamkorlik tashkiloti"
+      ],
+      [
+       "Xartiya",
+       "tashkilotning asosiy qoidalari yozilgan hujjat"
+      ],
+      [
+       "Ayirmachilik",
+       "davlatning bir qismini zo'rlik bilan ajratib olishga intilish"
+      ]
+     ],
+     "dates": [
+      [
+       "1991-yil 21-dekabr",
+       "O'zbekiston MDHga qo'shildi"
+      ],
+      [
+       "1996-yil",
+       "\"Shanxay beshligi\""
+      ],
+      [
+       "2001-yil",
+       "ShHT tuzildi"
+      ],
+      [
+       "2017-yil",
+       "Hindiston va Pokiston ShHTga kirdi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "ShHT 2001-yilda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "O'zbekiston qo'shilganidan keyin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gruziya hozir ham MDH a'zosi.",
+       "answer": "Noto'g'ri",
+       "explain": "2009-yilda chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Hindiston va Pokiston ShHTga 2017-yilda a'zo bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Ostona sammitida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston \"Shanxay beshligi\"ning boshidan a'zosi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "2001-yilda qo'shilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "MDHga 1991-yil 8-dekabrda qaysi davlatlar asos soldi?",
+       "options": [
+        "Xitoy, Rossiya, Qozog'iston",
+        "O'zbekiston, Qozog'iston, Qirg'iziston",
+        "Rossiya, Ukraina, Belarus",
+        "Gruziya, Armaniston, Ozarbayjon"
+       ],
+       "answer": 2,
+       "explain": "Keyin boshqa respublikalar qo'shildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "ShHT Kotibiyati qaysi shaharda joylashgan?",
+       "options": [
+        "Shanxay",
+        "Toshkent",
+        "Moskva",
+        "Pekin"
+       ],
+       "answer": 3,
+       "explain": "Tashkilot Shanxayda tuzilgan bo'lsa ham."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "ShHTning asosiy vazifalaridan biri nima?",
+       "options": [
+        "Yagona pul chiqarish",
+        "Terrorizmga qarshi kurash",
+        "Olimpiada o'tkazish",
+        "Kosmosga uchish"
+       ],
+       "answer": 1,
+       "explain": "Mintaqaviy antiterror tuzilmasi shu bilan shug'ullanadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekiston MDHga qaysi shahardagi uchrashuvda qo'shildi?",
+       "options": [
+        "Minsk",
+        "Almati",
+        "Ashxobod",
+        "Pekin"
+       ],
+       "answer": 1,
+       "explain": "1991-yil 21-dekabr."
+      }
+     ],
+     "pages": "136–140",
+     "id": "11-uzb-2018-22"
+    }
+   ]
+  }
+ ]
+}
