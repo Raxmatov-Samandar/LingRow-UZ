@@ -1,0 +1,5472 @@
+{
+ "book": "6-2017",
+ "grade": 6,
+ "subject": "Qadimgi dunyo tarixi (2017 nashri)",
+ "source": "6-sinf «Qadimgi dunyo tarixi» darsligi (2017, 5-nashr)",
+ "chapters": [
+  {
+   "title": "I bo'lim. Eng qadimgi tuzum",
+   "topics": [
+    {
+     "n": 1,
+     "title": "Qadimgi tarix — taraqqiyotning boshlanishi",
+     "text": [
+      "## O'tmishni kim o'rganadi?",
+      "Qadimgi tarixni turli olimlar birga tiklaydi. Arxeolog yer ostidan eski manzilgohlarni qazib ochadi. Antropolog suyaklarga qarab odamning qiyofasini aniqlaydi. Etnograf esa xalqlarning qadimdan qolgan urf-odatlarini o'rganadi.",
+      "## Moddiy manbalar",
+      "Inson qo'li bilan yasalgan har bir buyum moddiy manba bo'la oladi. Bularga mehnat qurollari, sopol idishlar, qurol-yarog' va taqinchoqlar kiradi. O'lkamizning eng eski davrlarini asosan shunday topilmalar orqali bilamiz.",
+      "## Yozma manbalar",
+      "O'rta Osiyo haqidagi eng qadimgi yozma manba — \"Avesto\". Unda Baqtriya, So'g'd va Xorazm tilga olinadi. Bu yurtlar Erondagi Behistun qoyasi yozuvlarida ham bor. Ularni shoh Doro I o'ydirgan. Yunon olimlari Gerodot va Strabon, rimlik Kvint Kursiy Ruf ham aholimiz haqida yozgan.",
+      "## Yurtimizning o'rni",
+      "O'zbekiston daryo vodiylari va iliq iqlimi tufayli qadimdan obod bo'lgan. Keyinchalik uning shaharlari orqali Buyuk Ipak yo'li o'tgan. Arxeologlar bu yerdan Hindiston, Eron va Mesopotamiya ustalari yasagan buyumlarni topgan.",
+      "## Davrlarga bo'lish",
+      "Tarix ibtidoiy jamoa tuzumidan boshlanadi. Avval odamlar to'da bo'lib, keyin urug' bo'lib yashagan. Olimlar tosh davrini paleolit, mezolit va neolitga ajratadi. Undan keyin mis-tosh davri — eneolit keladi. Urug'da oldin ona yetakchi bo'lgan (matriarxat), so'ng yetakchilik otaga o'tgan (patriarxat)."
+     ],
+     "terms": [
+      [
+       "Arxeolog",
+       "qazishma o'tkazib, qadimgi buyumlarni o'rganuvchi olim"
+      ],
+      [
+       "Ibtidoiy to'da",
+       "birga yashab, birga ishlagan eng qadimgi odamlar jamoasi"
+      ],
+      [
+       "Paleolit",
+       "qadimgi tosh davri"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. V asr",
+       "Gerodot \"Tarix\" asarini yozdi"
+      ],
+      [
+       "milodiy II asr",
+       "Arrian Aleksandr yurishlari haqida yozdi"
+      ]
+     ],
+     "people": [
+      [
+       "Gerodot",
+       "yunon tarixchisi"
+      ],
+      [
+       "Strabon",
+       "\"Geografiya\" asari muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Arxeologlar qadimgi manzilgohlarni qazib o'rganadi.",
+       "answer": "To'g'ri",
+       "explain": "Bu ularning asosiy ishi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Avesto\"da O'rta Osiyo yurtlari tilga olinmaydi.",
+       "answer": "Noto'g'ri",
+       "explain": "Baqtriya, So'g'd va Xorazm tilga olinadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Behistun yozuvlari shoh Doro I buyrug'i bilan o'yilgan.",
+       "answer": "To'g'ri",
+       "explain": "Ular Erondagi qoyada joylashgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Etnograflar faqat odam suyaklarini o'rganadi.",
+       "answer": "Noto'g'ri",
+       "explain": "Suyaklarni antropologlar, urf-odatlarni etnograflar o'rganadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi biri moddiy manba?",
+       "options": [
+        "\"Avesto\" matni",
+        "Gerodot asari",
+        "Sopol idish",
+        "Strabon asari"
+       ],
+       "answer": 2,
+       "explain": "Uni inson qo'li yasagan, qolganlari yozma manba."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Tarix\" asarini kim yozgan?",
+       "options": [
+        "Gerodot",
+        "Strabon",
+        "Arrian",
+        "Doro I"
+       ],
+       "answer": 0,
+       "explain": "U miloddan avvalgi V asrda yashagan yunon."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tosh davri bosqichlari qaysi tartibda keladi?",
+       "options": [
+        "Neolit, mezolit, paleolit",
+        "Mezolit, paleolit, neolit",
+        "Eneolit, paleolit, mezolit",
+        "Paleolit, mezolit, neolit"
+       ],
+       "answer": 3,
+       "explain": "Qadimgi, o'rta va yangi tosh davrlari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Matriarxat nima?",
+       "options": [
+        "Ota urug'i davri",
+        "Metall davri",
+        "Muzlik davri",
+        "Ona urug'i davri"
+       ],
+       "answer": 3,
+       "explain": "Urug' ona atrofida birlashgan."
+      }
+     ],
+     "pages": "8–12",
+     "id": "6-2017-1"
+    },
+    {
+     "n": 2,
+     "title": "Eng qadimgi odamlarning rivojlanish bosqichlari",
+     "text": [
+      "## Ilk odamlar",
+      "Eng qadimgi odamlar tik yurgan va oddiy tosh qurol yasay olgan. Shu ikki belgi ularni hayvonlardan ajratadi. Suyaklari Afrika, Osiyo va Yevropadan topilgan. Masalan, pitekantrop Yava orolida, sinantrop Xitoyda yashagan. Hozirgi qiyofadagi odam kromanyon deb ataladi.",
+      "## Muzlik davri",
+      "Iliq paytda odamlar buloq va daryo yonidagi tepaliklarda yashardi. Keyin Buyuk muzlik davri boshlandi. Sovuq ularni yangi sharoitga moslashishga majbur qildi.",
+      "## Mashg'ulotlari",
+      "Odamlar ov qilgan, ildiz va mevalar tergan. Ular tabiatdagi tayyor narsani olgani uchun bu o'zlashtiruvchi xo'jalik deyiladi. O'rta Osiyodagi eng eski tosh qurollar Selungur va Ko'lbuloq makonlaridan topilgan. Bir tomoni o'tkirlangan qo'pol tosh chopper deyiladi.",
+      "## Teshiktosh g'ori",
+      "Boysun tog'laridagi bu g'or dunyoga mashhur. U yerda 8–9 yoshli neandertal bolaning qabri topilgan. Atrofiga tog' echkisi shoxlari qadalgan edi. Demak, odamlar o'limni tasodif deb bilmagan, marosim o'tkazgan.",
+      "## Ilk e'tiqod va san'at",
+      "Odamlar yashin va zilzila sababini bilmay, tabiat kuchlariga sig'ingan. Totemizm — hayvon yoki o'simlikni qarindosh deb bilish. Animizm — ruhlarga ishonish. Fetishizm — buyumlarning sehrli kuchiga ishonish. Altamira, Lasko va Kapova g'orlarida qadimgi ov rasmlari saqlangan. Odamlar ular ovga omad keltiradi deb o'ylagan."
+     ],
+     "terms": [
+      [
+       "Totemizm",
+       "odamlar guruhini hayvon yoki o'simlik bilan qarindosh deb bilish"
+      ],
+      [
+       "Fetishizm",
+       "buyumlarning sehrli kuchiga ishonish"
+      ],
+      [
+       "O'zlashtiruvchi xo'jalik",
+       "tabiatdagi tayyor narsani olishga asoslangan xo'jalik"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 1 mln – 100 ming yil",
+       "ilk paleolit"
+      ],
+      [
+       "mil. avv. 100–40 ming yil",
+       "o'rta paleolit, Teshiktosh"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Teshiktosh g'ori Boysun tog'larida joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "U yerda neandertal bola qabri topilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ovchilik va termachilik ishlab chiqaruvchi xo'jalikdir.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu o'zlashtiruvchi xo'jalik."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Selungur — O'rta Osiyodagi eng qadimgi makonlardan biri.",
+       "answer": "To'g'ri",
+       "explain": "U Farg'ona vodiysida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "G'or rasmlarida asosan shaharlar tasvirlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularda hayvonlar va ov manzaralari bor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sinantrop suyaklari qayerdan topilgan?",
+       "options": [
+        "Xitoydan",
+        "Fransiyadan",
+        "Misrdan",
+        "Amerikadan"
+       ],
+       "answer": 0,
+       "explain": "Pitekantrop esa Yava orolidan topilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Animizm nima?",
+       "options": [
+        "Quyoshni o'lchash",
+        "Yer haydash",
+        "Ruhlarga ishonish",
+        "Olov yoqish"
+       ],
+       "answer": 2,
+       "explain": "Odamlar atrofdagi narsalarda ruh bor deb o'ylagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Chopper nima?",
+       "options": [
+        "Bir tomoni o'tkir tosh qurol",
+        "Sopol idish",
+        "Temir bolta",
+        "Suyak igna"
+       ],
+       "answer": 0,
+       "explain": "Eng sodda mehnat qurollaridan biri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lasko g'ori qaysi davlatda?",
+       "options": [
+        "Ispaniyada",
+        "O'zbekistonda",
+        "Fransiyada",
+        "Germaniyada"
+       ],
+       "answer": 2,
+       "explain": "Altamira Ispaniyada joylashgan."
+      }
+     ],
+     "pages": "13–17",
+     "id": "6-2017-2"
+    },
+    {
+     "n": 3,
+     "title": "Urug'chilik jamiyati",
+     "text": [
+      "## So'nggi paleolit",
+      "Miloddan avvalgi 40–12-ming yilliklarda kromanyon odami yashagan. U toshdan kesadigan va arralaydigan qurollar yasadi. Munchoq va uzuk taqdi, hayvon terisidan kiyim tikdi. Yog'ochni ishqalab yoki chaqmoqtoshni urib, o'zi olov chiqarishni o'rgandi.",
+      "## Urug' va qabila",
+      "Qarindoshlar bir joyda yashab, birga ishlagan. Bunday jamoa urug' deyiladi. Yonma-yon yashagan bir necha urug' qabilani tashkil qilgan. Odamlar o'zlariga turar joy ham qura boshladi.",
+      "## Mezolit: o'q-yoy va it",
+      "Miloddan avvalgi 12–7-ming yilliklarda muzlik davri tugab, havo iliqlashdi. Odam o'q-yoy ixtiro qildi va tez yuguradigan hayvonlarni ovlay oldi. It qo'lga o'rgatildi. Ovda tirik tutilgan qo'zi va uloqlarni boqa boshladilar. Yurtimizda bu davrga oid Obishir, Qo'shilish va Machay makonlari bor. Zarautsoy darasida esa qoyatosh rasmlari topilgan.",
+      "## Neolit: yangi xo'jalik",
+      "O'rta Osiyoda neolit miloddan avvalgi 6–4-ming yilliklarga to'g'ri keladi. Odamlar dehqonchilik va chorvachilikka o'tdi. Endi ular ovqatni o'zlari yetishtirardi. Shuning uchun bu ishlab chiqaruvchi xo'jalik deyiladi.",
+      "## Muhim ixtirolar",
+      "Odamlar toshni silliqlash va teshishni o'rgandi. Loydan idish yasab, olovda pishirdi. Jun va toladan mato to'qidi. Mayda tosh qurollar mikrolit deyiladi. Odamlar o'troq yashab, paxsadan uy qurdi."
+     ],
+     "terms": [
+      [
+       "Urug'",
+       "birga yashab, birga ishlagan qarindoshlar jamoasi"
+      ],
+      [
+       "Qabila",
+       "bir necha urug'ning birlashmasi"
+      ],
+      [
+       "Mikrolit",
+       "mayda tosh qurol"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 40–12-ming yilliklar",
+       "so'nggi paleolit"
+      ],
+      [
+       "mil. avv. 12–7-ming yilliklar",
+       "mezolit"
+      ],
+      [
+       "mil. avv. 6–4-ming yilliklar",
+       "O'rta Osiyoda neolit"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'q-yoy mezolit davrida keng tarqalgan.",
+       "answer": "To'g'ri",
+       "explain": "U tez hayvonlarni ovlashga yordam berdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kulolchilik neolitda rivojlangan.",
+       "answer": "To'g'ri",
+       "explain": "Loy idishlar olovda pishirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Neolitda odamlar faqat ko'chib yurgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular doimiy uylar qurib, o'troq yashay boshlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muzlik davri mezolitda boshlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Mezolit boshida muzlik davri tugagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ovchilar birinchi bo'lib qaysi hayvonni qo'lga o'rgatgan?",
+       "options": [
+        "Otni",
+        "Tuyani",
+        "Filni",
+        "Itni"
+       ],
+       "answer": 3,
+       "explain": "It ovda yordam bergan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mikrolit nima?",
+       "options": [
+        "Katta qabila",
+        "Mayda tosh qurol",
+        "G'or rasmi",
+        "Bug'doy turi"
+       ],
+       "answer": 1,
+       "explain": "Mezolit va neolitda ishlatilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ishlab chiqaruvchi xo'jalikka nima kiradi?",
+       "options": [
+        "Termachilik",
+        "Ovchilik",
+        "Dehqonchilik va chorvachilik",
+        "Baliq tutish"
+       ],
+       "answer": 2,
+       "explain": "Odam oziq-ovqatni o'zi yetishtiradi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoyatosh rasmlari bilan mashhur dara qaysi?",
+       "options": [
+        "Zarautsoy",
+        "Obishir",
+        "Qo'shilish",
+        "Ko'lbuloq"
+       ],
+       "answer": 0,
+       "explain": "U O'zbekiston janubida."
+      }
+     ],
+     "pages": "18–21",
+     "id": "6-2017-3"
+    },
+    {
+     "n": 4,
+     "title": "Eneolit va bronza davri",
+     "text": [
+      "## Mis-tosh davri",
+      "Neolit oxirida odamlar misni eritishni o'rgandi. Mis va tosh qurollar birga ishlatilgan davr eneolit deyiladi. U miloddan avvalgi IV ming yillikdan III ming yillik o'rtalarigacha davom etgan. Shu paytda Sharqda birinchi shaharlar paydo bo'ldi. O'rta Osiyo janubida dalalar kanal orqali sug'orila boshladi.",
+      "## Bronza",
+      "Mis yumshoq metall. Unga qalay qo'shilsa, ancha qattiq bronza hosil bo'ladi. Bronzadan qurol, o'roq va taqinchoqlar yasaldi. Yerga yaxshiroq ishlov berilib, ortiqcha hosil paydo bo'ldi. Chorvachilik asta-sekin dehqonchilikdan ajraldi.",
+      "## Patriarxat",
+      "Omoch bilan yer haydash va mol boqish og'ir mehnat edi. Bu ishlarni erkaklar bajardi va oilada ularning mavqeyi oshdi. Qarindoshlik ota tomondan hisoblana boshladi. Bir necha avlod birga yashaydigan oila patriarxal oila deyiladi.",
+      "## Zamonbobo va Sopollitepa",
+      "Zamonbobo makoni Buxoro yaqinida, Zarafshon havzasida topilgan. Sopollitepa esa Surxondaryoda joylashgan. U yerdan xom g'ishtli uylar, ustaxona qoldiqlari, bug'doy va arpa donlari chiqqan.",
+      "## Jarqo'ton",
+      "Surxondaryodagi Jarqo'tonda ilk shahar belgilari ko'rinadi. Unda qal'a, hunarmandlar mahallasi va ibodatxona bo'lgan. Bronza davrida kulolchilik charxi va g'ildirak ham ixtiro qilindi. Shu tufayli birinchi aravalar paydo bo'ldi va yuk tashish osonlashdi."
+     ],
+     "terms": [
+      [
+       "Eneolit",
+       "mis-tosh davri"
+      ],
+      [
+       "Bronza",
+       "mis va qalay qotishmasi"
+      ],
+      [
+       "Patriarxal oila",
+       "ota boshchiligidagi bir necha avlodli oila"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. IV – III ming yillik o'rtalari",
+       "eneolit"
+      ],
+      [
+       "mil. avv. III ming yillik o'rtalari – II ming yillik",
+       "bronza davri"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Bronza misdan qattiqroq.",
+       "answer": "To'g'ri",
+       "explain": "Unga qalay qo'shilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jarqo'tonda ibodatxona qoldiqlari topilgan.",
+       "answer": "To'g'ri",
+       "explain": "Unda ilk shahar belgilari bor."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sopollitepa Xorazmda joylashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Surxondaryoda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Patriarxatda qarindoshlik ona tomondan hisoblangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ota tomondan hisoblangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Eneolit qanday davr?",
+       "options": [
+        "Yangi tosh davri",
+        "Mis-tosh davri",
+        "Temir davri",
+        "Muzlik davri"
+       ],
+       "answer": 1,
+       "explain": "Mis va tosh qurollar birga ishlatilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bronza davridagi muhim ixtiro qaysi?",
+       "options": [
+        "Qog'oz",
+        "Kompas",
+        "G'ildirak",
+        "Shisha oyna"
+       ],
+       "answer": 2,
+       "explain": "Shu tufayli arava paydo bo'ldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zamonbobo makoni qaysi daryo havzasida?",
+       "options": [
+        "Nil",
+        "Zarafshon",
+        "Frot",
+        "Hind"
+       ],
+       "answer": 1,
+       "explain": "Buxoro viloyatida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nega erkaklarning mavqeyi oshdi?",
+       "options": [
+        "Ular yozuvni bilgani uchun",
+        "Ayollar ko'chib ketgani uchun",
+        "Yer haydash va chorva ularning ishi bo'lgani uchun",
+        "Podsho buyurgani uchun"
+       ],
+       "answer": 2,
+       "explain": "Urug'ni asosan ular boqa boshladi."
+      }
+     ],
+     "pages": "22–24",
+     "id": "6-2017-4"
+    },
+    {
+     "n": 5,
+     "title": "Temir davriga o'tishda O'rta Osiyoning rivojlanishi",
+     "text": [
+      "## Temirning siri",
+      "Odamlar temirni mis va bronzadan ancha keyin o'zlashtirdi. Buning sababi shundaki, temir juda yuqori haroratda — taxminan 1500 darajada eriydi. Lekin undan yasalgan qurol mustahkamroq bo'ladi.",
+      "## Kim birinchi bo'ldi?",
+      "Temirdan birinchi bo'lib Kichik Osiyodagi xettlar keng foydalangan. Bu miloddan avvalgi XIV–XIII asrlarda bo'lgan. Dastlab temir juda qimmat edi, undan taqinchoq yasashgan. Fir'avn Tutanxamon maqbarasidan ham temir buyum topilgan.",
+      "## O'rta Osiyoda temir",
+      "Bizning o'lkada birinchi temir qurollar miloddan avvalgi IX–VIII asrlarga oid. Temir bolta va omoch bilan katta yerlarni ochish mumkin bo'ldi. Mehnat unumi oshdi, dehqonchilik tez rivojlandi.",
+      "## Harbiy demokratiya",
+      "Qabilalar yer va boylik uchun tez-tez urishardi. Himoyalanish uchun ular ittifoq tuzdi. Ittifoqqa saylangan harbiy sardor boshchilik qildi. Bunday boshqaruv harbiy demokratiya deyiladi. U davlat paydo bo'lishidan oldingi bosqich edi. Aholi kohinlar, jangchilar, dehqonlar va hunarmandlarga bo'lindi.",
+      "## \"Avesto\" nima deydi?",
+      "\"Avesto\"da o'sha davr jamiyati tasvirlangan. Katta oila \"nmana\" deb atalgan. Bir necha oila \"vis\" — urug' jamoasini tuzgan. Qo'shnilar jamoasi \"varzana\" edi. Qabila \"zantu\", qabilalar ittifoqi esa \"dax'yu\" deyilgan. Shunday qilib, jamiyat oiladan qabilalar ittifoqigacha bosqichma-bosqich birlashgan."
+     ],
+     "terms": [
+      [
+       "Harbiy demokratiya",
+       "saylangan harbiy sardor boshchiligidagi boshqaruv"
+      ],
+      [
+       "Vis",
+       "\"Avesto\"da urug' jamoasi"
+      ],
+      [
+       "Dax'yu",
+       "\"Avesto\"da qabilalar ittifoqi yoki viloyat"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. XIV–XIII asrlar",
+       "xettlar temirdan foydalandi"
+      ],
+      [
+       "mil. avv. IX–VIII asrlar",
+       "O'rta Osiyoda ilk temir qurollar"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Temir misdan yuqoriroq haroratda eriydi.",
+       "answer": "To'g'ri",
+       "explain": "Taxminan 1500 darajada."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temirni birinchi bo'lib yunonlar keng ishlatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Kichik Osiyodagi xettlar ishlatgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Harbiy sardorlar qabila ittifoqiga saylangan.",
+       "answer": "To'g'ri",
+       "explain": "Bu harbiy demokratiya belgisi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Avesto\"da \"nmana\" qabilalar ittifoqini bildiradi.",
+       "answer": "Noto'g'ri",
+       "explain": "U katta oilani bildiradi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'rta Osiyoda ilk temir qurollar qachon paydo bo'ldi?",
+       "options": [
+        "Mil. avv. XX asrda",
+        "Mil. avv. IX–VIII asrlarda",
+        "Milodiy I asrda",
+        "Milodiy V asrda"
+       ],
+       "answer": 1,
+       "explain": "Dehqonchilik rivojlandi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Zantu\" nimani bildiradi?",
+       "options": [
+        "Oilani",
+        "Uyni",
+        "Qabilani",
+        "Daryoni"
+       ],
+       "answer": 2,
+       "explain": "\"Avesto\"dagi atama."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aholi qaysi to'rt guruhga bo'lindi?",
+       "options": [
+        "Kohin, jangchi, dehqon, hunarmand",
+        "Shoh, vazir, qul, askar",
+        "Ovchi, baliqchi, terimchi, cho'pon",
+        "Savdogar, shoir, olim, rassom"
+       ],
+       "answer": 0,
+       "explain": "Temir asri boshlarida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Temir omoch nimaga yordam berdi?",
+       "options": [
+        "Yozuv yozishga",
+        "Dengizda suzishga",
+        "Katta yerlarni haydashga",
+        "Ov qilishga"
+       ],
+       "answer": 2,
+       "explain": "Ekin maydonlari kengaydi."
+      }
+     ],
+     "pages": "25–27",
+     "id": "6-2017-5"
+    }
+   ]
+  },
+  {
+   "title": "II bo'lim. Qadimgi Sharq va O'rta Osiyo",
+   "topics": [
+    {
+     "n": 6,
+     "title": "Nil vodiysi va uning aholisi",
+     "text": [
+      "## Nil in'omi",
+      "Nil Afrikaning shimoli-sharqidan oqib, O'rtayer dengiziga quyiladi. Uzunligi 6 ming kilometrdan oshadi. Dengiz oldida u bir necha tarmoqqa bo'linadi. Bu joy uchburchakka o'xshagani uchun yunonlar uni delta deb atagan. Daryo har yili toshib, dalalarda unumdor loy qoldirgan.",
+      "## Dehqonlar hayoti",
+      "Misrliklar bug'doy, arpa, sabzavot va kanop ekkan. Yozda dalalarni suv bosgan, kuzda urug' sepilgan, qishda hosil yig'ilgan. Don katta sopol xumlarda saqlangan. Sigir, qo'y va echki ham boqilgan.",
+      "## Hunarmandlar",
+      "Misrda 30 dan ortiq kasb bor edi. Misgarlar qurol quygan, kulollar idish yasagan, duradgorlar eshik va deraza tayyorlagan. Oddiy odamlarning uyi papirus poyasidan qurilib, loy bilan suvalgan. Ibodatxonalar esa toshdan bo'lgan.",
+      "## Davlatning birlashishi",
+      "Avval manzilgohlar \"nom\" degan kichik davlatlarga birlashdi. Ularni nomarxlar boshqardi. Keyin Yuqori va Quyi Misr podsholiklari paydo bo'ldi. Miloddan avvalgi 3000-yillar atrofida Yuqori Misr hukmdori Menes ikkalasini birlashtirdi. U birinchi fir'avn hisoblanadi.",
+      "## Poytaxtlar va davrlar",
+      "Yangi davlat poytaxti Memfis shahri bo'ldi. Keyin mamlakat yana nomlarga bo'linib ketdi va qaytadan birlashdi. Endi poytaxt Fiva edi. Olimlar Misr tarixini Ilk, Qadimgi, O'rta, Yangi va So'nggi podsholik davrlariga ajratadi."
+     ],
+     "terms": [
+      [
+       "Nom",
+       "Qadimgi Misrdagi kichik davlat, keyin viloyat"
+      ],
+      [
+       "Fir'avn",
+       "Qadimgi Misr podshosi"
+      ],
+      [
+       "Delta",
+       "daryoning tarmoqlanib dengizga quyiladigan joyi"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 3000-yil atrofida",
+       "Misrning birlashishi"
+      ]
+     ],
+     "people": [
+      [
+       "Menes",
+       "birlashgan Misrning birinchi hukmdori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Nil O'rtayer dengiziga quyiladi.",
+       "answer": "To'g'ri",
+       "explain": "Quyilish joyi delta deyiladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Menes birinchi birlashgan Misr hukmdori hisoblanadi.",
+       "answer": "To'g'ri",
+       "explain": "U Yuqori Misr podshosi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Misrda hosil yozda, suv toshqini paytida yig'ilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yozda dalalarni suv bosgan, hosil qishda yig'ilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nomarx — dengizchi degani.",
+       "answer": "Noto'g'ri",
+       "explain": "Nomarx \"nom\"ni boshqargan hokim."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birlashgan Misrning birinchi poytaxti qaysi?",
+       "options": [
+        "Fiva",
+        "Bobil",
+        "Memfis",
+        "Quddus"
+       ],
+       "answer": 2,
+       "explain": "Keyingi davrda Fiva poytaxt bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Delta so'zi nimadan olingan?",
+       "options": [
+        "Daryo xudosi nomidan",
+        "Fir'avn nomidan",
+        "Uchburchak yunon harfidan",
+        "Baliq nomidan"
+       ],
+       "answer": 2,
+       "explain": "Nil quyilish joyi uchburchakka o'xshaydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshqin dalalarga nima olib kelgan?",
+       "options": [
+        "Oltin",
+        "Tuz",
+        "Yog'och",
+        "Unumdor loy"
+       ],
+       "answer": 3,
+       "explain": "Shuning uchun hosil mo'l bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oddiy misrlik uyi nimadan qurilgan?",
+       "options": [
+        "Papirus poyasi va loydan",
+        "Marmardan",
+        "Temirdan",
+        "Shishadan"
+       ],
+       "answer": 0,
+       "explain": "Tosh asosan ibodatxona uchun ishlatilgan."
+      }
+     ],
+     "pages": "28–31",
+     "id": "6-2017-6"
+    },
+    {
+     "n": 7,
+     "title": "Qadimgi Misr",
+     "text": [
+      "## Qo'shnilar",
+      "Misrning janubida Nubiya bor edi. U yerdan oltin va fil suyagi keltirilgan. G'arbda Liviya cho'llari, shimoli-sharqda Sinay, Falastin va Suriya joylashgan. Sinaydan mis qazib olingan.",
+      "## Ilk yurishlar",
+      "Fir'avnlar boylik va qul izlab, qo'shnilarga hujum qilgan. Qadimgi podsholik davrida Sinay bosib olindi. O'rta podsholik fir'avnlari Nubiyaning shimolini qo'shib oldi. Bosib olingan yerlar Misrga soliq to'lagan.",
+      "## Giksoslar bosqini",
+      "Keyin Misrga ko'chmanchi giksoslar bostirib kirdi. Ular ot qo'shilgan jangovar aravalarda jang qilardi. Misr piyodalari ularga bas kelolmadi. Giksoslar Quyi Misrni egalladi. Faqat Fiva hukmdorlari bo'ysunmadi. Fiva fir'avni Yaxmos oxiri bosqinchilarni quvib chiqardi. Shundan Yangi podsholik davri boshlandi.",
+      "## Qudratli davlat",
+      "Endi Misrning o'zi katta yurishlar qildi. Fir'avn Tutmos III Falastin, Finikiya va Suriyani bo'ysundirdi. Misr o'sha davrning eng kuchli davlatiga aylandi. Lekin uzoq urushlar xazinani bo'shatdi, bo'ysungan xalqlar qo'zg'oldi. Davlat yana zaiflashdi.",
+      "## Forslar hukmronligi",
+      "Miloddan avvalgi VII asrda Misr yana birlashib, iqtisodi va madaniyati yuksaldi. Ammo bu uzoqqa cho'zilmadi. 525-yilda fors shohi Kambiz II katta qo'shin bilan kelib, Misrni bosib oldi. U Fors davlatining bir qismiga aylandi."
+     ],
+     "terms": [
+      [
+       "Giksoslar",
+       "Misrga bostirib kirgan ko'chmanchi qabilalar"
+      ],
+      [
+       "Sulola",
+       "bir oiladan chiqqan hukmdorlar qatori"
+      ],
+      [
+       "Yangi podsholik",
+       "Misrning eng kuchaygan davri"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 525-yil",
+       "forslar Misrni bosib oldi"
+      ]
+     ],
+     "people": [
+      [
+       "Yaxmos",
+       "giksoslarni yenggan fir'avn"
+      ],
+      [
+       "Tutmos III",
+       "katta yurishlar qilgan fir'avn"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Nubiya Misrning janubida joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "U yerdan oltin keltirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Giksoslar faqat piyoda jang qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular jangovar aravalardan foydalangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yaxmos giksoslarni Misrdan haydagan.",
+       "answer": "To'g'ri",
+       "explain": "Shundan Yangi podsholik boshlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Misrni miloddan avvalgi 525-yilda yunonlar bosib oldi.",
+       "answer": "Noto'g'ri",
+       "explain": "Forslar bosib oldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Suriya va Falastinni bo'ysundirgan fir'avn kim?",
+       "options": [
+        "Tutmos III",
+        "Menes",
+        "Xufu",
+        "Tutanxamon"
+       ],
+       "answer": 0,
+       "explain": "Uning davrida Misr juda kuchaygan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Giksoslarga qaysi shahar bo'ysunmadi?",
+       "options": [
+        "Fiva",
+        "Memfis",
+        "Tir",
+        "Suza"
+       ],
+       "answer": 0,
+       "explain": "Kurash shu shahardan boshlandi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Misrni bosib olgan fors shohi kim?",
+       "options": [
+        "Kambiz II",
+        "Doro I",
+        "Kir II",
+        "Kserks"
+       ],
+       "answer": 0,
+       "explain": "U Kir II ning o'g'li."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Misrliklar Sinaydan nima olgan?",
+       "options": [
+        "Bug'doy",
+        "Mis",
+        "Papirus",
+        "Ipak"
+       ],
+       "answer": 1,
+       "explain": "U yerda mis konlari bo'lgan."
+      }
+     ],
+     "pages": "32–34",
+     "id": "6-2017-7"
+    },
+    {
+     "n": 8,
+     "title": "Qadimgi Misrda din",
+     "text": [
+      "## Ko'p xudolar",
+      "Misrliklar juda ko'p xudoga ishongan. Ular xudolar hayvon qiyofasida ham ko'rinadi deb o'ylagan. Shuning uchun mushuk, ho'kiz, qo'chqor va timsohlar muqaddas sanalgan. Din ularning har kungi hayotiga singib ketgan edi.",
+      "## Bosh xudolar",
+      "Memfisning homiysi Ptax edi. Apis degan qora ho'kiz uning yerdagi timsoli hisoblangan. Fiva xudosi Amon keyin quyosh xudosi Ra bilan birlashdi. Shunday qilib, Amon-Ra bosh xudoga aylandi. Fir'avn quyosh xudosining o'g'li deb e'lon qilingan. Nil xudosi Xapi edi.",
+      "## Osiris va Isida",
+      "Afsonaga ko'ra, Osiris Misrning dono podshosi bo'lib, odamlarga dehqonchilikni o'rgatgan. Hasadgo'y ukasi Set uni o'ldirgan. Xotini Isida uning tanasini mumiyolab, qayta tiriltirgan. Shundan keyin Osiris o'liklar dunyosining hokimi bo'lgan. Misrliklar shuning uchun o'liklarni mumiyolagan.",
+      "## Boshqa xudolar",
+      "Tot donolik va yozuv xudosi edi. Anubis marhumlarni kuzatgan. Maat haqiqat va adolat ilohasi, Xatxor esa sevgi va musiqa ilohasi sanalgan.",
+      "## Kohinlar",
+      "Kohinlar odamlar bilan xudolar orasida vositachi hisoblangan. Ular marosim va qurbonliklarni o'tkazgan. Yulduzlarni kuzatib, Nil qachon toshishini aytgan. Fir'avnlar ibodatxonalarga yer va boylik sovg'a qilgan. Shu sababli kohinlar juda boy va ta'sirli edi."
+     ],
+     "terms": [
+      [
+       "Kohin",
+       "ibodatxona xizmatchisi, marosim o'tkazuvchi"
+      ],
+      [
+       "Qurbonlik",
+       "xudolarga atab berilgan narsa"
+      ],
+      [
+       "Ibodatxona",
+       "xudolarga sig'inadigan bino"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Osiris",
+       "o'liklar dunyosi xudosi"
+      ],
+      [
+       "Isida",
+       "Osirisning xotini"
+      ],
+      [
+       "Tot",
+       "donolik va yozuv xudosi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Misrliklar bitta xudoga ishongan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular ko'p xudoga sig'ingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Apis qora ho'kiz qiyofasida tasvirlangan.",
+       "answer": "To'g'ri",
+       "explain": "U Ptaxning timsoli edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fir'avn quyosh xudosining o'g'li hisoblangan.",
+       "answer": "To'g'ri",
+       "explain": "Bu uning hokimiyatini mustahkamlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Osirisni xotini Isida o'ldirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni ukasi Set o'ldirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amon-Ra nimaning xudosi edi?",
+       "options": [
+        "Nilning",
+        "Quyoshning",
+        "Urushning",
+        "Dengizning"
+       ],
+       "answer": 1,
+       "explain": "Amon va Ra birlashtirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Maat nimaning ilohasi?",
+       "options": [
+        "Dengizning",
+        "Olovning",
+        "Savdoning",
+        "Haqiqat va adolatning"
+       ],
+       "answer": 3,
+       "explain": "Osiris sudi bilan ham bog'liq."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nega kohinlar ta'sirli edi?",
+       "options": [
+        "Marosim va Nil toshqini vaqtini bilgani uchun",
+        "Savdo qilgani uchun",
+        "Qo'shin tuzgani uchun",
+        "Chet eldan kelgani uchun"
+       ],
+       "answer": 0,
+       "explain": "Ibodatxonalar ham juda boy edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Marhumlarni kuzatuvchi xudo kim?",
+       "options": [
+        "Anubis",
+        "Tot",
+        "Xapi",
+        "Ptax"
+       ],
+       "answer": 0,
+       "explain": "Mumiyolash bilan bog'langan."
+      }
+     ],
+     "pages": "35–36",
+     "id": "6-2017-8"
+    },
+    {
+     "n": 9,
+     "title": "Piramidalar va daxmalar",
+     "text": [
+      "## Fir'avnlar maqbarasi",
+      "Piramida — fir'avn dafn qilingan ulkan tosh inshoot. Eng mashhur uchta piramida Memfis yaqinida turadi. Ular fir'avnlar Xufu, Xafra va Menkaura uchun qurilgan. Piramidalar qadimgi yetti mo'jizadan hozirgacha saqlangan yagonasidir.",
+      "## Xufu piramidasi",
+      "Yunonlar Xufuni Xeops deb atagan. Uning piramidasi miloddan avvalgi 2600-yillar atrofida qurilgan. Balandligi dastlab 147 metr edi. Unga 2 milliondan ko'proq tosh blok ketgan. Ko'p bloklar ikki tonnadan og'ir. Ichidagi xonada toshdan yasalgan tobut — sarkofag turadi.",
+      "## Sfinks",
+      "Piramidalar yonida toshdan ishlangan sfinks bor. Uning tanasi sherniki, boshi odamniki. Balandligi 20 metrga yetadi. Odamlar uni \"sahro shohi\" deb atagan.",
+      "## Qoyadagi maqbaralar",
+      "Yangi podsholikda piramida qurilmay qo'ydi. Fir'avnlar tog'ga o'yilgan maqbaralarga dafn qilindi. Eng mashhuri — Tutanxamon maqbarasi. Uning xazinasi bizgacha deyarli to'liq yetib kelgan.",
+      "## Mumiyolash",
+      "Misrliklar odam o'lgandan keyin ham yashaydi deb ishongan. Buning uchun tana saqlanishi kerak edi. Kohinlar tanaga maxsus ishlov berib, matoga o'ragan. Bu ish 70 kuncha davom etgan. Afsonaga ko'ra, Osiris sudida yurak tarozida tortilgan. Yengil yurak odamning yaxshi yashaganini bildirgan. Mumiyolash qimmat turgani uchun asosan boylarga nasib etgan."
+     ],
+     "terms": [
+      [
+       "Piramida",
+       "fir'avnning ulkan tosh maqbarasi"
+      ],
+      [
+       "Mumiya",
+       "maxsus ishlov berib saqlangan jasad"
+      ],
+      [
+       "Sfinks",
+       "odam boshli sher haykali"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 2600-yillar",
+       "Xufu piramidasi qurildi"
+      ]
+     ],
+     "people": [
+      [
+       "Xufu",
+       "eng katta piramida egasi"
+      ],
+      [
+       "Tutanxamon",
+       "xazinasi topilgan yosh fir'avn"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Piramidalar fir'avnlar uchun maqbara bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Ichida sarkofag turgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sfinksning boshi sherniki, tanasi odamniki.",
+       "answer": "Noto'g'ri",
+       "explain": "Aksincha: boshi odamniki, tanasi sherniki."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mumiyolash taxminan 70 kun davom etgan.",
+       "answer": "To'g'ri",
+       "explain": "Uni kohinlar bajargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tutanxamon eng katta piramidaga dafn qilingan.",
+       "answer": "Noto'g'ri",
+       "explain": "U tog'ga o'yilgan maqbaraga dafn qilingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yunonlar Xufuni qanday atagan?",
+       "options": [
+        "Menes",
+        "Xeops",
+        "Xafra",
+        "Apis"
+       ],
+       "answer": 1,
+       "explain": "Eng katta piramida uniki."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xufu piramidasining dastlabki balandligi qancha?",
+       "options": [
+        "147 metr",
+        "20 metr",
+        "52 metr",
+        "500 metr"
+       ],
+       "answer": 0,
+       "explain": "20 metr — sfinksning balandligi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Osiris sudida nima tortilgan?",
+       "options": [
+        "Oltin",
+        "Bug'doy",
+        "Yurak",
+        "Papirus"
+       ],
+       "answer": 2,
+       "explain": "Yaxshi odamning yuragi yengil bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sarkofag nima?",
+       "options": [
+        "Yozuv qalami",
+        "Suv soati",
+        "Qayiq",
+        "Tosh tobut"
+       ],
+       "answer": 3,
+       "explain": "Unga mumiya qo'yilgan."
+      }
+     ],
+     "pages": "37–39",
+     "id": "6-2017-9"
+    },
+    {
+     "n": 10,
+     "title": "Qadimgi Misr madaniyati",
+     "text": [
+      "## Muqaddas yozuv",
+      "Misrliklar dastlab so'zlarni rasm bilan yozgan. Yunonlar bu belgilarni iyeroglif deb atagan. Ularning soni 700 dan oshgan. Belgilar toshga o'yilgan yoki papirusga qamish qalamda yozilgan. Papirus — shu nomli o'simlik poyasidan tayyorlangan yozuv materiali. Yozishni kam odam bilgan, shuning uchun kotiblar hurmat qilingan.",
+      "## Sirning ochilishi",
+      "Asrlar davomida iyerogliflarni hech kim o'qiy olmadi. Nil deltasidagi Rozetta yaqinidan bir tosh topildi. Unda bir xil matn misrcha va yunoncha yozilgan edi. Fransuz olimi Jan-Fransua Shampolyon matnlarni solishtirib, 1822-yilda yozuvni o'qidi. Bu tosh hozir Londondagi Britaniya muzeyida turadi.",
+      "## Taqvim",
+      "Dehqonlar Nil toshishini oldindan bilishi kerak edi. Kohinlar yulduzlarni kuzatib, yilni 365 kun deb hisobladi. Yil 30 kundan 12 oyga bo'lingan. Qolgan 5 kun bayram bo'lgan.",
+      "## Hisob va o'lchov",
+      "Kanal va binolar qurish uchun maydonni o'lchash kerak edi. Shu tariqa geometriya rivojlandi. Misrliklar kasr sonlarni ham bilgan. Asosiy o'lchov \"podsho tirsagi\" bo'lib, 52,5 santimetrga teng edi. Vaqt suv soati bilan o'lchangan.",
+      "## Madaniy meros",
+      "Misr yozuvi, taqvimi va me'morchiligi boshqa xalqlarga katta ta'sir qilgan. Iyerogliflar o'qilgach, olimlar Misr tarixini misrliklarning o'z yozuvlaridan bila boshladi. Malika Nefertiti haykali ham ularning yuksak san'atini ko'rsatadi."
+     ],
+     "terms": [
+      [
+       "Iyeroglif",
+       "Misr yozuvidagi rasm-belgi"
+      ],
+      [
+       "Papirus",
+       "o'simlik poyasidan tayyorlangan yozuv materiali"
+      ],
+      [
+       "Astronomiya",
+       "osmon jismlari haqidagi fan"
+      ]
+     ],
+     "dates": [
+      [
+       "1822-yil",
+       "Misr yozuvi o'qildi"
+      ]
+     ],
+     "people": [
+      [
+       "Jan-Fransua Shampolyon",
+       "iyerogliflarni o'qigan fransuz olimi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Iyerogliflarni Shampolyon o'qigan.",
+       "answer": "To'g'ri",
+       "explain": "1822-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Misr taqvimida yil 365 kundan iborat edi.",
+       "answer": "To'g'ri",
+       "explain": "12 oy va 5 bayram kuni."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Papirus — loy taxtacha.",
+       "answer": "Noto'g'ri",
+       "explain": "U o'simlik poyasidan tayyorlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Misrda hamma yozishni bilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Savodli odamlar kam bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rozetta toshi nega muhim?",
+       "options": [
+        "Oltindan yasalgani uchun",
+        "Fir'avn tobuti bo'lgani uchun",
+        "Taqvim chizilgani uchun",
+        "Bir matn ikki tilda yozilgani uchun"
+       ],
+       "answer": 3,
+       "explain": "Yunoncha matn misrchani ochishga yordam berdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Podsho tirsagi\" nimani o'lchagan?",
+       "options": [
+        "Uzunlikni",
+        "Og'irlikni",
+        "Vaqtni",
+        "Issiqlikni"
+       ],
+       "answer": 0,
+       "explain": "52,5 santimetrga teng."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Geometriya nega rivojlandi?",
+       "options": [
+        "Urush uchun",
+        "Yer va binolarni o'lchash uchun",
+        "Musiqa uchun",
+        "Ov uchun"
+       ],
+       "answer": 1,
+       "explain": "Kanal qazish ham hisob talab qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vaqt nima bilan o'lchangan?",
+       "options": [
+        "Qo'l soati",
+        "Suv soati",
+        "Kompas",
+        "Tarozi"
+       ],
+       "answer": 1,
+       "explain": "Suv bir bo'limdan ikkinchisiga oqqan."
+      }
+     ],
+     "pages": "40–42",
+     "id": "6-2017-10"
+    },
+    {
+     "n": 11,
+     "title": "Mesopotamiya sivilizatsiyalari",
+     "text": [
+      "## Ikki daryo oralig'i",
+      "Dajla va Frot orasidagi vodiyni yunonlar Mesopotamiya deb atagan. Bu \"daryolar oralig'i\" degani. Toshqinlar yerga unumdor loy olib kelgan. Miloddan avvalgi IV ming yillikda janubda shumerlar yashay boshladi. Shimoliy qismga akkadlar joylashdi.",
+      "## Xo'jalik va savdo",
+      "Bu yerda don va chorva mo'l edi, lekin yog'och, tosh va metall kam edi. Shuning uchun odamlar donni mis, qalay va qimmatbaho toshlarga almashtirgan. Savdoda kumush bo'laklari pul o'rnida ishlatilgan.",
+      "## Shahar-davlatlar",
+      "Uruk, Ur, Lagash va Umma alohida davlat edi. Har biri devor bilan o'ralgan. O'rtada zinapoyali baland ibodatxona — zikkurat turgan. Odamlar quyosh xudosi Shamash, suv xudosi Ea va iloha Ishtarga sig'ingan. Shumerlar loy taxtachaga uchli tayoqcha bilan yozgan. Bu yozuv mixxat deyiladi.",
+      "## Gilgamish",
+      "Uruk podshosi Gilgamish haqida mashhur doston bor. U do'sti Enkidu bilan yovuz maxluqlarni yengadi. Do'sti o'lgach, abadiy hayot gulini izlab topadi. Ammo gulni ilon o'g'irlab ketadi. Gilgamish odam ezgu ishlari bilan yashab qolishini tushunadi.",
+      "## Sargon davlati",
+      "Miloddan avvalgi III ming yillikning ikkinchi yarmida Akkad podshosi Sargon I shaharlarni birlashtirdi. U doimiy qo'shin tuzdi va yagona o'lchovlar joriy qildi. Keyinroq bu davlat qo'zg'olon va ko'chmanchilar hujumidan quladi."
+     ],
+     "terms": [
+      [
+       "Mixxat",
+       "loyga uchli tayoqcha bilan bosib yoziladigan yozuv"
+      ],
+      [
+       "Zikkurat",
+       "zinapoyali baland ibodatxona"
+      ],
+      [
+       "Shahar-davlat",
+       "atrofidagi yerlari bilan mustaqil shahar"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. IV ming yillik",
+       "shumer shaharlari va yozuvi"
+      ],
+      [
+       "mil. avv. III ming yillik 2-yarmi",
+       "Sargon I davlati"
+      ]
+     ],
+     "people": [
+      [
+       "Sargon I",
+       "Akkad podshosi"
+      ],
+      [
+       "Gilgamish",
+       "Uruk podshosi, doston qahramoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mesopotamiya Dajla va Frot orasida joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "Nomi \"daryolar oralig'i\" degani."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shumerlar papirusga yozgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular loy taxtachaga mixxatda yozgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Zikkurat — zinapoyali ibodatxona.",
+       "answer": "To'g'ri",
+       "explain": "U xom g'ishtdan qurilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mesopotamiyada yog'och va metall juda ko'p edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularni donga almashtirib olishgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shaharlarni birlashtirgan Akkad podshosi kim?",
+       "options": [
+        "Gilgamish",
+        "Sargon I",
+        "Xammurapi",
+        "Enkidu"
+       ],
+       "answer": 1,
+       "explain": "U doimiy qo'shin tuzgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gilgamish qaysi shahar podshosi edi?",
+       "options": [
+        "Uruk",
+        "Ur",
+        "Bobil",
+        "Nineviya"
+       ],
+       "answer": 0,
+       "explain": "U haqida doston yozilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dostonda abadiy hayot gulini kim olib ketadi?",
+       "options": [
+        "Burgut",
+        "Sher",
+        "Ilon",
+        "Enkidu"
+       ],
+       "answer": 2,
+       "explain": "Gilgamish ko'lda cho'milayotganda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Savdoda pul o'rnida nima ishlatilgan?",
+       "options": [
+        "Qog'oz",
+        "Kumush",
+        "Chig'anoq",
+        "Tuz"
+       ],
+       "answer": 1,
+       "explain": "U tortib berilgan."
+      }
+     ],
+     "pages": "43–48",
+     "id": "6-2017-11"
+    },
+    {
+     "n": 12,
+     "title": "Bobil podsholigi",
+     "text": [
+      "## Xudolar darvozasi",
+      "Bobil shahri Dajla va Frot bir-biriga yaqin keladigan joyda turgan. Savdogarlar kemalari shu yerda to'xtagan. Shahar nomi \"xudolar darvozasi\" degani. Miloddan avvalgi XVIII asrda podsho Xammurapi butun Mesopotamiyani birlashtirdi.",
+      "## Xammurapi qonunlari",
+      "Xammurapi qonunlarni toshga yozdirib, odamlar ko'radigan joyga qo'ydirdi. Jazolar juda qattiq edi. Uy qulab, egasi o'lsa, quruvchi o'limga hukm qilingan. Yong'inda o'g'rilik qilgan odam o'sha olovga tashlangan. Lekin jazo odamning boyligi va mavqeyiga ham bog'liq bo'lgan. Bu qadimgi dunyodagi eng mashhur qonunlar to'plamidir.",
+      "## Yangi Bobil",
+      "Xammurapidan keyin shaharni kassitlar bosib oldi. Miloddan avvalgi VII asrda Yangi Bobil podsholigi paydo bo'ldi. Podsho Navuxodonosor II Quddusni vayron qildi va ko'p yahudiyni asir oldi. U Bobilni kuchli qal'aga aylantirdi. Ishtar darvozasi rangli koshin va hayvon rasmlari bilan bezatildi.",
+      "## Maktab va fan",
+      "Boylarning bolalari maktabda mixxatni o'rgangan. Ular loy taxtachaga yozgan, keyin taxtacha pishirilgan. Kohinlar zikkurat tepasidan yulduzlarni kuzatgan. Ular quyosh va oy taqvimini tuzgan, dorilar ro'yxatini yozgan.",
+      "## Bobilning qulashi",
+      "Miloddan avvalgi 539-yilda shaharni forslar egalladi. Yangi Bobil podsholigi tugadi va Fors davlatiga qo'shildi. Ammo Bobil fani va yozuvi qo'shni xalqlarga uzoq vaqt ta'sir qildi."
+     ],
+     "terms": [
+      [
+       "Kassitlar",
+       "Bobilni egallagan tog'li qabilalar"
+      ],
+      [
+       "Koshin",
+       "rangli sirlangan bezak g'isht yoki plitka"
+      ],
+      [
+       "Taqvim",
+       "vaqtni yil, oy va kunlarga bo'lib hisoblash tizimi"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. XVIII asr",
+       "Xammurapi hukmronligi"
+      ],
+      [
+       "mil. avv. 539-yil",
+       "forslar Bobilni egalladi"
+      ]
+     ],
+     "people": [
+      [
+       "Xammurapi",
+       "qonunlari bilan mashhur Bobil podshosi"
+      ],
+      [
+       "Navuxodonosor II",
+       "Yangi Bobil podshosi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xammurapi qonunlari toshga yozilgan.",
+       "answer": "To'g'ri",
+       "explain": "Ular odamlar ko'radigan joyga qo'yilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bobil so'zi \"xudolar darvozasi\" degani.",
+       "answer": "To'g'ri",
+       "explain": "Shahar savdo markazi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xammurapi davrida jazo hamma uchun bir xil edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Jazo odamning mavqeyiga bog'liq bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bobilni miloddan avvalgi 539-yilda misrliklar oldi.",
+       "answer": "Noto'g'ri",
+       "explain": "Forslar oldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Quddusni vayron qilgan podsho kim?",
+       "options": [
+        "Xammurapi",
+        "Sargon I",
+        "Kir II",
+        "Navuxodonosor II"
+       ],
+       "answer": 3,
+       "explain": "U Yangi Bobil podshosi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bobilning mashhur darvozasi kimga atalgan?",
+       "options": [
+        "Amon-Raga",
+        "Zevsga",
+        "Osirisga",
+        "Ishtarga"
+       ],
+       "answer": 3,
+       "explain": "U rangli koshin bilan bezatilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'quvchilar nimaga yozgan?",
+       "options": [
+        "Qog'ozga",
+        "Ipakka",
+        "Loy taxtachaga",
+        "Teriga"
+       ],
+       "answer": 2,
+       "explain": "Keyin taxtacha pishirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xammurapi qachon yashagan?",
+       "options": [
+        "Mil. avv. V asrda",
+        "Milodiy I asrda",
+        "Mil. avv. XVIII asrda",
+        "Mil. avv. 30-asrda"
+       ],
+       "answer": 2,
+       "explain": "U Mesopotamiyani birlashtirgan."
+      }
+     ],
+     "pages": "49–52",
+     "id": "6-2017-12"
+    },
+    {
+     "n": 13,
+     "title": "Old Osiyo davlatlari",
+     "text": [
+      "## Ossuriya",
+      "Ossuriya Dajla daryosining yuqori oqimida paydo bo'lgan. Poytaxti avval Oshshur, keyin Nineviya edi. Uning qo'shini deyarli har yili urushga chiqqan. Bosib olingan shaharlar vayron qilinib, aholisi haydab ketilgan. Podsho Oshshurbanapal Nineviyada loy taxtachalardan katta kutubxona yig'dirgan. Bobil va Midiya birlashib, miloddan avvalgi VII asr oxirida Ossuriyani tugatdi.",
+      "## Xettlar",
+      "Xettlar hozirgi Turkiya yerida yashagan, poytaxti Xattusa edi. Ular jangovar arava va temir qurollari bilan mashhur. Raqibi hozirgi Suriya yeridagi Mitanni davlati bo'lgan. Xett davlati \"dengiz xalqlari\" bosqini davrida quladi.",
+      "## Urartu",
+      "Urartu Kavkazortida, hozirgi Armaniston va Turkiya sharqida joylashgan. Poytaxti Tushpa edi. U miloddan avvalgi IX–VIII asrlarda kuchaydi, lekin Ossuriya bilan urushlarda zaiflashdi.",
+      "## Finikiya",
+      "Finikiyaliklar O'rtayer dengizi bo'yida, hozirgi Livan yerida yashagan. Ular mohir dengizchi va savdogar edi. Yirik shaharlari — Tir va Sidon. Ular 22 undosh harfdan iborat alifbo yaratdi. Yunonlar unga unli harflarni qo'shdi.",
+      "## Isroil va Yahudiya",
+      "Miloddan avvalgi XI asrda Falastinda Isroil podsholigi tuzildi. Keyin u Isroil va Yahudiyaga bo'lindi. Yahudiyani Bobil bosib oldi. Yahudiylarning muqaddas kitoblari keyinchalik Bibliyaga kirdi. Yunoncha bu so'z \"kitoblar\" degani."
+     ],
+     "terms": [
+      [
+       "Alifbo",
+       "tovushlarni bildiruvchi harflar tizimi"
+      ],
+      [
+       "O'lpon",
+       "bo'ysungan xalq to'laydigan soliq"
+      ],
+      [
+       "Bibliya",
+       "yahudiy va xristianlarning muqaddas kitoblari to'plami"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. XI asr",
+       "Isroil podsholigi tuzildi"
+      ],
+      [
+       "mil. avv. 605-yil",
+       "Ossuriyaning so'nggi qo'shini yengildi"
+      ]
+     ],
+     "people": [
+      [
+       "Oshshurbanapal",
+       "kutubxona yig'dirgan Ossuriya podshosi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Oshshurbanapal Nineviyada kutubxona yig'dirgan.",
+       "answer": "To'g'ri",
+       "explain": "U loy taxtachalardan iborat edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Finikiya alifbosida unli harflar ko'p edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U 22 undosh harfdan iborat edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xettlar poytaxti Xattusa bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Hozirgi Turkiya yerida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Urartu Misrning janubida joylashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Kavkazortida joylashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Alifboga unli harflarni kim qo'shdi?",
+       "options": [
+        "Forslar",
+        "Yunonlar",
+        "Xettlar",
+        "Misrliklar"
+       ],
+       "answer": 1,
+       "explain": "Finikiya alifbosi asos bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ossuriyani kimlar tugatdi?",
+       "options": [
+        "Misr va Nubiya",
+        "Yunonlar",
+        "Rimliklar",
+        "Bobil va Midiya"
+       ],
+       "answer": 3,
+       "explain": "Miloddan avvalgi VII asr oxirida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tir va Sidon qaysi xalqning shaharlari?",
+       "options": [
+        "Shumerlarning",
+        "Hindlarning",
+        "Urartlarning",
+        "Finikiyaliklarning"
+       ],
+       "answer": 3,
+       "explain": "Ular dengiz bo'yidagi savdo shaharlari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urartu poytaxti qaysi?",
+       "options": [
+        "Nineviya",
+        "Suza",
+        "Tushpa",
+        "Memfis"
+       ],
+       "answer": 2,
+       "explain": "Miloddan avvalgi IX–VIII asrlarda kuchaygan."
+      }
+     ],
+     "pages": "53–56",
+     "id": "6-2017-13"
+    },
+    {
+     "n": 14,
+     "title": "Ahamoniylar davlati",
+     "text": [
+      "## Eronning qadimgi xalqlari",
+      "Eron yerlarida avval elamiylar va kassiylar yashagan. Elam davlatining poytaxti Suza edi. Keyin bu yerga midiyaliklar va forslar keldi. Podsho Kiaksar davrida Midiya kuchaydi va Bobil bilan birga Ossuriyani yengdi.",
+      "## Kir II",
+      "Miloddan avvalgi 558-yilda Ahamoniylar sulolasidan Kir II taxtga chiqdi. U forslarni birlashtirib, Midiyani bo'ysundirdi. Keyin Lidiya va Bobilni oldi. O'g'li Kambiz II Misrni ham qo'shib oldi. Shunday qilib, o'sha davrning eng katta davlati paydo bo'ldi.",
+      "## Doro I islohotlari",
+      "Doro I miloddan avvalgi 522-yilda shoh bo'ldi. U avval hamma yoqdagi qo'zg'olonlarni bostirdi. Davlatni satraplik degan viloyatlarga bo'ldi va ularga satraplar qo'ydi. \"Darik\" nomli oltin tanga zarb qildirdi. Savdo va choparlar uchun \"shoh yo'li\" qurildi. Uning yurishlari yunonlar bilan uzoq urushga sabab bo'ldi.",
+      "## Madaniyat",
+      "Persepol shahrida yuz ustunli zali bo'lgan hashamatli saroy qurilgan. Devorlarida shohga o'lpon keltirayotgan xalqlar tasvirlangan. Forslar mixxatda yozgan. Behistun qoyasiga Doro I ning g'alabalari o'yib yozilgan. Bu yozuvlarda O'rta Osiyo yurtlari ham bor.",
+      "## Davlatning tugashi",
+      "Ahamoniylar davlati ikki asrdan ko'proq yashadi. Makedoniyalik Aleksandr uning qo'shinini bir necha jangda yengdi. Miloddan avvalgi 330-yilda bu ulkan davlat quladi."
+     ],
+     "terms": [
+      [
+       "Satraplik",
+       "Fors davlatidagi viloyat"
+      ],
+      [
+       "Satrap",
+       "viloyat hokimi"
+      ],
+      [
+       "Darik",
+       "Doro I chiqargan oltin tanga"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 558-yil",
+       "Kir II hukmronligi boshlandi"
+      ],
+      [
+       "mil. avv. 522-yil",
+       "Doro I taxtga chiqdi"
+      ],
+      [
+       "mil. avv. 330-yil",
+       "davlat quladi"
+      ]
+     ],
+     "people": [
+      [
+       "Kir II",
+       "Ahamoniylar davlati asoschisi"
+      ],
+      [
+       "Doro I",
+       "islohotlar o'tkazgan shoh"
+      ],
+      [
+       "Kiaksar",
+       "Midiya podshosi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kir II Ahamoniylar sulolasidan edi.",
+       "answer": "To'g'ri",
+       "explain": "U Midiya, Lidiya va Bobilni bo'ysundirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Satraplik — pul birligi.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu viloyat, pul esa darik edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Persepolda hashamatli saroy qurilgan.",
+       "answer": "To'g'ri",
+       "explain": "Yuz ustunli zali bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ahamoniylar davlatini rimliklar tugatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Makedoniyalik Aleksandr tugatgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Doro I qaysi yili taxtga chiqdi?",
+       "options": [
+        "Mil. avv. 330-yil",
+        "Mil. avv. 522-yil",
+        "Mil. avv. 605-yil",
+        "Milodiy 100-yil"
+       ],
+       "answer": 1,
+       "explain": "U qo'zg'olonlarni bostirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Darik\" nima?",
+       "options": [
+        "Saroy",
+        "Qo'shin",
+        "Oltin tanga",
+        "Yozuv"
+       ],
+       "answer": 2,
+       "explain": "Uni Doro I chiqargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Elam poytaxti qaysi?",
+       "options": [
+        "Persepol",
+        "Bobil",
+        "Ekbatana",
+        "Suza"
+       ],
+       "answer": 3,
+       "explain": "U juda qadimgi shahar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Doro I ning g'alabalari qayerda yozilgan?",
+       "options": [
+        "Rozetta toshida",
+        "Behistun qoyasida",
+        "Ishtar darvozasida",
+        "Sfinksda"
+       ],
+       "answer": 1,
+       "explain": "Mixxatda o'yilgan."
+      }
+     ],
+     "pages": "57–60",
+     "id": "6-2017-14"
+    },
+    {
+     "n": 15,
+     "title": "Qadimgi Hindiston sivilizatsiyasi",
+     "text": [
+      "## Tabiati",
+      "Qadimgi Hindiston Hind va Gang daryolari vodiylarida rivojlangan. Iqlimi issiq, yeri unumdor. Shimolda Himolay tog'lari sovuq shamol va dushmandan to'sib turgan. Gang bo'yida qalin o'rmonlar bo'lgan.",
+      "## Moxenjodaro va Xarappa",
+      "Miloddan avvalgi III ming yillikda Hind vodiysida yirik shaharlar paydo bo'ldi. Ularning eng mashhurlari — Moxenjodaro va Xarappa. Ko'chalari tekis chizilgan, uylari pishiq va xom g'ishtdan qurilgan. Aholi paxta va shakarqamish yetishtirgan, fillarni qo'lga o'rgatgan.",
+      "## Shaharlarning tugashi",
+      "Miloddan avvalgi XVIII asrga kelib bu shaharlar bo'shab qoldi. Olimlar buning sababini suv toshqinlari va iqlim o'zgarishi bilan bog'laydi. Bu masala hali to'liq hal bo'lmagan.",
+      "## E'tiqod",
+      "Hindlar quyosh, momaqaldiroq kabi tabiat kuchlariga sig'ingan. Momaqaldiroq xudosi Indra edi. Donolik xudosi Ganesha fil boshli qilib tasvirlanadi. Sigir muqaddas hisoblangan. Ular jon o'limdan keyin boshqa tanaga o'tadi deb ishongan.",
+      "## Varnalar",
+      "Jamiyat to'rtta varnaga bo'lingan. Braxmanlar — kohinlar, kshatriylar — jangchilar. Vayshilar dehqonchilik, hunarmandchilik va savdo bilan shug'ullangan. Shudralar esa xizmatkor edi. Rivoyatga ko'ra, har bir varna xudo tanasining alohida qismidan yaratilgan. Bola ota-onasining varnasida qolgan va undan chiqa olmagan. Turli varna vakillari turmush qura olmagan."
+     ],
+     "terms": [
+      [
+       "Varna",
+       "Qadimgi Hindistondagi ijtimoiy tabaqa"
+      ],
+      [
+       "Braxman",
+       "hind kohini"
+      ],
+      [
+       "Kshatriy",
+       "jangchi tabaqasi vakili"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. III ming yillik",
+       "Moxenjodaro va Xarappa shaharlari"
+      ],
+      [
+       "mil. avv. XVIII asr",
+       "bu shaharlarning zavoli"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Moxenjodaro Hind daryosi vodiysida joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "Xarappa ham shu yerda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shudralar jangchilar varnasi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Jangchilar kshatriylar, shudralar xizmatkorlar edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Hindlar sigirni muqaddas bilgan.",
+       "answer": "To'g'ri",
+       "explain": "Uni o'ldirish taqiqlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Odam boyib, boshqa varnaga osongina o'ta olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Varna tug'ilganda belgilangan va o'zgarmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kohinlar qaysi varnaga kirgan?",
+       "options": [
+        "Kshatriylar",
+        "Vayshilar",
+        "Braxmanlar",
+        "Shudralar"
+       ],
+       "answer": 2,
+       "explain": "U eng yuqori varna."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Momaqaldiroq xudosi kim?",
+       "options": [
+        "Indra",
+        "Ganesha",
+        "Ishtar",
+        "Ptax"
+       ],
+       "answer": 0,
+       "explain": "Ganesha donolik xudosi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hindistonni shimoldan qaysi tog'lar to'sgan?",
+       "options": [
+        "Alp",
+        "Boysun",
+        "Kavkaz",
+        "Himolay"
+       ],
+       "answer": 3,
+       "explain": "Ular sovuq shamolni ham to'sgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hind vodiysi aholisi nima yetishtirgan?",
+       "options": [
+        "Kartoshka",
+        "Paxta va shakarqamish",
+        "Kofe",
+        "Makkajo'xori"
+       ],
+       "answer": 1,
+       "explain": "Ular fillarni ham qo'lga o'rgatgan."
+      }
+     ],
+     "pages": "61–64",
+     "id": "6-2017-15"
+    },
+    {
+     "n": 16,
+     "title": "Miloddan avvalgi I ming yillikda Hindiston",
+     "text": [
+      "## Hind davlatlari",
+      "Miloddan avvalgi VII–VI asrlarda Hindistonda Magadha va Koshala kabi davlatlar bor edi. Miloddan avvalgi 327-yilda Makedoniyalik Aleksandr Panjobga bostirib kirdi. Aholi qattiq qarshilik ko'rsatdi. Charchagan qo'shin ortga qaytdi.",
+      "## Maurya davlati",
+      "Sarkarda Chandragupta bosqinchilarning qolgan qo'shinini haydadi. U Shimoliy Hindistonni birlashtirib, Maurya davlatini tuzdi. Poytaxti Pataliputra edi. Bu davlat miloddan avvalgi III asrda podsho Ashoka davrida eng kuchaydi.",
+      "## Budda ta'limoti",
+      "Rivoyatga ko'ra, shahzoda Siddhartha Gautama saroyda g'amsiz yashagan. Bir kuni u keksa, kasal va o'lgan odamni ko'rib, hayot haqida o'yga tolgan. U saroyni tashlab ketdi va haqiqatni izladi. Uni Budda, ya'ni \"uyg'ongan\" deb atashdi. Budda istaklar azob keltiradi deb o'rgatdi. Uning izdoshlari yolg'on gapirmaslik, boylik to'plamaslik va jonzotni o'ldirmaslikka chaqirdi.",
+      "## Fan",
+      "Hindlar hisobda o'nlik tizimdan foydalandi. Keyingi asrlarda ular nol belgisini ham kiritdi. Bugungi raqamlarimiz Hindistondan chiqqan. Ular dunyoga arab tilidagi kitoblar orqali tarqalgani uchun \"arab raqamlari\" deyiladi. Shaxmatning ajdodi ham Hindistonda yaratilgan.",
+      "## Adabiyot",
+      "\"Mahabharata\" va \"Ramayana\" — hindlarning buyuk dostonlari. Ular sanskrit tilida yozilgan va hozir ham sevib o'qiladi. Hindlar birinchi bo'lib shakarqamishdan shakar olishni ham o'rgangan."
+     ],
+     "terms": [
+      [
+       "Buddaviylik",
+       "Budda ta'limotiga asoslangan din"
+      ],
+      [
+       "Sanskrit",
+       "qadimgi hind adabiy tili"
+      ],
+      [
+       "O'nlik tizim",
+       "o'nta raqamga asoslangan hisob tizimi"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 327-yil",
+       "Aleksandrning Hindistonga yurishi"
+      ],
+      [
+       "mil. avv. III asr",
+       "Ashoka hukmronligi"
+      ]
+     ],
+     "people": [
+      [
+       "Chandragupta",
+       "Maurya davlati asoschisi"
+      ],
+      [
+       "Budda",
+       "buddaviylik asoschisi"
+      ],
+      [
+       "Ashoka",
+       "Maurya podshosi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Maurya davlatini Chandragupta tuzgan.",
+       "answer": "To'g'ri",
+       "explain": "Poytaxti Pataliputra edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Budda boylik to'plashni buyurgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U istaklardan voz kechishga chaqirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bugungi raqamlar Hindistondan kelib chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "Ular arab kitoblari orqali tarqalgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Ramayana\" yunon tilida yozilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U sanskrit tilida yozilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Maurya davlati kim davrida eng kuchaygan?",
+       "options": [
+        "Aleksandr",
+        "Ashoka",
+        "Doro I",
+        "Budda"
+       ],
+       "answer": 1,
+       "explain": "Miloddan avvalgi III asrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buddaning asl ismi nima?",
+       "options": [
+        "Chandragupta",
+        "Siddhartha Gautama",
+        "Ashoka",
+        "Indra"
+       ],
+       "answer": 1,
+       "explain": "U shahzoda bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hindlar shakarni nimadan olgan?",
+       "options": [
+        "Shakarqamishdan",
+        "Lavlagidan",
+        "Uzumdan",
+        "Asaldan"
+       ],
+       "answer": 0,
+       "explain": "Ular buni birinchi bo'lib o'rgangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aleksandr Hindistonning qaysi o'lkasiga kirdi?",
+       "options": [
+        "Magadhaga",
+        "Panjobga",
+        "Bengaliyaga",
+        "Himolayga"
+       ],
+       "answer": 1,
+       "explain": "Miloddan avvalgi 327-yilda."
+      }
+     ],
+     "pages": "65–67",
+     "id": "6-2017-16"
+    },
+    {
+     "n": 17,
+     "title": "Qadimgi Xitoy sivilizatsiyalari",
+     "text": [
+      "## Ikki buyuk daryo",
+      "Xitoy sivilizatsiyasi Xuanxe va Yantszi daryolari bo'yida boshlangan. Rivoyatlarga ko'ra, ilk davlatni Sya sulolasi boshqargan. Keyin Shan qabilasi boshlig'i hokimiyatni olib, yangi davlat tuzdi. Shan davrida yozuv va bronza buyumlar yasash rivojlangan.",
+      "## Chjou davlati",
+      "Qo'shni chjou qabilasi Shanni yengdi va katta davlat tuzdi. Uning hukmdorlari o'zini \"Osmon o'g'li\" deb atagan. Davlat esa \"Osmon ostidagi yurt\" deyilgan. Shu bilan ular hokimiyatni osmon bergan deb ko'rsatmoqchi bo'lgan.",
+      "## Dehqonchilik",
+      "Xitoyda dehqonchilik eng hurmatli ish edi. Shimolda tariq va bug'doy, janubda sholi ekilgan. Sholi uchun dalalar suvga to'ldirilgan. Aholi choy ham yetishtirgan. Uning barglari avval dori sifatida ishlatilgan.",
+      "## Ipak siri",
+      "Xitoyliklar tut bargi bilan ipak qurtini boqqan. Qurt o'zini ingichka tola bilan o'rab, pilla hosil qiladi. Shu toladan yengil va chiroyli shoyi to'qilgan. Xitoy ipak sirini boshqalarga uzoq vaqt oshkor qilmagan. Shu sababli ipak juda qimmat turgan.",
+      "## Parchalanish",
+      "Miloddan avvalgi VIII–VII asrlarda podsho hokimiyati kuchsizlandi. Viloyat hokimlari mustaqil bo'lib oldi. Bu vaqt \"ko'p podsholiklar\" davri deb ataladi. Ular bir-biri bilan ikki yuz yildan ortiq urushdi. Oxirida Sin davlati hammadan kuchli chiqdi va yagona Xitoyni tuzdi."
+     ],
+     "terms": [
+      [
+       "Pilla",
+       "ipak qurti tolasidan hosil bo'lgan g'ilof"
+      ],
+      [
+       "Sulola",
+       "bir oiladan chiqqan hukmdorlar"
+      ],
+      [
+       "Osmon o'g'li",
+       "Xitoy hukmdorining unvoni"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. III ming yillik oxiri",
+       "rivoyatdagi Sya davlati"
+      ],
+      [
+       "mil. avv. II ming yillik",
+       "Shan davlati"
+      ],
+      [
+       "mil. avv. VII–V asrlar",
+       "ko'p podsholiklar davri"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xitoy sivilizatsiyasi daryolar bo'yida boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Xuanxe va Yantszi bo'yida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ipak paxtadan olinadi.",
+       "answer": "Noto'g'ri",
+       "explain": "U ipak qurti pillasidan olinadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chjou hukmdorlari o'zini \"Osmon o'g'li\" degan.",
+       "answer": "To'g'ri",
+       "explain": "Hokimiyatni osmon bergan deb ko'rsatishgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Ko'p podsholiklar\" davrida Xitoy yagona va tinch edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu o'zaro urushlar davri bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ipak qurti nima bilan boqiladi?",
+       "options": [
+        "Sholi",
+        "Choy bargi",
+        "Tut bargi",
+        "Bug'doy"
+       ],
+       "answer": 2,
+       "explain": "Shuning uchun tut ko'p ekilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rivoyatdagi ilk sulola qaysi?",
+       "options": [
+        "Sya",
+        "Shan",
+        "Chjou",
+        "Xan"
+       ],
+       "answer": 0,
+       "explain": "Undan keyin Shan kelgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urushlarda oxiri qaysi davlat yengdi?",
+       "options": [
+        "Shan",
+        "Sya",
+        "Maurya",
+        "Sin"
+       ],
+       "answer": 3,
+       "explain": "U Xitoyni birlashtirdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Choy barglari avval nima sifatida ishlatilgan?",
+       "options": [
+        "Bo'yoq",
+        "Dori",
+        "Yem",
+        "Pul"
+       ],
+       "answer": 1,
+       "explain": "Keyin u kundalik ichimlikka aylandi."
+      }
+     ],
+     "pages": "68–71",
+     "id": "6-2017-17"
+    },
+    {
+     "n": 18,
+     "title": "Miloddan avvalgi III – milodiy II asrlarda Xitoy",
+     "text": [
+      "## Birinchi imperator",
+      "Miloddan avvalgi 246-yilda Sin davlati taxtiga yosh podsho chiqdi. U raqiblarini birin-ketin yengib, 221-yilda Xitoyni birlashtirdi. Shundan keyin Sin Shixuandi, ya'ni \"Sinning birinchi hukmdori\" degan nom oldi. Mamlakatni 36 viloyatga bo'ldi va ularga noiblar qo'ydi.",
+      "## Maqbara",
+      "Imperator hali tirikligida o'ziga ulkan maqbara qurdirgan. Unda yuz minglab odam ishlagan. Yonidan minglab sopol askar haykallari topildi. Ular hukmdorni \"qo'riqlashi\" kerak edi.",
+      "## Buyuk Xitoy devori",
+      "Shimoldan ko'chmanchi xunnlar hujum qilib turgan. Himoya uchun eski devorlar birlashtirilib, mustahkamlandi. Devor balandligi 6–10 metr, uzunligi minglab kilometr edi. Dehqonlar bu yerda majburan ishlagan, ko'pi halok bo'lgan. Devor asrlar davomida yana uzaytirildi va qayta tiklandi.",
+      "## Xalq qo'zg'olonlari",
+      "Miloddan avvalgi 206-yilda Lyu Ban boshchiligidagi qo'zg'olon Sin davlatini ag'dardi. Xan sulolasi boshlandi. U imperator U-Di davrida kuchaydi. Ammo soliqlar yana og'irlashdi. Avval \"qizil qoshlilar\", milodiy II asrda esa \"sariq ro'mollilar\" qo'zg'oldi. III asrda davlat uchga bo'lindi.",
+      "## Ixtirolar",
+      "Xitoyliklar iyeroglif yozuvini bambuk va shoyiga yozgan. Keyin arzon va qulay qog'ozni ixtiro qildi. Kompas janubni ko'rsatgan. Ular zilzila qaysi tomonda bo'lganini bildiradigan asbob ham yasagan."
+     ],
+     "terms": [
+      [
+       "Xunnlar",
+       "Xitoyning shimolidagi ko'chmanchi qabilalar"
+      ],
+      [
+       "Noib",
+       "hukmdor nomidan viloyatni boshqaruvchi"
+      ],
+      [
+       "Iyeroglif",
+       "so'z yoki bo'g'inni bildiruvchi belgi"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 221-yil",
+       "Xitoy birlashdi"
+      ],
+      [
+       "mil. avv. 206-yil",
+       "Sin davlati ag'darildi"
+      ],
+      [
+       "milodiy III asr",
+       "Xan davlati bo'linib ketdi"
+      ]
+     ],
+     "people": [
+      [
+       "Sin Shixuandi",
+       "Xitoyning birinchi imperatori"
+      ],
+      [
+       "Lyu Ban",
+       "Xan sulolasi asoschisi"
+      ],
+      [
+       "U-Di",
+       "Xan davlatining kuchli imperatori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sin Shixuandi Xitoyni 36 viloyatga bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Har biriga noib qo'ygan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buyuk devor dengiz qaroqchilaridan himoya uchun qurilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U xunnlardan himoya qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qog'oz Xitoyda ixtiro qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Undan oldin bambuk va shoyiga yozishgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Lyu Ban Sin sulolasini himoya qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U qo'zg'olon bilan Sin davlatini ag'dargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sin Shixuandi maqbarasi yonidan nima topildi?",
+       "options": [
+        "Piramida",
+        "Sfinks",
+        "Temir kema",
+        "Sopol askarlar"
+       ],
+       "answer": 3,
+       "explain": "Minglab haykal."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xitoy kompasi qaysi tomonni ko'rsatgan?",
+       "options": [
+        "Sharqni",
+        "Janubni",
+        "G'arbni",
+        "Yuqorini"
+       ],
+       "answer": 1,
+       "explain": "U qoshiqqa o'xshagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "II asrdagi yirik qo'zg'olon nomi nima?",
+       "options": [
+        "Sariq ro'mollilar",
+        "Yashil to'nlilar",
+        "Oq otlilar",
+        "Qora qalpoqlar"
+       ],
+       "answer": 0,
+       "explain": "Undan oldin \"qizil qoshlilar\" qo'zg'olgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xitoy qachon birlashtirildi?",
+       "options": [
+        "Mil. avv. 776-yil",
+        "Mil. avv. 221-yil",
+        "Milodiy 476-yil",
+        "Mil. avv. 330-yil"
+       ],
+       "answer": 1,
+       "explain": "Sin Shixuandi tomonidan."
+      }
+     ],
+     "pages": "72–74",
+     "id": "6-2017-18"
+    },
+    {
+     "n": 19,
+     "title": "O'zbekiston hududidagi ilk davlatlar",
+     "text": [
+      "## Qadimgi aholi",
+      "Miloddan avvalgi VII–VI asrlarda yurtimizda bir necha xalq yashagan. So'g'diylar Zarafshon va Qashqadaryo vodiylarida, xorazmliklar Amudaryoning quyi qismida edi. Baqtriyaliklar Surxon vohasi va unga qo'shni yerlarda yashagan. Yunonlar bu yurtlarni So'g'diyona, Xorasmiya va Baqtriana deb atagan.",
+      "## Ko'chmanchilar",
+      "Cho'l va dashtlarda massagetlar va saklar mol boqqan. Ular ot, tuya va qo'y yetishtirgan. Saklarning bir guruhi uchli kigiz qalpoq kiygan. Chorvadorlar teri va junni don va mevaga almashtirgan.",
+      "## Dehqonlar va hunarmandlar",
+      "Vohalarda yer kanallar orqali sug'orilgan. Ustalar sifatli sopol idish, temir va bronza buyumlar yasagan. Savdo rivojlanib, shaharlar kattalashgan.",
+      "## Ilk shaharlar",
+      "Afrosiyob, Yerqo'rg'on, Uzunqir, Qiziltepa va Ko'zaliqir — eng qadimgi shaharlarimiz. Ularning yoshi 2700 yilga yaqin. Shahar qalin devor va burjlar bilan o'ralgan. Ichida hokim qal'asi, uylar va ustaxonalar bo'lgan. Devordagi tor teshiklardan dushmanga o'q otilgan.",
+      "## Ilk davlatlar",
+      "Qadimgi Baqtriya miloddan avvalgi VII asrga oid yirik davlat hisoblanadi. So'g'd va Marg'iyona uning ta'sirida bo'lgan. Yana bir davlat Xorazmda tuzilgan. U qo'shni yerlarni ham birlashtirgan. Xorazmliklar mohir quruvchi va zargar bo'lgan. Ko'zaliqir uning katta markazlaridan biri edi."
+     ],
+     "terms": [
+      [
+       "Voha",
+       "cho'ldagi suvli, obod joy"
+      ],
+      [
+       "Shinak",
+       "devordagi o'q otiladigan tor teshik"
+      ],
+      [
+       "Massagetlar",
+       "Amudaryo bo'yi va cho'llardagi ko'chmanchi qabilalar"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. VII–VI asrlar",
+       "Baqtriya va Xorazm davlatlari, ilk shaharlar"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xorazm Amudaryoning quyi qismida joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "Yunonlar uni Xorasmiya degan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Massagetlar asosan sholi ekkan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular ko'chmanchi chorvador edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qadimgi shaharlar devor bilan o'ralgan.",
+       "answer": "To'g'ri",
+       "explain": "Devorlarda burjlar bor edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afrosiyob — hozirgi Xiva shahrining o'rni.",
+       "answer": "Noto'g'ri",
+       "explain": "U Samarqandda joylashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "So'g'diylar qayerda yashagan?",
+       "options": [
+        "Orol bo'yida",
+        "Pomirda",
+        "Nil vodiysida",
+        "Zarafshon va Qashqadaryo vodiylarida"
+       ],
+       "answer": 3,
+       "explain": "Yurtlari So'g'diyona deyilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ko'zaliqir qayerda?",
+       "options": [
+        "Surxondaryoda",
+        "Xorazmda",
+        "Farg'onada",
+        "Toshkentda"
+       ],
+       "answer": 1,
+       "explain": "Qalin devorli qal'a."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Uchli qalpoq kiygan xalq qaysi?",
+       "options": [
+        "Saklar",
+        "Baqtriyaliklar",
+        "So'g'diylar",
+        "Yunonlar"
+       ],
+       "answer": 0,
+       "explain": "Ularning bir guruhi shunday kiyingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "So'g'd va Marg'iyona qaysi davlat ta'sirida edi?",
+       "options": [
+        "Misr",
+        "Bobil",
+        "Xitoy",
+        "Baqtriya"
+       ],
+       "answer": 3,
+       "explain": "Miloddan avvalgi VII asrda."
+      }
+     ],
+     "pages": "75–79",
+     "id": "6-2017-19"
+    },
+    {
+     "n": 20,
+     "title": "Zardushtiylik",
+     "text": [
+      "## Zardusht kim edi?",
+      "Zardushtiylik — O'rta Osiyo va Eronda keng tarqalgan qadimgi din. Asoschisi Zardusht hisoblanadi. Yunonlar uni Zoroastr deb atagan. U miloddan avvalgi I ming yillik boshida yoki undan ham oldin yashagan. Rivoyatga ko'ra, 30 yoshida unga xudo Ahuramazda ko'rinib, ezgulikni tarqatishni buyurgan.",
+      "## Asosiy g'oya",
+      "Zardushtiylikka ko'ra, dunyoda yaxshilik va yomonlik kurashadi. Ahuramazda — yaxshilik xudosi, Ahriman — yovuzlik ruhi. Inson o'z yo'lini o'zi tanlaydi. Uning vazifasi uchta: ezgu fikr, ezgu so'z va ezgu amal. Yolg'on gapirish va va'dani buzish katta gunoh sanalgan.",
+      "## \"Avesto\"",
+      "Bu zardushtiylarning muqaddas kitobi. Dastlab kohinlar matnlarni yod olib, og'zaki o'rgatgan. Keyin ular yozib olindi va 21 kitobga jamlandi. Izohlari \"Zand\" deyiladi. Fransuz olimi Anketil Dyuperron \"Avesto\"ni Yevropa tiliga birinchi bo'lib tarjima qilgan.",
+      "## Boshqa xudolar",
+      "Mitra quyosh va yorug'lik xudosi edi. Anaxita suv va hosildorlik ilohasi hisoblangan. Olov, suv, yer va havo muqaddas edi. Marosimlar olov yonida o'tkazilgan.",
+      "## Dafn odati",
+      "Yer, suv va olovni bulg'amaslik kerak edi. Shuning uchun marhum darhol ko'milmagan va yoqilmagan. Jasad tepalikka qo'yilgan. Keyin tozalangan suyaklar ossuariy degan sopol quticha ichida saqlangan. Bunday qutichalar O'zbekistonda ko'p topilgan."
+     ],
+     "terms": [
+      [
+       "Ossuariy",
+       "suyaklar saqlanadigan sopol quticha"
+      ],
+      [
+       "Zand",
+       "\"Avesto\"ga yozilgan izoh"
+      ],
+      [
+       "Ahuramazda",
+       "zardushtiylikdagi oliy xudo"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. I ming yillik",
+       "zardushtiylik keng tarqaldi"
+      ]
+     ],
+     "people": [
+      [
+       "Zardusht",
+       "zardushtiylik asoschisi"
+      ],
+      [
+       "Anketil Dyuperron",
+       "\"Avesto\" tarjimoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Avesto\" — zardushtiylarning muqaddas kitobi.",
+       "answer": "To'g'ri",
+       "explain": "Unga yozilgan izohlar \"Zand\" deyiladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ahriman yaxshilik xudosi hisoblangan.",
+       "answer": "Noto'g'ri",
+       "explain": "U yovuzlik ruhi, Ahuramazda esa yaxshilik xudosi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Zardushtiylar olovni muqaddas bilgan.",
+       "answer": "To'g'ri",
+       "explain": "Marosimlar olov yonida o'tgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Marhumlarni olovda yoqish buyurilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Olovni bulg'amaslik uchun bu taqiqlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ossuariy nima?",
+       "options": [
+        "Ibodat kiyimi",
+        "Suyak saqlanadigan sopol quticha",
+        "Muqaddas daryo",
+        "Olov idishi"
+       ],
+       "answer": 1,
+       "explain": "O'zbekistonda ko'p topilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Anaxita nimaning ilohasi?",
+       "options": [
+        "Suv va hosildorlikning",
+        "Urushning",
+        "Savdoning",
+        "O'limning"
+       ],
+       "answer": 0,
+       "explain": "Mitra esa quyosh xudosi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zardushtiylikning uch asosiy talabi qaysi?",
+       "options": [
+        "Ezgu fikr, so'z va amal",
+        "Boylik, kuch, shon-shuhrat",
+        "Ov, urush, savdo",
+        "Sukut, uyqu, sayohat"
+       ],
+       "answer": 0,
+       "explain": "Inson yaxshilikni tanlashi kerak."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yunonlar Zardushtni qanday atagan?",
+       "options": [
+        "Zoroastr",
+        "Gerodot",
+        "Zevs",
+        "Strabon"
+       ],
+       "answer": 0,
+       "explain": "Ular uni donishmand deb bilgan."
+      }
+     ],
+     "pages": "80–83",
+     "id": "6-2017-20"
+    }
+   ]
+  },
+  {
+   "title": "III bo'lim. Qadimgi Yunoniston",
+   "topics": [
+    {
+     "n": 21,
+     "title": "Antik tarixning boshlanishi",
+     "text": [
+      "## Tog'lar va dengiz yurti",
+      "Qadimgi Yunoniston Bolqon yarimorolining janubida va yaqin orollarda joylashgan. Yerning katta qismi tog'. Eng baland tog'i — Olimp. Unumdor yer kam bo'lgani uchun odamlar vodiylarda dehqonchilik qilgan, tog'larda echki va qo'y boqqan.",
+      "## Krit sivilizatsiyasi",
+      "Miloddan avvalgi II ming yillikda Krit orolida ilk shaharlar paydo bo'ldi. Eng mashhuri Knoss edi. Afsonaviy podsho Minos nomidan bu madaniyat Minoy sivilizatsiyasi deyiladi. Kuchli zilzila va vulqon unga katta zarar yetkazdi. Keyin orolni materikdan kelgan axeylar egalladi.",
+      "## Miken davlati",
+      "Axeylar janubiy Yunonistonda Miken kabi qal'a-shaharlar qurgan. Ular jangovar xalq edi. Miloddan avvalgi 1200-yillar atrofida bu davlatlar quladi. Shundan keyin janubga doriy qabilalari keldi. Ular Sparta davlatiga asos soldi.",
+      "## Dengizchilar",
+      "Orollar ko'p, qirg'oqlar qulay edi. Shu tufayli yunonlar yaxshi dengizchiga aylandi. Avval ular adashmaslik uchun qirg'oqni ko'zdan qochirmay suzgan. Keyin yelkanli kemada Misr va Qora dengizgacha bordi.",
+      "## Nega muhim?",
+      "Dengiz yunonlarni Sharqning qadimgi xalqlari bilan bog'ladi. Ular u yerdan ko'p bilim va hunar o'rgandi. Yunonlar odamlar yashaydigan butun dunyoni Oykumena deb atagan. Yunoniston va Rim tarixi birgalikda antik tarix deyiladi."
+     ],
+     "terms": [
+      [
+       "Antik",
+       "Qadimgi Yunoniston va Rimga oid"
+      ],
+      [
+       "Axeylar",
+       "Miken davlatini qurgan yunon qabilalari"
+      ],
+      [
+       "Oykumena",
+       "odamlar yashaydigan dunyo"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. II ming yillik",
+       "Krit va Miken davlatlari"
+      ],
+      [
+       "mil. avv. 1200-yillar",
+       "Miken davlatlarining qulashi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Knoss shahri Krit orolida bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "U Minoy sivilizatsiyasi markazi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yunonistonda unumdor tekisliklar juda ko'p.",
+       "answer": "Noto'g'ri",
+       "explain": "Yerning katta qismi tog'."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Doriylar Sparta davlatiga asos solgan.",
+       "answer": "To'g'ri",
+       "explain": "Ular shimoldan kelgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Oykumena — yunonlarning bosh xudosi.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu odamlar yashaydigan dunyo degani."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yunonistonning eng baland tog'i qaysi?",
+       "options": [
+        "Himolay",
+        "Olimp",
+        "Vezuviy",
+        "Boysun"
+       ],
+       "answer": 1,
+       "explain": "Xudolar shu yerda yashaydi deb ishonilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Minoy sivilizatsiyasi kimning nomidan olingan?",
+       "options": [
+        "Shoir Gomer",
+        "Xudo Zevs",
+        "Haykaltarosh Miron",
+        "Podsho Minos"
+       ],
+       "answer": 3,
+       "explain": "U afsonaviy podsho."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Krit orolini kimlar egalladi?",
+       "options": [
+        "Forslar",
+        "Rimliklar",
+        "Axeylar",
+        "Misrliklar"
+       ],
+       "answer": 2,
+       "explain": "Ular Mikenni ham qurgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nega yunonlar dengizchi bo'ldi?",
+       "options": [
+        "Tog'lar yo'q edi",
+        "Podsho majbur qildi",
+        "Orol va qulay qirg'oqlar ko'p edi",
+        "Daryolar katta edi"
+       ],
+       "answer": 2,
+       "explain": "Ular Misrgacha suzib borgan."
+      }
+     ],
+     "pages": "84–85",
+     "id": "6-2017-21"
+    },
+    {
+     "n": 22,
+     "title": "Qadimgi Yunonistonning yuksalishi",
+     "text": [
+      "## Polis nima?",
+      "Yunonlar yagona davlat tuzmagan. Har bir shahar atrofidagi yerlari bilan mustaqil edi. Bunday shahar-davlat polis deyiladi. Har bir polisning o'z qo'shini va qonuni bor edi. Og'ir qurolli piyoda askar goplit deb atalgan. Goplitlar zich qatorda turib jang qilgan. Bu saf falanga deyiladi.",
+      "## Afina",
+      "Afina Attika viloyatida joylashgan. Shahar Akropol qal'asi atrofida o'sgan. Aholi fuqarolar, meteklar va qullarga bo'lingan. Meteklar boshqa joydan ko'chib kelgan ozod odamlar edi. Faqat ota-onasi afinalik bo'lgan erkak fuqaro sanalgan. Kumush konlari va Pirey porti shaharga katta daromad bergan.",
+      "## Afinada ta'lim",
+      "O'g'il bolalar yetti yoshdan yozish va hisobni o'rgangan. Ular mumli taxtachaga tayoqcha bilan yozgan. Boylarning bolalari palestrada gimnastika, she'r va musiqa bilan ham shug'ullangan. Haykaltarosh Mironning \"Disk uloqtiruvchi\" asari kuchli va chiroyli yigitni ko'rsatadi.",
+      "## Sparta",
+      "Sparta harbiy lagerga o'xshardi. Yerda ilotlar — qaram qilingan mahalliy aholi ishlagan. Spartaliklar faqat jangchi bo'lgan. Savdo va san'at kam rivojlangan. Perieklar ozod edi, lekin siyosiy huquqi yo'q edi.",
+      "## Sparta tarbiyasi",
+      "O'g'il bolalar oiladan alohida, qattiq sharoitda tarbiyalangan. Ular och va sovuqqa chidashni, jang qilishni o'rgangan. Yigirma yoshda yigitlar qo'shinga olingan."
+     ],
+     "terms": [
+      [
+       "Polis",
+       "yunon shahar-davlati"
+      ],
+      [
+       "Goplit",
+       "og'ir qurolli piyoda askar"
+      ],
+      [
+       "Palestra",
+       "yunonlarning gimnastika maktabi"
+      ],
+      [
+       "Ilot",
+       "Spartadagi qaram dehqon"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Miron",
+       "yunon haykaltaroshi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Polis — mustaqil shahar-davlat.",
+       "answer": "To'g'ri",
+       "explain": "Uning o'z qo'shini va qonuni bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afinadagi meteklar to'liq fuqaro edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular ozod, lekin fuqarolik huquqi yo'q ko'chib kelganlar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Spartaliklar asosan savdogar bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular faqat jangchi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Falanga — zich jangovar saf.",
+       "answer": "To'g'ri",
+       "explain": "Unda goplitlar turgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Spartada yerda kimlar ishlagan?",
+       "options": [
+        "Goplitlar",
+        "Pedagoglar",
+        "Strateglar",
+        "Ilotlar"
+       ],
+       "answer": 3,
+       "explain": "Ular davlatga qaram edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Disk uloqtiruvchi\" haykalini kim yasagan?",
+       "options": [
+        "Miron",
+        "Fidiy",
+        "Solon",
+        "Perikl"
+       ],
+       "answer": 0,
+       "explain": "U chiroyli sportchi yigitni tasvirlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Afinaning asosiy porti qaysi?",
+       "options": [
+        "Knoss",
+        "Miken",
+        "Olviya",
+        "Pirey"
+       ],
+       "answer": 3,
+       "explain": "U yerga tovar va qullar kelgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Akropol so'zi nimani bildiradi?",
+       "options": [
+        "Katta bozor",
+        "Dengiz bo'yi",
+        "Harbiy maktab",
+        "Yuqori shahar"
+       ],
+       "answer": 3,
+       "explain": "Bu tepalikdagi qal'a."
+      }
+     ],
+     "pages": "86–90",
+     "id": "6-2017-22"
+    },
+    {
+     "n": 23,
+     "title": "Yunon koloniyalari",
+     "text": [
+      "## Nega odamlar ketdi?",
+      "Yunonistonda yer kam, aholi esa ko'payib borardi. Ko'p dehqon qarzga botib, yeridan ayrilgan. Ular baxtini boshqa yurtlardan izlashga majbur bo'ldi. Savdogarlar ham yangi bozor va don qidirgan.",
+      "## Yo'lga chiqish",
+      "Ketishdan oldin odamlar xudolarga qurbonlik qilgan. Ular o'zi bilan ona shahrining muqaddas olovini olgan. Bu olov vatan ramzi edi. Yangi joyda shu olovdan o'choq yoqilgan.",
+      "## Yangi shaharlar",
+      "Miloddan avvalgi VIII–VI asrlar Buyuk yunon koloniyalashtirishi davri deyiladi. Yunonlar Sitsiliya, janubiy Italiya va Qora dengiz sohillariga joylashdi. Olviya, Xersones va Pantikapey shunday paydo bo'ldi. Koloniya — boshqa yurtdagi ko'chib borganlar shahri. Uning o'z qonuni, qo'shini va tangasi bo'lgan. Lekin ona shahar bilan aloqa uzilmagan.",
+      "## Ellinlar",
+      "Uzoqda yashasa ham, yunonlar o'zini bitta xalq deb bilgan. Ular o'zini ellin, vatanini Ellada deb atagan. Tili boshqa xalqlarni esa \"varvar\" degan.",
+      "## Foydasi",
+      "Koloniyalardan Yunonistonga don, metall va qullar keltirilgan. Yunon shaharlaridan vino, zaytun moyi va idishlar olib borilgan. Savdo va hunarmandchilik gullagan. Yunonlar boshqa xalqlardan ham ko'p narsa o'rgandi. Masalan, Finikiya alifbosini olib, unga unli harflarni qo'shdi. Shunday qilib 24 harfli yunon alifbosi yaratildi. Bugungi ko'p alifbolar shundan kelib chiqqan."
+     ],
+     "terms": [
+      [
+       "Koloniya",
+       "boshqa yurtda ko'chib borganlar qurgan shahar"
+      ],
+      [
+       "Ellin",
+       "yunonlarning o'ziga bergan nomi"
+      ],
+      [
+       "Varvar",
+       "yunonlar boshqa tilli xalqlarni shunday atagan"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. VIII–VI asrlar",
+       "Buyuk yunon koloniyalashtirishi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Yer yetishmasligi odamlarni ko'chishga majbur qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Ko'plar qarzga ham botgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yunonlar o'zini varvar deb atagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular o'zini ellin degan, boshqalarni varvar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xersones Qora dengiz sohilida bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Olviya va Pantikapey ham."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Koloniyalar ona shahar bilan aloqani darhol uzgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Savdo va aloqa davom etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ko'chuvchilar vatan ramzi sifatida nima olgan?",
+       "options": [
+        "Tosh",
+        "Suv",
+        "Bayroq",
+        "Olov"
+       ],
+       "answer": 3,
+       "explain": "Yangi joyda o'choq yoqishgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yunonlar vatanini qanday atagan?",
+       "options": [
+        "Attika",
+        "Oykumena",
+        "Pirey",
+        "Ellada"
+       ],
+       "answer": 3,
+       "explain": "O'zlarini esa ellinlar deyishgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yunon alifbosi qaysi alifboga asoslangan?",
+       "options": [
+        "Xitoy",
+        "Misr",
+        "Hind",
+        "Finikiya"
+       ],
+       "answer": 3,
+       "explain": "Unli harflar qo'shilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Koloniyalardan Yunonistonga nima keltirilgan?",
+       "options": [
+        "Zaytun moyi",
+        "Don",
+        "Vino",
+        "Marmar haykal"
+       ],
+       "answer": 1,
+       "explain": "Metall va qullar ham."
+      }
+     ],
+     "pages": "91–92",
+     "id": "6-2017-23"
+    },
+    {
+     "n": 24,
+     "title": "Afinada demokratiya",
+     "text": [
+      "## Agora",
+      "Afinaning markaziy maydoni agora deyilgan. Bu yerda savdo qilingan, yangiliklar aytilgan, fuqarolar yig'ilgan. Avval shaharni zodagonlar boshqargan. Oddiy xalq — demos esa norozi edi.",
+      "## Drakont qonunlari",
+      "Miloddan avvalgi 621-yilda Drakont Afinaning ilk yozma qonunlarini tuzdi. Ular juda qattiq bo'lgan: kichik o'g'irlik uchun ham o'lim jazosi berilgan. Odamlar bu qonunlar qon bilan yozilgan deb aytishgan.",
+      "## Solon islohotlari",
+      "594-yilda donishmand Solon hokimiyatga saylandi. U dehqonlarning qarzini kechdi va qarz uchun qul qilishni taqiqladi. Oddiy odamlar ham Xalq majlisida qatnasha boshladi. Bu demokratiyaga yo'l ochdi. Demokratiya \"xalq hokimiyati\" degani.",
+      "## Davlat qanday boshqarilgan?",
+      "Asosiy qarorlarni Xalq majlisi ovoz berib qabul qilgan. Unda katta yoshli erkak fuqarolar qatnashgan. Kundalik ishlarni keyinroq tuzilgan Beshyuzlar kengashi bajargan. Xalq sudi nizolarni ko'rgan. Qo'shinga strateglar boshchilik qilgan. Ammo ayollar, meteklar va qullar ovoz bera olmagan.",
+      "## Perikl davri",
+      "Perikl miloddan avvalgi 443–429-yillarda har yili strateg etib saylangan. U davlat lavozimlari uchun maosh joriy qildi. Shunda kambag'allar ham davlat ishida qatnasha oldi. Akropolda Parfenon ibodatxonasi qurildi. Afina eng boy va kuchli polisga aylandi."
+     ],
+     "terms": [
+      [
+       "Demos",
+       "oddiy xalq"
+      ],
+      [
+       "Aristokratiya",
+       "zodagonlar hokimiyati"
+      ],
+      [
+       "Strateg",
+       "Afinada harbiy boshliq"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 621-yil",
+       "Drakont qonunlari"
+      ],
+      [
+       "mil. avv. 594-yil",
+       "Solon islohotlari"
+      ],
+      [
+       "mil. avv. 443–429-yillar",
+       "Perikl davri"
+      ]
+     ],
+     "people": [
+      [
+       "Solon",
+       "Afinadagi islohotchi"
+      ],
+      [
+       "Perikl",
+       "Afina strategi"
+      ],
+      [
+       "Drakont",
+       "ilk yozma qonunlar muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Demokratiya \"xalq hokimiyati\" degani.",
+       "answer": "To'g'ri",
+       "explain": "\"Demos\" — xalq, \"kratos\" — hokimiyat."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afinada ayollar ham ovoz bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Faqat erkak fuqarolar ovoz bergan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Solon qarz uchun qul qilishni taqiqlagan.",
+       "answer": "To'g'ri",
+       "explain": "Dehqonlarning qarzi ham kechilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Drakont qonunlari juda yumshoq edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Kichik ayb uchun ham o'lim jazosi berilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Parfenon kimning davrida qurildi?",
+       "options": [
+        "Periklning",
+        "Drakontning",
+        "Solonning",
+        "Leonidning"
+       ],
+       "answer": 0,
+       "explain": "U Akropolda joylashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'shinga kim boshchilik qilgan?",
+       "options": [
+        "Metek",
+        "Strateg",
+        "Pedagog",
+        "Kohin"
+       ],
+       "answer": 1,
+       "explain": "Perikl ko'p marta strateg bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Agora nima?",
+       "options": [
+        "Markaziy maydon",
+        "Qal'a",
+        "Port",
+        "Kema"
+       ],
+       "answer": 0,
+       "explain": "Savdo va yig'ilishlar joyi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Perikl lavozimlarga nimani joriy qildi?",
+       "options": [
+        "Soliq",
+        "Maosh",
+        "Harbiy xizmat",
+        "Jarima"
+       ],
+       "answer": 1,
+       "explain": "Kambag'allar ham qatnasha oldi."
+      }
+     ],
+     "pages": "93–97",
+     "id": "6-2017-24"
+    },
+    {
+     "n": 25,
+     "title": "Yunon-fors urushlari",
+     "text": [
+      "## \"Yer va suv\" talabi",
+      "Miloddan avvalgi V asr boshida forslar Kichik Osiyodagi yunon shaharlarini bo'ysundirgan edi. Shoh Doro I Yunonistonga elchilar yuborib, \"yer va suv\", ya'ni itoat talab qildi. Afina va Sparta rad etdi.",
+      "## Marafon jangi",
+      "490-yilda fors qo'shini Marafon tekisligiga tushdi. Afinaliklar kam edi, lekin zich falanga bilan hujum qilib, yengdi. Rivoyatga ko'ra, bir chopar Afinaga yugurib borib, g'alabani aytgan va yiqilib o'lgan. Hozirgi marafon yugurishi shundan olingan.",
+      "## Fermopil",
+      "480-yilda Doroning o'g'li Kserks ulkan qo'shin bilan keldi. Sparta podshosi Leonid tor Fermopil darasini to'sdi. Bir sotqin forslarga aylanma yo'lni ko'rsatdi. Leonid ko'pchilik yunonlarni qaytarib yubordi. O'zi 300 spartalik va boshqa fidoyilar bilan oxirigacha jang qilib halok bo'ldi.",
+      "## Salamin va Plateya",
+      "Forslar Afinani egallab, yoqib yubordi. Shu yili tor Salamin bo'g'ozida dengiz jangi bo'ldi. Yunonlarning triyera degan kemalari yengil va chaqqon edi. Forslarning katta floti tor joyda burila olmay, yengildi. 479-yilda yunonlar Plateya yonida ham g'alaba qozondi.",
+      "## G'alaba sababi",
+      "Yunonlar o'z yurtini himoya qilgan va birlashgan edi. Urushdan keyin Afina kuchli dengiz davlatiga aylandi va fan hamda san'at gullab-yashnadi."
+     ],
+     "terms": [
+      [
+       "Triyera",
+       "uch qator eshkakli harbiy kema"
+      ],
+      [
+       "Dara",
+       "tog'lar orasidagi tor yo'l"
+      ],
+      [
+       "Marafon",
+       "jang bo'lgan joy; undan uzoq masofaga yugurish nomi olingan"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 490-yil",
+       "Marafon jangi"
+      ],
+      [
+       "mil. avv. 480-yil",
+       "Fermopil va Salamin janglari"
+      ],
+      [
+       "mil. avv. 479-yil",
+       "Plateya jangi"
+      ]
+     ],
+     "people": [
+      [
+       "Leonid",
+       "Sparta podshosi"
+      ],
+      [
+       "Kserks",
+       "fors shohi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Marafon jangida yunonlar yengdi.",
+       "answer": "To'g'ri",
+       "explain": "Miloddan avvalgi 490-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Leonid Afina podshosi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U Sparta podshosi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Salamin jangi dengizda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Tor bo'g'ozda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afina va Sparta forslarning talabini qabul qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular rad etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "480-yilda fors qo'shinini kim boshlab kelgan?",
+       "options": [
+        "Doro I",
+        "Kir II",
+        "Kambiz II",
+        "Kserks"
+       ],
+       "answer": 3,
+       "explain": "U Doro I ning o'g'li."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Triyera nima?",
+       "options": [
+        "Uzun nayza",
+        "Chaqqon harbiy kema",
+        "Tog' darasi",
+        "Zich saf"
+       ],
+       "answer": 1,
+       "explain": "Salaminda g'alaba keltirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Elchilar so'ragan \"yer va suv\" nimani bildirgan?",
+       "options": [
+        "Savdoni",
+        "Itoat etishni",
+        "Yordamni",
+        "Sovg'ani"
+       ],
+       "answer": 1,
+       "explain": "Doro I bo'ysunishni talab qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "479-yilgi g'alaba qayerda bo'ldi?",
+       "options": [
+        "Marafonda",
+        "Fermopilda",
+        "Troyada",
+        "Plateyada"
+       ],
+       "answer": 3,
+       "explain": "Bu quruqlikdagi jang edi."
+      }
+     ],
+     "pages": "98–101",
+     "id": "6-2017-25"
+    },
+    {
+     "n": 26,
+     "title": "Yunonistonning Makedoniya tomonidan bosib olinishi",
+     "text": [
+      "## Zaiflashgan polislar",
+      "Forslar ustidan g'alabadan keyin yunon shaharlari birlasha olmadi. Afina, Sparta va Fiva bir-biri bilan uzoq urushdi. Bu urushlar hammasini holdan toydirdi. Shimoldagi Makedoniya esa kuchayib borardi.",
+      "## Filipp II qo'shini",
+      "Makedoniya podshosi Filipp II kuchli qo'shin tuzdi. Piyodalar 16 qatorli zich falangada turgan. Ularning nayzasi juda uzun edi. Qanotlarni otliqlar himoya qilgan. Bunday qo'shinni to'xtatish qiyin bo'lgan.",
+      "## Demosfen",
+      "Afinalik notiq Demosfen xavfni erta sezdi. U shaharma-shahar yurib, odamlarni birlashishga chaqirdi. Yoshligida u past ovozda gapirar va duduqlanardi. Dengiz bo'yida mashq qilib, mashhur notiqqa aylangan. Uning chaqirig'i bilan Afina va Fiva ittifoq tuzdi.",
+      "## Xeroniya jangi",
+      "Miloddan avvalgi 338-yilda Xeroniya yonida katta jang bo'ldi. Avval yunonlar ustun keldi va dushmanni quva boshladi. Natijada ularning safi bo'linib qoldi. Shu payt Filippning o'g'li Aleksandr otliqlar bilan zarba berdi. Yunonlar yengildi va mustaqilligini yo'qotdi.",
+      "## Korinf ittifoqi",
+      "337-yilda Filipp II Korinfda yunon shaharlari vakillarini yig'di. Faqat Sparta kelmadi. Shaharlar o'zaro urushmaslikka va forslarga qarshi birga yurishga kelishdi. Ammo tez orada Filipp o'ldirildi. Taxtga 20 yoshli Aleksandr chiqdi va otasining rejasini amalga oshirdi."
+     ],
+     "terms": [
+      [
+       "Notiq",
+       "ta'sirli nutq so'zlaydigan odam"
+      ],
+      [
+       "Falanga",
+       "piyodalarning zich jangovar safi"
+      ],
+      [
+       "Ittifoq",
+       "bir maqsadda birlashgan davlatlar"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 338-yil",
+       "Xeroniya jangi"
+      ],
+      [
+       "mil. avv. 337-yil",
+       "Korinf ittifoqi"
+      ]
+     ],
+     "people": [
+      [
+       "Filipp II",
+       "Makedoniya podshosi"
+      ],
+      [
+       "Demosfen",
+       "Afina notig'i"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Demosfen yunonlarni birlashishga chaqirgan.",
+       "answer": "To'g'ri",
+       "explain": "U mashhur notiq edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xeroniya jangida yunonlar g'olib chiqdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Makedonlar g'olib chiqdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Makedon falangasi 16 qatordan iborat edi.",
+       "answer": "To'g'ri",
+       "explain": "Qanotlarini otliqlar himoya qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sparta Korinf ittifoqiga qo'shilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Faqat Sparta qo'shilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xeroniyada otliqlarga kim boshchilik qildi?",
+       "options": [
+        "Demosfen",
+        "Leonid",
+        "Aleksandr",
+        "Perikl"
+       ],
+       "answer": 2,
+       "explain": "U Filipp II ning o'g'li."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nega yunon polislari zaiflashdi?",
+       "options": [
+        "O'zaro urushlar tufayli",
+        "Zilzila tufayli",
+        "Savdo ko'paygani uchun",
+        "Aholi ko'chib ketgani uchun"
+       ],
+       "answer": 0,
+       "explain": "Afina, Sparta va Fiva urishgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Korinfda shaharlar kimga qarshi yurishga kelishdi?",
+       "options": [
+        "Rimliklarga",
+        "Misrliklarga",
+        "Forslarga",
+        "Xunnlarga"
+       ],
+       "answer": 2,
+       "explain": "Miloddan avvalgi 337-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Filipp II qaysi davlat podshosi edi?",
+       "options": [
+        "Sparta",
+        "Fors",
+        "Troya",
+        "Makedoniya"
+       ],
+       "answer": 3,
+       "explain": "U Yunonistonning shimolida joylashgan."
+      }
+     ],
+     "pages": "102–103",
+     "id": "6-2017-26"
+    },
+    {
+     "n": 27,
+     "title": "Fuqaro tarbiyasi",
+     "text": [
+      "## Vatan himoyachisi",
+      "Yunonlar bolani yaxshi fuqaro qilib tarbiyalashni muhim deb bilgan. U bilimli, kuchli va jasur bo'lishi kerak edi. Bolalar she'r, musiqa va sport bilan shug'ullangan. Yigitlar esa ikki yil harbiy ta'lim olgan. Birinchi yili safda yurish va chidamlilikni mashq qilgan. Ikkinchi yili chegara qal'alarida yoki portda xizmat qilgan.",
+      "## Gerakl — namuna",
+      "Afsonaviy qahramon Gerakl kuch va mardlik timsoli edi. Uning sher bilan jangi ko'p haykal va rasmlarda tasvirlangan. Haykaltaroshlar odam tanasining go'zalligi va kuchini ko'rsatishga uringan.",
+      "## Olimpiya o'yinlari",
+      "Birinchi o'yinlar miloddan avvalgi 776-yilda o'tgan. Ular Peloponnesdagi Olimpiya shahrida har to'rt yilda bir marta o'tkazilgan. Bayram Zevsga bag'ishlangan. O'yinlar paytida urushlar to'xtatilgan. Yunonlar yillarni ham o'yinlarga qarab hisoblagan.",
+      "## Musobaqalar",
+      "Asosiy musobaqa beshkurash edi: yugurish, sakrash, kurash, disk va nayza uloqtirish. Ot va arava poygalari ham bo'lgan. Faqat ozod yunon erkaklari qatnashgan. G'olibga zaytun novdasidan gulchambar kiydirilgan. Uch marta yutgan sportchi o'z haykalini qo'ydirishi mumkin edi.",
+      "## To'xtashi va qaytishi",
+      "Xristianlik tarqalgach, butparastlik bayramlari taqiqlandi. O'yinlar 394-yil atrofida to'xtadi. Ular 1896-yilda Afinada qayta tiklandi va bugun butun dunyoni birlashtiradi."
+     ],
+     "terms": [
+      [
+       "Beshkurash",
+       "besh turdan iborat sport musobaqasi"
+      ],
+      [
+       "Olimpiada",
+       "ikki o'yin orasidagi to'rt yillik muddat; hozir o'yinlarning o'zi"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 776-yil",
+       "birinchi Olimpiya o'yinlari"
+      ],
+      [
+       "milodiy 394-yil",
+       "o'yinlar to'xtadi"
+      ],
+      [
+       "1896-yil",
+       "o'yinlar tiklandi"
+      ]
+     ],
+     "people": [
+      [
+       "Gerakl",
+       "yunon afsonalaridagi kuchli qahramon"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Birinchi Olimpiya o'yinlari miloddan avvalgi 776-yilda o'tgan.",
+       "answer": "To'g'ri",
+       "explain": "Ular Zevsga bag'ishlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'yinlarda qullar ham qatnashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Faqat ozod yunon erkaklari qatnashgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'yinlar paytida urushlar to'xtatilgan.",
+       "answer": "To'g'ri",
+       "explain": "Sportchilar xavfsiz kelishi kerak edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'yinlar har yili o'tkazilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Har to'rt yilda bir marta."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "G'olibga nima berilgan?",
+       "options": [
+        "Oltin medal",
+        "Yer",
+        "Zaytun gulchambari",
+        "Kema"
+       ],
+       "answer": 2,
+       "explain": "Medal hozirgi o'yinlarda beriladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Beshkurashga nima kirmagan?",
+       "options": [
+        "Yugurish",
+        "Disk uloqtirish",
+        "Kurash",
+        "Suzish"
+       ],
+       "answer": 3,
+       "explain": "Sakrash va nayza uloqtirish ham kirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Olimpiya o'yinlari qachon tiklandi?",
+       "options": [
+        "1936-yil",
+        "1896-yil",
+        "1796-yil",
+        "1996-yil"
+       ],
+       "answer": 1,
+       "explain": "Birinchisi Afinada o'tdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yigitlarning harbiy ta'limi necha yil davom etgan?",
+       "options": [
+        "O'n yil",
+        "Ikki yil",
+        "Bir oy",
+        "Yetti yil"
+       ],
+       "answer": 1,
+       "explain": "Ikkinchi yili qal'ada yoki portda xizmat qilishgan."
+      }
+     ],
+     "pages": "104–106",
+     "id": "6-2017-27"
+    },
+    {
+     "n": 28,
+     "title": "Qadimgi Yunoniston madaniyati",
+     "text": [
+      "## Troya urushi",
+      "Gomerning \"Iliada\" dostoni Troya urushi haqida. Rivoyatga ko'ra, shahzoda Paris Sparta malikasi Yelenani olib qochgan. Yunonlar Troyani o'n yil qamal qilgan. Oxirida ular ichi bo'sh yog'och ot yasab, ichiga askar yashirgan. Troyaliklar otni shaharga olib kirgan. Kechasi askarlar darvozani ochgan.",
+      "## Iboralar",
+      "\"Troya oti\" — yashirin xavfli sovg'a degani. Qahramon Axillesning faqat tovoni himoyasiz edi. Shuning uchun \"Axilles tovoni\" odamning zaif joyini bildiradi. \"Odisseya\" dostoni esa Odisseyning uyga qaytish sarguzashtlari haqida. XIX asrda Genrix Shliman qazishma qilib, Troya xarobalarini topdi.",
+      "## Teatr",
+      "Teatr Yunonistonda tug'ilgan. Tomosha bayramlarda ertalabdan kechgacha davom etgan. Hamma rolni niqob kiygan erkaklar o'ynagan. Kambag'allarga chipta uchun pul berilgan. Sofokl \"Shoh Edip\" kabi tragediyalarni yozgan. Aristofan kulgili komediyalari bilan mashhur.",
+      "## Haykaltaroshlik",
+      "Haykallar maydon, ibodatxona va stadionlarni bezagan. Eng buyuk usta Fidiy edi. Uning Olimpiyadagi Zevs haykali dunyoning yetti mo'jizasidan biri hisoblangan.",
+      "## Parfenon",
+      "Afina Akropolidagi marmar Parfenon iloha Afinaga atalgan. Qurilish ishlarini Fidiy kuzatgan. Uning ustunlari hozir ham turibdi. Quyosh nuri o'zgarsa, marmar ham turli rangda ko'rinadi."
+     ],
+     "terms": [
+      [
+       "Tragediya",
+       "fojiali yakunlanadigan asar"
+      ],
+      [
+       "Komediya",
+       "kulgili asar"
+      ],
+      [
+       "Doston",
+       "qahramonlar haqidagi katta she'riy asar"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Gomer",
+       "\"Iliada\" va \"Odisseya\" muallifi"
+      ],
+      [
+       "Fidiy",
+       "buyuk yunon haykaltaroshi"
+      ],
+      [
+       "Sofokl",
+       "tragediyalar muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Iliada\"ni Gomer yozgan deb hisoblanadi.",
+       "answer": "To'g'ri",
+       "explain": "U Troya urushi haqida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yunon teatrida ayollar bosh rol o'ynagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Hamma rolni erkaklar o'ynagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Aristofan komediyalar yozgan.",
+       "answer": "To'g'ri",
+       "explain": "Sofokl esa tragediyalar yozgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Parfenon Zevsga atalgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U iloha Afinaga atalgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Axilles tovoni\" nimani bildiradi?",
+       "options": [
+        "Katta kuchni",
+        "Tez yugurishni",
+        "Zaif joyni",
+        "Sovg'ani"
+       ],
+       "answer": 2,
+       "explain": "Axillesning faqat tovoni himoyasiz edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Troya xarobalarini kim topdi?",
+       "options": [
+        "Shampolyon",
+        "Genrix Shliman",
+        "Fidiy",
+        "Gerodot"
+       ],
+       "answer": 1,
+       "explain": "XIX asrda, hozirgi Turkiyada."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zevs haykalini kim yasagan?",
+       "options": [
+        "Fidiy",
+        "Miron",
+        "Sofokl",
+        "Solon"
+       ],
+       "answer": 0,
+       "explain": "U yetti mo'jizadan biri edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Troyaliklar shaharga nimani olib kirdi?",
+       "options": [
+        "Yog'och otni",
+        "Oltin sherni",
+        "Marmar haykalni",
+        "Katta kemani"
+       ],
+       "answer": 0,
+       "explain": "Ichida askarlar yashiringan edi."
+      }
+     ],
+     "pages": "107–110",
+     "id": "6-2017-28"
+    },
+    {
+     "n": 29,
+     "title": "Qadimgi Yunoniston olimlari va mutafakkirlari",
+     "text": [
+      "## Falsafa",
+      "Faylasuflar dunyo nimadan yaralganini va inson qanday yashashi kerakligini o'ylagan. Geraklit hamma narsa o'zgaradi, bir daryoga ikki marta kirib bo'lmaydi degan. Demokrit esa hamma narsa ko'zga ko'rinmas zarralar — atomlardan iborat deb aytgan. Diogen oddiy yashashni targ'ib qilgan va boylikdan voz kechgan.",
+      "## Suqrot",
+      "Afinalik Suqrot ko'chada odamlarga savol berib, ularni o'ylashga undagan. U \"O'zingni angla\" degan shiorni sevgan. Boylik ortidan quvishni tanqid qilgan. Hokimlar uni o'limga hukm qildi. U qochishi mumkin edi, lekin qonunni buzmadi.",
+      "## Aflotun va Arastu",
+      "Suqrot o'zi hech narsa yozmagan. Uning fikrlarini shogirdi Aflotun yozib qoldirgan. Arastu esa bilimlarni alohida fanlarga ajratgan. Sharqda u juda hurmat qilingan.",
+      "## Arximed",
+      "Sirakuzalik Arximed buyuk matematik va fizik edi. U masalaning javobini topib, \"Evrika!\" — \"Topdim!\" deb qichqirgan ekan. Richag qonunini tushuntirgan va shahar mudofaasi uchun mashinalar yasagan. Rimliklar Sirakuzani olganda, bir askar uni chizma chizib o'tirgan joyida o'ldirgan.",
+      "## Gerodot",
+      "Gerodot ko'p mamlakatlarni kezib, \"Tarix\" kitobini yozdi. U yunon-fors urushlari va turli xalqlar haqida yozgan. Shuning uchun uni \"tarixning otasi\" deb atashadi. Yunon olimlarining ishlari keyingi Sharq va Yevropa faniga asos bo'ldi."
+     ],
+     "terms": [
+      [
+       "Falsafa",
+       "dunyo va inson haqidagi umumiy fan, \"donolikni sevish\""
+      ],
+      [
+       "Atom",
+       "moddaning juda mayda zarrasi"
+      ],
+      [
+       "Richag",
+       "og'ir narsani ko'tarishga yordam beradigan dastak"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Suqrot",
+       "Afina faylasufi"
+      ],
+      [
+       "Aflotun",
+       "Suqrotning shogirdi"
+      ],
+      [
+       "Arximed",
+       "matematik va fizik"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Demokrit narsalar atomlardan iborat degan.",
+       "answer": "To'g'ri",
+       "explain": "Atomlar ko'zga ko'rinmaydi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Suqrot ko'p kitob yozib qoldirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U yozmagan, fikrlarini Aflotun yozgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gerodot \"tarixning otasi\" deb ataladi.",
+       "answer": "To'g'ri",
+       "explain": "U \"Tarix\" kitobini yozgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Arximed Afinada tug'ilgan shoir edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U Sirakuzalik matematik va fizik."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Evrika!\" so'zi nimani bildiradi?",
+       "options": [
+        "Yordam!",
+        "Topdim!",
+        "Xayr!",
+        "Olg'a!"
+       ],
+       "answer": 1,
+       "explain": "Uni Arximed aytgan ekan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bilimlarni alohida fanlarga kim ajratdi?",
+       "options": [
+        "Diogen",
+        "Arastu",
+        "Geraklit",
+        "Suqrot"
+       ],
+       "answer": 1,
+       "explain": "Uni Sharqda Arastu deyishgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Bir daryoga ikki marta kirib bo'lmaydi\" — bu kimning fikri?",
+       "options": [
+        "Demokritning",
+        "Geraklitning",
+        "Arximedning",
+        "Gerodotning"
+       ],
+       "answer": 1,
+       "explain": "U hamma narsa o'zgaradi degan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Suqrot nega qochmadi?",
+       "options": [
+        "Qonunni buzishni istamadi",
+        "Yo'lni bilmasdi",
+        "Kasal edi",
+        "Boylik kutgandi"
+       ],
+       "answer": 0,
+       "explain": "U o'limga hukm qilingan edi."
+      }
+     ],
+     "pages": "111–114",
+     "id": "6-2017-29"
+    },
+    {
+     "n": 30,
+     "title": "Qadimgi Yunoniston afsonalari",
+     "text": [
+      "## Afsona nima?",
+      "Afsona, ya'ni mif — xudolar va qahramonlar haqidagi qadimgi hikoya. Yunonlar dunyo qanday paydo bo'lganini shu hikoyalar bilan tushuntirgan. Afsonalarda to'qima ko'p. Lekin ular qadimgi odamlarning hayoti va fikrini bilishga yordam beradi.",
+      "## Dunyoning boshlanishi",
+      "Afsonaga ko'ra, Geya — Yer, Uran — Osmon bo'lgan. Ularning farzandlari kuchli titanlar edi. Keyin Olimp xudolari titanlarni yengib, dunyoni boshqara boshladi. Titan Atlas esa osmonni yelkasida ko'tarib turishga majbur bo'lgan.",
+      "## Uch aka-uka",
+      "Bosh xudo Zevs osmon va yashinga egalik qilgan. Ukasi Poseydon dengizni, Aid esa o'liklar dunyosini boshqargan. Xudolar Olimp tog'ida yashaydi deb ishonishgan.",
+      "## Boshqa xudolar",
+      "Afina donolik ilohasi, Apollon yorug'lik va san'at xudosi edi. Ares urushni, Artemida ovni, Demetra hosilni boshqargan. Gefest temirchilar homiysi, Dionis uzumchilik xudosi bo'lgan. Yunonlar xudolarni odamga o'xshatgan. Ular ham quvonadi, jahl qiladi va urishadi.",
+      "## Qahramonlar va maxluqlar",
+      "Gerakl o'n ikki buyuk ishni bajargan. Shu jasorati uchun xudolar uni Olimpga qabul qilgan. Afsonalarda g'alati mavjudotlar ham bor. Kentavr — yarmi odam, yarmi ot. Siklopning peshanasida bitta ko'zi bor. Sirenalar ashula aytib, dengizchilarni halokatga tortgan. Bu obrazlar bugun ham kitob, rasm va kinolarda uchraydi."
+     ],
+     "terms": [
+      [
+       "Mif",
+       "xudolar va qahramonlar haqidagi afsona"
+      ],
+      [
+       "Titan",
+       "afsonadagi qadimgi bahaybat xudo"
+      ],
+      [
+       "Sirena",
+       "ashulasi bilan dengizchilarni aldaydigan mavjudot"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Zevs",
+       "yunonlarning bosh xudosi"
+      ],
+      [
+       "Apollon",
+       "yorug'lik va san'at xudosi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Poseydon dengiz xudosi edi.",
+       "answer": "To'g'ri",
+       "explain": "U Zevsning ukasi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kentavr — yarmi odam, yarmi qush.",
+       "answer": "Noto'g'ri",
+       "explain": "Yarmi odam, yarmi ot."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gerakl o'n ikki buyuk ish bajargan.",
+       "answer": "To'g'ri",
+       "explain": "Shu bilan shuhrat qozongan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afsonalardagi hamma voqea aynan sodir bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularda to'qima ko'p."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Donolik ilohasi kim?",
+       "options": [
+        "Afina",
+        "Demetra",
+        "Artemida",
+        "Geya"
+       ],
+       "answer": 0,
+       "explain": "U Zevsning qizi hisoblangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'liklar dunyosi xudosi kim?",
+       "options": [
+        "Apollon",
+        "Ares",
+        "Aid",
+        "Gefest"
+       ],
+       "answer": 2,
+       "explain": "Zevsning ukasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Osmonni yelkasida ko'targan titan kim?",
+       "options": [
+        "Atlas",
+        "Okean",
+        "Uran",
+        "Gerakl"
+       ],
+       "answer": 0,
+       "explain": "Bu unga jazo edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Siklopning belgisi nima?",
+       "options": [
+        "Qanoti borligi",
+        "Bitta ko'zi borligi",
+        "Ot tanasi",
+        "Uch boshi"
+       ],
+       "answer": 1,
+       "explain": "Ko'zi peshanasida."
+      }
+     ],
+     "pages": "115–117",
+     "id": "6-2017-30"
+    }
+   ]
+  },
+  {
+   "title": "IV bo'lim. Miloddan avvalgi VI – milodiy III asrlarda O'rta Osiyo",
+   "topics": [
+    {
+     "n": 31,
+     "title": "O'rta Osiyoda Ahamoniylar hukmronligi",
+     "text": [
+      "## To'maris va Kir II",
+      "Fors shohi Kir II Parfiya, Marg'iyona va Baqtriyani bosib oldi. Miloddan avvalgi 530-yilda u massagetlar yeriga bostirib kirdi. Malika To'maris unga tinch qaytib ketishni taklif qildi, lekin shoh rad etdi. Dahshatli jangda massagetlar yengdi. Gerodot yozishicha, Kir II shu jangda halok bo'lgan.",
+      "## Frada qo'zg'oloni",
+      "Miloddan avvalgi 522-yilda Doro I taxtga chiqqach, Marg'iyonada katta qo'zg'olon boshlandi. Unga Frada boshchilik qildi. Forslar qo'zg'olonni shafqatsiz bostirdi. Bu haqda Behistun yozuvlarida aytilgan.",
+      "## Shiroq jasorati",
+      "Keyin Doro I saklarga qarshi yurish qildi. Rivoyatga ko'ra, cho'pon Shiroq forslarga yo'l ko'rsatishga va'da berdi. U qo'shinni yetti kun suvsiz sahroga olib kirdi. Askarlar tashnalikdan qiynaldi. Shiroq o'zi halok bo'ldi, lekin xalqini qutqardi.",
+      "## Satrapliklar",
+      "Bosib olingan yerlar satrapliklarga bo'lindi. Aholi kumush, chorva va buyumlar bilan soliq to'lagan. Odamlar saroy qurilishiga ham yuborilgan. Sak va baqtriyalik otliqlar fors qo'shinida yunonlarga qarshi jang qilgan.",
+      "## Madaniyat",
+      "Shunga qaramay, Afrosiyob, Yerqo'rg'on va Qiziltepa kabi shaharlar o'sdi. Miloddan avvalgi V–IV asrlarda birinchi tangalar ishlatila boshladi. XIX asrda topilgan Amudaryo xazinasidagi oltin buyumlar ustalarning mahoratini ko'rsatadi. Ular Britaniya muzeyida saqlanadi."
+     ],
+     "terms": [
+      [
+       "Satrap",
+       "fors shohi tayinlagan viloyat hokimi"
+      ],
+      [
+       "Saklar",
+       "dasht va tog'lardagi ko'chmanchi qabilalar"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 530-yil",
+       "massagetlar Kir II ni yengdi"
+      ],
+      [
+       "mil. avv. 522-yil",
+       "Frada qo'zg'oloni"
+      ]
+     ],
+     "people": [
+      [
+       "To'maris",
+       "massagetlar malikasi"
+      ],
+      [
+       "Shiroq",
+       "afsonaviy sak cho'poni"
+      ],
+      [
+       "Frada",
+       "Marg'iyona qo'zg'oloni boshlig'i"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "To'maris massagetlar malikasi edi.",
+       "answer": "To'g'ri",
+       "explain": "U Kir II ga qarshi kurashgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shiroq forslarni saklar qal'asiga olib kirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U ularni suvsiz sahroga olib kirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Frada Marg'iyonadagi qo'zg'olonga boshchilik qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu haqda Behistun yozuvida aytilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'rta Osiyo aholisi forslarga soliq to'lamagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Kumush, chorva va buyumlar bilan to'lagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kir II qaysi xalq bilan jangda halok bo'lgan?",
+       "options": [
+        "Massagetlar",
+        "Yunonlar",
+        "Misrliklar",
+        "Xorazmliklar"
+       ],
+       "answer": 0,
+       "explain": "Miloddan avvalgi 530-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amudaryo xazinasi hozir qayerda?",
+       "options": [
+        "Britaniya muzeyida",
+        "Afrosiyobda",
+        "Luvrda",
+        "Persepolda"
+       ],
+       "answer": 0,
+       "explain": "Unda oltin va kumush buyumlar bor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kir II haqida bizga kim yozib qoldirgan?",
+       "options": [
+        "Gerodot",
+        "Gomer",
+        "Tit Liviy",
+        "Sofokl"
+       ],
+       "answer": 0,
+       "explain": "\"Tarix\" asarida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Satraplikni kim boshqargan?",
+       "options": [
+        "Konsul",
+        "Strateg",
+        "Nomarx",
+        "Satrap"
+       ],
+       "answer": 3,
+       "explain": "Uni shoh tayinlagan."
+      }
+     ],
+     "pages": "118–122",
+     "id": "6-2017-31"
+    },
+    {
+     "n": 32,
+     "title": "O'rta Osiyo xalqlarining yunon-makedon istilochilariga qarshi kurashi",
+     "text": [
+      "## Jangchilar",
+      "O'rta Osiyo jangchilari sovut va dubulg'a kiygan. Qisqa xanjar akinak, jangovar bolta sagaris deyilgan. Ular o'q-yoydan juda yaxshi foydalangan. Shaharlar esa devor, burj va suvli xandaq bilan himoyalangan.",
+      "## Aleksandr yurishi",
+      "Makedoniyalik Aleksandr 20 yoshida podsho bo'ldi. U miloddan avvalgi 334-yilda Sharqqa yurish boshladi va Fors davlatini yengdi. 329-yilda Amudaryodan o'tib, Maroqandani, ya'ni Samarqandni egalladi.",
+      "## Spitaman qo'zg'oloni",
+      "So'g'dlik sarkarda Spitaman bosqinchilarga qarshi xalqni ko'tardi. Unga baqtriyaliklar va saklar ham qo'shildi. Zarafshon bo'yida u yunonlarning katta guruhini pistirmaga tushirib, qirib tashladi. Aleksandr qo'zg'olonni bostirish uchun ko'p qishloqni vayron qildi. Miloddan avvalgi 328-yilda Spitaman yengildi va xiyonat bilan o'ldirildi.",
+      "## Kurash va sulh",
+      "Tog'dagi qal'alar uzoq qarshilik ko'rsatdi. Aleksandr urush bilan birga siyosatni ham ishlatdi. U so'g'd zodagoni Oksiartning qizi Ravshanakka uylandi. Aleksandr uch yilda O'rta Osiyoning faqat bir qismini oldi. Xorazm, Farg'ona va Toshkent vohasi mustaqil qoldi.",
+      "## Oqibatlari",
+      "Ko'p shahar vayron bo'ldi, minglab odam o'ldi. Keyin yangi qal'a-shaharlar qurildi, masalan, Sirdaryo bo'yida Chekka Aleksandriya. Asta-sekin savdo tiklandi. Yunon va mahalliy madaniyat bir-biriga ta'sir qila boshladi."
+     ],
+     "terms": [
+      [
+       "Pistirma",
+       "dushmanni yashirinib kutish joyi"
+      ],
+      [
+       "Xandaq",
+       "qal'a atrofidagi chuqur"
+      ],
+      [
+       "Politimet",
+       "Zarafshonning yunoncha nomi"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 334-yil",
+       "Aleksandrning Sharqqa yurishi"
+      ],
+      [
+       "mil. avv. 329-yil",
+       "Maroqanda egallandi"
+      ],
+      [
+       "mil. avv. 328-yil",
+       "Spitaman o'ldirildi"
+      ]
+     ],
+     "people": [
+      [
+       "Spitaman",
+       "So'g'diyona qahramoni"
+      ],
+      [
+       "Makedoniyalik Aleksandr",
+       "Makedoniya podshosi, sarkarda"
+      ],
+      [
+       "Ravshanak",
+       "Oksiartning qizi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Spitaman so'g'dlik sarkarda edi.",
+       "answer": "To'g'ri",
+       "explain": "U qo'zg'olonga boshchilik qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Aleksandr butun O'rta Osiyoni bosib olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Xorazm, Farg'ona va Toshkent vohasi mustaqil qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Maroqanda — Samarqandning qadimgi nomi.",
+       "answer": "To'g'ri",
+       "explain": "Yunonlar shunday atagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Akinak — uzun nayza.",
+       "answer": "Noto'g'ri",
+       "explain": "U qisqa xanjar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aleksandr kimga uylandi?",
+       "options": [
+        "Ravshanakka",
+        "To'marisga",
+        "Kleopatraga",
+        "Yelenaga"
+       ],
+       "answer": 0,
+       "explain": "U so'g'd zodagoni Oksiartning qizi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yunonlar Maroqandani qachon egalladi?",
+       "options": [
+        "Mil. avv. 490-yil",
+        "Mil. avv. 530-yil",
+        "Mil. avv. 329-yil",
+        "Mil. avv. 250-yil"
+       ],
+       "answer": 2,
+       "explain": "Amudaryodan o'tgandan keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Spitaman qanday halok bo'ldi?",
+       "options": [
+        "Kasallikdan o'ldi",
+        "Daryoda cho'kdi",
+        "Asirlikda qaridi",
+        "Xiyonat bilan o'ldirildi"
+       ],
+       "answer": 3,
+       "explain": "Miloddan avvalgi 328-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sagaris nima?",
+       "options": [
+        "Qalqon",
+        "Jangovar bolta",
+        "Tuya",
+        "Qal'a"
+       ],
+       "answer": 1,
+       "explain": "O'rta Osiyo jangchilarining quroli."
+      }
+     ],
+     "pages": "123–128",
+     "id": "6-2017-32"
+    },
+    {
+     "n": 33,
+     "title": "Salavkiylar davlati va Yunon-Baqtriya podsholigi",
+     "text": [
+      "## Ulkan davlatning bo'linishi",
+      "Aleksandr miloddan avvalgi 323-yilda vafot etdi. Sarkardalari yer talashib, uzoq urushdi. Natijada Makedoniya, Misr va Suriyada alohida davlatlar paydo bo'ldi. 312-yilda Bobilda Salavk hokimiyatni oldi. Uning davlatiga Eron va O'rta Osiyoning janubi ham kirdi.",
+      "## Antiox davri",
+      "Salavk o'g'li Antioxni sharqiy viloyatlarga noib qildi. Uning davrida vayron bo'lgan shaharlar tiklandi. Marv, Termiz va Maroqanda savdo markazlariga aylandi. Yurtimizda yunon tangalari va yozuvi tarqaldi. Yunonlar ham mahalliy ustalardan qurilish sirlarini o'rgandi. Shaharlarda turli xalqlar yonma-yon yashagan.",
+      "## Yunon-Baqtriya davlati",
+      "Miloddan avvalgi 250-yillarda Baqtriya hokimi Diodot o'zini podsho deb e'lon qildi. Shunday qilib Yunon-Baqtriya davlati tuzildi. Unga So'g'diyona va Marg'iyona ham kirdi. Yunon tarixchilari Baqtriyani \"ming shahar yurti\" deb atagan.",
+      "## Kuchayishi",
+      "Diodotdan keyin Yevtidem hukmronlik qildi. Uning o'g'li Demetriy Hindistonning shimolini ham qo'shib oldi. Davlat juda boy edi, chiroyli kumush tangalar zarb qilingan.",
+      "## Qulashi",
+      "G'arbda Parfiya davlati kuchayib, Baqtriya bilan urushdi. Ichki nizolar ham davlatni zaiflashtirdi. Miloddan avvalgi 140–130-yillarda shimoldan ko'chmanchi yuechjilar keldi. Ular Yunon-Baqtriya davlatini egalladi. Keyin shu xalqdan Kushon hukmdorlari chiqdi."
+     ],
+     "terms": [
+      [
+       "Salavkiylar",
+       "Salavk asos solgan sulola va davlat"
+      ],
+      [
+       "Yuechjilar",
+       "shimoldan kelgan ko'chmanchi qabilalar"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 323-yil",
+       "Aleksandr vafot etdi"
+      ],
+      [
+       "mil. avv. 312-yil",
+       "Salavk davlati"
+      ],
+      [
+       "mil. avv. 250-yillar",
+       "Yunon-Baqtriya davlati"
+      ],
+      [
+       "mil. avv. 140–130-yillar",
+       "yuechjilar bosqini"
+      ]
+     ],
+     "people": [
+      [
+       "Salavk",
+       "Aleksandrning sarkardasi, podsho"
+      ],
+      [
+       "Diodot",
+       "Yunon-Baqtriya asoschisi"
+      ],
+      [
+       "Demetriy",
+       "Yunon-Baqtriya podshosi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Aleksandr vafotidan keyin davlati bo'linib ketdi.",
+       "answer": "To'g'ri",
+       "explain": "Sarkardalari o'zaro urushdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yunon-Baqtriya davlatini Antiox tuzgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni Diodot tuzgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Demetriy Hindistonning bir qismini olgan.",
+       "answer": "To'g'ri",
+       "explain": "Uning davrida davlat eng keng edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yunon-Baqtriyani rimliklar egallagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yuechjilar egallagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Salavkiylar davlati asoschisi kim?",
+       "options": [
+        "Diodot",
+        "Yevtidem",
+        "Salavk",
+        "Spitaman"
+       ],
+       "answer": 2,
+       "explain": "Miloddan avvalgi 312-yilda Bobilda hokimiyatni olgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Baqtriyaning g'arbdagi raqibi kim edi?",
+       "options": [
+        "Xitoy",
+        "Karfagen",
+        "Parfiya",
+        "Sparta"
+       ],
+       "answer": 2,
+       "explain": "U ham Salavkiylardan ajralgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Antiox davrida nima bo'ldi?",
+       "options": [
+        "Shaharlar tiklandi",
+        "Yozuv taqiqlandi",
+        "Savdo to'xtadi",
+        "Daryolar quridi"
+       ],
+       "answer": 0,
+       "explain": "Marv va Termiz o'sdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Baqtriya qanday nom bilan mashhur edi?",
+       "options": [
+        "Ming shahar yurti",
+        "Osmon ostidagi yurt",
+        "Xudolar darvozasi",
+        "Boqiy shahar"
+       ],
+       "answer": 0,
+       "explain": "Yunon tarixchilari shunday yozgan."
+      }
+     ],
+     "pages": "129–132",
+     "id": "6-2017-33"
+    },
+    {
+     "n": 34,
+     "title": "Qadimgi Xorazm, Qang' va Davan davlatlari",
+     "text": [
+      "## Mustaqil Xorazm",
+      "Xorazm miloddan avvalgi IV asrda forslardan ajralib chiqdi. Aleksandr ham uni bosib olmagan. Odamlar Amudaryo suvini kanallarga chiqarib, dehqonchilik qilgan. Cho'l chetida ko'p qal'alar qurilgan.",
+      "## Xorazm qal'alari",
+      "Qo'yqirilganqal'a dumaloq shaklda bo'lib, ibodatxona vazifasini bajargan. Tuproqqal'ada hashamatli saroy topilgan. Uning devorlari rasmlar, zallari esa bo'yalgan loy haykallar bilan bezatilgan. Xorazmliklar o'z yozuviga va tangasiga ega edi. Eramiz boshida mahalliy taqvim ham yaratilgan.",
+      "## Qang' davlati",
+      "Bu davlat miloddan avvalgi III asrda Sirdaryo bo'ylarida tuzilgan. Xitoy yozuvlarida u Qang'yuy deyilgan. Poytaxti Qang'dez Toshkent yaqinidagi Qanqa xarobalari o'rnida bo'lgan. Yerlaridan Buyuk Ipak yo'lining shimoliy tarmog'i o'tgan. Davlat savdodan boyigan. Milodiy III asrda u bo'linib ketdi.",
+      "## Davan davlati",
+      "Davan Farg'ona vodiysida joylashgan. Aholisi sholi, bug'doy va uzum yetishtirgan. Ayniqsa, uning chopqir otlari mashhur edi. Xitoyliklar ularni \"samoviy otlar\" deb atagan.",
+      "## Otlar uchun urush",
+      "Xitoy imperatori bu otlarni olish uchun Davanga katta qo'shin yubordi. Xitoyliklar poytaxt Ershini qamal qildi. Oxirida davanliklar otlarning bir qismini berib, sulh tuzdi va qo'shin qaytib ketdi. Davan ham milodiy III asrgacha yashadi."
+     ],
+     "terms": [
+      [
+       "Qang'dez",
+       "Qang' davlatining poytaxti"
+      ],
+      [
+       "Devoriy surat",
+       "devorga chizilgan rasm"
+      ],
+      [
+       "Tovon",
+       "urushda yutqazgan tomon to'laydigan mol"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. IV asr",
+       "Xorazm mustaqil bo'ldi"
+      ],
+      [
+       "mil. avv. III asr",
+       "Qang' va Davan davlatlari"
+      ],
+      [
+       "milodiy III asr",
+       "ikkala davlatning tugashi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Davan Farg'ona vodiysida joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "U otlari bilan mashhur."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'yqirilganqal'a to'rtburchak savdo shahri edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U dumaloq shakldagi ibodatxona-qal'a."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qang' davlatini xitoyliklar Qang'yuy deb atagan.",
+       "answer": "To'g'ri",
+       "explain": "U Sirdaryo bo'yida bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xorazmda o'z yozuvi bo'lmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Xorazm yozuvi namunalari topilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Samoviy otlar\" qayerdan edi?",
+       "options": [
+        "Xorazmdan",
+        "Davandan",
+        "Misrdan",
+        "Hindistondan"
+       ],
+       "answer": 1,
+       "explain": "Xitoy imperatori ularni juda istagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Davan poytaxti qaysi?",
+       "options": [
+        "Qang'dez",
+        "Tuproqqal'a",
+        "Maroqanda",
+        "Ershi"
+       ],
+       "answer": 3,
+       "explain": "Xitoyliklar uni qamal qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tuproqqal'ada nima topilgan?",
+       "options": [
+        "Piramida",
+        "Hashamatli saroy",
+        "Rim hammomi",
+        "Sopol askarlar"
+       ],
+       "answer": 1,
+       "explain": "Devorlarida rasmlar bor edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qang' davlati nimadan boyigan?",
+       "options": [
+        "Dengiz ovidan",
+        "Fil savdosidan",
+        "Papirusdan",
+        "Savdo yo'lidan"
+       ],
+       "answer": 3,
+       "explain": "Yeridan Ipak yo'li tarmog'i o'tgan."
+      }
+     ],
+     "pages": "133–136",
+     "id": "6-2017-34"
+    },
+    {
+     "n": 35,
+     "title": "Kushon davlati",
+     "text": [
+      "## Davlatning tuzilishi",
+      "Yuechjilar Baqtriyaga kelib joylashgach, bir necha qismga bo'linib yashadi. Milodiy I asrda Kushon xonadoni boshlig'i Kudzula Kadfiz ularni birlashtirdi. U Afg'oniston va Kashmirni ham oldi. Uning vorisi Vima Kadfiz oltin tangalar chiqardi.",
+      "## Kanishka davri",
+      "Podsho Kanishka davrida davlat eng kuchli bo'ldi. Unga O'zbekiston janubi, Afg'oniston va Hindistonning shimoli kirgan. Poytaxt Peshovar yaqiniga ko'chirildi. Kushon davlati Rim, Parfiya va Xitoy bilan bir qatorda turgan. Milodiy III asrda u zaiflashib, bo'linib ketdi.",
+      "## Xo'jalik",
+      "Dehqonlar kanal va chig'ir bilan yer sug'organ. Chig'ir — suvni yuqoriga chiqaradigan g'ildirak. Suv tegirmonlari ham ko'p edi. Savdogarlar Hindiston, Xitoy va Rimga borgan.",
+      "## Din va yozuv",
+      "Aholining ko'pi zardushtiy edi. Hindiston bilan aloqa kuchaygach, buddaviylik ham tarqaldi. Kushonlar yunon harflari asosidagi yozuvdan foydalangan. Oromiy yozuvi asosida esa so'g'd va xorazm yozuvlari paydo bo'lgan.",
+      "## San'at",
+      "Surxondaryodagi Dalvarzintepa, Xolchayon va Eski Termizdan ajoyib haykallar topilgan. Qoratepa va Fayoztepada buddaviy ibodatxonalar bo'lgan. Ayritomdagi tosh bezakda musiqachilar tasvirlangan. Bu san'atda mahalliy, yunon va hind uslublari qo'shilib ketgan. U butun mintaqa madaniyatiga ta'sir qildi."
+     ],
+     "terms": [
+      [
+       "Chig'ir",
+       "suvni yuqoriga chiqaradigan g'ildirak"
+      ],
+      [
+       "Oromiy yozuvi",
+       "G'arbiy Osiyoda paydo bo'lgan alifbo yozuvi"
+      ]
+     ],
+     "dates": [
+      [
+       "milodiy I asr",
+       "Kushon davlati tuzildi"
+      ],
+      [
+       "milodiy III asr",
+       "davlatning zaiflashishi"
+      ]
+     ],
+     "people": [
+      [
+       "Kudzula Kadfiz",
+       "Kushon davlati asoschisi"
+      ],
+      [
+       "Kanishka",
+       "eng kuchli Kushon podshosi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kushon davlatini yuechjilar tuzgan.",
+       "answer": "To'g'ri",
+       "explain": "Ularni Kudzula Kadfiz birlashtirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kanishka davrida davlat juda kichik edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Aynan uning davrida eng kuchli bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kushon davlatida buddaviylik tarqalgan.",
+       "answer": "To'g'ri",
+       "explain": "Zardushtiylik ham saqlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xolchayon Xorazmda joylashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Surxondaryoda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Chig'ir nima uchun kerak?",
+       "options": [
+        "Non yopish",
+        "Ot boqish",
+        "Tanga yasash",
+        "Suvni yuqoriga chiqarish"
+       ],
+       "answer": 3,
+       "explain": "U g'ildirak shaklida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Musiqachilar tasvirlangan yodgorlik qaysi?",
+       "options": [
+        "Teshiktosh",
+        "Ko'zaliqir",
+        "Ayritom",
+        "Qanqa"
+       ],
+       "answer": 2,
+       "explain": "U Termiz yaqinida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kanishka poytaxtni qayerga ko'chirdi?",
+       "options": [
+        "Samarqandga",
+        "Rimga",
+        "Bobilga",
+        "Peshovar yaqiniga"
+       ],
+       "answer": 3,
+       "explain": "Hozirgi Pokiston hududi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oltin tanga chiqargan Kushon hukmdori kim?",
+       "options": [
+        "Diodot",
+        "Vima Kadfiz",
+        "Antiox",
+        "Doro III"
+       ],
+       "answer": 1,
+       "explain": "Keyin Kanishka ham davom ettirgan."
+      }
+     ],
+     "pages": "137–141",
+     "id": "6-2017-35"
+    },
+    {
+     "n": 36,
+     "title": "Buyuk Ipak yo'li",
+     "text": [
+      "## Yo'l qanday paydo bo'ldi?",
+      "Buyuk Ipak yo'li Sharq bilan G'arbni bog'lagan savdo yo'llari tarmog'i edi. U miloddan avvalgi II asrda shakllandi va XVI asrgacha ishladi. Uzunligi 12 ming kilometrga yetgan. \"Ipak yo'li\" nomini 1877-yilda nemis geografi Rixtgofen bergan.",
+      "## Chjan Syan safari",
+      "Xitoy imperatori U-Di elchisi Chjan Syanni xunnlarga qarshi ittifoqchi izlashga yubordi. Xunnlar uni tutib, o'n yilcha asirda saqladi. U qochib, Farg'onaga yetib keldi. Vataniga qaytgach, ko'rgan yurtlarini aytib berdi. Xitoyga Farg'ona otlari va beda urug'i shundan keyin yetib bordi.",
+      "## Yo'nalishi",
+      "Yo'l Xitoydan boshlanib, O'rta Osiyo va Eron orqali O'rtayer dengizigacha borgan. Samarqand, Buxoro, Termiz va Marv muhim bekatlar edi. Karvonlar tuyalarda sahro va tog'lardan o'tgan. Yo'lda dam olish uchun karvonsaroylar bo'lgan.",
+      "## Nimalar tashilgan?",
+      "Xitoydan ipak va guruch kelgan. Hindistondan paxta va ip-gazlama, Badaxshondan la'l toshi olib kelingan. So'g'd savdogarlari gilam va taqinchoqlar sotgan. Farg'onadan otlar, vohalardan uzum va yong'oq yuborilgan.",
+      "## Ahamiyati",
+      "Bu yo'l orqali faqat mol emas, bilim ham tarqaldi. Olimlar, ustalar va musiqachilar safar qilgan. Turli din va hunarlar bir xalqdan boshqasiga o'tgan. O'rta Osiyo yo'lning markazida bo'lgani uchun shaharlari boyidi."
+     ],
+     "terms": [
+      [
+       "Karvon",
+       "birga yuradigan savdogarlar va yuk hayvonlari"
+      ],
+      [
+       "Karvonsaroy",
+       "karvonlar to'xtab dam oladigan joy"
+      ],
+      [
+       "La'l",
+       "qizil qimmatbaho tosh"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. II asr",
+       "Buyuk Ipak yo'li shakllandi"
+      ],
+      [
+       "1877-yil",
+       "\"Ipak yo'li\" nomi berildi"
+      ]
+     ],
+     "people": [
+      [
+       "Chjan Syan",
+       "Xitoy elchisi va sayohatchi"
+      ],
+      [
+       "F. Rixtgofen",
+       "nemis geografi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Ipak yo'li\" nomini Rixtgofen bergan.",
+       "answer": "To'g'ri",
+       "explain": "1877-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chjan Syan Farg'onaga hech qachon kelmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U xunnlardan qochib, Farg'onaga kelgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Samarqand va Buxoro Ipak yo'lida joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "Ular muhim savdo shaharlari edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bu yo'ldan faqat ipak tashilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Don, gilam, ot, tosh va boshqa mollar ham tashilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yo'lning uzunligi qancha bo'lgan?",
+       "options": [
+        "500 km",
+        "100 ming km",
+        "12 ming km atrofida",
+        "2 ming km"
+       ],
+       "answer": 2,
+       "explain": "Sariq dengizdan O'rtayer dengizigacha."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Badaxshondan nima olib kelingan?",
+       "options": [
+        "Ipak",
+        "Guruch",
+        "Papirus",
+        "La'l toshi"
+       ],
+       "answer": 3,
+       "explain": "Qizil qimmatbaho tosh."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Chjan Syanni kim yuborgan?",
+       "options": [
+        "Sin Shixuandi",
+        "Kanishka",
+        "U-Di",
+        "Ashoka"
+       ],
+       "answer": 2,
+       "explain": "U xunnlarga qarshi ittifoqchi izlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yo'l nega bilim uchun ham muhim edi?",
+       "options": [
+        "Olim va ustalar ham safar qilgani uchun",
+        "Maktablar yo'lda qurilgani uchun",
+        "Kitob sotish taqiqlangani uchun",
+        "Hamma bir tilda gapirgani uchun"
+       ],
+       "answer": 0,
+       "explain": "G'oyalar va hunarlar tarqalgan."
+      }
+     ],
+     "pages": "142–144",
+     "id": "6-2017-36"
+    }
+   ]
+  },
+  {
+   "title": "V bo'lim. Qadimgi Rim",
+   "topics": [
+    {
+     "n": 37,
+     "title": "Qadimgi Italiya",
+     "text": [
+      "## Yarimorol tabiati",
+      "Italiya Apennin yarimorolida joylashgan. Iqlimi iliq, yomg'ir yetarli, yeri unumdor. Shuning uchun odamlar qadimdan dehqonchilik va chorvachilik bilan shug'ullangan. Eng katta daryosi — Po. \"Italiya\" so'zini \"buzoqlar yurti\" degan ma'no bilan bog'lashadi.",
+      "## Qadimgi qabilalar",
+      "Yarimorolda lig'urlar, italiklar va boshqa qabilalar yashagan. Shimoli-g'arbda etrusklar bor edi. Ular 12 shahar ittifoqini tuzgan va dengizda savdo qilgan. Janubda yunonlar koloniyalar qurgan. Etrusklar Karfagen bilan birga yunonlarga qarshi urushgan, lekin yengilgan.",
+      "## Romul va Rem",
+      "Rivoyatga ko'ra, egizak chaqaloqlar Romul va Rem daryoga tashlangan. Ularni ona bo'ri topib emizgan, keyin cho'pon tarbiyalagan. Katta bo'lgach, ular shahar qurmoqchi bo'ldi. Janjalda Romul ukasini o'ldirdi va shaharga o'z nomini berdi. Rimning afsonaviy tug'ilgan yili — miloddan avvalgi 753-yil.",
+      "## Yetti tepalik shahri",
+      "Aslida Rim Tibr daryosi bo'yidagi kichik qishloqlarning birlashishidan paydo bo'lgan. U yetti tepalikda turgan. Daryo va botqoqlar uni dushmandan himoya qilgan. Kapitoliy tepaligida qal'a bo'lgan.",
+      "## Podsholarning quvilishi",
+      "Avval Rimni podsholar boshqargan. Oxirgi podsho Mag'rur Tarkviniy juda zolim edi. Xalq qo'zg'olon ko'tarib, uni haydadi. Miloddan avvalgi 509-yilda Rim respublika bo'ldi. Endi hokimiyat bir odam qo'lida to'planmasligi kerak edi."
+     ],
+     "terms": [
+      [
+       "Italiklar",
+       "Apennin yarimorolining qadimgi qabilalari"
+      ],
+      [
+       "Etrusklar",
+       "Italiyaning shimoli-g'arbidagi qadimgi xalq"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 753-yil",
+       "Rimga asos solingan sana (rivoyat)"
+      ],
+      [
+       "mil. avv. 509-yil",
+       "Rim respublika bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Romul",
+       "Rimning afsonaviy asoschisi"
+      ],
+      [
+       "Mag'rur Tarkviniy",
+       "Rimning oxirgi podshosi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Rim Tibr daryosi bo'yida qurilgan.",
+       "answer": "To'g'ri",
+       "explain": "U yetti tepalikda joylashgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Etrusklar Italiyaning janubidagi yunonlar edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular shimoli-g'arbda yashagan alohida xalq."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rivoyatda egizaklarni ona bo'ri boqqan.",
+       "answer": "To'g'ri",
+       "explain": "Bo'ri Rim ramziga aylangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rimda hamisha respublika bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Avval podsholar boshqargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rimning afsonaviy tashkil topgan yili qaysi?",
+       "options": [
+        "Mil. avv. 509-yil",
+        "Mil. avv. 146-yil",
+        "Mil. avv. 753-yil",
+        "Milodiy 476-yil"
+       ],
+       "answer": 2,
+       "explain": "Romul nomi bilan bog'lanadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oxirgi podsho kim edi?",
+       "options": [
+        "Romul",
+        "Mag'rur Tarkviniy",
+        "Sezar",
+        "Gannibal"
+       ],
+       "answer": 1,
+       "explain": "Xalq uni haydagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kapitoliy tepaligida nima bo'lgan?",
+       "options": [
+        "Port",
+        "Kon",
+        "Qal'a",
+        "Bog'"
+       ],
+       "answer": 2,
+       "explain": "Shaharni himoya qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Italiya qaysi yarimorolda?",
+       "options": [
+        "Apennin",
+        "Bolqon",
+        "Arabiston",
+        "Krit"
+       ],
+       "answer": 0,
+       "explain": "Eng katta daryosi Po."
+      }
+     ],
+     "pages": "145–147",
+     "id": "6-2017-37"
+    },
+    {
+     "n": 38,
+     "title": "Rim respublikasi",
+     "text": [
+      "## \"Umumiy ish\"",
+      "\"Respublika\" lotincha \"umumiy ish\" degani. Rimda muhim masalalarni Xalq majlisi hal qilgan. U qonun qabul qilgan, urush e'lon qilgan va amaldorlarni saylagan. Lekin eng ta'sirli organ Senat, ya'ni oqsoqollar kengashi edi. Unda 300 kishi bo'lgan.",
+      "## Konsullar",
+      "Har yili ikki konsul saylangan. Ular davlatni boshqargan va urushda qo'shinga boshchilik qilgan. Ikkalasi bir-biri bilan kelishib ishlashi shart edi. Juda xavfli paytda bir kishi diktator qilib tayinlangan. U to'liq hokimiyatga ega bo'lgan, lekin faqat olti oyga.",
+      "## Patritsiylar va plebeylar",
+      "Patritsiylar — eski zodagon oilalar. Plebeylar — oddiy xalq. Avval davlatni faqat patritsiylar boshqargan. Plebeylar teng huquq uchun uzoq kurashdi. Bir gal ular shahardan chiqib ketib, yangi shahar quramiz deb qo'rqitdi.",
+      "## Xalq tribuni",
+      "Kurash natijasida xalq tribuni lavozimi paydo bo'ldi. Tribun oddiy odamlarni himoya qilgan. U \"veto\" — \"taqiqlayman\" deb, yomon qonunni to'xtata olgan. Bu so'z hozir ham siyosatda ishlatiladi.",
+      "## 12 jadval qonunlari",
+      "Avval qonunlar yozilmagan, sudya xohlaganicha hukm chiqargan. Plebeylar talabi bilan ular 12 lavhaga yozilib, Forum maydoniga qo'yildi. Qonunlar hali to'liq teng emas edi. Faqat miloddan avvalgi III asr boshida hamma fuqaro qonun oldida tenglashdi. Qullarga esa bu huquqlar berilmagan."
+     ],
+     "terms": [
+      [
+       "Patritsiy",
+       "eski zodagon oila vakili"
+      ],
+      [
+       "Plebey",
+       "Rimdagi oddiy fuqaro"
+      ],
+      [
+       "Veto",
+       "qarorni to'xtatish huquqi"
+      ],
+      [
+       "Konsul",
+       "bir yilga saylangan oliy amaldor"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. VI asr oxiri",
+       "respublika boshqaruvi boshlandi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Har yili ikki konsul saylangan.",
+       "answer": "To'g'ri",
+       "explain": "Ular kelishib ishlashi kerak edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Diktator umrbod tayinlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Faqat olti oyga tayinlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xalq tribuni qonunga veto qo'ya olgan.",
+       "answer": "To'g'ri",
+       "explain": "Veto — \"taqiqlayman\" degani."
+      },
+      {
+       "kind": "tf",
+       "prompt": "12 jadval qonunlari faqat og'zaki bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular lavhalarga yozib qo'yilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Respublika\" so'zining ma'nosi nima?",
+       "options": [
+        "Umumiy ish",
+        "Katta shahar",
+        "Kuchli qo'shin",
+        "Yetti tepalik"
+       ],
+       "answer": 0,
+       "explain": "Lotincha so'z."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Plebeylar kimlar edi?",
+       "options": [
+        "Kohinlar",
+        "Qullar",
+        "Chet el elchilari",
+        "Oddiy xalq"
+       ],
+       "answer": 3,
+       "explain": "Ular patritsiylar bilan tenglik uchun kurashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Senat nima?",
+       "options": [
+        "Bozor maydoni",
+        "Oqsoqollar kengashi",
+        "Harbiy qism",
+        "Ibodatxona"
+       ],
+       "answer": 1,
+       "explain": "300 a'zosi bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qonun lavhalari qayerga qo'yilgan?",
+       "options": [
+        "Kolizeyga",
+        "Forumga",
+        "Akropolga",
+        "Kapuyaga"
+       ],
+       "answer": 1,
+       "explain": "Hamma ko'rishi uchun."
+      }
+     ],
+     "pages": "148–151",
+     "id": "6-2017-38"
+    },
+    {
+     "n": 39,
+     "title": "Rim respublikasining hayoti",
+     "text": [
+      "## Rim shaharlari",
+      "Rimliklar shaharni reja bilan qurgan. O'rtada Forum maydoni bo'lgan. U yerda bozor, ibodatxona va yig'ilish joyi joylashgan. Shaharda do'kon, hammom va dorixonalar ham bor edi. Suv tog'lardan akveduk orqali kelgan. Akveduk — ko'prikka o'xshash suv yo'li.",
+      "## Uylar",
+      "Ko'pchilik ko'p qavatli uylarda yashagan. Boylarning villalari keng va isitiladigan edi. Pollar mozaika — mayda rangli toshlardan terilgan rasmlar bilan bezatilgan. Devorlarda nam suvoqqa chizilgan rasmlar — freskalar bo'lgan.",
+      "## Kiyim",
+      "Erkak fuqarolar toga degan keng oq mato o'ragan. Bolalar togasining chetida rangli yo'l bo'lgan. Katta bo'lganda ular oddiy oq toga kiygan. Kiyimga qarab odamning mavqeyini bilish mumkin edi.",
+      "## Xudolar",
+      "Rim xudolari yunonlarnikiga juda o'xshaydi. Yupiter — bosh xudo, Mars — urush, Neptun — dengiz xudosi. Venera sevgi ilohasi, Vulqon olov va temirchilik xudosi edi. Fortuna taqdirni, Yustitsiya adolatni bildirgan.",
+      "## Kohinlar",
+      "Marosimlarni pontifiklar nazorat qilgan. Avgurlar qushlar uchishiga qarab fol ochgan. Belgilar yomon chiqsa, muhim ish keyinga qoldirilgan. Iloha Vesta ibodatxonasida vestalka ayollar muqaddas olovni saqlagan. Olov o'chmasa, Rim ham yashaydi deb ishonishgan."
+     ],
+     "terms": [
+      [
+       "Freska",
+       "nam suvoqqa chizilgan rasm"
+      ],
+      [
+       "Villa",
+       "boy rimlikning katta uyi"
+      ],
+      [
+       "Altar",
+       "qurbonlik qilinadigan joy"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Yupiter",
+       "Rimning bosh xudosi"
+      ],
+      [
+       "Neptun",
+       "dengiz xudosi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Akveduk shaharga suv keltirgan.",
+       "answer": "To'g'ri",
+       "explain": "U ko'prikka o'xshagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mars sevgi xudosi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U urush xudosi, sevgi ilohasi Venera."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vestalkalar muqaddas olovni saqlagan.",
+       "answer": "To'g'ri",
+       "explain": "Vesta ibodatxonasida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toga — rimliklarning kemasi.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu erkaklarning kiyimi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yupiter qaysi yunon xudosiga o'xshaydi?",
+       "options": [
+        "Zevsga",
+        "Aidga",
+        "Aresga",
+        "Gefestga"
+       ],
+       "answer": 0,
+       "explain": "Ikkalasi ham bosh xudo."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Avgurlar nima qilgan?",
+       "options": [
+        "Yo'l qurgan",
+        "Qul sotgan",
+        "Qushlarga qarab fol ochgan",
+        "Dori tayyorlagan"
+       ],
+       "answer": 2,
+       "explain": "Yomon belgi chiqsa, ish qoldirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mozaika nima?",
+       "options": [
+        "Suv quvuri",
+        "Oq kiyim",
+        "Sport zali",
+        "Mayda toshlardan terilgan rasm"
+       ],
+       "answer": 3,
+       "explain": "Polni bezagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shaharning markaziy maydoni nima deyilgan?",
+       "options": [
+        "Villa",
+        "Forum",
+        "Legion",
+        "Altar"
+       ],
+       "answer": 1,
+       "explain": "Bozor va ibodatxona shu yerda edi."
+      }
+     ],
+     "pages": "152–154",
+     "id": "6-2017-39"
+    },
+    {
+     "n": 40,
+     "title": "O'rtayer dengizida hukmronlik uchun kurash",
+     "text": [
+      "## Rim qo'shini",
+      "Rim kuchining asosi armiya edi. Eng katta qismi legion deb atalgan. U kogortalarga, kogortalar esa senturiyalarga bo'lingan. Askarlar qattiq mashq qilgan. Qal'a devorini katapulta degan mashina bilan buzishgan. Qo'shin tez yurishi uchun tekis tosh yo'llar qurilgan. Katta g'alabadan keyin Rimda triumf — tantanali yurish o'tkazilgan.",
+      "## Rim va Karfagen",
+      "Karfagen Shimoliy Afrikadagi boy savdo shahri edi. Rim bilan Karfagen Sitsiliya oroli uchun urush boshladi. Uchta urush bo'ldi. Ular Puni urushlari deyiladi. Birinchisida Rim yengib, Sitsiliyani oldi.",
+      "## Gannibal",
+      "Ikkinchi urushda Karfagen sarkardasi Gannibal qo'shin va fillar bilan Alp tog'laridan oshib o'tdi. Miloddan avvalgi 216-yilda Kann yonida Rim qo'shinini o'rab olib, deyarli yo'q qildi.",
+      "## Karfagenning tugashi",
+      "Rim sarkardasi Ssipion jangni Afrikaga ko'chirdi. Gannibal vatanini himoya qilish uchun qaytdi. 202-yilda Zama yonida u yengildi. Uchinchi urushda rimliklar Karfagenni uzoq qamal qildi. 146-yilda shahar butunlay vayron bo'ldi.",
+      "## Provinsiyalar",
+      "Bosib olingan yerlar provinsiya deyilgan. Ularni Rim noiblari boshqargan. Rimliklar \"Bo'lib tashla va hukmronlik qil\" degan siyosat yuritgan. Shunda xalqlar birlashib qo'zg'ola olmagan. Provinsiyalar Rimga soliq va don yuborgan."
+     ],
+     "terms": [
+      [
+       "Legion",
+       "Rim armiyasining katta qismi"
+      ],
+      [
+       "Triumf",
+       "g'alabadan keyingi tantanali yurish"
+      ],
+      [
+       "Puni urushlari",
+       "Rim va Karfagen urushlari"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 216-yil",
+       "Kann jangi"
+      ],
+      [
+       "mil. avv. 202-yil",
+       "Zama jangi"
+      ],
+      [
+       "mil. avv. 146-yil",
+       "Karfagen vayron qilindi"
+      ]
+     ],
+     "people": [
+      [
+       "Gannibal",
+       "Karfagen sarkardasi"
+      ],
+      [
+       "Ssipion",
+       "uni yenggan Rim sarkardasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Gannibal Alp tog'laridan o'tgan.",
+       "answer": "To'g'ri",
+       "explain": "Qo'shinida fillar ham bor edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kann jangida rimliklar g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular og'ir mag'lub bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Karfagen Shimoliy Afrikada joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "U boy savdo shahri edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ssipion Karfagen sarkardasi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U Rim sarkardasi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi Puni urushi nima uchun boshlandi?",
+       "options": [
+        "Misr uchun",
+        "Sitsiliya uchun",
+        "Britaniya uchun",
+        "Krit uchun"
+       ],
+       "answer": 1,
+       "explain": "Ikkala davlat ham orolni xohlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gannibal qayerda yengildi?",
+       "options": [
+        "Kann yonida",
+        "Marafonda",
+        "Fermopilda",
+        "Zama yonida"
+       ],
+       "answer": 3,
+       "explain": "Miloddan avvalgi 202-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Katapulta nima?",
+       "options": [
+        "Kema",
+        "Tosh otadigan qamal quroli",
+        "Tantana",
+        "Qalqon"
+       ],
+       "answer": 1,
+       "explain": "U bilan devor buzilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Provinsiya nima?",
+       "options": [
+        "Rim bosib olgan o'lka",
+        "Rim qo'shini",
+        "Rim maydoni",
+        "Rim qonuni"
+       ],
+       "answer": 0,
+       "explain": "Uni noib boshqargan."
+      }
+     ],
+     "pages": "155–159",
+     "id": "6-2017-40"
+    },
+    {
+     "n": 41,
+     "title": "Qullar va gladiatorlar",
+     "text": [
+      "## Arzon qullar",
+      "Rim ko'p urushda yutib, minglab asirni qul qildi. Ular dala, kon va uylarda ishlagan. Qonunda qul odam emas, buyumdek hisoblangan. Unga haq to'lanmagan, shuning uchun u yaxshi ishlashga intilmagan.",
+      "## Kolonlar",
+      "Keyinroq yer egalari qul mehnati kam foyda berishini tushundi. Ular yerni kichik bo'laklarga bo'lib, kambag'allarga ijaraga berdi. Bunday dehqon kolon deyilgan. U hosilning bir qismini yer egasiga bergan. Ba'zi qullarga ham yer, uy va asbob berilgan.",
+      "## Gladiatorlar",
+      "Rimliklar gladiatorlar jangini tomosha qilishni yaxshi ko'rgan. Gladiatorlar ko'pincha qul yoki asir bo'lgan. Ular maxsus maktabda jang qilishni o'rgangan. Arenada bir-biri bilan yoki yirtqich hayvonlar bilan olishgan. Eng katta arena — Kolizey.",
+      "## Spartak",
+      "Miloddan avvalgi 74-yilda Kapuyadagi maktabdan bir guruh gladiator qochdi. Ularga frakiyalik Spartak boshchilik qildi. Ular Vezuviy tog'iga chiqdi. Rimliklar yo'lni to'sganda, qullar tok novdasidan narvon to'qib, boshqa tomondan tushdi va dushmanni yengdi. Minglab qul ularga qo'shildi.",
+      "## Qo'zg'olon oxiri",
+      "Spartak bir necha Rim qo'shinini yengdi. Ammo qo'zg'olonchilar orasida kelishmovchilik chiqdi. 71-yilda sarkarda Krass ularni tor-mor qildi. Spartak jangda halok bo'ldi. Olti mingga yaqin asir yo'l bo'yida xochga mixlandi. Bu qadimgi dunyodagi eng katta qullar qo'zg'oloni edi."
+     ],
+     "terms": [
+      [
+       "Gladiator",
+       "arenada jang qiladigan odam"
+      ],
+      [
+       "Kolon",
+       "yer ijarachisi"
+      ],
+      [
+       "Amfiteatr",
+       "tomosha uchun dumaloq inshoot"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 74–71-yillar",
+       "Spartak qo'zg'oloni"
+      ]
+     ],
+     "people": [
+      [
+       "Spartak",
+       "qullar qo'zg'oloni boshlig'i"
+      ],
+      [
+       "Mark Krass",
+       "qo'zg'olonni bostirgan sarkarda"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Spartak gladiator bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "U Kapuyadagi maktabdan qochgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kolon — yerni ijaraga olgan dehqon.",
+       "answer": "To'g'ri",
+       "explain": "U hosilning bir qismini yer egasiga bergan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qullarga yaxshi maosh to'langan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularga haq to'lanmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'zg'olon Rimning taslim bo'lishi bilan tugagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Qo'zg'olon bostirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Spartakni kim yengdi?",
+       "options": [
+        "Sezar",
+        "Krass",
+        "Gannibal",
+        "Oktavian"
+       ],
+       "answer": 1,
+       "explain": "Miloddan avvalgi 71-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qullar Vezuviydan qanday tushdi?",
+       "options": [
+        "Ot ustida",
+        "Kemada",
+        "Yer osti yo'lidan",
+        "Tok novdasidan to'qilgan narvonda"
+       ],
+       "answer": 3,
+       "explain": "Shunday qilib dushman orqasiga o'tdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Eng katta arena qaysi?",
+       "options": [
+        "Panteon",
+        "Forum",
+        "Akropol",
+        "Kolizey"
+       ],
+       "answer": 3,
+       "explain": "U hozir ham Rimda turibdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nega qullar yomon ishlagan?",
+       "options": [
+        "Ish juda osonligi uchun",
+        "Mehnatiga haq to'lanmagani uchun",
+        "Bayram ko'pligi uchun",
+        "Asbob oltindan bo'lgani uchun"
+       ],
+       "answer": 1,
+       "explain": "Ularda manfaat yo'q edi."
+      }
+     ],
+     "pages": "160–163",
+     "id": "6-2017-41"
+    },
+    {
+     "n": 42,
+     "title": "Rim respublikasining qulashi",
+     "text": [
+      "## Nega respublika zaiflashdi?",
+      "Rim juda kattalashdi. Uni eski tartib bilan boshqarish qiyin edi. Askarlar endi davlatga emas, maosh va o'lja beradigan sarkardasiga sodiq bo'ldi. Kuchli sarkardalar hokimiyat uchun kurasha boshladi. Senat esa ularni to'xtata olmadi.",
+      "## Yuliy Sezar",
+      "Sezar Galliyani, hozirgi Fransiya yerlarini bosib olib, mashhur bo'ldi. Miloddan avvalgi 49-yilda u qo'shini bilan Rubikon daryosidan o'tdi. \"Qur'a tashlandi\" degan so'zi shundan qolgan. U raqibi Pompeyni yengib, umrbod diktator bo'ldi.",
+      "## Sezarning o'ldirilishi",
+      "Ba'zi senatorlar Sezar podsho bo'lib oladi deb qo'rqdi. 44-yilda Brut va boshqalar uni Senat majlisida xanjar bilan o'ldirdi. Lekin respublika tiklanmadi. Yangi fuqarolar urushi boshlandi.",
+      "## Oktavian va Kleopatra",
+      "Sezarning yosh qarindoshi Oktavian Mark Antoniy bilan birga Brutni yengdi. Keyin ikkalasi Rim yerlarini bo'lib oldi. Antoniy Misr malikasi Kleopatra bilan birlashdi. 31-yilda Oktavian ularning flotini yengdi. Misr Rim provinsiyasiga aylandi.",
+      "## Birinchi imperator",
+      "Oktavian Senatdan Avgust — \"muqaddas, ulug'\" degan nom oldi. U Rimning birinchi imperatori hisoblanadi. Uning davrida tinchlik o'rnatildi va ko'p bino qurildi. Milodiy II asr boshida Trayan davrida imperiya eng keng chegaralariga yetdi."
+     ],
+     "terms": [
+      [
+       "Imperator",
+       "imperiyaning oliy hukmdori"
+      ],
+      [
+       "Diktator",
+       "cheklanmagan hokimiyatga ega hukmdor"
+      ],
+      [
+       "Fuqarolar urushi",
+       "bir davlat ichidagi urush"
+      ]
+     ],
+     "dates": [
+      [
+       "mil. avv. 49-yil",
+       "Sezar Rubikondan o'tdi"
+      ],
+      [
+       "mil. avv. 44-yil",
+       "Sezar o'ldirildi"
+      ],
+      [
+       "mil. avv. 31-yil",
+       "Oktavian Antoniyni yengdi"
+      ],
+      [
+       "milodiy 98-yil",
+       "Trayan imperator bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Yuliy Sezar",
+       "sarkarda va diktator"
+      ],
+      [
+       "Oktavian Avgust",
+       "birinchi Rim imperatori"
+      ],
+      [
+       "Kleopatra",
+       "Misr malikasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sezar Galliyani bosib olgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu uni mashhur qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sezar qariganda o'z uyida vafot etgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni Senatda o'ldirishgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Avgust Rimning birinchi imperatori hisoblanadi.",
+       "answer": "To'g'ri",
+       "explain": "Asl ismi Oktavian edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sezar o'limidan keyin respublika darhol tiklangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yangi fuqarolar urushi boshlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sezar qaysi daryodan o'tib urush boshladi?",
+       "options": [
+        "Tibr",
+        "Rubikon",
+        "Nil",
+        "Dunay"
+       ],
+       "answer": 1,
+       "explain": "Miloddan avvalgi 49-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kleopatra qaysi davlat malikasi edi?",
+       "options": [
+        "Karfagen",
+        "Yunoniston",
+        "Fors",
+        "Misr"
+       ],
+       "answer": 3,
+       "explain": "U Antoniy bilan birlashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fitnachilardan biri kim edi?",
+       "options": [
+        "Trayan",
+        "Brut",
+        "Pompey",
+        "Krass"
+       ],
+       "answer": 1,
+       "explain": "U Sezarning yaqini edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Imperiya kimning davrida eng keng bo'ldi?",
+       "options": [
+        "Neron",
+        "Romul",
+        "Trayan",
+        "Sezar"
+       ],
+       "answer": 2,
+       "explain": "II asr boshida."
+      }
+     ],
+     "pages": "164–167",
+     "id": "6-2017-42"
+    },
+    {
+     "n": 43,
+     "title": "Rim imperiyasining qulashi va zavolga yuz tutishi",
+     "text": [
+      "## III asr inqirozi",
+      "Milodiy III asrda Rim kuchsizlana boshladi. Imperatorlarni ko'pincha armiya tayinlagan va ag'dargan. Chegarada german qabilalari ko'paydi. Rimliklar ularni \"varvar\" deb atagan. Qo'shin saqlash qimmat edi, soliqlar oshdi. Savdo ham ancha kamaydi.",
+      "## Ikki imperiya",
+      "Imperator Konstantin 330-yilda poytaxtni Bosfor bo'yidagi Vizantiy shahriga ko'chirdi. Shahar Konstantinopol deb atala boshladi. Hozir bu Istanbul. 395-yilda imperator Feodosiy vafot etdi. Davlat uning ikki o'g'li orasida G'arbiy va Sharqiy Rim imperiyalariga bo'lindi.",
+      "## Rimning talanishi",
+      "410-yilda Alarix boshchiligidagi gotlar Rimni olib, uch kun taladi. Bu hammani larzaga soldi, chunki Rimni \"boqiy shahar\" deyishardi. 452-yilda xunnlar hukmdori Attila Italiyaga bostirib kirdi. 455-yilda vandallar shaharni ikki hafta taladi. Ko'p haykal va buyumlar yo'qoldi. \"Vandalizm\" so'zi shundan olingan.",
+      "## 476-yil",
+      "476-yilda german sarkardasi Odoakr so'nggi imperator Romulni taxtdan tushirdi. G'arbiy Rim imperiyasi tugadi. Tarixchilar shu yilni qadimgi dunyo tarixining oxiri, o'rta asrlarning boshi deb hisoblaydi.",
+      "## Sharqiy imperiya",
+      "Sharqiy Rim imperiyasi esa yashab qoldi. U boyroq va yaxshiroq himoyalangan edi. Keyin u Vizantiya deb ataldi va yana ming yilga yaqin yashadi."
+     ],
+     "terms": [
+      [
+       "Vandalizm",
+       "qadrli narsalarni bema'ni buzish"
+      ],
+      [
+       "Gotlar",
+       "german qabilalaridan biri"
+      ],
+      [
+       "Vizantiya",
+       "Sharqiy Rim imperiyasining keyingi nomi"
+      ]
+     ],
+     "dates": [
+      [
+       "330-yil",
+       "Konstantinopol poytaxt bo'ldi"
+      ],
+      [
+       "395-yil",
+       "imperiya bo'lindi"
+      ],
+      [
+       "410-yil",
+       "gotlar Rimni oldi"
+      ],
+      [
+       "476-yil",
+       "G'arbiy Rim imperiyasi quladi"
+      ]
+     ],
+     "people": [
+      [
+       "Alarix",
+       "gotlar boshlig'i"
+      ],
+      [
+       "Attila",
+       "xunnlar hukmdori"
+      ],
+      [
+       "Odoakr",
+       "german sarkardasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "395-yilda Rim imperiyasi ikkiga bo'lindi.",
+       "answer": "To'g'ri",
+       "explain": "Feodosiyning ikki o'g'li orasida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gotlarga Attila boshchilik qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Gotlarga Alarix, xunnlarga Attila."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Konstantinopol — hozirgi Istanbul.",
+       "answer": "To'g'ri",
+       "explain": "Avval Vizantiy deyilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "476-yilda Sharqiy Rim imperiyasi quladi.",
+       "answer": "Noto'g'ri",
+       "explain": "G'arbiy imperiya quladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "So'nggi imperatorni kim taxtdan tushirdi?",
+       "options": [
+        "Alarix",
+        "Attila",
+        "Odoakr",
+        "Konstantin"
+       ],
+       "answer": 2,
+       "explain": "476-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "455-yilda Rimni kimlar taladi?",
+       "options": [
+        "Xunnlar",
+        "Vandallar",
+        "Forslar",
+        "Misrliklar"
+       ],
+       "answer": 1,
+       "explain": "Ikki hafta davomida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "476-yil nimaning boshi hisoblanadi?",
+       "options": [
+        "Tosh davrining",
+        "O'rta asrlarning",
+        "Respublikaning",
+        "Yangi davrning"
+       ],
+       "answer": 1,
+       "explain": "Qadimgi dunyo tarixi shu yil tugaydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Konstantin 330-yilda nima qildi?",
+       "options": [
+        "Rimni yoqdi",
+        "Misrni sotdi",
+        "Poytaxtni ko'chirdi",
+        "Taxtdan ketdi"
+       ],
+       "answer": 2,
+       "explain": "Yangi poytaxt Bosfor bo'yida."
+      }
+     ],
+     "pages": "168–171",
+     "id": "6-2017-43"
+    },
+    {
+     "n": 44,
+     "title": "Qadimgi Rim madaniyati",
+     "text": [
+      "## Shahar hayoti",
+      "Boylar tepalikdagi bog'li uylarda yashagan. Kambag'allarning ko'chalari tor va iflos edi. Termalar — jamoat hammomlari hammaga ochiq bo'lgan. Ularda hovuz, sport zali va hatto kutubxona bor edi. Odamlar u yerda suhbatlashgan ham.",
+      "## Ta'lim",
+      "Maktab pullik bo'lgani uchun kambag'al bolalar kam o'qigan. Bolalar yozish, o'qish va hisobni o'rgangan. Boylarning farzandlari keyin tarix, geometriya va yunon tilini o'qigan. Siyosatchi bo'lish uchun ritorika — chiroyli gapirish san'ati kerak edi.",
+      "## Qurilish",
+      "Rimliklar mustahkam betondan ko'p foydalangan. Shu tufayli katta gumbazlar qurildi. Panteon — hamma xudolar ibodatxonasi, uning ulkan gumbazi bor. Kolizey minglab tomoshabinni sig'dirgan. Yo'llar butun davlatni bog'lagan. \"Hamma yo'llar Rimga olib boradi\" degan maqol shundan.",
+      "## Tarixchilar",
+      "Tit Liviy Rim tarixini yozgan. Plutarx mashhur yunon va rimliklar hayoti haqida kitob qoldirgan. Kvint Kursiy Ruf Aleksandr yurishlari haqida yozgan.",
+      "## Xristianlik",
+      "Milodiy I asrda Falastinda xristianlik paydo bo'ldi. U Iso Masih ta'limotiga asoslangan. Rim hokimlari avval xristianlarni qattiq ta'qib qildi. 313-yilda imperator Konstantin ularga erkin ibodat qilishga ruxsat berdi. Iso hayoti haqidagi kitoblar Injil deyiladi, bu \"xushxabar\" degani. Hozir xristianlik dunyodagi eng katta dinlardan biri."
+     ],
+     "terms": [
+      [
+       "Terma",
+       "Rim jamoat hammomi"
+      ],
+      [
+       "Panteon",
+       "barcha xudolar ibodatxonasi"
+      ],
+      [
+       "Injil",
+       "Iso Masih haqidagi muqaddas kitob"
+      ]
+     ],
+     "dates": [
+      [
+       "milodiy I asr",
+       "xristianlik paydo bo'ldi"
+      ],
+      [
+       "313-yil",
+       "xristianlarga ibodat erkinligi berildi"
+      ]
+     ],
+     "people": [
+      [
+       "Iso Masih",
+       "xristianlik asoschisi"
+      ],
+      [
+       "Tit Liviy",
+       "Rim tarixchisi"
+      ],
+      [
+       "Plutarx",
+       "yunon yozuvchisi va tarixchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Panteon hamma xudolarga atalgan ibodatxona.",
+       "answer": "To'g'ri",
+       "explain": "Ulkan gumbazi bor."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Termalar faqat imperator uchun ochiq edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularga hamma kira olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Konstantin 313-yilda xristianlarga erkin ibodatga ruxsat bergan.",
+       "answer": "To'g'ri",
+       "explain": "Undan oldin ular ta'qib qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rimliklar betonni bilmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular betondan ko'p foydalangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ritorika nima?",
+       "options": [
+        "Yer o'lchash",
+        "Chiroyli gapirish san'ati",
+        "Suzish",
+        "Qo'shiq aytish"
+       ],
+       "answer": 1,
+       "explain": "Siyosatchilarga kerak edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rim tarixini yozgan tarixchi kim?",
+       "options": [
+        "Gerodot",
+        "Tit Liviy",
+        "Gomer",
+        "Arximed"
+       ],
+       "answer": 1,
+       "explain": "Plutarx esa mashhur odamlar hayotini yozgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xristianlik qachon paydo bo'ldi?",
+       "options": [
+        "Mil. avv. V asrda",
+        "Milodiy I asrda",
+        "Milodiy V asrda",
+        "Mil. avv. VIII asrda"
+       ],
+       "answer": 1,
+       "explain": "Falastinda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Injil so'zi nimani bildiradi?",
+       "options": [
+        "Qonun",
+        "Yo'l",
+        "Tarix",
+        "Xushxabar"
+       ],
+       "answer": 3,
+       "explain": "Iso hayoti haqidagi kitob."
+      }
+     ],
+     "pages": "172–178",
+     "id": "6-2017-44"
+    }
+   ]
+  }
+ ]
+}

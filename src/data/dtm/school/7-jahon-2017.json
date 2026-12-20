@@ -1,0 +1,5614 @@
+{
+ "book": "7-jahon-2017",
+ "grade": 7,
+ "subject": "Jahon tarixi (2017 nashri)",
+ "source": "7-sinf «Jahon tarixi» darsligi (2017)",
+ "chapters": [
+  {
+   "title": "I bob. O'rta asrlarning ilk davri",
+   "topics": [
+    {
+     "n": 1,
+     "title": "German qabilalari va Rim imperiyasi",
+     "text": [
+      "## Buyuk ko'chishlar",
+      "IV–VI asrlarda Yevropada ko'p xalqlar joyini o'zgartirdi. Bu davr \"Xalqlarning buyuk ko'chishi\" deb ataladi. Unga sabab ko'p edi: aholi ko'paydi, iqlim sovidi, sharqdan xunnlar bostirib keldi. German qabilalari yangi yer izlab, Rim imperiyasiga kira boshladi.",
+      "## German qabilalari",
+      "Franklar, gotlar, vandallar, burgundlar va langobardlar german qabilalari edi. Ular Reyn va Elba daryolari bo'yida yashagan. Rimliklar ularni \"varvarlar\" deb atagan. Ular haqida Sezar va Tatsit yozib qoldirgan.",
+      "## Xo'jaligi",
+      "Germanlar mol boqqan, ov va baliqchilik qilgan. Keyin o'rmonni kesib, dalalar ochgan. Avval yog'och so'qa, so'ng temir plug ishlatgan. Ular dalani ikkiga bo'lgan: biriga don ekkan, ikkinchisiga dam bergan. Bu ikki dalali almashlab ekish deyiladi. Shu usul hosilni oshirgan. Rimga qul, teri va kahrabo sotgan, undan vino va mato olgan.",
+      "## Jamiyat",
+      "Avval hamma ishni xalq yig'ini hal qilgan. IV asrda boylar va kambag'allar paydo bo'ldi. Zodagonlarning yo'lboshchisi konung deb atalgan. Urushdagi o'ljaning ko'pi sarkardaga tekkan. Shunday qilib, harbiy boshliqlar kuchaydi. Qabilalar katta ittifoqlarga birlashdi.",
+      "## Rimning qulashi",
+      "Zaif Rim bosqinlarni to'xtata olmadi. Og'ir hayotdan charchagan aholi ham ba'zan germanlar tomoniga o'tdi. V asr boshida vestgotlar Galliya va Ispaniyada davlat tuzdi. Vandallar Afrikada, angl-sakslar Britaniyada o'rnashdi. 476-yilda sarkarda Odoakr so'nggi imperator Romul Avgustulni taxtdan tushirdi. G'arbiy Rim imperiyasi tugadi. O'rta asrlar shu sanadan boshlanadi."
+     ],
+     "terms": [
+      [
+       "Varvar",
+       "rimliklar boshqa xalqlarga bergan nom"
+      ],
+      [
+       "Konung",
+       "german qabilalari yo'lboshchisi"
+      ],
+      [
+       "Plug",
+       "yerni chuqur haydaydigan temir asbob"
+      ]
+     ],
+     "dates": [
+      [
+       "IV–VI asrlar",
+       "Xalqlarning buyuk ko'chishi"
+      ],
+      [
+       "476-yil",
+       "G'arbiy Rim imperiyasining qulashi"
+      ]
+     ],
+     "people": [
+      [
+       "Odoakr",
+       "so'nggi imperatorni ag'dargan sarkarda"
+      ],
+      [
+       "Romul Avgustul",
+       "G'arbiy Rimning oxirgi imperatori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "G'arbiy Rim imperiyasi 476-yilda quladi.",
+       "answer": "To'g'ri",
+       "explain": "Odoakr so'nggi imperatorni ag'dardi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Germanlar yozma tarixini o'zlari Sezarga yozdirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular haqida rimliklar — Sezar va Tatsit yozgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buyuk ko'chishga xunnlar hujumi ham sabab bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Iqlim sovishi va yer yetishmasligi ham ta'sir qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Franklar slavyan qabilasi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular german qabilasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Konung kim?",
+       "options": [
+        "Zodagonlar yo'lboshchisi",
+        "Qul",
+        "Kohin",
+        "Savdogar"
+       ],
+       "answer": 0,
+       "explain": "Uning mavqei asta-sekin kuchaygan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikki dalali ekishda ikkinchi dala nima bo'lgan?",
+       "options": [
+        "Suv bosgan",
+        "Sotilgan",
+        "Dam olgan",
+        "Qurilgan"
+       ],
+       "answer": 2,
+       "explain": "Yer kuchini tiklagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vandallar qayerda davlat tuzdi?",
+       "options": [
+        "Britaniyada",
+        "Galliyada",
+        "Skandinaviyada",
+        "Shimoliy Afrikada"
+       ],
+       "answer": 3,
+       "explain": "V asrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rimliklar qo'shni xalqlarni qanday atagan?",
+       "options": [
+        "Varvarlar",
+        "Vassallar",
+        "Senyorlar",
+        "Romeylar"
+       ],
+       "answer": 0,
+       "explain": "Madaniyati past deb bilishgan."
+      }
+     ],
+     "pages": "8–11",
+     "id": "7-jahon-2017-1"
+    },
+    {
+     "n": 2,
+     "title": "Franklar davlatining tashkil topishi",
+     "text": [
+      "## Xlodvig davlati",
+      "Franklar Reyn daryosining quyi oqimida yashagan. Ularga merovinglar urug'idan Xlodvig boshchilik qildi. 486-yilda u Galliyadagi Rim noibini yengib, Franklar davlatiga asos soldi. Keyinchalik bu yurt Fransiya deb atala boshladi.",
+      "## Xristianlikni qabul qilish",
+      "Xlodvig xristianlikni Rim cherkovidan qabul qildi. Ko'p franklar buni yoqtirmadi, lekin qiroldan qo'rqdi. Bu foydali qaror edi. Galliyadagi yepiskoplar va rimliklar qirolni qo'llay boshladi. Franklar va mahalliy aholi asta-sekin bitta xalqqa aylandi.",
+      "## Boshqaruv",
+      "Mamlakat viloyatlarga bo'lindi. Ularni qirol tayinlagan graflar boshqargan. Graf soliq yig'gan, sud qilgan va qo'shin to'plagan. Xalq yig'inlari esa o'z kuchini yo'qotdi. Qirol muhim ishlarni o'zi hal qila boshladi.",
+      "## Feodallar va qaram dehqonlar",
+      "Qirol jangchilariga xizmati uchun yer bergan. Bunday yer benefitsiy deyilgan. Yer bergan odam senyor, olgan odam vassal deb atalgan. Meros qoladigan va sotiladigan yer allod edi. Qurg'oqchilik va soliqlardan qashshoqlashgan dehqonlar yerini yo'qotdi. Ular katta yer egasiga qaram bo'lib qoldi. Shunday qilib, feodallar va qaram dehqonlar paydo bo'ldi.",
+      "## \"Sali haqiqati\"",
+      "Xlodvig eski odatlarni yozib chiqishni buyurdi. Bu qonunlar to'plami \"Sali haqiqati\" deb nomlandi. Unda jinoyatlar uchun jarimalar ko'rsatilgan. Qirol o'ziga foydali odatlarni qoldirgan. Bu kitob franklar hayotini o'rganish uchun juda muhim manba. Undan ularning xo'jaligi, oilasi va odatlarini bilib olamiz."
+     ],
+     "terms": [
+      [
+       "Senyor",
+       "vassali bor yirik yer egasi"
+      ],
+      [
+       "Vassal",
+       "senyorga xizmat qiluvchi feodal"
+      ],
+      [
+       "Allod",
+       "meros qoladigan, sotiladigan yer"
+      ],
+      [
+       "Benefitsiy",
+       "harbiy xizmat uchun berilgan yer"
+      ]
+     ],
+     "dates": [
+      [
+       "486-yil",
+       "Franklar davlati tuzildi"
+      ]
+     ],
+     "people": [
+      [
+       "Xlodvig",
+       "franklar qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Franklar davlatiga Xlodvig asos solgan.",
+       "answer": "To'g'ri",
+       "explain": "486-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vassal yerni bergan odam.",
+       "answer": "Noto'g'ri",
+       "explain": "Yerni senyor beradi, vassal oladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Sali haqiqati\" qonunlar to'plami.",
+       "answer": "To'g'ri",
+       "explain": "Franklar odatlari yozilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xlodvig xristianlikni taqiqlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U o'zi xristian bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Graf nima ish qilgan?",
+       "options": [
+        "Viloyatni boshqargan",
+        "Faqat she'r yozgan",
+        "Papani saylagan",
+        "Kema yasagan"
+       ],
+       "answer": 0,
+       "explain": "Soliq, sud va qo'shin unga bog'liq edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Benefitsiy nima?",
+       "options": [
+        "Xizmat uchun berilgan yer",
+        "Jarima",
+        "Cherkov bayrami",
+        "Qurol"
+       ],
+       "answer": 0,
+       "explain": "Sharqda unga iqto o'xshaydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xlodvig qaysi sulolaga mansub?",
+       "options": [
+        "Karolinglar",
+        "Merovinglar",
+        "Kapetinglar",
+        "Piastlar"
+       ],
+       "answer": 1,
+       "explain": "Franklarning birinchi sulolasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xristianlikning Xlodvigga foydasi nima?",
+       "options": [
+        "Soliq yo'qoldi",
+        "Yepiskoplar va rimliklar uni qo'lladi",
+        "Urushlar tugadi",
+        "U papa bo'ldi"
+       ],
+       "answer": 1,
+       "explain": "Hokimiyati kuchaydi."
+      }
+     ],
+     "pages": "12–16",
+     "id": "7-jahon-2017-2"
+    },
+    {
+     "n": 3,
+     "title": "Franklar imperiyasi",
+     "text": [
+      "## Buyuk Karl",
+      "Karl 768–814-yillarda hukmronlik qildi. U ko'p yurishlar qilib, katta davlat tuzgani uchun \"Buyuk\" deb atalgan. Uning ismidan \"korol\", ya'ni qirol so'zi kelib chiqqan.",
+      "## Yurishlari",
+      "773-yilda Karl Italiyadagi langobardlarga qarshi urush boshladi va ularning yerini qo'shib oldi. 778-yilda Ispaniyaga yurishi muvaffaqiyatsiz chiqdi. Qaytishda graf Roland halok bo'ldi. Xalq u haqda \"Roland haqida qo'shiq\" dostonini yaratgan. Sakslar bilan urush esa 772–804-yillarda davom etdi. Karl ularni majburan xristian qildi.",
+      "## Imperator toji",
+      "800-yilda Rimda papa Lev III ga qarshi isyon ko'tarildi. Karl isyonni bostirib, papani qutqardi. Buning uchun papa uning boshiga imperator tojini kiydirdi. G'arbda yana imperiya paydo bo'ldi. Karl o'zini Rim imperatorlarining vorisi deb bildi.",
+      "## Boshqaruv va maorif",
+      "Karl mamlakatni graflar yordamida boshqargan. Maxsus vakillar graflarning ishini tekshirgan. Poytaxti Axen shahri edi. U maktablar ochdi va olimlarni saroyga yig'di. Karlning o'zi ham o'qish-yozishni o'rganishga harakat qilgan.",
+      "## Imperiyaning bo'linishi",
+      "Imperiyada turli xalqlar yashagan. Ularni faqat Karlning kuchi birlashtirib turgan. U o'lgach, nevaralari taxt talashdi. 843-yilda Verden shahrida davlat uchga bo'lindi. Shu yerlarda keyin Fransiya, Germaniya va Italiya paydo bo'ldi. Feodallar kuchaydi, qirollar esa zaiflashdi. Yevropada siyosiy tarqoqlik davri boshlandi."
+     ],
+     "terms": [
+      [
+       "Imperiya",
+       "ko'p xalqlarni birlashtirgan yirik davlat"
+      ],
+      [
+       "Siyosiy tarqoqlik",
+       "davlatning mayda bo'laklarga ajralishi"
+      ]
+     ],
+     "dates": [
+      [
+       "768–814-yillar",
+       "Buyuk Karl hukmronligi"
+      ],
+      [
+       "800-yil",
+       "Karl imperator bo'ldi"
+      ],
+      [
+       "843-yil",
+       "Verden bo'linishi"
+      ]
+     ],
+     "people": [
+      [
+       "Buyuk Karl",
+       "Franklar imperatori"
+      ],
+      [
+       "Lev III",
+       "Karlga toj kiydirgan papa"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Karl 800-yilda imperator bo'ldi.",
+       "answer": "To'g'ri",
+       "explain": "Tojni papa Lev III kiydirdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sakslar Karlga urushsiz taslim bo'ldi.",
+       "answer": "Noto'g'ri",
+       "explain": "Urush 30 yildan ortiq davom etdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Korol\" so'zi Karl ismidan kelib chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "Qirol degan ma'noni bildiradi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Karl imperiyasi hozirgacha saqlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "843-yilda uchga bo'lingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Imperiya qaysi shaharda bo'lindi?",
+       "options": [
+        "Verdenda",
+        "Rimda",
+        "Axenda",
+        "Parijda"
+       ],
+       "answer": 0,
+       "explain": "843-yilgi shartnoma."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Roland kim?",
+       "options": [
+        "Rim papasi",
+        "Langobard qiroli",
+        "Rohib tarixchi",
+        "Dostonda kuylangan graf"
+       ],
+       "answer": 3,
+       "explain": "U 778-yilda halok bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Karl 773-yilda kimga qarshi yurdi?",
+       "options": [
+        "Langobardlarga",
+        "Vikinglarga",
+        "Vizantiyaga",
+        "Vengerlarga"
+       ],
+       "answer": 0,
+       "explain": "Italiyada."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Imperiya nega parchalandi?",
+       "options": [
+        "Zilzila bo'ldi",
+        "Arablar bosib oldi",
+        "Xalqlari turlicha, vorislari taxt talashdi",
+        "Papa taqiqladi"
+       ],
+       "answer": 2,
+       "explain": "Uni Karlning kuchi ushlab turgan."
+      }
+     ],
+     "pages": "17–20",
+     "id": "7-jahon-2017-3"
+    },
+    {
+     "n": 4,
+     "title": "Britaniyadan Angliyaga",
+     "text": [
+      "## Angl-sakslar bosqini",
+      "V asr boshida Rim qo'shini Britaniyadan chiqib ketdi. Orolda keltlar, ya'ni brittlar yashagan. Tez orada dengiz ortidan angllar, sakslar va yutlar bostirib keldi. Ular shaharlarni vayron qildi. Ko'p brittlar qochib, Galliyaning shimoli-g'arbiga o'tdi. O'sha joy Bretan deb ataldi.",
+      "## Qirol Artur",
+      "Brittlarni Amvrosiy Avrelian degan sarkarda birlashtirdi. U bosqinni yarim asrcha to'xtatib turdi. Ehtimol, qirol Artur haqidagi afsonalar shu kurash xotirasidan tug'ilgan. Keyin yozuvchilar Artur va uning ritsarlari haqida ko'p asar yaratgan.",
+      "## Angliyaning paydo bo'lishi",
+      "Angl-sakslar orolda yettita qirollik tuzdi. Vaqt o'tib ular bitta xalqqa birlashdi. Ularning tili ingliz tili, yurti Angliya deb ataldi. Keltlar esa Shotlandiya, Uels va Irlandiyada saqlanib qoldi.",
+      "## Normannlar hujumi",
+      "IX asrda Daniya va Norvegiyadan normannlar, ya'ni vikinglar kela boshladi. Ular tez kemalarda suzib, monastir va shaharlarni talagan. 842-yilda Londonni yoqishdi. Keyin orolning katta qismini egallashdi.",
+      "## Buyuk Alfred",
+      "Uesseks qiroli Alfred (871–899) daniyaliklarni yengdi. Sulhga ko'ra, janub Alfredga, shimol daniyaliklarga qoldi. Alfred yangi qo'shin tuzdi: besh qishloqi bitta jangchini boqqan va qurollantirgan. U qal'alar va kemalar ham qurdirdi. Qonunlar yozildi, yurt tarixi haqida solnoma boshlandi. Alfredning vorislari X asrda butun Angliyani birlashtirdi. XI asr boshida esa uni Daniya qiroli bosib oldi."
+     ],
+     "terms": [
+      [
+       "Viking (normann)",
+       "Skandinaviyadan kelgan dengiz jangchisi"
+      ],
+      [
+       "Drujina",
+       "ko'ngilli jangchilar bo'linmasi"
+      ],
+      [
+       "Solnoma",
+       "voqealar yilma-yil yozilgan kitob"
+      ]
+     ],
+     "dates": [
+      [
+       "V asr",
+       "angl-sakslar bosqini"
+      ],
+      [
+       "871–899-yillar",
+       "Buyuk Alfred hukmronligi"
+      ]
+     ],
+     "people": [
+      [
+       "Amvrosiy Avrelian",
+       "brittlar sarkardasi"
+      ],
+      [
+       "Buyuk Alfred",
+       "Uesseks qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Angl-sakslar yettita qirollik tuzgan.",
+       "answer": "To'g'ri",
+       "explain": "Keyin ular birlashdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Brittlar vikinglarning boshqa nomi.",
+       "answer": "Noto'g'ri",
+       "explain": "Brittlar — kelt xalqi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Alfred daniyaliklarni yengdi.",
+       "answer": "To'g'ri",
+       "explain": "U Uesseks qiroli edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bretan Britaniyaning sharqida joylashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Fransiyaning shimoli-g'arbida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Alfredning yangi qo'shini qanday tuzildi?",
+       "options": [
+        "Besh kishi bitta jangchini ta'minladi",
+        "Yollanma arablardan",
+        "Faqat qullardan",
+        "Hamma askar bo'ldi"
+       ],
+       "answer": 0,
+       "explain": "Jangchi doim mashq qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vikinglar Londonni qachon yoqdi?",
+       "options": [
+        "486-yil",
+        "955-yil",
+        "842-yil",
+        "1066-yil"
+       ],
+       "answer": 2,
+       "explain": "Talonchilik hujumi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Afsonaviy himoyachi qirol kim?",
+       "options": [
+        "Otton",
+        "Karl",
+        "Artur",
+        "Meshko"
+       ],
+       "answer": 2,
+       "explain": "Uning ritsarlari haqida ko'p asar bor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Keltlar qayerda saqlanib qoldi?",
+       "options": [
+        "Irlandiya va Shotlandiyada",
+        "Daniyada",
+        "Londonda",
+        "Italiyada"
+       ],
+       "answer": 0,
+       "explain": "Uelsda ham."
+      }
+     ],
+     "pages": "21–25",
+     "id": "7-jahon-2017-4"
+    },
+    {
+     "n": 5,
+     "title": "Muqaddas Rim imperiyasi",
+     "text": [
+      "## Germaniya qirolligi",
+      "Karl imperiyasi bo'lingach, sharqiy qismdan Germaniya paydo bo'ldi. 919-yilda zodagonlar Saksoniya gersogi Genrix I ni qirol qilib sayladi. U vengerlar bilan vaqtincha sulh tuzdi va tayyorgarlik ko'rdi.",
+      "## Burglar",
+      "Genrix burg degan qal'alar qurdirdi. Har to'qqiz dehqondan biri burgga ko'chgan va jangchi bo'lgan. Qolgan sakkiztasi uni boqqan. Yig'in va bayramlar ham burgda o'tkazilgan. Shu tariqa mudofaa kuchaydi.",
+      "## Lex jangi",
+      "O'g'li Otton I (936–973) og'ir qurolli ritsarlar otliq qo'shinini tuzdi. 955-yilda Lex daryosi bo'yida u vengerlarni yengdi. Ular Germaniyaga boshqa hujum qilmadi. Bu g'alaba Ottonni Yevropadagi eng kuchli qirolga aylantirdi.",
+      "## Yangi imperiya",
+      "962-yilda Otton Rimga bordi. Papa unga imperator tojini kiydirdi. Shunday qilib, Muqaddas Rim imperiyasi tuzildi. Unga Germaniya va Shimoliy Italiya kirgan. Imperatorlar o'zini qadimgi Rimning davomchisi deb bilgan. Italiya shaharlari esa ularga to'liq bo'ysunmagan. Imperiya 1806-yilgacha yashadi.",
+      "## Cherkovga tayanish",
+      "Gersoglar ko'pincha imperatorga itoat qilmasdi. Shuning uchun Otton yepiskop va abbatlarga tayandi. Ularga yer va huquqlar berdi. Yepiskoplarni imperatorning o'zi tayinlagan. Ba'zan hatto papani ham almashtirgan. Bu imperatorni kuchaytirdi. Lekin keyin papalar bunga qarshi chiqdi va ular orasida uzoq kurash boshlandi. Otton III Rimni poytaxt qilmoqchi bo'ldi, ammo bu orzu amalga oshmadi."
+     ],
+     "terms": [
+      [
+       "Gersog",
+       "yirik viloyat hukmdori"
+      ],
+      [
+       "Yepiskop",
+       "yuqori martabali ruhoniy"
+      ],
+      [
+       "Ritsar",
+       "og'ir qurolli otliq jangchi"
+      ]
+     ],
+     "dates": [
+      [
+       "919-yil",
+       "Genrix I qirol bo'ldi"
+      ],
+      [
+       "955-yil",
+       "Lex jangi"
+      ],
+      [
+       "962–1806-yillar",
+       "Muqaddas Rim imperiyasi"
+      ]
+     ],
+     "people": [
+      [
+       "Genrix I",
+       "Germaniya qiroli"
+      ],
+      [
+       "Otton I",
+       "Muqaddas Rim imperiyasi asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Otton I 962-yilda imperator bo'ldi.",
+       "answer": "To'g'ri",
+       "explain": "Tojni Rimda kiydi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Lex jangida vengerlar yengdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Otton I yengdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Imperator yepiskoplarni o'zi tayinlagan.",
+       "answer": "To'g'ri",
+       "explain": "Ularga tayanib boshqargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muqaddas Rim imperiyasi 100 yil yashagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U 1806-yilgacha yashagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Burg nima?",
+       "options": [
+        "Qal'a",
+        "Kema",
+        "Soliq",
+        "Cherkov"
+       ],
+       "answer": 0,
+       "explain": "Vengerlardan himoya uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Genrix I qachon qirol bo'ldi?",
+       "options": [
+        "919-yil",
+        "843-yil",
+        "962-yil",
+        "1000-yil"
+       ],
+       "answer": 0,
+       "explain": "Uni zodagonlar saylagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Imperiyaga qaysi yerlar kirgan?",
+       "options": [
+        "Angliya va Daniya",
+        "Germaniya va Shimoliy Italiya",
+        "Ispaniya va Misr",
+        "Polsha va Rus"
+       ],
+       "answer": 1,
+       "explain": "Italiya shaharlari to'liq bo'ysunmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Otton nega cherkovga tayandi?",
+       "options": [
+        "Qo'shini yo'q edi",
+        "U rohib edi",
+        "Gersoglar unga itoat qilmagani uchun",
+        "Papa buyurgani uchun"
+       ],
+       "answer": 2,
+       "explain": "Yepiskoplar sodiq xizmat qilgan."
+      }
+     ],
+     "pages": "26–28",
+     "id": "7-jahon-2017-5"
+    },
+    {
+     "n": 6,
+     "title": "Vizantiya: G'arb va Sharq orasida",
+     "text": [
+      "## Sharqiy Rim",
+      "395-yilda Rim imperiyasi ikkiga bo'lindi. Sharqiy qism Vizantiya deb ataladi. Poytaxti Konstantinopol edi. Unga Bolqon, Kichik Osiyo, Suriya va Misr kirgan. Aholining ko'pi yunon tilida gaplashgan, lekin o'zini \"romey\", ya'ni rimlik deb atagan.",
+      "## Boy mamlakat",
+      "G'arbiy Rim qulagan bo'lsa ham, Vizantiya yana ming yil yashadi. Unda erkin dehqonlar ko'p, shaharlar boy edi. Konstantinopol Osiyo va Yevropa yo'llari kesishgan joyda turgan. Uning oltin tangasi hamma joyda qabul qilingan. Savdogarlar ipak, ziravor va zargarlik buyumlarini sotgan.",
+      "## Hokimiyat",
+      "Imperator vasilevs deb atalgan. Unga ko'p amaldor xizmat qilgan. Oddiy oiladan chiqqan bilimli odam ham yuqori lavozimga erisha olgan. Vizantiyaliklar yunon ilmi va maktablarini saqlab qolgan. Odamlar ippodromdagi poygalarni yaxshi ko'rgan.",
+      "## Yustinian I",
+      "Yustinian (527–565) dehqon oilasidan edi. U savdoni jonlantirdi va Rim qonunlarini tartibga soldi. Rafiqasi Feodora ham aqlli va jasur ayol bo'lgan. Yustinian eski Rim yerlarini qaytarmoqchi bo'ldi. Sarkarda Velisariy Shimoliy Afrikada vandallarni, Italiyada ostgotlarni yengdi. Ispaniyaning janubi ham olindi.",
+      "## Zaiflashish",
+      "Yustiniandan keyin ko'p yer qo'ldan ketdi. Slavyanlar Bolqonga ko'chib keldi. VII asrda arablar Suriya va Misrni oldi. Erkin dehqonlar qashshoqlashib, yirik yer egalariga qaram bo'ldi. IX–XI asrlarda feodallar qal'a qurib, o'z qo'shinini tuzdi. Imperator hokimiyati zaiflashdi."
+     ],
+     "terms": [
+      [
+       "Vasilevs",
+       "Vizantiya imperatori"
+      ],
+      [
+       "Ippodrom",
+       "ot poygasi o'tadigan joy"
+      ]
+     ],
+     "dates": [
+      [
+       "395-yil",
+       "Rim imperiyasi bo'lindi"
+      ],
+      [
+       "527–565-yillar",
+       "Yustinian I hukmronligi"
+      ]
+     ],
+     "people": [
+      [
+       "Yustinian I",
+       "Vizantiya imperatori"
+      ],
+      [
+       "Feodora",
+       "Yustinianning rafiqasi"
+      ],
+      [
+       "Velisariy",
+       "sarkarda"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Vizantiya poytaxti Konstantinopol edi.",
+       "answer": "To'g'ri",
+       "explain": "Hozirgi Istanbul."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vizantiyaliklar o'zini \"varvar\" deb atagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular o'zini romey — rimlik deb bilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Velisariy Yustinianning sarkardasi edi.",
+       "answer": "To'g'ri",
+       "explain": "U vandal va ostgotlarni yengdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "VII asrda arablar Vizantiyaga yer qaytarib berdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular Suriya va Misrni tortib oldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vizantiya imperatori qanday atalgan?",
+       "options": [
+        "Vasilevs",
+        "Konung",
+        "Graf",
+        "Roja"
+       ],
+       "answer": 0,
+       "explain": "Yunoncha \"podsho\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rim imperiyasi qachon ikkiga bo'lindi?",
+       "options": [
+        "395-yil",
+        "476-yil",
+        "527-yil",
+        "800-yil"
+       ],
+       "answer": 0,
+       "explain": "Feodosiy o'g'illariga bo'lib berdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yustinianning maqsadi nima edi?",
+       "options": [
+        "Papani yengish",
+        "Eski Rim yerlarini qaytarish",
+        "Poytaxtni ko'chirish",
+        "Soliqni bekor qilish"
+       ],
+       "answer": 1,
+       "explain": "Afrika, Italiya, Janubiy Ispaniya olindi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vizantiyani nega \"oltin ko'prik\" deyishgan?",
+       "options": [
+        "Ko'prigi oltindan bo'lgani uchun",
+        "Osiyo va Yevropani savdo bilan bog'lagani uchun",
+        "Koni ko'pligi uchun",
+        "Toji uchun"
+       ],
+       "answer": 1,
+       "explain": "Konstantinopol savdo yo'lida turgan."
+      }
+     ],
+     "pages": "29–32",
+     "id": "7-jahon-2017-6"
+    },
+    {
+     "n": 7,
+     "title": "Slavyanlar va ularda davlatlarning tashkil topishi",
+     "text": [
+      "## Slavyanlar kimlar?",
+      "Slavyanlar Elba, Visla va Dunay daryolari oralig'ida yashagan. Keyin ular uch guruhga bo'lindi. G'arbiy slavyanlar — chexlar, polyaklar va slovaklar. Janubiy slavyanlar — serblar, xorvatlar, bolgarlar va boshqalar. Sharqiy slavyanlardan ruslar, ukrainlar va beloruslar chiqqan.",
+      "## Hayoti va dini",
+      "Ular arpa va tariq ekkan, mol boqqan, baliq tutgan. Muhim ishlar veche degan xalq yig'inida hal qilingan. Knyaz drujina bilan yurtni himoya qilgan. Slavyanlar tabiat kuchlari va ajdodlar ruhiga sig'ingan. Vizantiyaliklar ularni erksevar va mehmondo'st xalq deb yozgan.",
+      "## Bolgariya",
+      "VII asrda Volga tomondan turkiy bulg'orlar Bolqonga keldi. Ularning xoni Asparux edi. Bulg'orlar slavyanlar bilan birga Bolgariya davlatini tuzdi. U podsho Simeon (893–927) davrida eng kuchli bo'ldi. Keyin Vizantiya uni bosib oldi.",
+      "## Chexiya",
+      "Vltava daryosi bo'yidagi qabilalarni chexlar birlashtirdi. X asr boshida davlat tuzildi. Knyaz Vatslav xristianlikni yoydi. Bunga qarshi bo'lganlar uni o'z ukasi qo'li bilan o'ldirtirdi. Keyin xalq Vatslavni avliyo deb bildi. Chex hukmdorlari german imperatorini rasman tan olgan, lekin ichki ishlarida mustaqil edi.",
+      "## Polsha",
+      "X asr o'rtalarida knyaz Meshko I polyak qabilalarini birlashtirdi. U piastlar sulolasidan edi. Meshko xristianlikni qabul qildi. O'g'li Boleslav Jasur davlatni kengaytirdi va german imperatorlariga qarshi kurashdi. U Polsha mustaqilligini saqlab qoldi. Shu tariqa slavyan xalqlarining o'z davlatlari paydo bo'ldi."
+     ],
+     "terms": [
+      [
+       "Veche",
+       "slavyanlarning xalq yig'ini"
+      ],
+      [
+       "Knyaz",
+       "slavyan hukmdori"
+      ]
+     ],
+     "dates": [
+      [
+       "VII asr oxiri",
+       "Bolgariya davlati"
+      ],
+      [
+       "X asr",
+       "Chexiya va Polsha davlatlari"
+      ]
+     ],
+     "people": [
+      [
+       "Asparux",
+       "bulg'orlar xoni"
+      ],
+      [
+       "Vatslav",
+       "Chexiya knyazi"
+      ],
+      [
+       "Meshko I",
+       "Polsha davlati asoschisi"
+      ],
+      [
+       "Boleslav Jasur",
+       "Polsha hukmdori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Polyaklar g'arbiy slavyanlarga kiradi.",
+       "answer": "To'g'ri",
+       "explain": "Chexlar va slovaklar ham."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Veche — slavyan jangchisi.",
+       "answer": "Noto'g'ri",
+       "explain": "Veche — xalq yig'ini."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bulg'orlar turkiy xalq bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Keyin slavyanlar bilan qo'shilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Meshko I Chexiya davlatiga asos solgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Polshaga asos solgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bolgariya kimning davrida eng kuchli bo'ldi?",
+       "options": [
+        "Simeon",
+        "Vatslav",
+        "Boleslav",
+        "Asparux"
+       ],
+       "answer": 0,
+       "explain": "893–927-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vatslav nega o'ldirildi?",
+       "options": [
+        "Soliqni bekor qilgani uchun",
+        "Qochib ketgani uchun",
+        "Xristianlikni yoygani uchun",
+        "Yozuv yaratgani uchun"
+       ],
+       "answer": 2,
+       "explain": "Fitna uyushtirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Piastlar qaysi davlat sulolasi?",
+       "options": [
+        "Bolgariya",
+        "Vizantiya",
+        "Angliya",
+        "Polsha"
+       ],
+       "answer": 3,
+       "explain": "Birinchi knyazi Meshko I."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi xalq janubiy slavyan?",
+       "options": [
+        "Serblar",
+        "Ruslar",
+        "Chexlar",
+        "Polyaklar"
+       ],
+       "answer": 0,
+       "explain": "Xorvatlar ham janubiy."
+      }
+     ],
+     "pages": "33–36",
+     "id": "7-jahon-2017-7"
+    },
+    {
+     "n": 8,
+     "title": "Sharqiy slavyanlar. Kiyev Rusi",
+     "text": [
+      "## Sharqiy slavyanlar",
+      "Sharqiy slavyanlar Dnepr daryosi bo'yida yashagan. Ular bug'doy va arpa ekkan, kulolchilik qilgan. Daryolar orqali Skandinaviyadan Vizantiyaga savdo yo'li o'tgan. Bu yo'lda Novgorod va Kiyev shaharlari o'sdi.",
+      "## Davlat tuzilishi",
+      "Solnomada yozilishicha, slavyanlar varyaglardan, ya'ni normannlardan knyaz so'ragan. Ryurik Novgorodda hukmdor bo'lgan. 882-yilda uning qarindoshi Oleg Kiyevni oldi. Shimol va janub birlashdi va Kiyev Rusi davlati paydo bo'ldi. Oleg Vizantiya bilan foydali savdo shartnomasi tuzdi.",
+      "## Igor, Olga va Svyatoslav",
+      "Knyaz Igor bijanaklar va Vizantiya bilan urushdi. 945-yilda drevlyanlar uni o'ldirdi. Rafiqasi Olga davlatni aql va diplomatiya bilan boshqardi. U xristian bo'ldi. O'g'li Svyatoslav esa jangchi knyaz edi. U Xazar xoqonligini yengdi va uning poytaxti Itilni oldi.",
+      "## Xristianlik",
+      "Knyaz Vladimir 988-yilda xristianlikni Vizantiyadan qabul qildi. Bu davlatni birlashtirdi va Yevropaga yaqinlashtirdi. Cherkovlar va maktablar qurila boshladi.",
+      "## Yaroslav Donishmand",
+      "Yaroslav (1019–1054) davrida Kiyev Rusi gullab-yashnadi. U bijanaklarni yengdi va Kiyevda Avliyo Sofiya ibodatxonasini qurdirdi. Birinchi yozma qonunlar — \"Rus haqiqati\" tuzildi. Keyin qipchoqlar hujumi kuchaydi. Vladimir Monomax (1113–1125) ularni yengdi. Uning o'limidan so'ng knyazlar yana bo'linib ketdi. Kiyev Rusi mayda knyazliklarga ajraldi."
+     ],
+     "terms": [
+      [
+       "Varyaglar",
+       "ruslar normannlarga bergan nom"
+      ],
+      [
+       "Yilnoma",
+       "yilma-yil yozilgan tarix"
+      ],
+      [
+       "Siyosiy tarqoqlik",
+       "davlatning mayda qismlarga bo'linishi"
+      ]
+     ],
+     "dates": [
+      [
+       "882-yil",
+       "Kiyev Rusi tuzildi"
+      ],
+      [
+       "988-yil",
+       "xristianlik qabul qilindi"
+      ],
+      [
+       "1019–1054-yillar",
+       "Yaroslav Donishmand hukmronligi"
+      ]
+     ],
+     "people": [
+      [
+       "Oleg",
+       "Kiyev Rusi asoschisi"
+      ],
+      [
+       "Olga",
+       "Kiyev malikasi"
+      ],
+      [
+       "Vladimir",
+       "xristianlikni joriy etgan knyaz"
+      ],
+      [
+       "Yaroslav Donishmand",
+       "\"Rus haqiqati\"ni tuzdirgan knyaz"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Oleg 882-yilda Kiyevni oldi.",
+       "answer": "To'g'ri",
+       "explain": "Kiyev Rusi shundan boshlanadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Svyatoslav xristianlikni davlat dini qildi.",
+       "answer": "Noto'g'ri",
+       "explain": "Buni Vladimir 988-yilda qildi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Rus haqiqati\" — qonunlar to'plami.",
+       "answer": "To'g'ri",
+       "explain": "Yaroslav davrida tuzilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Olga davlatni faqat urush bilan boshqargan.",
+       "answer": "Noto'g'ri",
+       "explain": "U diplomatiyaga tayangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Svyatoslav kimni yengdi?",
+       "options": [
+        "Franklarni",
+        "Arab xalifaligini",
+        "Polshani",
+        "Xazar xoqonligini"
+       ],
+       "answer": 3,
+       "explain": "Poytaxti Itilni oldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Avliyo Sofiya ibodatxonasini Kiyevda kim qurdirgan?",
+       "options": [
+        "Oleg",
+        "Igor",
+        "Monomax",
+        "Yaroslav"
+       ],
+       "answer": 3,
+       "explain": "Bijanaklar ustidan g'alabadan keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Varyaglar kimlar?",
+       "options": [
+        "Yunon olimlari",
+        "Qipchoqlar",
+        "Skandinaviyalik normannlar",
+        "Arab savdogarlari"
+       ],
+       "answer": 2,
+       "explain": "Slavyanlar ularni shunday atagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Monomax kimlarga qarshi kurashdi?",
+       "options": [
+        "Xitoyliklarga",
+        "Angl-sakslarga",
+        "Vandallarga",
+        "Qipchoqlarga"
+       ],
+       "answer": 3,
+       "explain": "XII asr boshida."
+      }
+     ],
+     "pages": "37–40",
+     "id": "7-jahon-2017-8"
+    },
+    {
+     "n": 9,
+     "title": "Yevropa xalqlari madaniyati",
+     "text": [
+      "## Karl maktablari",
+      "Buyuk Karl cherkovlar yonida maktablar ochishni buyurdi. Saroyiga olimlarni chaqirdi. Ular orasida Alkuin va tarixchi Eyngard bor edi. Eyngard Karlning hayotini yozib qoldirgan.",
+      "## Vizantiya madaniyati",
+      "Vizantiya o'sha davrda Yevropadagi eng madaniyatli mamlakat edi. Unda yunon ilmi saqlangan. Konstantinopolda oliy maktablar ishlagan. Ustalar mozaika, freska va ikona yaratgan. Mozaika — mayda tosh va shisha bo'laklaridan yasalgan rasm. Yustinian davrida qurilgan Avliyo Sofiya ibodatxonasi ulkan gumbazi bilan hayratga solgan. Dengiz janglarida \"grek olovi\" ishlatilgan. Bu yonuvchi suyuqlikni suv ham o'chira olmagan.",
+      "## Roman uslubi",
+      "G'arbiy Yevropada cherkovlar roman uslubida qurilgan. Ularning devori qalin, derazasi kichik, eshigi yoysimon bo'lgan. Bino qal'aga o'xshagan.",
+      "## Maktab va kitob",
+      "Maktablar monastir va cherkovlarda bo'lgan. Dars lotin tilida o'tilgan. Bolalar \"yetti erkin san'at\"ni o'rgangan. Avval grammatika, ritorika va dialektika, keyin arifmetika, geometriya, musiqa va astronomiya o'qitilgan. Kitoblar teridan tayyorlangan pergamentga qo'lda yozilgan. Shuning uchun ular juda qimmat edi. Ko'p ritsarlar ham yozishni bilmagan.",
+      "## Slavyan yozuvi",
+      "IX asrda aka-uka rohiblar Kirill va Mefodiy slavyanlar uchun alifbo tuzdi. Ular diniy kitoblarni slavyan tiliga tarjima qildi. Keyin shogirdlari kirillitsa yozuvini yaratdi. U yunon harflariga asoslangan. Bu yozuv Bolgariyadan Rusga tarqaldi. Yaroslav Donishmand davrida Kiyev va Novgorodda maktablar ochildi va yilnomalar yozila boshladi."
+     ],
+     "terms": [
+      [
+       "Mozaika",
+       "mayda bo'laklardan yasalgan tasvir"
+      ],
+      [
+       "Pergament",
+       "yozish uchun ishlov berilgan teri"
+      ],
+      [
+       "Roman uslubi",
+       "qalin devorli, yoysimon eshikli me'morchilik"
+      ],
+      [
+       "Skriptoriy",
+       "kitob ko'chiriladigan ustaxona"
+      ]
+     ],
+     "dates": [
+      [
+       "IX asr",
+       "slavyan yozuvi yaratildi"
+      ]
+     ],
+     "people": [
+      [
+       "Alkuin",
+       "Karl saroyidagi olim"
+      ],
+      [
+       "Eyngard",
+       "Buyuk Karl tarjimayi holini yozgan"
+      ],
+      [
+       "Kirill va Mefodiy",
+       "slavyan alifbosi yaratuvchilari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Pergament teridan tayyorlangan.",
+       "answer": "To'g'ri",
+       "explain": "Unga kitob yozilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'rta asrda hamma ritsar savodli edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ko'plari yozishni bilmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Roman uslubida devor qalin, deraza kichik bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Bino qal'aga o'xshagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Grek olovi\" bayram mushagi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U dengiz janglarida qurol bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mozaika nima?",
+       "options": [
+        "Yozuv turi",
+        "Cholg'u",
+        "Teri kitob",
+        "Mayda tosh va shishadan rasm"
+       ],
+       "answer": 3,
+       "explain": "Vizantiya ustalari mashhur edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Yetti erkin san'at\"ga qaysi biri kiradi?",
+       "options": [
+        "Grammatika",
+        "Temirchilik",
+        "Ovchilik",
+        "Savdo"
+       ],
+       "answer": 0,
+       "explain": "Trivium va kvadrium fanlari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Slavyan alifbosini kimlar tuzgan?",
+       "options": [
+        "Alkuin va Eyngard",
+        "Ryurik va Oleg",
+        "Platon va Sezar",
+        "Kirill va Mefodiy"
+       ],
+       "answer": 3,
+       "explain": "IX asrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Maktabda dars qaysi tilda bo'lgan?",
+       "options": [
+        "Ingliz tilida",
+        "Arab tilida",
+        "Frank tilida",
+        "Lotin tilida"
+       ],
+       "answer": 3,
+       "explain": "G'arbiy Yevropada."
+      }
+     ],
+     "pages": "41–46",
+     "id": "7-jahon-2017-9"
+    }
+   ]
+  },
+  {
+   "title": "II bob. Ilk o'rta asrlarda Osiyo",
+   "topics": [
+    {
+     "n": 10,
+     "title": "Arabiston ilk o'rta asrlar boshida",
+     "text": [
+      "## Yurt va odamlar",
+      "Arabiston yarimorolining katta qismi cho'l. U yerda badaviylar, ya'ni ko'chmanchilar tuya, qo'y va ot boqqan. Janub va g'arbda dehqonlar xurmo va uzum yetishtirgan. Eng unumdor o'lka Yaman edi. Rimliklar uni \"Baxtli Arabiston\" deb atagan.",
+      "## Karvon yo'llari",
+      "Hindiston va Afrikadan Vizantiyaga boradigan karvonlar Arabiston orqali o'tgan. Yo'l bo'yida shaharlar o'sgan. Eng yirigi Makka edi. Odamlar karvonlarga xizmat qilib, savdo bilan kun kechirgan. VI asr oxirida Eron Yamanni oldi va yo'llar o'zgardi. Savdo pasaydi, xalq qashshoqlashdi. Qabilalar suv va yaylov uchun urushdi.",
+      "## Eski e'tiqodlar",
+      "Arablarning ko'pi ko'p xudolarga sig'ingan. Ular muqaddas toshlarni ulug'lagan. Har qabilaning o'z sanami bor edi. Makkadagi Ka'bada ham ko'p sanam turgan.",
+      "## Muhammad payg'ambar",
+      "Muhammad (s.a.v.) 570-yilda Makkada, quraysh qabilasida tug'ilgan. Yoshligida yetim qolib, bobosi va amakisi tarbiyasida o'sgan. Musulmonlar e'tiqodiga ko'ra, 610-yildan unga Allohdan vahiy kela boshlagan. U yagona Allohga ishonishga chaqirdi. Muqaddas kitob Qur'on 114 suradan iborat.",
+      "## Arablarning birlashuvi",
+      "Makka zodagonlari yangi dinga qarshi chiqdi. 622-yilda Muhammad (s.a.v.) tarafdorlari bilan Madinaga ko'chdi. Bu voqea hijrat deb ataladi. Musulmonlar yil hisobi shundan boshlanadi. 630-yilda Makka jangsiz olindi, Ka'ba sanamlardan tozalandi. Arab qabilalari bitta din va bitta davlat atrofida birlashdi. O'zaro urushlar to'xtadi."
+     ],
+     "terms": [
+      [
+       "Badaviy",
+       "ko'chmanchi arab"
+      ],
+      [
+       "Hijrat",
+       "Makkadan Madinaga ko'chish"
+      ],
+      [
+       "Islom",
+       "yagona Allohga ishonishga asoslangan din"
+      ]
+     ],
+     "dates": [
+      [
+       "570-yil",
+       "Muhammad (s.a.v.) tavalludi"
+      ],
+      [
+       "622-yil",
+       "hijrat"
+      ],
+      [
+       "630-yil",
+       "Makka olindi"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad (s.a.v.)",
+       "islom payg'ambari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Hijrat 622-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Makkadan Madinaga ko'chish."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Badaviylar dengizchi xalq edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular cho'lda mol boqqan ko'chmanchilar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Makka karvon yo'lidagi yirik shahar edi.",
+       "answer": "To'g'ri",
+       "explain": "Aholisi savdo bilan yashagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Makka 630-yilda qattiq jang bilan olindi.",
+       "answer": "Noto'g'ri",
+       "explain": "U jangsiz olindi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Baxtli Arabiston\" qaysi o'lka?",
+       "options": [
+        "Hijoz",
+        "Suriya",
+        "Misr",
+        "Yaman"
+       ],
+       "answer": 3,
+       "explain": "Yeri unumdor bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Muhammad (s.a.v.) qaysi qabiladan?",
+       "options": [
+        "Frank",
+        "Barlos",
+        "Yag'mo",
+        "Quraysh"
+       ],
+       "answer": 3,
+       "explain": "Makkada yashagan qabila."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "VI asr oxirida savdo nega pasaydi?",
+       "options": [
+        "Eron Yamanni olib, yo'llar o'zgardi",
+        "Dengiz quridi",
+        "Tuyalar qirildi",
+        "Makka yondi"
+       ],
+       "answer": 0,
+       "explain": "Aholi qashshoqlashdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qur'onda nechta sura bor?",
+       "options": [
+        "28",
+        "114",
+        "70",
+        "99"
+       ],
+       "answer": 1,
+       "explain": "Musulmonlarning muqaddas kitobi."
+      }
+     ],
+     "pages": "47–50",
+     "id": "7-jahon-2017-10"
+    },
+    {
+     "n": 11,
+     "title": "Arab xalifaligi",
+     "text": [
+      "## Dastlabki xalifalar",
+      "Muhammad (s.a.v.) vafotidan keyin davlatni xalifalar boshqardi. Xalifa — \"o'rinbosar\" degani. Birinchisi Abu Bakr (632–634) edi. Umar (634–644) davrida Suriya, Falastin va Misr olindi. Usmon davrida Eron to'liq bosib olindi, Qur'on yagona kitob holiga keltirildi. To'rtinchi xalifa Ali edi.",
+      "## G'arb va Sharqqa yurish",
+      "711-yilda Toriq ibn Ziyod bo'g'ozdan o'tib, Ispaniyani oldi. Bo'g'oz uning nomi bilan Gibraltar deb ataldi. 732-yilda Puate jangida franklar yo'lboshchisi Karl Martell arablarni to'xtatdi. Sharqda O'rta Osiyo va Hindistonning bir qismi egallandi.",
+      "## Yer va soliqlar",
+      "Yer davlatniki deb hisoblangan, lekin dehqonlar qo'lida qolgan. Ular hosilning bir qismini xiroj qilib bergan. Musulmon bo'lmaganlar jizya to'lagan. Boylar ko'proq, kambag'allar kamroq bergan. Savdo va chorvadan qirqdan bir zakot olingan.",
+      "## Qo'zg'olonlar",
+      "747-yilda Abu Muslim Marvda qo'zg'olon boshladi. Natijada umaviylar (661–750) o'rniga abbosiylar keldi. Movarounnahrda Muqanna, Ozarbayjonda Bobak qo'zg'oloni bo'ldi. Bobakning odamlari qizil kiyim kiygan. Ular yigirma yildan ortiq kurashgan.",
+      "## Parchalanish",
+      "Ulkan davlatni bir joydan boshqarish qiyin edi. 756-yilda Ispaniya ajralib chiqdi. IX asrda Misr, Eron va Movarounnahr mustaqil bo'ldi. Abbosiylar qo'lida faqat Iroq atrofi qoldi. 1258-yilda mo'g'ul xoni Xuloku Bag'dodni oldi va xalifalik tugadi."
+     ],
+     "terms": [
+      [
+       "Xalifa",
+       "musulmon davlatining rahbari"
+      ],
+      [
+       "Xiroj",
+       "yer solig'i"
+      ],
+      [
+       "Jizya",
+       "musulmon bo'lmaganlarning jon solig'i"
+      ]
+     ],
+     "dates": [
+      [
+       "711-yil",
+       "Ispaniya egallandi"
+      ],
+      [
+       "732-yil",
+       "Puate jangi"
+      ],
+      [
+       "750-yil",
+       "abbosiylar hokimiyatga keldi"
+      ],
+      [
+       "1258-yil",
+       "xalifalik tugadi"
+      ]
+     ],
+     "people": [
+      [
+       "Abu Bakr",
+       "birinchi xalifa"
+      ],
+      [
+       "Umar",
+       "ikkinchi xalifa"
+      ],
+      [
+       "Karl Martell",
+       "franklar yo'lboshchisi"
+      ],
+      [
+       "Bobak",
+       "qo'zg'olon rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xalifa \"o'rinbosar\" degani.",
+       "answer": "To'g'ri",
+       "explain": "Birinchi xalifa Abu Bakr edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Puate jangida arablar yengdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Karl Martell yengdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xalifalik 1258-yilda tugadi.",
+       "answer": "To'g'ri",
+       "explain": "Mo'g'ullar Bag'dodni oldi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Abu Muslim umaviylarni himoya qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U umaviylarga qarshi qo'zg'olon ko'targan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ispaniyani qaysi sarkarda oldi?",
+       "options": [
+        "Qutayba",
+        "Xuloku",
+        "Bobak",
+        "Toriq ibn Ziyod"
+       ],
+       "answer": 3,
+       "explain": "711-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jizyani kimlar to'lagan?",
+       "options": [
+        "Faqat savdogarlar",
+        "Musulmon bo'lmaganlar",
+        "Askarlar",
+        "Xalifalar"
+       ],
+       "answer": 1,
+       "explain": "Boylar ko'proq to'lagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bobak qo'zg'oloni qayerda bo'lgan?",
+       "options": [
+        "Misrda",
+        "Ispaniyada",
+        "Ozarbayjonda",
+        "Hindistonda"
+       ],
+       "answer": 2,
+       "explain": "Qatnashchilar qizil kiyim kiygan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi bo'lib qaysi yurt ajralib chiqdi?",
+       "options": [
+        "Misr",
+        "Ispaniya",
+        "Eron",
+        "Movarounnahr"
+       ],
+       "answer": 1,
+       "explain": "756-yilda."
+      }
+     ],
+     "pages": "51–52",
+     "id": "7-jahon-2017-11"
+    },
+    {
+     "n": 12,
+     "title": "Hindiston",
+     "text": [
+      "## Guptalar davlati",
+      "IV asrda Chandragupta I Hindistonda Guptalar davlatini tuzdi. Poytaxti Pataliputra edi. Bu davrda mamlakat gullab-yashnadi. Fan, adabiyot va san'at rivojlandi. Lekin VI asrda eftallar hujumi davlatni parchalab yubordi.",
+      "## Kastalar",
+      "Jamiyat to'rt toifaga bo'lingan. Braxmanlar — kohinlar, kshatriylar — jangchilar, vayshilar — dehqon va savdogarlar, shudralar — xizmatkorlar. Odam qaysi toifada tug'ilsa, o'sha yerda qolgan. Qullar asosan uy ishlarini bajargan.",
+      "## Rojalar urushi",
+      "VII asrda mamlakatda yetmishga yaqin knyazlik bor edi. Ularning hukmdori roja deyilgan. Rojalar tinimsiz urushgan. Jangchilarga xizmati uchun yer berilgan. Avval bu yer vaqtincha edi, keyin merosiy mulkka aylandi. Dehqonlar soliq to'lagan va majburiy ishlagan.",
+      "## Tashqi bosqinlar",
+      "Tarqoq Hindistonni bosib olish oson edi. XI asr boshida Mahmud G'aznaviy mamlakat shimoliga 17 marta yurish qildi. U ibodatxonalarning boyligini olib ketdi. Keyin shimol butunlay musulmon hukmdorlar qo'liga o'tdi.",
+      "## Xo'jalik va savdo",
+      "Dehqonlar kanal qazib, yiliga ikki-uch marta hosil olgan. Ular sholi, paxta, shakarqamish va ziravor ekkan. Hunarmandlar nafis mato, zargarlik buyumlari va fil suyagidan haykalchalar yasagan. Dengiz bo'yidagi Kalikut porti juda mashhur edi. U yerga Xitoy, Afrika va Arabistondan savdogarlar kelgan. Shuning uchun Sharq ertaklarida Hindiston boyliklar yurti deb tasvirlangan."
+     ],
+     "terms": [
+      [
+       "Kasta",
+       "tug'ilishdan belgilanadigan jamiyat toifasi"
+      ],
+      [
+       "Roja",
+       "hind hukmdori"
+      ],
+      [
+       "Braxman",
+       "kohin, eng yuqori toifa vakili"
+      ]
+     ],
+     "dates": [
+      [
+       "IV asr",
+       "Guptalar davlati tuzildi"
+      ],
+      [
+       "XI asr",
+       "Mahmud G'aznaviy yurishlari"
+      ]
+     ],
+     "people": [
+      [
+       "Chandragupta I",
+       "Guptalar sulolasi asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Guptalar poytaxti Pataliputra edi.",
+       "answer": "To'g'ri",
+       "explain": "Davlatni Chandragupta I tuzgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kastani odam xohlagancha almashtirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U tug'ilishdan belgilangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mahmud G'aznaviy Hindistonga 17 marta yurish qildi.",
+       "answer": "To'g'ri",
+       "explain": "XI asr boshida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Hindistonda dengiz savdosi bo'lmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Kalikut kabi portlar mashhur edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kshatriylar kimlar?",
+       "options": [
+        "Kohinlar",
+        "Xizmatkorlar",
+        "Dehqonlar",
+        "Jangchilar"
+       ],
+       "answer": 3,
+       "explain": "To'rt toifadan biri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Guptalar davlatini kimlar zaiflashtirdi?",
+       "options": [
+        "Eftallar",
+        "Vikinglar",
+        "Franklar",
+        "Xazarlar"
+       ],
+       "answer": 0,
+       "explain": "VI asrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hind knyazi nima deyilgan?",
+       "options": [
+        "Roja",
+        "Graf",
+        "Konung",
+        "Xalifa"
+       ],
+       "answer": 0,
+       "explain": "Ular doim urushgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hind dehqonlari nima ekkan?",
+       "options": [
+        "Sholi va paxta",
+        "Kartoshka va makkajo'xori",
+        "Kakao",
+        "Pomidor"
+       ],
+       "answer": 0,
+       "explain": "Boshqalari Amerikadan keyin kelgan."
+      }
+     ],
+     "pages": "53–55",
+     "id": "7-jahon-2017-12"
+    },
+    {
+     "n": 13,
+     "title": "Xitoy (IV–X asrlarda)",
+     "text": [
+      "## Xitoyning birlashishi",
+      "III asrda Xan imperiyasi qulab, Xitoy uchga bo'lindi. O'zaro urushlar uzoq davom etdi. 589-yilda Suy sulolasi mamlakatni birlashtirdi. Soliqlar tartibga solindi, pul islohoti o'tkazildi. Xuanxe va Yanszi daryolarini bog'laydigan Buyuk kanal qurildi. U orqali don va mollar tashilgan.",
+      "## Tan sulolasi",
+      "618-yilda sarkarda Li Yuan taxtni oldi va Tan sulolasiga asos soldi. U 907-yilgacha hukmronlik qildi. Bu Xitoyning eng kuchli davrlaridan biri edi. Hamma yer davlatniki deb e'lon qilindi. Har dehqon oilasi yer olgan, lekin uni sotishi mumkin bo'lmagan. Dehqonlar soliq to'lagan va qurilishlarda ishlagan. Amaldorlarga esa katta va soliqsiz yerlar berilgan.",
+      "## Shaharlar",
+      "Kanal va dengiz bo'yida shaharlar o'sdi. Eng katta bozor Yanchjouda edi. Hunarmandlar kasb uyushmalariga birlashgan. Chinni buyumlar juda mashhur bo'lgan. Kechasi shahar darvozalari yopilgan, ko'chada yurish taqiqlangan.",
+      "## Pul",
+      "VII asrda yagona mis tanga joriy qilindi. Uning o'rtasida to'rtburchak teshik bo'lgan. Odamlar tangalarni ipga tizib olib yurgan. Bu savdoni osonlashtirdi.",
+      "## Tashqi siyosat",
+      "Tan imperatorlari Ipak yo'lini nazorat qilishga intildi. Ular Turk xoqonligi va Koreya bilan urushdi. 751-yilda Talos bo'yida arablardan yengildi. Keyin Sun sulolasi (960–1279) davrida dengiz savdosi kengaydi. Xitoy kemalari Yaponiya va Indoneziyagacha borgan."
+     ],
+     "terms": [
+      [
+       "Buyuk kanal",
+       "Xitoyning shimoli va janubini bog'lagan suv yo'li"
+      ],
+      [
+       "Chinni",
+       "oq loydan yasalgan nafis idish"
+      ]
+     ],
+     "dates": [
+      [
+       "589–618-yillar",
+       "Suy sulolasi"
+      ],
+      [
+       "618–907-yillar",
+       "Tan sulolasi"
+      ],
+      [
+       "960–1279-yillar",
+       "Sun sulolasi"
+      ]
+     ],
+     "people": [
+      [
+       "Li Yuan",
+       "Tan sulolasi asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Buyuk kanal Xuanxe va Yanszini bog'lagan.",
+       "answer": "To'g'ri",
+       "explain": "Suy sulolasi davrida qurilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tan davrida dehqon yerini erkin sotgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Davlat bergan yerni sotish taqiqlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xitoy tangasining o'rtasida teshik bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Ipga tizib yurilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tan sulolasiga Suy Yan asos solgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Asoschisi Li Yuan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xitoyni 589-yilda qaysi sulola birlashtirdi?",
+       "options": [
+        "Suy",
+        "Tan",
+        "Xan",
+        "Sun"
+       ],
+       "answer": 0,
+       "explain": "U 618-yilgacha hukmronlik qildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tan sulolasi qachon hukmronlik qilgan?",
+       "options": [
+        "960–1279-yillar",
+        "220–280-yillar",
+        "618–907-yillar",
+        "1206–1368-yillar"
+       ],
+       "answer": 2,
+       "explain": "Xitoyning gullagan davri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Eng katta bozor qaysi shaharda edi?",
+       "options": [
+        "Yanchjou",
+        "Makka",
+        "Kalikut",
+        "Bryugge"
+       ],
+       "answer": 0,
+       "explain": "Suv va quruqlik yo'llari kesishgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Talosda 751-yilda Xitoyni kim yengdi?",
+       "options": [
+        "Yaponlar",
+        "Hindlar",
+        "Koreyslar",
+        "Arablar"
+       ],
+       "answer": 3,
+       "explain": "O'rta Osiyodagi jang."
+      }
+     ],
+     "pages": "56–58",
+     "id": "7-jahon-2017-13"
+    },
+    {
+     "n": 14,
+     "title": "Osiyo mamlakatlari madaniyati",
+     "text": [
+      "## Musulmon olami ilmi",
+      "Xalifalikda ko'p xalqlarning bilimi birlashdi. Bag'dodda \"Bayt ul-hikma\" ochildi. Olimlar matematika, astronomiya va tibbiyotni rivojlantirdi. Muhammad Xorazmiy algebraga asos soldi. Ibn Sino va ar-Roziy kitoblaridan Yevropa shifokorlari o'qigan. Hind raqamlari arablar orqali Yevropaga o'tdi. Ibn Battuta kabi sayyohlar uzoq yurtlar haqida yozgan.",
+      "## Adabiyot va me'morchilik",
+      "Turli xalqlarning ertaklaridan \"Ming bir kecha\" to'plami yaratildi. Granadadagi Al-Hamro saroyi va Kordova masjidi me'morchilik durdonasi. Islomda sanamga sig'inish taqiqlangani uchun binolar asosan naqsh va yozuv bilan bezatilgan. Xattotlik yuksak san'at bo'lgan. Arab alifbosida 28 harf bor, u o'ngdan chapga yoziladi.",
+      "## Turmush",
+      "Shaharlarda ko'plab hammom qurilgan. Tozalikka katta e'tibor berilgan. Musiqachi Ziryab dasturxonga taom tortish tartibini joriy qilgan: avval sho'rva, keyin go'sht, oxirida shirinlik. Yevropa ham bu odatni qabul qildi.",
+      "## Hindiston",
+      "Hind olimlari Yerning yumaloqligini va o'z o'qi atrofida aylanishini taxmin qilgan. Tabiblar jarrohlik qilgan. Ajantada qoyaga o'yib ishlangan 29 ta ibodatxona va xona bor. Ular rasm va haykallar bilan bezatilgan.",
+      "## Xitoy",
+      "Xitoyliklar kitob bosishni va poroxni kashf qildi. Porox avval mushak uchun, keyin urushda ishlatilgan. VIII asrda poytaxtda davlat xabarlari varaqasi chiqqan. Amaldor bo'lish uchun falsafa va adabiyotdan imtihon topshirilgan. Rassomlar ipak va qog'ozga nafis rasmlar chizgan."
+     ],
+     "terms": [
+      [
+       "Xattotlik",
+       "chiroyli yozuv san'ati"
+      ],
+      [
+       "Porox",
+       "yonuvchi, portlovchi modda"
+      ]
+     ],
+     "dates": [
+      [
+       "IX asr",
+       "\"Bayt ul-hikma\" gullagan davr"
+      ],
+      [
+       "X asr",
+       "Xitoyda poroxdan foydalanish"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad Xorazmiy",
+       "algebra asoschisi"
+      ],
+      [
+       "Ar-Roziy",
+       "mashhur tabib"
+      ],
+      [
+       "Ibn Battuta",
+       "sayyoh"
+      ],
+      [
+       "Ziryab",
+       "musiqachi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Ming bir kecha\" ertaklar to'plami.",
+       "answer": "To'g'ri",
+       "explain": "Ko'p xalq ertaklari kirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Arab yozuvi chapdan o'ngga yoziladi.",
+       "answer": "Noto'g'ri",
+       "explain": "O'ngdan chapga yoziladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Poroxni xitoyliklar kashf qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Avval mushakda ishlatilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Al-Hamro saroyi Hindistonda.",
+       "answer": "Noto'g'ri",
+       "explain": "U Ispaniyaning Granada shahrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ajanta nimasi bilan mashhur?",
+       "options": [
+        "Bozori bilan",
+        "Kanali bilan",
+        "Minorasi bilan",
+        "Qoyaga o'yilgan ibodatxonalari bilan"
+       ],
+       "answer": 3,
+       "explain": "Hindistonda joylashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Algebra asoschisi kim?",
+       "options": [
+        "Ibn Battuta",
+        "Ziryab",
+        "Ar-Roziy",
+        "Xorazmiy"
+       ],
+       "answer": 3,
+       "explain": "IX asr olimi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ziryab nimani joriy qildi?",
+       "options": [
+        "Poroxni",
+        "Kitob bosishni",
+        "Jizyani",
+        "Taom tortish tartibini"
+       ],
+       "answer": 3,
+       "explain": "Avval sho'rva, oxirida shirinlik."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yevropaga hind raqamlari kimlar orqali yetgan?",
+       "options": [
+        "Vikinglar",
+        "Mayyalar",
+        "Yaponlar",
+        "Arablar"
+       ],
+       "answer": 3,
+       "explain": "Shuning uchun \"arab raqamlari\" deyiladi."
+      }
+     ],
+     "pages": "59–64",
+     "id": "7-jahon-2017-14"
+    }
+   ]
+  },
+  {
+   "title": "III bob. Jahon xalqlari o'rta asrlarning rivojlangan davrida",
+   "topics": [
+    {
+     "n": 15,
+     "title": "Yevropada o'rta asr shaharlari",
+     "text": [
+      "## Qishloqdagi yangiliklar",
+      "X–XI asrlarda Yevropada hayot yaxshilana boshladi. Dehqonlar og'ir plug va ot bo'yinturug'idan foydalandi. Dalani uchga bo'lib ekish yoyildi: biriga kuzda, biriga bahorda don ekilgan, uchinchisi dam olgan. Hosil ko'paydi. Endi ba'zi odamlar faqat hunarmandchilik bilan shug'ullana oldi.",
+      "## Shaharlarning paydo bo'lishi",
+      "Hunarmandlar qasr va monastirlar yonida, ko'prik va yo'l kesishgan joylarda o'rnashdi. Shunday joylar shaharga aylandi. Venetsiya, Genuya, Florensiya va Marsel eng oldin o'sgan shaharlardan edi.",
+      "## Ozodlik uchun kurash",
+      "Shahar senyorning yerida turgan. Senyor og'ir soliq olgan. Shuning uchun XII–XIII asrlarda shaharliklar erkinlik uchun kurashdi. Ba'zilari huquqni pulga sotib oldi, ba'zilari qurol ko'tardi. Ozod shaharni saylangan kengash boshqargan. Kengash binosi ratusha deb atalgan.",
+      "## Shahar hayoti",
+      "Shahar devor bilan o'ralgan. Ko'chalar tor va iflos bo'lgan. Yong'in va kasalliklar tez-tez bo'lib turgan. Ko'p shaharlarda 3–5 ming kishi yashagan. Eng yiriklarida aholi 80–100 mingga yetgan.",
+      "## Sexlar",
+      "Bir xil kasb ustalari sexga birlashgan. Sexning nizomi va oqsoqoli bo'lgan. U mahsulot sifatini va ish tartibini nazorat qilgan. Bola avval shogird, keyin xalfa bo'lgan. Usta bo'lish uchun juda chiroyli buyum yasab, sinovdan o'tish kerak edi. XIV–XV asrlarda ustalar xalfalarga yo'l bermay qo'ydi. Xalfalar kuniga 14–16 soat ishlagan. Ular o'z birodarliklarini tuzib, haqlari uchun kurashgan."
+     ],
+     "terms": [
+      [
+       "Sex",
+       "bir kasb ustalarining uyushmasi"
+      ],
+      [
+       "Xalfa",
+       "usta qo'lida ishlaydigan malakali ishchi"
+      ],
+      [
+       "Ratusha",
+       "shahar kengashi binosi"
+      ]
+     ],
+     "dates": [
+      [
+       "X–XI asrlar",
+       "shaharlar o'sa boshladi"
+      ],
+      [
+       "XII–XIII asrlar",
+       "shaharlarning ozodlik kurashi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sex bir xil kasb ustalarini birlashtirgan.",
+       "answer": "To'g'ri",
+       "explain": "Uning o'z nizomi bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'rta asr shaharlarining ko'chalari keng va toza edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular tor va iflos bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ratusha — shahar kengashi binosi.",
+       "answer": "To'g'ri",
+       "explain": "Ozod shaharni kengash boshqargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shogird sinovsiz darrov usta bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Avval xalfa bo'lib, namunali buyum yasashi kerak edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Uch dalali ekishda uchinchi dala nima qilingan?",
+       "options": [
+        "Sotilgan",
+        "Dam olgan",
+        "Suvga bostirilgan",
+        "Qurilish qilingan"
+       ],
+       "answer": 1,
+       "explain": "Yer kuchini tiklagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shaharliklar kimga qarshi kurashgan?",
+       "options": [
+        "Senyorlarga",
+        "Xalfalarga",
+        "Rohiblarga",
+        "Sayyohlarga"
+       ],
+       "answer": 0,
+       "explain": "Og'ir soliqlardan qutulish uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xalfalar nega birodarlik tuzdi?",
+       "options": [
+        "Haqlarini himoya qilish uchun",
+        "Urushga borish uchun",
+        "Dengiz savdosi uchun",
+        "Soliq yig'ish uchun"
+       ],
+       "answer": 0,
+       "explain": "Ustalar ularga yo'l bermagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ko'pchilik shaharda qancha odam yashagan?",
+       "options": [
+        "1 million",
+        "50 kishi",
+        "500 ming",
+        "3–5 ming"
+       ],
+       "answer": 3,
+       "explain": "Yiriklarida 80–100 ming."
+      }
+     ],
+     "pages": "65–69",
+     "id": "7-jahon-2017-15"
+    },
+    {
+     "n": 16,
+     "title": "Tovar ishlab chiqarishning yuksalishi. Bozor va yarmarkalar",
+     "text": [
+      "## Tovar xo'jaligi",
+      "Ilgari odamlar hamma narsani o'zi uchun tayyorlagan. Bu natural xo'jalik deyiladi. Shaharlar o'sgach, buyumlar sotish uchun ham yasala boshladi. Buni tovar xo'jaligi deb ataymiz. Savdo uchun yo'l va ko'priklar qurildi.",
+      "## Savdo yo'llari",
+      "Ikki asosiy dengiz yo'li bor edi. Levant yo'li O'rta yer dengizi orqali Sharqqa olib borgan. U yerda Venetsiya va Genuya hukmron edi. Ular Sharqdan shoyi, chinni va ziravor keltirgan. Shimoliy yo'l Boltiq va Shimoliy dengizdan o'tgan. Undagi savdoni Ganza ittifoqi boshqargan. Bu ittifoqqa 70 dan ortiq shahar kirgan.",
+      "## Marko Polo",
+      "Venetsiyalik savdogar Marko Polo XIII asrda Xitoyga yetib bordi. U mo'g'ul xoni Xubilay saroyida 17 yil xizmat qildi. Qaytgach, ko'rganlari haqida kitob qoldirdi. Ikki asrdan keyin bu kitob Kolumbni ham ilhomlantirdi.",
+      "## Bozor va yarmarkalar",
+      "Bozorlar odatda haftada bir-ikki kun ishlagan. Yarmarka esa yilda bir necha marta bo'ladigan katta savdo edi. Unga turli mamlakat savdogarlari kelgan. Eng mashhuri Fransiyadagi Shampan yarmarkasi bo'lgan. U yerda tomoshalar ham ko'rsatilgan.",
+      "## Banklar va birjalar",
+      "Har shaharning o'z puli bo'lgani uchun pul almashtiruvchilar kerak edi. Italiyada ularning o'rindig'i \"banko\" deyilgan. Bank so'zi shundan chiqqan. Italiyaning yirik shaharlarida XIV–XV asrlarda banklar ko'paydi. Savdogarlar bitim tuzadigan joy birja deb ataldi. Birinchi birja 1409-yilda Bryuggeda ochildi."
+     ],
+     "terms": [
+      [
+       "Yarmarka",
+       "ma'lum vaqtda o'tadigan katta savdo"
+      ],
+      [
+       "Birja",
+       "savdo bitimlari tuziladigan joy"
+      ],
+      [
+       "Tovar xo'jaligi",
+       "sotish uchun mahsulot yetishtirish"
+      ]
+     ],
+     "dates": [
+      [
+       "XIV–XV asrlar",
+       "Italiyada banklar ko'paydi"
+      ],
+      [
+       "1409-yil",
+       "Bryugge birjasi"
+      ]
+     ],
+     "people": [
+      [
+       "Marko Polo",
+       "venetsiyalik sayyoh"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Bank so'zi italyancha \"o'rindiq\"dan kelib chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "Pul almashtiruvchi banko yonida o'tirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ganza — italyan savdogarining ismi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ganza — shimoliy shaharlar ittifoqi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shampan yarmarkasi Fransiyada bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Yevropadagi eng mashhur yarmarka."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Marko Polo Amerikani kashf qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Xitoyga borgan sayyoh."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi birja qayerda ochildi?",
+       "options": [
+        "Londonda",
+        "Bryuggeda",
+        "Kiyevda",
+        "Rimda"
+       ],
+       "answer": 1,
+       "explain": "1409-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Levant yo'lida qaysi shaharlar hukmron edi?",
+       "options": [
+        "London va Parij",
+        "Venetsiya va Genuya",
+        "Kiyev va Novgorod",
+        "Kyoln va Lyubek"
+       ],
+       "answer": 1,
+       "explain": "O'rta yer dengizi savdosi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Natural xo'jalik nima?",
+       "options": [
+        "Hamma narsa sotiladi",
+        "Faqat oltin qazib olinadi",
+        "Faqat kema yasaladi",
+        "Hamma narsa o'zi uchun tayyorlanadi"
+       ],
+       "answer": 3,
+       "explain": "Tovar xo'jaligining teskarisi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Marko Polo kimning saroyida xizmat qildi?",
+       "options": [
+        "Buyuk Karlning",
+        "Salohiddinning",
+        "Xubilayning",
+        "Botuxonning"
+       ],
+       "answer": 2,
+       "explain": "Xitoyda, 17 yil."
+      }
+     ],
+     "pages": "70–73",
+     "id": "7-jahon-2017-16"
+    },
+    {
+     "n": 17,
+     "title": "Osiyo mamlakatlarining o'rta asr shaharlari",
+     "text": [
+      "## Sharqning yirik shaharlari",
+      "Osiyoda shaharlar avval qal'a yoki boshqaruv markazi sifatida paydo bo'lgan. Keyin savdo va hunarmandchilik ularni o'stirgan. Chanyan, Kioto, Dehli, Bag'dod, Buxoro va Samarqand eng mashhurlari edi. Yevropadan farqli ravishda ular davlat yerida turgan. Shuning uchun ular senyorlarga qarshi kurashmagan.",
+      "## Shahar qulayliklari",
+      "Osiyo shaharlarida aholi Yevropadagidan ko'p edi. Xitoyda toza suv sopol quvurlardan kelgan. Axlat tashib ketilgan, yong'inga qarshi xizmat ham bo'lgan. XVI asrda Pekinda bir millionga yaqin odam yashagan.",
+      "## O'rta Osiyo shaharlari",
+      "Shahar markazida hukmdor qal'asi — ark turgan. Uning atrofi shahriston deb atalgan. Tashqaridagi rabodda hunarmandlar yashagan. Samarqand Amir Temur davrida dunyoga tanildi. Shoirlar uni \"yer yuzining sayqali\" deb atagan. Buxoro din, ilm va savdo markazi edi.",
+      "## Hunarmandchilik",
+      "Sharqda ham ustalar sexlarga birlashgan. Xitoyda sexga a'zo bo'lish majburiy edi. Xitoyliklar jonka degan ulkan kemalar yasagan. Unga 600–700 kishi sig'gan. Samarqand qog'ozi, G'ijduvon kulolchiligi va Eron gilamlari juda qadrlangan.",
+      "## Savdo",
+      "Savdo karvon yo'li va dengiz orqali olib borilgan. Bozorlar ko'pincha shahar darvozasi yonida bo'lgan. Katta bozor rastalarga bo'lingan. Har rastada bitta turdagi mol sotilgan. Ba'zi joylarda ko'chma bozorlar ham o'tkazilgan. O'rta Osiyo savdogarlari Buyuk Ipak yo'lining chorrahasida turib, Sharq va G'arbni bog'lagan."
+     ],
+     "terms": [
+      [
+       "Ark",
+       "shahar ichidagi hukmdor qal'asi"
+      ],
+      [
+       "Rabod",
+       "shaharning hunarmandlar yashagan tashqi qismi"
+      ],
+      [
+       "Rasta",
+       "bozordagi do'konlar qatori"
+      ],
+      [
+       "Jonka",
+       "katta Xitoy kemasi"
+      ]
+     ],
+     "dates": [
+      [
+       "XIV asr oxiri",
+       "Samarqand Amir Temur poytaxti"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Osiyo shaharlari davlat yerida turgan.",
+       "answer": "To'g'ri",
+       "explain": "Senyorga qarshi kurash bo'lmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ark — hunarmandlar mahallasi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ark — hukmdor qal'asi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jonka — yirik Xitoy kemasi.",
+       "answer": "To'g'ri",
+       "explain": "600–700 kishi sig'gan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xitoyda sexga kirish ixtiyoriy edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Barcha ustalar uchun majburiy bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rabodda kimlar yashagan?",
+       "options": [
+        "Hukmdor",
+        "Faqat askarlar",
+        "Chet el elchilari",
+        "Hunarmandlar"
+       ],
+       "answer": 3,
+       "explain": "Shaharning tashqi qismi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Yer yuzining sayqali\" deb qaysi shahar atalgan?",
+       "options": [
+        "Samarqand",
+        "Kioto",
+        "Pekin",
+        "Dehli"
+       ],
+       "answer": 0,
+       "explain": "Amir Temur poytaxti."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Samarqandning qaysi mahsuloti mashhur edi?",
+       "options": [
+        "Choy",
+        "Kahrabo",
+        "Qog'oz",
+        "Vino"
+       ],
+       "answer": 2,
+       "explain": "Chet elliklar uni qadrlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xitoy shaharlarida suv qanday kelgan?",
+       "options": [
+        "Faqat yomg'irdan",
+        "Sopol quvurlar orqali",
+        "Temir vagonda",
+        "Kemada"
+       ],
+       "answer": 1,
+       "explain": "Toza suv ta'minoti yo'lga qo'yilgan."
+      }
+     ],
+     "pages": "74–77",
+     "id": "7-jahon-2017-17"
+    },
+    {
+     "n": 18,
+     "title": "O'rta asrlarda xristianlik",
+     "text": [
+      "## Xristianlikning yoyilishi",
+      "Xristian dini IV asrdan german qabilalari orasida tarqala boshladi. V asr oxirida franklar qiroli Xlodvig uni qabul qildi. Angliya va Irlandiyadan chiqqan rohiblar uzoq yurtlarga ham borgan. Kiyev Rusi va Bolgariya dinni Vizantiyadan olgan.",
+      "## Cherkovning bo'linishi",
+      "Rim papasi va Konstantinopol patriarxi hokimiyat talashgan. 1054-yilda cherkov ikkiga bo'lindi. G'arbiysi katolik, sharqiysi pravoslav deb ataldi. Katoliklarda ibodat lotin tilida bo'lgan, ruhoniylar uylanmagan. Pravoslavlarda faqat rohiblar uylanmagan.",
+      "## Cherkov boyligi",
+      "Ekin yerlarining uchdan biri cherkovniki edi. Aholi hosilning o'ndan birini cherkovga bergan. Bu soliq ushr deyilgan. Cho'qintirish, nikoh va dafn uchun ham pul olingan. Cherkov indulgensiya degan yorliqlar sotgan. Go'yo u gunohlarni kechirgan.",
+      "## Papaning kuchi",
+      "Papa Innokentiy III (1198–1216) davrida cherkov eng kuchli bo'ldi. Papa itoatsiz davlatga interdikt e'lon qilishi mumkin edi. Bunda butun mamlakatda ibodat to'xtatilgan. Hatto qirollar ham papadan qo'rqqan. Rohiblar esa kitob ko'chirgan va bolalarni o'qitgan.",
+      "## Inkvizitsiya",
+      "Ba'zi odamlar cherkovning boyligini qoralagan. Ularni yeretiklar, ya'ni dindan qaytganlar deb atashgan. Ularga qarshi maxsus cherkov sudi — inkvizitsiya tuzildi. U odamlarni qiynoqqa solib, so'roq qilgan. Aybdor deb topilganlarni gulxanda yoqishgan. Bunday jazo autodafe deb atalgan. Inkvizitsiya ayniqsa Ispaniyada kuchli bo'lgan."
+     ],
+     "terms": [
+      [
+       "Katolik",
+       "G'arbiy xristian cherkovi"
+      ],
+      [
+       "Pravoslav",
+       "Sharqiy xristian cherkovi"
+      ],
+      [
+       "Yeretik",
+       "cherkov ta'limotiga qarshi chiqqan kishi"
+      ],
+      [
+       "Indulgensiya",
+       "gunohni kechirish yorlig'i"
+      ]
+     ],
+     "dates": [
+      [
+       "1054-yil",
+       "cherkovning bo'linishi"
+      ]
+     ],
+     "people": [
+      [
+       "Innokentiy III",
+       "eng qudratli Rim papasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Cherkov 1054-yilda ikkiga bo'lindi.",
+       "answer": "To'g'ri",
+       "explain": "Katolik va pravoslav cherkovlariga."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ushr — hosilning yarmi.",
+       "answer": "Noto'g'ri",
+       "explain": "Hosilning o'ndan biri."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Indulgensiya gunohlarni kechirish yorlig'i.",
+       "answer": "To'g'ri",
+       "explain": "Cherkov uni sotgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Katolik ruhoniylari uylanishi shart edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularga uylanish taqiqlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Inkvizitsiya nima?",
+       "options": [
+        "Savdo yo'li",
+        "Maktab",
+        "Cherkov sudi",
+        "Bayram"
+       ],
+       "answer": 2,
+       "explain": "Yeretiklarni jazolagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Interdikt nimani anglatadi?",
+       "options": [
+        "Toj kiyish",
+        "Yer solig'i",
+        "Salib yurishi",
+        "Ibodatlarning taqiqlanishi"
+       ],
+       "answer": 3,
+       "explain": "Papaning og'ir jazosi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Papalik kimning davrida eng kuchli bo'ldi?",
+       "options": [
+        "Lev III",
+        "Urban II",
+        "Innokentiy III",
+        "Silvestr II"
+       ],
+       "answer": 2,
+       "explain": "1198–1216-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "G'arbda ibodat qaysi tilda o'tgan?",
+       "options": [
+        "Yunon",
+        "Nemis",
+        "Lotin",
+        "Slavyan"
+       ],
+       "answer": 2,
+       "explain": "Sharqda yunoncha bo'lgan."
+      }
+     ],
+     "pages": "78–79",
+     "id": "7-jahon-2017-18"
+    },
+    {
+     "n": 19,
+     "title": "Salib yurishlari",
+     "text": [
+      "## Salib yurishlari nima?",
+      "Salib yurishlari — G'arbiy Yevropa feodallarining Yaqin Sharqqa qilgan bosqinchilik urushlari. Ular 1096–1270-yillarda bo'lgan. Rasmiy maqsad Quddusni musulmonlardan tortib olish edi. Lekin cherkov va feodallar yangi yer va boylik ham xohlagan.",
+      "## Sharqdagi vaziyat",
+      "XI asr oxirida Kichik Osiyoning ko'p qismi saljuqiy turklar qo'lida edi. Quddusga boradigan ziyorat yo'li shu yerdan o'tgan. Musulmon hukmdorlar o'zaro urushgani uchun yo'l xavfli bo'lib qoldi. Vizantiya imperatori G'arbdan yordam so'radi.",
+      "## Papaning chaqirig'i",
+      "1095-yilda papa Urban II Fransiyaning Klermon shahrida nutq so'zladi. U xalqni Quddusga yurishga chaqirdi. Ishtirokchilarning gunohi kechirilishini va'da qildi. Sharqning boyliklarini ham maqtadi. Odamlar kiyimiga matodan xoch, ya'ni salib tikib oldi. \"Salibchi\" nomi shundan chiqqan.",
+      "## Kimlar qatnashgan?",
+      "Dehqonlar og'ir hayotdan qutulishni orzu qilgan. Ularning qarzi kechilgan, oilasi cherkov himoyasiga olingan. Ritsarlarning ko'pi kambag'al edi. Yevropada meros katta o'g'ilga tekkan. Bu tartib mayorat deyiladi. Kichik o'g'illar yer izlab yo'lga chiqqan.",
+      "## Boshqa maqsadlar",
+      "Gersog va qirollar yangi yerlarga hukmron bo'lishni istagan. Savdogarlar Sharq mollaridan boyib ketishni o'ylagan. Shu bilan birga, ko'pchilik bu ishni chindan ham muqaddas deb bilgan. Demak, yurishlarda diniy ishonch va boylikka intilish birga kelgan."
+     ],
+     "terms": [
+      [
+       "Salib yurishi",
+       "ritsarlarning Yaqin Sharqqa bosqini"
+      ],
+      [
+       "Mayorat",
+       "merosning katta o'g'ilga o'tishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1095-yil",
+       "Klermon yig'ini"
+      ],
+      [
+       "1096–1270-yillar",
+       "salib yurishlari davri"
+      ]
+     ],
+     "people": [
+      [
+       "Urban II",
+       "yurishga chaqirgan Rim papasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Salib yurishlari 1096-yilda boshlandi.",
+       "answer": "To'g'ri",
+       "explain": "1270-yilgacha davom etdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yurishga papa Innokentiy III birinchi bo'lib chaqirdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Papa Urban II, 1095-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vizantiya imperatori G'arbdan yordam so'ragan.",
+       "answer": "To'g'ri",
+       "explain": "Saljuqiylar unga xavf solgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yurishlarda faqat qirollar qatnashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Dehqon, ritsar va savdogarlar ham borgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mayorat nima?",
+       "options": [
+        "Salibchi kiyimi",
+        "Cherkov jarimasi",
+        "Merosni katta o'g'il olishi",
+        "Dengiz solig'i"
+       ],
+       "answer": 2,
+       "explain": "Kichik o'g'illar yersiz qolgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urban II qayerda nutq so'zladi?",
+       "options": [
+        "Quddusda",
+        "Klermonda",
+        "Venetsiyada",
+        "Parijda"
+       ],
+       "answer": 1,
+       "explain": "Fransiyaning janubida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Salibchi\" nomi nimadan?",
+       "options": [
+        "Kiyimga tikilgan xochdan",
+        "Shahar nomidan",
+        "Qurol nomidan",
+        "Papa ismidan"
+       ],
+       "answer": 0,
+       "explain": "Matodan qirqib tikishgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Savdogarlar nimani xohlagan?",
+       "options": [
+        "Rohib bo'lishni",
+        "Sharq savdosidan boyishni",
+        "Yer haydashni",
+        "Papa bo'lishni"
+       ],
+       "answer": 1,
+       "explain": "Sharq mollari qimmat turgan."
+      }
+     ],
+     "pages": "80–82",
+     "id": "7-jahon-2017-19"
+    },
+    {
+     "n": 20,
+     "title": "Dastlabki salib yurishlari",
+     "text": [
+      "## Birinchi yurish",
+      "1096-yilda Fransiya, Italiya va Germaniyadan ritsarlar Konstantinopolga to'plandi. Imperator Aleksey I ulardan sodiqlik qasamini oldi. 1099-yilda salibchilar Quddusni egalladi. Ular shaharda qirg'in qildi. Ko'p musulmon va yahudiy, ayollar va bolalar ham halok bo'ldi.",
+      "## Salibchilar davlatlari",
+      "Suriya va Falastinda salibchilar o'z davlatlarini tuzdi. Eng asosiysi Quddus qirolligi edi. Mahalliy dehqonlar qaram qilindi. Ular hosilning uchdan birini yangi xo'jayinlarga bergan. Qirolga va cherkovga ham soliq to'lagan. Shuning uchun xalq salibchilarni yomon ko'rgan va qo'zg'olonlar ko'targan.",
+      "## Ritsarlik ordenlari",
+      "Sharqda jangchi rohiblarning ordenlari paydo bo'ldi. Birinchisi gospitalyerlar edi. Keyin ular Rodosga, so'ng Maltaga ko'chgan. Tampliyerlar ziyoratchilarni qo'riqlagan va qarzga pul berib boyigan. Uchinchisi nemis ritsarlarining Tevton ordeni edi.",
+      "## Ikkinchi yurish",
+      "Musulmonlar asta-sekin kuch to'pladi va salibchilarni siqib bordi. XII asr o'rtasida ikkinchi yurish tashkil qilindi. Unda Fransiya qiroli ham qatnashdi. Lekin yurish muvaffaqiyatsiz tugadi.",
+      "## Salohiddin Ayyubiy",
+      "Misr sultoni Salohiddin Ayyubiy musulmonlarni birlashtirdi. 1187-yilda u Quddusni salibchilardan qaytarib oldi. Bunga javoban uchinchi yurish (1189–1192) boshlandi. Unga German imperatori, Fransiya va Angliya qirollari boshchilik qildi. Shunday kuchli qo'shin ham Quddusni ololmadi. Salohiddin dovyurakligi bilan raqiblari orasida ham hurmat qozondi."
+     ],
+     "terms": [
+      [
+       "Orden",
+       "o'z nizomiga ega rohib yoki ritsarlar uyushmasi"
+      ],
+      [
+       "Gospitalyerlar",
+       "birinchi ritsarlik ordeni"
+      ],
+      [
+       "Tampliyerlar",
+       "ziyoratchilarni qo'riqlagan orden"
+      ]
+     ],
+     "dates": [
+      [
+       "1096–1099-yillar",
+       "birinchi yurish"
+      ],
+      [
+       "1187-yil",
+       "Quddus musulmonlarga qaytdi"
+      ],
+      [
+       "1189–1192-yillar",
+       "uchinchi yurish"
+      ]
+     ],
+     "people": [
+      [
+       "Aleksey I",
+       "Vizantiya imperatori"
+      ],
+      [
+       "Salohiddin Ayyubiy",
+       "Misr sultoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Quddusni 1187-yilda Salohiddin qaytarib oldi.",
+       "answer": "To'g'ri",
+       "explain": "U Misr sultoni edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Uchinchi yurishda salibchilar Quddusni oldi.",
+       "answer": "Noto'g'ri",
+       "explain": "Yurish muvaffaqiyatsiz tugadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tampliyerlar ritsarlik ordeni edi.",
+       "answer": "To'g'ri",
+       "explain": "Ziyoratchilarni qo'riqlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mahalliy aholi salibchilardan mamnun edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Og'ir soliqlar tufayli qo'zg'olon ko'targan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Salibchilar Quddusni birinchi marta qachon oldi?",
+       "options": [
+        "1096-yil",
+        "1099-yil",
+        "1204-yil",
+        "1291-yil"
+       ],
+       "answer": 1,
+       "explain": "Birinchi yurish oxirida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tevton ordenida asosan kimlar bo'lgan?",
+       "options": [
+        "Arablar",
+        "Yunonlar",
+        "Nemislar",
+        "Inglizlar"
+       ],
+       "answer": 2,
+       "explain": "Nemis ordeni ham deyiladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Salibchilarning asosiy davlati qaysi?",
+       "options": [
+        "Lotin imperiyasi",
+        "Nikeya",
+        "Quddus qirolligi",
+        "Misr"
+       ],
+       "answer": 2,
+       "explain": "Falastinda tuzilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Uchinchi yurish sababi nima?",
+       "options": [
+        "Venetsiya qarzi",
+        "Vizantiya qulashi",
+        "Ocharchilik",
+        "Quddusning boy berilishi"
+       ],
+       "answer": 3,
+       "explain": "1187-yilgi voqeaga javob."
+      }
+     ],
+     "pages": "83–85",
+     "id": "7-jahon-2017-20"
+    },
+    {
+     "n": 21,
+     "title": "Keyingi salib yurishlari",
+     "text": [
+      "## To'rtinchi yurish",
+      "To'rtinchi yurish 1202–1204-yillarda bo'ldi. Salibchilar Venetsiya bilan kemalar haqida kelishdi, lekin pulni to'lay olmadi. Shunda ular Venetsiyaning raqibi Vizantiyaga qarshi yurdi. 1204-yilda Konstantinopol olindi va talandi. Xristianlar xristian shahrini bosib oldi.",
+      "## Lotin imperiyasi",
+      "Salibchilar bosib olgan yerda Lotin imperiyasini tuzdi (1204–1261). Dehqonlar ritsarlarga qaram bo'ldi. Cherkovga katolik ruhoniysi bosh bo'ldi. Yunonlar bunga qattiq qarshilik ko'rsatdi. Imperiya tezda mayda bo'laklarga ajraldi.",
+      "## Vizantiyaning tiklanishi",
+      "Nikeya shahrida yunon davlati saqlanib qolgan edi. 1261-yilda nikeyaliklar Konstantinopolni osongina qaytarib oldi. Chunki lotinlar qo'shini shahardan tashqarida edi, aholi esa darvozani ochib berdi. Mixail VIII Paleolog imperator bo'ldi. Lekin Vizantiya avvalgi kuchini tiklay olmadi.",
+      "## Yurishlarning tugashi",
+      "Fransiya qiroli Lyudovik IX 1270-yilda so'nggi yirik yurishga chiqdi. U ham natija bermadi. 1291-yilda salibchilar Sharqdagi oxirgi qal'asi Akkani yo'qotdi. Yevropada shaharlar o'sdi, qirollar kuchaydi. Odamlar uyda ham ish topa boshladi. Shuning uchun uzoq urushlarga qiziqish so'ndi.",
+      "## Oqibatlari",
+      "Yurishlarda juda ko'p odam halok bo'ldi. Sharqda mustahkam xristian davlati tuzilmadi. Biroq yevropaliklar Sharq madaniyati bilan tanishdi. Savdo kuchaydi. Feodallarga qimmat mollar uchun pul kerak bo'ldi. Ular dehqonlardan soliqni pul bilan ola boshladi, ba'zilarini to'lov evaziga ozod qildi."
+     ],
+     "terms": [
+      [
+       "Lotin imperiyasi",
+       "salibchilar Vizantiya yerida tuzgan davlat"
+      ]
+     ],
+     "dates": [
+      [
+       "1202–1204-yillar",
+       "to'rtinchi yurish"
+      ],
+      [
+       "1204–1261-yillar",
+       "Lotin imperiyasi"
+      ],
+      [
+       "1270-yil",
+       "so'nggi yirik yurish"
+      ],
+      [
+       "1291-yil",
+       "Akka boy berildi"
+      ]
+     ],
+     "people": [
+      [
+       "Mixail VIII Paleolog",
+       "Vizantiyani tiklagan imperator"
+      ],
+      [
+       "Lyudovik IX",
+       "Fransiya qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Salibchilar 1204-yilda Konstantinopolni oldi.",
+       "answer": "To'g'ri",
+       "explain": "To'rtinchi yurishda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Lotin imperiyasi 500 yil yashadi.",
+       "answer": "Noto'g'ri",
+       "explain": "1204–1261-yillarda mavjud bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vizantiya 1261-yilda tiklandi.",
+       "answer": "To'g'ri",
+       "explain": "Mixail VIII Paleolog davrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Salib yurishlari o'z maqsadiga to'liq yetdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Sharqda mustahkam davlat tuzilmadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Salibchilar nega Vizantiyaga yurdi?",
+       "options": [
+        "Adashib qolgani uchun",
+        "Papa buyurgani uchun",
+        "Venetsiyaga qarzdor bo'lgani uchun",
+        "Turklar so'ragani uchun"
+       ],
+       "answer": 2,
+       "explain": "Vizantiya Venetsiyaning raqibi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "So'nggi yirik yurishga kim boshchilik qildi?",
+       "options": [
+        "Lyudovik IX",
+        "Filipp IV",
+        "Richard I",
+        "Fridrix I"
+       ],
+       "answer": 0,
+       "explain": "1270-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Konstantinopolni kimlar qaytarib oldi?",
+       "options": [
+        "Venetsiyaliklar",
+        "Nikeyaliklar",
+        "Arablar",
+        "Bolgarlar"
+       ],
+       "answer": 1,
+       "explain": "Aholi darvozani ochgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yurishlarning ijobiy natijasi nima?",
+       "options": [
+        "Sharq madaniyati bilan tanishuv",
+        "Quddusning olinishi",
+        "Urushlarning tugashi",
+        "Papaning ketishi"
+       ],
+       "answer": 0,
+       "explain": "Savdo ham kuchaydi."
+      }
+     ],
+     "pages": "86–88",
+     "id": "7-jahon-2017-21"
+    }
+   ]
+  },
+  {
+   "title": "IV bob. Yevropada markazlashgan davlatlarning tashkil topishi",
+   "topics": [
+    {
+     "n": 22,
+     "title": "Fransiyada markazlashgan davlatning tashkil topishi",
+     "text": [
+      "## Zaif qirol",
+      "XI asrda Fransiya o'nlab mustaqil yerlarga bo'lingan edi. Qirolning o'z yeri domen deb atalgan. U faqat Parij va Orlean atrofida edi. Normandiya yoki Burgundiya gersoglarining yeri qirolnikidan katta edi.",
+      "## Tartib o'rnatish",
+      "Qirol Lyudovik VI o'z domenidagi itoatsiz baronlarni yengdi va qal'alarini buzdirdi. U o'g'lini Akvitaniya merosxo'riga uylantirib, qirollik yerini kengaytirdi.",
+      "## Xo'jalikning o'sishi",
+      "XII asrdan hunarmandchilik va savdo rivojlandi. Dehqonlar soliqning bir qismini pul bilan to'ladi. Har viloyat bitta ishga ixtisoslashdi. Normandiya temir va tuz, Burgundiya vino, Flandriya jun mato yetkazgan. Savdo viloyatlarni bir-biriga bog'ladi. Parij mamlakatning eng katta savdo markazi bo'ldi.",
+      "## Kimlar birlashishni istagan?",
+      "Shaharliklar kuchli qirolni qo'llagan, chunki feodallar savdoga xalal bergan. Kichik feodallar ham qirolga suyangan. Faqat yirik feodallar bunga qarshi edi. Qirol Filipp II XIII asr boshida Normandiyani Angliya qirolidan tortib oldi. Keyin janubdagi Tuluza ham qo'shildi. Qirol mamlakatdagi eng kuchli yer egasiga aylandi.",
+      "## Lyudovik IX islohotlari",
+      "Lyudovik IX o'z yerlarida feodallarning o'zaro urushini taqiqladi. Qirol kengashi, oliy sud va moliya idorasi ishlay boshladi. Qirol zarb qilgan tanga butun mamlakatda o'tadigan bo'ldi. Feodallarning o'nlab xil puli asta-sekin yo'qoldi. Savdo osonlashdi. Shu tariqa Fransiya markazlashgan davlatga aylana bordi."
+     ],
+     "terms": [
+      [
+       "Domen",
+       "hukmdorning shaxsiy yer-mulki"
+      ],
+      [
+       "Markazlashgan davlat",
+       "bitta hokimiyatga bo'ysungan mamlakat"
+      ]
+     ],
+     "dates": [
+      [
+       "XIII asr boshi",
+       "Normandiya qaytarildi"
+      ]
+     ],
+     "people": [
+      [
+       "Filipp II",
+       "Normandiyani qaytargan qirol"
+      ],
+      [
+       "Lyudovik IX",
+       "islohotchi qirol"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Domen — qirolning shaxsiy yeri.",
+       "answer": "To'g'ri",
+       "explain": "Parij va Orlean atrofida edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yirik feodallar kuchli qirolni istagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular o'z mustaqilligini yo'qotishdan qo'rqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Normandiyani Filipp II qaytarib oldi.",
+       "answer": "To'g'ri",
+       "explain": "XIII asr boshida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Lyudovik IX feodal urushlarini qo'llagan.",
+       "answer": "Noto'g'ri",
+       "explain": "O'z yerlarida taqiqlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shaharliklar nega qirolni qo'llagan?",
+       "options": [
+        "Feodallar savdoga xalal bergani uchun",
+        "U rohib bo'lgani uchun",
+        "Soliq olmagani uchun",
+        "Urush istagani uchun"
+       ],
+       "answer": 0,
+       "explain": "Ularga tartib kerak edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Flandriya nimaga ixtisoslashgan?",
+       "options": [
+        "Vinoga",
+        "Jun matoga",
+        "Tuzga",
+        "Otlarga"
+       ],
+       "answer": 1,
+       "explain": "Savdo viloyatlarni bog'lagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qirol tangasining foydasi nima?",
+       "options": [
+        "Savdo osonlashdi",
+        "Oltin yo'qoldi",
+        "Shaharlar bo'shadi",
+        "Cherkov boyidi"
+       ],
+       "answer": 0,
+       "explain": "O'nlab xil pul yo'qoldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi yer janubda qo'shib olindi?",
+       "options": [
+        "Flandriya",
+        "Normandiya",
+        "Tuluza",
+        "Bretan"
+       ],
+       "answer": 2,
+       "explain": "XIII asrda."
+      }
+     ],
+     "pages": "89–90",
+     "id": "7-jahon-2017-22"
+    },
+    {
+     "n": 23,
+     "title": "General shtatlar",
+     "text": [
+      "## Filipp IV",
+      "Filipp IV (1285–1314) Shampan va Lionni qirol yerlariga qo'shib oldi. U boy Flandriyani ham egallamoqchi bo'ldi. Urushga pul kerak edi. Shuning uchun qirol cherkovdan ham soliq talab qildi.",
+      "## Papa bilan nizo",
+      "Papa Bonifatsiy VIII ruhoniylarga qirolga soliq to'lashni taqiqladi. U Filippni cherkovdan chiqarish bilan qo'rqitdi. Qirol esa xalqdan yordam izladi.",
+      "## General shtatlar",
+      "1302-yilda Filipp IV uch toifa vakillarini yig'di. Birinchi toifa ruhoniylar, ikkinchisi dvoryanlar, uchinchisi boy shaharliklar edi. Bu yig'in General shtatlar deb ataldi. Dastlabki ikki toifa soliq to'lamagan. Yig'in qirolni qo'lladi. Keyin qirollar yangi soliqlar uchun ham uni chaqirgan. Toifalar yig'iniga tayangan qirol hokimiyati toifaviy monarxiya deyiladi.",
+      "## Avinon tutqunligi",
+      "Filipp papa ustidan g'alaba qozondi. Yangi papa fransuz bo'ldi. Papa qarorgohi Rimdan Avinon shahriga ko'chdi. 1309–1377-yillarda papalar o'sha yerda yashadi. Ular Fransiya qirolining ta'siri ostida edi. Bu davr \"papalarning Avinon tutqunligi\" deb ataladi.",
+      "## Tampliyerlar ishi",
+      "Tampliyerlar ordeni juda boy edi. Filipp IV ularning mulkiga ko'z tikdi. 1307-yilda orden a'zolari hibsga olindi. Ularni qiynab, yolg'on aybnomalarni tan oldirishdi. Ko'plari gulxanda yoqildi. 1314-yilda buyuk magistr ham qatl etildi. Boyliklarining bir qismi qirol xazinasiga tushdi."
+     ],
+     "terms": [
+      [
+       "General shtatlar",
+       "Fransiyada uch toifa vakillari yig'ini"
+      ],
+      [
+       "Dvoryanlar",
+       "imtiyozli zodagonlar"
+      ]
+     ],
+     "dates": [
+      [
+       "1302-yil",
+       "birinchi General shtatlar"
+      ],
+      [
+       "1309–1377-yillar",
+       "papalarning Avinon tutqunligi"
+      ]
+     ],
+     "people": [
+      [
+       "Filipp IV",
+       "Fransiya qiroli"
+      ],
+      [
+       "Bonifatsiy VIII",
+       "Rim papasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "General shtatlar 1302-yilda chaqirildi.",
+       "answer": "To'g'ri",
+       "explain": "Filipp IV davrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Uchinchi toifa ruhoniylardan iborat edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Unga shaharliklar kirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Papalar 70 yilga yaqin Avinonda yashagan.",
+       "answer": "To'g'ri",
+       "explain": "1309–1377-yillar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Filipp IV tampliyerlarni himoya qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularni hibsga olib, mulkini tortib olgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qirol bilan qaysi papa nizolashdi?",
+       "options": [
+        "Urban II",
+        "Lev III",
+        "Grigoriy IX",
+        "Bonifatsiy VIII"
+       ],
+       "answer": 3,
+       "explain": "Cherkov solig'i sabab bo'ldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toifaviy monarxiya nima?",
+       "options": [
+        "Qirolsiz davlat",
+        "Toifalar yig'iniga tayangan qirol hokimiyati",
+        "Papa boshqaruvi",
+        "Harbiylar hokimiyati"
+       ],
+       "answer": 1,
+       "explain": "Fransiyada XIV asrda shakllandi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Filipp tampliyerlarni nega yo'q qildi?",
+       "options": [
+        "Quddusni olgani uchun",
+        "Boyligi uchun",
+        "Kitob yozgani uchun",
+        "Kambag'alligi uchun"
+       ],
+       "answer": 1,
+       "explain": "Orden juda boy edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Soliq to'lagan toifa qaysi?",
+       "options": [
+        "Birinchi",
+        "Ikkinchi",
+        "Uchinchi",
+        "Hech qaysi"
+       ],
+       "answer": 2,
+       "explain": "Ruhoniy va dvoryanlar to'lamagan."
+      }
+     ],
+     "pages": "91–92",
+     "id": "7-jahon-2017-23"
+    },
+    {
+     "n": 24,
+     "title": "Yuz yillik urushning boshlanishi va uning dastlabki davri",
+     "text": [
+      "## Urush sabablari",
+      "Yuz yillik urush Angliya va Fransiya o'rtasida 1337–1453-yillarda bo'ldi. Fransiyada Kapetinglar sulolasi tugab, taxtga Valualar keldi. Ingliz qiroli Eduard III esa Filipp IV ning nabirasi edi. U taxtni o'ziga talab qildi. Ikki davlat Akvitaniya va boy Flandriya uchun ham kurashgan.",
+      "## Kresi jangi",
+      "Inglizlar 1340-yilda fransuz flotini yengdi. 1346-yilda Kresi yonida katta jang bo'ldi. Inglizlar kam edi, lekin intizomli edi. Ularning dehqon kamonchilari uzoqqa otgan. Fransuz ritsarlari esa tartibsiz, har biri o'zicha jang qilgan. Fransiya yengildi.",
+      "## Puate jangi",
+      "1356-yilda Puate yonida fransuz qo'shini ingliz shahzodasini qurshab oldi. Shahzoda sulh so'radi, qirol rad etdi. Jangda fransuzlar yana yengildi. Qirol Ioann II va uning o'g'li asir tushdi.",
+      "## Jakeriya",
+      "Urush xarajatlari dehqonlar yelkasiga tushdi. Zodagonlar ularni kamsitib \"Sodda Jak\" deb atagan. 1358-yilda dehqonlar qo'zg'oldi. Shuning uchun qo'zg'olon Jakeriya deb ataladi. Unga Gilom Kal boshchilik qildi. Dehqonlar qasrlarni yoqdi va soliq daftarlarini yo'q qildi.",
+      "## Qo'zg'olon natijasi",
+      "Feodallar birlashib, qo'zg'olonni shafqatsiz bostirdi. Gilom Kal qo'lga olinib, qatl etildi. Lekin zodagonlar qattiq qo'rqib qoldi. Ular dehqonlarni pul evaziga qaramlikdan tezroq ozod qila boshladi. Qo'zg'olon mag'lub bo'lsa ham, dehqonlar hayotini o'zgartirdi."
+     ],
+     "terms": [
+      [
+       "Jakeriya",
+       "1358-yilgi dehqonlar qo'zg'oloni"
+      ],
+      [
+       "Sulola",
+       "bir oiladan chiqqan hukmdorlar"
+      ]
+     ],
+     "dates": [
+      [
+       "1337-yil",
+       "urush boshlandi"
+      ],
+      [
+       "1346-yil",
+       "Kresi jangi"
+      ],
+      [
+       "1356-yil",
+       "Puate jangi"
+      ],
+      [
+       "1358-yil",
+       "Jakeriya"
+      ]
+     ],
+     "people": [
+      [
+       "Eduard III",
+       "Angliya qiroli"
+      ],
+      [
+       "Gilom Kal",
+       "Jakeriya rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Urush Angliya va Fransiya o'rtasida bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1337–1453-yillar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kresida fransuzlar g'alaba qozondi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ingliz kamonchilari yengdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jakeriya — dehqonlar qo'zg'oloni.",
+       "answer": "To'g'ri",
+       "explain": "1358-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Eduard III Fransiya qiroli Filipp IV ning ukasi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Nabirasi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Puateda kim asir tushdi?",
+       "options": [
+        "Eduard III",
+        "Gilom Kal",
+        "Papa",
+        "Fransiya qiroli Ioann II"
+       ],
+       "answer": 3,
+       "explain": "1356-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jakeriyaga kim boshchilik qilgan?",
+       "options": [
+        "Gilom Kal",
+        "Uot Tayler",
+        "Janna d'Ark",
+        "Dyugeklan"
+       ],
+       "answer": 0,
+       "explain": "Qatl etilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Inglizlar nega yengdi?",
+       "options": [
+        "Soni ko'pligi uchun",
+        "Intizom va kamonchilar tufayli",
+        "To'plari ko'pligi uchun",
+        "Papa yordami bilan"
+       ],
+       "answer": 1,
+       "explain": "Fransuz ritsarlari tartibsiz edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jakeriyadan keyin nima o'zgardi?",
+       "options": [
+        "Urush tugadi",
+        "Dehqonlar tezroq ozod qilina boshladi",
+        "Qirol ag'darildi",
+        "Soliqlar yo'qoldi"
+       ],
+       "answer": 1,
+       "explain": "Feodallar yangi qo'zg'olondan qo'rqqan."
+      }
+     ],
+     "pages": "93–94",
+     "id": "7-jahon-2017-24"
+    },
+    {
+     "n": 25,
+     "title": "Fransiyada mutlaq monarxiya",
+     "text": [
+      "## Karl V va yangi yo'qotishlar",
+      "1360-yilgi sulhga ko'ra, Fransiyaning uchdan bir qismi inglizlarga o'tdi. Qirol Karl V qo'shinni isloh qildi va to'pchilar bo'linmasini tuzdi. Sarkarda Dyugeklan katta janglardan qochib, kichik hujumlar bilan yerlarni qaytardi. Lekin 1415-yilda Azenkurda fransuzlar yana yengildi. 1420-yilgi shartnomaga ko'ra, Fransiya taxti ingliz qiroli avlodiga o'tishi kerak edi.",
+      "## Janna d'Ark",
+      "Inglizlar Orleanni qamal qildi. Shunda dehqon qizi Janna d'Ark qirol merosxo'ri Karl huzuriga keldi. U taxminan 17 yoshda edi. Unga qo'shin berildi. 1429-yilda Janna Orleanni bir necha kunda qamaldan qutqardi. Xalq uni \"Orlean qizi\" deb atadi. Karl VII Reymsda toj kiydi.",
+      "## Jannaning o'limi",
+      "1430-yilda burgundlar Jannani asir olib, inglizlarga topshirdi. Qirol unga yordam bermadi. Cherkov sudi uni aybladi. 1431-yilda Janna Ruan shahrida gulxanda yoqildi.",
+      "## Urushning tugashi",
+      "Jannaning jasorati xalqni ruhlantirdi. Fransuzlar birin-ketin shaharlarni ozod qildi. 1453-yilda urush tugadi. Inglizlarda faqat Kale porti qoldi. Qirol doimiy qo'shin tuzdi va soliqlarni muntazam yig'a boshladi.",
+      "## Mamlakatning birlashuvi",
+      "Lyudovik XI (1461–1483) yirik feodallarga qarshi kurashdi. U Burgundiyaning bir qismini va Provansni qo'shib oldi. 1491-yilda Karl VIII Bretan merosxo'riga uylandi. Shu bilan Fransiya bitta kuchli qirol qo'lida birlashdi."
+     ],
+     "terms": [
+      [
+       "Qamal",
+       "shaharni qurshab, yo'lini to'sish"
+      ],
+      [
+       "Muntazam qo'shin",
+       "doimiy xizmatdagi qo'shin"
+      ]
+     ],
+     "dates": [
+      [
+       "1415-yil",
+       "Azenkur jangi"
+      ],
+      [
+       "1429-yil",
+       "Orlean ozod qilindi"
+      ],
+      [
+       "1453-yil",
+       "Yuz yillik urush tugadi"
+      ]
+     ],
+     "people": [
+      [
+       "Janna d'Ark",
+       "Fransiyaning milliy qahramoni"
+      ],
+      [
+       "Karl VII",
+       "Fransiya qiroli"
+      ],
+      [
+       "Lyudovik XI",
+       "mamlakatni birlashtirgan qirol"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Janna d'Ark Orleanni ozod qildi.",
+       "answer": "To'g'ri",
+       "explain": "1429-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qirol Jannani qutqarib oldi.",
+       "answer": "Noto'g'ri",
+       "explain": "U hech narsa qilmadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Urushdan keyin inglizlarda faqat Kale qoldi.",
+       "answer": "To'g'ri",
+       "explain": "1453-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Azenkur jangida fransuzlar yengdi.",
+       "answer": "Noto'g'ri",
+       "explain": "1415-yilda ular yengildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Janna qayerda qatl etildi?",
+       "options": [
+        "Parijda",
+        "Reymsda",
+        "Londonda",
+        "Ruanda"
+       ],
+       "answer": 3,
+       "explain": "1431-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dyugeklan qanday jang qilgan?",
+       "options": [
+        "Kichik hujumlar bilan",
+        "Faqat dengizda",
+        "Katta janglar bilan",
+        "Muzokara bilan"
+       ],
+       "answer": 0,
+       "explain": "Shunday qilib yerlarni qaytargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qirollar qaysi shaharda toj kiygan?",
+       "options": [
+        "Orleanda",
+        "Reymsda",
+        "Marselda",
+        "Avinonda"
+       ],
+       "answer": 1,
+       "explain": "Karl VII ham shu yerda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fransiyaning birlashuvi qachon yakunlandi?",
+       "options": [
+        "XV asr oxirida",
+        "XII asrda",
+        "1302-yilda",
+        "1337-yilda"
+       ],
+       "answer": 0,
+       "explain": "Bretan qo'shilgach."
+      }
+     ],
+     "pages": "95–97",
+     "id": "7-jahon-2017-25"
+    },
+    {
+     "n": 26,
+     "title": "Angliyada markazlashgan davlatning tashkil topishi",
+     "text": [
+      "## Normandlar istilosi",
+      "1066-yilda Normandiya gersogi Vilgelm Angliyaga bostirib kirdi. Gastings jangida uning otliq ritsarlari ingliz piyodalarini yengdi. Qirol Garold halok bo'ldi. Vilgelm I Angliya taxtini oldi.",
+      "## Vilgelm siyosati",
+      "U zodagonlarning yerini o'z ritsarlariga bo'lib berdi. Baronlarga yer turli joylardan berilgan. Shuning uchun ular qiroldan ajralib chiqolmagan. Hamma yer egasi to'g'ridan to'g'ri qirolga qasam ichgan. Mamlakatda ko'p qal'a qurildi. Eng mashhuri Londondagi Tauer.",
+      "## Dahshatli sud kitobi",
+      "1086-yilda butun mamlakatda yer, mol va aholi ro'yxatga olindi. Savollarga faqat rost javob berish kerak edi. Xalq bu ro'yxatni \"Dahshatli sud kitobi\" deb atadi. Har graflikda qirol vakili — sherif turgan. Xalq esa boylarga qarshi turgan Robin Gud haqida qo'shiqlar to'qigan.",
+      "## Buyuk ozodlik xartiyasi",
+      "Qirol Genrix II davrida baronlar urushga bormay, \"qalqon puli\" to'lashi mumkin bo'ldi. Qirol Ioann esa baronlarni talay boshladi. 1215-yilda baronlar isyon ko'tardi. London ularga darvozani ochdi. Qirol \"Buyuk ozodlik xartiyasi\"ga imzo chekdi. Unda 63 modda bor edi. Qirol endi odamlardan o'zboshimcha soliq ololmasdi va ularni sababsiz qamay olmasdi.",
+      "## Parlament",
+      "1265-yilda birinchi parlament yig'ildi. XIV asrda u ikki palataga bo'lindi. Lordlar palatasida zodagonlar va yepiskoplar, umumpalatada ritsarlar va shaharliklar o'tirgan. Parlament soliqlar va qonunlarni tasdiqlagan. Bu tashkilot Angliyada hozir ham ishlaydi."
+     ],
+     "terms": [
+      [
+       "Parlament",
+       "qonun va soliqlarni tasdiqlaydigan yig'in"
+      ],
+      [
+       "Sherif",
+       "graflikdagi qirol amaldori"
+      ],
+      [
+       "Qalqon puli",
+       "harbiy xizmat o'rniga to'lanadigan pul"
+      ]
+     ],
+     "dates": [
+      [
+       "1066-yil",
+       "Gastings jangi"
+      ],
+      [
+       "1215-yil",
+       "Buyuk ozodlik xartiyasi"
+      ],
+      [
+       "1265-yil",
+       "birinchi parlament"
+      ]
+     ],
+     "people": [
+      [
+       "Vilgelm I",
+       "Angliyani istilo qilgan qirol"
+      ],
+      [
+       "Ioann",
+       "xartiyani imzolagan qirol"
+      ],
+      [
+       "Robin Gud",
+       "xalq qo'shiqlari qahramoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Gastings jangi 1066-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Vilgelm g'alaba qildi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xartiya qirol hokimiyatini cheksiz qildi.",
+       "answer": "Noto'g'ri",
+       "explain": "U qirol hokimiyatini chekladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sherif — graflikdagi qirol vakili.",
+       "answer": "To'g'ri",
+       "explain": "U qirol nomidan ish yuritgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Parlamentda faqat bitta palata bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "XIV asrda lordlar va umumpalatalarga bo'lindi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xartiyani qaysi qirol imzolagan?",
+       "options": [
+        "Vilgelm I",
+        "Ioann",
+        "Genrix II",
+        "Garold"
+       ],
+       "answer": 1,
+       "explain": "1215-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi parlament qachon yig'ildi?",
+       "options": [
+        "1215-yil",
+        "1265-yil",
+        "1086-yil",
+        "1381-yil"
+       ],
+       "answer": 1,
+       "explain": "Ritsar va shaharliklar ham qatnashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Dahshatli sud kitobi\" nima?",
+       "options": [
+        "Diniy kitob",
+        "Yer va aholi ro'yxati",
+        "Qonunlar to'plami",
+        "Doston"
+       ],
+       "answer": 1,
+       "explain": "1086-yilda tuzilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tauer nima?",
+       "options": [
+        "Londondagi qal'a",
+        "Daryo",
+        "Cherkov",
+        "Bozor"
+       ],
+       "answer": 0,
+       "explain": "Normandlar qurdirgan."
+      }
+     ],
+     "pages": "98–101",
+     "id": "7-jahon-2017-26"
+    },
+    {
+     "n": 27,
+     "title": "Angliya o'rta asrlar so'ngida",
+     "text": [
+      "## Og'ir soliqlar",
+      "Yuz yillik urush Angliyani ham qiynadi. Hukumat jon boshiga soliq joriy qildi va 1380-yilda uni uch baravar oshirdi. Amaldorlar soliqni shafqatsiz yig'di. Voiz Jon Boll hamma odam teng ekanini aytib, xalqni uyg'otdi. Uni qamoqqa tashlashdi.",
+      "## Uot Tayler qo'zg'oloni",
+      "1381-yilda katta qo'zg'olon boshlandi. Dehqonlar Jon Bollni ozod qildi. Ularga tunukasoz Uot Tayler boshchilik qildi. Qo'zg'olonchilar Londonga kirdi. Yosh qirol Richard II ular bilan uchrashdi. U dehqonlar qaramligini bekor qilishga va'da berdi.",
+      "## Qo'zg'olonning bostirilishi",
+      "Ko'p dehqon uyiga qaytdi. Kambag'allar esa yana talab qo'ydi: cherkov yerlarini bo'lib berish va hammani teng qilish. Ikkinchi uchrashuvda Uot Tayler o'ldirildi. Qirol va'dasini buzdi, qo'shin dehqonlardan o'ch oldi. Shunga qaramay, XV asrda Angliyada qaramlik deyarli yo'qoldi.",
+      "## Qizil va oq gullar",
+      "1455–1485-yillarda ikki sulola taxt talashdi. Lankasterlar belgisi qizil gul, Yorklarniki oq gul bo'lgan. Shuning uchun urush \"Qizil va oq gullar urushi\" deb ataladi. Unda eski zodagonlarning ko'pi halok bo'ldi.",
+      "## Tyudorlar",
+      "1485-yilda Bosvort jangida Genrix Tyudor g'alaba qildi. U Genrix VII nomi bilan qirol bo'ldi (1485–1509). Yangi zodagonlar qirolga sodiq edi. Parlament ham uning qonun va soliqlarini tasdiqlagan. Qirol hokimiyati mustahkamlandi va mamlakatda tinchlik o'rnatildi."
+     ],
+     "terms": [
+      [
+       "Jon solig'i",
+       "har odam boshiga olinadigan soliq"
+      ],
+      [
+       "Voiz",
+       "va'z aytuvchi"
+      ]
+     ],
+     "dates": [
+      [
+       "1381-yil",
+       "Uot Tayler qo'zg'oloni"
+      ],
+      [
+       "1455–1485-yillar",
+       "Qizil va oq gullar urushi"
+      ]
+     ],
+     "people": [
+      [
+       "Uot Tayler",
+       "qo'zg'olon rahbari"
+      ],
+      [
+       "Jon Boll",
+       "xalq voizi"
+      ],
+      [
+       "Genrix VII",
+       "Tyudorlar sulolasi asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Uot Tayler qo'zg'oloni 1381-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Jon solig'i sabab bo'ldi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jon Boll qirol sarkardasi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U xalq voizi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Oq gul Yorklar belgisi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Lankasterlarniki qizil gul."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Richard II dehqonlarga bergan va'dasini bajardi.",
+       "answer": "Noto'g'ri",
+       "explain": "Qo'shin ulardan o'ch oldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bosvort jangida kim yengdi?",
+       "options": [
+        "Uot Tayler",
+        "Richard II",
+        "Eduard III",
+        "Genrix Tyudor"
+       ],
+       "answer": 3,
+       "explain": "1485-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'zg'olonchilar qaysi shaharga kirdi?",
+       "options": [
+        "Parijga",
+        "Oksfordga",
+        "Londonga",
+        "Kalega"
+       ],
+       "answer": 2,
+       "explain": "Aholi darvozani ochgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Qizil va oq gullar\" urushi qachon bo'lgan?",
+       "options": [
+        "1337–1453-yillar",
+        "1455–1485-yillar",
+        "1202–1204-yillar",
+        "1066-yil"
+       ],
+       "answer": 1,
+       "explain": "Lankaster va Yorklar o'rtasida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Genrix VII davrida nima bo'ldi?",
+       "options": [
+        "Parlament yopildi",
+        "Qirol hokimiyati kuchaydi",
+        "Fransiya olindi",
+        "Cherkov bo'lindi"
+       ],
+       "answer": 1,
+       "explain": "Yangi zodagonlar unga sodiq edi."
+      }
+     ],
+     "pages": "102–103",
+     "id": "7-jahon-2017-27"
+    },
+    {
+     "n": 28,
+     "title": "Germaniya",
+     "text": [
+      "## Xo'jalikning o'sishi",
+      "XII asrdan Germaniyada o'rmon va botqoqlar ekinzorga aylantirildi. Don, zig'ir va uzum yetishtirildi. Kyoln, Frankfurt, Nyurnberg va Augsburg yirik shaharlarga aylandi. Nemis ustalarining movuti va qurol-aslahasi boshqa yurtlarda ham mashhur edi.",
+      "## Fridrix Barbarossa",
+      "Fridrix I (1152–1190) \"Barbarossa\", ya'ni \"qizil soqol\" deb atalgan. U boy Italiya shaharlarini bo'ysundirmoqchi bo'ldi. Milan qarshilik ko'rsatgani uchun vayron qilindi. Lekin shaharlar Lombardiya ligasiga birlashdi. 1176-yilda Lenyano jangida ular imperator ritsarlarini yengdi. Fridrix shaharlarning erkinligini tan oldi.",
+      "## Fridrix II",
+      "Barbarossaning nabirasi Fridrix II umrining ko'pini Sitsiliyada o'tkazdi. U arab va yunon tillarini bilgan. Saroyiga turli xalq olimlarini to'plagan. Neapolda universitet ochgan, ov qushlari haqida kitob yozgan. Zamondoshlari uni \"Jahon hayrati\" deb atagan.",
+      "## Zaif imperator",
+      "Fridrix II dan keyin yigirma yilcha kuchli imperator bo'lmadi. 1273-yilda knyazlar Rudolf Gabsburgni sayladi. 1438-yildan Gabsburglar taxtni uzoq vaqt qo'ldan bermadi. Biroq Germaniya yuzlab mustaqil yerlarga bo'lingan holda qoldi. Fransiya va Angliyadan farqli ravishda u birlashmadi.",
+      "## Shaharlar ittifoqi",
+      "Qirol himoya qila olmagani uchun shaharlar o'zlari birlashdi. Shimolda Ganza ittifoqi dengiz savdosini qo'lga oldi. U XIV asrda hatto Daniya qirolini yengdi. Janubda Shvabiya shaharlari ittifoqi tuzildi. U Italiya bilan savdo qilgan. Reyn bo'yidagi shaharlar ham boyib bordi."
+     ],
+     "terms": [
+      [
+       "Ganza",
+       "shimoliy nemis shaharlari savdo ittifoqi"
+      ],
+      [
+       "Kommuna",
+       "o'zini o'zi boshqaradigan shahar"
+      ]
+     ],
+     "dates": [
+      [
+       "1152–1190-yillar",
+       "Barbarossa hukmronligi"
+      ],
+      [
+       "1176-yil",
+       "Lenyano jangi"
+      ],
+      [
+       "1273-yil",
+       "Rudolf Gabsburg saylandi"
+      ]
+     ],
+     "people": [
+      [
+       "Fridrix I Barbarossa",
+       "German imperatori"
+      ],
+      [
+       "Fridrix II",
+       "bilimdon imperator"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Barbarossa \"qizil soqol\" degani.",
+       "answer": "To'g'ri",
+       "explain": "Bu Fridrix I ning laqabi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Germaniya XV asrda yagona davlatga birlashdi.",
+       "answer": "Noto'g'ri",
+       "explain": "U yuzlab yerlarga bo'lingan holda qoldi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fridrix II \"Jahon hayrati\" deb atalgan.",
+       "answer": "To'g'ri",
+       "explain": "Bilimdonligi uchun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Lenyanoda imperator g'alaba qildi.",
+       "answer": "Noto'g'ri",
+       "explain": "Italiya shaharlari yengdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Neapol universitetini kim ochgan?",
+       "options": [
+        "Barbarossa",
+        "Fridrix II",
+        "Rudolf",
+        "Innokentiy III"
+       ],
+       "answer": 1,
+       "explain": "Hukmdor ochgan universitet."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1273-yilda kim saylandi?",
+       "options": [
+        "Otton I",
+        "Rudolf Gabsburg",
+        "Karl V",
+        "Genrix I"
+       ],
+       "answer": 1,
+       "explain": "Gabsburglar sulolasidan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shimoliy shaharlar ittifoqi qanday atalgan?",
+       "options": [
+        "Shvabiya",
+        "Lombardiya",
+        "Levant",
+        "Ganza"
+       ],
+       "answer": 3,
+       "explain": "Daniya bilan ham urushgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shaharlar nega ittifoq tuzgan?",
+       "options": [
+        "Din o'zgargani uchun",
+        "Dengiz qurigani uchun",
+        "Markaziy hokimiyat zaif bo'lgani uchun",
+        "Papa buyurgani uchun"
+       ],
+       "answer": 2,
+       "explain": "O'zini o'zi himoya qilgan."
+      }
+     ],
+     "pages": "104–107",
+     "id": "7-jahon-2017-28"
+    },
+    {
+     "n": 29,
+     "title": "Rus knyazliklari",
+     "text": [
+      "## Tarqoqlik",
+      "XI asr oxiridan Kiyev Rusi parchalana boshladi. Knyazlar o'zaro urushdi. Ayrimlari qipchoqlar bilan birlashib, qo'shnisiga hujum qildi. 1097-yilda knyazlar Lyubech shahrida yig'ildi. Bunga Yaroslav Donishmandning nabirasi Vladimir Monomax ham harakat qildi. Qaror shunday edi: har kim o'z yeriga egalik qilsin.",
+      "## Ko'p knyazliklar",
+      "Urushlar baribir to'xtamadi. XII asr o'rtasida 15 ta mustaqil knyazlik bor edi. Mo'g'ullar bosqini oldidan ularning soni 50 taga yetdi. Kiyev knyazi endi hammaga buyruq bera olmasdi.",
+      "## Novgorod respublikasi",
+      "Novgorod hunarmandchilik va savdo markazi edi. U yerda boyarlar, ya'ni yirik yer egalari juda kuchli bo'lgan. 1136-yilda novgorodliklar knyazini haydab yubordi. Shundan keyin shaharni xalq yig'ini — veche, saylangan hokim va yepiskop boshqardi. Knyaz faqat qo'shin uchun taklif qilingan. Novgorod respublikaga aylandi.",
+      "## Vladimir-Suzdal knyazligi",
+      "Shimoli-sharqda Vladimir-Suzdal knyazligi kuchaydi. Uni Monomaxning o'g'li Yuriy Dolgorukiy boshqardi. Bu yerda Rostov, Suzdal, Yaroslavl va Vladimir shaharlari o'sdi. Yangi yerlarga janubdan ko'p odam ko'chib keldi.",
+      "## Moskva",
+      "Yilnomada Moskva birinchi marta 1147-yilda tilga olinadi. Yuriy Dolgorukiy u yerda mehmon kutgan. Avval bu kichik qo'rg'on edi. U daryo bo'yida, savdo yo'llari ustida joylashgan. XIV asrdan Moskva tez o'sdi. Keyinchalik u rus yerlarini birlashtirgan markazga aylandi."
+     ],
+     "terms": [
+      [
+       "Boyar",
+       "rus yirik yer egasi"
+      ],
+      [
+       "Respublika",
+       "hokimiyat saylab qo'yiladigan davlat"
+      ]
+     ],
+     "dates": [
+      [
+       "1097-yil",
+       "Lyubech yig'ini"
+      ],
+      [
+       "1136-yil",
+       "Novgorod respublikasi"
+      ],
+      [
+       "1147-yil",
+       "Moskva birinchi marta tilga olindi"
+      ]
+     ],
+     "people": [
+      [
+       "Vladimir Monomax",
+       "rus knyazi"
+      ],
+      [
+       "Yuriy Dolgorukiy",
+       "Vladimir-Suzdal knyazi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Novgorodni veche boshqargan.",
+       "answer": "To'g'ri",
+       "explain": "U boyarlar respublikasi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Lyubech yig'ini urushlarni butunlay tugatdi.",
+       "answer": "Noto'g'ri",
+       "explain": "O'zaro urushlar davom etdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Moskva 1147-yilda birinchi marta tilga olingan.",
+       "answer": "To'g'ri",
+       "explain": "Yilnomada yozilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mo'g'ullar oldidan Rus bitta davlat edi.",
+       "answer": "Noto'g'ri",
+       "explain": "50 ga yaqin knyazlik bor edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Boyar kim?",
+       "options": [
+        "Yirik yer egasi",
+        "Qul",
+        "Kohin",
+        "Chet ellik savdogar"
+       ],
+       "answer": 0,
+       "explain": "Knyaz hokimiyatini cheklagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Novgorod knyazini qachon haydadi?",
+       "options": [
+        "1097-yil",
+        "1147-yil",
+        "1240-yil",
+        "1136-yil"
+       ],
+       "answer": 3,
+       "explain": "Shundan keyin respublika bo'ldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yuriy Dolgorukiy qaysi yerni boshqargan?",
+       "options": [
+        "Vladimir-Suzdal",
+        "Novgorod",
+        "Galich",
+        "Kiyev Rusining janubi"
+       ],
+       "answer": 0,
+       "explain": "Volga va Oka oralig'i."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lyubech qarori qanday edi?",
+       "options": [
+        "Hamma Moskvaga bo'ysunsin",
+        "Har kim o'z yeriga egalik qilsin",
+        "Veche yopilsin",
+        "Boj to'lansin"
+       ],
+       "answer": 1,
+       "explain": "1097-yilda."
+      }
+     ],
+     "pages": "108–109",
+     "id": "7-jahon-2017-29"
+    },
+    {
+     "n": 30,
+     "title": "Ruslarning bosqinchilarga qarshi kurashi",
+     "text": [
+      "## Kalka jangi",
+      "1223-yilda mo'g'ullar Kavkaz orqali janubiy dashtlarga chiqdi. Qipchoqlar rus knyazlaridan yordam so'radi. Kalka daryosi bo'yida jang bo'ldi. Ruslar va qipchoqlar birga harakat qilmadi. Mo'g'ullar ularni tor-mor etdi.",
+      "## Botuxon yurishi",
+      "Chingizxonning nabirasi Botuxon 1237-yilda Rusga hujum boshladi. Tarqoq knyazliklar bir-biriga yordam bermadi. Avval Ryazan, keyin Vladimir olindi. 1240-yilda Kiyev vayron qilindi. Keyin qo'shin Polsha va Vengriyagacha yetdi.",
+      "## Oltin O'rda hukmronligi",
+      "Botuxon Volga bo'yida Oltin O'rda davlatini tuzdi. Poytaxti Saroy Botu edi. Rus knyazlari xondan yorliq olib hukmronlik qilgan va boj to'lagan. Shaharlar vayron bo'ldi, ko'p usta asir ketdi. Rusning rivojlanishi sekinlashdi.",
+      "## Neva jangi",
+      "Shu paytda g'arbdan ham xavf keldi. Nemis ritsarlari Boltiqbo'yi xalqlarini bosib oldi. Shvedlar esa 1240-yilda Neva daryosiga kirdi. Novgorod knyazi Aleksandr tezkor hujum bilan ularni yengdi. Shundan keyin u Nevskiy deb atala boshladi.",
+      "## Muz ustidagi jang",
+      "Nemis ritsarlari Pskovni oldi va Novgorodga yaqinlashdi. Aleksandr Nevskiy Pskovni ozod qildi. 1242-yil aprelda Chud ko'li muzi ustida hal qiluvchi jang bo'ldi. Og'ir qurollangan ritsarlar qurshab olindi va yengildi. Bu g'alaba g'arbdagi bosqinni to'xtatdi. Jang tarixda \"Muz ustidagi jang\" nomi bilan mashhur. Aleksandr mo'g'ullar bilan esa tinch yashashga harakat qildi."
+     ],
+     "terms": [
+      [
+       "Yorliq",
+       "xon bergan boshqaruv hujjati"
+      ],
+      [
+       "Boj",
+       "tobe yurt to'laydigan to'lov"
+      ]
+     ],
+     "dates": [
+      [
+       "1223-yil",
+       "Kalka jangi"
+      ],
+      [
+       "1240-yil",
+       "Neva jangi, Kiyevning qulashi"
+      ],
+      [
+       "1242-yil",
+       "Muz ustidagi jang"
+      ]
+     ],
+     "people": [
+      [
+       "Botuxon",
+       "Oltin O'rda asoschisi"
+      ],
+      [
+       "Aleksandr Nevskiy",
+       "Novgorod knyazi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Botuxon Chingizxonning nabirasi edi.",
+       "answer": "To'g'ri",
+       "explain": "U Oltin O'rdani tuzdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chud ko'lida nemis ritsarlari yengdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Aleksandr Nevskiy yengdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kiyev 1240-yilda vayron qilindi.",
+       "answer": "To'g'ri",
+       "explain": "Botuxon yurishida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Neva jangida mo'g'ullar yengildi.",
+       "answer": "Noto'g'ri",
+       "explain": "Unda shvedlar yengildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kalka jangi qachon bo'ldi?",
+       "options": [
+        "1223-yil",
+        "1237-yil",
+        "1242-yil",
+        "1380-yil"
+       ],
+       "answer": 0,
+       "explain": "Mo'g'ullar bilan birinchi jang."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ruslar mo'g'ullardan nega yengildi?",
+       "options": [
+        "Qo'shini yo'q edi",
+        "Ular taslim bo'ldi",
+        "Knyazliklar tarqoq edi",
+        "Kiyev neytral edi"
+       ],
+       "answer": 2,
+       "explain": "Bir-biriga yordam bermagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aleksandr nega Nevskiy deb atalgan?",
+       "options": [
+        "Shu shaharda tug'ilgani uchun",
+        "Neva daryosidagi g'alaba uchun",
+        "Xon bergan nom",
+        "Otasining ismi"
+       ],
+       "answer": 1,
+       "explain": "1240-yilgi jang."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oltin O'rda poytaxti qaysi?",
+       "options": [
+        "Qoraqurum",
+        "Saroy Botu",
+        "Moskva",
+        "Pskov"
+       ],
+       "answer": 1,
+       "explain": "Volga quyi oqimida."
+      }
+     ],
+     "pages": "110–111",
+     "id": "7-jahon-2017-30"
+    },
+    {
+     "n": 31,
+     "title": "Rus knyazliklarida markazlashish jarayonlari",
+     "text": [
+      "## Birlashish sabablari",
+      "Mo'g'ul bosqinidan keyin rus shaharlari asta-sekin tiklandi. Hunarmandchilik va savdo jonlandi. Viloyatlar o'rtasida aloqa kuchaydi. Oltin O'rdaga qarshi kurashish uchun ham birlashish kerak edi.",
+      "## Moskva va Tver",
+      "XIV asr boshida ikki shahar yetakchilik uchun kurashdi: Moskva va Tver. Xonlik yorlig'ini olgan knyaz butun Rusdan soliq yig'gan. Knyaz Ivan Kalita (1325–1340) bu huquqni qo'lga kiritdi. \"Kalita\" — pul hamyoni degani. U boylik to'plab, yangi yerlar sotib oldi. Moskva kuchaydi.",
+      "## Kulikovo jangi",
+      "XIV asr o'rtasidan Oltin O'rdada taxt uchun urushlar boshlandi. Moskva knyazi Dmitriy bundan foydalandi. 1378-yilda u Voja daryosi bo'yida g'alaba qildi. 1380-yilda Don yonidagi Kulikovo maydonida Mamay qo'shinini yengdi. Shundan keyin Dmitriy Donskoy deb ataldi. Ammo ikki yildan so'ng To'xtamishxon Moskvani yana bo'ysundirdi.",
+      "## Amir Temurning zarbasi",
+      "Amir Temur To'xtamishni 1391-yilda Qunduzchada va 1395-yilda Terek daryosi bo'yida yengdi. Oltin O'rda shaharlari vayron bo'ldi, savdo yo'llari o'zgardi. Davlat qayta tiklana olmadi. Bu rus yerlarining ozod bo'lishiga katta yordam berdi.",
+      "## Mustaqillik",
+      "Ivan III davrida Moskva deyarli barcha rus yerlarini birlashtirdi. 1480-yilda u Oltin O'rdaga boj to'lashdan bosh tortdi. Xon jang qilishga botinolmay qaytib ketdi. Shu bilan ikki yarim asrga yaqin davom etgan hukmronlik tugadi."
+     ],
+     "terms": [
+      [
+       "Yorliq",
+       "xonning ruxsat hujjati"
+      ],
+      [
+       "Tumanboshi",
+       "10 ming kishilik qo'shin boshlig'i"
+      ]
+     ],
+     "dates": [
+      [
+       "1380-yil",
+       "Kulikovo jangi"
+      ],
+      [
+       "1395-yil",
+       "Terek jangi"
+      ],
+      [
+       "1480-yil",
+       "Oltin O'rda hukmronligi tugadi"
+      ]
+     ],
+     "people": [
+      [
+       "Ivan Kalita",
+       "Moskva knyazi"
+      ],
+      [
+       "Dmitriy Donskoy",
+       "Kulikovo g'olibi"
+      ],
+      [
+       "Ivan III",
+       "rus yerlarini birlashtirgan knyaz"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kulikovo jangi 1380-yilda bo'ldi.",
+       "answer": "To'g'ri",
+       "explain": "Dmitriy Donskoy yengdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kulikovodan keyin Rus darrov ozod bo'ldi.",
+       "answer": "Noto'g'ri",
+       "explain": "To'xtamish yana bo'ysundirdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur To'xtamishni yengdi.",
+       "answer": "To'g'ri",
+       "explain": "1391 va 1395-yillarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ivan Kalita Tver knyazi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U Moskva knyazi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Kalita\" nima degani?",
+       "options": [
+        "Qizil soqol",
+        "Donishmand",
+        "Jasur",
+        "Pul hamyoni"
+       ],
+       "answer": 3,
+       "explain": "U boylik to'plagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Boj to'lashni kim to'xtatdi?",
+       "options": [
+        "Dmitriy Donskoy",
+        "Ivan III",
+        "Yuriy Dolgorukiy",
+        "Igor"
+       ],
+       "answer": 1,
+       "explain": "1480-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kulikovoda mo'g'ullarga kim boshchilik qilgan?",
+       "options": [
+        "Botuxon",
+        "Mamay",
+        "To'xtamish",
+        "O'zbekxon"
+       ],
+       "answer": 1,
+       "explain": "Oltin O'rda tumanboshisi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yorliq nega muhim edi?",
+       "options": [
+        "Chet elga chiqargan",
+        "Yozuvni o'rgatgan",
+        "Rusdan soliq yig'ish huquqini bergan",
+        "Dinni o'zgartirgan"
+       ],
+       "answer": 2,
+       "explain": "Moskva uni qo'lga kiritdi."
+      }
+     ],
+     "pages": "112",
+     "id": "7-jahon-2017-31"
+    },
+    {
+     "n": 32,
+     "title": "Yevropa madaniyati",
+     "text": [
+      "## Odamlar dunyosi",
+      "O'rta asr odami hayotini yil fasllariga qarab qurgan. Kasallik va ocharchilik ko'p edi. Qirq yoshdan oshgan odam keksa hisoblangan. Salib yurishlari va savdo odamlarning ko'zini ochdi. Marko Polo kabi sayyohlar uzoq yurtlar haqida hikoya qildi.",
+      "## Universitetlar",
+      "Shaharlarda cherkovga bog'liq bo'lmagan maktablar ochildi. XII asrdan universitetlar paydo bo'ldi. Dastlabkilari Bolonya va Parijda edi. Keyin Oksford va Kembrij ochildi. O'qituvchilar magistr, talabalar shkolyar deb atalgan. Rektorni saylashgan, fakultetni dekan boshqargan. Yotoqxona-kollejlar ham bo'lgan. Ulardan biri Rober de Sorbon ochgan Sorbonna edi. Uning nomi keyin butun Parij universitetiga o'tdi.",
+      "## Kitob bosish",
+      "Avval kitob qo'lda ko'chirilgan va qimmat turgan. XIV asrda qog'oz keng tarqaldi. XV asr o'rtasida nemis ustasi Iogann Gutenberg bosma dastgoh yaratdi. Endi yuzlab nusxani tez chiqarish mumkin bo'ldi. Kitob arzonlashdi, bilim keng yoyildi.",
+      "## Rojer Bekon",
+      "Oksford olimi Rojer Bekon XIII asrda yashagan. U haqiqatni tajriba va kuzatish bilan topish kerak degan. O'zi yuradigan kema va uchadigan mashinalar bo'lishini oldindan aytgan. Cherkov uni ta'qib qilgan.",
+      "## Alkimyo va astrologiya",
+      "Alkimyogarlar oddiy metallni oltinga aylantiradigan \"sehrli tosh\"ni izlagan. Uni topishmadi, lekin kislota, bo'yoq va yangi asboblar yaratishdi. Munajjimlar yulduzlarga qarab kelajakni aytishga uringan. Ularning kuzatishlari astronomiyaga foyda keltirdi."
+     ],
+     "terms": [
+      [
+       "Universitet",
+       "oliy o'quv yurti"
+      ],
+      [
+       "Alkimyo",
+       "metallni oltinga aylantirishga urinish"
+      ],
+      [
+       "Astrologiya",
+       "yulduzlarga qarab bashorat qilish"
+      ]
+     ],
+     "dates": [
+      [
+       "XII asr",
+       "dastlabki universitetlar"
+      ],
+      [
+       "XV asr o'rtasi",
+       "kitob bosish boshlandi"
+      ]
+     ],
+     "people": [
+      [
+       "Iogann Gutenberg",
+       "bosma dastgoh ixtirochisi"
+      ],
+      [
+       "Rojer Bekon",
+       "tajriba tarafdori bo'lgan olim"
+      ],
+      [
+       "Rober de Sorbon",
+       "Sorbonna kollejiga asos solgan"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Gutenberg bosma dastgoh yaratdi.",
+       "answer": "To'g'ri",
+       "explain": "XV asr o'rtasida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Alkimyogarlar oltin yasashni uddaladi.",
+       "answer": "Noto'g'ri",
+       "explain": "Lekin kislota va bo'yoqlar topishdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bolonya universiteti eng qadimgilaridan.",
+       "answer": "To'g'ri",
+       "explain": "XII asrdan mashhur."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rojer Bekon tajribani keraksiz degan.",
+       "answer": "Noto'g'ri",
+       "explain": "U tajriba va kuzatishni talab qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shkolyar kim?",
+       "options": [
+        "Talaba",
+        "Rektor",
+        "Rohib",
+        "Savdogar"
+       ],
+       "answer": 0,
+       "explain": "O'qituvchi magistr deyilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fakultetni kim boshqargan?",
+       "options": [
+        "Papa",
+        "Gersog",
+        "Dekan",
+        "Sherif"
+       ],
+       "answer": 2,
+       "explain": "Hozir ham shunday."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kitob nega arzonlashdi?",
+       "options": [
+        "Qog'oz va bosma dastgoh tufayli",
+        "Rohiblar ko'paygani uchun",
+        "Teri arzonlashgani uchun",
+        "Maktablar yopilgani uchun"
+       ],
+       "answer": 0,
+       "explain": "Nusxa tez chiqqan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Munajjimlar nimani kuzatgan?",
+       "options": [
+        "Baliqlarni",
+        "Yulduzlarni",
+        "Metallarni",
+        "Daraxtlarni"
+       ],
+       "answer": 1,
+       "explain": "Kelajakni bilmoqchi bo'lgan."
+      }
+     ],
+     "pages": "113–116",
+     "id": "7-jahon-2017-32"
+    },
+    {
+     "n": 33,
+     "title": "Yevropada me'morchilik, san'at va adabiyot",
+     "text": [
+      "## Roman va gotika uslubi",
+      "XI asrdan cherkovlar toshdan qurila boshladi. Roman uslubidagi bino qalin devorli, kichik derazali bo'lib, qal'aga o'xshagan. XII asrda Fransiyada gotika uslubi paydo bo'ldi. Bunday ibodatxonalar juda baland, gumbazi uchli va derazalari katta. Parijdagi Bibi Maryam ibodatxonasi va Milan ibodatxonasi shu uslubda qurilgan.",
+      "## Haykal va vitraj",
+      "Ibodatxonalar avliyo va qirollar haykallari bilan bezatilgan. Bibi Maryam haykallari ona mehrini ifodalagan. Derazalarga rangli shishadan rasm — vitraj o'rnatilgan. Quyosh tushganda ichkari rang-barang nurga to'lgan. Kitoblar miniatyura degan mayda rasmlar bilan bezatilgan.",
+      "## Arab va Vizantiya ta'siri",
+      "Ispaniyadagi Al-Hamro va Al-Qasar saroylarini arab ustalari qurgan. Venetsiyadagi Avliyo Mark ibodatxonasi Vizantiya uslubida bunyod etilgan.",
+      "## Uyg'onish davri",
+      "XIV asrda Italiyada yangi madaniyat tug'ildi. U Uyg'onish, ya'ni Renessans deb ataladi. Uning vakillari qadimgi yunon va rim merosini qayta o'rgandi. Ular eng muhimi inson, uning aqli va go'zalligi deb bildi. Shuning uchun ularni gumanistlar deyishadi. Boy Florensiya bu madaniyatning asosiy markazi edi. Venetsiya kitob bosish bilan mashhur bo'ldi.",
+      "## Ilk gumanistlar",
+      "Franchesko Petrarka (1304–1374) birinchi gumanist shoir hisoblanadi. U \"Qo'shiqlar kitobi\"da sevgi va insoniy tuyg'ularni kuylagan. Uning do'sti Bokkachcho hikoyalar yozgan. Florensiya davlat arbobi Salyutati esa tarix, til va axloqni o'rganish insonni tarbiyalaydi, deb ta'kidlagan."
+     ],
+     "terms": [
+      [
+       "Gotika",
+       "baland, uchli gumbazli me'morchilik uslubi"
+      ],
+      [
+       "Vitraj",
+       "rangli shishadan rasm"
+      ],
+      [
+       "Gumanizm",
+       "insonni ulug'laydigan qarash"
+      ],
+      [
+       "Renessans",
+       "Uyg'onish davri"
+      ]
+     ],
+     "dates": [
+      [
+       "XII asr",
+       "gotika uslubi"
+      ],
+      [
+       "XIV asr",
+       "Italiyada Uyg'onish boshlandi"
+      ]
+     ],
+     "people": [
+      [
+       "Franchesko Petrarka",
+       "gumanist shoir"
+      ],
+      [
+       "Bokkachcho",
+       "italyan yozuvchisi"
+      ],
+      [
+       "Kolyuchcho Salyutati",
+       "Florensiya davlat arbobi, gumanist"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Gotika Fransiyada paydo bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "XII asrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vitraj yog'ochdan yasalgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Rangli shishadan yasalgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Petrarka ilk gumanist shoir.",
+       "answer": "To'g'ri",
+       "explain": "\"Qo'shiqlar kitobi\" muallifi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gotika binolari past va qorong'i edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Baland, derazalari katta bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Uyg'onish davri qayerda boshlandi?",
+       "options": [
+        "Angliyada",
+        "Italiyada",
+        "Rusda",
+        "Xitoyda"
+       ],
+       "answer": 1,
+       "explain": "Markazi Florensiya edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gumanistlar nimani birinchi o'ringa qo'ygan?",
+       "options": [
+        "Urushni",
+        "Oltinni",
+        "Papani",
+        "Insonni"
+       ],
+       "answer": 3,
+       "explain": "Inson aqli va go'zalligi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Miniatyura nima?",
+       "options": [
+        "Kitobdagi mayda rasm",
+        "Baland minora",
+        "Uchli gumbaz",
+        "Cholg'u"
+       ],
+       "answer": 0,
+       "explain": "Qo'lyozmani bezagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi bino gotika uslubida?",
+       "options": [
+        "Parijdagi Bibi Maryam ibodatxonasi",
+        "Al-Hamro",
+        "Avliyo Mark",
+        "Qutb Minor"
+       ],
+       "answer": 0,
+       "explain": "Uchli gumbazlari bor."
+      }
+     ],
+     "pages": "117–120",
+     "id": "7-jahon-2017-33"
+    }
+   ]
+  },
+  {
+   "title": "V bob. Osiyo, Amerika va Afrika xalqlari",
+   "topics": [
+    {
+     "n": 34,
+     "title": "Saljuqiylar davlati",
+     "text": [
+      "## Saljuqiylarning paydo bo'lishi",
+      "Saljuqiylar O'rta Osiyodagi o'g'uz qabilalaridan chiqqan. Sulola nomi Saljuqbek ismidan olingan. Uning nevarasi To'g'rulbek 1038-yilda katta davlat tuzdi. Saljuqiylar Eron va Iroqni egallab, g'arbga yurdi.",
+      "## Mansikert jangi",
+      "1071-yilda sulton Alp Arslon Mansikert yonida Vizantiya qo'shinini yengdi. Imperator Roman IV Diogen asir olindi. Shundan keyin Vizantiya qarshilik ko'rsata olmadi. Turkiy qabilalar Kichik Osiyoga ko'cha boshladi. XI asr oxirida yarimorolning ko'p qismi ular qo'liga o'tdi.",
+      "## O'troq hayotga o'tish",
+      "Avval o'g'uzlar ko'chib yurib, mol boqqan. Kichik Osiyoda ular mahalliy aholidan dehqonchilik va hunarni o'rgandi. Asta-sekin qishloq va shaharlarda o'rnashdi. Amirlar sultonni rasman tan olgan, lekin yerlarini mustaqil boshqargan.",
+      "## Yer egaligi",
+      "Yerning katta qismi davlatniki edi. Sulton harbiy va amaldorlarga xizmati uchun iqto, ya'ni vaqtincha yer bergan. Xizmat tugasa, yer qaytarilgan. Soliqlar boshqa islom davlatlaridagiga o'xshash bo'lgan.",
+      "## Turk xalqi va davlatning tugashi",
+      "Turkiy qabilalar mahalliy aholi bilan aralashdi. Shu tariqa turk xalqi shakllandi. 1243-yilda mo'g'ullar hujum qilib, saljuqiylarni yengdi. Davlat ularga qaram bo'lib, zaiflashdi. XIV asr boshida u mayda beyliklarga parchalandi. Shu beyliklardan biri keyin Usmonlilar davlatiga aylandi. Demak, Saljuqiylar turklarning Kichik Osiyodagi kelajagiga asos soldi."
+     ],
+     "terms": [
+      [
+       "Iqto",
+       "xizmat uchun vaqtincha berilgan yer"
+      ],
+      [
+       "Beylik",
+       "bey boshqargan kichik davlat"
+      ]
+     ],
+     "dates": [
+      [
+       "1038-yil",
+       "Saljuqiylar davlati tuzildi"
+      ],
+      [
+       "1071-yil",
+       "Mansikert jangi"
+      ],
+      [
+       "1243-yil",
+       "mo'g'ullar bosqini"
+      ]
+     ],
+     "people": [
+      [
+       "To'g'rulbek",
+       "davlat asoschisi"
+      ],
+      [
+       "Alp Arslon",
+       "Mansikert g'olibi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mansikert jangi 1071-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Alp Arslon yengdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Saljuqiylar slavyan sulolasi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular o'g'uz turklaridan chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Iqto xizmat uchun berilgan yer.",
+       "answer": "To'g'ri",
+       "explain": "Dastlab meros qolmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mo'g'ullar saljuqiylardan yengildi.",
+       "answer": "Noto'g'ri",
+       "explain": "1243-yilda mo'g'ullar yengdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mansikertda kim asir tushdi?",
+       "options": [
+        "Alp Arslon",
+        "Imperator Roman IV Diogen",
+        "To'g'rulbek",
+        "Usmon"
+       ],
+       "answer": 1,
+       "explain": "Vizantiya imperatori."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Davlatga kim asos solgan?",
+       "options": [
+        "Boyazid",
+        "Chingizxon",
+        "To'g'rulbek",
+        "Salohiddin"
+       ],
+       "answer": 2,
+       "explain": "Saljuqbekning nevarasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Turk xalqi qanday shakllandi?",
+       "options": [
+        "Xitoydan ko'chib kelib",
+        "Turkiy qabilalar mahalliy aholi bilan aralashib",
+        "Vikinglardan ajralib",
+        "Arablardan bo'linib"
+       ],
+       "answer": 1,
+       "explain": "Kichik Osiyoda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Davlat qachon parchalandi?",
+       "options": [
+        "X asrda",
+        "XIV asr boshida",
+        "1071-yilda",
+        "1453-yilda"
+       ],
+       "answer": 1,
+       "explain": "Beyliklarga bo'lindi."
+      }
+     ],
+     "pages": "121",
+     "id": "7-jahon-2017-34"
+    },
+    {
+     "n": 35,
+     "title": "Usmonli turklar davlati",
+     "text": [
+      "## Usmon beyligi",
+      "Usmonlilar davlati Kichik Osiyoning shimoli-g'arbidagi kichik beylikdan boshlandi. Unga Usmon (1299–1326) asos soldi. Beylik zaif Vizantiya bilan chegaradosh edi. Bu uning kengayishiga yordam berdi. Usmonning o'g'li O'rxon Nikeya va boshqa shaharlarni oldi. U vazir lavozimini joriy qildi, tanga zarb ettirdi va qo'shinni isloh qildi.",
+      "## Bolqondagi istilolar",
+      "XIV asr o'rtasida turklar Bolqonga o'tdi. U yerdagi Serbiya, Bolgariya va Vizantiya birlasha olmadi. Turklar ularni birin-ketin yengdi. Sulton Boyazid tez yurishlari uchun Yildirim, ya'ni yashin deb ataldi. U Konstantinopolni qamal qildi.",
+      "## Anqara jangi",
+      "1402-yilda Amir Temur Anqara yonida Boyazidni yengdi. Sulton asir tushdi. Shu sababli Vizantiya yana ellik yil yashadi.",
+      "## Konstantinopolning olinishi",
+      "Sulton Mehmed II ulkan qo'shin va zambaraklar bilan Konstantinopolni qamal qildi. 1453-yil may oyida shahar olindi. So'nggi imperator jangda halok bo'ldi. Vizantiya imperiyasi tugadi. Shahar Istanbul deb atalib, poytaxtga aylandi.",
+      "## G'alabalar siri",
+      "Usmonlilarning qo'shini yaxshi tashkil etilgan edi. Otliq jangchiga xizmati uchun timor degan yer berilgan. Eng sara piyodalar yanicharlar edi. Ular yoshligidan olib kelingan xristian bolalaridan tarbiyalangan. Yanicharlar sultonga juda sodiq bo'lgan. Ular orasidan mashhur sarkardalar chiqqan. Savdo yo'llari ham turklar nazoratiga o'tdi."
+     ],
+     "terms": [
+      [
+       "Yanichar",
+       "sultonning sara piyoda askari"
+      ],
+      [
+       "Timor",
+       "xizmat uchun berilgan yer"
+      ]
+     ],
+     "dates": [
+      [
+       "1299-yil",
+       "Usmonlilar davlati tuzildi"
+      ],
+      [
+       "1402-yil",
+       "Anqara jangi"
+      ],
+      [
+       "1453-yil",
+       "Konstantinopol olindi"
+      ]
+     ],
+     "people": [
+      [
+       "Usmon",
+       "sulola asoschisi"
+      ],
+      [
+       "Boyazid Yildirim",
+       "turk sultoni"
+      ],
+      [
+       "Mehmed II",
+       "Konstantinopolni olgan sulton"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Konstantinopol 1453-yilda olindi.",
+       "answer": "To'g'ri",
+       "explain": "Mehmed II davrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Anqara jangida Boyazid yengdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Amir Temur yengdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yanicharlar sara piyoda qo'shin edi.",
+       "answer": "To'g'ri",
+       "explain": "Sultonga juda sodiq bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Usmonlilar davlati Misrda paydo bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Kichik Osiyoning shimoli-g'arbida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yildirim nima degani?",
+       "options": [
+        "Arslon",
+        "Tog'",
+        "Podsho",
+        "Yashin"
+       ],
+       "answer": 3,
+       "explain": "Boyazidning laqabi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vazir lavozimini kim joriy qildi?",
+       "options": [
+        "Usmon",
+        "Boyazid",
+        "Mehmed II",
+        "O'rxon"
+       ],
+       "answer": 3,
+       "explain": "Tanga ham zarb ettirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Timor nima?",
+       "options": [
+        "Dengiz kemasi",
+        "Otliq jangchiga berilgan yer",
+        "Jon solig'i",
+        "Saroy"
+       ],
+       "answer": 1,
+       "explain": "Xizmat davrida berilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vizantiya yana 50 yil yashashiga nima sabab bo'ldi?",
+       "options": [
+        "Salib yurishi",
+        "Anqara jangi",
+        "Kulikovo jangi",
+        "Papa yordami"
+       ],
+       "answer": 1,
+       "explain": "Usmonlilar vaqtincha zaiflashdi."
+      }
+     ],
+     "pages": "122–124",
+     "id": "7-jahon-2017-35"
+    },
+    {
+     "n": 36,
+     "title": "Mo'g'ullar davlati",
+     "text": [
+      "## Mo'g'ullar hayoti",
+      "Mo'g'ul qabilalari dasht va o'rmonlarda yashagan. Ular ko'chib yurib, mol boqqan va ov qilgan. Yig'ma uyi — o'tovni bir soatda o'rnatish mumkin edi. Mo'g'ullar ajdodlar ruhi va tabiat kuchlariga ishongan. Bu e'tiqod shomonlik deyiladi. XII asrda boy no'yonlar paydo bo'ldi. Ular navkarlardan qo'shin tuzdi.",
+      "## Chingizxon",
+      "Qabilalar o'rtasidagi urushda Temuchin g'olib chiqdi. 1206-yilda Onon daryosi bo'yidagi qurultoyda u ulug' xon deb e'lon qilindi. Unga Chingizxon nomi berildi. Keyinroq Qoraqurum shahri davlat poytaxti bo'ldi.",
+      "## Qo'shini",
+      "Qo'shin o'nlik, yuzlik, minglik va tumanlarga bo'lingan. Jangchilar kamondan uzoqqa aniq otgan. Markaz yolg'ondan chekingan, dushman ergashgach, ikki qanot hujum qilgan. Xonning maxsus soqchilari keshik deb atalgan. Qal'a devorini buzish uchun tosh otadigan qurilmalar ishlatilgan. Intizom juda qattiq bo'lgan.",
+      "## Istilolar",
+      "1211-yilda Shimoliy Xitoyga yurish boshlandi. 1219–1221-yillarda Xorazmshohlar davlati bosib olindi. Ko'p shahar vayron bo'ldi. 1223-yilda mo'g'ullar Kalka bo'yida qipchoq va ruslarni yengdi.",
+      "## Uluslar",
+      "Chingizxon yerlarini to'rt o'g'liga bo'lib berdi: Jo'ji, Chig'atoy, O'qtoy va Tuli. Har bir bo'lak ulus deyilgan. Taxt vorisi O'qtoy edi. Chingizxon 1227-yilda vafot etdi. Uning avlodlari Xitoydan Sharqiy Yevropagacha cho'zilgan ulkan imperiyani boshqardi. Keyin imperiya bir necha davlatga bo'linib ketdi."
+     ],
+     "terms": [
+      [
+       "Shomonlik",
+       "ruhlar va tabiat kuchlariga ishonish"
+      ],
+      [
+       "No'yon",
+       "mo'g'ul zodagoni"
+      ],
+      [
+       "Qurultoy",
+       "mo'g'ullar yig'ini"
+      ],
+      [
+       "Ulus",
+       "xon avlodiga berilgan hudud"
+      ]
+     ],
+     "dates": [
+      [
+       "1206-yil",
+       "Mo'g'ullar davlati tuzildi"
+      ],
+      [
+       "1219–1221-yillar",
+       "Xorazmshohlar yerining istilosi"
+      ],
+      [
+       "1227-yil",
+       "Chingizxon vafoti"
+      ]
+     ],
+     "people": [
+      [
+       "Chingizxon (Temuchin)",
+       "Mo'g'ullar davlati asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Temuchin 1206-yilda ulug' xon bo'ldi.",
+       "answer": "To'g'ri",
+       "explain": "Chingizxon deb ataldi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mo'g'ullar asosan dengizda suzgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular ko'chmanchi chorvador edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ulus — xon o'g'illariga bo'lib berilgan yer.",
+       "answer": "To'g'ri",
+       "explain": "To'rtta ulus bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Taxt vorisi Jo'ji bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Voris O'qtoy edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mo'g'ullar qanday jang qilgan?",
+       "options": [
+        "Yolg'ondan chekinib, qanotdan urgan",
+        "Faqat qal'ada o'tirgan",
+        "Faqat tunda",
+        "Kemalardan"
+       ],
+       "answer": 0,
+       "explain": "Dushman qurshovda qolgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xorazmshohlar davlati qachon olindi?",
+       "options": [
+        "1206-yil",
+        "1219–1221-yillar",
+        "1237-yil",
+        "1258-yil"
+       ],
+       "answer": 1,
+       "explain": "Ko'p shahar vayron bo'ldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Keshik nima?",
+       "options": [
+        "Xonning maxsus soqchilari",
+        "Yig'ma uy",
+        "Soliq",
+        "Qurultoy"
+       ],
+       "answer": 0,
+       "explain": "Doim jangovar holatda turgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Muhim masalalar qayerda hal qilingan?",
+       "options": [
+        "Vechada",
+        "Parlamentda",
+        "Ratushada",
+        "Qurultoyda"
+       ],
+       "answer": 3,
+       "explain": "Xon ham shu yerda saylangan."
+      }
+     ],
+     "pages": "125–127",
+     "id": "7-jahon-2017-36"
+    },
+    {
+     "n": 37,
+     "title": "Oltin O'rda xonligi",
+     "text": [
+      "## Davlatning tuzilishi",
+      "1235-yilgi qurultoyda mo'g'ullar g'arbga yurishga qaror qildi. Qo'shinga Botuxon boshchilik qildi. 1237–1240-yillarda rus yerlari bosib olindi. Ulug' xon O'qtoy o'lgach, Botuxon Volga bo'yiga qaytdi. Shu yerda Jo'ji ulusi, ya'ni Oltin O'rda davlati tuzildi.",
+      "## Boshqaruv",
+      "Muhim ishlar qurultoyda hal qilingan. Qo'shinni beklarbegi, xazina va devonni vazir boshqargan. Xizmat ko'rsatganlarga suyurg'ol, ya'ni meros qoladigan yer berilgan. Rus knyazlari xondan yorliq olib hukmronlik qilgan.",
+      "## Soliqlar",
+      "XIII asr o'rtasida aholi ro'yxatga olindi. Asosiy soliq \"chiqim\" deyilgan. Urush paytida qo'shimcha pul ham yig'ilgan. Soliqni bosqoqlar nazorat qilgan. Keyinroq bu ish rus knyazlariga topshirildi.",
+      "## Gullagan davri",
+      "Oltin O'rda O'zbekxon (1312–1342) va Jonibek davrida eng kuchli bo'ldi. O'zbekxon islomni davlat dini qildi. Saroy Botu va Saroy Berka dunyoning katta shaharlaridan edi. Yevropa qirollari va papalar xon bilan do'st bo'lishga intilgan. Erondagi Xuloku davlati bilan esa Kavkaz uchun urushlar bo'lgan.",
+      "## Zaiflashuv",
+      "Jonibekdan keyin taxt uchun kurash boshlandi. To'xtamishxon davlatni birlashtirdi, lekin Amir Temur bilan urushdi. 1395-yilda u yengildi, shaharlar vayron bo'ldi. Savdo yo'llari janubga ko'chdi. XV asrda Oltin O'rda Qrim, Qozon, Sibir, Qozoq xonliklari va No'g'ay O'rdasiga bo'lindi."
+     ],
+     "terms": [
+      [
+       "Suyurg'ol",
+       "meros qoladigan yer in'omi"
+      ],
+      [
+       "Bosqoq",
+       "soliqni nazorat qiluvchi noib"
+      ],
+      [
+       "Beklarbegi",
+       "qo'shin boshlig'i"
+      ]
+     ],
+     "dates": [
+      [
+       "XIII asr 40-yillari",
+       "Oltin O'rda tuzildi"
+      ],
+      [
+       "1312–1342-yillar",
+       "O'zbekxon hukmronligi"
+      ],
+      [
+       "1395-yil",
+       "Amir Temur g'alabasi"
+      ]
+     ],
+     "people": [
+      [
+       "Botuxon",
+       "davlat asoschisi"
+      ],
+      [
+       "O'zbekxon",
+       "eng kuchli xon"
+      ],
+      [
+       "To'xtamishxon",
+       "Amir Temurning raqibi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbekxon islomni davlat dini qildi.",
+       "answer": "To'g'ri",
+       "explain": "XIV asrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bosqoq — rus knyazi unvoni.",
+       "answer": "Noto'g'ri",
+       "explain": "Bosqoq soliqni nazorat qilgan noib."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Oltin O'rda Jo'ji ulusi ham deyiladi.",
+       "answer": "To'g'ri",
+       "explain": "Botuxon Jo'jining o'g'li edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "To'xtamish Amir Temurni yengdi.",
+       "answer": "Noto'g'ri",
+       "explain": "1395-yilda To'xtamish yengildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Asosiy soliq nima deyilgan?",
+       "options": [
+        "Chiqim",
+        "Ushr",
+        "Jizya",
+        "Patta"
+       ],
+       "answer": 0,
+       "explain": "Aholi ro'yxati bo'yicha olingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Suyurg'ol nima?",
+       "options": [
+        "Merosiy yer in'omi",
+        "Jangchi",
+        "Poytaxt",
+        "Elchi"
+       ],
+       "answer": 0,
+       "explain": "Xizmat uchun berilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "XV asrda qaysi xonlik paydo bo'ldi?",
+       "options": [
+        "Misr",
+        "Dehli",
+        "Qrim",
+        "Kordova"
+       ],
+       "answer": 2,
+       "explain": "Qozon va Sibir xonliklari ham."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oltin O'rda kim bilan Kavkaz uchun urushgan?",
+       "options": [
+        "Fransiya bilan",
+        "Yaponiya bilan",
+        "Xuloku davlati bilan",
+        "Novgorod bilan"
+       ],
+       "answer": 2,
+       "explain": "Erondagi mo'g'ul davlati."
+      }
+     ],
+     "pages": "128–131",
+     "id": "7-jahon-2017-37"
+    },
+    {
+     "n": 38,
+     "title": "Xitoy",
+     "text": [
+      "## Sun davri",
+      "Sun sulolasi (960–1279) tarqoqlikni tugatdi. Dehqonlar chig'ir bilan suvni baland joylarga chiqardi. Suv tegirmonlari ko'paydi. Yerning katta qismi boy zamindorlar qo'liga o'tdi. Kambag'allar ularning yerini ijaraga olgan. Dehqonlar yiliga ikki marta soliq to'lagan.",
+      "## Shahar va hunarlar",
+      "Yirik shaharlar daryo va dengiz bo'yida joylashgan. Ustalar chinni va shoyi matolar yasagan. Sexga a'zo bo'lish majburiy edi. Paxta urug'ini Xitoyga O'rta Osiyo savdogarlari olib borgan.",
+      "## Mo'g'ullar hukmronligi",
+      "1279-yilda Xubilayxon Xitoyni to'liq bo'ysundirdi. Yuan sulolasi 1368-yilgacha hukmronlik qildi. Mo'g'ullar yuqori lavozimlarga chet elliklarni qo'ygan. Marko Polo ham Xubilay saroyida xizmat qilgan. Ko'p qog'oz pul chiqarilgani uchun narxlar oshdi, xalq qashshoqlashdi.",
+      "## Min sulolasi",
+      "1351-yilda dehqonlar qo'zg'oloni boshlandi. Unga sobiq rohib Chju Yuanchjan boshchilik qildi. 1368-yilda mo'g'ullar haydaldi va Min sulolasi tuzildi. Yangi hukumat soliqlarni kamaytirdi, kanal va to'g'onlarni tikladi. Aholi ko'paydi. Keyinroq esa soliqlar yana oshirildi.",
+      "## Chjan Xe sayohatlari",
+      "1405–1433-yillarda dengizchi Chjan Xe yetti marta uzoq safarga chiqdi. Uning flotida 62 ta yirik kema va 30 mingga yaqin odam bo'lgan. Kemalar Hindiston, Fors ko'rfazi va Sharqiy Afrikagacha yetgan. Bu safarlar Xitoy savdosini kengaytirdi. Xitoy elchilari Samarqandga, Ulug'bek saroyiga ham kelgan."
+     ],
+     "terms": [
+      [
+       "Chig'ir",
+       "suv ko'taradigan g'ildirak"
+      ],
+      [
+       "Zamindor",
+       "yirik yer egasi"
+      ]
+     ],
+     "dates": [
+      [
+       "960–1279-yillar",
+       "Sun sulolasi"
+      ],
+      [
+       "1279–1368-yillar",
+       "Yuan sulolasi butun Xitoyda"
+      ],
+      [
+       "1405–1433-yillar",
+       "Chjan Xe safarlari"
+      ]
+     ],
+     "people": [
+      [
+       "Xubilayxon",
+       "Yuan sulolasi asoschisi"
+      ],
+      [
+       "Chju Yuanchjan",
+       "Min sulolasi asoschisi"
+      ],
+      [
+       "Chjan Xe",
+       "dengizchi sarkarda"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Yuan — mo'g'ullar sulolasi.",
+       "answer": "To'g'ri",
+       "explain": "1368-yilgacha hukmronlik qildi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Min sulolasiga Xubilay asos solgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Asoschisi Chju Yuanchjan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chjan Xe Sharqiy Afrikagacha suzgan.",
+       "answer": "To'g'ri",
+       "explain": "Yetti marta safar qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ortiqcha qog'oz pul narxlarni tushirdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Narxlar oshib ketdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Chig'ir nima uchun kerak?",
+       "options": [
+        "Mato to'qish uchun",
+        "Kema haydash uchun",
+        "Pul zarb qilish uchun",
+        "Suvni baland joyga chiqarish uchun"
+       ],
+       "answer": 3,
+       "explain": "Ekin yerlari ko'paygan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Min sulolasi qachon tuzildi?",
+       "options": [
+        "1279-yil",
+        "1368-yil",
+        "1206-yil",
+        "1405-yil"
+       ],
+       "answer": 1,
+       "explain": "Mo'g'ullar haydalgach."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xitoyga paxta urug'i qayerdan borgan?",
+       "options": [
+        "Yaponiyadan",
+        "Amerikadan",
+        "Angliyadan",
+        "O'rta Osiyodan"
+       ],
+       "answer": 3,
+       "explain": "Savdogarlar olib borgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'zg'olon rahbari avval kim bo'lgan?",
+       "options": [
+        "Xon",
+        "Dengizchi",
+        "Elchi",
+        "Rohib"
+       ],
+       "answer": 3,
+       "explain": "Chju Yuanchjan."
+      }
+     ],
+     "pages": "132–135",
+     "id": "7-jahon-2017-38"
+    },
+    {
+     "n": 39,
+     "title": "Yaponiya",
+     "text": [
+      "## Yer egalari",
+      "XI–XII asrlarda Yaponiyada yirik xususiy yerlar paydo bo'ldi. Ular syoyen deb atalgan. Bu yerlar merosga o'tgan va soliqdan ozod edi. Kambag'al dehqonlar ularni ijaraga olgan.",
+      "## Samuraylar",
+      "Yer egalariga harbiy xizmat qilgan jangchilar samuray deb atalgan. Ular xizmati uchun yer olgan. Samuraylar Yevropa ritsarlariga o'xshagan. Xo'jayiniga sodiqlik ular uchun eng muhim burch edi.",
+      "## Imperator va syogun",
+      "Yaponiya imperatori mikado deyilgan. U rasman barcha yerning egasi edi. Lekin viloyat hokimlari mustaqil bo'lishga intilgan. XII asr oxirida Minamoto samuraylari bilan raqiblarini yengdi. U syogun, ya'ni oliy harbiy qo'mondon bo'ldi. Syogun Kamakura shahridan turib boshqargan, imperator esa Kiotoda qolgan. Shunday qilib, mamlakatda ikki hokimiyat paydo bo'ldi. Asosiy kuch syogun qo'lida edi.",
+      "## Xalqning ahvoli",
+      "Dehqonlar og'ir soliq to'lagan. XIV–XV asrlarda tez-tez ocharchilik bo'lgan. Kasalliklar ham ko'p odamni olib ketgan. Shuning uchun qishloqlarda noroziliklar chiqib turgan.",
+      "## Shahar va savdo",
+      "Yaponlar xitoyliklardan shoyi va lak tayyorlashni o'rgandi. Ular temir, mis, oltin va kumush qazib olgan. Yapon qilichi juda o'tkir va mustahkam bo'lgan. 1483-yilda chet elga 67 ming qilich sotilgan. Yelpig'ich, chinni va laklangan buyumlar ham mashhur edi. Sakai, Xakata va Nagasaki port shaharlari edi. Savdogarlar Koreya, Xitoy va Vyetnam bilan savdo qilgan."
+     ],
+     "terms": [
+      [
+       "Samuray",
+       "yapon jangchisi"
+      ],
+      [
+       "Syogun",
+       "Yaponiyaning harbiy hukmdori"
+      ],
+      [
+       "Mikado",
+       "Yaponiya imperatori"
+      ],
+      [
+       "Syoyen",
+       "merosiy xususiy yer"
+      ]
+     ],
+     "dates": [
+      [
+       "XII asr oxiri",
+       "syogunlik o'rnatildi"
+      ]
+     ],
+     "people": [
+      [
+       "Minamoto",
+       "birinchi syogun"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Syogun — oliy harbiy qo'mondon.",
+       "answer": "To'g'ri",
+       "explain": "Amaldagi hokimiyat unda edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mikado — oddiy jangchi.",
+       "answer": "Noto'g'ri",
+       "explain": "Mikado — imperator."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Samuraylar ritsarlarga o'xshagan.",
+       "answer": "To'g'ri",
+       "explain": "Xizmat uchun yer olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Syoyen yerlari og'ir soliq to'lagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular soliqdan ozod edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi syogun kim?",
+       "options": [
+        "Li Son Ge",
+        "Xubilay",
+        "Minamoto",
+        "Van Gon"
+       ],
+       "answer": 2,
+       "explain": "XII asr oxirida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Syogun qaysi shahardan boshqargan?",
+       "options": [
+        "Kiotodan",
+        "Pekindan",
+        "Nagasakidan",
+        "Kamakuradan"
+       ],
+       "answer": 3,
+       "explain": "Imperator Kiotoda qolgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yaponiyaning qaysi mahsuloti mashhur edi?",
+       "options": [
+        "Vino",
+        "Kahrabo",
+        "Kakao",
+        "Qilich"
+       ],
+       "answer": 3,
+       "explain": "1483-yilda 67 mingtasi sotilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yaponlar shoyi tayyorlashni kimdan o'rgandi?",
+       "options": [
+        "Xitoyliklardan",
+        "Franklardan",
+        "Arablardan",
+        "Hindulardan"
+       ],
+       "answer": 0,
+       "explain": "Lak sirini ham."
+      }
+     ],
+     "pages": "136–137",
+     "id": "7-jahon-2017-39"
+    },
+    {
+     "n": 40,
+     "title": "Koreya",
+     "text": [
+      "## \"Tonggi tarovat\" mamlakati",
+      "Koreyslarning ilk davlati Choson deb atalgan. Bu so'z \"tonggi tarovat\" degan ma'noni beradi. Rivoyatga ko'ra, unga Tangun asos solgan. Miloddan avvalgi davr oxirida uning o'rnida uchta qirollik paydo bo'ldi: Koguryo, Pekche va Silla.",
+      "## Uch qirollik",
+      "Koguryo shimolda joylashgan va jangovar qo'shini bilan mashhur edi. U xitoyliklarni o'z yeridan siqib chiqardi. Pekche janubi-g'arbda edi. Uning olimlari Yaponiyaga yozuv va buddizmni olib borgan. Pekchelik olim yapon shahzodasiga ustoz bo'lgan. Silla esa avval eng kuchsizi edi.",
+      "## Birlashish",
+      "Silla Xitoyning Tan sulolasi bilan ittifoq tuzdi. 668-yilda yarimorol birlashdi. Urushlar to'xtab, xo'jalik va savdo rivojlandi. VIII asr Sillaning oltin davri bo'ldi. Shimolda esa Parxe davlati yashadi. X asrda uni ko'chmanchi kidanlar yo'q qildi.",
+      "## Koryo davlati",
+      "918-yilda sarkarda Van Gon Koryo sulolasiga asos soldi. Koreya nomi shu so'zdan chiqqan. Poytaxt hozirgi Keson shahri edi. 1231-yilda mo'g'ullar bostirib kirdi. Koreyslar uzoq qarshilik ko'rsatdi, lekin mamlakat mo'g'ullarga qaram bo'lib qoldi. XIV asr ikkinchi yarmida ular haydaldi.",
+      "## Yangi Choson",
+      "1392-yilda sarkarda Li Son Ge taxtni oldi va Li sulolasiga asos soldi. Mamlakat yana Choson deb ataldi. Poytaxt Xansonga, ya'ni hozirgi Seulga ko'chdi. XV asr o'rtasida Choson xo'jaligi va madaniyati gullab-yashnadi."
+     ],
+     "terms": [
+      [
+       "Uch qirollik",
+       "Koguryo, Pekche va Silla"
+      ],
+      [
+       "Kidanlar",
+       "X asrda Parxeni yo'q qilgan ko'chmanchilar"
+      ]
+     ],
+     "dates": [
+      [
+       "668-yil",
+       "Silla yarimorolni birlashtirdi"
+      ],
+      [
+       "918–1392-yillar",
+       "Koryo davlati"
+      ],
+      [
+       "1392-yil",
+       "Li sulolasi"
+      ]
+     ],
+     "people": [
+      [
+       "Tangun",
+       "afsonaviy asoschi"
+      ],
+      [
+       "Van Gon",
+       "Koryo asoschisi"
+      ],
+      [
+       "Li Son Ge",
+       "Li sulolasi asoschisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Koreya nomi Koryo so'zidan chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "Koryoga Van Gon asos solgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Uch qirollikni Pekche birlashtirdi.",
+       "answer": "Noto'g'ri",
+       "explain": "Silla birlashtirdi, 668-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Choson \"tonggi tarovat\" degani.",
+       "answer": "To'g'ri",
+       "explain": "Ilk koreys davlati."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Li sulolasiga Tangun asos solgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Asoschisi Li Son Ge."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Silla kim bilan ittifoq tuzdi?",
+       "options": [
+        "Yaponiya bilan",
+        "Tan sulolasi bilan",
+        "Mo'g'ullar bilan",
+        "Kidanlar bilan"
+       ],
+       "answer": 1,
+       "explain": "Xitoy sulolasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yangi Choson poytaxti qaysi?",
+       "options": [
+        "Xanson (Seul)",
+        "Keson",
+        "Pxenyan",
+        "Kioto"
+       ],
+       "answer": 0,
+       "explain": "1392-yildan keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Pekche Yaponiyaga nimani olib borgan?",
+       "options": [
+        "Yozuv va buddizmni",
+        "Islomni",
+        "Paxtani",
+        "Poroxni"
+       ],
+       "answer": 0,
+       "explain": "Olimlari u yerda ustoz bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mo'g'ullar Koryoga qachon bostirib kirdi?",
+       "options": [
+        "918-yil",
+        "1231-yil",
+        "1392-yil",
+        "668-yil"
+       ],
+       "answer": 1,
+       "explain": "Uzoq qarshilik bo'lgan."
+      }
+     ],
+     "pages": "138–139",
+     "id": "7-jahon-2017-40"
+    },
+    {
+     "n": 41,
+     "title": "Hindiston",
+     "text": [
+      "## Dehli sultonligi",
+      "XII asr oxirida Shimoliy Hindistonni turk va afg'on qo'shinlari egalladi. 1206-yilda Dehli sultonligi tuzildi. Birinchi sulton Qutbiddin Oybek edi. Uning qo'shini asosan turkiy otliqlardan iborat bo'lgan. Sultonlik 1526-yilgacha yashadi. Eltutmish (1211–1236) Panjob, Sind va Bengaliyani bo'ysundirdi.",
+      "## Yer egaligi",
+      "Barcha yer sultonniki hisoblangan. Amaldorlarga xizmati uchun iqto berilgan. Ular soliqning bir qismini o'ziga olib, sultonga qo'shin yetkazgan. Xolisa yerlaridan tushgan daromad davlat xazinasiga ketgan. Mahalliy hind zamindorlari va masjidlarning ham yerlari bo'lgan.",
+      "## Xiljiy va Tug'luqlar",
+      "Alouddin Xiljiy kuchli qo'shin tuzib, mo'g'ullar hujumini qaytardi. 1325-yilda taxtga Muhammad Tug'luq keldi. U deyarli butun yarimorolni birlashtirdi. U mis tangani kumush bilan teng qilmoqchi bo'ldi. Lekin odamlar qalbaki tanga yasadi va pul qadrsizlandi. Keyingi sulton Feruzshoh soliqlarni kamaytirdi. Dehqonchilik va hunarmandchilik jonlandi.",
+      "## Amir Temur yurishi",
+      "XIV asr oxirida sultonlik zaiflashdi, knyazlar mustaqil bo'la boshladi. 1398-yilda Amir Temur sulton Mahmud qo'shinini yengib, Dehlini oldi. U Samarqandga ko'p hind ustasini olib ketdi.",
+      "## So'nggi sulolalar",
+      "Keyin Sayyidlar (1414–1451), so'ng afg'on Lo'diylar sulolasi hukmronlik qildi. Sultonlik ancha kichrayib qolgan edi. So'nggi sulton Ibrohim Lo'diy 1526-yilda Panipat jangida Boburdan yengildi. Shu bilan Dehli sultonligi tugadi va Boburiylar davlati boshlandi."
+     ],
+     "terms": [
+      [
+       "Sultonlik",
+       "sulton boshqargan davlat"
+      ],
+      [
+       "Xolisa",
+       "davlat ixtiyoridagi yer"
+      ],
+      [
+       "Zamindor",
+       "hind yer egasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1206–1526-yillar",
+       "Dehli sultonligi"
+      ],
+      [
+       "1398-yil",
+       "Amir Temur yurishi"
+      ]
+     ],
+     "people": [
+      [
+       "Qutbiddin Oybek",
+       "birinchi sulton"
+      ],
+      [
+       "Muhammad Tug'luq",
+       "mis tanga chiqargan sulton"
+      ],
+      [
+       "Alouddin Xiljiy",
+       "islohotchi sulton"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Dehli sultonligi 1206-yilda tuzildi.",
+       "answer": "To'g'ri",
+       "explain": "Birinchi sulton Qutbiddin Oybek."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mis tanga islohoti muvaffaqiyatli bo'ldi.",
+       "answer": "Noto'g'ri",
+       "explain": "Pul qadrsizlanib ketdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Temur 1398-yilda Dehlini oldi.",
+       "answer": "To'g'ri",
+       "explain": "Sulton Mahmudni yengdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "So'nggi sulton Eltutmish edi.",
+       "answer": "Noto'g'ri",
+       "explain": "So'nggisi Ibrohim Lo'diy."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mo'g'ullar hujumini qaysi sulton qaytardi?",
+       "options": [
+        "Ibrohim Lo'diy",
+        "Alouddin Xiljiy",
+        "Mahmud",
+        "Feruzshoh"
+       ],
+       "answer": 1,
+       "explain": "Kuchli qo'shin tuzgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xolisa nima?",
+       "options": [
+        "Masjid",
+        "Qo'shin",
+        "Kema",
+        "Davlat yeri"
+       ],
+       "answer": 3,
+       "explain": "Daromadi xazinaga tushgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Feruzshoh nima qildi?",
+       "options": [
+        "Poytaxtni yoqdi",
+        "Soliqlarni kamaytirdi",
+        "Dinni taqiqladi",
+        "Mis tanga chiqardi"
+       ],
+       "answer": 1,
+       "explain": "Xalq homiysi deb atalgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ibrohim Lo'diyni kim yengdi?",
+       "options": [
+        "Amir Temur",
+        "Bobur",
+        "Chingizxon",
+        "Boyazid"
+       ],
+       "answer": 1,
+       "explain": "1526-yil, Panipat."
+      }
+     ],
+     "pages": "140–141",
+     "id": "7-jahon-2017-41"
+    },
+    {
+     "n": 42,
+     "title": "Amerika o'rta asrlarda",
+     "text": [
+      "## Amerikaning tub aholisi",
+      "Odamlar Amerikaga Osiyodan, hozirgi Bering bo'g'ozi orqali o'tgan. Ko'p qabilalar ovchilik qilgan. Markaziy va Janubiy Amerikada dehqonchilik rivojlangan. Ular makkajo'xori, kartoshka, pomidor, kakao va kungaboqar ekkan. Bu ekinlar boshqa qit'alarda noma'lum edi. Hindular temir asbob va g'ildirakli aravani bilmagan.",
+      "## Mayyalar",
+      "Mayyalar Yukatan yarimorolida yashagan. Ular ko'plab shahar-davlat tuzgan. Har birini \"buyuk kishi\" degan hukmdor boshqargan. Hokimiyat meros bo'lib o'tgan.",
+      "## Asteklar",
+      "Asteklar hozirgi Meksikada yashagan. Ular XIV asrda ko'l o'rtasidagi orolda Tenochtitlan shahrini qurdi. Yer kam bo'lgani uchun ko'lda \"suzuvchi dalalar\" yasagan. Ulardan yiliga bir necha marta hosil olingan. Oliy hukmdor tlatoani deb atalgan. Ustalar oltin taqinchoqlar va qush patidan kashtalar yasagan.",
+      "## Inklar",
+      "Inklar And tog'larida katta davlat tuzdi. Poytaxti Kusko edi. Hukmdor Oliy Inka \"Quyoshning o'g'li\" deb hisoblangan. Tog' yonbag'rida zinapoya shaklida dalalar qilingan. Hosilning uchdan ikki qismi davlat va ibodatxonalarga berilgan. Yomon yillarda xalqqa davlat omboridan don tarqatilgan.",
+      "## Yo'llar va chorva",
+      "Inklar yuk tashish va jun uchun lama va alpaka boqqan. Ular minglab kilometr tosh yo'l qurgan. Maxsus choparlar xabarni bir-biriga yugurib yetkazgan. Shunday qilib, ulkan davlatda buyruqlar juda tez tarqalgan. Yevropaliklar kelgunga qadar bu xalqlar o'ziga xos yuksak madaniyat yaratgan."
+     ],
+     "terms": [
+      [
+       "Suzuvchi dala",
+       "ko'l ustidagi sun'iy ekinzor"
+      ],
+      [
+       "Oliy Inka",
+       "inklar hukmdori"
+      ],
+      [
+       "Lama",
+       "tuyasimon yuk hayvoni"
+      ]
+     ],
+     "dates": [
+      [
+       "I ming yillik",
+       "mayya shahar-davlatlari"
+      ],
+      [
+       "XIV asr",
+       "Tenochtitlan qurildi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Inklar poytaxti Kusko edi.",
+       "answer": "To'g'ri",
+       "explain": "And tog'larida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Asteklar Yukatanda yashagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yukatanda mayyalar yashagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kartoshka va makkajo'xorining vatani Amerika.",
+       "answer": "To'g'ri",
+       "explain": "Keyin boshqa qit'alarga tarqalgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Hindular temir omoch ishlatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Temirni bilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Suzuvchi dalalar\"ni kimlar yasagan?",
+       "options": [
+        "Inklar",
+        "Asteklar",
+        "Mayyalar",
+        "Vikinglar"
+       ],
+       "answer": 1,
+       "explain": "Tenochtitlan atrofidagi ko'lda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Inklar yukni nimada tashigan?",
+       "options": [
+        "Otda",
+        "Filda",
+        "Lamada",
+        "Tuyada"
+       ],
+       "answer": 2,
+       "explain": "Ot Amerikada yo'q edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tlatoani kim?",
+       "options": [
+        "Inklar chopari",
+        "Mayya kohini",
+        "Asteklar hukmdori",
+        "Dehqon"
+       ],
+       "answer": 2,
+       "explain": "Oliy hukmdor va bosh kohin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Inklar xabarni qanday yetkazgan?",
+       "options": [
+        "Choparlar yugurib",
+        "Kabutar bilan",
+        "Kemada",
+        "Otda"
+       ],
+       "answer": 0,
+       "explain": "Tosh yo'llar bo'ylab."
+      }
+     ],
+     "pages": "142–145",
+     "id": "7-jahon-2017-42"
+    },
+    {
+     "n": 43,
+     "title": "Afrika xalqlari o'rta asrlarda",
+     "text": [
+      "## Qit'a va xo'jaligi",
+      "Afrikaning o'rmon va cho'llarida ovchi qabilalar yashagan. Savannada dehqonlar yerni temir chopqi bilan ishlagan. Sahroi Kabir atrofida barbar va tuareglar mol boqqan. VII asrdan arab savdogarlari tuz olib kelib, oltinga almashgan. Savdo yo'llarida shaharlar o'sgan.",
+      "## Gana",
+      "G'arbiy Afrikadagi birinchi yirik davlat Gana edi. U X asrda eng kuchli bo'ldi. Boyligi oltin savdosi va bojdan kelgan. Podshoning ulkan qo'shini bo'lgan. 1076-yilda Marokash hukmdori Ganani bosib oldi. Keyin davlat parchalandi.",
+      "## Mali",
+      "XIII asrda Mali kuchaydi. Sundiata Keyta (1230–1255) karvon yo'llari va oltin konlarini egalladi. Hukmdor Muso I 1324-yilda Makkaga haj qildi. U yo'lda juda ko'p oltin tarqatgan. Aytishlaricha, shundan keyin arab yurtlarida oltin arzonlashib ketgan. XV asrda Mali zaiflashdi.",
+      "## Songai",
+      "Songai davlatining poytaxti Niger bo'yidagi Gao shahri edi. U XIV asr oxirida Malidan ajralib chiqdi. Davlat savdo va oltindan boyidi. Maxsus yollanma qo'shin tuzildi. Amaldorlarning yerlarida qullar ishlagan. XVI asr oxirida Marokash sultoni uni bosib oldi.",
+      "## Aksum",
+      "Aksum hozirgi Efiopiya shimolida joylashgan. U IV–V asrlarda eng kuchli bo'ldi. Rim va Vizantiya bilan savdo qilgan. Shu aloqalar ta'sirida podshosi xristian dinini qabul qildi. Afsonaga ko'ra, birinchi podsho Sulaymonning o'g'li bo'lgan. VII asrda arablar uni Arabiston sohillaridan siqib chiqardi. Keyin davlat zaiflashib, parchalanib ketdi."
+     ],
+     "terms": [
+      [
+       "Savanna",
+       "daraxti siyrak issiq dasht"
+      ],
+      [
+       "Tranzit savdo",
+       "boshqa yurtdan o'tib ketadigan mol savdosi"
+      ]
+     ],
+     "dates": [
+      [
+       "X asr",
+       "Gananing gullagan davri"
+      ],
+      [
+       "1324-yil",
+       "Muso I ning haji"
+      ],
+      [
+       "IV–V asrlar",
+       "Aksum yuksalishi"
+      ]
+     ],
+     "people": [
+      [
+       "Sundiata Keyta",
+       "Mali hukmdori"
+      ],
+      [
+       "Muso I",
+       "boyligi bilan mashhur Mali hukmdori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Gana oltin savdosidan boyigan.",
+       "answer": "To'g'ri",
+       "explain": "Boj ham olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Songai poytaxti Aksum shahri edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Poytaxti Gao."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muso I Makkaga haj qilgan.",
+       "answer": "To'g'ri",
+       "explain": "1324-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Aksum islomni qabul qilgan birinchi davlat.",
+       "answer": "Noto'g'ri",
+       "explain": "U xristianlikni qabul qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mali qudratini kim yaratdi?",
+       "options": [
+        "Abu Bakr",
+        "Manelik",
+        "Eltutmish",
+        "Sundiata Keyta"
+       ],
+       "answer": 3,
+       "explain": "1230–1255-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aksum qayerda joylashgan?",
+       "options": [
+        "Hozirgi Efiopiyada",
+        "Marokashda",
+        "Senegalda",
+        "Misrda"
+       ],
+       "answer": 0,
+       "explain": "Qizil dengiz yaqinida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Songaini kim bosib oldi?",
+       "options": [
+        "Mo'g'ullar",
+        "Vizantiya",
+        "Marokash sultoni",
+        "Fransiya"
+       ],
+       "answer": 2,
+       "explain": "XVI asr oxirida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Arab savdogarlari Afrikaga nima olib kelgan?",
+       "options": [
+        "Kartoshka",
+        "Kahrabo",
+        "Choy",
+        "Tuz"
+       ],
+       "answer": 3,
+       "explain": "Uni oltinga almashgan."
+      }
+     ],
+     "pages": "146–150",
+     "id": "7-jahon-2017-43"
+    },
+    {
+     "n": 44,
+     "title": "Osiyo, Amerika va Afrika xalqlari madaniyati",
+     "text": [
+      "## Turklar",
+      "Usmonlilar davrida me'morchilik yuksaldi. Me'mor Xoja Sinon 300 dan ortiq bino qurdi: masjid, madrasa, saroy va ko'priklar. Dengizchi Piri Rais O'rta yer dengizi xaritalarini tuzdi. Evliya Chalabiy ko'p yurtlarni kezib, \"Sayohatnoma\" yozdi.",
+      "## Koreya",
+      "Qirol Sechjon (1418–1450) ilm va madaniyatni qo'lladi. Uning davrida olimlar koreys alifbosini yaratdi. Quyosh va suv soatlari, yomg'ir miqdorini o'lchaydigan asbob yasaldi. Yulduzlar xaritasi tuzildi. Koreyadagi qadimgi Pulguksa ibodatxonasi hozir ham mashhur.",
+      "## Mayya va asteklar",
+      "Mayyalar o'z yozuvini yaratgan va nol belgisini ishlatgan. Kohinlar rasadxonada osmonni kuzatib, juda aniq taqvim tuzgan. Ular Quyosh tutilishini oldindan aytgan. Ibodatxonalar zinapoyali ehromlar ustiga qurilgan. Asteklar rasmli yozuvdan foydalangan. Poytaxtda zodagonlar va oddiy bolalar uchun alohida maktablar bo'lgan. Har yili shoirlar musobaqasi o'tkazilgan.",
+      "## Inklar",
+      "Inklarda harfli yozuv bo'lmagan. Ular ma'lumotni arqondagi tugunlar bilan saqlagan. Bu tugunli xat kipu deb ataladi. Tabiblar bosh suyagida ham jarrohlik qila olgan.",
+      "## Afrika",
+      "Afrikada tarix afsona va ertaklarda avloddan avlodga o'tgan. Aksumning o'z yozuvi bo'lgan, u Efiopiyada hozir ham ishlatiladi. Tombuktu madrasasida tarix, matematika va astronomiya o'qitilgan. Ustalar yog'och niqoblar va jez haykallar yasagan. Benin saroyidagi jez rasmlar ayniqsa mashhur. Ularda ov, urush va saroy hayoti tasvirlangan."
+     ],
+     "terms": [
+      [
+       "Kipu",
+       "inklarning tugunli xati"
+      ],
+      [
+       "Piktografiya",
+       "rasmli yozuv"
+      ],
+      [
+       "Rasadxona",
+       "osmonni kuzatish joyi"
+      ]
+     ],
+     "dates": [
+      [
+       "1418–1450-yillar",
+       "Sechjon hukmronligi"
+      ]
+     ],
+     "people": [
+      [
+       "Xoja Sinon",
+       "turk me'mori"
+      ],
+      [
+       "Piri Rais",
+       "dengizchi, xaritachi"
+      ],
+      [
+       "Sechjon",
+       "koreys qiroli"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Koreys alifbosi Sechjon davrida yaratildi.",
+       "answer": "To'g'ri",
+       "explain": "XV asrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Inklar kitobni harflar bilan yozgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular tugunli xat — kipudan foydalangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mayyalar nol belgisini bilgan.",
+       "answer": "To'g'ri",
+       "explain": "Taqvimi ham juda aniq bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xoja Sinon shoir edi.",
+       "answer": "Noto'g'ri",
+       "explain": "U mashhur me'mor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Sayohatnoma\" muallifi kim?",
+       "options": [
+        "Evliya Chalabiy",
+        "Piri Rais",
+        "Sechjon",
+        "Marko Polo"
+       ],
+       "answer": 0,
+       "explain": "Turk sayyohi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tombuktu nimasi bilan mashhur?",
+       "options": [
+        "Qilichlari bilan",
+        "Madrasasi bilan",
+        "Chinnisi bilan",
+        "Vitrajlari bilan"
+       ],
+       "answer": 1,
+       "explain": "G'arbiy Afrika shahri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Asteklar qanday yozuv ishlatgan?",
+       "options": [
+        "Arab",
+        "Lotin",
+        "Rasmli",
+        "Kirill"
+       ],
+       "answer": 2,
+       "explain": "Piktografik yozuv."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Benin ustalari nimadan rasm yasagan?",
+       "options": [
+        "Shishadan",
+        "Qog'ozdan",
+        "Muzdan",
+        "Jezdan"
+       ],
+       "answer": 3,
+       "explain": "Saroy devorlarini bezagan."
+      }
+     ],
+     "pages": "151–154",
+     "id": "7-jahon-2017-44"
+    }
+   ]
+  }
+ ]
+}
