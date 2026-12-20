@@ -1,0 +1,3815 @@
+{
+ "book": "10-jahon-2017",
+ "grade": 10,
+ "subject": "Jahon tarixi (2017 nashri)",
+ "source": "10-sinf «Jahon tarixi» darsligi (2017)",
+ "chapters": [
+  {
+   "title": "1-bo'lim. 1918–1939-yillarda dunyo mamlakatlari",
+   "topics": [
+    {
+     "n": 1,
+     "title": "1918–1939-yillarda xalqaro munosabatlar",
+     "text": [
+      "## Urushdan keyingi dunyo",
+      "Birinchi jahon urushi natijasida Germaniya, Avstriya-Vengriya, Usmoniylar va Rossiya imperiyalari quladi. Yevropa xaritasida Polsha, Chexoslovakiya, Yugoslaviya kabi yangi davlatlar paydo bo'ldi. Dunyoning yangi tartibini g'oliblar belgiladi.",
+      "## Parij konferensiyasi",
+      "1919-yil yanvarda Parijda 27 davlat ishtirokida tinchlik konferensiyasi ochildi. Asosiy qarorlarni Lloyd Jorj, Klemanso va Vudro Vilson qabul qildi. 28-iyunda Versal shartnomasi imzolandi. Germaniya urushning aybdori deb topildi, yer va mustamlakalaridan ayrildi. Keyinroq unga 132 milliard marka tovon belgilandi.",
+      "## Millatlar Ligasi",
+      "Vilson taklifi bilan tinchlikni saqlash uchun Millatlar Ligasi tuzildi. Lekin AQSHning o'zi unga kirmadi. Germaniya mustamlakalari va Usmoniylarning arab yerlari mandat nomi bilan asosan Buyuk Britaniya va Fransiyaga berildi.",
+      "## Vashington konferensiyasi",
+      "1921–1922-yillarda Vashingtonda to'qqiz davlat Uzoq Sharq va Tinch okeani masalalarini hal qildi, harbiy flotlar cheklandi. 1923-yilda Lozannada Turkiyaning mustaqilligi tan olindi. Shu shartnomalar Versal-Vashington tizimi deb ataladi.",
+      "## Tizimning qulashi",
+      "Bu tizim mag'lublarni kamsitdi, g'oliblarni ham to'liq qoniqtirmadi. Italiya va Germaniyada fashistik harakatlar kuchaydi. 1931-yilda Yaponiya Manchjuriyani bosib oldi, 1933-yilda Millatlar Ligasidan chiqdi. Liga tajovuzni to'xtata olmadi. 1930-yillar oxirida dunyo yangi urush yoqasiga keldi."
+     ],
+     "terms": [
+      [
+       "Reparatsiya",
+       "mag'lub davlat to'laydigan tovon"
+      ],
+      [
+       "Mandat",
+       "Millatlar Ligasi bergan boshqarish vakolati"
+      ],
+      [
+       "Fashizm",
+       "zo'ravonlik va millatchilikka tayangan diktatura harakati"
+      ]
+     ],
+     "dates": [
+      [
+       "1919-yil 28-iyun",
+       "Versal shartnomasi"
+      ],
+      [
+       "1921–1922-yillar",
+       "Vashington konferensiyasi"
+      ],
+      [
+       "1923-yil",
+       "Lozanna shartnomasi"
+      ]
+     ],
+     "people": [
+      [
+       "Vudro Vilson",
+       "AQSH prezidenti"
+      ],
+      [
+       "Jorj Klemanso",
+       "Fransiya bosh vaziri"
+      ],
+      [
+       "Devid Lloyd Jorj",
+       "Britaniya bosh vaziri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Versal shartnomasi 1919-yil 28-iyunda imzolangan.",
+       "answer": "To'g'ri",
+       "explain": "Germaniya bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSH Millatlar Ligasiga a'zo bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Tashabbuskor bo'lsa ham kirmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Lozanna shartnomasi Turkiya mustaqilligini tan olgan.",
+       "answer": "To'g'ri",
+       "explain": "1923-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Versal-Vashington tizimi mustahkam tinchlik o'rnatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1930-yillarda barbod bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Millatlar Ligasi kimning tashabbusi bilan tuzildi?",
+       "options": [
+        "Klemanso",
+        "Lloyd Jorj",
+        "Lenin",
+        "Vudro Vilson"
+       ],
+       "answer": 3,
+       "explain": "AQSH prezidenti."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mandat nima edi?",
+       "options": [
+        "Hududni boshqarish vakolati",
+        "Harbiy soliq",
+        "Pul birligi",
+        "Saylov turi"
+       ],
+       "answer": 0,
+       "explain": "Liga nomidan berilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yaponiya 1931-yilda qayerni bosib oldi?",
+       "options": [
+        "Manchjuriyani",
+        "Filippinni",
+        "Hindistonni",
+        "Mo'g'ulistonni"
+       ],
+       "answer": 0,
+       "explain": "Xitoyning shimoli-sharqi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vashington konferensiyasi nimani cheklagan?",
+       "options": [
+        "Savdoni",
+        "Aholini",
+        "Aviatsiyani",
+        "Harbiy flotlarni"
+       ],
+       "answer": 3,
+       "explain": "1921–1922-yillar."
+      }
+     ],
+     "pages": "4–7",
+     "id": "10-jahon-2017-1"
+    },
+    {
+     "n": 2,
+     "title": "1918–1939-yillarda ilmiy-texnik taraqqiyot va ilm-fandagi yutuqlar",
+     "text": [
+      "## Ilm ishlab chiqarishga kiradi",
+      "XX asr boshida fan sanoatning eng muhim kuchiga aylandi. Laboratoriyadagi kashfiyot tez orada zavodda qo'llanila boshladi. Jamiyat hayoti misli ko'rilmagan darajada o'zgardi.",
+      "## Atom fizikasi",
+      "1938-yilda nemis olimlari uran yadrosining bo'linishini aniqladi. Frederik Jolio-Kyuri va Enriko Fermi zanjirli reaksiyani o'rgandi. 1942-yilda Fermi Chikagoda birinchi atom reaktorini ishga tushirdi. 1945-yil iyulda AQSHda ilk atom bombasi sinaldi. Ilm insonga ham foyda, ham katta xavf keltirishi mumkinligi ayon bo'ldi.",
+      "## Tibbiyotdagi inqilob",
+      "1921–1922-yillarda Frederik Banting va uning hamkasblari insulinni ajratib oldi. Bu oshqozon osti bezi gormoni qandli diabet bemorlarining hayotini saqlab qoldi. 1928-yilda Aleksandr Fleming penitsillinni kashf etdi. Antibiotiklar yuqumli kasalliklarni davolashga yo'l ochdi.",
+      "## Aloqa va kino",
+      "1927-yilda \"Jaz kuychisi\" filmi bilan ovozli kino davri boshlandi. Radio uylarga kirib bordi, 1927-yilda Bi-bi-si davlat korporatsiyasiga aylandi. 1928-yilda Boris Grabovskiy Toshkentda elektron televideniye tajribasini o'tkazdi.",
+      "## Kundalik hayot",
+      "Sanoat elektrga o'tdi, neylon kabi sun'iy tolalar yaratildi. Yo'lovchi samolyotlari qatnay boshladi. Boy va o'rtahol oilalarda avtomobil, telefon, sovitkich va changyutgich paydo bo'ldi. Ishchilar ishga velosiped yoki mototsiklda borardi."
+     ],
+     "terms": [
+      [
+       "Antibiotik",
+       "bakteriyalarni yo'q qiladigan dori"
+      ],
+      [
+       "Zanjirli reaksiya",
+       "yadrolarning ketma-ket bo'linishi"
+      ],
+      [
+       "Sun'iy tola",
+       "kimyo yo'li bilan olingan ip, masalan, neylon"
+      ]
+     ],
+     "dates": [
+      [
+       "1921–1922-yillar",
+       "insulin"
+      ],
+      [
+       "1928-yil",
+       "penitsillin"
+      ],
+      [
+       "1942-yil",
+       "birinchi atom reaktori"
+      ]
+     ],
+     "people": [
+      [
+       "Aleksandr Fleming",
+       "penitsillin kashfiyotchisi"
+      ],
+      [
+       "Enriko Fermi",
+       "birinchi atom reaktori yaratuvchisi"
+      ],
+      [
+       "Frederik Banting",
+       "insulinni ajratib olgan olim"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Penitsillinni Aleksandr Fleming kashf etgan.",
+       "answer": "To'g'ri",
+       "explain": "1928-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Insulin sil kasalligini davolaydi.",
+       "answer": "Noto'g'ri",
+       "explain": "Qandli diabetni."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Birinchi atom reaktori Chikagoda qurilgan.",
+       "answer": "To'g'ri",
+       "explain": "1942-yilda, Fermi rahbarligida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ovozli kino 1945-yildan keyin paydo bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1927-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Jaz kuychisi\" nimasi bilan mashhur?",
+       "options": [
+        "Birinchi rangli film",
+        "Birinchi roman",
+        "Birinchi ovozli filmlardan",
+        "Birinchi televizion dastur"
+       ],
+       "answer": 2,
+       "explain": "1927-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkentda televideniye tajribasini kim o'tkazdi?",
+       "options": [
+        "Enriko Fermi",
+        "Boris Grabovskiy",
+        "Frederik Banting",
+        "Jolio-Kyuri"
+       ],
+       "answer": 1,
+       "explain": "1928-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Antibiotik nimaga qarshi ishlatiladi?",
+       "options": [
+        "Qandli diabetga",
+        "Radiatsiyaga",
+        "Bakteriyalarga",
+        "Ochlikka"
+       ],
+       "answer": 2,
+       "explain": "Penitsillin birinchisi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Atom bombasi birinchi marta qayerda sinaldi?",
+       "options": [
+        "Germaniyada",
+        "SSSRda",
+        "Yaponiyada",
+        "AQSHda"
+       ],
+       "answer": 3,
+       "explain": "1945-yil iyul, Nyu-Meksiko."
+      }
+     ],
+     "pages": "8–11",
+     "id": "10-jahon-2017-2"
+    },
+    {
+     "n": 3,
+     "title": "1918–1939-yillarda Buyuk Britaniya",
+     "text": [
+      "## Qimmatga tushgan g'alaba",
+      "Buyuk Britaniya urushda yutdi, mustamlakalari ko'paydi. Biroq u qarz beruvchidan AQSHga qarzdor davlatga aylandi. Sanoat eskirgan, ishsizlik yuqori edi. 1926-yil mayda shaxtyorlarning maoshi kamaytirilishiga qarshi mamlakat tarixidagi eng yirik umumiy ish tashlash bo'ldi.",
+      "## Iqtisodiy tiklanish",
+      "Jahon iqtisodiy inqirozi Britaniyaga boshqalarga qaraganda yengilroq ta'sir qildi. 1934-yildan o'sish boshlandi. Uy-joy qurilishi, avtomobil, samolyot va radio sanoati rivojlandi. Keyinchalik harbiy buyurtmalar ham ko'paydi.",
+      "## Siyosiy hayot",
+      "Ilgari hokimiyatni konservatorlar va liberallar navbatlashib boshqarardi. 1920-yillarda liberallar o'rnini Leyboristlar partiyasi egalladi. 1924-yilda u birinchi marta hukumat tuzdi va ishsizlar ahvolini yengillashtirishga harakat qildi.",
+      "## Imperiyadagi o'zgarishlar",
+      "1919-yilda inglizlar Hindistonning Amritsar shahrida tinch namoyishchilarni o'qqa tutdi. Shunga qaramay, milliy harakatlar kuchaydi. 1921-yilda Irlandiyaning katta qismi dominion bo'ldi, 1922-yilda Misr mustaqilligi tan olindi. 1931-yilgi Vestminster statuti dominionlarning to'liq huquqini belgilab, Britaniya Millatlar Hamdo'stligiga asos soldi.",
+      "## Yon berish siyosati",
+      "1937-yilda bosh vazir bo'lgan Nevill Chemberlen Gitlerga yon berib, urushning oldini olmoqchi bo'ldi. 1938-yilda Myunxenda Chexoslovakiyaning Sudet viloyati Germaniyaga berildi. Bu yordam bermadi: 1939-yil 3-sentabrda Britaniya urushga kirdi. 1940-yilda hukumatni Uinston Cherchill boshqardi."
+     ],
+     "terms": [
+      [
+       "Dominion",
+       "imperiya ichidagi o'zini boshqaradigan davlat"
+      ],
+      [
+       "Leyboristlar",
+       "Britaniyadagi ishchilar manfaatini ko'zlagan partiya"
+      ],
+      [
+       "Yon berish siyosati",
+       "tajovuzkorga talabini berib tinchlantirishga urinish"
+      ]
+     ],
+     "dates": [
+      [
+       "1926-yil may",
+       "umumiy ish tashlash"
+      ],
+      [
+       "1931-yil",
+       "Vestminster statuti"
+      ],
+      [
+       "1938-yil",
+       "Myunxen kelishuvi"
+      ]
+     ],
+     "people": [
+      [
+       "Nevill Chemberlen",
+       "bosh vazir, 1937–1940"
+      ],
+      [
+       "Uinston Cherchill",
+       "urush davri bosh vaziri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Urushdan keyin Britaniya AQSHdan qarzdor bo'lib qolgan.",
+       "answer": "To'g'ri",
+       "explain": "Ilgari o'zi qarz berardi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Leyboristlar birinchi marta 1924-yilda hukumat tuzgan.",
+       "answer": "To'g'ri",
+       "explain": "Bir yildan kam boshqargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Misr 1939-yilda mustaqil bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1922-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chemberlen Gitlerga keskin qarshi chiqqan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yon berish siyosatini yuritgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1926-yil mayda nima bo'ldi?",
+       "options": [
+        "Inqilob",
+        "Saylov",
+        "Umumiy ish tashlash",
+        "Urush"
+       ],
+       "answer": 2,
+       "explain": "Shaxtyorlar boshlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vestminster statuti nima haqida?",
+       "options": [
+        "Ish haqi",
+        "Harbiy xizmat",
+        "Dominionlar huquqi",
+        "Maktab"
+       ],
+       "answer": 2,
+       "explain": "1931-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1940-yilda bosh vazir kim bo'ldi?",
+       "options": [
+        "Chemberlen",
+        "Uinston Cherchill",
+        "Lloyd Jorj",
+        "Daladye"
+       ],
+       "answer": 1,
+       "explain": "Urush davrida rahbarlik qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amritsar qaysi mamlakatda?",
+       "options": [
+        "Misrda",
+        "Irlandiyada",
+        "Kanadada",
+        "Hindistonda"
+       ],
+       "answer": 3,
+       "explain": "1919-yilgi qirg'in joyi."
+      }
+     ],
+     "pages": "12–15",
+     "id": "10-jahon-2017-3"
+    },
+    {
+     "n": 4,
+     "title": "1918–1939-yillarda Fransiya",
+     "text": [
+      "## Urushning narxi",
+      "Fransiya g'alaba qozondi, ammo urush asosan uning hududida bo'lgan edi. Shimoliy-sharqiy viloyatlardagi zavodlar, shaxta va qishloqlar vayron bo'ldi. Bir millionu uch yuz mingdan ortiq askar halok bo'ldi. Mamlakat AQSHdan qarzdor bo'lib qoldi.",
+      "## Tiklanish",
+      "Versal shartnomasiga ko'ra Fransiya Elzas va Lotaringiyani qaytarib oldi. Saar ko'mir havzasidan o'n besh yil foydalanish huquqiga ega bo'ldi. Tovon pullari yordamida 1920-yillarda avtomobil, samolyot va kimyo sanoati rivojlandi. Qishloq xo'jaligi esa turg'un edi.",
+      "## Inqiroz",
+      "Jahon inqirozi Fransiyaga 1930-yilda yetib keldi va uzoq davom etdi. Ishsizlar ko'paydi, mayda savdogarlar xonavayron bo'ldi. Sanoat 1930-yillar oxirigacha ham avvalgi darajasiga yetmadi.",
+      "## Siyosiy kurash",
+      "1919-yilgi saylovda o'ng partiyalarning Milliy bloki g'olib chiqdi. 1930-yillarda fashistik guruhlar kuchaydi. Ularga qarshi so'l kuchlar Xalq frontiga birlashdi. 1936-yilda Leon Blyum hukumati qirq soatlik ish haftasi va haq to'lanadigan ta'tilni joriy qildi.",
+      "## Mag'lubiyat yo'li",
+      "Fransiya Versal shartlarini saqlashga intildi, sharqiy chegarada Majino mudofaa chizig'ini qurdi. Ammo 1938-yilda bosh vazir Eduard Daladye Myunxen kelishuviga qo'shilib, ittifoqchisi Chexoslovakiyani yolg'iz qoldirdi. 1940-yil 14-iyunda nemis qo'shini Parijga kirdi. Uchinchi respublika tugadi."
+     ],
+     "terms": [
+      [
+       "Shovinizm",
+       "o'z millatini boshqalardan ustun qo'yish"
+      ],
+      [
+       "Xalq fronti",
+       "fashizmga qarshi so'l partiyalar ittifoqi"
+      ],
+      [
+       "O'nglar va so'llar",
+       "tuzumni saqlash yoki keskin o'zgartirish tarafdorlari"
+      ]
+     ],
+     "dates": [
+      [
+       "1919-yil noyabr",
+       "Milliy blok g'alabasi"
+      ],
+      [
+       "1936-yil",
+       "Xalq fronti hukumati"
+      ],
+      [
+       "1940-yil 14-iyun",
+       "Parij egallandi"
+      ]
+     ],
+     "people": [
+      [
+       "Eduard Daladye",
+       "bosh vazir, Myunxenda qatnashgan"
+      ],
+      [
+       "Leon Blyum",
+       "Xalq fronti hukumati rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Fransiya Elzas va Lotaringiyani qaytarib olgan.",
+       "answer": "To'g'ri",
+       "explain": "Versal shartnomasi bo'yicha."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jahon inqirozi Fransiyaga umuman ta'sir qilmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "1930-yildan boshlanib, uzoq cho'zilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xalq fronti fashizmga qarshi so'l kuchlar ittifoqi edi.",
+       "answer": "To'g'ri",
+       "explain": "1936-yilda hokimiyatga kelgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fransiya Myunxenda Chexoslovakiyani himoya qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni yolg'iz qoldirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nemislar Parijga qachon kirdi?",
+       "options": [
+        "1940-yil 14-iyun",
+        "1939-yil 1-sentabr",
+        "1938-yil 29-sentabr",
+        "1941-yil 22-iyun"
+       ],
+       "answer": 0,
+       "explain": "Uchinchi respublika quladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xalq fronti hukumatini kim boshqardi?",
+       "options": [
+        "Daladye",
+        "Klemanso",
+        "Leon Blyum",
+        "Pyer Laval"
+       ],
+       "answer": 2,
+       "explain": "1936-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Majino chizig'i nima?",
+       "options": [
+        "Temiryo'l",
+        "Shartnoma",
+        "Mudofaa istehkomlari",
+        "Partiya"
+       ],
+       "answer": 2,
+       "explain": "Germaniya chegarasida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Saar havzasida nima qazib olingan?",
+       "options": [
+        "Oltin",
+        "Neft",
+        "Ko'mir",
+        "Olmos"
+       ],
+       "answer": 2,
+       "explain": "15 yil foydalanish huquqi berilgan."
+      }
+     ],
+     "pages": "16–19",
+     "id": "10-jahon-2017-4"
+    },
+    {
+     "n": 5,
+     "title": "1918–1939-yillarda Amerika Qo'shma Shtatlari",
+     "text": [
+      "## Gullagan yillar",
+      "AQSH urushda kam zarar ko'rdi, Yevropaga qarz berib boyidi. 1920-yillarda u dunyoning eng kuchli iqtisodiyotiga aylandi. Avtomobil, kimyo, elektr va kino sanoati tez o'sdi. Radio, sovitkich va kir yuvish mashinalari ommaviy ishlab chiqarildi. Ko'p tovar qarzga sotilardi.",
+      "## Buyuk depressiya",
+      "1929-yil 24-oktabrda Nyu-York birjasida aksiyalar narxi keskin tushdi. Banklar va zavodlar yopildi. 1932-yilgacha sanoat ikki baravar qisqardi, 13 millionga yaqin kishi ishsiz qoldi. Inqiroz butun dunyoga yoyildi. Prezident Gerbert Guver davlatning keng yordam berishiga qarshi edi.",
+      "## \"Yangi kurs\"",
+      "1932-yilgi saylovda Franklin Ruzvelt yutdi. U \"Yangi kurs\" dasturini boshladi: banklar tartibga solindi, ishsizlar uchun yo'l va to'g'on qurilishi ochildi, fermerlarga yordam berildi. 1935-yilda pensiya va ishsizlik nafaqasi joriy qilindi. Davlat iqtisodiyotni faol boshqara boshladi.",
+      "## To'rt marta prezident",
+      "Ruzvelt AQSH tarixida to'rt marta saylangan yagona prezident. Odamlar u bilan radio orqali suhbatlar tufayli yaqin edi.",
+      "## Tashqi siyosat",
+      "AQSH Yevropa nizolariga aralashmaslik — izolatsionizm siyosatini yuritdi. 1933-yilda SSSR bilan diplomatik munosabat o'rnatildi. Urushayotgan davlatlarga qurol sotish taqiqlandi. 1941-yil 7-dekabrda Yaponiya Pyorl-Xarbor bazasiga hujum qilgach, AQSH Ikkinchi jahon urushiga kirdi."
+     ],
+     "terms": [
+      [
+       "Birja",
+       "aksiya va tovarlar sotiladigan bozor"
+      ],
+      [
+       "Depressiya",
+       "iqtisodiyotning uzoq va chuqur pasayishi"
+      ],
+      [
+       "Neytralitet",
+       "urushda qatnashmaslik holati"
+      ]
+     ],
+     "dates": [
+      [
+       "1929-yil 24-oktabr",
+       "birja inqirozi"
+      ],
+      [
+       "1932-yil",
+       "Ruzvelt saylandi"
+      ],
+      [
+       "1941-yil 7-dekabr",
+       "Pyorl-Xarborga hujum"
+      ]
+     ],
+     "people": [
+      [
+       "Franklin Ruzvelt",
+       "AQSH prezidenti, 1933–1945"
+      ],
+      [
+       "Gerbert Guver",
+       "AQSH prezidenti, 1929–1933"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Buyuk depressiya 1929-yilda boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Nyu-York birjasida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Guver ishsizlarga davlatning keng yordami tarafdori edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Bunga qarshi bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ruzvelt to'rt marta prezident etib saylangan.",
+       "answer": "To'g'ri",
+       "explain": "1932, 1936, 1940, 1944."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSH Ikkinchi jahon urushiga 1939-yilda kirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1941-yil dekabrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Yangi kurs\" kimning dasturi?",
+       "options": [
+        "Franklin Ruzvelt",
+        "Gerbert Guver",
+        "Vudro Vilson",
+        "Charlz Daues"
+       ],
+       "answer": 0,
+       "explain": "Inqirozdan chiqish siyosati."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Inqiroz paytida qancha kishi ishsiz qoldi?",
+       "options": [
+        "1 millionga yaqin",
+        "500 ming",
+        "13 millionga yaqin",
+        "100 million"
+       ],
+       "answer": 2,
+       "explain": "AQSHda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Izolatsionizm nima?",
+       "options": [
+        "Mustamlaka olish",
+        "Erkin savdo",
+        "Harbiy ittifoq tuzish",
+        "Xalqaro nizolarga aralashmaslik"
+       ],
+       "answer": 3,
+       "explain": "Urushgacha AQSH siyosati."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "AQSH SSSRni qachon tan oldi?",
+       "options": [
+        "1922-yil",
+        "1941-yil",
+        "1933-yil",
+        "1945-yil"
+       ],
+       "answer": 2,
+       "explain": "Ruzvelt davrida."
+      }
+     ],
+     "pages": "20–24",
+     "id": "10-jahon-2017-5"
+    },
+    {
+     "n": 6,
+     "title": "1918–1939-yillarda Germaniya",
+     "text": [
+      "## Noyabr inqilobi",
+      "1918-yil noyabrda Kil shahridagi dengizchilar qo'zg'oloni butun Germaniyaga yoyildi. Imperator Vilgelm II taxtdan ketdi va respublika e'lon qilindi. 1919-yilda Veymar shahrida demokratik konstitutsiya qabul qilindi. Shu sababli davlat Veymar respublikasi deb ataldi.",
+      "## Rur inqirozi",
+      "1923-yilda tovon kechikkani uchun Fransiya va Belgiya Rur viloyatini egalladi. Marka shu qadar qadrsizlandiki, non milliardlab marka turardi. 1924-yilda amerikalik Charlz Daues rejasi bilan tovon to'lash yengillashtirildi va kredit berildi. Iqtisodiyot bir necha yil tiklandi.",
+      "## Natsistlar",
+      "Adolf Gitler boshchiligidagi natsistlar partiyasi 1923-yil noyabrda Myunxenda isyon ko'tardi. \"Pivo isyoni\" bostirildi, Gitler qamaldi. Jahon inqirozi davrida ishsizlik olti millionga yetgach, natsistlar ommalashdi. Ular Versal uchun qasos va ish va'da qildi, yahudiylarga nafrat uyg'otdi.",
+      "## Diktatura",
+      "1933-yil 30-yanvarda prezident Gindenburg Gitlerni reyxskansler qildi. Boshqa partiyalar taqiqlandi, kontslagerlar ochildi. 1934-yilda Gitler o'zini fyurer deb e'lon qildi. Yahudiylar fuqarolik huquqidan mahrum etildi. Kitoblar yoqildi, matbuot qattiq nazoratga olindi.",
+      "## Urushga tayyorgarlik",
+      "1935-yilda umumiy harbiy majburiyat tiklandi, harbiy xarajatlar keskin oshdi. 1938-yilda Avstriya qo'shib olindi, 1939-yil martda Chexiya egallandi. 1939-yil 1-sentabrda Germaniya Polshaga bostirib kirdi."
+     ],
+     "terms": [
+      [
+       "Totalitarizm",
+       "davlat jamiyatni butunlay nazorat qiladigan tuzum"
+      ],
+      [
+       "Natsizm",
+       "Gitler partiyasining irqchi mafkurasi"
+      ],
+      [
+       "Reyxskansler",
+       "Germaniya hukumati boshlig'i"
+      ]
+     ],
+     "dates": [
+      [
+       "1923-yil",
+       "Rur inqirozi va \"Pivo isyoni\""
+      ],
+      [
+       "1933-yil 30-yanvar",
+       "Gitler hokimiyatga keldi"
+      ],
+      [
+       "1939-yil 1-sentabr",
+       "Polshaga hujum"
+      ]
+     ],
+     "people": [
+      [
+       "Adolf Gitler",
+       "natsistlar rahbari"
+      ],
+      [
+       "Paul fon Gindenburg",
+       "Germaniya prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Veymar respublikasi nomi konstitutsiya qabul qilingan shahardan olingan.",
+       "answer": "To'g'ri",
+       "explain": "1919-yil."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Pivo isyoni\" g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bostirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gitler 1933-yilda reyxskansler bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "30-yanvarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Avstriya 1945-yilda Germaniyaga qo'shilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1938-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Noyabr inqilobi qaysi shahardan boshlandi?",
+       "options": [
+        "Veymar",
+        "Myunxen",
+        "Kil",
+        "Parij"
+       ],
+       "answer": 2,
+       "explain": "Harbiy dengizchilar qo'zg'olgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Daues rejasi nimaga qaratilgan?",
+       "options": [
+        "Armiya tuzishga",
+        "Yer islohotiga",
+        "Tovon to'lash va kreditga",
+        "Saylovga"
+       ],
+       "answer": 2,
+       "explain": "1924-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Anshlyus nima?",
+       "options": [
+        "Sudetning ajralishi",
+        "Reyn kelishuvi",
+        "Avstriyaning qo'shib olinishi",
+        "Polshaga hujum"
+       ],
+       "answer": 2,
+       "explain": "1938-yil mart."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gitlerni kim hukumat boshlig'i qildi?",
+       "options": [
+        "Ebert",
+        "Gindenburg",
+        "Vilgelm II",
+        "Daues"
+       ],
+       "answer": 1,
+       "explain": "Prezident."
+      }
+     ],
+     "pages": "25–29",
+     "id": "10-jahon-2017-6"
+    },
+    {
+     "n": 7,
+     "title": "SSSRning tashkil topishi: fuqarolar urushi va «harbiy kommunizm»",
+     "text": [
+      "## Bolsheviklar hokimiyati",
+      "1917-yilda Lenin boshchiligidagi bolsheviklar hokimiyatni egalladi. Boshqaruv sovetlar qo'liga o'tdi, aslida esa hamma qarorni bitta partiya qabul qilardi. Partiya va davlatning qo'shilib ketishi totalitar tuzum belgisi edi.",
+      "## Brest sulhi",
+      "1918-yil martda Sovet Rossiyasi Germaniya bilan Brest-Litovskda sulh tuzdi. U urushdan chiqdi, lekin katta hududlardan ayrildi va tovon to'lashga majbur bo'ldi. Bu shartnoma Rossiyada katta norozilik uyg'otdi.",
+      "## Fuqarolar urushi",
+      "Bolsheviklar va ularning raqiblari — \"oqlar\" o'rtasida qonli urush boshlandi. Antanta davlatlari ham Rossiyaga qo'shin kiritdi. Bolsheviklar katta Qizil armiya tuzdi va asosiy raqiblarini yengdi. Urush 1922-yil kuzida Vladivostok olingach tugadi. Millionlab odam janglar, ocharchilik va kasalliklardan halok bo'ldi.",
+      "## \"Harbiy kommunizm\"",
+      "1918–1921-yillarda sanoat davlatga o'tkazildi, erkin savdo taqiqlandi. Dehqonning ortiqcha g'allasi tekin tortib olindi. Maosh pul o'rniga mahsulot bilan berildi. Boshqacha fikrlaganlar ta'qib qilindi. Dehqonlar ko'p joyda qo'zg'oldi.",
+      "## SSSRning tuzilishi",
+      "1922-yil 30-dekabrda Rossiya, Ukraina, Belorusiya va Kavkazorti respublikalari Sovet Sotsialistik Respublikalari Ittifoqini tuzdi. 1924-yilda uning konstitutsiyasi qabul qilindi. O'sha yili O'rta Osiyoda milliy-hududiy chegaralanish o'tkazildi. Qog'ozda respublikalar teng huquqli edi, amalda esa Moskvaga bo'ysunardi."
+     ],
+     "terms": [
+      [
+       "Intervensiya",
+       "boshqa davlat ishiga kuch bilan aralashish"
+      ],
+      [
+       "Razvyorstka",
+       "oziq-ovqatni majburan tortib olish"
+      ],
+      [
+       "Milliylashtirish",
+       "xususiy mulkni davlatga o'tkazish"
+      ]
+     ],
+     "dates": [
+      [
+       "1918-yil mart",
+       "Brest sulhi"
+      ],
+      [
+       "1922-yil 30-dekabr",
+       "SSSR tuzildi"
+      ],
+      [
+       "1924-yil",
+       "SSSR Konstitutsiyasi"
+      ]
+     ],
+     "people": [
+      [
+       "Vladimir Lenin",
+       "bolsheviklar rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Brest sulhi Germaniya bilan tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "1918-yil martda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fuqarolar urushida bolsheviklar yengilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "G'alaba qozongan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "SSSR 1922-yil 30-dekabrda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "To'rt respublika tuzgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Harbiy kommunizm\" erkin savdoga ruxsat bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Taqiqlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "SSSRni tuzgan respublikalar orasida qaysi biri bor?",
+       "options": [
+        "Finlandiya",
+        "Polsha",
+        "Belorusiya",
+        "O'zbekiston"
+       ],
+       "answer": 2,
+       "explain": "Rossiya, Ukraina va Kavkazorti ham."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Oqlar\" kimlar edi?",
+       "options": [
+        "Bolsheviklarga qarshi kuchlar",
+        "Qizil armiya",
+        "Sovet a'zolari",
+        "Nemis askarlari"
+       ],
+       "answer": 0,
+       "explain": "Fuqarolar urushida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fuqarolar urushi qaysi shahar olingach tugadi?",
+       "options": [
+        "Moskva",
+        "Kiyev",
+        "Vladivostok",
+        "Boku"
+       ],
+       "answer": 2,
+       "explain": "1922-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Intervensiya nima?",
+       "options": [
+        "Chet davlat qo'shinining aralashuvi",
+        "Saylov",
+        "Savdo shartnomasi",
+        "Yer islohoti"
+       ],
+       "answer": 0,
+       "explain": "Antanta qo'shin kiritgan."
+      }
+     ],
+     "pages": "30–32",
+     "id": "10-jahon-2017-7"
+    },
+    {
+     "n": 8,
+     "title": "SSSR 1921–1939-yillarda: NEP, industrlashtirish va kollektivlashtirish",
+     "text": [
+      "## Yangi iqtisodiy siyosat",
+      "1921-yilda mamlakat vayron, Volgabo'yi ocharchilikda edi. Norvegiyalik sayyoh Frityof Nansen och qolganlarga xalqaro yordam tashkil qildi. Bolsheviklar \"harbiy kommunizm\"dan voz kechib, yangi iqtisodiy siyosat — NEPni boshladi. Xususiy savdo va mayda korxonalarga ruxsat berildi, xo'jalik tez tiklandi.",
+      "## Stalin va industrlashtirish",
+      "1924-yilda Lenin vafot etgach, hokimiyatni asta-sekin Iosif Stalin egalladi. U NEPni tugatdi. 1928–1932-yillardagi birinchi besh yillikda 1500 ta yirik korxona qurildi. SSSR og'ir sanoat bo'yicha yetakchi davlatlar qatoriga chiqdi, ammo odamlar qashshoq yashadi.",
+      "## Kollektivlashtirish",
+      "Dehqonlar kolxozlarga majburan kiritildi. O'ziga to'q oilalar \"quloq\" deb surgun qilindi yoki otildi. 1932–1933-yillarda Ukraina, Qozog'iston va Volgabo'yida dahshatli ocharchilik millionlab odamning umriga zomin bo'ldi.",
+      "## Madaniy inqilob va qatag'on",
+      "Savodsizlikni tugatish katta natija berdi, 1930-yilda majburiy boshlang'ich ta'lim joriy qilindi. Ayni paytda fan va san'at partiya nazoratiga o'tdi. Din ta'qib qilindi. 1937–1938-yillardagi qatag'onda yuz minglab begunoh kishi otildi.",
+      "## Tashqi siyosat",
+      "1934-yilda SSSR Millatlar Ligasiga kirdi. 1938-yilda Hasan ko'li, 1939-yilda Xalxin-Gol yonida yapon qo'shinlarini yengdi. 1939-yil 23-avgustda Germaniya bilan Molotov–Ribbentrop pakti imzolandi. Uning maxfiy ilovasida Sharqiy Yevropa ikki davlat o'rtasida bo'lib olindi."
+     ],
+     "terms": [
+      [
+       "Kolxoz",
+       "jamoa dehqon xo'jaligi"
+      ],
+      [
+       "Besh yillik",
+       "besh yillik xo'jalik rejasi"
+      ],
+      [
+       "Pakt",
+       "xalqaro shartnoma turi"
+      ]
+     ],
+     "dates": [
+      [
+       "1921-yil",
+       "NEP boshlandi"
+      ],
+      [
+       "1928–1932-yillar",
+       "birinchi besh yillik"
+      ],
+      [
+       "1939-yil 23-avgust",
+       "Molotov–Ribbentrop pakti"
+      ]
+     ],
+     "people": [
+      [
+       "Iosif Stalin",
+       "SSSR rahbari"
+      ],
+      [
+       "Frityof Nansen",
+       "norvegiyalik sayyoh va insonparvar"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "NEP 1921-yilda boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "\"Harbiy kommunizm\" o'rniga."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kollektivlashtirish ixtiyoriy va tinch o'tgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Majburan, surgunlar bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Molotov–Ribbentrop pakti 1939-yilda imzolangan.",
+       "answer": "To'g'ri",
+       "explain": "23-avgustda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "SSSR Xalxin-Golda yengilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yaponlarni yenggan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ochlarga yordam tashkil qilgan norvegiyalik kim?",
+       "options": [
+        "Amundsen",
+        "Ibsen",
+        "Frityof Nansen",
+        "Nobel"
+       ],
+       "answer": 2,
+       "explain": "Mashhur sayyoh."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi besh yillik qaysi yillar?",
+       "options": [
+        "1921–1925",
+        "1928–1932",
+        "1933–1937",
+        "1938–1942"
+       ],
+       "answer": 1,
+       "explain": "1500 ta korxona qurildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lenin qachon vafot etdi?",
+       "options": [
+        "1924-yil",
+        "1918-yil",
+        "1930-yil",
+        "1953-yil"
+       ],
+       "answer": 0,
+       "explain": "Keyin Stalin kuchaydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "SSSR Millatlar Ligasiga qachon kirdi?",
+       "options": [
+        "1920-yil",
+        "1945-yil",
+        "1934-yil",
+        "1939-yil"
+       ],
+       "answer": 2,
+       "explain": "1939-yilda chiqarilgan."
+      }
+     ],
+     "pages": "33–36",
+     "id": "10-jahon-2017-8"
+    },
+    {
+     "n": 9,
+     "title": "1918–1939-yillarda Italiya va Ispaniya",
+     "text": [
+      "## Italiyada fashizm",
+      "Italiya urushda g'olib chiqqan bo'lsa ham, ishsizlik va qimmatchilikdan qiynaldi. 1919-yilda Benito Mussolini fashistlar harakatini tuzdi. 1922-yil oktabrda uning tarafdorlari Rimga yurish qildi va qirol Viktor Emmanuil III Mussolinini hukumat boshlig'i etib tayinladi.",
+      "## Mussolini diktaturasi",
+      "Dastlab boshqa partiyalar faoliyat yuritdi, keyin ular taqiqlandi. Davlat iqtisodiyotga faol aralashib, yo'l va zavodlar qurdi. 1938-yilda irqiy qonunlar qabul qilindi. Parlamentning Deputatlar palatasi tugatildi.",
+      "## Tajovuz",
+      "1935–1936-yillarda Italiya Efiopiyani bosib oldi. 1939-yilda Albaniyani egalladi. Millatlar Ligasidan chiqib, Germaniya va Yaponiya bilan ittifoq tuzdi. 1940-yil iyunda Ikkinchi jahon urushiga kirdi.",
+      "## Ispaniyadagi o'zgarishlar",
+      "Ispaniya Birinchi jahon urushida betaraf edi, lekin qoloq davlat bo'lib qolgandi. 1923-yilda general Primo de Rivera hokimiyatni egalladi, 1930-yilda iste'foga chiqdi. 1931-yilda respublika e'lon qilindi. 1936-yilgi saylovda so'l kuchlarning Xalq fronti g'olib chiqdi.",
+      "## Fuqarolar urushi",
+      "1936-yil iyulda harbiylar general Franko boshchiligida isyon ko'tardi. Germaniya va Italiya Frankoga, SSSR respublikachilarga yordam berdi. Britaniya va Fransiya aralashmadi. Yuz minglab kishi halok bo'ldi. 1939-yil 1-aprelda Franko g'alaba qozonib, diktatura o'rnatdi. Ikkinchi jahon urushida Ispaniya rasman betaraf qoldi."
+     ],
+     "terms": [
+      [
+       "Falanga",
+       "ispan fashistlari partiyasi"
+      ],
+      [
+       "Avtoritarizm",
+       "hokimiyat bir shaxs qo'lida bo'lgan tuzum"
+      ],
+      [
+       "Protektorat",
+       "kuchli davlatga qaram mamlakat"
+      ]
+     ],
+     "dates": [
+      [
+       "1922-yil oktabr",
+       "Rimga yurish"
+      ],
+      [
+       "1935–1936-yillar",
+       "Italiya–Efiopiya urushi"
+      ],
+      [
+       "1936–1939-yillar",
+       "Ispaniyada fuqarolar urushi"
+      ]
+     ],
+     "people": [
+      [
+       "Benito Mussolini",
+       "Italiya diktatori"
+      ],
+      [
+       "Fransisko Franko",
+       "Ispaniya diktatori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mussolini 1922-yilda hukumat boshlig'i bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Rimga yurishdan keyin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Italiya Efiopiyaga qarshi urushda yengilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni bosib olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Franko 1939-yilda g'alaba qozongan.",
+       "answer": "To'g'ri",
+       "explain": "1-aprelda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "SSSR Ispaniyada Frankoga yordam bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Respublikachilarga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ispaniyada fuqarolar urushi qachon boshlandi?",
+       "options": [
+        "1923-yil",
+        "1936-yil",
+        "1931-yil",
+        "1939-yil"
+       ],
+       "answer": 1,
+       "explain": "Iyul oyida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Italiya 1935-yilda qayerga hujum qildi?",
+       "options": [
+        "Ispaniyaga",
+        "Polshaga",
+        "Efiopiyaga",
+        "Turkiyaga"
+       ],
+       "answer": 2,
+       "explain": "Afrikadagi davlat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1923-yilda Ispaniyada hokimiyatni kim oldi?",
+       "options": [
+        "Franko",
+        "Mussolini",
+        "Primo de Rivera",
+        "Viktor Emmanuil"
+       ],
+       "answer": 2,
+       "explain": "General."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kortes nima?",
+       "options": [
+        "Fashistlar partiyasi",
+        "Ispaniya parlamenti",
+        "Qo'shin",
+        "Gazeta"
+       ],
+       "answer": 1,
+       "explain": "Portugaliyada ham shunday atalgan."
+      }
+     ],
+     "pages": "37–41",
+     "id": "10-jahon-2017-9"
+    },
+    {
+     "n": 10,
+     "title": "1918–1939-yillarda Lotin Amerikasi mamlakatlari",
+     "text": [
+      "## Mintaqa haqida",
+      "Lotin Amerikasiga Meksikadan Argentinagacha bo'lgan davlatlar va Karib orollari kiradi. Nomi aholi ispan, portugal va fransuz tillarida — lotin tilidan chiqqan tillarda so'zlashgani uchun berilgan.",
+      "## 1920-yillar",
+      "Birinchi jahon urushi paytida Yevropadan tovar kelishi kamaydi. Mahalliy sanoat rivojlandi, xomashyo narxi oshdi. Ammo davlatlar faqat nomiga respublika edi: aholining ko'pchiligi savodsiz bo'lib, saylovda qatnashmasdi. Argentina prezidenti Ipolito Irigoyen 8 soatlik ish kunini joriy qildi, davlat neft sanoatini tuzdi, ishchilarga pensiya belgiladi.",
+      "## Jahon inqirozi",
+      "1929–1933-yillarda mahsulotlarga talab keskin kamaydi. Braziliyada sotilmagan qahva yoqildi va dengizga tashlandi. Yuz minglab kishi ishsiz qoldi. Bitta mahsulotni sotishga tayangan iqtisodiyot juda zaif ekani ayon bo'ldi.",
+      "## Siyosiy o'zgarishlar",
+      "1930-yilda Argentinada harbiylar Irigoyenni ag'dardi. Braziliyada \"qahva oligarxiyasi\" hokimiyatdan ketdi va Jetuliu Vargas rahbar bo'ldi. Kolumbiyada liberallar saylovda yutdi. Chili va Kubada diktatorlar ag'darildi. Davlatlar milliy sanoatni qo'llab-quvvatlay boshladi.",
+      "## AQSH bilan munosabat",
+      "AQSH mintaqaga ko'p sarmoya kiritdi va bir necha marta qo'shin yubordi. Bu kuchli norozilik uyg'otdi. 1933-yilda Franklin Ruzvelt \"yaxshi qo'shnichilik\" siyosatini e'lon qildi. AQSH qo'shni davlatlarning ichki ishiga qurol bilan aralashmaslikka va'da berdi."
+     ],
+     "terms": [
+      [
+       "Plantatsiya",
+       "bitta ekin yetishtiriladigan katta xo'jalik"
+      ],
+      [
+       "Oligarxiya",
+       "kichik boy guruh hokimiyati"
+      ],
+      [
+       "Ekspansiya",
+       "boshqa mamlakatlarga ta'sirni yoyish"
+      ]
+     ],
+     "dates": [
+      [
+       "1930-yil",
+       "Argentina va Braziliyada to'ntarishlar"
+      ],
+      [
+       "1933-yil",
+       "\"yaxshi qo'shnichilik\" siyosati"
+      ]
+     ],
+     "people": [
+      [
+       "Ipolito Irigoyen",
+       "Argentina prezidenti"
+      ],
+      [
+       "Jetuliu Vargas",
+       "Braziliya rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Irigoyen Argentina prezidenti bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Islohotchi rahbar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Inqiroz davrida qahvaga talab oshgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Keskin kamaygan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Yaxshi qo'shnichilik\" siyosatini Ruzvelt e'lon qilgan.",
+       "answer": "To'g'ri",
+       "explain": "1933-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1920-yillarda aholining hammasi saylovda qatnashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ko'pi savodsiz edi va qatnashmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Braziliyada sotilmagan qahva nima qilindi?",
+       "options": [
+        "Bepul tarqatildi",
+        "Yevropaga sovg'a qilindi",
+        "Ekishga berildi",
+        "Yoqildi va dengizga tashlandi"
+       ],
+       "answer": 3,
+       "explain": "Narx tushib ketmasligi uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Irigoyen qachon ag'darildi?",
+       "options": [
+        "1920-yil",
+        "1939-yil",
+        "1930-yil",
+        "1917-yil"
+       ],
+       "answer": 2,
+       "explain": "Harbiy to'ntarish bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Lotin Amerikasi\" nomi nimadan olingan?",
+       "options": [
+        "Daryo nomidan",
+        "Qabila nomidan",
+        "Aholi tillaridan",
+        "Sayyoh ismidan"
+       ],
+       "answer": 2,
+       "explain": "Lotin tilidan chiqqan tillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Irigoyen nimani joriy qildi?",
+       "options": [
+        "Qullikni",
+        "Monarxiyani",
+        "Majburiy mehnatni",
+        "8 soatlik ish kunini"
+       ],
+       "answer": 3,
+       "explain": "Argentinada."
+      }
+     ],
+     "pages": "42–46",
+     "id": "10-jahon-2017-10"
+    },
+    {
+     "n": 11,
+     "title": "1918–1939-yillarda Yaponiya",
+     "text": [
+      "## Osiyoning kuchli davlati",
+      "XX asr boshida Yaponiya Osiyodagi yagona yirik sanoat davlati edi. Birinchi jahon urushidan u foyda ko'rdi, ammo keyin oziq-ovqat qimmatlashib, norozilik kuchaydi. Og'ir sanoatni \"Mitsubisi\" va \"Sumitomo\" kabi yirik konsernlar nazorat qilardi.",
+      "## Inqiroz",
+      "Jahon inqirozi yapon iqtisodiyotini qattiq urdi. Maosh past, ichki bozor tor edi. Hukumat yechimni harbiy sanoatda va yangi yerlarni bosib olishda ko'rdi.",
+      "## Harbiylarning kuchayishi",
+      "1925-yilda barcha voyaga yetgan erkaklarga saylov huquqi berildi. Biroq 1920-yillar oxiridan siyosatga harbiylar ta'siri oshdi. \"Yosh ofitserlar\" guruhi parlamentni tugatish va istilolar boshlashni talab qildi. 1932-yil mayda ular bosh vazirni o'ldirdi. Asta-sekin partiyalar yo'qoldi, jamiyat qattiq nazoratga olindi.",
+      "## Xitoyga hujum",
+      "1931-yilda Yaponiya Manchjuriyani egalladi va Manchjou-Go qo'g'irchoq davlatini tuzdi. Millatlar Ligasi qoralagach, 1933-yilda undan chiqdi. 1937-yil yozida Xitoyga qarshi keng urush boshladi. O'sha yil dekabrda Nankin shahrida dahshatli qirg'in uyushtirildi.",
+      "## Ittifoqlar va to'qnashuvlar",
+      "1936-yilda Yaponiya Germaniya bilan Antikomintern paktini tuzdi, 1937-yilda unga Italiya qo'shildi. Hasan ko'li va Xalxin-Gol yonidagi janglarda sovet qo'shinlaridan yengildi. 1941-yil aprelda SSSR bilan betaraflik pakti imzolandi. Shundan keyin Yaponiya janubga, Tinch okeaniga yuzlandi."
+     ],
+     "terms": [
+      [
+       "Militarizatsiya",
+       "iqtisod va jamiyatni urushga bo'ysundirish"
+      ],
+      [
+       "Konsern",
+       "ko'p korxonani birlashtirgan yirik kompaniya"
+      ],
+      [
+       "Qo'g'irchoq davlat",
+       "boshqa davlat boshqaradigan soxta davlat"
+      ]
+     ],
+     "dates": [
+      [
+       "1931-yil",
+       "Manchjuriya bosib olindi"
+      ],
+      [
+       "1936-yil",
+       "Antikomintern pakti"
+      ],
+      [
+       "1937-yil",
+       "Xitoyga qarshi urush"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Manchjou-Go Yaponiya tuzgan qo'g'irchoq davlat edi.",
+       "answer": "To'g'ri",
+       "explain": "Manchjuriyada."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yaponiya Xalxin-Golda g'olib chiqqan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yengilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yaponiya 1933-yilda Millatlar Ligasidan chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "Manchjuriya masalasi sababli."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Yosh ofitserlar\" parlament tuzumini himoya qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni tugatishni talab qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yaponiya Xitoyga keng urushni qachon boshladi?",
+       "options": [
+        "1937-yil",
+        "1925-yil",
+        "1941-yil",
+        "1919-yil"
+       ],
+       "answer": 0,
+       "explain": "Yozda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Antikomintern pakti kim bilan tuzildi?",
+       "options": [
+        "SSSR",
+        "AQSH",
+        "Xitoy",
+        "Germaniya"
+       ],
+       "answer": 3,
+       "explain": "1936-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Mitsubisi\" nima edi?",
+       "options": [
+        "Partiya",
+        "Shahar",
+        "Yirik sanoat konserni",
+        "Harbiy reja"
+       ],
+       "answer": 2,
+       "explain": "Og'ir sanoatda ustun bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sovet-yapon betaraflik pakti qachon imzolandi?",
+       "options": [
+        "1933-yil",
+        "1941-yil",
+        "1945-yil",
+        "1938-yil"
+       ],
+       "answer": 1,
+       "explain": "Aprel oyida."
+      }
+     ],
+     "pages": "47–50",
+     "id": "10-jahon-2017-11"
+    },
+    {
+     "n": 12,
+     "title": "1918–1939-yillarda Xitoy va Hindiston",
+     "text": [
+      "## \"4-may harakati\"",
+      "1919-yilgi Parij konferensiyasi Germaniyaning Shandun viloyatidagi huquqlarini Xitoyga emas, Yaponiyaga berdi. Bundan g'azablangan Pekin talabalari 4-may kuni namoyishga chiqdi. Harakat butun mamlakatga yoyildi. 1922-yilda Vashington konferensiyasidan keyin Shandun Xitoyga qaytarildi.",
+      "## Gomindan",
+      "Milliy harakatga Sun Yatsen va uning Gomindan partiyasi rahbarlik qildi. U 1925-yilda vafot etdi. 1926-yilda general Chan Kayshi Shimolga yurish boshladi va Nankinda poytaxti bo'lgan milliy hukumatni tuzdi.",
+      "## Kommunistlar bilan urush",
+      "1927-yilda Chan Kayshi kommunistlarga qarshi chiqdi. Uzoq fuqarolar urushi boshlandi. 1931-yilda kommunistlar Xitoy Sovet Respublikasini e'lon qildi, uni Mao Szedun boshqardi. 1934–1935-yillarda ular \"Buyuk yurish\" bilan shimolga chekindi. 1937-yilda Yaponiya hujum qilgach, ikki tomon vaqtincha birlashdi.",
+      "## Hindistonda kurash",
+      "Britaniya urush yillarida Hindistonga o'zini boshqarish huquqini va'da qildi, lekin bermadi. Milliy Kongress partiyasi kurashga rahbarlik qildi. Uning yetakchisi Maxatma Gandi zo'ravonliksiz qarshilik yo'lini taklif qildi: ingliz mollarini olmaslik, idora va maktablarini tark etish.",
+      "## \"Tuz yurishi\"",
+      "1930-yilda Gandi ingliz tuz monopoliyasiga qarshi dengiz bo'yiga piyoda yurish qildi. Minglab kishi qamaldi, ammo harakat to'xtamadi. 1939-yilda Britaniya hindlardan so'ramasdan Hindistonni urushayotgan davlat deb e'lon qildi. Bu mustaqillik talabini yanada kuchaytirdi."
+     ],
+     "terms": [
+      [
+       "Gomindan",
+       "Xitoy Milliy partiyasi"
+      ],
+      [
+       "Gandizm",
+       "zo'ravonliksiz qarshilik ta'limoti"
+      ],
+      [
+       "Suverenitet",
+       "davlatning to'liq mustaqilligi"
+      ]
+     ],
+     "dates": [
+      [
+       "1919-yil 4-may",
+       "Pekin talabalari namoyishi"
+      ],
+      [
+       "1926-yil",
+       "Shimolga yurish"
+      ],
+      [
+       "1930-yil",
+       "\"Tuz yurishi\""
+      ]
+     ],
+     "people": [
+      [
+       "Sun Yatsen",
+       "Xitoy inqilobi yetakchisi"
+      ],
+      [
+       "Chan Kayshi",
+       "Gomindan rahbari"
+      ],
+      [
+       "Maxatma Gandi",
+       "Hindiston ozodlik harakati yetakchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"4-may harakati\"ni talabalar boshlagan.",
+       "answer": "To'g'ri",
+       "explain": "1919-yil, Pekin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gandi qurolli qo'zg'olon tarafdori edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Zo'ravonliksiz qarshilik tarafdori."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chan Kayshi Gomindan rahbari bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Sun Yatsendan keyin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Hindiston 1939-yilda mustaqil davlat edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Britaniya mustamlakasi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xitoy Sovet Respublikasini kim boshqardi?",
+       "options": [
+        "Chan Kayshi",
+        "Mao Szedun",
+        "Sun Yatsen",
+        "U Peyfu"
+       ],
+       "answer": 1,
+       "explain": "1931-yilda e'lon qilingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Tuz yurishi\" qachon bo'ldi?",
+       "options": [
+        "1919-yil",
+        "1947-yil",
+        "1925-yil",
+        "1930-yil"
+       ],
+       "answer": 3,
+       "explain": "Gandi boshchiligida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gomindanga dastlab kim rahbarlik qildi?",
+       "options": [
+        "Sun Yatsen",
+        "Mao Szedun",
+        "Neru",
+        "Gandi"
+       ],
+       "answer": 0,
+       "explain": "1925-yilda vafot etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xitoydagi ikki tomonni 1937-yilda nima birlashtirdi?",
+       "options": [
+        "Saylov",
+        "Ocharchilik",
+        "Parij konferensiyasi",
+        "Yaponiya hujumi"
+       ],
+       "answer": 3,
+       "explain": "Vaqtinchalik ittifoq."
+      }
+     ],
+     "pages": "51–56",
+     "id": "10-jahon-2017-12"
+    },
+    {
+     "n": 13,
+     "title": "1918–1939-yillarda Turkiya va Eron",
+     "text": [
+      "## Turkiyaning ozodlik urushi",
+      "Usmoniylar davlati Birinchi jahon urushida yengildi. 1920-yilgi Sevr shartnomasi Turkiyani bo'lib tashlashni ko'zda tutdi. Xalq general Mustafo Kamol boshchiligida kurashga turdi. 1922-yilda yunon qo'shinlari haydab chiqarildi, sultonlik tugatildi.",
+      "## Respublika va islohotlar",
+      "1923-yilgi Lozanna shartnomasi Turkiya mustaqilligini tan oldi. 29-oktabrda respublika e'lon qilindi, Mustafo Kamol prezident bo'ldi. Din davlatdan ajratildi, lotin alifbosi joriy qilindi. Ayollarga saylov huquqi berildi. 1934-yilda familiyalar kiritildi va parlament Kamolga \"Otaturk\" — \"turklar otasi\" nomini berdi. Davlat temiryo'l va zavodlarni chet elliklardan sotib oldi.",
+      "## Tashqi siyosat",
+      "Turkiya qo'shnilari bilan tinch yashashga harakat qildi, 1932-yilda Millatlar Ligasiga kirdi. Ikkinchi jahon urushining deyarli oxirigacha betaraf qoldi.",
+      "## Eronda yangi sulola",
+      "1921-yilda zobit Rizoxon hokimiyatni egalladi. 1925-yilda u shoh deb e'lon qilindi va Pahlaviylar sulolasiga asos soldi.",
+      "## Shoh islohotlari",
+      "Rizoshoh yevropacha kiyim, familiyalar va bepul boshlang'ich ta'limni joriy qildi. Tehron universiteti ochildi. Ayollarga o'qish va ishlashga yo'l berildi, chodra taqiqlandi. 1935-yilda mamlakatning rasmiy nomi Eron bo'ldi. Dehqonlar ahvoli esa yaxshilanmadi. Shoh Germaniyaga yaqinlashgani uchun 1941-yil avgustda SSSR va Britaniya Eronga qo'shin kiritdi. Taxt o'g'li Muhammad Rizoga o'tdi."
+     ],
+     "terms": [
+      [
+       "Dunyoviylik",
+       "dinning davlatdan ajratilishi"
+      ],
+      [
+       "Modernizatsiya",
+       "jamiyatni zamonaviylashtirish"
+      ],
+      [
+       "Chodra",
+       "ayollar yopinadigan uzun libos"
+      ]
+     ],
+     "dates": [
+      [
+       "1920-yil",
+       "Sevr shartnomasi"
+      ],
+      [
+       "1923-yil 29-oktabr",
+       "Turkiya Respublikasi"
+      ],
+      [
+       "1925-yil",
+       "Pahlaviylar sulolasi"
+      ]
+     ],
+     "people": [
+      [
+       "Mustafo Kamol Otaturk",
+       "Turkiyaning birinchi prezidenti"
+      ],
+      [
+       "Rizoshoh Pahlaviy",
+       "Eron shohi, 1925–1941"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Turkiya Respublikasi 1923-yilda e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "29-oktabrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sevr shartnomasi Turkiyani kuchaytirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni bo'lib tashlashni ko'zlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Pahlaviylar sulolasiga Rizoxon asos solgan.",
+       "answer": "To'g'ri",
+       "explain": "1925-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Otaturk arab alifbosini saqlab qolgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Lotin alifbosiga o'tkazgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Otaturk\" nima degani?",
+       "options": [
+        "Turklar otasi",
+        "Buyuk sulton",
+        "G'olib",
+        "Dindor"
+       ],
+       "answer": 0,
+       "explain": "1934-yilda berilgan nom."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mamlakat nomi qachon rasman Eron bo'ldi?",
+       "options": [
+        "1921-yil",
+        "1941-yil",
+        "1935-yil",
+        "1979-yil"
+       ],
+       "answer": 2,
+       "explain": "Ilgari Fors deyilardi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1941-yilda Eronga qaysi davlatlar qo'shin kiritdi?",
+       "options": [
+        "AQSH va Xitoy",
+        "SSSR va Britaniya",
+        "Germaniya va Italiya",
+        "Turkiya va Iroq"
+       ],
+       "answer": 1,
+       "explain": "Avgust oyida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Turkiyaning birinchi prezidenti kim?",
+       "options": [
+        "Mexmed VI",
+        "Mustafo Kamol",
+        "Rizoxon",
+        "Ismet Inyonyu"
+       ],
+       "answer": 1,
+       "explain": "Ozodlik urushi rahbari."
+      }
+     ],
+     "pages": "57–61",
+     "id": "10-jahon-2017-13"
+    },
+    {
+     "n": 14,
+     "title": "1918–1939-yillarda Afrika mamlakatlari",
+     "text": [
+      "## Shimoliy Afrika",
+      "1922-yilda Misr mustaqil deb tan olindi, 1923-yilda konstitutsiyali monarxiyaga aylandi. Ammo ingliz qo'shinlari Suvaysh kanali atrofida qoldi. Jazoir, Tunis va Marokash Fransiya qo'l ostida edi. U yerda Farhod Abbos, Habib Burg'iba va Abdulkarim ozodlik harakatlariga rahbarlik qildi.",
+      "## Liviya",
+      "Italiya Liviyaga katta qo'shin kiritdi. Xalq uzoq yillar qarshilik ko'rsatdi. 1931-yilda harakat yetakchisi Umar al-Muxtor qatl etildi va mamlakat Italiya mustamlakasi bo'lib qoldi.",
+      "## Tropik Afrika",
+      "Sahroyi Kabirdan janubdagi yerlarni Britaniya, Fransiya, Belgiya, Portugaliya va Italiya bo'lib olgan edi. Mustamlakachilar temiryo'l, port va maktablar qurdi, lekin asosan o'z foydasi uchun. Odamlar majburiy mehnatga jalb qilindi. Aholining ko'pchiligi an'anaviy dehqonchilik bilan yashardi, urug' va qabila boshliqlarining obro'si katta edi. 1926-yilda Millatlar Ligasi qullikni qoraladi.",
+      "## Siyosiy uyg'onish",
+      "Janubiy Afrikada 1912-yilda Afrika Milliy Kongressi tuzilgan edi. U irqiy kamsitishga qarshi kurashdi. Uilyam Dyubua va Markus Garvi panafrikanizm g'oyasini yoydi. Panafrika kongresslari kaltak jazosi va majburiy mehnatni bekor qilishni talab qildi.",
+      "## Urush yillari",
+      "Ikkinchi jahon urushida Misr va Liviya jang maydoniga aylandi. Yuz minglab afrikalik Britaniya va Fransiya armiyasida jang qildi. Urushdan qaytgan askarlar ozodlik uchun kurashning faol qatnashchilariga aylandi."
+     ],
+     "terms": [
+      [
+       "Panafrikanizm",
+       "Afrika xalqlarini birlashtirish harakati"
+      ],
+      [
+       "Missioner",
+       "o'z dinini boshqalarga targ'ib qiluvchi"
+      ],
+      [
+       "Metropoliya",
+       "mustamlakalarga egalik qiluvchi davlat"
+      ]
+     ],
+     "dates": [
+      [
+       "1922-yil",
+       "Misr mustaqilligi"
+      ],
+      [
+       "1926-yil",
+       "Qullik haqida konvensiya"
+      ],
+      [
+       "1931-yil",
+       "Liviyada qarshilik bostirildi"
+      ]
+     ],
+     "people": [
+      [
+       "Umar al-Muxtor",
+       "Liviya qahramoni"
+      ],
+      [
+       "Uilyam Dyubua",
+       "panafrikanizm asoschilaridan"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Misr 1922-yilda mustaqil deb tan olingan.",
+       "answer": "To'g'ri",
+       "explain": "Britaniya protektoratni bekor qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tropik Afrikada ko'pchilik zavodlarda ishlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "An'anaviy dehqonchilik bilan yashagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Liviya Italiya mustamlakasi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Qarshilik 1931-yilda bostirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afrikaliklar Ikkinchi jahon urushida qatnashmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yuz minglab kishi jang qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Panafrikanizm yetakchisi kim?",
+       "options": [
+        "Umar al-Muxtor",
+        "Habib Burg'iba",
+        "Farhod Abbos",
+        "Uilyam Dyubua"
+       ],
+       "answer": 3,
+       "explain": "Markus Garvi ham."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Habib Burg'iba qaysi mamlakatda kurashgan?",
+       "options": [
+        "Misrda",
+        "Liviyada",
+        "Kongoda",
+        "Tunisda"
+       ],
+       "answer": 3,
+       "explain": "Fransiyaga qarshi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1926-yilda Millatlar Ligasi nimani qoraladi?",
+       "options": [
+        "Qullikni",
+        "Kasaba uyushmalarini",
+        "Islomni",
+        "Savdoni"
+       ],
+       "answer": 0,
+       "explain": "Maxsus konvensiya."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Afrika Milliy Kongressi qayerda tuzilgan?",
+       "options": [
+        "Janubiy Afrikada",
+        "Misrda",
+        "Marokashda",
+        "Efiopiyada"
+       ],
+       "answer": 0,
+       "explain": "1912-yilda."
+      }
+     ],
+     "pages": "62–66",
+     "id": "10-jahon-2017-14"
+    }
+   ]
+  },
+  {
+   "title": "2-bo'lim. Ikkinchi jahon urushi va «sovuq urush»ning boshlanishi",
+   "topics": [
+    {
+     "n": 15,
+     "title": "Ikkinchi jahon urushining boshlanishi (1939–1941)",
+     "text": [
+      "## Urush yo'lida",
+      "1933-yilda hokimiyatga kelgan Gitler Birinchi jahon urushidagi mag'lubiyat uchun qasos olishni istardi. 1938-yil sentabrda Myunxenda Britaniya, Fransiya, Italiya va Germaniya Chexoslovakiyaning Sudet viloyatini Gitlerga berdi. 1939-yil avgustda Germaniya va SSSR hujum qilmaslik shartnomasini tuzdi.",
+      "## Urush boshlanadi",
+      "1939-yil 1-sentabrda Germaniya Polshaga bostirib kirdi. 3-sentabrda Britaniya va Fransiya unga urush e'lon qildi. 17-sentabrda sovet qo'shinlari Polshaning sharqini egalladi. Keyin SSSR Finlandiya bilan urushdi va shu sababli Millatlar Ligasidan chiqarildi.",
+      "## Yevropaning bosib olinishi",
+      "1940-yil bahorida Germaniya Daniya, Norvegiya, Belgiya va Niderlandiyani egalladi. Iyunda Fransiya taslim bo'ldi. Britaniya esa Cherchill boshchiligida havo hujumlariga bardosh berdi. Sentabrda Germaniya, Italiya va Yaponiya Uchlar paktini imzoladi.",
+      "## SSSRga hujum",
+      "1941-yil 22-iyunda Germaniya \"Barbarossa\" rejasi bo'yicha SSSRga hujum qildi. Sovet aviatsiyasining katta qismi aerodromlarda yo'q qilindi. Nemislar tez oldinga yurdi, ammo dekabrda Moskva yonida birinchi jiddiy mag'lubiyatga uchradi.",
+      "## Ittifoqchilar",
+      "1941-yil avgustda Ruzvelt va Cherchill Atlantika xartiyasini imzolab, xalqlarning erkin yashash huquqini tan oldi. Unga SSSR ham qo'shildi. 7-dekabrda Yaponiya Pyorl-Xarborga hujum qilgach, AQSH ham urushga kirdi. 1942-yil 1-yanvarda 26 davlat Birlashgan Millatlar deklaratsiyasini imzolab, birgalikda g'alabagacha kurashishga kelishdi."
+     ],
+     "terms": [
+      [
+       "Koalitsiya",
+       "umumiy maqsadda tuzilgan ittifoq"
+      ],
+      [
+       "Kapitulatsiya",
+       "taslim bo'lish"
+      ],
+      [
+       "Xartiya",
+       "umumiy tamoyillar bayon qilingan hujjat"
+      ]
+     ],
+     "dates": [
+      [
+       "1938-yil 29-sentabr",
+       "Myunxen kelishuvi"
+      ],
+      [
+       "1939-yil 1-sentabr",
+       "urush boshlandi"
+      ],
+      [
+       "1941-yil 22-iyun",
+       "SSSRga hujum"
+      ],
+      [
+       "1941-yil 7-dekabr",
+       "Pyorl-Xarbor"
+      ]
+     ],
+     "people": [
+      [
+       "Adolf Gitler",
+       "Germaniya diktatori"
+      ],
+      [
+       "Uinston Cherchill",
+       "Britaniya bosh vaziri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Britaniya va Fransiya 1939-yil 3-sentabrda urush e'lon qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Germaniyaga."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Myunxenda Chexoslovakiya himoya qilingan.",
+       "answer": "Noto'g'ri",
+       "explain": "Sudet viloyati Germaniyaga berilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Barbarossa\" SSSRga hujum rejasining nomi.",
+       "answer": "To'g'ri",
+       "explain": "1941-yil 22-iyun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSH urushga birinchi kundan kirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1941-yil dekabrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Uchlar paktini qaysi davlatlar imzoladi?",
+       "options": [
+        "Germaniya, Italiya, Yaponiya",
+        "SSSR, AQSH, Britaniya",
+        "Fransiya, Polsha, Britaniya",
+        "Xitoy, Koreya, Yaponiya"
+       ],
+       "answer": 0,
+       "explain": "1940-yil sentabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Atlantika xartiyasini kimlar imzoladi?",
+       "options": [
+        "Stalin va Gitler",
+        "Ruzvelt va Cherchill",
+        "De Goll va Stalin",
+        "Mussolini va Franko"
+       ],
+       "answer": 1,
+       "explain": "1941-yil avgust."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nemislar birinchi jiddiy mag'lubiyatga qayerda uchradi?",
+       "options": [
+        "Moskva yonida",
+        "Parijda",
+        "Varshavada",
+        "Afinada"
+       ],
+       "answer": 0,
+       "explain": "1941-yil dekabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Polshaning sharqini 1939-yilda kim egalladi?",
+       "options": [
+        "SSSR",
+        "Italiya",
+        "Britaniya",
+        "Vengriya"
+       ],
+       "answer": 0,
+       "explain": "17-sentabrda."
+      }
+     ],
+     "pages": "67–70",
+     "id": "10-jahon-2017-15"
+    },
+    {
+     "n": 16,
+     "title": "Ikkinchi jahon urushidagi burilish va uning yakunlari (1942–1945)",
+     "text": [
+      "## Urushdagi burilish",
+      "1942-yil noyabrda sovet qo'shinlari Stalingradda nemislarning yirik guruhini o'rab oldi. 1943-yil fevralda u taslim bo'ldi. Shu yili nemislar Kursk yonida ham yengildi. Shimoliy Afrikada ittifoqchilar mayda g'alaba qozondi, keyin Italiyaga tushdi. Tinch okeanida Miduey jangidan so'ng ustunlik AQSHga o'tdi.",
+      "## Germaniyaning taslim bo'lishi",
+      "1944-yil 6-iyunda ittifoqchilar Normandiyaga qo'shin tushirib, ikkinchi frontni ochdi. Sovet armiyasi Sharqiy Yevropaga kirdi. 1945-yil aprelda Berlin uchun jang boshlandi, 2-mayda shahar olindi. 8-mayda Germaniya so'zsiz taslim bo'ldi.",
+      "## Yaponiyaning mag'lubiyati",
+      "1945-yil 6-avgustda AQSH Xirosimaga, 9-avgustda Nagasakiga atom bombasi tashladi. Yuz mingdan ortiq tinch aholi halok bo'ldi. SSSR ham Yaponiyaga qarshi urushga kirdi. 2-sentabrda Yaponiya taslim bo'lish hujjatini imzoladi va Ikkinchi jahon urushi tugadi.",
+      "## Uchrashuvlar va BMT",
+      "Uch davlat rahbarlari Tehronda, Yaltada va Potsdamda uchrashib, urushdan keyingi dunyoni kelishib oldi. 1945-yilda San-Fransiskoda Birlashgan Millatlar Tashkiloti tuzildi. Uning vazifasi tinchlikni saqlash edi.",
+      "## Oqibatlar",
+      "Urushda 60 milliondan ortiq kishi halok bo'ldi. Natsistlar olti millionga yaqin yahudiyni qirib tashladi. Nyurnberg va Tokio sudlarida harbiy jinoyatchilar jazolandi. Davlat rahbari ham jinoyati uchun javob berishi birinchi marta xalqaro miqyosda tan olindi. O'zbekistonlik jangchilar ham g'alabaga katta hissa qo'shdi."
+     ],
+     "terms": [
+      [
+       "Tribunal",
+       "harbiy yoki favqulodda sud"
+      ],
+      [
+       "Xolokost",
+       "natsistlarning yahudiylarni qirg'in qilishi"
+      ],
+      [
+       "Ikkinchi front",
+       "G'arbiy Yevropada ochilgan front"
+      ]
+     ],
+     "dates": [
+      [
+       "1943-yil fevral",
+       "Stalingrad jangi tugadi"
+      ],
+      [
+       "1944-yil 6-iyun",
+       "Normandiya"
+      ],
+      [
+       "1945-yil 8-may",
+       "Germaniya taslim bo'ldi"
+      ],
+      [
+       "1945-yil 2-sentabr",
+       "urush tugadi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Stalingrad jangi 1943-yil fevralda tugagan.",
+       "answer": "To'g'ri",
+       "explain": "Nemis guruhi taslim bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Germaniya 1945-yil 2-sentabrda taslim bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "8-mayda; 2-sentabrda Yaponiya."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nyurnbergda fashist rahbarlari sud qilingan.",
+       "answer": "To'g'ri",
+       "explain": "1945–1946-yillarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Atom bombasi Tokioga tashlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Xirosima va Nagasakiga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikkinchi front qayerda ochildi?",
+       "options": [
+        "Bolqonda",
+        "Normandiyada",
+        "Norvegiyada",
+        "Qrimda"
+       ],
+       "answer": 1,
+       "explain": "1944-yil 6-iyun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urushda qancha kishi halok bo'ldi?",
+       "options": [
+        "6 million",
+        "16 million",
+        "200 million",
+        "60 milliondan ortiq"
+       ],
+       "answer": 3,
+       "explain": "Ko'pi tinch aholi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "BMT qayerda tuzildi?",
+       "options": [
+        "Parijda",
+        "Moskvada",
+        "San-Fransiskoda",
+        "Tokioda"
+       ],
+       "answer": 2,
+       "explain": "1945-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yalta konferensiyasi qachon bo'ldi?",
+       "options": [
+        "1943-yil noyabr",
+        "1945-yil fevral",
+        "1941-yil avgust",
+        "1946-yil mart"
+       ],
+       "answer": 1,
+       "explain": "Stalin, Ruzvelt, Cherchill."
+      }
+     ],
+     "pages": "71–75",
+     "id": "10-jahon-2017-16"
+    },
+    {
+     "n": 17,
+     "title": "Ikkinchi jahon urushidan keyingi xalqaro munosabatlar: «sovuq urush»ning boshlanishi",
+     "text": [
+      "## Ikki qutbli dunyo",
+      "Ikkinchi jahon urushidan keyin ikki kuchli davlat — AQSH va SSSR raqibga aylandi. Ular to'g'ridan to'g'ri jang qilmadi, lekin qurollanish, tashviqot va iqtisodiyotda kurashdi. Bu davr \"sovuq urush\" deb ataladi. 1946-yil martda Cherchill Fulton shahrida Yevropani \"temir parda\" ajratib qo'yganini aytdi.",
+      "## Ittifoqlar",
+      "1947-yilda AQSH davlat kotibi Jorj Marshall Yevropani tiklash rejasini taklif qildi. G'arbiy Yevropa uni qabul qildi, SSSR rad etdi. 1949-yilda sotsialistik davlatlar O'zaro Iqtisodiy Yordam Kengashini, G'arb davlatlari esa NATO harbiy ittifoqini tuzdi. 1955-yilda Varshava Shartnomasi Tashkiloti paydo bo'ldi.",
+      "## Xavfli to'qnashuvlar",
+      "Koreya va Vyetnamda ikki tomon o'z ittifoqchilarini qo'llab urushdi. 1962-yilda SSSR Kubaga raketa joylashtirgach, dunyo yadro urushi yoqasiga kelib qoldi. Kennedi va Xrushchev kelishib, xavfni bartaraf etdi.",
+      "## Qo'shilmaslik harakati",
+      "Mustamlaka tizimi quladi, Osiyo va Afrikada o'nlab yangi davlat paydo bo'ldi. Tito, Neru va Jamol Abdul Nosir tashabbusi bilan 1961-yilda Qo'shilmaslik harakati tuzildi. Uning a'zolari hech qaysi blokka kirmaslikni ma'qul ko'rdi.",
+      "## Yumshash va yakun",
+      "1972 va 1979-yillarda strategik qurollarni cheklash shartnomalari imzolandi. 1975-yilda Xelsinkida Yevropa xavfsizligi hujjati qabul qilindi. 1979-yilda sovet qo'shini Afg'onistonga kirgach, keskinlik qaytdi. 1985-yildan Gorbachyov va Reygan muzokaralari \"sovuq urush\"ni tugatishga yo'l ochdi."
+     ],
+     "terms": [
+      [
+       "Sovuq urush",
+       "AQSH va SSSR bloklarining qurolsiz qarama-qarshiligi"
+      ],
+      [
+       "NATO",
+       "Shimoliy Atlantika shartnomasi tashkiloti"
+      ],
+      [
+       "Marshall rejasi",
+       "Yevropani tiklash uchun AQSH yordami"
+      ]
+     ],
+     "dates": [
+      [
+       "1946-yil mart",
+       "Fulton nutqi"
+      ],
+      [
+       "1949-yil",
+       "NATO tuzildi"
+      ],
+      [
+       "1961-yil",
+       "Qo'shilmaslik harakati"
+      ],
+      [
+       "1962-yil",
+       "Karib inqirozi"
+      ]
+     ],
+     "people": [
+      [
+       "Jorj Marshall",
+       "AQSH davlat kotibi"
+      ],
+      [
+       "Iosip Broz Tito",
+       "Yugoslaviya rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "NATO 1949-yilda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "Aprel oyida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "SSSR Marshall rejasini qabul qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Rad etgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Karib inqirozi 1962-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Kubadagi raketalar sababli."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'shilmaslik harakati NATOning bir qismi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Bloklarga kirmagan davlatlar harakati."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Temir parda\" iborasini kim ishlatdi?",
+       "options": [
+        "Marshall",
+        "Stalin",
+        "Cherchill",
+        "Kennedi"
+       ],
+       "answer": 2,
+       "explain": "1946-yil, Fulton."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Varshava Shartnomasi Tashkiloti qachon tuzildi?",
+       "options": [
+        "1949-yil",
+        "1961-yil",
+        "1945-yil",
+        "1955-yil"
+       ],
+       "answer": 3,
+       "explain": "NATOga javoban."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'shilmaslik harakati asoschilaridan biri kim?",
+       "options": [
+        "Richard Nikson",
+        "Konrad Adenauer",
+        "Nikita Xrushchev",
+        "Javoharlal Neru"
+       ],
+       "answer": 3,
+       "explain": "Tito va Nosir bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1979-yilda keskinlikni nima kuchaytirdi?",
+       "options": [
+        "Marshall rejasi",
+        "Sovet qo'shinining Afg'onistonga kirishi",
+        "Berlin devori",
+        "Xelsinki akti"
+       ],
+       "answer": 1,
+       "explain": "Dekabr oyida."
+      }
+     ],
+     "pages": "76–80",
+     "id": "10-jahon-2017-17"
+    }
+   ]
+  },
+  {
+   "title": "3-bo'lim. 1946–1991-yillarda dunyo mamlakatlari",
+   "topics": [
+    {
+     "n": 18,
+     "title": "1946–1991-yillarda Amerika Qo'shma Shtatlari",
+     "text": [
+      "## Dunyo yetakchisi",
+      "Ikkinchi jahon urushi AQSH hududiga deyarli yetib bormadi. Mamlakat G'arb dunyosining iqtisodiy va harbiy yetakchisiga aylandi. Harbiy zavodlar tinch mahsulot chiqara boshladi. 1960-yillarda Kennedi va Jonson davrida elektronika, kimyo va energetika tez o'sdi.",
+      "## Makkartizm",
+      "\"Sovuq urush\" boshlangach, senator Jozef Makkarti davlat idoralaridan \"kommunistlarni\" qidirdi. Ko'p begunoh kishi ishidan haydaldi. Bu ta'qib makkartizm deb ataldi va 1950-yillar o'rtasida qoralandi.",
+      "## Teng huquq uchun kurash",
+      "Janubiy shtatlarda qora tanlilar maktab, avtobus va oshxonalarda ajratilardi. Ruhoniy Martin Lyuter King zo'ravonliksiz harakatga rahbarlik qildi. 1964-yilda irqiy kamsitishni taqiqlovchi qonun qabul qilindi. 1963-yilda prezident Kennedi, 1968-yilda King o'ldirildi.",
+      "## Inqiroz va \"Reyganomika\"",
+      "1965–1973-yillarda AQSH Vyetnamda urush qildi. Urushga qarshi namoyishlar kuchaydi. 1974-yilda Uotergeyt janjali sababli prezident Nikson iste'foga chiqdi. 1980-yilda saylangan Ronald Reygan soliqlarni kamaytirdi, xususiy tadbirkorlikni qo'lladi. Inflatsiya pasaydi, iqtisodiyot jonlandi, lekin davlat qarzi oshdi.",
+      "## SSSR bilan munosabat",
+      "AQSH SSSRga qarshi ko'plab harbiy ittifoqlar tuzdi. 1985-yildan Gorbachyov bilan muzokaralar boshlandi. 1991-yilda strategik qurollarni qisqartirish shartnomasi imzolandi. O'sha yili SSSR tarqaldi va AQSH yagona qudratli davlat bo'lib qoldi."
+     ],
+     "terms": [
+      [
+       "Konversiya",
+       "harbiy korxonani tinch mahsulotga o'tkazish"
+      ],
+      [
+       "Impichment",
+       "yuqori mansabdorni javobgarlikka tortish tartibi"
+      ],
+      [
+       "Inflatsiya",
+       "pulning qadrsizlanishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1963-yil",
+       "Kennedi o'ldirildi"
+      ],
+      [
+       "1974-yil",
+       "Nikson iste'fosi"
+      ],
+      [
+       "1980-yil",
+       "Reygan saylandi"
+      ]
+     ],
+     "people": [
+      [
+       "Jon Kennedi",
+       "AQSH prezidenti, 1961–1963"
+      ],
+      [
+       "Martin Lyuter King",
+       "teng huquq harakati yetakchisi"
+      ],
+      [
+       "Ronald Reygan",
+       "AQSH prezidenti, 1981–1989"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Martin Lyuter King zo'ravonliksiz kurash tarafdori edi.",
+       "answer": "To'g'ri",
+       "explain": "Teng huquq harakati yetakchisi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nikson ikki muddatni to'liq yakunlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "1974-yilda iste'foga chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Reyganomika\" soliqlarni kamaytirgan.",
+       "answer": "To'g'ri",
+       "explain": "Xususiy tadbirkorlikni qo'llagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Makkartizm qora tanlilar huquqini himoya qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "\"Kommunistlar\"ni ta'qib qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi janjal Niksonning ketishiga sabab bo'ldi?",
+       "options": [
+        "Karib inqirozi",
+        "Makkartizm",
+        "Uotergeyt",
+        "Vyetnam"
+       ],
+       "answer": 2,
+       "explain": "Yashirin eshitish qurilmalari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "AQSH Vyetnamda qaysi yillarda faol urushdi?",
+       "options": [
+        "1950–1953",
+        "1979–1989",
+        "1941–1945",
+        "1965–1973"
+       ],
+       "answer": 3,
+       "explain": "Katta norozilik uyg'otgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1963-yilda qaysi prezident o'ldirildi?",
+       "options": [
+        "Ruzvelt",
+        "Jon Kennedi",
+        "Eyzenxauer",
+        "Jonson"
+       ],
+       "answer": 1,
+       "explain": "Dallas shahrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Irqiy kamsitishni taqiqlovchi qonun qachon qabul qilindi?",
+       "options": [
+        "1946-yil",
+        "1964-yil",
+        "1980-yil",
+        "1991-yil"
+       ],
+       "answer": 1,
+       "explain": "Fuqarolik huquqlari qonuni."
+      }
+     ],
+     "pages": "81–86",
+     "id": "10-jahon-2017-18"
+    },
+    {
+     "n": 19,
+     "title": "Sovet Ittifoqi 1946–1964-yillarda: urushdan keyingi tiklanish va «iliqlik» davri",
+     "text": [
+      "## Urush jarohatlari",
+      "SSSR urushda 27 millionga yaqin fuqarosini yo'qotdi. Yuzlab shahar va minglab qishloq vayron bo'ldi. Mamlakat G'arb yordamini rad etib, o'z kuchi bilan tiklandi. 1950-yilga kelib sanoat urushgacha bo'lgan darajadan oshdi. Ammo mablag' asosan og'ir sanoatga ketdi, qishloq juda qashshoq yashadi.",
+      "## Kuchaygan nazorat",
+      "Stalin hokimiyati yanada qattiqlashdi. Olimlar, yozuvchilar va shifokorlarga qarshi yangi ta'qiblar boshlandi. 1949-yilda SSSR atom bombasini sinab, yadro davlatiga aylandi.",
+      "## \"Iliqlik\" davri",
+      "1953-yil 5-martda Stalin vafot etdi. Hokimiyat uchun kurashda Nikita Xrushchev yutdi. 1956-yil fevralda partiyaning XX syezdida u Stalin shaxsiga sig'inishni qoraladi. Millionlab qatag'on qurbonlari oqlandi, adabiyot va matbuot biroz erkinlashdi.",
+      "## Xrushchev islohotlari",
+      "Maosh oshirildi, ko'p oila yangi kvartiraga ko'chdi. Qozog'iston va Sibirda qo'riq yerlar ochildi. Kolxozchilarning daromadi ko'paydi. Biroq 1950-yillar oxiridan qishloq xo'jaligi yana sustlashdi va SSSR chetdan g'alla sotib ola boshladi. 1962-yilda Novocherkasskda ishchilar namoyishi o'qqa tutildi. Pasport olgan qishloq aholisi shaharga ko'cha boshladi.",
+      "## Xrushchevning ketishi",
+      "1957-yilda birinchi sun'iy yo'ldosh, 1961-yilda birinchi kosmonavt uchirildi. Shunga qaramay, shoshqaloq islohotlar partiya amaldorlarini norozi qildi. 1964-yil oktabrda Xrushchev barcha lavozimlaridan chetlatildi."
+     ],
+     "terms": [
+      [
+       "Iliqlik",
+       "Xrushchev davridagi nisbiy erkinlik yillari"
+      ],
+      [
+       "Shaxsga sig'inish",
+       "rahbarni haddan tashqari ulug'lash"
+      ],
+      [
+       "Syezd",
+       "partiya yoki tashkilot qurultoyi"
+      ]
+     ],
+     "dates": [
+      [
+       "1953-yil 5-mart",
+       "Stalin vafoti"
+      ],
+      [
+       "1956-yil fevral",
+       "XX syezd"
+      ],
+      [
+       "1964-yil oktabr",
+       "Xrushchev chetlatildi"
+      ]
+     ],
+     "people": [
+      [
+       "Nikita Xrushchev",
+       "SSSR rahbari, 1953–1964"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "SSSR urushda 27 millionga yaqin odamini yo'qotgan.",
+       "answer": "To'g'ri",
+       "explain": "Eng katta yo'qotish."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Stalin 1964-yilda vafot etgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1953-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Iliqlik\" davrida qatag'on qurbonlari oqlangan.",
+       "answer": "To'g'ri",
+       "explain": "Xrushchev davrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "SSSR Marshall rejasi hisobiga tiklangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni rad etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xrushchev Stalinni qayerda qoraladi?",
+       "options": [
+        "XX syezdda",
+        "BMTda",
+        "Radioda",
+        "Yaltada"
+       ],
+       "answer": 0,
+       "explain": "1956-yil fevral."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "SSSR atom bombasini qachon sinadi?",
+       "options": [
+        "1945-yil",
+        "1953-yil",
+        "1962-yil",
+        "1949-yil"
+       ],
+       "answer": 3,
+       "explain": "AQSHdan keyin ikkinchi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'riq yerlar asosan qayerda ochildi?",
+       "options": [
+        "Ukraina va Belarusda",
+        "Kavkazda",
+        "Qozog'iston va Sibirda",
+        "Boltiqbo'yida"
+       ],
+       "answer": 2,
+       "explain": "G'alla ekish uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xrushchev qachon lavozimidan olindi?",
+       "options": [
+        "1956-yil",
+        "1964-yil",
+        "1982-yil",
+        "1953-yil"
+       ],
+       "answer": 1,
+       "explain": "Oktabr oyida."
+      }
+     ],
+     "pages": "87–88",
+     "id": "10-jahon-2017-19"
+    },
+    {
+     "n": 20,
+     "title": "Sovet Ittifoqi 1964–1991-yillarda: «turg'unlik», qayta qurish va SSSRning tarqalishi",
+     "text": [
+      "## \"Turg'unlik\" davri",
+      "1964-yilda SSSRga Leonid Brejnev rahbar bo'ldi. Dastlabki yillarda iqtisodiyot o'sdi. 1970-yillar o'rtasidan esa rivojlanish to'xtab qoldi. Mamlakat neft va gaz sotib kun ko'rdi. Do'konlarda mol yetishmas, poraxo'rlik ko'payardi. Erkin fikrlovchilar ta'qib qilinardi.",
+      "## Keksa rahbarlar",
+      "1982-yilda Brejnev vafot etdi. Undan keyingi Andropov va Chernenko keksa va kasal edi. 1979-yildan davom etayotgan Afg'oniston urushi ham mamlakatni holdan toydirdi.",
+      "## Qayta qurish",
+      "1985-yil martda Mixail Gorbachyov hokimiyatga keldi. U iqtisodiyotni jonlantirish, oshkoralik va demokratiya yo'lini e'lon qildi. Matbuot o'tmishdagi jinoyatlar haqida ochiq yoza boshladi. AQSH bilan munosabat yaxshilandi, sovet qo'shini 1989-yilda Afg'onistondan chiqarildi. Ammo iqtisodiyot yomonlashdi, respublikalarda mustaqillik harakati kuchaydi.",
+      "## Avgust voqealari",
+      "1991-yil 19-avgustda bir guruh yuqori rahbar favqulodda holat e'lon qilib, hokimiyatni egallashga urindi. Moskvada minglab kishi Boris Yelsin atrofida birlashib, qarshilik ko'rsatdi. Uch kunda isyon yengildi. Kommunistik partiya faoliyati to'xtatildi.",
+      "## SSSRning tarqalishi",
+      "Avgustdan keyin respublikalar birin-ketin mustaqillik e'lon qildi. 8-dekabrda Rossiya, Ukraina va Belarus rahbarlari Belovej o'rmonida SSSR tugaganini va Mustaqil Davlatlar Hamdo'stligi tuzilganini ma'lum qildi. 25-dekabrda Gorbachyov iste'foga chiqdi."
+     ],
+     "terms": [
+      [
+       "Turg'unlik",
+       "rivojlanish to'xtab qolgan davr"
+      ],
+      [
+       "Oshkoralik",
+       "axborotning ochiqligi"
+      ],
+      [
+       "Korrupsiya",
+       "mansabni shaxsiy boylik uchun ishlatish"
+      ]
+     ],
+     "dates": [
+      [
+       "1985-yil mart",
+       "Gorbachyov rahbar bo'ldi"
+      ],
+      [
+       "1991-yil 19–21-avgust",
+       "davlat to'ntarishiga urinish"
+      ],
+      [
+       "1991-yil 8-dekabr",
+       "MDH tuzildi"
+      ]
+     ],
+     "people": [
+      [
+       "Leonid Brejnev",
+       "SSSR rahbari, 1964–1982"
+      ],
+      [
+       "Mixail Gorbachyov",
+       "SSSRning birinchi va oxirgi prezidenti"
+      ],
+      [
+       "Boris Yelsin",
+       "Rossiyaning birinchi prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Turg'unlik\" davri Brejnev nomi bilan bog'liq.",
+       "answer": "To'g'ri",
+       "explain": "1964–1982-yillar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gorbachyov 1975-yilda hokimiyatga kelgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1985-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Avgust isyoni uch kunda yengilgan.",
+       "answer": "To'g'ri",
+       "explain": "19–21-avgust 1991."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qayta qurish SSSRni mustahkamlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uning tarqalishi tezlashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Isyonga qarshi kurashga kim bosh bo'ldi?",
+       "options": [
+        "Boris Yelsin",
+        "Andropov",
+        "Chernenko",
+        "Brejnev"
+       ],
+       "answer": 0,
+       "explain": "Rossiya prezidenti."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "SSSR tugagani qayerda e'lon qilindi?",
+       "options": [
+        "Parijda",
+        "Toshkentda",
+        "Yaltada",
+        "Belovej o'rmonida"
+       ],
+       "answer": 3,
+       "explain": "1991-yil 8-dekabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "MDH nima?",
+       "options": [
+        "Mustaqil Davlatlar Hamdo'stligi",
+        "Harbiy zavod",
+        "Moskva partiyasi",
+        "Bank"
+       ],
+       "answer": 0,
+       "explain": "Sobiq respublikalar birlashmasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sovet qo'shini Afg'onistondan qachon chiqdi?",
+       "options": [
+        "1989-yil",
+        "1979-yil",
+        "1985-yil",
+        "1991-yil"
+       ],
+       "answer": 0,
+       "explain": "Gorbachyov davrida."
+      }
+     ],
+     "pages": "89–93",
+     "id": "10-jahon-2017-20"
+    },
+    {
+     "n": 21,
+     "title": "1946–1991-yillarda Buyuk Britaniya va Fransiya",
+     "text": [
+      "## Britaniyada islohotlar",
+      "Urushdan keyin leyboristlar saylovda yutdi. Ular bepul sog'liqni saqlash tizimini yaratdi, ko'mir va temiryo'lni davlatga o'tkazdi. Mamlakat Marshall rejasidan foydalandi, 1949-yilda NATOga kirdi. Hindistondan boshlab mustamlakalar birin-ketin ajraldi.",
+      "## Margaret Tetcher",
+      "1970-yillarda inflatsiya va ish tashlashlar kuchaydi. 1979-yilda Margaret Tetcher mamlakatning birinchi ayol bosh vaziri bo'ldi. U soliqlarni kamaytirdi, davlat korxonalarini xususiylashtirdi, kasaba uyushmalarining ta'sirini chekladi. 1982-yilda Folklend orollari uchun Argentina bilan urushda g'alaba qozondi. 1990-yilda iste'foga chiqdi.",
+      "## Fransiya: To'rtinchi respublika",
+      "1946-yilda Fransiya yangi konstitutsiya qabul qildi. Iqtisodiyot tiklandi, ammo hukumatlar tez-tez almashardi. Hindixitoy va Jazoirdagi mustamlaka urushlari mamlakatni inqirozga olib keldi.",
+      "## De Goll davri",
+      "1958-yilda hokimiyatga general Sharl de Goll keldi. Yangi konstitutsiya prezident vakolatini kuchaytirdi va Beshinchi respublika boshlandi. 1960-yilda Afrikadagi ko'p mustamlakalarga, 1962-yilda Jazoirga mustaqillik berildi. Fransiya o'z yadro quroliga ega bo'ldi.",
+      "## 1968-yil va keyin",
+      "1968-yil mayda Parij talabalari namoyishga chiqdi, ularga ishchilar qo'shildi. Keyingi yili de Goll iste'foga chiqdi. 1981-yilda sotsialist Fransua Mitteran prezident bo'ldi. U maosh va ta'tilni oshirdi, lekin ishsizlikni kamaytira olmadi. Fransiya Yevropa birlashuvida yetakchi rol o'ynadi."
+     ],
+     "terms": [
+      [
+       "Xususiylashtirish",
+       "davlat mulkini xususiy egalarga berish"
+      ],
+      [
+       "Neokonservatizm",
+       "erkin bozor va an'anaviy qadriyatlarga tayangan siyosat"
+      ],
+      [
+       "Referendum",
+       "umumxalq ovoz berishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1958-yil",
+       "Beshinchi respublika"
+      ],
+      [
+       "1979-yil",
+       "Tetcher bosh vazir bo'ldi"
+      ],
+      [
+       "1982-yil",
+       "Folklend urushi"
+      ]
+     ],
+     "people": [
+      [
+       "Margaret Tetcher",
+       "Britaniya bosh vaziri"
+      ],
+      [
+       "Sharl de Goll",
+       "Fransiya prezidenti"
+      ],
+      [
+       "Fransua Mitteran",
+       "Fransiya prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Margaret Tetcher Britaniyaning birinchi ayol bosh vaziri.",
+       "answer": "To'g'ri",
+       "explain": "1979–1990-yillar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Folklend urushida Argentina yutgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Britaniya yutgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Beshinchi respublikaga de Goll asos solgan.",
+       "answer": "To'g'ri",
+       "explain": "1958-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Leyboristlar sog'liqni saqlashni pullik qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bepul tizim yaratgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jazoir qachon mustaqil bo'ldi?",
+       "options": [
+        "1946-yil",
+        "1975-yil",
+        "1981-yil",
+        "1962-yil"
+       ],
+       "answer": 3,
+       "explain": "De Goll davrida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1968-yil mayda Parijda nima bo'ldi?",
+       "options": [
+        "Olimpiada",
+        "Zilzila",
+        "Harbiy to'ntarish",
+        "Talabalar namoyishi"
+       ],
+       "answer": 3,
+       "explain": "Ishchilar ham qo'shilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1981-yilda Fransiya prezidenti kim bo'ldi?",
+       "options": [
+        "De Goll",
+        "Daladye",
+        "Jon Meyjor",
+        "Fransua Mitteran"
+       ],
+       "answer": 3,
+       "explain": "Sotsialist."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tetcherning iqtisodiy siyosati nima edi?",
+       "options": [
+        "Yalpi milliylashtirish",
+        "Xususiylashtirish",
+        "Besh yillik reja",
+        "Kolxoz tuzish"
+       ],
+       "answer": 1,
+       "explain": "Davlat ulushi qisqargan."
+      }
+     ],
+     "pages": "94–98",
+     "id": "10-jahon-2017-21"
+    },
+    {
+     "n": 22,
+     "title": "1946–1991-yillarda Germaniya va Italiya",
+     "text": [
+      "## Bo'lingan Germaniya",
+      "Urushdan keyin Germaniya to'rt okkupatsiya zonasiga bo'lindi. 1949-yil mayda g'arbda Germaniya Federativ Respublikasi, oktabrda sharqda Germaniya Demokratik Respublikasi tuzildi. GFRning birinchi kansleri Konrad Adenauer bo'ldi.",
+      "## Nemis \"iqtisodiy mo'jizasi\"",
+      "Marshall rejasi, kam harbiy xarajat va yangi texnika tufayli GFR 1950–1960-yillarda juda tez rivojlandi. 1955-yilda NATOga qabul qilindi. GDRdan esa odamlar g'arbga qochardi. 1961-yilda sharqiy hukumat Berlin devorini qurib, yo'lni to'sdi. \"Made in Germany\" yozuvi sifat belgisiga aylandi.",
+      "## Birlashish",
+      "1982-yilda Gelmut Kol kansler bo'ldi. 1989-yil kuzida GDRda ommaviy namoyishlar boshlandi, 9-noyabrda Berlin devori ochildi. 1990-yil 3-oktabrda Germaniya yagona davlat bo'lib birlashdi.",
+      "## Italiya Respublikasi",
+      "1946-yilgi referendumda italiyaliklar monarxiyadan voz kechdi. 1948-yilda yangi konstitutsiya kuchga kirdi. Italiya NATOga kirdi. 1957-yilda Rimda Yevropa Iqtisodiy Hamjamiyatini tuzish shartnomasi imzolandi. Bugungi Yevropa Ittifoqi shundan boshlangan. Monarxiya tarafdorlari ozchilik bo'lib chiqdi.",
+      "## Italiyadagi muammolar",
+      "1950–1960-yillarda Italiya sanoati tez o'sdi, ayniqsa shimolda. 1974-yilda iqtisodiy inqiroz boshlandi, ishsizlik va narxlar oshdi. Hukumatlar tez-tez almashardi. Mafiya davlat amaldorlari bilan til biriktirib, tadbirkorlardan pul undirardi. 1980-yillarda davlat mafiyaga qarshi jiddiy kurash boshladi va yuzlab jinoyatchi sud qilindi."
+     ],
+     "terms": [
+      [
+       "Okkupatsiya",
+       "hududni boshqa davlat qo'shini egallab turishi"
+      ],
+      [
+       "Kansler",
+       "Germaniya hukumati boshlig'i"
+      ],
+      [
+       "Integratsiya",
+       "davlatlarning yaqinlashuvi va birlashuvi"
+      ]
+     ],
+     "dates": [
+      [
+       "1949-yil",
+       "GFR va GDR tuzildi"
+      ],
+      [
+       "1961-yil",
+       "Berlin devori qurildi"
+      ],
+      [
+       "1990-yil 3-oktabr",
+       "Germaniya birlashdi"
+      ]
+     ],
+     "people": [
+      [
+       "Konrad Adenauer",
+       "GFRning birinchi kansleri"
+      ],
+      [
+       "Gelmut Kol",
+       "birlashish davri kansleri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "GFR va GDR 1949-yilda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "May va oktabrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Berlin devori 1945-yilda qurilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1961-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Germaniya 1990-yil 3-oktabrda birlashgan.",
+       "answer": "To'g'ri",
+       "explain": "Gelmut Kol davrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Italiya urushdan keyin monarxiya bo'lib qolgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1946-yilda respublika bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "GFRning birinchi kansleri kim?",
+       "options": [
+        "Gelmut Kol",
+        "Gindenburg",
+        "Konrad Adenauer",
+        "Ebert"
+       ],
+       "answer": 2,
+       "explain": "1949-yildan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rim shartnomasi nimani tuzdi?",
+       "options": [
+        "NATOni",
+        "Yevropa Iqtisodiy Hamjamiyatini",
+        "BMTni",
+        "Varshava blokini"
+       ],
+       "answer": 1,
+       "explain": "1957-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Berlin devori qachon ochildi?",
+       "options": [
+        "1989-yil 9-noyabr",
+        "1990-yil 3-oktabr",
+        "1961-yil avgust",
+        "1991-yil dekabr"
+       ],
+       "answer": 0,
+       "explain": "GDRdagi namoyishlardan keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mafiya nima?",
+       "options": [
+        "Uyushgan jinoyatchilik tashkiloti",
+        "Siyosiy partiya",
+        "Kasaba uyushmasi",
+        "Harbiy qism"
+       ],
+       "answer": 0,
+       "explain": "Italiyaning og'ir muammosi."
+      }
+     ],
+     "pages": "99–104",
+     "id": "10-jahon-2017-22"
+    },
+    {
+     "n": 23,
+     "title": "1946–1991-yillarda Yaponiya va Osiyoning yangi industrial mamlakatlari",
+     "text": [
+      "## Mag'lub Yaponiya",
+      "Urushda Yaponiya uch millionga yaqin odamini va barcha mustamlakalarini yo'qotdi. 1952-yilgacha mamlakatni general Duglas Makartur boshchiligidagi amerikaliklar boshqardi. 1947-yilda kuchga kirgan konstitutsiyada Yaponiya urushdan voz kechdi. Imperator faqat ramz bo'lib qoldi, hokimiyat parlamentga o'tdi.",
+      "## Islohotlar",
+      "Yer dehqonlarga berildi, yirik konsernlar bo'lindi, kasaba uyushmalariga ruxsat berildi. Amerikalik mutaxassis Edvards Deming yaponlarga mahsulot sifatini boshqarishni o'rgatdi. \"Yapon sifati\" tez orada dunyoga tanildi.",
+      "## \"Yapon mo'jizasi\"",
+      "1956–1970-yillarda iqtisodiyot yiliga o'n foizga yaqin o'sdi. Yaponiya kema, po'lat, avtomobil va elektronika ishlab chiqarishda yetakchi bo'ldi. 1960-yillar oxirida iqtisodiyot hajmi bo'yicha kapitalistik dunyoda AQSHdan keyin ikkinchi o'ringa chiqdi.",
+      "## Yangi texnologiyalar",
+      "1970-yillardagi neft inqirozidan keyin mamlakat kam yoqilg'i talab qiladigan ilmtalab sohalarga o'tdi. 1980-yillarda kompyuter, mikrosxema va sanoat robotlari ishlab chiqarildi. Ilmiy markazlar — texnopolislar tashkil etildi.",
+      "## \"Osiyo yo'lbarslari\"",
+      "Janubiy Koreya, Tayvan, Singapur va Gonkong ham 1960–1980-yillarda tez rivojlandi. Ular \"Osiyo yo'lbarslari\" deb ataldi. Juda kambag'al bo'lgan Janubiy Koreya bir avlod umrida po'lat, kema, avtomobil va elektronika eksport qiluvchi davlatga aylandi. Ta'limga e'tibor, chet el sarmoyasi va mehnatsevarlik bunga yordam berdi. Keyin shu yo'ldan Malayziya, Tailand va Indoneziya yurdi."
+     ],
+     "terms": [
+      [
+       "Iqtisodiy mo'jiza",
+       "iqtisodiyotning juda tez o'sishi"
+      ],
+      [
+       "Investitsiya",
+       "ishlab chiqarishga kiritilgan sarmoya"
+      ],
+      [
+       "Nou-xau",
+       "ishlab chiqarishning maxsus bilim va usullari"
+      ]
+     ],
+     "dates": [
+      [
+       "1947-yil",
+       "Yaponiyaning yangi konstitutsiyasi"
+      ],
+      [
+       "1952-yil",
+       "okkupatsiya tugadi"
+      ],
+      [
+       "1956–1970-yillar",
+       "\"yapon mo'jizasi\""
+      ]
+     ],
+     "people": [
+      [
+       "Duglas Makartur",
+       "okkupatsiya qo'shinlari qo'mondoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Yaponiya konstitutsiyasi urushdan voz kechadi.",
+       "answer": "To'g'ri",
+       "explain": "1947-yildan kuchda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Yapon mo'jizasi\" 1930-yillarda bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1950–1970-yillarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Janubiy Koreya \"Osiyo yo'lbarslari\"dan biri.",
+       "answer": "To'g'ri",
+       "explain": "Tayvan, Singapur, Gonkong bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yaponiya neft inqirozidan keyin sanoatdan voz kechgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ilmtalab sohalarga o'tgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yaponiyadagi amerikalik qo'mondon kim edi?",
+       "options": [
+        "Duglas Makartur",
+        "Eyzenxauer",
+        "Marshall",
+        "Deming"
+       ],
+       "answer": 0,
+       "explain": "1945–1951-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Edvards Deming nimaga o'rgatdi?",
+       "options": [
+        "Sifatni boshqarishga",
+        "Harbiy ishga",
+        "Dehqonchilikka",
+        "Tilga"
+       ],
+       "answer": 0,
+       "explain": "Yapon korxonalarida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Texnopolis nima?",
+       "options": [
+        "Harbiy baza",
+        "Ilmiy-texnologik markaz",
+        "Port",
+        "Maktab"
+       ],
+       "answer": 1,
+       "explain": "1980-yillardan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi davlat \"Osiyo yo'lbarslari\"ga kiradi?",
+       "options": [
+        "Hindiston",
+        "Singapur",
+        "Eron",
+        "Mo'g'uliston"
+       ],
+       "answer": 1,
+       "explain": "Yangi industrial davlat."
+      }
+     ],
+     "pages": "105–109",
+     "id": "10-jahon-2017-23"
+    },
+    {
+     "n": 24,
+     "title": "1946–1991-yillarda Xitoy Xalq Respublikasi",
+     "text": [
+      "## Fuqarolar urushi",
+      "Yaponiya yengilgach, Xitoyda Gomindan va kommunistlar yana to'qnashdi. 1946-yilda fuqarolar urushi qayta boshlandi. AQSH Chan Kayshiga, SSSR Mao Szedunga yordam berdi. Iqtisodiy inqiroz va poraxo'rlik Gomindanni zaiflashtirdi. Dehqonlarga yer va'da qilgan kommunistlar esa kuchaydi.",
+      "## Xitoy Xalq Respublikasi",
+      "1949-yil 1-oktabrda Pekinda Xitoy Xalq Respublikasi e'lon qilindi. Chan Kayshi Tayvan oroliga chekindi. Yangi hokimiyat yer islohoti o'tkazdi va SSSR yordamida sanoat qura boshladi.",
+      "## Og'ir tajribalar",
+      "1958-yilda Mao \"Katta sakrash\"ni e'lon qildi. Dehqonlar kommunalarga birlashtirildi, uylarda po'lat eritildi. Natijada dahshatli ocharchilik millionlab odamni halok qildi. 1966–1976-yillardagi \"madaniy inqilob\"da yoshlar — \"qizil gvardiyachilar\" ziyolilarni ta'qib qildi, tarixiy yodgorliklarni buzdi.",
+      "## Den Syaopin islohotlari",
+      "Mao 1976-yilda vafot etdi. 1978-yildan Den Syaopin iqtisodiyotni isloh qildi. Yer oilalarga pudratga berildi, dengiz bo'yida erkin iqtisodiy hududlar ochildi. Xitoy o'zini oziq-ovqat bilan ta'minladi va mahsulot eksport qila boshladi.",
+      "## Tyananmin va tashqi siyosat",
+      "1971-yilda Xitoy BMTda Tayvan o'rnini egalladi, AQSH bilan munosabat yaxshilandi. U 1964-yildan yadro davlati edi. 1989-yilda talabalar Pekinning Tyananmin maydonida demokratiya talab qildi. Hukumat qo'shin yubordi, ko'p odam halok bo'ldi. Iqtisodiy islohotlar esa davom etdi."
+     ],
+     "terms": [
+      [
+       "Kommuna",
+       "mulk umumiy bo'lgan yirik jamoa xo'jaligi"
+      ],
+      [
+       "Pragmatik",
+       "foydali natijaga qarab ish tutuvchi"
+      ],
+      [
+       "Erkin iqtisodiy hudud",
+       "soliq imtiyozi bor hudud"
+      ]
+     ],
+     "dates": [
+      [
+       "1949-yil 1-oktabr",
+       "XXR e'lon qilindi"
+      ],
+      [
+       "1958-yil",
+       "\"Katta sakrash\""
+      ],
+      [
+       "1978-yil",
+       "iqtisodiy islohotlar"
+      ],
+      [
+       "1989-yil",
+       "Tyananmin voqealari"
+      ]
+     ],
+     "people": [
+      [
+       "Mao Szedun",
+       "XXR asoschisi"
+      ],
+      [
+       "Den Syaopin",
+       "islohotlar tashabbuskori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "XXR 1949-yil 1-oktabrda e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Pekinda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Katta sakrash\" farovonlik keltirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ocharchilikka olib kelgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Den Syaopin iqtisodiy islohotlarni boshlagan.",
+       "answer": "To'g'ri",
+       "explain": "1978-yildan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chan Kayshi fuqarolar urushida g'olib chiqqan.",
+       "answer": "Noto'g'ri",
+       "explain": "Tayvanga chekingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Madaniy inqilob\" qaysi yillar bo'lgan?",
+       "options": [
+        "1949–1952",
+        "1978–1989",
+        "1937–1945",
+        "1966–1976"
+       ],
+       "answer": 3,
+       "explain": "Ziyolilar ta'qib qilingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1989-yilgi namoyish qayerda bo'ldi?",
+       "options": [
+        "Shanxay portida",
+        "Gonkongda",
+        "Tyananmin maydonida",
+        "Nankinda"
+       ],
+       "answer": 2,
+       "explain": "Pekin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xitoy BMTdagi o'rnini qachon oldi?",
+       "options": [
+        "1949-yil",
+        "1989-yil",
+        "1964-yil",
+        "1971-yil"
+       ],
+       "answer": 3,
+       "explain": "Tayvan o'rniga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kommunistlarga kim rahbarlik qildi?",
+       "options": [
+        "Chan Kayshi",
+        "Sun Yatsen",
+        "Den Syaopin",
+        "Mao Szedun"
+       ],
+       "answer": 3,
+       "explain": "1976-yilgacha."
+      }
+     ],
+     "pages": "110–114",
+     "id": "10-jahon-2017-24"
+    },
+    {
+     "n": 25,
+     "title": "1946–1991-yillarda Hindiston va Pokiston",
+     "text": [
+      "## Mustaqillik va bo'linish",
+      "Urushdan holdan toygan Britaniya Hindistonni tark etishga qaror qildi. Hindlar va musulmonlar kelisha olmagani sababli mamlakat ikkiga bo'lindi. 1947-yil avgust o'rtasida Hindiston va Pokiston mustaqil bo'ldi. Hindiston hukumatini Javoharlal Neru, Pokistonnikini Liyoqat Alixon boshqardi.",
+      "## Fojiali ko'chish",
+      "Millionlab hind va musulmon chegaradan u yoq-bu yoqqa ko'chdi. Yo'lda yuz minglab kishi qirildi. Tinchlikka chaqirgan Maxatma Gandi 1948-yil yanvarda mutaassib tomonidan o'ldirildi. Bu o'lim butun dunyoni larzaga soldi.",
+      "## Hindistonning rivojlanishi",
+      "Konstitutsiya barcha tabaqalarga teng huquq berdi. Saylovlar muntazam o'tdi va Hindiston dunyodagi eng yirik demokratiyaga aylandi. Davlat og'ir sanoat qurdi. 1960-yillar oxiridan yangi bug'doy navlari ekilib, \"yashil inqilob\" boshlandi. 1980-yillarda mamlakat o'zini g'alla bilan ta'minladi. Bu davrda hukumatni asosan Neruning qizi Indira Gandi boshqardi. U 1984-yilda o'ldirildi.",
+      "## Toshkent uchrashuvi",
+      "Kashmir masalasi ikki davlat o'rtasida urushlarga sabab bo'ldi. 1966-yil yanvarda Toshkentda Hindiston va Pokiston rahbarlari uchrashib, urushni to'xtatish haqida deklaratsiya imzoladi. Neru Qo'shilmaslik harakatining asoschilaridan edi.",
+      "## Pokiston",
+      "Pokistonda harbiylar hokimiyatni bir necha marta egalladi. 1971-yilda sharqiy qism ajralib, Bangladesh davlati tuzildi. 1977-yilda general Ziyo ul-Haq to'ntarish qildi. 1988-yilgi saylovdan so'ng Benazir Bxutto musulmon mamlakatdagi birinchi ayol bosh vazir bo'ldi."
+     ],
+     "terms": [
+      [
+       "Kasta",
+       "Hindistondagi an'anaviy yopiq tabaqa"
+      ],
+      [
+       "Deklaratsiya",
+       "muhim bayonot hujjati"
+      ],
+      [
+       "Amnistiya",
+       "jazodan ozod qilish"
+      ]
+     ],
+     "dates": [
+      [
+       "1947-yil avgust",
+       "Hindiston va Pokiston mustaqilligi"
+      ],
+      [
+       "1966-yil yanvar",
+       "Toshkent deklaratsiyasi"
+      ],
+      [
+       "1971-yil",
+       "Bangladesh tuzildi"
+      ]
+     ],
+     "people": [
+      [
+       "Javoharlal Neru",
+       "Hindiston bosh vaziri"
+      ],
+      [
+       "Indira Gandi",
+       "Hindiston bosh vaziri"
+      ],
+      [
+       "Benazir Bxutto",
+       "Pokiston bosh vaziri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Hindiston va Pokiston 1947-yilda mustaqil bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Avgust oyida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkent deklaratsiyasi 1966-yilda imzolangan.",
+       "answer": "To'g'ri",
+       "explain": "Urushni to'xtatgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Indira Gandi Maxatma Gandining qizi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Javoharlal Neruning qizi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bangladesh Hindistondan ajralib chiqqan.",
+       "answer": "Noto'g'ri",
+       "explain": "Pokistondan, 1971-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hindistonning birinchi bosh vaziri kim?",
+       "options": [
+        "Indira Gandi",
+        "Liyoqat Alixon",
+        "Maxatma Gandi",
+        "Javoharlal Neru"
+       ],
+       "answer": 3,
+       "explain": "1947–1964-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1977-yilda Pokistonda hokimiyatni kim oldi?",
+       "options": [
+        "Ziyo ul-Haq",
+        "Benazir Bxutto",
+        "Neru",
+        "Liyoqat Alixon"
+       ],
+       "answer": 0,
+       "explain": "General."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Yashil inqilob\" nimani anglatadi?",
+       "options": [
+        "Hosildor navlar ekilishini",
+        "Diniy qo'zg'olonni",
+        "Harbiy to'ntarishni",
+        "O'rmon kesishni"
+       ],
+       "answer": 0,
+       "explain": "G'alla ko'paygan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ikki davlat o'rtasida qaysi hudud bahsli?",
+       "options": [
+        "Tamilnad",
+        "Kerala",
+        "Goa",
+        "Kashmir"
+       ],
+       "answer": 3,
+       "explain": "Urushlarga sabab bo'lgan."
+      }
+     ],
+     "pages": "115–119",
+     "id": "10-jahon-2017-25"
+    },
+    {
+     "n": 26,
+     "title": "1946–1991-yillarda Turkiya, Eron va Afg'oniston",
+     "text": [
+      "## Turkiya",
+      "Urushdan keyin Turkiya AQSHdan yordam oldi va 1952-yilda NATOga kirdi. Siyosatda armiya kuchli edi: 1960, 1971 va 1980-yillarda harbiylar hukumatni almashtirdi. 1980-yilda hokimiyatni general Kenan Evren oldi.",
+      "## Turg'ut O'zol islohotlari",
+      "1983-yilda bosh vazir bo'lgan Turg'ut O'zol xususiylashtirish, eksport va erkin iqtisodiy hududlarni rivojlantirdi. Turkiya tez o'sdi. 1989-yilda u prezident etib saylandi va mustaqil bo'lgan O'zbekistonni ham birinchilardan tan oldi.",
+      "## Eronda \"oq inqilob\"",
+      "1950-yillar boshida bosh vazir Musaddiq neftni milliylashtirdi, ammo to'ntarish bilan ag'darildi. 1963-yildan shoh Muhammad Rizo \"oq inqilob\"ni boshladi: yer islohoti o'tkazildi, sanoat qurildi, ayollarga saylov huquqi berildi. Biroq shoh muxoliflarni ta'qib qildi, boylik teng taqsimlanmadi.",
+      "## Islom inqilobi",
+      "1979-yil fevralda shoh rejimi ag'darildi. Oyatulloh Humayniy boshchiligida Eron Islom Respublikasi tuzildi va diniy qonunlar joriy qilindi. 1980–1988-yillarda Iroq bilan og'ir urush bo'ldi, yuz minglab kishi halok bo'ldi.",
+      "## Afg'oniston",
+      "Zohirshoh davrida mamlakat tinch, ammo qoloq edi. 1973-yilda Muhammad Dovud uni taxtdan ag'dardi. 1978-yil aprelda kommunistlar hokimiyatni egalladi. 1979-yil dekabrda sovet qo'shini kirdi. Mujohidlar unga qarshi o'n yil jang qildi, millionlab kishi qochoqqa aylandi. 1989-yilda sovet qo'shini chiqib ketdi, biroq Najibulloh hukumati bilan urush davom etdi."
+     ],
+     "terms": [
+      [
+       "Mujohid",
+       "Afg'onistonda sovet qo'shiniga qarshi kurashchi"
+      ],
+      [
+       "Oq inqilob",
+       "Eron shohining islohotlari"
+      ],
+      [
+       "Qochoq",
+       "urush yoki ta'qibdan yurtini tark etgan kishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1963-yil",
+       "\"oq inqilob\""
+      ],
+      [
+       "1979-yil fevral",
+       "Eronda islom inqilobi"
+      ],
+      [
+       "1979–1989-yillar",
+       "Afg'onistonda sovet qo'shini"
+      ]
+     ],
+     "people": [
+      [
+       "Turg'ut O'zol",
+       "Turkiya bosh vaziri va prezidenti"
+      ],
+      [
+       "Muhammad Rizo Pahlaviy",
+       "Eronning oxirgi shohi"
+      ],
+      [
+       "Muhammad Dovud",
+       "Afg'oniston prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Turg'ut O'zol Turkiyada bozor islohotlarini o'tkazgan.",
+       "answer": "To'g'ri",
+       "explain": "1983-yildan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Eron Islom Respublikasi 1963-yilda tuzilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1979-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sovet qo'shini Afg'onistonga 1979-yilda kirgan.",
+       "answer": "To'g'ri",
+       "explain": "Dekabr oyida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkiyada armiya siyosatga aralashmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bir necha to'ntarish qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Erondagi inqilob yetakchisi kim?",
+       "options": [
+        "Muhammad Rizo",
+        "Musaddiq",
+        "Najibulloh",
+        "Oyatulloh Humayniy"
+       ],
+       "answer": 3,
+       "explain": "1989-yilda vafot etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Oq inqilob\"ni kim boshladi?",
+       "options": [
+        "Humayniy",
+        "Shoh Muhammad Rizo",
+        "Kenan Evren",
+        "Dovud"
+       ],
+       "answer": 1,
+       "explain": "1963-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Eron–Iroq urushi qaysi yillar?",
+       "options": [
+        "1980–1988",
+        "1973–1979",
+        "1990–1991",
+        "1963–1970"
+       ],
+       "answer": 0,
+       "explain": "Yuz minglab qurbon."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zohirshohni kim ag'dardi?",
+       "options": [
+        "Muhammad Dovud",
+        "Tarakiy",
+        "Hafizulloh Amin",
+        "Najibulloh"
+       ],
+       "answer": 0,
+       "explain": "1973-yil."
+      }
+     ],
+     "pages": "120–126",
+     "id": "10-jahon-2017-26"
+    },
+    {
+     "n": 27,
+     "title": "1946–1991-yillarda Lotin Amerikasi mamlakatlari",
+     "text": [
+      "## Umumiy manzara",
+      "Ikkinchi jahon urushi yillarida Lotin Amerikasi xomashyo sotib boyidi. Keyin ko'p davlatda kuchli prezident yoki harbiylar hokimiyati o'rnatildi. 1979-yilda Nikaraguada inqilob diktatorni ag'dardi. 1980-yillarda Argentina, Braziliya, Urugvay va boshqa davlatlarda harbiylar o'rnini saylangan hukumatlar egalladi.",
+      "## Kuba: inqilob yo'li",
+      "1959-yil 1-yanvarda Fidel Kastro boshchiligidagi qo'zg'olonchilar Kubada g'alaba qozondi. Yangi hukumat yer va zavodlarni milliylashtirdi. AQSH Kubani qamal qildi, Kastro esa SSSR bilan yaqinlashdi. 1962-yilda orolga sovet raketalari joylashtirilishi dunyoni yadro urushiga yaqinlashtirdi. Kubada savodsizlik tugatildi, bepul tibbiyot yaratildi, ammo boshqa partiyalarga yo'l berilmadi.",
+      "## Chili: harbiy diktatura",
+      "1970-yilda sotsialist Salvador Alyende prezident bo'ldi va chuqur islohotlar boshladi. 1973-yil 11-sentabrda general Augusto Pinochet to'ntarish qildi, Alyende halok bo'ldi. Minglab kishi qamaldi va o'ldirildi. Bozor islohotlari iqtisodiyotni o'stirdi, lekin kambag'allar qiynaldi. 1989-yilgi saylovda Patrisio Eylvin yutdi va diktatura tugadi.",
+      "## Meksika: islohot yo'li",
+      "Meksika inqilobsiz va diktaturasiz, asta-sekin islohot yo'lini tanladi. Davlat neft va yirik sanoatni boshqardi. 1958-yilda mamlakat sanoat hajmi bo'yicha mintaqada birinchi o'ringa chiqdi.",
+      "## 1980-yillar",
+      "1980-yillarda ko'p davlat katta tashqi qarzga botdi. Narxlar oshdi, ishsizlik ko'paydi. AQSHga qaramlik kuchaydi."
+     ],
+     "terms": [
+      [
+       "Harbiy xunta",
+       "to'ntarish bilan kelgan harbiylar hokimiyati"
+      ],
+      [
+       "Agrar-industrial mamlakat",
+       "qishloq xo'jaligi va uni qayta ishlash ustun mamlakat"
+      ],
+      [
+       "Tashqi qarz",
+       "davlatning chet eldan olgan qarzi"
+      ]
+     ],
+     "dates": [
+      [
+       "1959-yil 1-yanvar",
+       "Kuba inqilobi"
+      ],
+      [
+       "1973-yil 11-sentabr",
+       "Chilida to'ntarish"
+      ],
+      [
+       "1979-yil",
+       "Nikaragua inqilobi"
+      ]
+     ],
+     "people": [
+      [
+       "Fidel Kastro",
+       "Kuba rahbari"
+      ],
+      [
+       "Salvador Alyende",
+       "Chili prezidenti"
+      ],
+      [
+       "Augusto Pinochet",
+       "Chili diktatori"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kubada inqilob 1959-yilda g'alaba qozongan.",
+       "answer": "To'g'ri",
+       "explain": "1-yanvarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Pinochet saylovda yutib prezident bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Harbiy to'ntarish qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Meksika asta-sekin islohot yo'lini tanlagan.",
+       "answer": "To'g'ri",
+       "explain": "Inqilob va diktaturasiz."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSH Kastro hukumatini qo'llab-quvvatlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Kubani qamal qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Alyende qaysi davlat prezidenti edi?",
+       "options": [
+        "Chili",
+        "Kuba",
+        "Meksika",
+        "Argentina"
+       ],
+       "answer": 0,
+       "explain": "1970–1973-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1979-yilda qayerda inqilob bo'ldi?",
+       "options": [
+        "Braziliyada",
+        "Meksikada",
+        "Nikaraguada",
+        "Urugvayda"
+       ],
+       "answer": 2,
+       "explain": "Markaziy Amerika."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kuba inqilobi yetakchisi kim?",
+       "options": [
+        "Pinochet",
+        "Eylvin",
+        "Fidel Kastro",
+        "Irigoyen"
+       ],
+       "answer": 2,
+       "explain": "Gavanaga kirib kelgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Chilida diktatura qaysi saylovdan keyin tugadi?",
+       "options": [
+        "1973-yilgi",
+        "1959-yilgi",
+        "1979-yilgi",
+        "1989-yilgi"
+       ],
+       "answer": 3,
+       "explain": "Patrisio Eylvin yutgan."
+      }
+     ],
+     "pages": "127–130",
+     "id": "10-jahon-2017-27"
+    },
+    {
+     "n": 28,
+     "title": "1946–1991-yillarda Afrika mamlakatlari",
+     "text": [
+      "## Ozodlik harakatining kuchayishi",
+      "1945-yilda Manchesterda o'tgan V Panafrika kongressi mustamlakachilikni tugatishni talab qildi. Urushda yengilgan yoki zaiflashgan Yevropa davlatlari Afrikani ushlab tura olmadi. 1957-yilda Gana mustaqil bo'ldi. Uning rahbari Kvame Nkruma butun qit'aga o'rnak ko'rsatdi.",
+      "## \"Afrika yili\"",
+      "1960-yilda birdaniga 17 ta davlat mustaqillikka erishdi. Shu sababli u \"Afrika yili\" deb ataladi. Ular orasida Nigeriya, Kongo, Senegal va Somali bor edi. 1962-yilda Jazoir uzoq urushdan keyin ozod bo'ldi. 1975-yilda Portugaliya mustamlakalari Angola va Mozambik ham mustaqil bo'ldi.",
+      "## Qiyinchiliklar",
+      "Yangi davlatlarda mutaxassis, sanoat va boshqaruv tajribasi yetishmasdi. Iqtisodiyot bitta xomashyoga tayanardi. AQSH va SSSR ham ta'sir uchun kurashdi. Ko'p davlatda harbiy to'ntarishlar bo'ldi, poraxo'rlik avj oldi.",
+      "## Sun'iy chegaralar",
+      "Chegaralarni mustamlakachilar chizgan edi. Ular bir xalqni ikkiga bo'lgan yoki dushman qabilalarni bir davlatga qo'shgan edi. Bu etnik urushlar va millionlab qochoqlarga sabab bo'ldi. Nigeriya va Kongodagi urushlarda juda ko'p odam halok bo'ldi.",
+      "## Aparteid",
+      "Janubiy Afrikada oq tanli ozchilik 1948-yildan aparteid siyosatini yuritdi. Qora tanlilar alohida yashashga majburlandi, ularda saylov huquqi yo'q edi. Nelson Mandela 27 yil qamoqda o'tirdi. 1990-yilda ozod qilindi va aparteid tugatila boshladi."
+     ],
+     "terms": [
+      [
+       "Aparteid",
+       "irqiy ajratish siyosati"
+      ],
+      [
+       "Genotsid",
+       "xalqni ataylab qirg'in qilish"
+      ],
+      [
+       "Etnik mojaro",
+       "xalqlar yoki qabilalar to'qnashuvi"
+      ]
+     ],
+     "dates": [
+      [
+       "1957-yil",
+       "Gana mustaqilligi"
+      ],
+      [
+       "1960-yil",
+       "\"Afrika yili\""
+      ],
+      [
+       "1975-yil",
+       "Portugaliya mustamlakalari ozod bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Kvame Nkruma",
+       "Gana rahbari"
+      ],
+      [
+       "Nelson Mandela",
+       "aparteidga qarshi kurashchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1960-yil \"Afrika yili\" deb ataladi.",
+       "answer": "To'g'ri",
+       "explain": "17 davlat mustaqil bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afrika chegaralari xalqlar joylashuviga mos chizilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Mustamlakachilar sun'iy chizgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nelson Mandela 27 yil qamoqda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1990-yilda ozod etilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Angola Fransiya mustamlakasi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Portugaliyaniki."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aparteid qaysi davlatda bo'lgan?",
+       "options": [
+        "Misrda",
+        "Nigeriyada",
+        "Ganada",
+        "Janubiy Afrikada"
+       ],
+       "answer": 3,
+       "explain": "1948-yildan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gana qachon mustaqil bo'ldi?",
+       "options": [
+        "1957-yil",
+        "1945-yil",
+        "1975-yil",
+        "1990-yil"
+       ],
+       "answer": 0,
+       "explain": "Kvame Nkruma boshchiligida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "V Panafrika kongressi qayerda o'tdi?",
+       "options": [
+        "Parijda",
+        "Qohirada",
+        "Nyu-Yorkda",
+        "Manchesterda"
+       ],
+       "answer": 3,
+       "explain": "1945-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jazoir qachon ozod bo'ldi?",
+       "options": [
+        "1962-yil",
+        "1957-yil",
+        "1975-yil",
+        "1948-yil"
+       ],
+       "answer": 0,
+       "explain": "Fransiyaga qarshi urushdan keyin."
+      }
+     ],
+     "pages": "131–136",
+     "id": "10-jahon-2017-28"
+    },
+    {
+     "n": 29,
+     "title": "XX asrning ikkinchi yarmida fan va madaniyatning rivojlanishi",
+     "text": [
+      "## Kosmos davri",
+      "AQSH va SSSR raqobati koinotga ham ko'chdi. 1957-yil 4-oktabrda SSSR birinchi sun'iy yo'ldoshni uchirdi. 1961-yil 12-aprelda Yuriy Gagarin koinotga chiqqan birinchi inson bo'ldi. 1969-yilda amerikalik Nil Armstrong Oyga qadam qo'ydi.",
+      "## Lazer va kompyuter",
+      "Nikolay Basov, Aleksandr Proxorov va Charlz Tauns lazer yaratilishiga asos bo'lgan kashfiyoti uchun Nobel mukofotini oldi. Birinchi kompyuterlar butun xonani egallardi. 1958–1959-yillarda Jek Kilbi va Robert Noys mikrosxemani ixtiro qildi. Shundan keyin kompyuterlar kichraydi, 1980-yillarda uylarga kirib bordi.",
+      "## Aloqa",
+      "1969-yilda AQSHda internetning boshlang'ich shakli — ARPANET tarmog'i ishga tushdi. 1971-yilda elektron pochta paydo bo'ldi. 1973-yilda qo'lda olib yuriladigan birinchi uyali telefondan qo'ng'iroq qilindi. Televideniye hayotning ajralmas qismiga aylandi.",
+      "## San'at",
+      "Abstraksionizm rassomlari narsani emas, his-tuyg'uni rang va shakllar bilan ifodaladi. Pop-art esa kundalik buyumlar va reklamani san'atga aylantirdi. 1970-yillardan o'tmish va zamonaviy uslublarni aralashtirgan postmodernizm yoyildi. Rok musiqa va kino butun dunyo yoshlarini birlashtirdi.",
+      "## Adabiyot",
+      "Urushdan keyin Ernest Xeminguey, Erix Mariya Remark kabi yozuvchilar urush fojiasini ko'rsatdi. Keyin inson va tabiat, yolg'izlik mavzulari ko'paydi. Chingiz Aytmatov va Gabriel Garsia Markes asarlari dunyo tillariga tarjima qilindi. Ayni paytda keng o'quvchiga mo'ljallangan ommaviy adabiyot — detektiv va sarguzasht romanlar ham ko'paydi."
+     ],
+     "terms": [
+      [
+       "Abstraksionizm",
+       "narsani emas, his va shaklni ifodalovchi san'at"
+      ],
+      [
+       "Postmodernizm",
+       "turli davr uslublarini aralashtirgan yo'nalish"
+      ],
+      [
+       "Mikrosxema",
+       "kichik plastinadagi elektron qurilma"
+      ]
+     ],
+     "dates": [
+      [
+       "1957-yil 4-oktabr",
+       "birinchi sun'iy yo'ldosh"
+      ],
+      [
+       "1961-yil 12-aprel",
+       "Gagarin parvozi"
+      ],
+      [
+       "1969-yil",
+       "Oyga qo'nish; ARPANET"
+      ]
+     ],
+     "people": [
+      [
+       "Yuriy Gagarin",
+       "birinchi kosmonavt"
+      ],
+      [
+       "Nil Armstrong",
+       "Oyga qadam qo'ygan birinchi inson"
+      ],
+      [
+       "Chingiz Aytmatov",
+       "qirg'iz yozuvchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Birinchi sun'iy yo'ldosh 1957-yilda uchirilgan.",
+       "answer": "To'g'ri",
+       "explain": "4-oktabrda, SSSRda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Oyga birinchi bo'lib Gagarin qadam qo'ygan.",
+       "answer": "Noto'g'ri",
+       "explain": "Nil Armstrong, 1969-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "ARPANET internetning o'tmishdoshi.",
+       "answer": "To'g'ri",
+       "explain": "1969-yilda yaratilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Birinchi kompyuterlar cho'ntakka sig'ardi.",
+       "answer": "Noto'g'ri",
+       "explain": "Butun xonani egallardi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Koinotga chiqqan birinchi inson kim?",
+       "options": [
+        "Yuriy Gagarin",
+        "Nil Armstrong",
+        "Sergey Korolyov",
+        "Jek Kilbi"
+       ],
+       "answer": 0,
+       "explain": "1961-yil 12-aprel."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kilbi va Noys nimani ixtiro qildi?",
+       "options": [
+        "Mikrosxemani",
+        "Lazerni",
+        "Penitsillinni",
+        "Raketani"
+       ],
+       "answer": 0,
+       "explain": "1958–1959-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Pop-art nimani san'atga aylantirdi?",
+       "options": [
+        "Qadimgi haykallarni",
+        "Faqat tabiatni",
+        "Harbiy xaritalarni",
+        "Kundalik buyum va reklamani"
+       ],
+       "answer": 3,
+       "explain": "Ommaviy san'at."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lazer kashfiyoti uchun kim mukofotlangan?",
+       "options": [
+        "Aleksandr Fleming",
+        "Enriko Fermi",
+        "Robert Noys",
+        "Nikolay Basov"
+       ],
+       "answer": 3,
+       "explain": "Proxorov va Tauns bilan."
+      }
+     ],
+     "pages": "137–140",
+     "id": "10-jahon-2017-29"
+    }
+   ]
+  }
+ ]
+}

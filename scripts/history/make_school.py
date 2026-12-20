@@ -60,6 +60,10 @@ BOOKS = {
     "9-jahon": {"grade": 9, "subject": "Jahon tarixi", "source": "9-sinf «Jahon tarixi» darsligi (2024, yangi nashr)", "modules": ["g9j_1", "g9j_2", "g9j_3", "g9j_4", "g9j_5", "g9j_6", "g9j_7"], "meta": "g9j_meta"},
     "9-jahon-2019": {"grade": 9, "subject": "Jahon tarixi (2019 nashri)", "source": "9-sinf «Jahon tarixi» darsligi (2019, 4-nashr)", "modules": ["g9j19_1", "g9j19_2", "g9j19_3", "g9j19_4", "g9j19_5", "g9j19_6", "g9j19_7", "g9j19_8", "g9j19_9", "g9j19_10"], "meta": "g9j19_meta"},
     "8-uzb-2019": {"grade": 8, "subject": "O'zbekiston tarixi (2019 nashri)", "source": "8-sinf «O'zbekiston tarixi» darsligi (2019, 4-nashr)", "modules": ["g8u19_1", "g8u19_2", "g8u19_3", "g8u19_4", "g8u19_5", "g8u19_6", "g8u19_7", "g8u19_8", "g8u19_9", "g8u19_10", "g8u19_11"], "meta": "g8u19_meta"},
+    "10-uzb": {"grade": 10, "subject": "O'zbekiston tarixi", "source": "10-sinf «O'zbekiston tarixi» darsligi (2022)", "modules": ["g10u_1", "g10u_2", "g10u_3", "g10u_4", "g10u_5", "g10u_6"], "meta": "g10u_meta"},
+    "10-jahon": {"grade": 10, "subject": "Jahon tarixi", "source": "10-sinf «Jahon tarixi» darsligi (2022)", "modules": ["g10j_1", "g10j_2", "g10j_3", "g10j_4", "g10j_5", "g10j_6"], "meta": "g10j_meta"},
+    "10-uzb-2017": {"grade": 10, "subject": "O'zbekiston tarixi (2017 nashri)", "source": "10-sinf «O'zbekiston tarixi» darsligi (2017)", "modules": ["g10u17_1", "g10u17_2", "g10u17_3", "g10u17_4", "g10u17_5", "g10u17_6"], "meta": "g10u17_meta"},
+    "10-jahon-2017": {"grade": 10, "subject": "Jahon tarixi (2017 nashri)", "source": "10-sinf «Jahon tarixi» darsligi (2017)", "modules": ["g10j17_1", "g10j17_2", "g10j17_3", "g10j17_4", "g10j17_5"], "meta": "g10j17_meta"},
 }
 
 

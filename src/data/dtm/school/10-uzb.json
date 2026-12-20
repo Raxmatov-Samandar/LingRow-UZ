@@ -1,0 +1,4036 @@
+{
+ "book": "10-uzb",
+ "grade": 10,
+ "subject": "O'zbekiston tarixi",
+ "source": "10-sinf «O'zbekiston tarixi» darsligi (2022)",
+ "chapters": [
+  {
+   "title": "I bob. O'rta Osiyo xonliklari va Rossiya imperiyasi bosqini",
+   "topics": [
+    {
+     "n": 1,
+     "title": "Rossiya imperiyasi bosqini arafasida Buxoro amirligi, Qo'qon va Xiva xonliklaridagi ijtimoiy-siyosiy va iqtisodiy ahvol",
+     "text": [
+      "## Uch davlat",
+      "XIX asr o'rtalarida O'rta Osiyoda uchta davlat bor edi. Buxoro amirligini mang'itlar, Xiva xonligini qo'ng'irotlar, Qo'qon xonligini minglar sulolasi boshqarardi. Darslik ma'lumotiga ko'ra, Buxoroda 2 millionga yaqin, Xivada 800 mingdan ortiq, Qo'qonda 3 millionga yaqin kishi yashagan. Aholining ko'pchiligi o'zbeklar, ular bilan birga tojik, qozoq, qirg'iz, turkman, qoraqalpoqlar ham yashardi.",
+      "## Boshqaruv",
+      "Buxoroda amirdan keyingi shaxs — bosh vazir qo'shbegi edi. Devonbegi moliyani, shayxulislom shariat ijrosini, mirshabboshi shahar tartibini nazorat qilardi. Viloyatlarga beklar tayinlanardi. Xivada ijro ishlari devonbegi va mehtar qo'lida bo'lsa, Qo'qonda bosh vazir mingboshi, qo'shin boshlig'i amirlashkar deb atalardi.",
+      "## Xo'jalik",
+      "Xonliklar agrar davlat edi. Dehqon hosilning bir qismini xiroj sifatida topshirar, zakot, suv va boshqa soliqlarni ham to'lardi. Xivada asosiy soliq solg'ut deb atalgan. Marg'ilon atlasi, Rishton kulolchiligi, Chust pichoq va do'ppilari mashhur edi. Maktab va madrasalar vaqf daromadi hisobiga ishlardi.",
+      "## Rossiya–Angliya raqobati",
+      "Ikki imperiya mintaqaga qiziqib, elchi va josuslar yubordi. 1842-yilda amir inglizlar Stoddart va Konnolini qatl ettirdi. AQSHdagi fuqarolar urushi sabab paxta yetishmay qolgach, Rossiyaning O'rta Osiyo paxtasiga ehtiyoji kuchaydi. Xonliklarning o'zaro urushlari esa bosqinchilarning ishini osonlashtirdi. 1840-yillarda Rossiya Orenburg tomondan qal'alar qurib, Orol dengizi sohilida Raim istehkomini barpo etdi."
+     ],
+     "terms": [
+      [
+       "Qo'shbegi",
+       "Buxoro amirligida bosh vazir"
+      ],
+      [
+       "Xiroj",
+       "hosildan olinadigan yer solig'i"
+      ],
+      [
+       "Agrar",
+       "qishloq xo'jaligiga asoslangan"
+      ]
+     ],
+     "dates": [
+      [
+       "1842-yil",
+       "Stoddart va Konnoli qatl etildi"
+      ]
+     ],
+     "people": [
+      [
+       "Ch. Stoddart va A. Konnoli",
+       "Buxoroda qatl etilgan ingliz vakillari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xiva xonligini qo'ng'irotlar sulolasi boshqargan.",
+       "answer": "To'g'ri",
+       "explain": "Buxoroni mang'itlar, Qo'qonni minglar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'shbegi Buxoroda bosh vazir vazifasini bajargan.",
+       "answer": "To'g'ri",
+       "explain": "Ijro hokimiyati uning qo'lida edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xonliklar sanoati rivojlangan davlatlar edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular agrar davlatlar edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buxoro amiri Stoddart va Konnoli bilan ittifoq tuzgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1842-yilda ularni qatl ettirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'qon xonligini qaysi sulola boshqargan?",
+       "options": [
+        "Mang'itlar",
+        "Qo'ng'irotlar",
+        "Ashtarxoniylar",
+        "Minglar"
+       ],
+       "answer": 3,
+       "explain": "Markazi — Qo'qon shahri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xiva xonligida asosiy soliq nomi nima?",
+       "options": [
+        "Xiroj",
+        "Solg'ut",
+        "Zakot",
+        "Barshchina"
+       ],
+       "answer": 1,
+       "explain": "Yer solig'i."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rossiyaga O'rta Osiyo paxtasi nega ko'proq kerak bo'ldi?",
+       "options": [
+        "Yaponiya bilan urush sabab",
+        "Suvaysh kanali yopilgani uchun",
+        "Hindiston mustaqil bo'lgani uchun",
+        "AQSHdagi fuqarolar urushi sabab"
+       ],
+       "answer": 3,
+       "explain": "Amerika paxtasi yetishmay qoldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rishton qaysi hunar bilan mashhur?",
+       "options": [
+        "Atlas to'qish",
+        "Kulolchilik",
+        "Pichoqchilik",
+        "Zardo'zlik"
+       ],
+       "answer": 1,
+       "explain": "Atlas — Marg'ilonda."
+      }
+     ],
+     "pages": "6–18",
+     "id": "10-uzb-1"
+    },
+    {
+     "n": 2,
+     "title": "Rossiya imperiyasining O'rta Osiyoga yurishi va Turkiston general-gubernatorligining tashkil topishi",
+     "text": [
+      "## Oqmachit mudofaasi",
+      "Rossiya Qo'qon xonligiga shimoldan bostirib kirdi. 1852-yilgi birinchi hujum qaytarildi, ammo 1853-yilda uch mingdan ortiq askar Oqmachitni qamal qildi. 400 himoyachi 20 kun qarshilik ko'rsatgach, qal'a egallandi va Perovskiy forti deb ataldi. Perovskiy forti Sirdaryo bo'ylab keyingi yurishlar uchun tayanch nuqtaga aylandi.",
+      "## Istehkomlar tutashuvi",
+      "1864-yilda qo'shin ikki tomondan — Perovskiy va Verniydan yurib, Avliyoota, Turkiston va Chimkentni egalladi. Sirdaryo va Sibir istehkom chiziqlari birlashdi.",
+      "## Toshkent uchun jang",
+      "1864-yil kuzida general Chernyayevning birinchi hujumi qaytarildi. 1865-yil bahorida u Niyozbek qal'asini olib, shaharga suv keladigan to'g'onni buzdirdi. Mudofaa rahbari, amirlashkar Aliquli jangda halok bo'ldi. Iyun oyida qo'shin Kamolon darvozasi tomondan kirdi, ko'cha janglaridan so'ng shahar egallandi. Chernyayev oqsoqollarni shahar go'yo \"ixtiyoriy\" taslim bo'lganini tasdiqlovchi hujjatga imzo chekishga majburladi, rozi bo'lmaganlar surgun qilindi. Toshkent o'sha davrda 12 darvozali devor bilan o'ralgan, to'rt dahaga bo'lingan yirik savdo shahri edi.",
+      "## General-gubernatorlik",
+      "1865-yilda Turkiston viloyati, 1867-yilda markazi Toshkent bo'lgan Turkiston general-gubernatorligi tuzildi. Unga fon Kaufman tayinlandi, u harbiy okrug qo'mondoni ham edi. Dastlab o'lka Sirdaryo va Yettisuv viloyatlaridan iborat edi. Kaufmanga urush ochish, sulh tuzish va qo'shni davlatlar bilan muzokara olib borish huquqi ham berilgani uchun xalq uni \"yarim podsho\" deb atagan."
+     ],
+     "terms": [
+      [
+       "General-gubernatorlik",
+       "imperiyadagi yirik ma'muriy hudud"
+      ],
+      [
+       "Amirlashkar",
+       "Qo'qon qo'shini bosh qo'mondoni"
+      ]
+     ],
+     "dates": [
+      [
+       "1853-yil",
+       "Oqmachit egallandi"
+      ],
+      [
+       "1865-yil",
+       "Toshkent egallandi"
+      ],
+      [
+       "1867-yil",
+       "Turkiston general-gubernatorligi"
+      ]
+     ],
+     "people": [
+      [
+       "M. Chernyayev",
+       "Toshkentni bosib olgan general"
+      ],
+      [
+       "Aliquli",
+       "Toshkent mudofaasi rahbari"
+      ],
+      [
+       "K. fon Kaufman",
+       "birinchi general-gubernator"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Oqmachit 1853-yilda egallangan.",
+       "answer": "To'g'ri",
+       "explain": "Birinchi hujum 1852-yilda qaytarilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkent Chernyayevning birinchi hujumidayoq taslim bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1864-yilgi hujum qaytarilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkent general-gubernatorlik markazi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1867-yildan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkent oqsoqollari shaharni o'z xohishi bilan topshirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular imzo chekishga majburlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkent qachon bosib olindi?",
+       "options": [
+        "1853-yil",
+        "1867-yil",
+        "1868-yil",
+        "1865-yil"
+       ],
+       "answer": 3,
+       "explain": "Iyun oyida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkent mudofaasiga kim boshchilik qilgan?",
+       "options": [
+        "Jo'rabek",
+        "Aliquli",
+        "Po'latxon",
+        "Bobobek"
+       ],
+       "answer": 1,
+       "explain": "Qo'qon amirlashkari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi Turkiston general-gubernatori kim?",
+       "options": [
+        "Kaufman",
+        "Chernyayev",
+        "Skobelev",
+        "Perovskiy"
+       ],
+       "answer": 0,
+       "explain": "1867-yilda tayinlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oqmachit keyin qanday nomlangan?",
+       "options": [
+        "Verniy",
+        "Skobelev",
+        "Perovskiy forti",
+        "Raim"
+       ],
+       "answer": 2,
+       "explain": "General Perovskiy sharafiga."
+      }
+     ],
+     "pages": "19–25",
+     "id": "10-uzb-2"
+    },
+    {
+     "n": 3,
+     "title": "Buxoro amirligi va Xiva xonligining Rossiya imperiyasi vassaliga aylanishi",
+     "text": [
+      "## Buxoroga qarshi yurish",
+      "1866-yil may oyida Yerjar jangida amir Muzaffar qo'shini yengildi, so'ng Xo'jand, O'ratepa va Jizzax egallandi. 1868-yilda Kaufman Cho'ponotadagi jangdan keyin Samarqandni oldi. Zirabuloqda amir yana mag'lub bo'ldi. Kitob begi Jo'rabek va Shahrisabz begi Bobobek Samarqanddagi rus garnizoniga hujum qildi, lekin shaharni qaytarib ololmadi.",
+      "## 1868 va 1873-yilgi shartnomalar",
+      "1868-yil 23-iyundagi shartnoma amirlikni Rossiyaga qaram qildi, Samarqand va Kattaqo'rg'on Zarafshon okrugi tarkibiga o'tdi. 1873-yilgi yangi shartnoma Buxoroga rus vakilini tayinlash huquqini berdi. Shartnomaga ko'ra amir 500 ming rubl tovon to'lashi, rus savdogarlariga erkin yo'l ochishi lozim edi.",
+      "## Xiva taslim bo'lishi",
+      "1873-yilda to'rt tomondan yurgan qo'shin Xivani egalladi. 12-avgustda Muhammad Rahimxon II Gandimiyon shartnomasini imzoladi: Amudaryoning o'ng sohili Rossiyaga o'tdi, xonlik 2 million 200 ming rubl tovonni 20 yilda to'laydigan bo'ldi. Xon mustaqil tashqi siyosat yuritish huquqidan ham mahrum bo'ldi.",
+      "## Qo'qon xonligining tugatilishi",
+      "1875-yilda xalq Xudoyorxonga qarshi qo'zg'oldi, u qochgach, taxtga Nasriddinbek chiqdi. Yangi xon og'ir shartnoma imzolagach, kurashni Po'latxon davom ettirdi. General Skobelev qo'zg'olonni qonga botirdi. 1876-yil fevralda xonlik tugatilib, Farg'ona viloyati tuzildi. 1885-yilgacha turkman yerlari ham bosib olindi. Ko'ktepa qal'asi 1881-yilda qattiq jangdan so'ng olindi. Shu tariqa O'rta Osiyoning bosib olinishi yigirma yildan ortiq davom etdi."
+     ],
+     "terms": [
+      [
+       "Vassal",
+       "kuchli davlatga qaram hukmdor"
+      ],
+      [
+       "Kontributsiya",
+       "yengilgan tomon to'laydigan tovon"
+      ]
+     ],
+     "dates": [
+      [
+       "1868-yil 23-iyun",
+       "Buxoro bilan shartnoma"
+      ],
+      [
+       "1873-yil 12-avgust",
+       "Gandimiyon shartnomasi"
+      ],
+      [
+       "1876-yil fevral",
+       "Qo'qon xonligi tugatildi"
+      ]
+     ],
+     "people": [
+      [
+       "Amir Muzaffar",
+       "Buxoro amiri"
+      ],
+      [
+       "Muhammad Rahimxon II",
+       "Xiva xoni, shoir"
+      ],
+      [
+       "Po'latxon",
+       "Qo'qondagi qo'zg'olon rahbari"
+      ],
+      [
+       "M. Skobelev",
+       "qo'zg'olonni bostirgan general"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Gandimiyon shartnomasini Xiva xoni imzolagan.",
+       "answer": "To'g'ri",
+       "explain": "1873-yil 12-avgust."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Zirabuloq jangida Buxoro g'alaba qozongan.",
+       "answer": "Noto'g'ri",
+       "explain": "Amir qo'shini yengilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'qon xonligi 1876-yilda tugatilgan.",
+       "answer": "To'g'ri",
+       "explain": "O'rnida Farg'ona viloyati tuzilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buxoro amirligi ham 1876-yilda tugatilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U qaram davlat sifatida 1920-yilgacha saqlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xiva qancha tovon to'lashi kerak edi?",
+       "options": [
+        "100 ming rubl",
+        "5 mln rubl",
+        "500 ming rubl",
+        "2 mln 200 ming rubl"
+       ],
+       "answer": 3,
+       "explain": "20 yil davomida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'qondagi qo'zg'olon rahbari kim?",
+       "options": [
+        "Aliquli",
+        "Dukchi eshon",
+        "Jo'rabek",
+        "Po'latxon"
+       ],
+       "answer": 3,
+       "explain": "Asl ismi Mulla Is'hoq."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yerjar jangi qachon bo'lgan?",
+       "options": [
+        "1866-yil",
+        "1868-yil",
+        "1873-yil",
+        "1875-yil"
+       ],
+       "answer": 0,
+       "explain": "Buxoroga qarshi birinchi yirik jang."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Samarqandda garnizonga kimlar hujum qildi?",
+       "options": [
+        "Jo'rabek va Bobobek",
+        "Aliquli va Solihbek",
+        "Nasriddinbek va Xudoyorxon",
+        "Yetimxon va Darvishxon"
+       ],
+       "answer": 0,
+       "explain": "Kitob va Shahrisabz beklari."
+      }
+     ],
+     "pages": "26–32",
+     "id": "10-uzb-3"
+    },
+    {
+     "n": 4,
+     "title": "Turkiston o'lkasida siyosiy-ma'muriy boshqaruv tizimi",
+     "text": [
+      "## \"Harbiy-xalq boshqaruvi\"",
+      "1865-yildagi Muvaqqat nizom bosib olingan yerlarni harbiylar qo'liga topshirdi. General-gubernator ham fuqarolik, ham harbiy hokimiyatga ega edi. Viloyatlarni harbiy gubernatorlar, uyezdlarni zobitlar boshqarardi. Markaziy hokimiyat esa Harbiy vazirlik orqali o'lkani Peterburgdan boshqarardi.",
+      "## Quyi bosqich",
+      "Mingboshi, oqsoqol, ellikboshi, qozi va biy lavozimlari mahalliy aholida qoldirildi. Bu tartib arzon edi va soliq yig'ishni osonlashtirardi, ammo ularning hammasi mustamlaka amaldorlariga bo'ysunardi.",
+      "## Shahar Dumasi",
+      "1877-yilda Toshkentda shahar Dumasi joriy etildi. 80 ming kishilik Eski shahardan 21 deputat, 3900 kishilik Yangi shahardan esa 48 deputat saylandi. Bu mahalliy aholi huquqsizligining yorqin misoli edi. Dumani rus amaldori bo'lgan shahar boshlig'i boshqargani uchun eski shahar ehtiyojlari ko'pincha e'tibordan chetda qolardi.",
+      "## 1886-yilgi Nizom",
+      "Aleksandr III tasdiqlagan Nizom o'lka boshqaruvini mustahkamladi, Zarafshon okrugi Samarqand viloyatiga aylantirildi, general-gubernator Kengashi tuzildi. 1885-yildan Buxoroda Rossiyaning siyosiy agentligi ishlab, amirni nazorat qildi. Mahalliy sudlar — qozi va biylar mahkamasi saqlandi, lekin og'ir jinoyatlarni rus sudlari ko'rardi.",
+      "## Ko'chirish siyosati va vaqf",
+      "Rossiyadan kelgan ko'chmanchilarga yer, pul va kredit berildi, ular besh yil soliqdan ozod edi. Maqsad — o'lkada imperiyaga tayanch yaratish edi. Vaqf mulklari nazorati amaldorlarga o'tib, yangi vaqflar soliqdan ozod qilinmay qo'yildi. Natijada maktab va masjidlarning moddiy ahvoli yomonlashdi."
+     ],
+     "terms": [
+      [
+       "Vaqf",
+       "diniy va xayriya ishlariga ajratilgan mulk"
+      ],
+      [
+       "Volost",
+       "bir necha qishloqni birlashtirgan quyi hudud"
+      ],
+      [
+       "Uyezd",
+       "viloyat tarkibidagi hudud"
+      ]
+     ],
+     "dates": [
+      [
+       "1865-yil",
+       "Muvaqqat nizom"
+      ],
+      [
+       "1877-yil",
+       "Toshkent shahar Dumasi"
+      ],
+      [
+       "1886-yil",
+       "Turkistonni boshqarish haqidagi Nizom"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Harbiy gubernator faqat qo'shinni boshqargan.",
+       "answer": "Noto'g'ri",
+       "explain": "Fuqarolik hokimiyati ham unda edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkent Dumasida Eski shahar ko'pchilik o'ringa ega edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Faqat 21 deputat, Yangi shahar 48."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ko'chmanchilar besh yil soliqdan ozod qilingan.",
+       "answer": "To'g'ri",
+       "explain": "1886-yilgi Nizom davrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qozi va oqsoqollar mahalliy aholidan bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Quyi boshqaruv saqlab qolingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yangi Nizomni 1886-yilda kim tasdiqladi?",
+       "options": [
+        "Nikolay II",
+        "Kaufman",
+        "Aleksandr II",
+        "Aleksandr III"
+       ],
+       "answer": 3,
+       "explain": "Imperator."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zarafshon okrugi nimaga aylantirildi?",
+       "options": [
+        "Farg'ona viloyatiga",
+        "Yettisuv viloyatiga",
+        "Sirdaryo viloyatiga",
+        "Samarqand viloyatiga"
+       ],
+       "answer": 3,
+       "explain": "1886-yilgi Nizom bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkentda shahar Dumasi qachon joriy etildi?",
+       "options": [
+        "1865-yil",
+        "1892-yil",
+        "1905-yil",
+        "1877-yil"
+       ],
+       "answer": 3,
+       "explain": "\"Shahar nizomi\" asosida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vaqf mulklari nimaga xizmat qilgan?",
+       "options": [
+        "Masjid, maktab va madrasalarga",
+        "Qo'shinni qurollantirishga",
+        "Temiryo'l qurishga",
+        "Ko'chmanchilarga"
+       ],
+       "answer": 0,
+       "explain": "Xayriya mulki."
+      }
+     ],
+     "pages": "33–38",
+     "id": "10-uzb-4"
+    },
+    {
+     "n": 5,
+     "title": "Turkistonda Rossiya imperiyasiga qarshi milliy-ozodlik harakatlari",
+     "text": [
+      "## Norozilik sabablari",
+      "Arzon rus fabrika mollari ko'plab hunarmandlarni kasod qildi. Soliqlar, mehnat majburiyatlari va amaldorlar zo'ravonligi og'irlashdi. 1878-yilda Mingtepada Yetimxon, 1885-yilda Andijon atrofida Darvishxon boshchiligida qo'zg'olon ko'tarildi.",
+      "## Vabo isyoni",
+      "1892-yilda Toshkentga vabo yetib keldi. Ma'muriyat 12 qabristonni yopdi, chetda esa faqat bittasini ochdi, choralarni xalqqa tushuntirmadi. Odamlar bemorlar qasddan zaharlanmoqda degan mish-mishlarga ishondi. 24-iyunda olomon shahar boshlig'i Putinsev mahkamasiga bordi. U muzokara o'rniga kuch ishlatgach, odamlar uni kaltakladi. Isyonni kazaklar bostirdi. Bu voqea \"Toshotar\" deb ham ataladi. Shundan keyin ma'muriyatga yig'ilishlarni tarqatish, jarima solish va surgun qilish kabi keng huquqlar berildi.",
+      "## Andijon qo'zg'oloni",
+      "Farg'ona vodiysida yer kam, aholi zich edi, ustiga ustak 1891-yildan Rossiyadan ko'chmanchilar joylashtirildi, vaqf yerlari tortib olindi. 1898-yil mayda Muhammad Ali — Dukchi eshon boshchiligidagi qo'zg'olonchilar Andijon kazarmasiga tunda hujum qildi. Zamonaviy qurol oldida ular chekindi. Dukchi eshon va safdoshlari qatl etildi, ko'pchilik surgun qilindi, qishloqlar jazolandi. Dukchi eshon Mingtepada masjid, madrasa va oshxona qurib, kambag'allarga yordam bergani uchun xalq orasida obro'li edi.",
+      "## Ahamiyati",
+      "Qo'zg'olon yengilgan bo'lsa-da, xalq mustamlakachilikka ko'nikmaganini butun dunyoga ko'rsatdi. Hukumat esa shundan keyin o'lkada qo'shin sonini ko'paytirdi va diniy arboblar ustidan nazoratni kuchaytirdi."
+     ],
+     "terms": [
+      [
+       "Eshon",
+       "diniy rahnamo unvoni"
+      ],
+      [
+       "Dukchi",
+       "yigiruv charxining dukini yasovchi usta"
+      ]
+     ],
+     "dates": [
+      [
+       "1878-yil",
+       "Yetimxon qo'zg'oloni"
+      ],
+      [
+       "1892-yil 24-iyun",
+       "Vabo isyoni"
+      ],
+      [
+       "1898-yil",
+       "Andijon qo'zg'oloni"
+      ]
+     ],
+     "people": [
+      [
+       "Dukchi eshon",
+       "Andijon qo'zg'oloni rahbari"
+      ],
+      [
+       "S. Putinsev",
+       "Toshkent shahar boshlig'i"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Vabo isyoni Toshkentda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1892-yil 24-iyunda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Andijon qo'zg'oloniga Dukchi eshon rahbarlik qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Asl ismi Muhammad Ali."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ma'muriyat vabo choralarini xalqqa batafsil tushuntirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Tushuntirilmagani isyonga sabab bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Andijon qo'zg'olonidan so'ng mustamlaka hokimiyati ag'darilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Qo'zg'olon bostirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Andijon qo'zg'oloni qachon bo'lgan?",
+       "options": [
+        "1892-yil",
+        "1878-yil",
+        "1916-yil",
+        "1898-yil"
+       ],
+       "answer": 3,
+       "explain": "May oyida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Toshotar\" voqeasi qaysi kasallik bilan bog'liq?",
+       "options": [
+        "O'lat",
+        "Vabo",
+        "Chechak",
+        "Bezgak"
+       ],
+       "answer": 1,
+       "explain": "Afg'onistondan tarqalgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mingtepadagi qo'zg'olonga kim boshchilik qilgan?",
+       "options": [
+        "Po'latxon",
+        "Putinsev",
+        "Yetimxon",
+        "Korolkov"
+       ],
+       "answer": 2,
+       "explain": "1878-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hunarmandlar nega kasod bo'ldi?",
+       "options": [
+        "Arzon rus fabrika mollari ko'paygani uchun",
+        "Xomashyo tugagani uchun",
+        "Bozorlar yopilgani uchun",
+        "Ular frontga olingani uchun"
+       ],
+       "answer": 0,
+       "explain": "Raqobatga dosh berolmadi."
+      }
+     ],
+     "pages": "39–45",
+     "id": "10-uzb-5"
+    }
+   ]
+  },
+  {
+   "title": "II bob. XIX asr oxiri – XX asr boshlarida Turkiston, Buxoro va Xiva",
+   "topics": [
+    {
+     "n": 6,
+     "title": "Birinchi jahon urushining boshlanishi va uning Turkistonga ta'siri",
+     "text": [
+      "## Urush boshlanishi",
+      "1914-yilda Birinchi jahon urushi boshlandi. Rossiya Angliya va Fransiya bilan birga Antantada, Germaniya va Avstriya-Vengriyaga qarshi jang qildi. Urush jami 38 davlatni qamrab oldi. Turkiston jang maydonidan uzoq bo'lsa ham, imperiyaning xomashyo bazasi sifatida urushga tortildi.",
+      "## Safarbarlik",
+      "Turkistondan frontga dastlab faqat yevropalik aholi chaqirildi. Hukumat mahalliy aholiga ishonmagani uchun ularni qo'shinga olmadi, lekin urush og'irligi ularning ham yelkasiga tushdi. 1914-yilda o'lkada favqulodda muhofaza holati e'lon qilindi: tartibni buzganlar jarima to'lar yoki uch oygacha qamalardi.",
+      "## Iqtisodiy qiyinchilik",
+      "Harbiy xarajatlar uchun soliqlar oshirildi. Hukumat paxtaga qat'iy past narx belgiladi, boshqa mollar narxi esa tez ko'tarildi. Bu pul dehqonning xarajatini ham qoplamasdi. Non va boshqa oziq-ovqat qimmatlashdi, ko'p oila qarzga botdi. Aholidan ot, arava, kiyim-kechak va pul ham yig'ildi. Shunday sharoitda qashshoqlik va norozilik kundan kunga ortdi.",
+      "## Mardikorlik farmoni",
+      "Frontda talafot ko'paygach, istehkom qurish, yo'l tuzatish va yuk tashishga ishchi yetishmay qoldi. 1916-yil 25-iyunda podsho Turkiston, Sibir va Kavkazning mahalliy aholisidan 19 yoshdan 43 yoshgacha bo'lgan erkaklarni front ortidagi ishlarga olish haqida farmon chiqardi. Xalq ularni mardikor deb atadi. Dala ishlari qizigan paytda oilalar boquvchisiz qolishi katta g'azabga sabab bo'ldi."
+     ],
+     "terms": [
+      [
+       "Mardikor",
+       "front orti ishlariga majburan olingan ishchi"
+      ],
+      [
+       "Safarbarlik",
+       "aholini urush ehtiyojiga jalb qilish"
+      ]
+     ],
+     "dates": [
+      [
+       "1914-yil",
+       "Birinchi jahon urushi boshlandi"
+      ],
+      [
+       "1916-yil 25-iyun",
+       "mardikorlik farmoni"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1914-yilda Turkistonda favqulodda muhofaza holati e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Tartibni buzganlar jazolangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Paxta narxi urush yillarida dehqonga foydali bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Past qat'iy narx xarajatni ham qoplamagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mahalliy aholi 1914-yildan frontda jang qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular qo'shinga olinmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mardikorlar front ortidagi ishlarga olingan.",
+       "answer": "To'g'ri",
+       "explain": "Istehkom, yo'l, yuk tashish."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mardikorlik farmoni qachon chiqdi?",
+       "options": [
+        "1914-yil 1-avgust",
+        "1917-yil 2-mart",
+        "1916-yil 25-iyun",
+        "1915-yil 23-may"
+       ],
+       "answer": 2,
+       "explain": "Podsho Nikolay II farmoni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Farmon qaysi yoshdagi erkaklarga tegishli edi?",
+       "options": [
+        "19–43",
+        "16–30",
+        "21–35",
+        "18–60"
+       ],
+       "answer": 0,
+       "explain": "Mahalliy aholi vakillari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rossiya urushda qaysi ittifoqda edi?",
+       "options": [
+        "Uchlar ittifoqi",
+        "Bolqon ittifoqi",
+        "Betaraf edi",
+        "Antanta"
+       ],
+       "answer": 3,
+       "explain": "Angliya va Fransiya bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urushda nechta davlat qatnashgan?",
+       "options": [
+        "12",
+        "38",
+        "20",
+        "55"
+       ],
+       "answer": 1,
+       "explain": "Birinchi jahon urushi."
+      }
+     ],
+     "pages": "46–48",
+     "id": "10-uzb-6"
+    },
+    {
+     "n": 7,
+     "title": "Turkistonda 1916-yilgi qo'zg'olonning boshlanishi",
+     "text": [
+      "## Adolatsiz ro'yxatlar",
+      "Mardikorga olinadiganlar soni viloyatlarga taqsimlandi. Farg'onada har besh xonadondan bir kishi olinardi. Ro'yxatni mahalliy amaldorlar tuzdi: boylar pora berib o'g'lini olib qolar, kambag'alning esa yolg'iz boquvchisi ham yozilardi.",
+      "## Norozilikning yoyilishi",
+      "1916-yil iyulda Samarqand yaqinidagi Urgut va Dahbedda, Toshkentda va Farg'ona vodiysida odamlar mahkamalarga bostirib kirib, ro'yxatlarni yirtdi, amaldorlarni kaltakladi. Noroziliklarda ayollar ham faol qatnashdi: ular o'g'li va erini bermaslikka qasam ichishdi.",
+      "## Jizzax qo'zg'oloni",
+      "Eng katta qo'zg'olon Jizzaxda bo'ldi. Hunarmandlar oqsoqoldan ro'yxatni talab qildi, u esa odamlarni haqorat qildi. G'azablangan xalq ketmon va tayoq bilan Yangi shahar tomon yurdi, atrof qishloqlarga ham qo'zg'olon yoyildi, ma'muriy binolarga hujum qilindi. Jizzaxdagi harakatga Nazirxo'ja eshon yetakchilik qildi. Qo'zg'olonchilar temiryo'l va telegraf simlarini ham buzib, qo'shin kelishini to'xtatmoqchi bo'ldi.",
+      "## Bostirilishi",
+      "Turkistonda harbiy holat e'lon qilindi. Jazo otryadi to'p va pulemyot bilan Jizzaxga kirdi, qishloqlarga o't qo'ydi, aholini cho'lga haydadi. Rahbarlar qatl etildi yoki surgun qilindi, ekinzorlar nobud bo'ldi.",
+      "## Ahamiyati",
+      "Qo'zg'olonchilarning zamonaviy quroli, harbiy tajribasi va yagona markazi yo'q edi. Shunga qaramay, bu mustamlaka davridagi eng yirik chiqish bo'lib, hukumatni sarosimaga soldi va mardikorlikka olish shartlarini bir oz yumshatishga majbur qildi."
+     ],
+     "terms": [
+      [
+       "Harbiy holat",
+       "hokimiyat harbiylarga o'tadigan favqulodda tartib"
+      ],
+      [
+       "Jazo otryadi",
+       "qo'zg'olonni bostirishga yuborilgan qo'shin"
+      ]
+     ],
+     "dates": [
+      [
+       "1916-yil iyul",
+       "Jizzax qo'zg'oloni"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mardikorlik ro'yxatlari adolatli tuzilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Boylar pora berib qutulgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Eng yirik qo'zg'olon Jizzaxda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "U \"Jizzax fojiasi\" deb ham ataladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'zg'olondan keyin qishloqlarga o't qo'yilgan.",
+       "answer": "To'g'ri",
+       "explain": "Jazo otryadi tomonidan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'zg'olonchilar to'p va pulemyot bilan qurollangan edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularda ketmon va tayoqlar bor edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'zg'olon qaysi yilda bo'lgan?",
+       "options": [
+        "1898",
+        "1917",
+        "1916",
+        "1892"
+       ],
+       "answer": 2,
+       "explain": "Iyul oyida avj olgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Odamlar mahkamalarda nimani yo'q qildi?",
+       "options": [
+        "Soliq pullarini",
+        "Mardikorlar ro'yxatini",
+        "Maktab kitoblarini",
+        "Xaritalarni"
+       ],
+       "answer": 1,
+       "explain": "Norozilik belgisi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Farg'onada har necha xonadondan bir kishi olinardi?",
+       "options": [
+        "Ikki",
+        "O'n",
+        "Yigirma",
+        "Besh"
+       ],
+       "answer": 3,
+       "explain": "Darslik ma'lumoti."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mag'lubiyat sabablaridan biri qaysi?",
+       "options": [
+        "Xalq qatnashmagani",
+        "Yagona markaz va tajriba yo'qligi",
+        "Chet el aralashuvi",
+        "Qishning sovug'i"
+       ],
+       "answer": 1,
+       "explain": "Qurol ham teng emas edi."
+      }
+     ],
+     "pages": "49–52",
+     "id": "10-uzb-7"
+    },
+    {
+     "n": 8,
+     "title": "XIX asrning ikkinchi yarmi – XX asrning boshlarida Buxoro amirligi",
+     "text": [
+      "## Amirlik iqtisodiyoti",
+      "Rossiyaga qaram bo'lgan Buxoro ichki ishlarda o'z amirini saqlab qoldi. Aholining ko'pchiligi dehqonchilik bilan shug'ullanardi. Buxoro, Qarshi, Chorjo'y, Kitob va Shahrisabz savdo-hunarmandchilik markazlari edi. Buxoro gilami, zardo'zligi, kandakorligi va matolari chet elda ham xaridorgir edi. Amir Abdulahad va undan keyin Olimxon rus banklarida katta mablag' saqlar, qorako'l savdosidan foyda ko'rardi.",
+      "## Soliq zulmi va qo'zg'olonlar",
+      "Ko'plab soliqlar dehqon va hunarmandni qashshoqlashtirdi. 1885-yilda Baljuvonda mo'l hosil yig'ilgach, soliqchilar o'tgan kamhosil yillar uchun ham xiroj talab qildi. Dehqonlar qo'zg'oldi, lekin amir lashkari ularni yengib, rahbarlarini qatl etdi. 1888-yilda Ko'lobdagi chiqish ham bostirildi.",
+      "## Temiryo'l va Yangi Buxoro",
+      "1888-yilda amirlik hududidan temiryo'l o'tdi. Buxorodan 15 kilometrcha narida Yangi Buxoro — hozirgi Kogon shahri qurildi. U yerda Rossiya siyosiy agenti qarorgohi, davlat banki bo'limi, paxta tozalash zavodi va telefon aloqasi paydo bo'ldi. Amirlik Rossiya bozoriga bog'lanib qoldi. Shu tufayli paxta va qorako'l teri Rossiyaga tez tashiladigan, u yerdan fabrika mollari keladigan bo'ldi.",
+      "## Ta'lim",
+      "Boshlang'ich ta'limni maktablar, yuqori ta'limni madrasalar berardi. Buxoroda 350 ga yaqin an'anaviy maktab bor edi, ular masjidlar qoshida, vaqf va ota-onalar mablag'i hisobiga ishlardi. Qizlarni otinoyilar alohida o'qitardi. 1890-yillardan rus-tuzem maktablari ham ochildi."
+     ],
+     "terms": [
+      [
+       "Otinoyi",
+       "qizlarni o'qitgan ayol muallima"
+      ],
+      [
+       "Tranzit savdo",
+       "boshqa davlat hududi orqali o'tadigan savdo"
+      ],
+      [
+       "Kandakorlik",
+       "metallga naqsh o'yish san'ati"
+      ]
+     ],
+     "dates": [
+      [
+       "1885-yil",
+       "Baljuvon qo'zg'oloni"
+      ],
+      [
+       "1888-yil",
+       "temiryo'l va Ko'lob qo'zg'oloni"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Baljuvonda 1885-yilda dehqonlar qo'zg'olgan.",
+       "answer": "To'g'ri",
+       "explain": "O'tgan yillar xiroji ham talab qilingani uchun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yangi Buxoro — hozirgi Kogon.",
+       "answer": "To'g'ri",
+       "explain": "Temiryo'l stansiyasi atrofida qurilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buxoroda qizlar umuman o'qimagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularni otinoyilar o'qitgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Temiryo'l amirlikni Rossiya bozoridan uzib qo'ygan.",
+       "answer": "Noto'g'ri",
+       "explain": "Aksincha, bog'lagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amirlik hududidan temiryo'l qachon o'tdi?",
+       "options": [
+        "1868-yil",
+        "1888-yil",
+        "1905-yil",
+        "1920-yil"
+       ],
+       "answer": 1,
+       "explain": "Yangi Buxoro stansiyasi qurildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoroda taxminan nechta maktab bo'lgan?",
+       "options": [
+        "50",
+        "1000",
+        "350",
+        "18"
+       ],
+       "answer": 2,
+       "explain": "An'anaviy boshlang'ich maktablar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yangi Buxoroda kimning qarorgohi bor edi?",
+       "options": [
+        "Xiva xonining",
+        "Ingliz elchisining",
+        "General-gubernatorning",
+        "Rossiya siyosiy agentining"
+       ],
+       "answer": 3,
+       "explain": "U amirni nazorat qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1888-yilgi qo'zg'olon qayerda bo'lgan?",
+       "options": [
+        "Ko'lobda",
+        "Jizzaxda",
+        "Andijonda",
+        "Xivada"
+       ],
+       "answer": 0,
+       "explain": "Amir lashkari bostirgan."
+      }
+     ],
+     "pages": "53–57",
+     "id": "10-uzb-8"
+    },
+    {
+     "n": 9,
+     "title": "XIX asrning ikkinchi yarmi – XX asrning boshlarida Xiva xonligi",
+     "text": [
+      "## 1873-yildan keyingi ahvol",
+      "Xiva xonligi unumdor yerlarining bir qismidan ayrildi va Rossiyaga tovon to'lashi kerak edi. Xon xazinasi bo'shagani uchun eski soliqlar oshirildi, yangilari joriy etildi. Amudaryoning o'ng sohilida Rossiya ma'muriyati Amudaryo bo'limini tuzdi va Petroaleksandrovsk istehkomini qurdi.",
+      "## Dehqonchilik va hunarmandchilik",
+      "Asosiy ekin g'alla edi, Rossiya bilan savdo kuchaygach, paxta maydonlari kengaydi. Deyarli har qishloqda ko'nchi, etikchi, bo'zchi va juvozchi bor edi. Uylarda ip yigirilar, gilam va kigiz to'qilardi.",
+      "## Shaharlar",
+      "Savdo rivoji natijasida Xiva, Yangi Urganch, Qo'ng'irot, Toshhovuz va Gurlan o'sdi. Yangi Urganchda rus va mahalliy tadbirkorlarning idoralari, paxta tozalash korxonalari ishladi. Rus sarmoyasi mahalliy boylar bilan hamkorlik qilardi. Yangi Urganch xonlikning asosiy savdo darvozasiga aylandi.",
+      "## Qoraqalpoqlar",
+      "Xonlik tarkibidagi qoraqalpoq urug'larini xon tasdiqlagan biylar boshqarardi, barcha urug'lar ustidan beklarbegi turardi. Ular chorvachilik, dehqonchilik va baliqchilik bilan shug'ullandi, o'tov jihozlari, gilam va kashtasi bilan nom qozondi. Amudaryoning Rossiyaga o'tgan o'ng sohilida zulm kuchaygach, Bobo Go'klan boshchiligida qo'zg'olon ko'tarildi.",
+      "## Madaniy boyliklarning olib ketilishi",
+      "1873-yilda Kaufman Xiva saroy kutubxonasidan uch yuzga yaqin qo'lyozma va ko'plab nodir kitoblarni Peterburgga jo'natdi. Muhammad Rahimxon II esa qaramlik sharoitida ham adabiyot, musiqa va kitob bosishga homiylik qildi."
+     ],
+     "terms": [
+      [
+       "Biy",
+       "urug' boshlig'i va sudyasi"
+      ],
+      [
+       "Juvozchi",
+       "yog' chiqaruvchi usta"
+      ],
+      [
+       "Shayqalta",
+       "qoraqalpoqlarning choy solinadigan bezakli xaltasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1873-yil",
+       "Xiva Rossiyaga qaram bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad Rahimxon II",
+       "Xiva xoni, Feruz taxallusli shoir"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1873-yildan keyin Xivada soliqlar kamaygan.",
+       "answer": "Noto'g'ri",
+       "explain": "Tovon sabab oshirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qoraqalpoq urug'larini biylar boshqargan.",
+       "answer": "To'g'ri",
+       "explain": "Xon yorlig'i bilan tasdiqlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kaufman Xiva kutubxonasidan qo'lyozmalarni olib ketgan.",
+       "answer": "To'g'ri",
+       "explain": "Uch yuzga yaqin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yangi Urganch savdo markaziga aylangan.",
+       "answer": "To'g'ri",
+       "explain": "Unda rus va mahalliy firmalar ishlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xivada asosiy ekin qaysi edi?",
+       "options": [
+        "Choy",
+        "G'alla",
+        "Tamaki",
+        "Shakarqamish"
+       ],
+       "answer": 1,
+       "explain": "Paxta maydoni keyin kengaydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoraqalpoqlar qo'zg'oloniga kim boshchilik qildi?",
+       "options": [
+        "Bobo Go'klan",
+        "Junaydxon",
+        "Yetimxon",
+        "Berdaq"
+       ],
+       "answer": 0,
+       "explain": "Amudaryo o'ng sohilida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Barcha qoraqalpoq urug'lari ustidan turgan lavozim nima?",
+       "options": [
+        "Qo'shbegi",
+        "Beklarbegi",
+        "Mehtar",
+        "Mirob"
+       ],
+       "answer": 1,
+       "explain": "XIX asr ikkinchi yarmida joriy etilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xonlik nima uchun tovon to'lagan?",
+       "options": [
+        "Buxoro bilan urush sabab",
+        "Eron talabi bilan",
+        "Temiryo'l uchun",
+        "Gandimiyon shartnomasi sabab"
+       ],
+       "answer": 3,
+       "explain": "1873-yilgi mag'lubiyat."
+      }
+     ],
+     "pages": "58–61",
+     "id": "10-uzb-9"
+    },
+    {
+     "n": 10,
+     "title": "XIX asr ikkinchi yarmi – XX asr boshlarida qoraqalpoqlar madaniyati",
+     "text": [
+      "## Ta'lim",
+      "XIX asr oxirida qoraqalpoqlar yashaydigan yerlarda yuzlab maktab va bir necha madrasa bor edi. Eng kattalari Qoraqum eshon va Tosh madrasasi hisoblanardi. O'quvchilar avval arab tili grammatikasini, keyin diniy-huquqiy bilimlarni o'rganardi. Ba'zilar o'qishni Xiva va Buxoroda davom ettirardi.",
+      "## Mumtoz shoirlar",
+      "Kunxo'ja (1799–1880) oddiy ovul ahlining mehnatini kuyladi va adolatsizlikni qoraladi. Ajiniyoz (1824–1878) Xivadagi Sherg'ozixon madrasasida o'qigan, Zevar taxallusi bilan yozgan. \"Bo'zatov\" asarida u xalqining majburan ko'chishi iztirobini tasvirladi. Uning 100 ga yaqin she'ri bizgacha yetib kelgan. Ajiniyoz aytishuvlari ham xalq orasida mashhur bo'lgan.",
+      "## Berdaq",
+      "Berdaq (1827–1900) yigirma yoshidan she'r yozib, yarim asr ijod qildi. \"Xalq uchun\" she'rida u yaxshi inson el manfaati uchun yashashi kerakligini aytadi, zolim amaldorlarni tanqid qiladi. U qoraqalpoq adabiyotining asoschisi sanaladi. Uning tarixiy dostonlari xalqning kelib chiqishi va erk uchun kurashini yoritadi.",
+      "## Xalq og'zaki ijodi",
+      "To'y va bayramlar baxshilarsiz o'tmasdi. O'mirbek laqqi latifalari ochko'z va zolimlarni kulgi ostiga olardi. Eng mashhur doston — \"Qirq qiz\"da Guloyim va qirq dugonasi qal'a quradi, Sarkubni bosib olgan dushmanga qarshi jang qilib, asirlarni ozod etadi. Unga xorazmlik Arslon yordam beradi. Dostonning bosh g'oyasi — vatanga muhabbat va ayol jasorati."
+     ],
+     "terms": [
+      [
+       "Doston",
+       "qahramonlik haqidagi katta she'riy asar"
+      ],
+      [
+       "Baxshi",
+       "doston kuylovchi san'atkor"
+      ],
+      [
+       "Laqqi",
+       "hazilkash, so'zga chechan"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Kunxo'ja",
+       "shoir, 1799–1880"
+      ],
+      [
+       "Ajiniyoz",
+       "shoir, 1824–1878"
+      ],
+      [
+       "Berdaq",
+       "shoir, 1827–1900"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ajiniyoz Zevar taxallusi bilan yozgan.",
+       "answer": "To'g'ri",
+       "explain": "Sherg'ozixon madrasasida o'qigan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Qirq qiz\" dostonining bosh qahramoni Guloyim.",
+       "answer": "To'g'ri",
+       "explain": "Qirq dugonasi bilan vatanni himoya qiladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Berdaq XX asr o'rtalarida yashagan.",
+       "answer": "Noto'g'ri",
+       "explain": "1827–1900-yillarda yashagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'mirbek laqqi — tarixiy xon.",
+       "answer": "Noto'g'ri",
+       "explain": "U latifalar qahramoni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Xalq uchun\" she'rini kim yozgan?",
+       "options": [
+        "Berdaq",
+        "Ajiniyoz",
+        "Kunxo'ja",
+        "Furqat"
+       ],
+       "answer": 0,
+       "explain": "Qoraqalpoq adabiyoti asoschisi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Bo'zatov\" asari nima haqida?",
+       "options": [
+        "Baliq ovi",
+        "Madrasa hayoti",
+        "Xalqning ko'chish iztirobi",
+        "Xon saroyi to'yi"
+       ],
+       "answer": 2,
+       "explain": "Ajiniyoz asari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Guloyimga kim yordam beradi?",
+       "options": [
+        "Sarkub",
+        "O'mirbek",
+        "Qoraqum eshon",
+        "Arslon"
+       ],
+       "answer": 3,
+       "explain": "Xorazmlik bahodir."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoraqalpoqlarning yirik madrasasi qaysi?",
+       "options": [
+        "Ko'kaldosh",
+        "Sherdor",
+        "Mir Arab",
+        "Qoraqum eshon"
+       ],
+       "answer": 3,
+       "explain": "Berdaq ham shu yerda o'qigan."
+      }
+     ],
+     "pages": "62–65",
+     "id": "10-uzb-10"
+    },
+    {
+     "n": 11,
+     "title": "Turkistonda jadidchilik harakati",
+     "text": [
+      "## \"Jadid\" so'zi",
+      "\"Jadid\" arabcha \"yangi\" degani. XIX asr oxirida mustamlaka zulmi va qoloqlikni ko'rgan ziyolilar xalqni ma'rifat orqali uyg'otishga kirishdi. Ular o'zbek jamiyatidagi zararli odatlarni tanqid qilib, dunyoviy va diniy bilimni birga o'qitishni taklif etdi.",
+      "## G'aspirali ta'siri",
+      "Harakat g'oyalarini qrimtatar ma'rifatparvari Ismoil G'aspirali (1851–1914) yoydi. Uning \"Tarjimon\" gazetasi butun turkiy dunyoda o'qilardi. 1893-yilda u Toshkent, Samarqand va Buxoroga keldi.",
+      "## Yangi usul maktablari",
+      "Bu maktablarda bolalar harfni tovushi bilan tez o'rganar, sinflarga bo'linar, hisob, geografiya va tarix o'qirdi. 1898-yilda Qo'qonda Salohiddin domla, 1899-yilda Toshkentda Mannon qori maktab ochdi. Hukumat xavfsirab, 1909-yildan ruxsatnoma olishni majburiy qildi. Jadidlar darslik yozdi, gazeta chiqardi, kutubxona va teatr ochdi.",
+      "## Turkiston, Buxoro va Xiva jadidlari",
+      "Buxoroda mutaassib ulamolar va amir qarshiligi sabab sharoit eng og'ir edi, 1910-yildan harakat yashirin siyosiy tashkilot tusini oldi. Xivada bosh vazir Islomxo'ja boshchiligidagi o'ng oqim xon hokimiyatini saqlagan holda islohot qilishni, qozikalon Bobooxun Salimov boshchiligidagi so'l oqim esa xalqni siyosiy faollashtirishni istadi.",
+      "## Ikki bosqich",
+      "Jadidchilik avval ma'rifatparvarlik harakati edi, 1917-yilga kelib muxtoriyat va huquq uchun kurashuvchi siyosiy harakatga aylandi. Jadidlarning asosiy maqsadi milliy davlatchilikni tiklash va jamiyatni yangilash edi."
+     ],
+     "terms": [
+      [
+       "Jadidchilik",
+       "yangilanish va ma'rifat harakati"
+      ],
+      [
+       "Usuli jadid",
+       "tovush usulida o'qitadigan yangi maktab tartibi"
+      ],
+      [
+       "Mutaassib",
+       "eskilikka qattiq yopishgan odam"
+      ]
+     ],
+     "dates": [
+      [
+       "1893-yil",
+       "G'aspirali Turkistonda"
+      ],
+      [
+       "1909-yil",
+       "maktablarga ruxsatnoma joriy etildi"
+      ]
+     ],
+     "people": [
+      [
+       "Ismoil G'aspirali",
+       "jadidchilik asoschisi"
+      ],
+      [
+       "Islomxo'ja",
+       "Xiva bosh vaziri, islohotchi"
+      ],
+      [
+       "Bobooxun Salimov",
+       "Xiva jadidi, qozikalon"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Jadid\" so'zi \"yangi\" degan ma'noni bildiradi.",
+       "answer": "To'g'ri",
+       "explain": "Arabcha so'z."
+      },
+      {
+       "kind": "tf",
+       "prompt": "G'aspirali \"Tarjimon\" gazetasini chiqargan.",
+       "answer": "To'g'ri",
+       "explain": "U butun turkiy dunyoga tarqalgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mustamlaka hukumati jadid maktablarini qo'llab-quvvatlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "1909-yildan ruxsatnoma talab qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jadidchilik boshidan qurolli harakat bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ma'rifatparvarlikdan boshlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "G'aspirali Turkistonga qachon kelgan?",
+       "options": [
+        "1893-yil",
+        "1884-yil",
+        "1909-yil",
+        "1917-yil"
+       ],
+       "answer": 0,
+       "explain": "Toshkent, Samarqand va Buxoroda bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xiva jadidlarining o'ng oqimiga kim boshchilik qildi?",
+       "options": [
+        "Bobooxun Salimov",
+        "Fitrat",
+        "Behbudiy",
+        "Islomxo'ja"
+       ],
+       "answer": 3,
+       "explain": "Xonlikning bosh vaziri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jadidlar taraqqiyotning asosiy yo'li deb nimani bildi?",
+       "options": [
+        "Urushni",
+        "Ko'chishni",
+        "Ta'limni",
+        "Soliqni"
+       ],
+       "answer": 2,
+       "explain": "Ma'rifat orqali mustaqillik."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qayerda jadidlar sharoiti eng og'ir edi?",
+       "options": [
+        "Toshkentda",
+        "Samarqandda",
+        "Qo'qonda",
+        "Buxoroda"
+       ],
+       "answer": 3,
+       "explain": "Amir va mutaassiblar qarshiligi."
+      }
+     ],
+     "pages": "66–70",
+     "id": "10-uzb-11"
+    },
+    {
+     "n": 12,
+     "title": "Jadidchilik harakati namoyandalari va ularning faoliyati",
+     "text": [
+      "## Mahmudxo'ja Behbudiy",
+      "Samarqandlik Behbudiy (1875–1919) \"jadidlar otasi\" deb tan olinadi. U yangi maktab, \"Behbudiya\" kutubxonasi va nashriyot tashkil etdi, \"Padarkush\" dramasini yozdi. Uning \"Haq olinur, berilmas!\" shiori mashhur. 1913-yilda u \"Samarqand\" gazetasi va \"Oyina\" jurnalini chiqara boshladi.",
+      "## Munavvarqori va Avloniy",
+      "Munavvarqori Abdurashidxonov (1878–1931) Toshkentda yangi maktablar ochdi va \"Adibi avval\" darsligini yozdi. Abdulla Avloniy 1907-yilda \"Shuhrat\" gazetasini chiqardi, \"Turkiy guliston yoxud axloq\" kitobini yaratdi, \"Turon\" teatr truppasini tuzdi. 1914-yilda Toshkentda \"Sadoi Turkiston\" gazetasi nashr qilindi, Avloniy va Munavvarqori unga maqolalar yozdi.",
+      "## Boshqa namoyandalar",
+      "Farg'ona vodiysida Hamza, Ibrat va Cho'lpon, Buxoroda Fitrat, Sadriddin Ayniy va Fayzulla Xo'jayev, Xivada Polvonniyoz hoji Yusupov faollik ko'rsatdi. Ubaydullaxo'ja Asadullaxo'jayev birinchi o'zbek advokatlaridan bo'lib, Lev Tolstoy bilan xat yozishgan.",
+      "## Chet elda o'qitish",
+      "Buxoroda 1908-yilda tuzilgan \"Tarbiyai atfol\" (\"Bolalar tarbiyasi\") jamiyati 1911-yilda 15, 1912-yilda 30 talabani Turkiyaga yubordi. Andijonlik boy Mirkomil Mirmo'minboyev ta'limga katta mablag' ajratdi.",
+      "## Siyosatga o'tish",
+      "1917-yilgi fevral inqilobidan keyin jadidlar Dumada mahalliy aholiga adolatli o'rin, matbuot erkinligi va boshqaruv islohotini talab qildi. \"Sho'royi islomiya\" kabi tashkilotlar tuzildi. Ularning ko'pchiligi keyinchalik sovet qatag'oni qurboni bo'ldi."
+     ],
+     "terms": [
+      [
+       "Truppa",
+       "teatr jamoasi"
+      ],
+      [
+       "Delegat",
+       "vakil qilib yuborilgan shaxs"
+      ]
+     ],
+     "dates": [
+      [
+       "1907-yil",
+       "\"Shuhrat\" gazetasi"
+      ],
+      [
+       "1908-yil",
+       "\"Tarbiyai atfol\" jamiyati"
+      ]
+     ],
+     "people": [
+      [
+       "Mahmudxo'ja Behbudiy",
+       "jadidlar yo'lboshchisi, 1875–1919"
+      ],
+      [
+       "Munavvarqori Abdurashidxonov",
+       "Toshkent jadidlari rahbari"
+      ],
+      [
+       "Abdulla Avloniy",
+       "muallim, shoir, teatr tashkilotchisi"
+      ],
+      [
+       "Mirkomil Mirmo'minboyev",
+       "ta'limga homiylik qilgan boy"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Padarkush\" muallifi — Behbudiy.",
+       "answer": "To'g'ri",
+       "explain": "Birinchi o'zbek dramalaridan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Tarbiyai atfol\" talabalarni Turkiyaga yuborgan.",
+       "answer": "To'g'ri",
+       "explain": "1911 va 1912-yillarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Avloniy Buxoro amiri saroyida xizmat qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Toshkentda muallim va muharrir bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jadidlar 1917-yildan keyin siyosatdan chetda qolgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular siyosiy talablar bilan chiqqan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Turkiy guliston yoxud axloq\" muallifi kim?",
+       "options": [
+        "Munavvarqori",
+        "Fitrat",
+        "Hamza",
+        "Abdulla Avloniy"
+       ],
+       "answer": 3,
+       "explain": "Axloq darsligi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Adibi avval\" darsligini kim yozgan?",
+       "options": [
+        "Behbudiy",
+        "Munavvarqori Abdurashidxonov",
+        "Cho'lpon",
+        "Ayniy"
+       ],
+       "answer": 1,
+       "explain": "Boshlang'ich maktab uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lev Tolstoy bilan kim yozishgan?",
+       "options": [
+        "Mirkomilboy",
+        "Polvonniyoz hoji",
+        "Salohiddin domla",
+        "Ubaydullaxo'ja Asadullaxo'jayev"
+       ],
+       "answer": 3,
+       "explain": "Birinchi o'zbek advokatlaridan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Shuhrat\" gazetasi qachon chiqqan?",
+       "options": [
+        "1893-yil",
+        "1917-yil",
+        "1907-yil",
+        "1924-yil"
+       ],
+       "answer": 2,
+       "explain": "Avloniy tashkil etgan."
+      }
+     ],
+     "pages": "71–79",
+     "id": "10-uzb-12"
+    },
+    {
+     "n": 13,
+     "title": "Turkistonda ilm-fan va madaniyat",
+     "text": [
+      "## Ilmiy muassasalar",
+      "1870-yilda Toshkentda xalq kutubxonasi, 1876-yilda muzey ochildi. Rus olimlari Semyonov-Tyanshanskiy va Seversev Tyanshan va Pomirni o'rgandi. Imperiya bunda avvalo o'lka boyliklaridan foydalanishni ko'zlagan edi. 1908-yilda Samarqandda Ulug'bek rasadxonasining qoldiqlari topildi. Mulla Olim Mahdum hoji \"Tarixi Turkiston\" asarini o'zbek tilida bosmadan chiqardi.",
+      "## Adabiyot",
+      "Muqimiy, Furqat, Zavqiy va Avaz O'tar hajviya va lirikasida zulm va nohaqlikni qoraladi. Anbar otin ayollar huquqsizligi haqida yozdi. Abdulla Qodiriy va boshqa jadidlar o'zbek nasriga asos soldi. Furqat gazetalarda maqola chiqarib, o'zbek publitsistikasiga ham hissa qo'shdi.",
+      "## Teatr va kino",
+      "1914-yilda Toshkentda \"Turon\" truppasi Behbudiyning \"Padarkush\" dramasini sahnalashtirdi. Behbudiy teatrni \"ibratxona\" deb atagan edi. Xivalik Xudoybergan Devonov birinchi o'zbek fotografi va kinooperatori bo'ldi, unga Muhammad Rahimxon II homiylik qildi.",
+      "## Musiqa, me'morchilik, tibbiyot",
+      "Maqom san'ati ustoz-shogird an'anasida saqlandi, Xorazm maqomlari xon farmoni bilan himoyaga olindi. Buxorodagi Sitorai Mohi Xosa saroyida usta Shirin Murodov ganch naqshlarida Sharq va Yevropa uslublarini uyg'unlashtirdi. Xalqni an'anaviy tabib, siniqchi va doyalar davolardi. 1912-yilda Qo'qonda ilk futbol jamoasi tuzildi. Miniatyura, xattotlik va kitob bezash san'ati Buxoro hamda Xivada davom etdi. Shu davrda ochilgan rus kasalxonalari kam bo'lib, asosan yangi shaharlarda joylashgan edi."
+     ],
+     "terms": [
+      [
+       "Maqom",
+       "Sharq mumtoz musiqa turkumi"
+      ],
+      [
+       "Ganchkor",
+       "ganchga naqsh o'yuvchi usta"
+      ],
+      [
+       "Hajviya",
+       "kamchilikni kulgi bilan fosh etuvchi asar"
+      ]
+     ],
+     "dates": [
+      [
+       "1876-yil",
+       "Turkiston muzeyi"
+      ],
+      [
+       "1908-yil",
+       "Ulug'bek rasadxonasi topildi"
+      ]
+     ],
+     "people": [
+      [
+       "Muqimiy va Furqat",
+       "demokrat shoirlar"
+      ],
+      [
+       "Anbar otin",
+       "ayollar huquqini kuylagan shoira"
+      ],
+      [
+       "Xudoybergan Devonov",
+       "fotograf va kinooperator"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ulug'bek rasadxonasi qoldiqlari 1908-yilda topilgan.",
+       "answer": "To'g'ri",
+       "explain": "Samarqandda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xudoybergan Devonov birinchi o'zbek fotografi.",
+       "answer": "To'g'ri",
+       "explain": "Xivada yashagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Anbar otin me'mor bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U shoira."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rus olimlarining tadqiqoti faqat xalq manfaati uchun edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Boyliklardan foydalanish ko'zlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Tarixi Turkiston\" muallifi kim?",
+       "options": [
+        "Mulla Olim Mahdum hoji",
+        "Muqimiy",
+        "Ahmad Donish",
+        "Behbudiy"
+       ],
+       "answer": 0,
+       "explain": "O'zbek tilida bosilgan tarix kitobi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sitorai Mohi Xosada qaysi usta ishlagan?",
+       "options": [
+        "Xudoybergan Devonov",
+        "Avaz O'tar",
+        "Shirin Murodov",
+        "Zavqiy"
+       ],
+       "answer": 2,
+       "explain": "Ganchkor usta."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Padarkush\"ni qaysi truppa qo'ydi?",
+       "options": [
+        "Shuhrat",
+        "Tarjimon",
+        "Turon",
+        "Kolizey"
+       ],
+       "answer": 2,
+       "explain": "Toshkentda, 1914-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'qonda 1912-yilda nima tuzildi?",
+       "options": [
+        "Universitet",
+        "Rasadxona",
+        "Duma",
+        "Futbol jamoasi"
+       ],
+       "answer": 3,
+       "explain": "Birinchi o'zbek jamoasi."
+      }
+     ],
+     "pages": "80–89",
+     "id": "10-uzb-13"
+    }
+   ]
+  },
+  {
+   "title": "III bob. 1917–1924-yillarda Turkiston, Buxoro va Xorazm",
+   "topics": [
+    {
+     "n": 14,
+     "title": "Turkiston o'lkasi 1917-yil fevral–oktyabr oralig'ida",
+     "text": [
+      "## Fevral inqilobi",
+      "1917-yil fevralda Petrogradda inqilob bo'lib, 15-martda (eski hisobda 2-mart) Nikolay II taxtdan voz kechdi. Hokimiyat Muvaqqat hukumatga o'tdi. Turkiston xalqi bundan tenglik va muxtoriyat kutdi.",
+      "## Uch hokimiyat",
+      "O'lkada uch kuch paydo bo'ldi: Muvaqqat hukumatning Turkiston komiteti, yevropalik ishchi va askarlarning Sovetlari hamda musulmon tashkilotlari birlashgan Milliy Markaz. Amalda hokimiyatlar bir-biri bilan raqobat qildi, aholining non va yer muammosi hal bo'lmadi.",
+      "## Milliy tashkilotlar",
+      "1917-yil martda Munavvarqori boshchiligida \"Sho'royi islomiya\" tuzildi. Iyunda undan ulamolarning \"Sho'royi ulamo\" jamiyati ajralib chiqdi, yozda \"Turk adami markaziyat\" — federalistlar partiyasi ham shakllandi. Aprelda Toshkentda o'tgan Butunturkiston musulmonlarining I qurultoyi mustamlakachilikni tugatish, tortib olingan yerlarni qaytarish haqida qaror qabul qildi. Unga 150 ga yaqin vakil keldi. Behbudiyning \"Haq olinur, berilmas!\" shiori harakatning chaqirig'iga aylandi. Kuzda o'tgan qurultoyda islomiy va ulamochi guruhlar o'rtasidagi kelishmovchilik esa milliy kuchlarni zaiflashtirdi.",
+      "## Oktabr to'ntarishi",
+      "Urush, ochlik va Muvaqqat hukumatning sustligidan foydalangan bolsheviklar 25-oktabrda Petrogradda hokimiyatni egalladi. 1-noyabrda ular Toshkentda ham g'alaba qildi. Yangi hukumat tarkibiga mahalliy aholi vakillari kiritilmadi. Fitrat bolshevizmni \"yangi balo\" deb atagan edi."
+     ],
+     "terms": [
+      [
+       "Federalizm",
+       "teng huquqli qismlardan iborat davlat g'oyasi"
+      ],
+      [
+       "Qurultoy",
+       "vakillar yig'ini"
+      ],
+      [
+       "Bolsheviklar",
+       "Lenin boshchiligidagi partiya"
+      ]
+     ],
+     "dates": [
+      [
+       "1917-yil mart",
+       "\"Sho'royi islomiya\" tuzildi"
+      ],
+      [
+       "1917-yil 1-noyabr",
+       "Toshkentda sovet hokimiyati"
+      ]
+     ],
+     "people": [
+      [
+       "Munavvarqori Abdurashidxonov",
+       "\"Sho'royi islomiya\" rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Sho'royi islomiya\"ga Munavvarqori rahbarlik qilgan.",
+       "answer": "To'g'ri",
+       "explain": "1917-yil martda tuzilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkistonda ikki emas, uch hokimiyat paydo bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Komitet, Sovetlar va Milliy Markaz."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkentdagi sovet hukumatiga ko'p mahalliy vakil kirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular kiritilmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Sho'royi ulamo\" bolsheviklar partiyasi edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ulamolar jamiyati edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Haq olinur, berilmas!\" shiori kimniki?",
+       "options": [
+        "Lenin",
+        "Kobozev",
+        "Behbudiy",
+        "Frunze"
+       ],
+       "answer": 2,
+       "explain": "Jadidlar yo'lboshchisi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkentda sovet hokimiyati qachon o'rnatildi?",
+       "options": [
+        "1917-yil 25-oktabr",
+        "1917-yil 1-noyabr",
+        "1918-yil 30-aprel",
+        "1917-yil 15-mart"
+       ],
+       "answer": 1,
+       "explain": "Petrograddan bir hafta keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "I qurultoyga qancha vakil keldi?",
+       "options": [
+        "30",
+        "150 ga yaqin",
+        "1000",
+        "72"
+       ],
+       "answer": 1,
+       "explain": "1917-yil aprelda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nikolay II dan keyin hokimiyat kimga o'tdi?",
+       "options": [
+        "Bolsheviklarga",
+        "Dumaga butunlay",
+        "Muvaqqat hukumatga",
+        "Kaufmanga"
+       ],
+       "answer": 2,
+       "explain": "1917-yil mart."
+      }
+     ],
+     "pages": "90–92",
+     "id": "10-uzb-14"
+    },
+    {
+     "n": 15,
+     "title": "Yosh buxoroliklar faoliyati va Buxoro amirligining tugatilishi",
+     "text": [
+      "## Yosh buxoroliklar",
+      "1910-yildan Buxoro jadidlari siyosiy tashkilotga birlasha boshladi. Abduvohid Burhonov, Usmon Xo'ja, Fitrat, Fayzulla Xo'jayev va Sadriddin Ayniy kabi yosh buxoroliklar mutlaq hokimiyatni konstitutsiya bilan cheklash, soliqlarni tartibga solish, maktab va milliy armiya tuzishni istadi. Ular yashirin maktab va \"Tarbiyai atfol\" jamiyati orqali yoshlarni tarbiyaladi.",
+      "## 1917-yil farmoni va namoyish",
+      "1910-yilda taxtga Sayid Olimxon o'tirdi. Fevral inqilobidan keyin u bosim ostida islohotlar farmonini e'lon qildi: adolatli sud, qat'iy soliq, amaldorlarga maosh va bosmaxona va'da qilindi. 8-aprelda jadidlar farmonni qo'llab namoyishga chiqdi, ammo amir sarbozlari uni tarqatdi, ko'plarni hibsga oldi. Omon qolganlar Turkistonga qochdi. 1918-yil martda yosh buxoroliklar Toshkentdagi Kolesov qo'shini bilan hujum qilib, muvaffaqiyatsizlikka uchradi. Shundan keyin jadidlarga qarshi qatag'on avj oldi.",
+      "## Amirlikning ag'darilishi",
+      "1920-yilda Fayzulla Xo'jayev boshchiligidagi so'l qanot bolsheviklar bilan birlashdi. Avgust oxirida Chorjo'yda qo'zg'olon uyushtirilib, \"yordam\" bahonasida Frunze boshchiligidagi qizil armiya Buxoroga hujum qildi. Shahar aviatsiya va to'plardan bombardimon qilindi, qadimiy obidalar yondi. 2-sentabrda Buxoro egallandi, amir avval Sharqiy Buxoroga, keyin Afg'onistonga ketdi.",
+      "## BXSR",
+      "1920-yil 6-oktabrda Buxoro Xalq Sovet Respublikasi e'lon qilindi. Hukumat — Xalq Nozirlar Kengashini Fayzulla Xo'jayev boshqardi."
+     ],
+     "terms": [
+      [
+       "Konstitutsiyaviy monarxiya",
+       "hukmdor hokimiyati qonun bilan cheklangan tuzum"
+      ],
+      [
+       "Nozir",
+       "vazir"
+      ]
+     ],
+     "dates": [
+      [
+       "1917-yil 8-aprel",
+       "jadidlar namoyishi"
+      ],
+      [
+       "1920-yil 2-sentabr",
+       "Buxoro egallandi"
+      ],
+      [
+       "1920-yil 6-oktabr",
+       "BXSR"
+      ]
+     ],
+     "people": [
+      [
+       "Sayid Olimxon",
+       "so'nggi amir"
+      ],
+      [
+       "Fayzulla Xo'jayev",
+       "yosh buxorolik, BXSR rahbari"
+      ],
+      [
+       "Abdurauf Fitrat",
+       "adib, yosh buxorolik"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Buxoro 1920-yil 2-sentabrda egallangan.",
+       "answer": "To'g'ri",
+       "explain": "Qizil armiya hujumi natijasida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir 8-aprel namoyishini qo'llab-quvvatlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Sarbozlari uni tarqatgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "BXSR hukumatini Fayzulla Xo'jayev boshqargan.",
+       "answer": "To'g'ri",
+       "explain": "Xalq Nozirlar Kengashi raisi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yosh buxoroliklar mutlaq monarxiyani himoya qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni cheklashni istagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoroning so'nggi amiri kim?",
+       "options": [
+        "Abdulahad",
+        "Muzaffar",
+        "Sayid Olimxon",
+        "Nasrullo"
+       ],
+       "answer": 2,
+       "explain": "1910–1920-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoro hujumiga kim qo'mondonlik qildi?",
+       "options": [
+        "Frunze",
+        "Skobelev",
+        "Kaufman",
+        "Kobozev"
+       ],
+       "answer": 0,
+       "explain": "Turkiston fronti qo'mondoni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "BXSR qachon e'lon qilindi?",
+       "options": [
+        "1920-yil 6-oktabr",
+        "1917-yil 8-aprel",
+        "1924-yil 27-oktabr",
+        "1918-yil 30-aprel"
+       ],
+       "answer": 0,
+       "explain": "I qurultoyda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amir oxir-oqibat qayerga ketdi?",
+       "options": [
+        "Eronga",
+        "Afg'onistonga",
+        "Turkiyaga",
+        "Xitoyga"
+       ],
+       "answer": 1,
+       "explain": "Avval Sharqiy Buxoroga chekingan."
+      }
+     ],
+     "pages": "93–98",
+     "id": "10-uzb-15"
+    },
+    {
+     "n": 16,
+     "title": "Xiva xonligining tugatilishi",
+     "text": [
+      "## Yosh xivaliklar va manifest",
+      "1910-yilda taxtga o'tirgan Asfandiyorxon davrida soliqlar va turkman-o'zbek nizolari kuchaydi. 1917-yil 5-aprelda Polvonniyoz Yusupov va Husaynbek Matmurodov boshchiligidagi yosh xivaliklar xonga manifestni imzolatdi. Xonlik konstitutsiyaviy monarxiya bo'lishi, xon hokimiyati Majlis bilan cheklanishi kerak edi. Bosh vazir Islomxo'ja bu vaqtga kelib, 1913-yilda, o'ldirilgan, islohotlar to'xtab qolgan edi.",
+      "## To'ntarish",
+      "26-aprelda ochilgan Majlisda o'zbek va turkman vakillari qatnashdi. Ikki oydan so'ng xon tarafdorlari Majlisni tarqatdi, jadidlarning bir qismi qamaldi, bir qismi o'ldirildi. Manifest matbuot va yig'ilish erkinligini, maktablar ochishni ham va'da qilgan edi.",
+      "## Junaydxon hukmronligi",
+      "Bolsheviklardan qo'rqqan Asfandiyorxon turkman sardori Junaydxonni qo'shin qo'mondoni qildi. 1918-yil kuzida Junaydxon xonni Nurullaboy saroyida o'ldirtirdi va taxtga uning qarindoshi Sayid Abdullani o'tqazdi. Amaldagi hokimiyat Junaydxonda edi. U Toshkentdagi sovet hukumati bilan ham bir necha bor to'qnashdi.",
+      "## Xonlikning tugatilishi",
+      "1920-yil boshida qizil armiya yosh xivaliklarni qo'llash bahonasida Xivaga kirdi. 2-fevralda Sayid Abdulla taxtdan voz kechdi. 27–30-aprelda Butunxorazm xalq qurultoyi Xorazm Xalq Sovet Respublikasi tuzilganini e'lon qildi, konstitutsiya qabul qilib, 15 kishilik hukumat sayladi. Uning raisi Polvonniyoz Yusupov bo'ldi. Respublika rasman mustaqil edi, amalda esa Moskva nazoratida qoldi."
+     ],
+     "terms": [
+      [
+       "Manifest",
+       "hukmdorning tantanali bayonoti"
+      ],
+      [
+       "Majlis",
+       "vakillar palatasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1917-yil 5-aprel",
+       "manifest imzolandi"
+      ],
+      [
+       "1920-yil 2-fevral",
+       "xon taxtdan voz kechdi"
+      ],
+      [
+       "1920-yil 27–30-aprel",
+       "XXSR tuzildi"
+      ]
+     ],
+     "people": [
+      [
+       "Asfandiyorxon",
+       "Xiva xoni, 1910–1918"
+      ],
+      [
+       "Junaydxon",
+       "turkman sardori"
+      ],
+      [
+       "Polvonniyoz Yusupov",
+       "yosh xivaliklar yetakchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Asfandiyorxon 1917-yilda manifestni imzolagan.",
+       "answer": "To'g'ri",
+       "explain": "Yosh xivaliklar talabi bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Junaydxon Asfandiyorxonni himoya qilib halok bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U xonni o'ldirtirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "XXSR 1920-yilda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "Aprel qurultoyida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Majlis ko'p yil ishlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ikki oydan so'ng tarqatilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "XXSR hukumatining birinchi raisi kim?",
+       "options": [
+        "Junaydxon",
+        "Polvonniyoz Yusupov",
+        "Islomxo'ja",
+        "Sayid Abdulla"
+       ],
+       "answer": 1,
+       "explain": "Yosh xivaliklar rahbari."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "So'nggi Xiva xoni kim?",
+       "options": [
+        "Asfandiyorxon",
+        "Muhammad Rahimxon II",
+        "Sayid Abdulla",
+        "Sayid Olimxon"
+       ],
+       "answer": 2,
+       "explain": "1920-yilda taxtdan voz kechgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Asfandiyorxon qaysi saroyda o'ldirilgan?",
+       "options": [
+        "Sitorai Mohi Xosa",
+        "Tosh hovli",
+        "Ark",
+        "Nurullaboy"
+       ],
+       "answer": 3,
+       "explain": "1918-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Manifest Xivani qanday davlatga aylantirishi kerak edi?",
+       "options": [
+        "Sovet respublikasiga",
+        "Konstitutsiyaviy monarxiyaga",
+        "Rossiya viloyatiga",
+        "Mutlaq monarxiyaga"
+       ],
+       "answer": 1,
+       "explain": "Majlis xonni cheklardi."
+      }
+     ],
+     "pages": "99–101",
+     "id": "10-uzb-16"
+    },
+    {
+     "n": 17,
+     "title": "Turkiston muxtoriyati",
+     "text": [
+      "## Qo'qon qurultoyi",
+      "Toshkentdagi sovet hukumati mahalliy aholiga o'rin bermagach, 1917-yil 26–28-noyabrda Qo'qonda Butunturkiston musulmonlarining IV favqulodda qurultoyi to'plandi. 27-noyabrda o'lka Rossiya Federativ Respublikasi tarkibida hududiy muxtor deb e'lon qilindi va Turkiston Muxtoriyati deb nomlandi.",
+      "## Hukumat",
+      "Uni avval Muhammadjon Tinishboyev, keyin Mustafo Cho'qay boshqardi. Hokimiyat Ta'sis majlisi chaqirilguncha Muvaqqat kengash va Milliy majlisda edi. Yevropalik aholi uchun ham o'rinlar ajratildi. Bu Turkistondagi ilk demokratik hukumat edi. Muxtoriyat o'zining gazetasini chiqardi, 1918-yil mart oyiga Ta'sis majlisini chaqirishni rejalashtirdi.",
+      "## Xalq munosabati",
+      "Fitrat 27-noyabrni \"Milliy laylatulqadrimiz\" deb atadi, Behbudiy, Cho'lpon va Hamza muxtoriyatni olqishladi. Ko'p shaharda minglab kishilik namoyishlar bo'ldi.",
+      "## Tor-mor etilishi",
+      "Muxtoriyatning qo'shini va mablag'i kam edi. 1918-yil yanvarda Orenburg yo'li ochilib, Toshkentga qurol kelgach, bolsheviklar uni kuch bilan tugatishga qaror qildi. Fevralda qizil gvardiya va yollangan to'dalar Qo'qonni to'pga tutdi, shahar yondi, minglab tinch aholi qirildi. 22-fevralda bolsheviklar tayyorlagan \"tinchlik shartnomasi\" imzolandi. Hukumat a'zolarining bir qismi qamoqqa olindi, Mustafo Cho'qay esa qochib qutuldi va keyin muhojirlikda yashadi.",
+      "## Ahamiyati",
+      "72 kun yashagan muxtoriyat mustaqillik g'oyasini xalq xotirasida qoldirdi va qurolli kurashga turtki berdi."
+     ],
+     "terms": [
+      [
+       "Muxtoriyat",
+       "ichki ishlarda o'zini o'zi boshqarish"
+      ],
+      [
+       "Ta'sis majlisi",
+       "davlat tuzumini belgilaydigan saylangan yig'in"
+      ]
+     ],
+     "dates": [
+      [
+       "1917-yil 27-noyabr",
+       "Turkiston Muxtoriyati e'lon qilindi"
+      ],
+      [
+       "1918-yil fevral",
+       "Muxtoriyat tor-mor etildi"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammadjon Tinishboyev",
+       "hukumatning birinchi rahbari"
+      ],
+      [
+       "Mustafo Cho'qay",
+       "hukumat rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Turkiston Muxtoriyati Qo'qonda e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "1917-yil 27-noyabrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muxtoriyat faqat musulmonlarga o'rin bergan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yevropaliklar uchun ham o'rin ajratgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "U 72 kun yashagan.",
+       "answer": "To'g'ri",
+       "explain": "Keyin qurol bilan tugatilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muxtoriyat kuchli armiyaga ega edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Qo'shini va mablag'i kam edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Muxtoriyat hukumatini keyin kim boshqardi?",
+       "options": [
+        "Fayzulla Xo'jayev",
+        "Ivan Tobolin",
+        "Mustafo Cho'qay",
+        "Madaminbek"
+       ],
+       "answer": 2,
+       "explain": "Birinchi rahbar — Tinishboyev."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fitrat 27-noyabrni nima deb atadi?",
+       "options": [
+        "Qora kun",
+        "Milliy laylatulqadrimiz",
+        "Yangi balo",
+        "Ibratxona"
+       ],
+       "answer": 1,
+       "explain": "Muxtoriyat e'lon qilingan tun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'qondagi qirg'in qachon bo'lgan?",
+       "options": [
+        "1917-yil noyabr",
+        "1918-yil fevral",
+        "1920-yil sentabr",
+        "1916-yil iyul"
+       ],
+       "answer": 1,
+       "explain": "Qizil gvardiya hujumi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bolsheviklar nimadan so'ng kuchaydi?",
+       "options": [
+        "Buxoro yordam bergach",
+        "Ochlik tugagach",
+        "Orenburg yo'li ochilgach",
+        "Amir qo'shilgach"
+       ],
+       "answer": 2,
+       "explain": "Toshkentga qurol keldi."
+      }
+     ],
+     "pages": "102–104",
+     "id": "10-uzb-17"
+    },
+    {
+     "n": 18,
+     "title": "Turkiston o'lkasida sovet hokimiyati boshqaruv tizimining o'rnatilishi",
+     "text": [
+      "## Turkiston ASSR",
+      "1918-yil 30-aprelda Toshkentda Sovetlar syezdi RSFSR tarkibida Turkiston avtonom respublikasini e'lon qildi. Unga Buxoro va Xivadan tashqari butun o'lka kirdi. Markaziy Ijroiya Komiteti va Xalq Komissarlari Soveti tuzildi. Ammo asosiy qarorlar Moskvadan kelgan komissar Kobozev, so'ng Turkiston komissiyasi roziligi bilan qabul qilinardi. Respublikaning 1918-yil oktabrda konstitutsiyasi ham qabul qilindi.",
+      "## \"Harbiy kommunizm\"",
+      "1918–1920-yillarda barcha korxona, bank, temiryo'l va bosmaxonalar davlatga olindi, bozor taqiqlandi. Dehqonning ortiqcha hosili razvyorstka bo'yicha tortib olindi, aholi majburiy mehnatga jalb qilindi. O'lkada ochlik bo'lsa-da, oziq-ovqat Rossiyaga tashib ketildi. 1917–1919-yillardagi ocharchilikda yuz minglab odam nobud bo'ldi.",
+      "## Yangi iqtisodiy siyosat",
+      "1921-yilda hukumat chekinishga majbur bo'lib, NEP — yangi iqtisodiy siyosatni joriy etdi. Razvyorstka o'rniga oziq-ovqat solig'i belgilandi, dehqon ortiqchasini bozorda sota oladigan bo'ldi, mayda xususiy korxona va savdo tiklandi. Bu choralar xo'jalikni asta-sekin tikladi.",
+      "## Yer-suv islohoti",
+      "1921–1922-yillarda Yettisuv, Sirdaryo, Farg'ona va Samarqand viloyatlarida yirik yer egaligi cheklandi, yerning bir qismi kambag'al dehqonlarga berildi. Vaqf yerlari ham tugatila boshlandi. Lekin tortib olingan 1,7 million desyatinadan mahalliy aholiga faqat 600 ming desyatina yetib bordi."
+     ],
+     "terms": [
+      [
+       "Razvyorstka",
+       "oziq-ovqatni majburiy olish tartibi"
+      ],
+      [
+       "NEP",
+       "bozorga qisman yo'l bergan yangi iqtisodiy siyosat"
+      ],
+      [
+       "Desyatina",
+       "taxminan 1,09 gektar"
+      ]
+     ],
+     "dates": [
+      [
+       "1918-yil 30-aprel",
+       "Turkiston ASSR"
+      ],
+      [
+       "1921-yil",
+       "NEP joriy etildi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Turkiston ASSR RSFSR tarkibida edi.",
+       "answer": "To'g'ri",
+       "explain": "1918-yil 30-aprelda e'lon qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Harbiy kommunizm\" davrida bozor erkin bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Xususiy savdo taqiqlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "NEP davrida dehqon ortiqcha mahsulotini sota olgan.",
+       "answer": "To'g'ri",
+       "explain": "Razvyorstka soliq bilan almashtirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkiston ASSR barcha masalalarni mustaqil hal qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Moskva nazorati ostida edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Harbiy kommunizm\" qaysi yillarda bo'lgan?",
+       "options": [
+        "1921–1925",
+        "1914–1916",
+        "1929–1933",
+        "1918–1920"
+       ],
+       "answer": 3,
+       "explain": "Undan keyin NEP joriy etildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Razvyorstka nima?",
+       "options": [
+        "Yer taqsimlash",
+        "Maktab ochish",
+        "Ortiqcha hosilni majburan olish",
+        "Bank krediti"
+       ],
+       "answer": 2,
+       "explain": "Dehqonlarni qashshoqlashtirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Moskva Turkistonga kimni favqulodda komissar qildi?",
+       "options": [
+        "Kaufman",
+        "Madaminbek",
+        "Kobozev",
+        "Cho'qay"
+       ],
+       "answer": 2,
+       "explain": "1918-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "NEP qachon boshlandi?",
+       "options": [
+        "1917-yil",
+        "1918-yil",
+        "1921-yil",
+        "1925-yil"
+       ],
+       "answer": 2,
+       "explain": "Yangi iqtisodiy siyosat."
+      }
+     ],
+     "pages": "105–108",
+     "id": "10-uzb-18"
+    },
+    {
+     "n": 19,
+     "title": "Turkiston ASSR, BXSR va XXSRda sovet hokimiyatiga qarshi qurolli harakatlar",
+     "text": [
+      "## Kurashning boshlanishi",
+      "Turkiston Muxtoriyati yo'q qilingach, 1918-yil fevral oxiridan Farg'ona vodiysida qurolli kurash boshlandi. Sovet hokimiyati qatnashchilarni \"bosmachi\" deb atadi, ular esa Turkiston mustaqilligi uchun jang qilardi. Harakat tanaffuslar bilan 1935-yilgacha davom etdi.",
+      "## Farg'ona vodiysi",
+      "Asosiy qo'rboshilar Katta Ergash, Madaminbek va Shermuhammadbek edi. 1919-yil oktabrda Madaminbek boshchiligida Farg'ona muvaqqat hukumati tuzildi, uning 30 mingga yaqin yigiti bor edi. 1920-yil martda u qizil armiya bilan yarash bitimini tuzdi, may oyida esa o'ldirildi. Shermuhammadbek esa kurashni davom ettirib, keyin Afg'onistonga o'tib ketdi.",
+      "## Buxoro va Xorazm",
+      "Sharqiy Buxoroda Ibrohimbek, g'arbda Mulla Abdulqahhor kurashdi. Buxoro hukumati rahbari Usmon Xo'ja ham ularga qo'shildi. Turk generali Anvar Posho kuchlarni birlashtirishga urindi, ammo 1922-yil avgustda Baljuvon yaqinida halok bo'ldi. Xorazmda kurashni Junaydxon boshqardi. Anvar Posho Dushanbeni egallab, bir muddat Sharqiy Buxoroning katta qismini nazorat qilgan edi.",
+      "## Mag'lubiyat sabablari",
+      "Qo'rboshilar yagona markazga birlasha olmadi, qurol va tajriba yetishmadi. Sovet josuslari ular orasiga nizo soldi. Ayrim jinoiy to'dalarning talonchiligi harakat obro'siga putur yetkazdi. Omon qolganlarning ko'pi chet elga ketdi. Qizil armiya qo'mondoni Frunze ham harakatga hokimiyatning xalqni mensimagani sabab bo'lganini tan olgan."
+     ],
+     "terms": [
+      [
+       "Qo'rboshi",
+       "istiqlolchilar guruhi boshlig'i"
+      ],
+      [
+       "Muhojir",
+       "vatanini tark etib chet elga ketgan odam"
+      ]
+     ],
+     "dates": [
+      [
+       "1918-yil fevral",
+       "qurolli kurash boshlandi"
+      ],
+      [
+       "1922-yil avgust",
+       "Anvar Posho halok bo'ldi"
+      ],
+      [
+       "1935-yil",
+       "harakat tugadi"
+      ]
+     ],
+     "people": [
+      [
+       "Madaminbek",
+       "Farg'ona qo'rboshisi"
+      ],
+      [
+       "Shermuhammadbek",
+       "Farg'ona qo'rboshisi"
+      ],
+      [
+       "Ibrohimbek",
+       "Sharqiy Buxoro qo'rboshisi"
+      ],
+      [
+       "Anvar Posho",
+       "turk generali"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Madaminbek Farg'ona muvaqqat hukumatini boshqargan.",
+       "answer": "To'g'ri",
+       "explain": "1919-yil kuzida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Anvar Posho Baljuvon yaqinida halok bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1922-yil avgustda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'rboshilar yagona markazga birlashgan edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Tarqoqlik mag'lubiyat sababi bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Istiqlolchilar sovet hokimiyatini o'rnatish uchun kurashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Unga qarshi, mustaqillik uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sharqiy Buxoroda kurashni kim boshqargan?",
+       "options": [
+        "Katta Ergash",
+        "Junaydxon",
+        "Frunze",
+        "Ibrohimbek"
+       ],
+       "answer": 3,
+       "explain": "Uzoq yillar kurashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Harakat qachongacha davom etgan?",
+       "options": [
+        "1920-yilgacha",
+        "1924-yilgacha",
+        "1941-yilgacha",
+        "1935-yilgacha"
+       ],
+       "answer": 3,
+       "explain": "Tanaffuslar bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sovet hokimiyati istiqlolchilarni qanday atagan?",
+       "options": [
+        "Bosmachilar",
+        "Jadidlar",
+        "Mardikorlar",
+        "Federalistlar"
+       ],
+       "answer": 0,
+       "explain": "Kamsituvchi nom."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xorazmda kurashni kim boshqardi?",
+       "options": [
+        "Madaminbek",
+        "Usmon Xo'ja",
+        "Mulla Abdulqahhor",
+        "Junaydxon"
+       ],
+       "answer": 3,
+       "explain": "Turkman sardori."
+      }
+     ],
+     "pages": "109–115",
+     "id": "10-uzb-19"
+    }
+   ]
+  },
+  {
+   "title": "IV bob. O'zbekiston SSR: 1924–1939-yillar",
+   "topics": [
+    {
+     "n": 20,
+     "title": "O'rta Osiyoda hududiy chegaralanish",
+     "text": [
+      "## Turkiston birligi g'oyasi",
+      "1920-yildayoq Turor Risqulov boshchiligidagi milliy kommunistlar turkiy xalqlarning ildizi, dini va madaniyati mushtarak, shuning uchun Turkistonni bo'lib bo'lmaydi, degan fikrni bildirdi. Markaz bu g'oyani \"panturkizm\" va \"burjua millatchiligi\" deb qoraladi. Risqulovning yagona Turk respublikasi loyihasi 1920-yilda Moskvada rad etildi.",
+      "## Qarshi fikrlar",
+      "1924-yil boshida hududni millatlar bo'yicha bo'lish ishlari boshlandi. Sultonbek Xo'janov va ayrim rahbarlar O'rta Osiyo federatsiyasini tuzishni taklif etdi. Fayzulla Xo'jayev ham dastlab Markaz rejasini tanqid qildi. Xorazm rahbarlari respublikasi olisda joylashgani va alohida xo'jaligi borligini aytib, uni bo'linishga qo'shmaslikni so'radi. Ularning talabi rad etildi, Qalandar Odinayev lavozimidan olindi.",
+      "## Qarorlar",
+      "1924-yil 12-iyunda Moskvada partiya Siyosiy byurosi chegaralanish haqida qaror qabul qildi. 27-oktabrda SSSR Markaziy Ijroiya Qo'mitasi sessiyasi yangi respublikalar tuzilishini tasdiqladi. Turkiston ASSR, Buxoro va Xorazm respublikalari tugatildi.",
+      "## Natija",
+      "Ularning o'rnida O'zbekiston SSR, Turkmaniston SSR, O'zbekiston tarkibida Tojikiston ASSR, Rossiya tarkibida Qoraqirg'iz viloyati va Qozog'iston ASSR, uning ichida Qoraqalpoq muxtor viloyati paydo bo'ldi.",
+      "## Oqibatlar",
+      "Chegara chizishda umumiy suv tizimlari va xo'jalik aloqalari yetarli hisobga olinmadi. Asrlar davomida yonma-yon yashagan xalqlar turli respublikalarga bo'linib qoldi. Markaz uchun esa bo'lingan o'lkani boshqarish osonroq edi."
+     ],
+     "terms": [
+      [
+       "Milliy-hududiy chegaralanish",
+       "hududni millatlar bo'yicha qayta bo'lish"
+      ],
+      [
+       "Panturkizm",
+       "turkiy xalqlar birligi g'oyasi"
+      ],
+      [
+       "Federatsiya",
+       "teng huquqli respublikalar ittifoqi"
+      ]
+     ],
+     "dates": [
+      [
+       "1924-yil 12-iyun",
+       "Siyosiy byuro qarori"
+      ],
+      [
+       "1924-yil 27-oktabr",
+       "yangi respublikalar tasdiqlandi"
+      ]
+     ],
+     "people": [
+      [
+       "Turor Risqulov",
+       "Turkiston birligi tarafdori"
+      ],
+      [
+       "Sultonbek Xo'janov",
+       "federatsiya tarafdori, 1938-yilda otilgan"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Turor Risqulov yagona Turkiston g'oyasini ilgari surgan.",
+       "answer": "To'g'ri",
+       "explain": "Markaz uni panturkizmda ayblagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xorazm rahbarlari bo'linishni birinchi bo'lib taklif qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular qo'shilmaslikni so'ragan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chegaralanish natijasida Buxoro respublikasi tugatilgan.",
+       "answer": "To'g'ri",
+       "explain": "Turkiston ASSR va Xorazm ham."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chegara chizishda suv tizimlari to'liq hisobga olingan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu keyin muammolarga sabab bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Milliy-hududiy chegaralanish qaysi yilda o'tkazildi?",
+       "options": [
+        "1924",
+        "1918",
+        "1930",
+        "1936"
+       ],
+       "answer": 0,
+       "explain": "Oktabrda Moskva tasdiqladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tojikiston ASSR dastlab qaysi respublika tarkibida edi?",
+       "options": [
+        "Turkmaniston SSR",
+        "Qozog'iston ASSR",
+        "O'zbekiston SSR",
+        "RSFSR"
+       ],
+       "answer": 2,
+       "explain": "1929-yilgacha."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'rta Osiyo federatsiyasini kim taklif qilgan?",
+       "options": [
+        "Sultonbek Xo'janov",
+        "Stalin",
+        "Rudzutak",
+        "Frunze"
+       ],
+       "answer": 0,
+       "explain": "Turkistonni yaxlit saqlash uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoraqalpoq viloyati 1924-yilda qayerga kirdi?",
+       "options": [
+        "O'zbekiston SSRga",
+        "Qozog'iston ASSRga",
+        "Turkmaniston SSRga",
+        "Tojikiston ASSRga"
+       ],
+       "answer": 1,
+       "explain": "1936-yilda O'zbekistonga o'tdi."
+      }
+     ],
+     "pages": "116–120",
+     "id": "10-uzb-20"
+    },
+    {
+     "n": 21,
+     "title": "O'zbekiston SSRning tashkil topishi",
+     "text": [
+      "## Respublikaning tuzilishi",
+      "1925-yil 13–17-fevralda Buxoroda o'tgan Sovetlarning I qurultoyi O'zbekiston SSR tuzilgani haqidagi Deklaratsiyani qabul qildi. Uning tarkibiga Toshkent, Samarqand, Farg'ona, Qashqadaryo, Zarafshon, Surxondaryo, Xorazm viloyatlari va Tojikiston ASSR kirdi. O'sha paytda O'rta Osiyodagi 8 milliondan ortiq aholining yarmiga yaqini O'zbekistonda yashardi.",
+      "## Rahbarlar",
+      "Hukumat — Xalq Komissarlari Sovetini Fayzulla Xo'jayev, Markaziy Ijroiya Qo'mitasini Yo'ldosh Oxunboboyev boshqardi. O'zbekiston Kompartiyasi ham shu oyda tuzilib, unga Vladimir Ivanov va Akmal Ikromov kotib bo'ldi. Haqiqiy hokimiyat partiya qo'lida edi, u esa Moskva qarorlarini bajarardi. Birinchi kotiblarni Moskva tanlagani uchun respublika rahbarlari o'z xalqi manfaatini himoya qilishda cheklangan edi.",
+      "## Poytaxtlar",
+      "Dastlab poytaxt Buxoro edi. 1925-yil bahoridan bu vazifa respublika markazidagi Samarqandga o'tdi. 1930-yilda poytaxt eng yirik iqtisodiy va madaniy markaz bo'lgan Toshkentga ko'chirildi.",
+      "## Ma'muriy bo'linish va Konstitutsiya",
+      "1925-yilda 7 viloyat tuzilgan bo'lsa, 1926-yilda ular 10 okrugga almashtirildi. 1927-yil 30-martda respublikaning birinchi Konstitutsiyasi qabul qilindi.",
+      "## Chegaradagi o'zgarishlar",
+      "1929-yilda Tojikiston alohida ittifoqdosh respublika bo'lib ajraldi. 1936-yilda Qoraqalpog'iston ASSR O'zbekiston tarkibiga kirdi.",
+      "## Jamoat tashkilotlari",
+      "Kasaba uyushmalari, yoshlar tashkiloti komsomol va dehqonlarning \"Qo'shchi\" ittifoqi ham partiya nazorati ostida ishladi. Ular sovet mafkurasini xalq orasida yoyishga xizmat qildi."
+     ],
+     "terms": [
+      [
+       "Deklaratsiya",
+       "muhim qaror haqidagi rasmiy bayonot"
+      ],
+      [
+       "Komsomol",
+       "sovet yoshlar tashkiloti"
+      ],
+      [
+       "Okrug",
+       "viloyat o'rniga tuzilgan hudud"
+      ]
+     ],
+     "dates": [
+      [
+       "1925-yil fevral",
+       "O'zbekiston SSR tuzildi"
+      ],
+      [
+       "1930-yil",
+       "poytaxt Toshkentga ko'chdi"
+      ],
+      [
+       "1936-yil",
+       "Qoraqalpog'iston qo'shildi"
+      ]
+     ],
+     "people": [
+      [
+       "Fayzulla Xo'jayev",
+       "hukumat raisi"
+      ],
+      [
+       "Yo'ldosh Oxunboboyev",
+       "Markaziy Ijroiya Qo'mitasi raisi"
+      ],
+      [
+       "Akmal Ikromov",
+       "Kompartiya kotibi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston SSRning birinchi poytaxti Buxoro bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Keyin Samarqand, so'ng Toshkent."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkent 1930-yilda poytaxt bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Sentabr oyida ko'chirilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston Kompartiyasi Moskvadan mustaqil edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Markaz qarorlarini bajargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qoraqalpog'iston 1925-yildan O'zbekiston tarkibida.",
+       "answer": "Noto'g'ri",
+       "explain": "1936-yildan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekiston SSR hukumatining birinchi rahbari kim?",
+       "options": [
+        "Yo'ldosh Oxunboboyev",
+        "Fayzulla Xo'jayev",
+        "Akmal Ikromov",
+        "Usmon Yusupov"
+       ],
+       "answer": 1,
+       "explain": "Xalq Komissarlari Soveti raisi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Respublikaning birinchi Konstitutsiyasi qachon qabul qilindi?",
+       "options": [
+        "1927-yil",
+        "1925-yil",
+        "1937-yil",
+        "1978-yil"
+       ],
+       "answer": 0,
+       "explain": "30-martda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tojikiston qachon alohida SSR bo'ldi?",
+       "options": [
+        "1929-yil",
+        "1924-yil",
+        "1936-yil",
+        "1940-yil"
+       ],
+       "answer": 0,
+       "explain": "O'zbekistondan ajralgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Qo'shchi\" ittifoqi kimlarni birlashtirgan?",
+       "options": [
+        "Dehqonlarni",
+        "Shoirlarni",
+        "Harbiylarni",
+        "Talabalarni"
+       ],
+       "answer": 0,
+       "explain": "1920–1933-yillarda ishlagan."
+      }
+     ],
+     "pages": "121–125",
+     "id": "10-uzb-21"
+    },
+    {
+     "n": 22,
+     "title": "Sovet hokimiyati amalga oshirgan islohotlarning mohiyati. Industrlashtirish siyosati va uning natijalari",
+     "text": [
+      "## Yer-suv islohotining ikkinchi bosqichi",
+      "1925–1929-yillarda islohot viloyatlarda navbatma-navbat o'tkazildi: avval Farg'ona, Toshkent va Samarqandda, keyin Buxoro tomonda, oxirida Qashqadaryo, Surxondaryo va Xorazmda. 5 mingga yaqin boy xo'jalik tugatildi, 23 mingdan ortiq o'ziga to'q xo'jalikning \"ortiqcha\" yeri tortib olindi.",
+      "## Kollektivlashtirish",
+      "1930-yildan dehqonlar majburan jamoa xo'jaliklariga — kolxozlarga kiritildi. Rozi bo'lmaganlarga suv bermaslik, og'ir soliq va surgun bilan po'pisa qilindi. Davlat xo'jaliklari sovxoz deb atalardi. Kollektivlashtirish 1932-yilda rasman yakunlandi, 1939-yilga kelib yakka dehqon xo'jaligi deyarli qolmadi.",
+      "## Quloqlashtirish",
+      "O'ziga to'q dehqonlar \"quloq\", ya'ni mushtumzo'r deb ayblandi. Ularning mulki musodara qilinib, oilalari Ukraina, Shimoliy Kavkaz va Sibirga surgun etildi. Qishloq eng tajribali mehnatkashlaridan ayrildi. Surgundan tirik qaytganlar ham uzoq yillar huquqsiz yashadi.",
+      "## Industrlashtirish",
+      "Birinchi besh yillikda (1928–1932) O'zbekistonda 289 ta yangi korxona ishga tushdi. Toshkentda qishloq xo'jaligi mashinasozligi zavodi va to'qimachilik kombinati, Chirchiqda elektr-kimyo kombinati qurildi. Biroq sanoatning asosiy qismi paxta va boshqa xomashyoni dastlabki qayta ishlashga mo'ljallangan edi.",
+      "## Kadrlar masalasi",
+      "Malakali ishchilar asosan Rossiyadan keltirildi. Fayzulla Xo'jayev tashabbusi bilan 1925-yilda davlat idoralarini mahalliylashtirish komissiyasi tuzildi, lekin 1931-yilda uning ishi to'xtatildi. Boshqaruv va ish yuritish yana rus tiliga o'ta boshladi."
+     ],
+     "terms": [
+      [
+       "Kollektivlashtirish",
+       "yakka xo'jaliklarni jamoaga birlashtirish"
+      ],
+      [
+       "Quloqlashtirish",
+       "to'q dehqonlarni mulkidan ayirib, surgun qilish"
+      ],
+      [
+       "Industrlashtirish",
+       "yirik sanoatni jadal qurish"
+      ]
+     ],
+     "dates": [
+      [
+       "1925–1929-yillar",
+       "yer-suv islohotining ikkinchi bosqichi"
+      ],
+      [
+       "1930-yil",
+       "ommaviy kollektivlashtirish"
+      ]
+     ],
+     "people": [
+      [
+       "Bobon Mavlonbekov",
+       "mahalliylashtirish komissiyasi raisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Dehqonlar kolxozga faqat o'z xohishi bilan kirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Po'pisa va bosim qo'llangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkentda qishloq xo'jaligi mashinasozligi zavodi qurilgan.",
+       "answer": "To'g'ri",
+       "explain": "Birinchi yirik korxonalardan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Quloq\" qilinganlarning mulki musodara etilgan.",
+       "answer": "To'g'ri",
+       "explain": "Oilalari surgun qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mahalliylashtirish komissiyasi 1950-yilgacha ishlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "1931-yilda to'xtatilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kolxoz nima?",
+       "options": [
+        "Davlat banki",
+        "Jamoa xo'jaligi",
+        "Xususiy zavod",
+        "Maktab turi"
+       ],
+       "answer": 1,
+       "explain": "Davlat xo'jaligi — sovxoz."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi besh yillik qaysi yillarda bo'ldi?",
+       "options": [
+        "1917–1921",
+        "1933–1937",
+        "1946–1950",
+        "1928–1932"
+       ],
+       "answer": 3,
+       "explain": "Industrlashtirish davri."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekiston sanoati asosan nimaga ixtisoslashtirildi?",
+       "options": [
+        "Xomashyoni dastlabki qayta ishlashga",
+        "Samolyotsozlikka",
+        "Kemasozlikka",
+        "Soatsozlikka"
+       ],
+       "answer": 0,
+       "explain": "Bir tomonlama rivojlanish."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mahalliylashtirish tashabbuskori kim?",
+       "options": [
+        "Stalin",
+        "Fayzulla Xo'jayev",
+        "Rudzutak",
+        "Andropov"
+       ],
+       "answer": 1,
+       "explain": "1925-yilda komissiya tuzilgan."
+      }
+     ],
+     "pages": "126–132",
+     "id": "10-uzb-22"
+    },
+    {
+     "n": 23,
+     "title": "O'zbekistonda sovet hokimiyati yuritgan madaniy siyosat",
+     "text": [
+      "## Ta'lim",
+      "Jadid, eski usul va vaqf maktablari yopilib, o'rniga sovet maktablari ochildi. Savodsizlikni tugatish kurslari tashkil etildi, yetti yillik ta'lim joriy qilindi. Maktablarda o'qish 18 tilda olib borilardi. 1940-yilda respublikada 30 ta oliy o'quv yurti bor edi. Ammo ta'lim kommunistik mafkuraga bo'ysundirilgan edi. O'qituvchilar yetishmagani uchun qisqa muddatli kurslar ham ochildi.",
+      "## Alifboning almashishi",
+      "Yozuv qisqa vaqtda uch marta o'zgardi: 1921-yilda arab yozuvi isloh qilindi, 1929-yilda lotin alifbosiga, 1940-yilda kirillga o'tildi. Natijada yangi avlod ajdodlar yozgan kitoblarni o'qiy olmay qoldi.",
+      "## Adabiyot va san'at",
+      "Fitrat, Cho'lpon, Abdulla Qodiriy milliy qadriyatlarni himoya qildi. Oybek, G'afur G'ulom, Hamid Olimjon, Zulfiya va Abdulla Qahhor adabiyotga kirib keldi. Teatrda Mannon Uyg'ur va Abror Hidoyatov, musiqada Yunus Rajabiy va Muxtor Ashrafiy, raqsda Tamaraxonim va Mukarrama Turg'unboyeva tanildi. 1936-yilda Toshkentda konservatoriya ochildi.",
+      "## \"Hujum\" harakati",
+      "1927-yil 8-martda xotin-qizlarni paranjidan chiqarish kampaniyasi boshlandi. Ayollar o'qish va ishlash imkoniga ega bo'ldi, lekin shoshqaloqlik va urf-odatlarni mensimaslik fojiaga olib keldi: 1927–1928-yillarda 2500 dan ortiq ayol o'ldirildi. Hukumat ayollardan arzon ishchi kuchi sifatida ham foydalandi. Jahon Obidova va Tojixon Shodiyeva yuqori lavozimlarda ishladi."
+     ],
+     "terms": [
+      [
+       "Paranji",
+       "ayollar yopinib yuradigan ust kiyim"
+      ],
+      [
+       "Imlo",
+       "to'g'ri yozish qoidalari"
+      ]
+     ],
+     "dates": [
+      [
+       "1927-yil 8-mart",
+       "\"Hujum\" boshlandi"
+      ],
+      [
+       "1929-yil",
+       "lotin alifbosi"
+      ],
+      [
+       "1940-yil",
+       "kirill alifbosi"
+      ]
+     ],
+     "people": [
+      [
+       "Tamaraxonim",
+       "raqqosa va xonanda"
+      ],
+      [
+       "Muxtor Ashrafiy",
+       "kompozitor, dirijyor"
+      ],
+      [
+       "Jahon Obidova",
+       "davlat arbobi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "1929-yilda o'zbek yozuvi lotin alifbosiga o'tkazilgan.",
+       "answer": "To'g'ri",
+       "explain": "1940-yilda esa kirillga."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sovet hokimiyati jadid maktablarini ko'paytirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular yopilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Hujum\" harakati qurbonlarsiz o'tgan.",
+       "answer": "Noto'g'ri",
+       "explain": "2500 dan ortiq ayol halok bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkent konservatoriyasi 1936-yilda ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "Musiqa rivojida muhim bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Hujum\" harakati qachon boshlandi?",
+       "options": [
+        "1917-yil 1-noyabr",
+        "1927-yil 8-mart",
+        "1940-yil 8-may",
+        "1936-yil 5-dekabr"
+       ],
+       "answer": 1,
+       "explain": "Xotin-qizlar bayrami kuni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbek yozuvi qachon kirillga o'tkazildi?",
+       "options": [
+        "1921-yil",
+        "1929-yil",
+        "1993-yil",
+        "1940-yil"
+       ],
+       "answer": 3,
+       "explain": "Oliy Sovet qarori bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kim teatr rejissyori bo'lgan?",
+       "options": [
+        "Yunus Rajabiy",
+        "Mannon Uyg'ur",
+        "Zulfiya",
+        "Komil Yormatov"
+       ],
+       "answer": 1,
+       "explain": "Yormatov — kinorejissyor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Alifbo almashishining asosiy zarari nima?",
+       "options": [
+        "Kitoblar arzonlashdi",
+        "Maktablar yopildi",
+        "Xalq eski merosini o'qiy olmay qoldi",
+        "Savod kurslari ochildi"
+       ],
+       "answer": 2,
+       "explain": "Arab yozuvidagi asarlar chetda qoldi."
+      }
+     ],
+     "pages": "133–138",
+     "id": "10-uzb-23"
+    },
+    {
+     "n": 24,
+     "title": "Sovet hokimiyatining O'zbekistondagi qatag'onlik siyosati",
+     "text": [
+      "## Dastlabki siyosiy ishlar",
+      "1920-yillar oxiridan sovet hokimiyati mustaqil fikrli rahbarlarni jazolay boshladi. \"O'n sakkizlar guruhi\", \"inog'omovchilik\", \"qosimovchilik\", \"badriddinovchilik\" kabi ishlar to'qib chiqarildi. Oliy sud raisi Sa'dulla Qosimov 1929-yilda qamalib, safdoshlari bilan 10 yilga hukm qilindi.",
+      "## Munavvarqori ishi",
+      "1929-yil noyabrda Munavvarqori va tarafdorlari \"Milliy ittihod\" va \"Milliy istiqlol\" tashkilotlari a'zosi degan ayb bilan hibsga olindi. Ishda 87 kishi ayblandi. 1931-yilda Munavvarqori bilan birga 15 kishi otildi, qolganlari lagerlarga yuborildi. Bu ish Turkiston jadidlarining butun bir avlodini yo'q qildi.",
+      "## \"Katta qirg'in\"",
+      "1937–1938-yillarda qatag'on avjiga chiqdi. Respublikada 41 mingdan ortiq kishi hibsga olindi, ularning 6920 nafari otildi. Respublika rahbarlari Fayzulla Xo'jayev va Akmal Ikromov 1938-yil martda Moskvada qatl etildi. 1938-yil 4-oktabrda Toshkent yaqinida Fitrat, Cho'lpon va Abdulla Qodiriy otib tashlandi. O'zbek diviziyasi komandiri Mirkomil Mirsharopov ham qurbon bo'ldi. Soxta ayblar qiynoq orqali tan oldirilardi.",
+      "## Dinga qarshi siyosat",
+      "Ko'plab masjid va madrasalar buzildi yoki omborga aylantirildi, qo'lyozmalar yo'q qilindi.",
+      "## Xotira",
+      "Mustaqillikdan keyin qatag'on qurbonlari oqlandi. 2000-yilda Toshkentda Bo'zsuv bo'yida, aynan ular otilgan joyda, \"Shahidlar xotirasi\" yodgorlik majmuasi ochildi, keyin muzey ham tashkil etildi. Har yili 31-avgustda ularning xotirasi yod etiladi."
+     ],
+     "terms": [
+      [
+       "Qatag'on",
+       "hokimiyatning begunohlarni ommaviy jazolashi"
+      ],
+      [
+       "Totalitar tuzum",
+       "hayotning hamma sohasini nazorat qiluvchi tuzum"
+      ],
+      [
+       "Oqlash",
+       "aybsizligini rasman tan olish"
+      ]
+     ],
+     "dates": [
+      [
+       "1931-yil",
+       "Munavvarqori otildi"
+      ],
+      [
+       "1938-yil 4-oktabr",
+       "Fitrat, Cho'lpon, Qodiriy otildi"
+      ],
+      [
+       "2000-yil",
+       "\"Shahidlar xotirasi\" ochildi"
+      ]
+     ],
+     "people": [
+      [
+       "Abdulla Qodiriy",
+       "\"O'tkan kunlar\" muallifi"
+      ],
+      [
+       "Cho'lpon",
+       "shoir va adib"
+      ],
+      [
+       "Akmal Ikromov",
+       "O'zbekiston Kompartiyasi rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Munavvarqori 1931-yilda otilgan.",
+       "answer": "To'g'ri",
+       "explain": "Moskva yaqinida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qatag'on faqat oddiy dehqonlarga qaratilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Rahbar va ziyolilar ham qurbon bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fitrat, Cho'lpon va Qodiriy bir kunda qatl etilgan.",
+       "answer": "To'g'ri",
+       "explain": "1938-yil 4-oktabr."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sa'dulla Qosimov shoir bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Oliy sud raisi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qatag'on qaysi yillarda avjiga chiqdi?",
+       "options": [
+        "1925–1926",
+        "1941–1945",
+        "1937–1938",
+        "1953–1956"
+       ],
+       "answer": 2,
+       "explain": "\"Katta qirg'in\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Shahidlar xotirasi\" majmuasi qayerda?",
+       "options": [
+        "Samarqand Registonida",
+        "Buxoro Arkida",
+        "Toshkentda, Bo'zsuv bo'yida",
+        "Xivada"
+       ],
+       "answer": 2,
+       "explain": "2000-yilda ochilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Milliy istiqlol\" ishi bo'yicha kim ayblandi?",
+       "options": [
+        "Oybek",
+        "Sharof Rashidov",
+        "Munavvarqori",
+        "Usmon Yusupov"
+       ],
+       "answer": 2,
+       "explain": "87 kishi ayblangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mirkomil Mirsharopov kim edi?",
+       "options": [
+        "Maorif komissari",
+        "O'zbek diviziyasi komandiri",
+        "Prokuror",
+        "Bastakor"
+       ],
+       "answer": 1,
+       "explain": "1938-yilda otilgan."
+      }
+     ],
+     "pages": "139–142",
+     "id": "10-uzb-24"
+    }
+   ]
+  },
+  {
+   "title": "V bob. O'zbekiston Ikkinchi jahon urushi yillarida",
+   "topics": [
+    {
+     "n": 25,
+     "title": "O'zbekiston Ikkinchi jahon urushi yillarida",
+     "text": [
+      "## Urush boshlanishi",
+      "1941-yil 22-iyunda Germaniya SSSRga hujum qildi. Ertasi kuni Toshkentda ko'p ming kishilik miting o'tdi. Hokimiyat Davlat mudofaa komitetiga to'plandi. Urush yillarida O'zbekistondan 1 million 951 mingga yaqin kishi safarbar etildi.",
+      "## Evakuatsiya va mehr-oqibat",
+      "Front hududlaridan O'zbekistonga 1,5 million kishi ko'chirildi, ularning 200 mingdan ortig'i yetim bolalar edi. Toshkentlik temirchi Shoahmad Shomahmudov va Bahri Akromova 14 bolani, kattaqo'rg'onlik Hamid Samadov 13 bolani, samarqandlik Fotima Qosimova 10 bolani asrab oldi. 120 dan ortiq gospital yaradorlarni davoladi.",
+      "## Sanoat front xizmatida",
+      "Respublikaga 151 ta korxona ko'chirib keltirildi, qisqa muddatda ishga tushirildi. 300 ga yaqin korxona samolyot, aviamotor, bomba, mina, radiolampa va boshqa harbiy mahsulot ishlab chiqardi. Frontga ketganlar o'rnini ayollar, qariyalar va o'smirlar egalladi. Kattalar kuniga 11 soatgacha ishladi.",
+      "## Qishloq xo'jaligi",
+      "Dehqonlar davlatga 4 million tonnadan ortiq paxta va 1,2 million tonnadan ortiq don topshirdi. Qand lavlagi yetishtirila boshlandi, kanallar qazildi. Mashina va otlarning bir qismi frontga ketgani uchun ishning ko'pi qo'lda bajarildi.",
+      "## Xalq yordami",
+      "Aholi mudofaa jamg'armasiga 650 million rublga yaqin pul, zargarlik buyumlari va zayom berdi. Bu mablag'ga tank, samolyot va zirhli poyezdlar qurildi. Respublikaga bu yillarda Usmon Yusupov rahbarlik qildi."
+     ],
+     "terms": [
+      [
+       "Evakuatsiya",
+       "aholi va korxonalarni xavfli hududdan ko'chirish"
+      ],
+      [
+       "Gospital",
+       "harbiy kasalxona"
+      ],
+      [
+       "Safarbarlik",
+       "armiyaga chaqirish"
+      ]
+     ],
+     "dates": [
+      [
+       "1941-yil 22-iyun",
+       "urush boshlandi"
+      ]
+     ],
+     "people": [
+      [
+       "Shoahmad Shomahmudov",
+       "14 bolani asrab olgan temirchi"
+      ],
+      [
+       "Usmon Yusupov",
+       "respublika rahbari"
+      ],
+      [
+       "Yo'ldosh Oxunboboyev",
+       "frontga borgan delegatsiya rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Shomahmudovlar oilasi 14 bolani asrab olgan.",
+       "answer": "To'g'ri",
+       "explain": "Bolalar turli millatga mansub edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonga 1,5 million kishi evakuatsiya qilingan.",
+       "answer": "To'g'ri",
+       "explain": "200 mingdan ortig'i yetim bolalar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Urushda zavodlarda faqat erkaklar ishlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ayol, qariya va o'smirlar ham."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonda qurol-aslaha ishlab chiqarilmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "300 ga yaqin korxona harbiy mahsulot chiqargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Germaniya SSSRga qachon hujum qildi?",
+       "options": [
+        "1939-yil 1-sentabr",
+        "1941-yil 22-iyun",
+        "1940-yil 9-may",
+        "1942-yil 27-mart"
+       ],
+       "answer": 1,
+       "explain": "Urushning birinchi kuni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekistonga nechta korxona ko'chirildi?",
+       "options": [
+        "22",
+        "45",
+        "600",
+        "151"
+       ],
+       "answer": 3,
+       "explain": "Front hududlaridan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urush yillarida respublika rahbari kim edi?",
+       "options": [
+        "Akmal Ikromov",
+        "Usmon Yusupov",
+        "Sharof Rashidov",
+        "Fayzulla Xo'jayev"
+       ],
+       "answer": 1,
+       "explain": "Kompartiya birinchi kotibi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Urush davrida ekilgan yangi ekin qaysi?",
+       "options": [
+        "Choy",
+        "Qand lavlagi",
+        "Kofe",
+        "Banan"
+       ],
+       "answer": 1,
+       "explain": "Bir necha qand zavodi qurilgan."
+      }
+     ],
+     "pages": "143–154",
+     "id": "10-uzb-25"
+    },
+    {
+     "n": 26,
+     "title": "O'zbekistonliklarning frontdagi jasorati va qahramonliklari",
+     "text": [
+      "## Dastlabki janglar",
+      "O'zbekistonliklar urushning birinchi kunidan jang qildi. Brest qal'asida Avazmat Niyozmatov halok bo'ldi. Qo'chqor Turdiyev 1942-yilda o'zbeklardan birinchi bo'lib Sovet Ittifoqi Qahramoni unvonini oldi. Moskva ostonasida Zebo G'aniyeva snayper sifatida nom chiqardi.",
+      "## Burilish davri",
+      "Respublikada 9 ta o'qchi brigada va 5 ta otliq diviziya tuzildi, ularga asosan mahalliy yigitlar olindi. Stalingraddagi mashhur \"Pavlov uyi\"ni Kamol Turg'unov himoya qildi. Kavkazda Samig' Abdullayev 3 mingga yaqin minani zararsizlantirdi. Kursk jangida va Dneprni kechib o'tishda ham minglab yurtdoshlarimiz qatnashdi.",
+      "## Yevropada",
+      "1944–1945-yillarda o'zbekistonliklar Polsha, Vengriya, Chexoslovakiya va boshqa mamlakatlarni ozod qildi. Asirlikdan qochganlar Italiya va Fransiyadagi Qarshilik harakatiga qo'shildi. Berlin olinishida Botir Boboyev Oderni birinchilardan bo'lib kechib o'tdi. Uchuvchi Abdusamat Taymetov taslim hujjatini Moskvaga olib borgan ekipajda edi.",
+      "## Mukofot va qurbonlar",
+      "200 mingdan ortiq kishi orden va medal oldi, 301 nafari Qahramon bo'ldi. 538 mingdan ziyod yurtdoshimiz halok bo'ldi, 158 mingdan ortig'i bedarak ketdi.",
+      "## Xotira",
+      "1999-yildan 9-may Xotira va qadrlash kuni sifatida nishonlanadi. Shu yili Toshkentda Xotira maydoni, 2020-yilda \"Shon-sharaf\" muzeyi joylashgan G'alaba bog'i ochildi. Uning markazidagi \"Matonat madhiyasi\" besh o'g'lidan ayrilgan Zulfiya Zokirova va barcha onalarga bag'ishlangan."
+     ],
+     "terms": [
+      [
+       "Snayper",
+       "mohir mergan"
+      ],
+      [
+       "Qarshilik harakati",
+       "bosib olingan Yevropadagi ozodlik kurashi"
+      ],
+      [
+       "Bedarak yo'qolgan",
+       "taqdiri noma'lum qolgan"
+      ]
+     ],
+     "dates": [
+      [
+       "1942-yil 27-mart",
+       "birinchi o'zbek Qahramoni"
+      ],
+      [
+       "1945-yil 9-may",
+       "G'alaba kuni"
+      ],
+      [
+       "1999-yil",
+       "Xotira maydoni"
+      ]
+     ],
+     "people": [
+      [
+       "Qo'chqor Turdiyev",
+       "birinchi o'zbek Qahramoni"
+      ],
+      [
+       "Samig' Abdullayev",
+       "minachi, Qahramon"
+      ],
+      [
+       "Zulfiya Zokirova",
+       "besh o'g'li frontda halok bo'lgan ona"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kamol Turg'unov \"Pavlov uyi\"ni himoya qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Stalingradda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Zebo G'aniyeva snayper bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Moskva va Leningrad tomon janglarida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekistonliklar faqat SSSR hududida jang qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yevropa mamlakatlarini ham ozod qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "9-may 1999-yildan Xotira va qadrlash kuni.",
+       "answer": "To'g'ri",
+       "explain": "O'zbekistonda shunday nishonlanadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbeklardan birinchi Sovet Ittifoqi Qahramoni kim?",
+       "options": [
+        "Sobir Rahimov",
+        "Qo'chqor Turdiyev",
+        "Botir Boboyev",
+        "Kamol Turg'unov"
+       ],
+       "answer": 1,
+       "explain": "1942-yil 27-mart."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nechta o'zbekistonlik Qahramon unvonini olgan?",
+       "options": [
+        "70",
+        "1000",
+        "301",
+        "87"
+       ],
+       "answer": 2,
+       "explain": "70 nafari Slava ordenining to'liq sohibi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Matonat madhiyasi\" kimlarga bag'ishlangan?",
+       "options": [
+        "Onalarga",
+        "Shoirlarga",
+        "Uchuvchilarga",
+        "Olimlarga"
+       ],
+       "answer": 0,
+       "explain": "Zulfiya Zokirova timsolida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "G'alaba bog'i qachon ochildi?",
+       "options": [
+        "1999-yil",
+        "1965-yil",
+        "2010-yil",
+        "2020-yil"
+       ],
+       "answer": 3,
+       "explain": "G'alabaning 75 yilligida."
+      }
+     ],
+     "pages": "155–162",
+     "id": "10-uzb-26"
+    },
+    {
+     "n": 27,
+     "title": "Gvardiyachi general-mayor Sobir Rahimovning dafn qilinishi",
+     "text": [
+      "## Birinchi o'zbek generali",
+      "Sobir Rahimov 1902-yilda Toshkentda kambag'al oilada tug'ilgan, yoshligida ota-onasidan ayrilib, yollanma ishlarda mehnat qilgan. 1922-yilda harbiy xizmatga kirgan va oddiy kursantdan sarkardagacha bo'lgan yo'lni bosib o'tgan. 1930-yillardagi qatag'on uni ham chetlab o'tmagan, biroq keyin oqlangan.",
+      "## Jang yo'li",
+      "Urushda u dastlab polkka qo'mondonlik qildi, so'ng Kavkaz uchun janglarda 395-o'qchi diviziyani boshqardi. 1943-yil 19-martda unga general-mayor unvoni berildi. Keyinroq u 37-gvardiyachi diviziyaga qo'mondon bo'lib, Belorussiya va Polshani ozod qilishda qatnashdi.",
+      "## So'nggi jang",
+      "1945-yil 25-martda Polshaning Gdansk shahri uchun jangda general og'ir yaralandi va ertasi kuni vafot etdi. G'alabagacha bir yarim oy qolgan edi.",
+      "## Toshkent bilan vidolashuv",
+      "1945-yil may oyi oxirida uning xoki solingan idish Toshkentga keltirildi va Oliy Sovet zaliga qo'yildi. Ikki kun ichida o'n minglab odam u bilan vidolashdi. Motam mitingida hukumat rahbari Abduraxmonov, Hasan ota Islomov va Usmon Yusupov so'zga chiqdi. Idish marmar tosh ichiga joylashtirildi, gazeta uning haykali o'rnatilishini xabar qildi.",
+      "## Xotirasi",
+      "1965-yilda unga vafotidan keyin Sovet Ittifoqi Qahramoni unvoni berildi. Bugun uning siymosi G'alaba bog'idagi \"Mangu jasorat\" monumentining markazida turadi."
+     ],
+     "terms": [
+      [
+       "Gvardiya",
+       "jangda ajralib turgan saralangan qo'shin"
+      ],
+      [
+       "Diviziya",
+       "bir necha polkdan iborat qo'shin"
+      ]
+     ],
+     "dates": [
+      [
+       "1943-yil 19-mart",
+       "general-mayor unvoni"
+      ],
+      [
+       "1945-yil 26-mart",
+       "Sobir Rahimov vafot etdi"
+      ],
+      [
+       "1965-yil",
+       "Qahramon unvoni"
+      ]
+     ],
+     "people": [
+      [
+       "Sobir Rahimov",
+       "birinchi o'zbek generali, 1902–1945"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sobir Rahimov birinchi o'zbek generali.",
+       "answer": "To'g'ri",
+       "explain": "1943-yilda general-mayor bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "U Stalingradda halok bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Gdansk uchun jangda yaralangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkentda u bilan o'n minglab odam vidolashgan.",
+       "answer": "To'g'ri",
+       "explain": "1945-yil may oyida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qahramon unvoni unga tirikligida berilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1965-yilda, vafotidan keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sobir Rahimov qachon vafot etgan?",
+       "options": [
+        "1943-yil mart",
+        "1945-yil mart",
+        "1941-yil oktabr",
+        "1965-yil may"
+       ],
+       "answer": 1,
+       "explain": "G'alabaga oz qolganda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "U Kavkazda qaysi diviziyani boshqargan?",
+       "options": [
+        "316-o'qchi",
+        "47-o'qchi",
+        "150-o'qchi",
+        "395-o'qchi"
+       ],
+       "answer": 3,
+       "explain": "Keyin 37-gvardiyachi diviziyani."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Uning siymosi qaysi monument markazida?",
+       "options": [
+        "\"Matonat madhiyasi\"",
+        "\"Shahidlar xotirasi\"",
+        "\"Motamsaro ona\"",
+        "\"Mangu jasorat\""
+       ],
+       "answer": 3,
+       "explain": "G'alaba bog'ida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gdansk qaysi mamlakatda?",
+       "options": [
+        "Polshada",
+        "Vengriyada",
+        "Avstriyada",
+        "Ruminiyada"
+       ],
+       "answer": 0,
+       "explain": "O'sha paytda Dansig deb ham atalgan."
+      }
+     ],
+     "pages": "163",
+     "id": "10-uzb-27"
+    },
+    {
+     "n": 28,
+     "title": "O'zbekiston fani va madaniyati g'alaba uchun xizmatda",
+     "text": [
+      "## Adabiyot",
+      "Urushning birinchi kunlaridan Oybekning \"Yovga o'lim!\" va Hamid Olimjonning \"Qo'lingga qurol ol!\" she'rlari xalqni kurashga chorladi. G'afur G'ulom \"Sen yetim emassan\" she'rida yetim bolalarga mehr ko'rsatgan xalqni ulug'ladi. Sulton Jo'ra kabi bir qancha shoir frontda halok bo'ldi. 1944-yilda Oybekning \"Navoiy\" romani bosildi, shu yili qatag'on qilingan shoir Usmon Nosir lagerda vafot etdi.",
+      "## Ko'chib kelgan ijodkorlar",
+      "Toshkentda Aleksey Tolstoy, Anna Axmatova, Korney Chukovskiy va Yakub Kolas yashab ijod qildi. O'zbek adiblari bilan birga to'plamlar chiqarildi.",
+      "## San'at",
+      "Muxtor Ashrafiy 1942-yilda \"Qahramonlik simfoniyasi\"ni yozib, mukofot pulini tank va samolyot qurishga topshirdi. 30 dan ortiq san'atkorlar brigadasi frontda 35 mingdan ko'p konsert berdi. Ular orasida Tamaraxonim, Halima Nosirova va Sora Eshonto'rayeva bor edi.",
+      "## Fan",
+      "O'zbekistonga 22 ta ilmiy institut va 16 ta oliy o'quv yurti ko'chib keldi. 1943-yil 4-noyabrda O'zbekiston Fanlar akademiyasi ochildi, matematik Toshmuhammad Qori-Niyoziy uning birinchi prezidenti bo'ldi.",
+      "## Din",
+      "Hukumat urush sharoitida dindorlarga bosimni vaqtincha yumshatdi. 1943-yil oktabrda Toshkentda O'rta Osiyo va Qozog'iston musulmonlari diniy boshqarmasi tuzildi, muftiy etib Eshon Boboxon saylandi. 1944-yilda birinchi guruh hajga bordi, lekin keyin cheklovlar yana qaytdi."
+     ],
+     "terms": [
+      [
+       "Muftiy",
+       "musulmonlarning oliy diniy rahbari"
+      ],
+      [
+       "Simfoniya",
+       "orkestr uchun yirik musiqa asari"
+      ],
+      [
+       "Antologiya",
+       "tanlangan asarlar to'plami"
+      ]
+     ],
+     "dates": [
+      [
+       "1943-yil 20-oktabr",
+       "musulmonlar qurultoyi"
+      ],
+      [
+       "1943-yil 4-noyabr",
+       "Fanlar akademiyasi"
+      ]
+     ],
+     "people": [
+      [
+       "G'afur G'ulom",
+       "shoir"
+      ],
+      [
+       "Toshmuhammad Qori-Niyoziy",
+       "akademik"
+      ],
+      [
+       "Eshon Boboxon",
+       "muftiy"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Sen yetim emassan\" she'ri muallifi — G'afur G'ulom.",
+       "answer": "To'g'ri",
+       "explain": "Yetimlarga mehr haqida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fanlar akademiyasi 1943-yilda tashkil etilgan.",
+       "answer": "To'g'ri",
+       "explain": "4-noyabrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Diniy boshqarma urushdan ancha oldin tuzilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1943-yil oktabrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muxtor Ashrafiy mukofot pulini o'ziga olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Tank va samolyot qurishga bergan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fanlar akademiyasining birinchi prezidenti kim?",
+       "options": [
+        "Oybek",
+        "Muxtor Ashrafiy",
+        "Eshon Boboxon",
+        "Toshmuhammad Qori-Niyoziy"
+       ],
+       "answer": 3,
+       "explain": "Matematik olim."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Navoiy\" romanini kim yozgan?",
+       "options": [
+        "G'afur G'ulom",
+        "Abdulla Qahhor",
+        "Mirtemir",
+        "Oybek"
+       ],
+       "answer": 3,
+       "explain": "1944-yilda bosilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi muftiy kim bo'ldi?",
+       "options": [
+        "Munavvarqori",
+        "Behbudiy",
+        "Eshon Boboxon",
+        "Hasan Islomov"
+       ],
+       "answer": 2,
+       "explain": "O'rta Osiyo va Qozog'iston diniy boshqarmasi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkentda urush yillari qaysi shoira yashagan?",
+       "options": [
+        "Anna Axmatova",
+        "Nodira",
+        "Uvaysiy",
+        "Anbar otin"
+       ],
+       "answer": 0,
+       "explain": "Evakuatsiya qilingan."
+      }
+     ],
+     "pages": "164–169",
+     "id": "10-uzb-28"
+    }
+   ]
+  },
+  {
+   "title": "VI bob. O'zbekiston urushdan keyin va mustaqillik ostonasida",
+   "topics": [
+    {
+     "n": 29,
+     "title": "O'zbekiston xalq xo'jaligining urushdan keyingi yillardagi rivojlanishi",
+     "text": [
+      "## Tiklanish va paxta",
+      "Urushda aholisining katta qismini yo'qotgan O'zbekiston oldiga Moskva paxta yetishtirish bo'yicha og'ir reja qo'ydi. Ekin maydoni kolxozchilarning tomorqalari hisobiga ham kengaytirildi. 1950-yildan mayda kolxozlar yiriklashtirildi. Neft, ko'mir va o'g'it ishlab chiqarish o'sdi, biroq iqtisodiyot asosan xomashyo berardi.",
+      "## Yangi qatag'onlar",
+      "1940–1950-yillar chegarasida Oybek, Maqsud Shayxzoda, Shukrullo va boshqa ijodkorlar \"o'tmishni ideallashtirish\"da ayblandi, ayrimlari qamaldi. Hatto \"Alpomish\" dostoni ham zararli deb e'lon qilindi. Ular Stalin vafotidan so'ng, 1950-yillar o'rtasida oqlana boshladi.",
+      "## Sharof Rashidov davri",
+      "1959-yildan 1983-yilgacha respublikaga Sharof Rashidov rahbarlik qildi. Toshkent zilziladan keyin qayta qurildi, Mirzacho'l va Qarshi cho'li o'zlashtirildi, 1977-yilda metro ishga tushdi.",
+      "## Sanoat va ruslashtirish",
+      "1956-yilda Gazli gaz koni topildi, 1958-yilda Navoiy shahriga asos solindi, Muruntov koni oltin bera boshladi. Navoiy, Zarafshon va Uchquduq \"yopiq shahar\" bo'lib, Markazga bo'ysunardi, foydaning juda oz qismi respublikada qolardi. Rus tilining mavqeyi kuchaytirildi. Respublikada 127 millat vakili yashardi.",
+      "## Orol fojiasi",
+      "Paxta uchun Amudaryo va Sirdaryo suvi ko'plab olingani sabab 1960-yillardan Orol dengizi quriy boshladi. Baliqchilik yo'qoldi, tuzli chang atrofga tarqaldi.",
+      "## Siyosiy tizim",
+      "1978-yilda respublika yangi Konstitutsiya qabul qildi, ammo barcha muhim lavozimga odamlar partiya ruxsati bilan tayinlanardi."
+     ],
+     "terms": [
+      [
+       "Yopiq shahar",
+       "maxfiy korxonalari bor, Markazga bo'ysungan shahar"
+      ],
+      [
+       "Nomenklatura",
+       "partiya tasdiqlaydigan rahbar lavozimlar"
+      ],
+      [
+       "Ekologiya",
+       "tabiat va muhit muvozanati"
+      ]
+     ],
+     "dates": [
+      [
+       "1956-yil",
+       "Gazli koni topildi"
+      ],
+      [
+       "1958-yil",
+       "Navoiy shahriga asos solindi"
+      ],
+      [
+       "1977-yil",
+       "Toshkent metrosi"
+      ]
+     ],
+     "people": [
+      [
+       "Sharof Rashidov",
+       "respublika rahbari"
+      ],
+      [
+       "Maqsud Shayxzoda",
+       "qatag'on qilingan shoir"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Urushdan keyin ham paxta rejalari oshirilgan.",
+       "answer": "To'g'ri",
+       "explain": "Tomorqalar hisobiga ham."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Orol dengizi tabiiy sovuq sabab quriy boshlagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Daryo suvi sug'orishga olingani sabab."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkent metrosi 1977-yilda ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "Birinchi navbatida 9 bekat bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Navoiy va Uchquduq mahalliy hokimiyatga to'liq bo'ysungan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular \"yopiq shahar\" edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gazli qaysi boylik koni?",
+       "options": [
+        "Oltin",
+        "Ko'mir",
+        "Gaz",
+        "Uran"
+       ],
+       "answer": 2,
+       "explain": "1956-yilda topilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Muruntov nima koni?",
+       "options": [
+        "Gaz",
+        "Oltin",
+        "Neft",
+        "Tuz"
+       ],
+       "answer": 1,
+       "explain": "Dunyodagi eng yiriklardan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Respublikaga 1959-yildan kim rahbarlik qildi?",
+       "options": [
+        "Usmon Yusupov",
+        "Sharof Rashidov",
+        "Islom Karimov",
+        "Akmal Ikromov"
+       ],
+       "answer": 1,
+       "explain": "1983-yilgacha."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi doston 1950-yillar boshida qoralangan?",
+       "options": [
+        "Qirq qiz",
+        "Alpomish",
+        "Go'ro'g'li",
+        "Kuntug'mish"
+       ],
+       "answer": 1,
+       "explain": "Xalq og'zaki ijodi durdonasi."
+      }
+     ],
+     "pages": "170–176",
+     "id": "10-uzb-29"
+    },
+    {
+     "n": 30,
+     "title": "1980–1990-yillarda O'zbekiston",
+     "text": [
+      "## Inqiroz",
+      "1980-yillarga kelib sovet iqtisodiyoti turg'unlikka tushdi. Afg'onistondagi urush katta mablag' yedi, unda 1500 dan ortiq o'zbekistonlik halok bo'ldi. Yuriy Andropov muammolar uchun aybdorlarni qidira boshladi.",
+      "## \"Paxta ishi\"",
+      "Hosilni qo'shib yozish butun mamlakatda uchrasa ham, asosiy zarba O'zbekistonga berildi. 1983-yilda Gdlyan va Ivanov boshchiligidagi tergov guruhi keldi. 40 mingga yaqin kishi tergov qilindi, 5 mingdan ortig'i jinoiy javobgarlikka tortildi. Ko'plari aybsiz edi, guvohlikni olish uchun qiynoq va oilaga bosim ishlatildi. Butun bir xalqni qoralashga urinish bo'ldi. 1980-yillar oxiridan ayrim ishlar qayta ko'rilib, aybsizlar oqlandi.",
+      "## Ijtimoiy hayot",
+      "Maktablar yetishmasdi: 1987-yilda ularning 72 foizi ikki smenada ishladi. Rus tiliga o'zbek tilidan ancha ko'p soat ajratildi. Din ta'qib qilindi, janozada qatnashgan rahbarlar jazolandi, Navro'z bayrami taqiqlandi.",
+      "## Qayta qurish",
+      "1985-yilda Mixail Gorbachyov qayta qurish siyosatini e'lon qildi. Oshkoralik muammolar haqida ochiq gapirishga imkon berdi, ammo iqtisodiy islohotlar muvaffaqiyatsiz tugadi.",
+      "## Farg'ona fojiasi",
+      "1989-yil may oyi oxirida Quvasoydagi janjal iyunda mahalliy yoshlar va mesxeti turklari to'qnashuviga aylandi. Rasmiy ma'lumotga ko'ra, 103 kishi halok bo'ldi, 1011 kishi yaralandi, 757 xonadon yondirildi. Qo'qonda askarlar namoyishchilarga o'q uzdi."
+     ],
+     "terms": [
+      [
+       "Qayta qurish",
+       "Gorbachyov e'lon qilgan islohotlar siyosati"
+      ],
+      [
+       "Oshkoralik",
+       "muammolarni ochiq muhokama qilish"
+      ],
+      [
+       "Qo'shib yozish",
+       "hisobotda natijani soxta oshirish"
+      ]
+     ],
+     "dates": [
+      [
+       "1983-yil",
+       "tergov guruhi keldi"
+      ],
+      [
+       "1985-yil",
+       "qayta qurish"
+      ],
+      [
+       "1989-yil iyun",
+       "Farg'ona fojiasi"
+      ]
+     ],
+     "people": [
+      [
+       "Mixail Gorbachyov",
+       "SSSRning so'nggi rahbari"
+      ],
+      [
+       "Yuriy Andropov",
+       "SSSR rahbari, 1982–1984"
+      ],
+      [
+       "T. Gdlyan",
+       "\"paxta ishi\" tergovchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Paxta ishi\"da ko'p begunohlar jazolangan.",
+       "answer": "To'g'ri",
+       "explain": "Qiynoq va bosim qo'llangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qayta qurish siyosatini Andropov e'lon qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Gorbachyov, 1985-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1980-yillarda Navro'z taqiqlangan.",
+       "answer": "To'g'ri",
+       "explain": "Diniy bayram deb qoralangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Farg'ona fojiasi 1986-yilda bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1989-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Paxta ishi\" tergoviga kimlar rahbarlik qildi?",
+       "options": [
+        "Brejnev va Kosigin",
+        "Gdlyan va Ivanov",
+        "Ikromov va Xo'jayev",
+        "Frunze va Kobozev"
+       ],
+       "answer": 1,
+       "explain": "1983-yildan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Qayta qurish\" qachon boshlandi?",
+       "options": [
+        "1979-yil",
+        "1985-yil",
+        "1989-yil",
+        "1991-yil"
+       ],
+       "answer": 1,
+       "explain": "Aprel plenumi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Farg'ona voqealari qaysi shahardagi janjaldan boshlandi?",
+       "options": [
+        "Jizzax",
+        "Navoiy",
+        "Quvasoy",
+        "Buxoro"
+       ],
+       "answer": 2,
+       "explain": "May oyi oxirida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Afg'on urushida qancha o'zbekistonlik halok bo'ldi?",
+       "options": [
+        "1500 dan ortiq",
+        "100 ga yaqin",
+        "20 mingdan ortiq",
+        "50 ga yaqin"
+       ],
+       "answer": 0,
+       "explain": "1515 nafar."
+      }
+     ],
+     "pages": "177–183",
+     "id": "10-uzb-30"
+    },
+    {
+     "n": 31,
+     "title": "Sharof Rashidov",
+     "text": [
+      "## Yoshligi",
+      "Sharof Rashidov 1917-yil noyabrda Jizzaxda tug'ilgan. Samarqandda o'qib, muallim va jurnalist bo'lib ishladi, she'r va hikoyalar yozdi.",
+      "## Urush yillari",
+      "1941-yilda u Frunze shahridagi piyodalar bilim yurtini jadal dastur bo'yicha tugatib, kichik siyosiy rahbar sifatida Kalinin frontiga jo'natildi. Janglarda yaralangach, xizmatdan bo'shatildi. Yaqinlarining aytishicha, u urush haqida gapirishni yoqtirmagan.",
+      "## Davlat ishida",
+      "1950–1959-yillarda Oliy Sovet Prezidiumi raisi, 1959-yildan umrining oxirigacha O'zbekiston Kompartiyasining birinchi kotibi bo'ldi. Uning davrida yangi shaharlar, zavodlar, kanallar va teatrlar qurildi. Shu bilan birga, u sovet tizimining paxta talabini ham bajarishga majbur edi.",
+      "## 1966-yilgi zilzila",
+      "26-aprel tongida Toshkentda kuchli yer qimirladi. Zarba vertikal bo'lgani uchun qurbonlar kam — 8 kishi halok bo'ldi, lekin 78 ming oila boshpanasiz qoldi. Ertasi kuni Brejnev va Kosigin yetib keldi. Rashidov vaziyat haqida hisobot berdi, shaharni barcha respublikalar yordami bilan qayta tiklash qaror qilindi. Bir necha yilda yangi mavzelar barpo etildi.",
+      "## So'nggi kunlari",
+      "\"Paxta ishi\" boshlanib, Moskva bosimi kuchaygan paytda, 1983-yil 31-oktabrda Rashidov yurak xurujidan vafot etdi. Keyin nomi qoralandi, mustaqillik yillarida esa yaxshi nomi tiklandi. 2017-yilda uning 100 yilligi keng nishonlandi."
+     ],
+     "terms": [
+      [
+       "Politruk",
+       "qo'shindagi siyosiy rahbar"
+      ],
+      [
+       "Birinchi kotib",
+       "respublika partiya tashkilotining rahbari"
+      ]
+     ],
+     "dates": [
+      [
+       "1959-yil",
+       "birinchi kotib etib saylandi"
+      ],
+      [
+       "1966-yil 26-aprel",
+       "Toshkent zilzilasi"
+      ],
+      [
+       "1983-yil 31-oktabr",
+       "Rashidov vafot etdi"
+      ]
+     ],
+     "people": [
+      [
+       "Sharof Rashidov",
+       "davlat arbobi va yozuvchi, 1917–1983"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sharof Rashidov yozuvchi ham bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "She'r, hikoya va romanlar yozgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "U urushda qatnashmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Kalinin frontida jang qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toshkent zilzilasidan so'ng 78 ming oila uysiz qolgan.",
+       "answer": "To'g'ri",
+       "explain": "300 mingga yaqin kishi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rashidov 1991-yilda vafot etgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1983-yil 31-oktabrda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkent zilzilasi qachon bo'lgan?",
+       "options": [
+        "1959-yil 15-mart",
+        "1977-yil 7-noyabr",
+        "1966-yil 26-aprel",
+        "1948-yil 6-oktabr"
+       ],
+       "answer": 2,
+       "explain": "Tong soat 5 dan 23 daqiqa o'tganda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sharof Rashidov qayerda tug'ilgan?",
+       "options": [
+        "Buxoroda",
+        "Xivada",
+        "Andijonda",
+        "Jizzaxda"
+       ],
+       "answer": 3,
+       "explain": "1917-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zilzilada qurbonlar nega kam bo'lgan?",
+       "options": [
+        "Odamlar oldindan ko'chirilgani uchun",
+        "Shahar bo'sh bo'lgani uchun",
+        "Kuchsiz bo'lgani uchun",
+        "Silkinish vertikal bo'lgani uchun"
+       ],
+       "answer": 3,
+       "explain": "8 kishi halok bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zilziladan so'ng Toshkentga kim keldi?",
+       "options": [
+        "Stalin",
+        "Brejnev va Kosigin",
+        "Gorbachyov",
+        "Andropov"
+       ],
+       "answer": 1,
+       "explain": "SSSR rahbarlari."
+      }
+     ],
+     "pages": "184",
+     "id": "10-uzb-31"
+    },
+    {
+     "n": 32,
+     "title": "O'zbekistonda ijtimoiy-siyosiy faollik va mustaqillik sari intilishning kuchayishi",
+     "text": [
+      "## Yangi rahbariyat",
+      "Farg'ona fojiasidan keyingi og'ir paytda, 1989-yil 23-iyunda respublika rahbarligiga Islom Karimov keldi. U paxta rejalarini kamaytirish, dehqonlarga tomorqa berish va \"paxta ishi\"dagi aybsizlarni oqlash yo'lini tutdi.",
+      "## Davlat tili",
+      "1989-yil 21-oktabrda Oliy Sovet \"Davlat tili haqida\"gi qonunni qabul qildi va o'zbek tili davlat tili maqomini oldi. Bu milliy uyg'onish yo'lidagi muhim g'alaba edi.",
+      "## Prezidentlik va Deklaratsiya",
+      "1990-yil 24-martda Islom Karimov O'zbekiston SSR Prezidenti etib saylandi. Ittifoqdosh respublikalar orasida bu lavozim birinchilardan bo'lib shu yerda joriy etildi. 20-iyunda Mustaqillik Deklaratsiyasi qabul qilinib, respublika qonunlarining ustunligi e'lon qilindi. Bu hujjat mustaqillik sari huquqiy zamin yaratdi.",
+      "## Avgust voqealari",
+      "1991-yil 19-avgustda Moskvada imperiyani saqlab qolmoqchi bo'lgan kuchlar davlat to'ntarishiga urindi. Uch kundan so'ng u barbod bo'ldi. 25-avgustda O'zbekistondagi ichki ishlar va xavfsizlik idoralari respublika Prezidentiga bo'ysundirildi.",
+      "## Mustaqillik",
+      "1991-yil 31-avgustda Oliy Kengash sessiyasi O'zbekiston Respublikasining davlat mustaqilligi haqidagi bayonotni va Mustaqillik asoslari to'g'risidagi qonunni qabul qildi. 1-sentabr Mustaqillik kuni deb belgilandi. 29-dekabrda o'tgan referendumda saylovchilarning 98 foizdan ortig'i mustaqillikni yoqladi. Shu tariqa bir asrdan ortiq davom etgan qaramlik tugadi. 1992-yil 2-martda O'zbekiston Birlashgan Millatlar Tashkilotiga a'zo bo'ldi."
+     ],
+     "terms": [
+      [
+       "Deklaratsiya",
+       "davlatning rasmiy bayonoti"
+      ],
+      [
+       "Referendum",
+       "umumxalq ovoz berishi"
+      ],
+      [
+       "Suverenitet",
+       "davlatning mustaqilligi"
+      ]
+     ],
+     "dates": [
+      [
+       "1989-yil 21-oktabr",
+       "Davlat tili qonuni"
+      ],
+      [
+       "1990-yil 20-iyun",
+       "Mustaqillik Deklaratsiyasi"
+      ],
+      [
+       "1991-yil 31-avgust",
+       "mustaqillik e'lon qilindi"
+      ]
+     ],
+     "people": [
+      [
+       "Islom Karimov",
+       "O'zbekistonning birinchi Prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "O'zbek tili 1989-yilda davlat tili bo'ldi.",
+       "answer": "To'g'ri",
+       "explain": "21-oktabrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mustaqillik Deklaratsiyasi 1991-yil avgustda qabul qilingan.",
+       "answer": "Noto'g'ri",
+       "explain": "1990-yil 20-iyunda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1991-yilgi Moskva to'ntarishi muvaffaqiyatsiz tugagan.",
+       "answer": "To'g'ri",
+       "explain": "Uch kun ichida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mustaqillik kuni 31-avgust deb belgilangan.",
+       "answer": "Noto'g'ri",
+       "explain": "1-sentabr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekiston mustaqilligi qachon e'lon qilindi?",
+       "options": [
+        "1991-yil 31-avgust",
+        "1990-yil 20-iyun",
+        "1989-yil 21-oktabr",
+        "1991-yil 29-dekabr"
+       ],
+       "answer": 0,
+       "explain": "Oliy Kengash sessiyasida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekistonda prezidentlik qachon joriy etildi?",
+       "options": [
+        "1991-yil 1-sentabr",
+        "1989-yil 23-iyun",
+        "1992-yil 8-dekabr",
+        "1990-yil 24-mart"
+       ],
+       "answer": 3,
+       "explain": "Oliy Sovet sessiyasida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mustaqillik referendumi qachon o'tdi?",
+       "options": [
+        "1991-yil 29-dekabr",
+        "1991-yil 19-avgust",
+        "1990-yil 24-mart",
+        "1992-yil 2-mart"
+       ],
+       "answer": 0,
+       "explain": "98 foizdan ortiq ovoz."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1989-yil 23-iyunda respublika rahbari kim bo'ldi?",
+       "options": [
+        "Sharof Rashidov",
+        "Usmon Yusupov",
+        "Islom Karimov",
+        "Mixail Gorbachyov"
+       ],
+       "answer": 2,
+       "explain": "Keyin birinchi Prezident."
+      }
+     ],
+     "pages": "185–187",
+     "id": "10-uzb-32"
+    }
+   ]
+  }
+ ]
+}
