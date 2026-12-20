@@ -258,7 +258,10 @@ export function DtmHistorySchoolTopic() {
 }
 
 function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<ReturnType<typeof findTopic>>) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  // Matn, savollar va TO'G'RI/NOTO'G'RI tugmalari faqat o'zbekcha — topshiriq ko'rsatmasi ham
+  // interfeys tilidan qat'i nazar o'zbekcha chiqadi.
+  const tUz = useMemo(() => i18n.getFixedT('uz'), [i18n])
   const navigate = useNavigate()
   const log = useActivity(s => s.log)
   const save = useHistorySchool(s => s.save)
@@ -268,6 +271,7 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
   const [drawer, setDrawer] = useState(false)
   const textRef = useRef<HTMLElement>(null)
   const questionsRef = useRef<HTMLElement>(null)
+  const resultRef = useRef<HTMLDivElement>(null)
 
   const total = topic.questions.length
   const correct = useMemo(() => topic.questions.filter((q, i) => isCorrect(q, answers[i])).length, [answers, topic])
@@ -289,12 +293,15 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
     setSubmitted(true)
     save(topic.id, correct, total)
     log('quiz_submitted', { source: 'dtm_history_school', topic: topic.id, correct, total, passed })
-    questionsRef.current?.scrollTo({ top: questionsRef.current.scrollHeight, behavior: 'smooth' })
   }
+  // Kichik ekranda butun sahifa, kattasida faqat savollar ustuni aylanadi — scrollIntoView ikkalasiga mos.
+  useEffect(() => {
+    if (submitted) resultRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
+  }, [submitted])
   const retry = () => {
     setAnswers({})
     setSubmitted(false)
-    questionsRef.current?.scrollTo({ top: 0, behavior: 'smooth' })
+    questionsRef.current?.firstElementChild?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
   }
   const go = (tp: SchoolTopic | null) => { if (tp) navigate(`/dtm/history/school/${book.id}/${tp.n}`) }
 
@@ -323,8 +330,8 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
           </button>
         </div>
 
-        <section className="grid lg:grid-cols-[minmax(0,1.08fr)_minmax(0,1fr)] grid-cols-1 gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
-          <article ref={textRef} className="paper-panel overflow-auto lg:!px-8">
+        <section className="grid lg:grid-cols-[minmax(0,1.08fr)_minmax(0,1fr)] grid-cols-1 gap-5 flex-1 min-h-0 content-start lg:content-stretch lg:overflow-hidden overflow-y-auto">
+          <article ref={textRef} className="paper-panel lg:overflow-auto lg:!px-8">
             <p className="text-[10px] tracking-[0.25em] text-slate-500 mb-1">
               {t('dtm.history.school.topicN', { n: topicNo(topic) }).toUpperCase()}
               {topic.pages && <span className="ml-2 tracking-normal normal-case text-[11px] text-slate-500">· {t('dtm.history.school.pages', { p: topic.pages })}</span>}
@@ -340,16 +347,16 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
             <p className="mt-5 text-[11px] text-slate-500">{t('dtm.history.school.source', { s: data.source, n: topicNo(topic) })}</p>
           </article>
 
-          <aside ref={questionsRef} className="paper-panel overflow-auto flex flex-col gap-4">
+          <aside ref={questionsRef} className="paper-panel lg:overflow-auto flex flex-col gap-4">
             <p className="text-[10px] tracking-[0.25em] text-slate-500">
-              {t('dtm.history.school.questions', { a: 1, b: total }).toUpperCase()}
+              {tUz('dtm.history.school.questions', { a: 1, b: total }).toUpperCase()}
             </p>
             {groups.map(g => (
               <div key={g.items[0].i} className="flex flex-col gap-3">
                 <div className="rounded-xl border border-slate-300 bg-white/70 p-3.5 text-[13px] leading-6 text-slate-800 whitespace-pre-line">
                   {g.kind === 'tf'
-                    ? t('dtm.history.school.tfIntro', { a: g.items[0].i + 1, b: g.items[g.items.length - 1].i + 1 })
-                    : t('dtm.history.school.mcqIntro', { a: g.items[0].i + 1, b: g.items[g.items.length - 1].i + 1 })}
+                    ? tUz('dtm.history.school.tfIntro', { a: g.items[0].i + 1, b: g.items[g.items.length - 1].i + 1 })
+                    : tUz('dtm.history.school.mcqIntro', { a: g.items[0].i + 1, b: g.items[g.items.length - 1].i + 1 })}
                 </div>
                 {g.items.map(({ q, i }) => (
                   <QuestionCard key={i} num={i + 1} q={q} value={answers[i]} submitted={submitted}
@@ -359,7 +366,7 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
             ))}
 
             {submitted ? (
-              <div className={`rounded-2xl p-4 border-2 ${passed ? 'border-emerald-500/50 bg-emerald-500/10' : 'border-amber-500/50 bg-amber-500/10'}`}>
+              <div ref={resultRef} className={`rounded-2xl p-4 border-2 ${passed ? 'border-emerald-500/50 bg-emerald-500/10' : 'border-amber-500/50 bg-amber-500/10'}`}>
                 <p className={`text-lg font-extrabold ${passed ? 'text-emerald-700' : 'text-amber-700'}`}>
                   {t('dtm.history.school.result', { c: correct, n: total })}
                 </p>
@@ -431,8 +438,10 @@ function AnnotatedText({ topic, scrollRef }: { topic: SchoolTopic; scrollRef: Re
     const el = scrollRef.current
     if (!el || !pop) return
     const close = () => setPop(null)
-    el.addEventListener('scroll', close, { passive: true })
-    return () => el.removeEventListener('scroll', close)
+    // Katta ekranda matnning o'zi, kichigida uning ota elementi (butun sahifa) aylanadi.
+    const targets = [el, el.parentElement]
+    targets.forEach(x => x?.addEventListener('scroll', close, { passive: true }))
+    return () => targets.forEach(x => x?.removeEventListener('scroll', close))
   }, [pop, scrollRef])
 
   const onSelect = () => {
