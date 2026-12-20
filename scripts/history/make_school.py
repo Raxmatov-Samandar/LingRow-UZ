@@ -64,6 +64,8 @@ BOOKS = {
     "10-jahon": {"grade": 10, "subject": "Jahon tarixi", "source": "10-sinf «Jahon tarixi» darsligi (2022)", "modules": ["g10j_1", "g10j_2", "g10j_3", "g10j_4", "g10j_5", "g10j_6"], "meta": "g10j_meta"},
     "10-uzb-2017": {"grade": 10, "subject": "O'zbekiston tarixi (2017 nashri)", "source": "10-sinf «O'zbekiston tarixi» darsligi (2017)", "modules": ["g10u17_1", "g10u17_2", "g10u17_3", "g10u17_4", "g10u17_5", "g10u17_6"], "meta": "g10u17_meta"},
     "10-jahon-2017": {"grade": 10, "subject": "Jahon tarixi (2017 nashri)", "source": "10-sinf «Jahon tarixi» darsligi (2017)", "modules": ["g10j17_1", "g10j17_2", "g10j17_3", "g10j17_4", "g10j17_5"], "meta": "g10j17_meta"},
+    "11-uzb": {"grade": 11, "subject": "O'zbekiston tarixi", "source": "11-sinf «O'zbekiston tarixi» darsligi (2025)", "modules": ["g11u_1", "g11u_2", "g11u_3", "g11u_4", "g11u_5", "g11u_6"], "meta": "g11u_meta"},
+    "11-jahon": {"grade": 11, "subject": "Jahon tarixi", "source": "11-sinf «Jahon tarixi» darsligi (2025)", "modules": ["g11j_1", "g11j_2", "g11j_3", "g11j_4", "g11j_5", "g11j_6"], "meta": "g11j_meta"},
 }
 
 

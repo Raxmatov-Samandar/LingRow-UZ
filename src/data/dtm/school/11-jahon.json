@@ -1,0 +1,3773 @@
+{
+ "book": "11-jahon",
+ "grade": 11,
+ "subject": "Jahon tarixi",
+ "source": "11-sinf «Jahon tarixi» darsligi (2025)",
+ "chapters": [
+  {
+   "title": "1-bob. XX asr oxiri — XXI asr birinchi choragida dunyo mamlakatlari",
+   "topics": [
+    {
+     "n": 1,
+     "title": "XX asr oxiri — XXI asr birinchi choragida xalqaro munosabatlar",
+     "text": [
+      "## Ikki qutbli dunyoning tugashi",
+      "Jahon tarixi eng yangi davrining uchinchi bosqichi 1991-yildan boshlanadi. Shu yili SSSR parchalandi va \"sovuq urush\" yakunlandi. AQSH va SSSR atrofida bo'lingan ikki qutbli dunyo barham topdi. Asta-sekin bir nechta kuchli markazdan iborat ko'p qutbli dunyo shakllana boshladi.",
+      "## Yangi ziddiyatlar",
+      "Eski mafkura yo'qolgan joylarda millatchilik va diniy mutaassiblik kuchaydi. Yugoslaviya, Kavkaz va Afrikaning ayrim mamlakatlarida urushlar bo'ldi. Ko'p davlatlarda iqtisodiy islohotlar qiyin kechdi.",
+      "## Terrorizm xavfi",
+      "2001-yil 11-sentabrda AQSHda terrorchilar samolyotlarni egallab, Nyu York va Vashingtondagi binolarga hujum qildi. Uch mingga yaqin odam halok bo'ldi. Shundan keyin ko'p davlatlar terrorizmga qarshi birlashdi.",
+      "## Yangi markazlar",
+      "Xitoy, Hindiston, Braziliya, Turkiya kabi davlatlarning ta'siri oshdi. 2001-yilda Shanxay hamkorlik tashkiloti tuzildi. 2009-yilda Braziliya, Rossiya, Hindiston va Xitoy rahbarlari birinchi sammitini o'tkazdi, keyin Janubiy Afrika ham qo'shilib, BRIKS paydo bo'ldi.",
+      "## Bugungi muammolar",
+      "2020-yilda COVID-19 pandemiyasi butun dunyoga tarqaldi. Korxonalar to'xtadi, odamlar masofadan ishladi va o'qidi. Rasmiy ma'lumotga ko'ra, yetti milliondan ortiq kishi vafot etdi. Rossiya–Ukraina urushi, Yaqin Sharqdagi to'qnashuvlar ham xalqaro vaziyatni keskinlashtirdi. Davlatlarning o'zaro ishonchi pasaydi."
+     ],
+     "terms": [
+      [
+       "Globallashuv",
+       "dunyo mamlakatlarining iqtisodiy, siyosiy va madaniy yaqinlashuvi"
+      ],
+      [
+       "Modernizatsiya",
+       "jamiyat va iqtisodiyotni yangilash"
+      ],
+      [
+       "Pandemiya",
+       "kasallikning butun dunyoga tarqalishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1991-yil",
+       "SSSR parchalandi"
+      ],
+      [
+       "2001-yil 11-sentabr",
+       "AQSHdagi terror hujumlari"
+      ],
+      [
+       "2020-yil",
+       "COVID-19 pandemiyasi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "SSSR parchalangach ikki qutbli dunyo barham topgan.",
+       "answer": "To'g'ri",
+       "explain": "\"Sovuq urush\" ham yakunlandi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2001-yil 11-sentabr hujumlari Yaponiyada bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "AQSHda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "COVID-19 pandemiyasi 2020-yilda dunyoga tarqalgan.",
+       "answer": "To'g'ri",
+       "explain": "Iqtisodiyotga ham zarar yetkazdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "SHHT 1991-yilda tuzilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "2001-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Eng yangi davrning uchinchi bosqichi qaysi yildan boshlanadi?",
+       "options": [
+        "1945",
+        "1991",
+        "2001",
+        "1918"
+       ],
+       "answer": 1,
+       "explain": "SSSR parchalangan yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "BRIKSning birinchi sammiti qachon o'tdi?",
+       "options": [
+        "1995-yil",
+        "2020-yil",
+        "2009-yil",
+        "1991-yil"
+       ],
+       "answer": 2,
+       "explain": "To'rt davlat qatnashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Globallashuv nima?",
+       "options": [
+        "Davlatning yopilishi",
+        "Yangi din",
+        "Harbiy ittifoq",
+        "Mamlakatlarning yaqinlashuvi"
+       ],
+       "answer": 3,
+       "explain": "Iqtisod, siyosat va madaniyatda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ko'p qutbli dunyoning belgisi qaysi?",
+       "options": [
+        "Faqat bitta davlat hukmronligi",
+        "Savdoning yo'qligi",
+        "Bir nechta kuchli markaz",
+        "Yagona valyuta"
+       ],
+       "answer": 2,
+       "explain": "Xitoy, Hindiston va boshqalar kuchaydi."
+      }
+     ],
+     "pages": "5–8",
+     "id": "11-jahon-1"
+    },
+    {
+     "n": 2,
+     "title": "Sharqiy Yevropa mamlakatlarida demokratik inqiloblar va sotsialistik lagerning parchalanishi",
+     "text": [
+      "## Inqiroz va Polsha",
+      "1980-yillarda sotsialistik davlatlar chuqur inqirozga uchradi. SSSRdagi \"qayta qurish\" siyosati Sharqiy Yevropada ham o'zgarishlarga yo'l ochdi. Polshada \"Birdamlik\" kasaba uyushmasi kuchli harakatga aylandi. 1989-yilgi saylovda kommunistlar mag'lub bo'ldi. 1990-yilda \"Birdamlik\" yetakchisi Lex Valensa prezident etib saylandi. Odamlar yangi va erkin hayotga umid bog'ladi.",
+      "## Berlin devori",
+      "1989-yil 9-noyabrda Germaniyani ikkiga bo'lib turgan Berlin devori ochildi. 1990-yil 3-oktabrda GDR va GFR birlashdi. Chexoslovakiya, Vengriya va Bolgariyada ham hokimiyat asosan tinch yo'l bilan almashdi.",
+      "## Ruminiya",
+      "Ruminiyada o'zgarish qonli kechdi. 1989-yil dekabrda Timishoara shahridagi namoyish o'qqa tutildi. Qo'zg'olon butun mamlakatga yoyildi va Nikolae Chaushesku hokimiyati ag'darildi.",
+      "## Yugoslaviya va Chexoslovakiya",
+      "Yugoslaviya oltita respublikadan iborat edi. 1991–1992-yillarda Sloveniya, Xorvatiya, Makedoniya va Bosniya undan ajraldi, urushlar boshlandi. 1999-yilda Kosovo mojarosi tufayli NATO Yugoslaviyani bombardimon qildi. 2006-yilda Chernogoriya mustaqil bo'ldi. Chexoslovakiya esa 1993-yil 1-yanvarda tinch yo'l bilan Chexiya va Slovakiyaga bo'lindi.",
+      "## G'arb bilan yaqinlashuv",
+      "Bozor iqtisodiyotiga o'tishda narxlar oshdi va ishsizlik ko'paydi. Keyin ahvol yaxshilandi. Mintaqa davlatlarining ko'pi Yevropa Ittifoqi va NATOga a'zo bo'ldi. Kosovo va Serbiya munosabati hali ham keskin."
+     ],
+     "terms": [
+      [
+       "Sotsialistik lager",
+       "SSSR ta'siridagi davlatlar guruhi"
+      ],
+      [
+       "Plyuralizm",
+       "fikrlar va partiyalarning xilma-xilligi"
+      ],
+      [
+       "NATO",
+       "Shimoliy Atlantika harbiy ittifoqi"
+      ]
+     ],
+     "dates": [
+      [
+       "1989-yil 9-noyabr",
+       "Berlin devori ochildi"
+      ],
+      [
+       "1990-yil 3-oktabr",
+       "Germaniya birlashdi"
+      ],
+      [
+       "1993-yil 1-yanvar",
+       "Chexiya va Slovakiya ajraldi"
+      ]
+     ],
+     "people": [
+      [
+       "Lex Valensa",
+       "\"Birdamlik\" yetakchisi, Polsha prezidenti"
+      ],
+      [
+       "Nikolae Chaushesku",
+       "Ruminiyaning ag'darilgan rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Berlin devori 1989-yil noyabrda ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "9-noyabr."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ruminiyada hokimiyat qon to'kilmasdan almashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Mingdan ortiq kishi halok bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chexoslovakiya tinch yo'l bilan ikkiga bo'lingan.",
+       "answer": "To'g'ri",
+       "explain": "1993-yil 1-yanvar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yugoslaviya o'nta respublikadan iborat edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Oltita respublikadan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Polshadagi \"Birdamlik\" harakatining yetakchisi kim?",
+       "options": [
+        "Ion Iliesku",
+        "Nikolae Chaushesku",
+        "Lex Valensa",
+        "Gelmut Kol"
+       ],
+       "answer": 2,
+       "explain": "1990-yilda prezident bo'ldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "GDR va GFR qachon birlashdi?",
+       "options": [
+        "1989-yil 9-noyabr",
+        "1993-yil 1-yanvar",
+        "1990-yil 3-oktabr",
+        "1991-yil 26-dekabr"
+       ],
+       "answer": 2,
+       "explain": "Germaniya birligi kuni."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "NATO 1999-yilda qaysi davlatni bombardimon qildi?",
+       "options": [
+        "Yugoslaviya",
+        "Polsha",
+        "Vengriya",
+        "Bolgariya"
+       ],
+       "answer": 0,
+       "explain": "Kosovo mojarosi tufayli."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Chernogoriya qachon mustaqil bo'ldi?",
+       "options": [
+        "1991-yil",
+        "1999-yil",
+        "2014-yil",
+        "2006-yil"
+       ],
+       "answer": 3,
+       "explain": "Referendumdan keyin Serbiyadan ajraldi."
+      }
+     ],
+     "pages": "9–12",
+     "id": "11-jahon-2"
+    },
+    {
+     "n": 3,
+     "title": "Sovet respublikalarida mustaqillikning e'lon qilinishi va SSSRning parchalanishi",
+     "text": [
+      "## Millatlararo keskinlik",
+      "Qayta qurish davrida sovet respublikalarida yig'ilib qolgan muammolar yuzaga chiqdi. 1986-yilda Olmaotada yoshlar namoyishi bostirildi. Sumgait, Farg'ona va O'sh shaharlarida millatlararo to'qnashuvlar bo'ldi. Markaz bu muammolarni vaqtida hal qila olmadi.",
+      "## Mustaqillik sari",
+      "Latviya, Litva va Estoniyada xalq frontlari tuzildi. Bu respublikalar 1990-yilda SSSR tarkibidan chiqishga kirishdi. Boshqa respublikalar ham mustaqillik deklaratsiyalarini qabul qilib, o'z qonunlarini ittifoq qonunlaridan ustun qo'ydi.",
+      "## SSSRning tugashi",
+      "1991-yil avgustda bir guruh sovet rahbari GKCHP tuzib, hokimiyatni qo'lga olishga urindi. Urinish barbod bo'ldi va parchalanish tezlashdi. 8-dekabrda Rossiya, Ukraina va Belarus rahbarlari SSSR tugaganini e'lon qildi. 21-dekabrda Olmaotada 11 respublika Mustaqil Davlatlar Hamdo'stligi — MDHga birlashdi. 26-dekabrda SSSR rasman tugatildi.",
+      "## Yangi davlatlar muammolari",
+      "Respublikalar orasidagi iqtisodiy aloqalar uzildi. Rossiya va Ukraina Qora dengiz floti hamda Sevastopol haqida bahslashdi. Tojikiston va Moldovada ichki urushlar bo'ldi. Gruziya 2009-yilda MDHdan chiqdi.",
+      "## Markaziy Osiyodagi yaqinlashuv",
+      "Uzoq vaqt chegara va suv masalalari mintaqa davlatlarini ajratib turdi. 2016-yildan keyin O'zbekiston qo'shnilarga ochiq siyosat yurita boshladi. 2018-yildan besh davlat rahbarlari muntazam Maslahat uchrashuvlarini o'tkazadi. 2019-yilda O'zbekiston Turkiy kengashga, hozirgi Turkiy davlatlar tashkilotiga qo'shildi."
+     ],
+     "terms": [
+      [
+       "GKCHP",
+       "Favqulodda holat bo'yicha davlat qo'mitasi"
+      ],
+      [
+       "MDH",
+       "Mustaqil Davlatlar Hamdo'stligi"
+      ],
+      [
+       "Ko'ppartiyaviylik",
+       "bir nechta partiya erkin raqobat qiladigan tizim"
+      ]
+     ],
+     "dates": [
+      [
+       "1991-yil 19–21-avgust",
+       "GKCHP voqealari"
+      ],
+      [
+       "1991-yil 8-dekabr",
+       "SSSR tugagani haqidagi bitim"
+      ],
+      [
+       "1991-yil 21-dekabr",
+       "Olmaota deklaratsiyasi"
+      ]
+     ],
+     "people": [
+      [
+       "Mixail Gorbachyov",
+       "SSSRning birinchi va oxirgi prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "GKCHP 1991-yil avgustda tuzilgan.",
+       "answer": "To'g'ri",
+       "explain": "Hokimiyatni egallashga uringan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Latviya, Litva va Estoniya MDHga kirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular MDHga qo'shilmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "SSSR 1991-yil 26-dekabrda rasman tugatilgan.",
+       "answer": "To'g'ri",
+       "explain": "Respublikalar kengashi deklaratsiyasi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gruziya hozir ham MDH a'zosi.",
+       "answer": "Noto'g'ri",
+       "explain": "2009-yilda chiqqan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1991-yil 8-dekabrda SSSR tugaganini qaysi davlatlar e'lon qildi?",
+       "options": [
+        "Rossiya, Ukraina, Belarus",
+        "Qozog'iston, O'zbekiston, Gruziya",
+        "Latviya, Litva, Estoniya",
+        "Armaniston, Ozarbayjon, Moldova"
+       ],
+       "answer": 0,
+       "explain": "MDH tuzishga ham kelishildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1991-yil 21-dekabr uchrashuvi qayerda bo'ldi?",
+       "options": [
+        "Minskda",
+        "Olmaotada",
+        "Moskvada",
+        "Toshkentda"
+       ],
+       "answer": 1,
+       "explain": "11 respublika qatnashdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qora dengiz floti haqida kimlar bahslashdi?",
+       "options": [
+        "Rossiya va Ukraina",
+        "Gruziya va Turkiya",
+        "Moldova va Ruminiya",
+        "Belarus va Polsha"
+       ],
+       "answer": 0,
+       "explain": "Sevastopol masalasi ham bor edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Markaziy Osiyo rahbarlarining Maslahat uchrashuvlari qachondan o'tkaziladi?",
+       "options": [
+        "1991-yil",
+        "2018-yil",
+        "2001-yil",
+        "2024-yil"
+       ],
+       "answer": 1,
+       "explain": "Birinchisi Ostonada."
+      }
+     ],
+     "pages": "13–17",
+     "id": "11-jahon-3"
+    }
+   ]
+  },
+  {
+   "title": "2-bob. Mustaqil Davlatlar Hamdo'stligi mamlakatlari",
+   "topics": [
+    {
+     "n": 4,
+     "title": "Rossiya Federatsiyasi",
+     "text": [
+      "## Og'ir islohotlar",
+      "1992-yil yanvarda Rossiyada narxlar erkin qo'yib yuborildi. Bu keskin islohot \"shok terapiyasi\" deb ataldi. Narxlar juda tez oshdi, ishlab chiqarish qisqardi. Korxonalar xususiylashtirildi, lekin ko'pchilik aholi kambag'allashdi. 1998-yilda mamlakat moliyaviy inqirozga uchradi.",
+      "## Siyosiy kurash",
+      "1993-yilda prezident Boris Yelsin bilan Oliy Sovet o'rtasida keskin ziddiyat chiqdi. Parlament binosi tankdan o'qqa tutildi. Dekabrda yangi Konstitutsiya qabul qilindi. Federatsiya Kengashi va Davlat Dumasidan iborat yangi parlament saylandi.",
+      "## Milliy masala",
+      "Rossiyada ko'p millat yashaydi. Tatariston 1994-yilda markaz bilan vakolatlarni bo'lishish haqida shartnoma imzoladi. Checheniston esa mustaqillik talab qildi. U yerda 1994–1996-yillarda va 1999-yildan boshlab ikki urush bo'ldi. O'n minglab odam halok bo'ldi.",
+      "## Vladimir Putin davri",
+      "1999-yil dekabrda Yelsin iste'foga chiqdi. 2000-yilda Vladimir Putin prezident etib saylandi. U markaziy hokimiyatni kuchaytirdi. 2008-yil avgustda Rossiya va Gruziya o'rtasida besh kunlik urush bo'ldi.",
+      "## Ukraina bilan urush",
+      "2014-yilda Rossiya Qrimni o'ziga qo'shib oldi. Jahondagi ko'pchilik davlat buni tan olmadi. 2022-yil 24-fevralda Rossiya Ukrainaga qo'shin kiritdi va keng ko'lamli urush boshlandi. G'arb davlatlari Rossiyaga qarshi sanksiyalar e'lon qildi. BMTdagi ko'pchilik davlat Ukrainaning hududiy yaxlitligini yoqladi."
+     ],
+     "terms": [
+      [
+       "Shok terapiyasi",
+       "bozor iqtisodiyotiga birdaniga o'tish siyosati"
+      ],
+      [
+       "Inflyatsiya",
+       "pulning qadrsizlanishi va narxlarning oshishi"
+      ],
+      [
+       "Sanksiya",
+       "davlatga qarshi iqtisodiy yoki siyosiy chora"
+      ]
+     ],
+     "dates": [
+      [
+       "1993-yil",
+       "yangi Konstitutsiya"
+      ],
+      [
+       "2000-yil",
+       "Putin prezident etib saylandi"
+      ],
+      [
+       "2014-yil",
+       "Qrim qo'shib olindi"
+      ],
+      [
+       "2022-yil 24-fevral",
+       "Ukrainaga qarshi keng ko'lamli urush"
+      ]
+     ],
+     "people": [
+      [
+       "Boris Yelsin",
+       "Rossiyaning birinchi prezidenti"
+      ],
+      [
+       "Vladimir Putin",
+       "Rossiya prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Shok terapiyasi\" — keskin iqtisodiy islohotlar.",
+       "answer": "To'g'ri",
+       "explain": "Narxlar birdan erkin qo'yilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rossiya Konstitutsiyasi 2000-yilda qabul qilingan.",
+       "answer": "Noto'g'ri",
+       "explain": "1993-yil dekabrda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vladimir Putin birinchi marta 2000-yilda prezident etib saylangan.",
+       "answer": "To'g'ri",
+       "explain": "Yelsin iste'fosidan keyin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qrimning Rossiyaga qo'shilishini hamma davlatlar tan olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ko'pchilik tan olmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rossiyaning birinchi prezidenti kim?",
+       "options": [
+        "Vladimir Putin",
+        "Mixail Gorbachyov",
+        "Mintimer Shaymiyev",
+        "Boris Yelsin"
+       ],
+       "answer": 3,
+       "explain": "1991–1999-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Besh kunlik urush qaysi davlat bilan bo'ldi?",
+       "options": [
+        "Ukraina",
+        "Gruziya",
+        "Moldova",
+        "Ozarbayjon"
+       ],
+       "answer": 1,
+       "explain": "2008-yil avgust."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Davlat Dumasi nima?",
+       "options": [
+        "Banklar ittifoqi",
+        "Harbiy vazirlik",
+        "Siyosiy partiya",
+        "Parlament palatasi"
+       ],
+       "answer": 3,
+       "explain": "Quyi palata."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ukrainaga qarshi keng ko'lamli urush qachon boshlandi?",
+       "options": [
+        "2014-yil 16-mart",
+        "2022-yil 24-fevral",
+        "2008-yil 8-avgust",
+        "2019-yil aprel"
+       ],
+       "answer": 1,
+       "explain": "Sanksiyalar e'lon qilingan."
+      }
+     ],
+     "pages": "18–21",
+     "id": "11-jahon-4"
+    },
+    {
+     "n": 5,
+     "title": "Ukraina, Belarus va Moldova respublikalari",
+     "text": [
+      "## Ukraina mustaqilligi",
+      "Ukraina 1991-yil 24-avgustda mustaqilligini e'lon qildi. 1-dekabrda xalq uni referendumda yoqladi, Leonid Kravchuk birinchi prezident bo'ldi. 1996-yilda Konstitutsiya qabul qilindi va grivna muomalaga kiritildi. Iqtisodiy ahvol uzoq vaqt og'ir bo'lib qoldi.",
+      "## Siyosiy inqirozlar",
+      "2004-yilgi saylov natijasiga norozilik \"To'q sariq inqilob\"ga aylandi, Viktor Yushchenko prezident bo'ldi. 2010-yilda Viktor Yanukovich saylandi. U 2013-yilda Yevropa Ittifoqi bilan bitimni imzolamadi. Kiyevda \"Yevromaydon\" namoyishlari boshlandi, Yanukovich mamlakatdan ketdi.",
+      "## Urush",
+      "2014-yilda Rossiya Qrimni qo'shib oldi, Donetsk va Luganskda janglar boshlandi. Minsk kelishuvlari tinchlik keltirmadi. 2019-yilda Vladimir Zelenskiy prezident etib saylandi. 2022-yil fevralda keng ko'lamli urush boshlandi. Millionlab odamlar uyini tashlab ketdi.",
+      "## Belarus",
+      "1994-yilda Konstitutsiya qabul qilindi va Aleksandr Lukashenko prezident bo'ldi. O'shandan beri u hokimiyatda. Belarus Rossiya bilan Ittifoq davlati tuzish haqida shartnoma imzolagan. Mamlakatda mashinasozlik va qishloq xo'jaligi rivojlangan.",
+      "## Moldova",
+      "Moldova 1991-yil 27-avgustda mustaqil bo'ldi. Dnestrbo'yida rusiyzabon aholi alohida respublika e'lon qildi va 1992-yilda urush bo'ldi. Iqtisodiyot asosan qishloq xo'jaligiga tayanadi. 2020-yilda saylangan Mayya Sandu mamlakatni Yevropa Ittifoqiga yaqinlashtirish siyosatini olib bormoqda."
+     ],
+     "terms": [
+      [
+       "Grivna",
+       "Ukraina milliy valyutasi"
+      ],
+      [
+       "Yevromaydon",
+       "2013–2014-yillardagi Kiyev namoyishlari"
+      ],
+      [
+       "Korrupsiya",
+       "mansabni shaxsiy manfaat uchun suiiste'mol qilish"
+      ]
+     ],
+     "dates": [
+      [
+       "1991-yil 24-avgust",
+       "Ukraina mustaqilligi"
+      ],
+      [
+       "1994-yil",
+       "Belarus Konstitutsiyasi"
+      ],
+      [
+       "2014-yil",
+       "Minsk kelishuvi"
+      ]
+     ],
+     "people": [
+      [
+       "Leonid Kravchuk",
+       "Ukrainaning birinchi prezidenti"
+      ],
+      [
+       "Vladimir Zelenskiy",
+       "Ukraina prezidenti"
+      ],
+      [
+       "Aleksandr Lukashenko",
+       "Belarus prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ukraina 1991-yil 24-avgustda mustaqilligini e'lon qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Referendum uni tasdiqlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Grivna — Belarus valyutasi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ukraina valyutasi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Aleksandr Lukashenko 1994-yildan prezident.",
+       "answer": "To'g'ri",
+       "explain": "Belarusda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Moldova iqtisodiyoti asosan neftga tayanadi.",
+       "answer": "Noto'g'ri",
+       "explain": "Qishloq xo'jaligiga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Yevromaydon\" namoyishlari nimadan boshlandi?",
+       "options": [
+        "Narxlar pasayganidan",
+        "Sport o'yinidan",
+        "Yangi valyutadan",
+        "Yevropa Ittifoqi bilan bitim imzolanmaganidan"
+       ],
+       "answer": 3,
+       "explain": "2013-yil, Kiyev."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2019-yilda Ukraina prezidenti kim bo'ldi?",
+       "options": [
+        "Pyotr Poroshenko",
+        "Viktor Yushchenko",
+        "Vladimir Zelenskiy",
+        "Leonid Kravchuk"
+       ],
+       "answer": 2,
+       "explain": "Saylov aprelda o'tgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dnestrbo'yi qaysi davlat bilan bog'liq muammo?",
+       "options": [
+        "Belarus",
+        "Gruziya",
+        "Moldova",
+        "Latviya"
+       ],
+       "answer": 2,
+       "explain": "1992-yilda urush bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mayya Sandu qaysi siyosat tarafdori?",
+       "options": [
+        "SSSRni tiklash",
+        "Yevropa Ittifoqiga yaqinlashish",
+        "Yopiq iqtisod",
+        "Harbiy boshqaruv"
+       ],
+       "answer": 1,
+       "explain": "Moldova prezidenti."
+      }
+     ],
+     "pages": "22–25",
+     "id": "11-jahon-5"
+    },
+    {
+     "n": 6,
+     "title": "Kavkazorti davlatlari",
+     "text": [
+      "## Ozarbayjon",
+      "Ozarbayjon 1991-yil 18-oktabrda mustaqilligini tikladi. Mamlakat neft va gazga boy. 1992-yilda Abulfayz Elchibey, 1993-yilda Haydar Aliyev prezident bo'ldi. Aliyev mamlakatda barqarorlik o'rnatdi. 2003-yilda uning o'g'li Ilhom Aliyev prezident etib saylandi.",
+      "## Tog'li Qorabog'",
+      "Tog'li Qorabog' Ozarbayjon hududida, lekin aholisining ko'pi armanlar edi. Ular Armanistonga qo'shilishni talab qildi. Birinchi urush 1994-yilda o't ochishni to'xtatish bilan tugadi. 2020-yildagi ikkinchi urushda Ozarbayjon yerlarining katta qismini qaytardi. 2023-yilda butun Qorabog' ustidan nazoratni tikladi.",
+      "## Gruziya",
+      "1991-yil 9-aprelda Gruziya mustaqilligi tiklandi. Birinchi prezident Zviad Gamsaxurdiya tezda ag'darildi, uning o'rniga Eduard Shevardnadze keldi. 2003-yildagi \"Atirgullar inqilobi\"dan keyin Mixail Saakashvili prezident bo'ldi. U poraxo'rlikka qarshi kurashdi va davlat xizmatlarini yangiladi.",
+      "## 2008-yilgi urush",
+      "2008-yil avgustda Janubiy Osetiya sababli Gruziya va Rossiya o'rtasida urush bo'ldi. Rossiya Abxaziya va Janubiy Osetiyani mustaqil deb tan oldi. 2012-yildan \"Gruziya orzusi\" partiyasi hokimiyatda.",
+      "## Armaniston",
+      "1991-yil 21-sentabrdagi referendumda Armaniston mustaqillikni tanladi. Levon Ter-Petrosyan birinchi prezident bo'ldi. Ozarbayjon va Turkiya bilan chegaralar yopiq bo'lgani uchun mamlakat uzoq vaqt Rossiyaga tayandi. 2018-yildagi \"Baxmal inqilob\" natijasida Nikol Pashinyan bosh vazir bo'ldi. Keyinroq u G'arb bilan yaqinlasha boshladi."
+     ],
+     "terms": [
+      [
+       "Kavkazorti",
+       "Ozarbayjon, Gruziya va Armaniston joylashgan hudud"
+      ],
+      [
+       "Muxolifat",
+       "hukumat siyosatiga qarshi kuchlar"
+      ],
+      [
+       "Suverenitet",
+       "davlatning o'z hududidagi to'liq hokimiyati"
+      ]
+     ],
+     "dates": [
+      [
+       "1991-yil 9-aprel",
+       "Gruziya mustaqilligi"
+      ],
+      [
+       "2003-yil",
+       "\"Atirgullar inqilobi\""
+      ],
+      [
+       "2020-yil",
+       "ikkinchi Qorabog' urushi"
+      ]
+     ],
+     "people": [
+      [
+       "Haydar Aliyev",
+       "Ozarbayjon prezidenti, 1993–2003"
+      ],
+      [
+       "Mixail Saakashvili",
+       "Gruziya prezidenti"
+      ],
+      [
+       "Nikol Pashinyan",
+       "Armaniston bosh vaziri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "2023-yilda Ozarbayjon butun Qorabog' ustidan nazoratni tiklagan.",
+       "answer": "To'g'ri",
+       "explain": "2020-yilgi urushdan keyin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Atirgullar inqilobi\" Armanistonda bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Gruziyada, 2003-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nikol Pashinyan 2018-yilda bosh vazir bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "\"Baxmal inqilob\"dan keyin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rossiya Abxaziyani Gruziya qismi deb tan oladi.",
+       "answer": "Noto'g'ri",
+       "explain": "2008-yilda mustaqil deb tan olgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ozarbayjonning asosiy boyligi nima?",
+       "options": [
+        "Neft va gaz",
+        "Olmos",
+        "Paxta",
+        "Baliq"
+       ],
+       "answer": 0,
+       "explain": "Kaspiy dengizi bo'yida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gruziyaning birinchi prezidenti kim?",
+       "options": [
+        "Eduard Shevardnadze",
+        "Mixail Saakashvili",
+        "Salome Zurabishvili",
+        "Zviad Gamsaxurdiya"
+       ],
+       "answer": 3,
+       "explain": "1991-yilda saylangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Birinchi Qorabog' urushi qachon to'xtadi?",
+       "options": [
+        "1991-yil",
+        "2003-yil",
+        "2020-yil",
+        "1994-yil"
+       ],
+       "answer": 3,
+       "explain": "O't ochishni to'xtatish kelishuvi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1993-yilda Ozarbayjon prezidenti kim bo'ldi?",
+       "options": [
+        "Haydar Aliyev",
+        "Ilhom Aliyev",
+        "Abulfayz Elchibey",
+        "Ayaz Mutalibov"
+       ],
+       "answer": 0,
+       "explain": "O'n yil rahbarlik qilgan."
+      }
+     ],
+     "pages": "26–29",
+     "id": "11-jahon-6"
+    },
+    {
+     "n": 7,
+     "title": "Markaziy Osiyo davlatlari",
+     "text": [
+      "## Qozog'iston",
+      "Qozog'iston 1991-yil 16-dekabrda mustaqil bo'ldi. Nursulton Nazarboyev birinchi prezident etib saylandi. 1993-yilda tenge joriy qilindi. Poytaxt Olmaotadan Oqmolaga ko'chirildi, 1998-yilda shahar Ostona deb ataldi. Iqtisodiyot neft, gaz va metallga tayandi. 2019-yilda Qosim-Jomart To'qayev prezident bo'ldi. 2022-yil yanvardagi tartibsizliklardan keyin siyosiy islohotlar boshlandi.",
+      "## Turkmaniston",
+      "1991-yil oktabrda referendumda aholi mustaqillikni yoqladi. Saparmurod Niyozov 2006-yilgacha hukm surdi. Undan keyin Gurbanguli Berdimuhamedov, 2022-yilda uning o'g'li Serdar Berdimuhamedov prezident bo'ldi. Mamlakatning asosiy boyligi — tabiiy gaz.",
+      "## Tojikiston",
+      "Tojikiston 1991-yil 9-sentabrda mustaqilligini e'lon qildi. 1992–1997-yillarda fuqarolar urushi bo'ldi, o'n minglab odam qurbon bo'ldi. 1994-yilda Emomali Rahmon prezident etib saylandi. Tog' daryolarida yirik gidroelektr stansiyalar qurilmoqda.",
+      "## Qirg'iziston",
+      "Qirg'iziston 1991-yil 31-avgustda mustaqil bo'ldi. Asqar Akayev 2005-yilda \"Lolalar inqilobi\" paytida, Kurmanbek Bakiyev 2010-yilda xalq noroziligi tufayli hokimiyatdan ketdi. 2021-yilda Sadir Japarov prezident etib saylandi. Qumtor oltin koni davlat ixtiyoriga qaytarildi.",
+      "## Mintaqa va O'zbekiston",
+      "O'zbekiston uchun Markaziy Osiyo tashqi siyosatning asosiy yo'nalishidir. 2017-yildan chegaralar ochildi, savdo o'sdi. 2018-yilda BMT mintaqada tinchlik va barqaror taraqqiyot haqida maxsus rezolyutsiya qabul qildi. 2021-yilda Orolbo'yi ekologik innovatsiyalar hududi deb e'lon qilindi."
+     ],
+     "terms": [
+      [
+       "Gidroenergetika",
+       "suv kuchidan elektr olish"
+      ],
+      [
+       "Mehnat migranti",
+       "ishlash uchun boshqa davlatga borgan odam"
+      ],
+      [
+       "Referendum",
+       "umumxalq ovoz berishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1991-yil 16-dekabr",
+       "Qozog'iston mustaqilligi"
+      ],
+      [
+       "1992–1997-yillar",
+       "Tojikistonda fuqarolar urushi"
+      ],
+      [
+       "2005-yil",
+       "\"Lolalar inqilobi\""
+      ]
+     ],
+     "people": [
+      [
+       "Nursulton Nazarboyev",
+       "Qozog'istonning birinchi prezidenti"
+      ],
+      [
+       "Emomali Rahmon",
+       "Tojikiston prezidenti"
+      ],
+      [
+       "Serdar Berdimuhamedov",
+       "Turkmaniston prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Qozog'iston valyutasi — tenge.",
+       "answer": "To'g'ri",
+       "explain": "1993-yilda joriy qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tojikistonda fuqarolar urushi 2005-yilda boshlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "1992–1997-yillarda bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkmanistonning asosiy boyligi tabiiy gaz.",
+       "answer": "To'g'ri",
+       "explain": "Eksportning asosini tashkil qiladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Lolalar inqilobi\" Turkmanistonda bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Qirg'izistonda, 2005-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qozog'istonning birinchi prezidenti kim?",
+       "options": [
+        "Qosim-Jomart To'qayev",
+        "Asqar Akayev",
+        "Nursulton Nazarboyev",
+        "Saparmurod Niyozov"
+       ],
+       "answer": 2,
+       "explain": "1991–2019-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2021-yilda Qirg'iziston prezidenti kim bo'ldi?",
+       "options": [
+        "Sadir Japarov",
+        "Almazbek Atambayev",
+        "Roza Otunbayeva",
+        "Kurmanbek Bakiyev"
+       ],
+       "answer": 0,
+       "explain": "Vakolatlari referendumda kengaygan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qumtor nima?",
+       "options": [
+        "Suv ombori",
+        "Poytaxt",
+        "Oltin koni",
+        "Milliy taom"
+       ],
+       "answer": 2,
+       "explain": "Qirg'izistonda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tojikiston iqtisodida nima katta imkoniyat beradi?",
+       "options": [
+        "Dengiz porti",
+        "Neft",
+        "Atom energiyasi",
+        "Gidroenergetika"
+       ],
+       "answer": 3,
+       "explain": "Tog' daryolari ko'p."
+      }
+     ],
+     "pages": "30–34",
+     "id": "11-jahon-7"
+    }
+   ]
+  },
+  {
+   "title": "3-bob. AQSH va G'arbiy Yevropa mamlakatlari",
+   "topics": [
+    {
+     "n": 8,
+     "title": "G'arb mamlakatlarida integratsiyalashuv jarayonlarining jadallashuvi",
+     "text": [
+      "## Yevropa Ittifoqi nima",
+      "Yevropa Ittifoqi — 27 davlatni birlashtirgan tashkilot. Unda 450 millionga yaqin odam yashaydi. Shiori — \"Xilma-xillikda birlik\". Asosiy muassasalari Bryusselda joylashgan. Davlatlar o'z tili va madaniyatini saqlaydi, ammo umumiy qonun va qadriyatlarga amal qiladi.",
+      "## Chuqur yaqinlashuv",
+      "1992-yilda Maastrixt shartnomasi imzolandi, 1993-yilda u kuchga kirdi. Yagona Yevropa fuqaroligi paydo bo'ldi. Fuqarolar boshqa a'zo davlatda bemalol yashashi va ishlashi mumkin. 2002-yilda naqd yevro muomalaga chiqdi. Shengen hududida ichki chegara nazorati bekor qilingan, unga 29 davlat kiradi.",
+      "## Kengayish",
+      "1995-yilda a'zolar soni 15 taga yetdi. 2004-yilda birdaniga o'nta davlat, jumladan, Polsha, Vengriya va Chexiya qo'shildi. Keyin Bolgariya, Ruminiya va Xorvatiya ham a'zo bo'ldi. Turkiyaning a'zolik masalasi hal bo'lmadi.",
+      "## Breksit",
+      "2016-yil iyunda Buyuk Britaniyada referendum o'tdi. Ovoz berganlarning yarmidan ko'pi ittifoqdan chiqishni yoqladi. 2020-yil 31-yanvarda Britaniya a'zoligi to'xtadi. Bu voqea Breksit deb ataladi.",
+      "## Yangi sinovlar",
+      "Yevropa pandemiya va iqtisodiy qiyinchiliklarni boshdan kechirdi. 2022-yildan ittifoq Ukrainaga yordam bermoqda va Rossiyaga sanksiyalar qo'ydi. 2012-yilda ittifoq tinchlik uchun Nobel mukofotini olgan. 2025-yil aprelda Samarqandda birinchi \"Markaziy Osiyo — Yevropa Ittifoqi\" sammiti o'tkazildi."
+     ],
+     "terms": [
+      [
+       "Integratsiya",
+       "davlatlarning iqtisodiy va siyosiy birlashuvi"
+      ],
+      [
+       "Breksit",
+       "Britaniyaning Yevropa Ittifoqidan chiqishi"
+      ],
+      [
+       "Subsidiya",
+       "qaytarilmaydigan moliyaviy yordam"
+      ]
+     ],
+     "dates": [
+      [
+       "1993-yil",
+       "Maastrixt shartnomasi kuchga kirdi"
+      ],
+      [
+       "2002-yil",
+       "naqd yevro muomalaga chiqdi"
+      ],
+      [
+       "2020-yil 31-yanvar",
+       "Breksit"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Yevropa Ittifoqida 27 davlat bor.",
+       "answer": "To'g'ri",
+       "explain": "Britaniya chiqqandan keyin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yevropa Ittifoqi 2012-yilda Nobel mukofotini olgan.",
+       "answer": "To'g'ri",
+       "explain": "Tinchlik uchun."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkiya Yevropa Ittifoqi a'zosi.",
+       "answer": "Noto'g'ri",
+       "explain": "A'zolik masalasi hal bo'lmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Breksit — Fransiyaning ittifoqqa kirishi.",
+       "answer": "Noto'g'ri",
+       "explain": "Buyuk Britaniyaning chiqishi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Maastrixt shartnomasi qachon imzolandi?",
+       "options": [
+        "1957-yil",
+        "2004-yil",
+        "1992-yil",
+        "2016-yil"
+       ],
+       "answer": 2,
+       "explain": "1993-yilda kuchga kirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2004-yilda nechta yangi davlat qo'shildi?",
+       "options": [
+        "3",
+        "27",
+        "15",
+        "10"
+       ],
+       "answer": 3,
+       "explain": "Eng katta kengayish."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shengen hududining xususiyati nima?",
+       "options": [
+        "Umumiy armiya bor",
+        "Faqat dengizdan kirish mumkin",
+        "Ichki chegara nazorati yo'q",
+        "Bitta til ishlatiladi"
+       ],
+       "answer": 2,
+       "explain": "29 davlat kiradi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ittifoqning asosiy muassasalari qayerda?",
+       "options": [
+        "London",
+        "Rim",
+        "Vena",
+        "Bryussel"
+       ],
+       "answer": 3,
+       "explain": "Belgiya."
+      }
+     ],
+     "pages": "35–39",
+     "id": "11-jahon-8"
+    },
+    {
+     "n": 9,
+     "title": "Amerika Qo'shma Shtatlari",
+     "text": [
+      "## Iqtisodiyot",
+      "1990-yillarda prezident Bill Klinton davrida AQSH iqtisodiyoti tez o'sdi, ishsizlik kamaydi. Mamlakat yangi texnologiyalar bo'yicha yetakchi bo'lib qoldi. 2007–2008-yillarda uy-joy va bank sohasida inqiroz boshlandi. U tezda butun dunyoga tarqaldi va 1930-yillardagi Buyuk depressiyadan keyingi eng og'ir inqiroz bo'ldi.",
+      "## Siyosiy hayot",
+      "AQSHda ikki asosiy partiya bor: respublikachilar va demokratlar. Kichik Jorj Bushdan keyin 2008-yilda Barak Obama saylandi. U mamlakatning birinchi qora tanli prezidentidir. 2016-yilda Donald Tramp, 2020-yilda Jozef Bayden g'olib chiqdi. 2024-yilgi saylovda Tramp yana g'alaba qozondi.",
+      "## 11-sentabr va urushlar",
+      "2001-yil 11-sentabrdagi terror hujumlari AQSH siyosatini o'zgartirdi. Shu yili AQSH Afg'onistonga, 2003-yilda Iroqqa qo'shin kiritdi. Iroqdagi urush ko'p davlatlar tomonidan tanqid qilindi. 2021-yil avgustda amerikalik askarlar Afg'onistonni tark etdi.",
+      "## Tashqi siyosat",
+      "Obama 2009-yilda Nobel tinchlik mukofotini oldi. Bayden davrida AQSH Ukrainaga katta yordam berdi. 2025-yilda Tramp chet el tovarlariga yuqori boj joriy qildi. Bu Xitoy va boshqa davlatlar bilan savdo ziddiyatini kuchaytirdi. 2025-yil iyunda AQSH Erondagi yadro obyektlarini bombardimon qildi.",
+      "## O'zbekiston bilan aloqalar",
+      "2018-yilda Shavkat Mirziyoyev AQSHga birinchi rasmiy tashrifini qildi. 2023-yilda \"C5+1\" formatida Markaziy Osiyo va AQSH rahbarlarining birinchi sammiti o'tdi."
+     ],
+     "terms": [
+      [
+       "Retsessiya",
+       "iqtisodiy o'sishning pasayishi"
+      ],
+      [
+       "Boj",
+       "chetdan kelgan tovar uchun to'lov"
+      ],
+      [
+       "Deportatsiya",
+       "odamni mamlakatdan majburan chiqarish"
+      ]
+     ],
+     "dates": [
+      [
+       "2001-yil 11-sentabr",
+       "terror hujumlari"
+      ],
+      [
+       "2008-yil",
+       "Obama saylandi"
+      ],
+      [
+       "2021-yil avgust",
+       "Afg'onistondan chiqish"
+      ]
+     ],
+     "people": [
+      [
+       "Bill Klinton",
+       "AQSH prezidenti, 1993–2001"
+      ],
+      [
+       "Barak Obama",
+       "44-prezident"
+      ],
+      [
+       "Donald Tramp",
+       "45- va 47-prezident"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Barak Obama — AQSHning birinchi qora tanli prezidenti.",
+       "answer": "To'g'ri",
+       "explain": "2008-yilda saylangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSH qo'shinlari Afg'onistondan 2003-yilda chiqib ketgan.",
+       "answer": "Noto'g'ri",
+       "explain": "2021-yil avgustda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2007–2008-yillardagi inqiroz AQSHdan boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Keyin dunyoga tarqalgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2024-yilgi saylovda Jozef Bayden g'olib chiqqan.",
+       "answer": "Noto'g'ri",
+       "explain": "Donald Tramp."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1990-yillarda iqtisodiy o'sish kim davrida bo'ldi?",
+       "options": [
+        "Barak Obama",
+        "Richard Nikson",
+        "Jozef Bayden",
+        "Bill Klinton"
+       ],
+       "answer": 3,
+       "explain": "1993–2001-yillarda prezident."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "AQSHning ikki asosiy partiyasi qaysi?",
+       "options": [
+        "Konservatorlar va leyboristlar",
+        "Respublikachilar va demokratlar",
+        "Yashillar va liberallar",
+        "Sotsialistlar va radikallar"
+       ],
+       "answer": 1,
+       "explain": "Hokimiyat ular orasida almashadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2003-yilda AQSH qaysi davlatga qo'shin kiritdi?",
+       "options": [
+        "Suriya",
+        "Eron",
+        "Liviya",
+        "Iroq"
+       ],
+       "answer": 3,
+       "explain": "Saddam Husayn rejimi ag'darildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"C5+1\" nima?",
+       "options": [
+        "Harbiy samolyot",
+        "Markaziy Osiyo davlatlari va AQSH formati",
+        "Bojxona ittifoqi",
+        "Valyuta"
+       ],
+       "answer": 1,
+       "explain": "Birinchi sammit 2023-yilda."
+      }
+     ],
+     "pages": "40–44",
+     "id": "11-jahon-9"
+    },
+    {
+     "n": 10,
+     "title": "Germaniya Federativ Respublikasi",
+     "text": [
+      "## Birlashgan Germaniya",
+      "1990-yil 3-oktabrda Germaniyaning ikki qismi birlashdi. Sharqiy qism iqtisodi ancha orqada edi, uni tiklashga g'arbiy qism katta mablag' sarfladi. 1990-yillarda ishsizlik yuqori bo'ldi. Shunga qaramay, Germaniya Yevropaning eng kuchli iqtisodiyoti bo'lib qoldi.",
+      "## Gerxard Shryoder",
+      "1998-yilda Sotsial-demokratik partiya saylovda yutdi va Gerxard Shryoder kansler bo'ldi. U kichik biznesni qo'llab-quvvatladi, pensiya va sug'urta tizimini o'zgartirdi. Maqsad ishsizlikni kamaytirish edi.",
+      "## Angela Merkel",
+      "2005-yilda Angela Merkel kansler bo'ldi. U bu lavozimdagi birinchi ayol edi va 16 yil hukumatni boshqardi. 2007–2009-yillardagi inqiroz Germaniyaga ham zarar yetkazdi, keyin iqtisodiyot tiklandi. 2015-yilda Suriya va boshqa mamlakatlardan juda ko'p qochoq keldi. Bu masala jamiyatni ikkiga bo'ldi va hukumat obro'sini pasaytirdi.",
+      "## So'nggi yillar",
+      "2021-yilda Olaf Shols kansler bo'ldi. Ukrainadagi urushdan keyin Germaniya Rossiya gazidan voz kechdi, energiya qimmatlashdi. Ayrim zavodlar yopildi va iqtisodiy o'sish to'xtadi. 2025-yilgi saylovdan keyin hukumatni Fridrix Merz boshqardi.",
+      "## O'zbekiston bilan aloqalar",
+      "Germaniya O'zbekistonning Yevropadagi eng muhim hamkorlaridan biridir. 2019 va 2023-yillardagi uchrashuvlarda savdo, ta'lim va ilm-fan bo'yicha ko'plab hujjat imzolandi. Toshkentda Gyote instituti nemis tilini o'rgatadi."
+     ],
+     "terms": [
+      [
+       "Kansler",
+       "Germaniya hukumati rahbari"
+      ],
+      [
+       "Bundestag",
+       "Germaniya parlamenti"
+      ],
+      [
+       "Koalitsiya",
+       "partiyalarning birgalikda hukumat tuzishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1990-yil 3-oktabr",
+       "Germaniyaning birlashishi"
+      ],
+      [
+       "2005-yil",
+       "Merkel kansler bo'ldi"
+      ],
+      [
+       "2021-yil",
+       "Olaf Shols hukumati"
+      ]
+     ],
+     "people": [
+      [
+       "Gerxard Shryoder",
+       "kansler, 1998–2005"
+      ],
+      [
+       "Angela Merkel",
+       "kansler, 2005–2021"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Angela Merkel — Germaniyaning birinchi ayol kansleri.",
+       "answer": "To'g'ri",
+       "explain": "2005–2021-yillar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Birlashgandan keyin sharqiy qism g'arbiydan boyroq edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Ancha orqada edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2015-yilda Germaniyaga ko'p qochoqlar kelgan.",
+       "answer": "To'g'ri",
+       "explain": "Suriya va boshqa mamlakatlardan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Germaniyada hukumatni prezident boshqaradi.",
+       "answer": "Noto'g'ri",
+       "explain": "Kansler boshqaradi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Germaniya qachon birlashdi?",
+       "options": [
+        "1998-yil",
+        "1990-yil 3-oktabr",
+        "2005-yil",
+        "1945-yil"
+       ],
+       "answer": 1,
+       "explain": "Milliy bayram."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1998-yilda kim kansler bo'ldi?",
+       "options": [
+        "Olaf Shols",
+        "Angela Merkel",
+        "Fridrix Merz",
+        "Gerxard Shryoder"
+       ],
+       "answer": 3,
+       "explain": "Sotsial-demokrat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ukrainadagi urushdan keyin Germaniyada nima qimmatlashdi?",
+       "options": [
+        "Kitob",
+        "Dori",
+        "Energiya",
+        "Velosiped"
+       ],
+       "answer": 2,
+       "explain": "Rossiya gazidan voz kechilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkentda nemis tilini nima o'rgatadi?",
+       "options": [
+        "Bundestag",
+        "Volkswagen",
+        "Gyote instituti",
+        "Shimoliy oqim"
+       ],
+       "answer": 2,
+       "explain": "Madaniyat markazi."
+      }
+     ],
+     "pages": "45–47",
+     "id": "11-jahon-10"
+    },
+    {
+     "n": 11,
+     "title": "Buyuk Britaniya",
+     "text": [
+      "## Jon Meyjor",
+      "1990-yilda Margaret Tetcher o'rniga Jon Meyjor bosh vazir bo'ldi. U konservatorlar siyosatini yumshoqroq davom ettirdi. Ammo iqtisodiy qiyinchiliklar va xususiylashtirish aholi noroziligini oshirdi.",
+      "## Toni Bler",
+      "1997-yilda Leyboristlar partiyasi g'alaba qozondi. Yetakchisi Toni Bler bosh vazir bo'ldi. 1999-yilda Shotlandiyada parlament, Uelsda assambleya saylandi. Ishsizlik kamaydi. Tashqi siyosatda Bler AQSHga yaqin edi va 2003-yilda Iroq urushiga qo'shildi. Ko'p britaniyaliklar bunga qarshi chiqdi. 2005-yil iyulda Londonda terror hujumlari bo'ldi.",
+      "## Inqiroz va referendumlar",
+      "2007-yilda Gordon Braun bosh vazir bo'ldi va 2008-yilgi inqirozda banklarni qutqardi. 2010-yilda hokimiyatga konservator Devid Kemeron keldi. 2014-yilda Shotlandiya mustaqillik haqida ovoz berdi, 55 foiz Britaniya tarkibida qolishni tanladi.",
+      "## Breksit",
+      "2016-yilda britaniyaliklarning 52 foizi Yevropa Ittifoqidan chiqishni yoqladi. Kemeron iste'foga chiqdi. Tereza Mey parlament bilan kelisha olmadi. Boris Jonson davrida, 2020-yilda mamlakat ittifoqdan chiqdi.",
+      "## So'nggi o'zgarishlar",
+      "2022-yilda 70 yil taxtda o'tirgan qirolicha Yelizaveta II vafot etdi, Karl III qirol bo'ldi. Shu yili Rishi Sunak bosh vazir bo'ldi. 2024-yilda leyborist Kir Starmer hukumatni boshqardi. 2019-yilda O'zbekiston va Buyuk Britaniya hamkorlik bitimini imzolagan."
+     ],
+     "terms": [
+      [
+       "Leyboristlar",
+       "Britaniyaning mehnat partiyasi"
+      ],
+      [
+       "Konservatorlar",
+       "an'analarni qadrlovchi o'ng partiya"
+      ],
+      [
+       "Proteksionizm",
+       "ichki bozorni chet el raqobatidan himoya qilish siyosati"
+      ]
+     ],
+     "dates": [
+      [
+       "1997-yil",
+       "Toni Bler hukumati"
+      ],
+      [
+       "2016-yil",
+       "Breksit referendumi"
+      ],
+      [
+       "2022-yil",
+       "Karl III taxtga chiqdi"
+      ]
+     ],
+     "people": [
+      [
+       "Toni Bler",
+       "bosh vazir, 1997–2007"
+      ],
+      [
+       "Devid Kemeron",
+       "bosh vazir, 2010–2016"
+      ],
+      [
+       "Yelizaveta II",
+       "Britaniya qirolichasi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Yelizaveta II taxtda 70 yil o'tirgan.",
+       "answer": "To'g'ri",
+       "explain": "1952–2022-yillar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2014-yilda Shotlandiya Britaniyadan ajralgan.",
+       "answer": "Noto'g'ri",
+       "explain": "55 foiz qolishni tanlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toni Bler Leyboristlar partiyasidan edi.",
+       "answer": "To'g'ri",
+       "explain": "1997-yilda g'olib chiqqan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Britaniya Iroq urushida qatnashmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "2003-yilda AQSHga qo'shilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Breksit referendumi qachon o'tdi?",
+       "options": [
+        "2005-yil",
+        "2014-yil",
+        "2020-yil",
+        "2016-yil"
+       ],
+       "answer": 3,
+       "explain": "52 foiz chiqishni yoqladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi bosh vazir davrida Britaniya Yevropa Ittifoqidan chiqdi?",
+       "options": [
+        "Toni Bler",
+        "Jon Meyjor",
+        "Gordon Braun",
+        "Boris Jonson"
+       ],
+       "answer": 3,
+       "explain": "2020-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hozirgi Britaniya qiroli kim?",
+       "options": [
+        "Karl III",
+        "Georg VI",
+        "Uilyam I",
+        "Genrix VIII"
+       ],
+       "answer": 0,
+       "explain": "2022-yildan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2024-yilda kim bosh vazir bo'ldi?",
+       "options": [
+        "Rishi Sunak",
+        "Tereza Mey",
+        "Kir Starmer",
+        "Devid Kemeron"
+       ],
+       "answer": 2,
+       "explain": "Leyboristlar yetakchisi."
+      }
+     ],
+     "pages": "48–51",
+     "id": "11-jahon-11"
+    },
+    {
+     "n": 12,
+     "title": "Fransiya",
+     "text": [
+      "## XX asr oxiri",
+      "Fransua Mitteran davrining oxirida iqtisodiy o'sish sust, ishsizlik yuqori edi. 1995-yilda Jak Shirak prezident etib saylandi. U ishsizlikni kamaytirishga va Fransiyaning Yevropadagi rolini oshirishga harakat qildi.",
+      "## Postindustrial jamiyat",
+      "Fransiyada elektronika, axborot texnologiyasi va xizmat ko'rsatish sohasi tez rivojlandi. Ko'mir va metallurgiya sanoati qisqardi. Soatiga 300 kilometrga yaqin tezlikda yuradigan poyezdlar qatnadi. 1994-yilda La-Mansh ostidagi Yevrotunnel ochildi. U Fransiya bilan Angliyani temiryo'l orqali bog'ladi, uzunligi 50 kilometrdan oshadi.",
+      "## Sarkozi va Olland",
+      "2007-yilda Nikola Sarkozi, 2012-yilda Fransua Olland prezident bo'ldi. Jahon moliyaviy inqirozi iqtisodiyotga zarar yetkazdi. 2015-yil noyabrda Parijda terror hujumlari bo'lib, 130 kishi halok bo'ldi.",
+      "## Emmanuel Makron",
+      "2017-yilda 39 yoshli Emmanuel Makron prezident etib saylandi, 2022-yilda qayta saylandi. Ikkala saylovda raqibi Marin Le Pen bo'lgan. Makron kuchli Yevropa Ittifoqi tarafdori va Ukrainani qo'llab-quvvatlaydi.",
+      "## Immigratsiya masalasi",
+      "Fransiyada boshqa mamlakatlardan kelgan odamlar va ularning farzandlari ko'p. Ularning jamiyatga moslashuvi muhim siyosiy masalaga aylangan. Turli madaniyatlarni saqlab, birga yashash siyosati multikulturalizm deyiladi. Uning natijalari haqida bahs davom etmoqda. 2025-yil martda O'zbekiston va Fransiya strategik sheriklik o'rnatdi."
+     ],
+     "terms": [
+      [
+       "Postindustrial jamiyat",
+       "xizmat va axborot sohasi yetakchi bo'lgan jamiyat"
+      ],
+      [
+       "Immigrant",
+       "boshqa davlatga yashash uchun ko'chib kelgan odam"
+      ],
+      [
+       "Multikulturalizm",
+       "madaniyatlar xilma-xilligini saqlash siyosati"
+      ]
+     ],
+     "dates": [
+      [
+       "1994-yil",
+       "Yevrotunnel ochildi"
+      ],
+      [
+       "2015-yil noyabr",
+       "Parijdagi terror hujumlari"
+      ],
+      [
+       "2017-yil",
+       "Makron prezident bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Jak Shirak",
+       "prezident, 1995–2007"
+      ],
+      [
+       "Emmanuel Makron",
+       "prezident, 2017-yildan"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Yevrotunnel 1994-yilda ochilgan.",
+       "answer": "To'g'ri",
+       "explain": "La-Mansh bo'g'ozi ostida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jak Shirak 2017-yilda prezident bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1995-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Marin Le Pen saylovda Makronning raqibi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "2017 va 2022-yillarda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Fransiyada immigratsiya masalasi yo'q.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu muhim siyosiy masala."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yevrotunnel qaysi mamlakatlarni bog'laydi?",
+       "options": [
+        "Fransiya va Italiya",
+        "Germaniya va Daniya",
+        "Fransiya va Angliya",
+        "Ispaniya va Marokash"
+       ],
+       "answer": 2,
+       "explain": "Temiryo'l tunneli."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2007-yilda kim prezident bo'ldi?",
+       "options": [
+        "Fransua Olland",
+        "Nikola Sarkozi",
+        "Fransua Mitteran",
+        "Emmanuel Makron"
+       ],
+       "answer": 1,
+       "explain": "Moliyaviy inqiroz davriga to'g'ri kelgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Postindustrial jamiyatda qaysi soha yetakchi?",
+       "options": [
+        "Ko'mir qazish",
+        "Ovchilik",
+        "Dehqonchilik",
+        "Xizmat va axborot"
+       ],
+       "answer": 3,
+       "explain": "Og'ir sanoat ulushi kamayadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Multikulturalizm nima?",
+       "options": [
+        "Bitta dinni majburlash",
+        "Turli madaniyatlarni birga saqlash siyosati",
+        "Savdo to'sig'i",
+        "Harbiy reja"
+       ],
+       "answer": 1,
+       "explain": "Natijalari bahsli."
+      }
+     ],
+     "pages": "52–54",
+     "id": "11-jahon-12"
+    },
+    {
+     "n": 13,
+     "title": "Italiya",
+     "text": [
+      "## Siyosiy beqarorlik",
+      "Italiyada urushdan keyingi ellik yilda oltmishga yaqin hukumat almashgan. Mafiya va poraxo'rlik davlat boshqaruviga katta zarar yetkazdi. 1990-yillar boshida eski partiyalarga ishonch yo'qoldi.",
+      "## \"Toza qo'llar\"",
+      "1992-yilda poraxo'rlikka qarshi yirik tergov boshlandi. Darslikda u \"Halol qo'llar\" deb ataladi. Minglab amaldor, deputat va tadbirkor tekshirildi. Xristian-demokratlar va sotsialistlar partiyalari obro'sini yo'qotib, tarqalib ketdi.",
+      "## Yangi siyosatchilar",
+      "1994-yilda tadbirkor Silvio Berluskoni \"Olg'a, Italiya!\" harakati bilan saylovda yutdi. Uning birinchi hukumati bir yilga ham yetmadi. 1996-yilda Romano Prodi, 1998-yilda Massimo D'Alema hukumatni boshqardi. Berluskoni keyinroq yana hokimiyatga qaytdi.",
+      "## XXI asrda iqtisodiyot",
+      "Italiya rivojlangan sanoat mamlakatidir. Unda kichik va oilaviy korxonalar ko'p. Turizm, moda, avtomobil va oziq-ovqat sanoati mashhur. Ammo davlat qarzi yalpi ichki mahsulotdan ancha katta, o'sish sur'ati past. 2014-yildan Matteo Rensi soliq va ta'lim sohasida islohot o'tkazdi.",
+      "## Jorja Meloni",
+      "2022-yil oktabrda Jorja Meloni bosh vazir bo'ldi. U Italiya tarixida bu lavozimdagi birinchi ayoldir. Hukumat Ukrainani qo'llab-quvvatlaydi va migratsiyani cheklash choralarini ko'rmoqda. 2023-yilda Shavkat Mirziyoyevning Italiyaga tashrifida strategik sheriklik o'rnatildi. Italiya universitetlari O'zbekistonda filial ochgan, arxeologlar Samarqandda ishlaydi."
+     ],
+     "terms": [
+      [
+       "Mafiya",
+       "uyushgan jinoiy guruh"
+      ],
+      [
+       "Korrupsiya",
+       "poraxo'rlik va mansabni suiiste'mol qilish"
+      ],
+      [
+       "Yalpi ichki mahsulot",
+       "mamlakatda bir yilda yaratilgan tovar va xizmatlar qiymati"
+      ]
+     ],
+     "dates": [
+      [
+       "1992-yil",
+       "\"Toza qo'llar\" tergovi"
+      ],
+      [
+       "1994-yil",
+       "Berluskonining birinchi hukumati"
+      ],
+      [
+       "2022-yil",
+       "Jorja Meloni bosh vazir bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Silvio Berluskoni",
+       "tadbirkor va bosh vazir"
+      ],
+      [
+       "Jorja Meloni",
+       "Italiya bosh vaziri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Jorja Meloni — Italiyaning birinchi ayol bosh vaziri.",
+       "answer": "To'g'ri",
+       "explain": "2022-yildan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Toza qo'llar\" — sport musobaqasi.",
+       "answer": "Noto'g'ri",
+       "explain": "Poraxo'rlikka qarshi tergov."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Italiyada kichik korxonalar ko'p.",
+       "answer": "To'g'ri",
+       "explain": "Ko'pi oilaviy."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Italiyaning davlat qarzi yo'q.",
+       "answer": "Noto'g'ri",
+       "explain": "Yalpi ichki mahsulotdan ham katta."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Poraxo'rlikka qarshi yirik tergov qachon boshlandi?",
+       "options": [
+        "1992-yil",
+        "1945-yil",
+        "2014-yil",
+        "2022-yil"
+       ],
+       "answer": 0,
+       "explain": "Eski partiyalar qulagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1994-yilda kim hukumatni boshqardi?",
+       "options": [
+        "Matteo Rensi",
+        "Silvio Berluskoni",
+        "Jorja Meloni",
+        "Romano Prodi"
+       ],
+       "answer": 1,
+       "explain": "\"Olg'a, Italiya!\" harakati."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Italiya va O'zbekiston strategik sheriklikni qachon o'rnatdi?",
+       "options": [
+        "1992-yil",
+        "2023-yil",
+        "2005-yil",
+        "2018-yil"
+       ],
+       "answer": 1,
+       "explain": "Prezident tashrifi paytida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Italiya hukumatlarining xususiyati qanday edi?",
+       "options": [
+        "Tez-tez almashgan",
+        "Hech qachon almashmagan",
+        "Faqat harbiylardan iborat",
+        "Qirol tayinlagan"
+       ],
+       "answer": 0,
+       "explain": "Ellik yilda oltmishga yaqin hukumat."
+      }
+     ],
+     "pages": "55–58",
+     "id": "11-jahon-13"
+    }
+   ]
+  },
+  {
+   "title": "4-bob. Osiyo, Afrika va Lotin Amerikasi mamlakatlari",
+   "topics": [
+    {
+     "n": 14,
+     "title": "Osiyo, Afrika va Lotin Amerikasi mamlakatlari siyosiy, ijtimoiy-iqtisodiy rivojlanishining asosiy yo'nalishlari",
+     "text": [
+      "## Katta farqlar",
+      "2025-yilda Yer aholisi 8,2 milliarddan oshdi. Uning to'rtdan uch qismidan ko'pi Osiyo, Afrika va Lotin Amerikasida yashaydi. Bu mintaqalarda boy davlatlar ham, juda kambag'al davlatlar ham bor. Modernizatsiya hamma joyda bir xil kechmadi.",
+      "## Qoloqlik sabablari",
+      "Ko'p mamlakat mustamlakachilikdan kuchsiz iqtisodiyot bilan chiqdi. Urushlar, davlat to'ntarishlari va xomashyo narxiga bog'liqlik rivojlanishga xalaqit berdi. Tibbiyot yaxshilangach, aholi juda tez ko'paydi. Bu \"demografik portlash\" deyiladi. Masalan, Afrika aholisi 1955-yildan 2025-yilgacha olti barobar oshdi.",
+      "## Uch guruh",
+      "Birinchi guruhga Afg'oniston, Nepal, Gaiti va Tropik Afrikaning ko'p davlati kabi kam rivojlangan mamlakatlar kiradi. Ikkinchi guruhda Misr, Jazoir, Peru kabi o'rtacha rivojlangan mamlakatlar bor. Neft qazuvchi arab davlatlari ham shu yerda alohida o'rin tutadi.",
+      "## Yangi industrial mamlakatlar",
+      "Uchinchi guruh Janubiy Koreya, Singapur, Malayziya kabi davlatlardan iborat. Ular ta'lim, sanoat va eksportga katta mablag' sarfladi. Xorijiy sarmoya jalb qilindi. Natijada qisqa vaqtda turmush darajasi keskin ko'tarildi.",
+      "## Turkiy davlatlar",
+      "1992-yilda Anqarada turkiy tilli davlatlarning birinchi sammiti o'tdi. Keyinroq bu hamkorlik Turkiy davlatlar tashkilotiga aylandi. 2019-yilda O'zbekiston unga a'zo bo'ldi. Tashkilot savdo, transport va madaniy aloqalarni rivojlantiradi."
+     ],
+     "terms": [
+      [
+       "Modernizatsiya",
+       "ishlab chiqarish va jamiyatni yangilash"
+      ],
+      [
+       "Demografik portlash",
+       "aholining keskin ko'payishi"
+      ],
+      [
+       "Yangi industrial mamlakatlar",
+       "qisqa vaqtda sanoat davlatiga aylangan mamlakatlar"
+      ]
+     ],
+     "dates": [
+      [
+       "1992-yil",
+       "turkiy davlatlarning birinchi sammiti"
+      ],
+      [
+       "2019-yil",
+       "O'zbekiston Turkiy kengashga kirdi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "2025-yilda Yer aholisi 8 milliarddan oshgan.",
+       "answer": "To'g'ri",
+       "explain": "8,2 milliard."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Singapur kam rivojlangan mamlakatlar guruhiga kiradi.",
+       "answer": "Noto'g'ri",
+       "explain": "Yangi industrial mamlakat."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkiy davlatlarning birinchi sammiti Anqarada o'tgan.",
+       "answer": "To'g'ri",
+       "explain": "1992-yil."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afrika aholisi so'nggi 70 yilda kamaygan.",
+       "answer": "Noto'g'ri",
+       "explain": "Olti barobar oshgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Demografik portlash\" nima?",
+       "options": [
+        "Bomba portlashi",
+        "Aholining juda tez ko'payishi",
+        "Aholining kamayishi",
+        "Shaharning vayron bo'lishi"
+       ],
+       "answer": 1,
+       "explain": "Tibbiyot yaxshilangach yuz berdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi biri yangi industrial mamlakat?",
+       "options": [
+        "Nepal",
+        "Gaiti",
+        "Afg'oniston",
+        "Janubiy Koreya"
+       ],
+       "answer": 3,
+       "explain": "Sanoat va eksportga tayangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yangi industrial mamlakatlar nimaga katta mablag' sarfladi?",
+       "options": [
+        "Urushga",
+        "Saroylarga",
+        "Ta'lim va sanoatga",
+        "Faqat paxtaga"
+       ],
+       "answer": 2,
+       "explain": "Xorijiy sarmoya ham keldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'zbekiston Turkiy kengashga qachon a'zo bo'ldi?",
+       "options": [
+        "1992-yil",
+        "2009-yil",
+        "2019-yil",
+        "2001-yil"
+       ],
+       "answer": 2,
+       "explain": "Hozir Turkiy davlatlar tashkiloti."
+      }
+     ],
+     "pages": "59–62",
+     "id": "11-jahon-14"
+    },
+    {
+     "n": 15,
+     "title": "Xitoy Xalq Respublikasi",
+     "text": [
+      "## Siyosiy tizim",
+      "Xitoyni Kommunistik partiya boshqaradi. 1989-yilda Pekindagi Tyananmen maydonida talabalar demokratik o'zgarishlar talab qildi. Namoyish armiya kuchi bilan bostirildi, ko'p odam halok bo'ldi. Siyosiy tizim o'zgarmadi, lekin iqtisodiy islohotlar davom etdi.",
+      "## Den Syaopin islohotlari",
+      "Islohotlarni Den Syaopin 1978-yildan boshlagan. Dehqonlar hosilining bir qismini bozorda sotadigan bo'ldi. Dengiz bo'yida maxsus iqtisodiy zonalar ochildi va chet el sarmoyasi keldi. 2010-yilda Xitoy iqtisodiyot hajmi bo'yicha Yaponiyadan o'tib, dunyoda ikkinchi o'ringa chiqdi.",
+      "## Si Szinpin davri",
+      "2012-yilda Si Szinpin partiya rahbari, 2013-yilda davlat raisi bo'ldi. 2018-yilda raislikka saylanish muddati cheklovi olib tashlandi. 2013-yilda \"Bir makon, bir yo'l\" tashabbusi boshlandi. U yo'l, port va temiryo'llar orqali ko'p mamlakatlarni bog'laydi.",
+      "## Hududlar",
+      "1997-yilda Gonkong Britaniyadan, 1999-yilda Makao Portugaliyadan Xitoyga qaytdi. Ularda \"bir mamlakat, ikki tizim\" tamoyili qo'llandi. Tayvan masalasi hal bo'lmagan. Shinjondagi uyg'urlar huquqi xalqaro tashkilotlarni tashvishga soladi.",
+      "## Muammolar va texnologiya",
+      "\"Bitta oila — bitta farzand\" siyosati 2016-yilda bekor qilindi. Endi aholi tez qarimoqda. Havo va suv ifloslanishi ham og'ir muammo. Shu bilan birga, Xitoy sun'iy intellekt, elektromobil va aloqa texnologiyasida yetakchilardan biriga aylandi. AQSH bilan savdo ziddiyati davom etmoqda."
+     ],
+     "terms": [
+      [
+       "Maxsus iqtisodiy zona",
+       "sarmoyador uchun yengillik berilgan hudud"
+      ],
+      [
+       "Urbanizatsiya",
+       "shaharlar va shahar aholisining ko'payishi"
+      ],
+      [
+       "\"Bir makon, bir yo'l\"",
+       "Xitoyning yo'l va savdo loyihasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1989-yil",
+       "Tyananmen voqealari"
+      ],
+      [
+       "1997-yil",
+       "Gonkong Xitoyga qaytdi"
+      ],
+      [
+       "2013-yil",
+       "Si Szinpin davlat raisi bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Den Syaopin",
+       "Xitoy islohotlari asoschisi"
+      ],
+      [
+       "Si Szinpin",
+       "Xitoy rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xitoyni Kommunistik partiya boshqaradi.",
+       "answer": "To'g'ri",
+       "explain": "1949-yildan beri."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Gonkong 1997-yilgacha Yaponiyaga qarashli edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Buyuk Britaniyaga."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Bir makon, bir yo'l\" tashabbusi 2013-yilda boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Si Szinpin taklifi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xitoyda hozir ham faqat bitta farzandga ruxsat beriladi.",
+       "answer": "Noto'g'ri",
+       "explain": "2016-yilda bekor qilingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Iqtisodiy islohotlarni kim boshlagan?",
+       "options": [
+        "Mao Szedun",
+        "Si Szinpin",
+        "Den Syaopin",
+        "Xu Szintao"
+       ],
+       "answer": 2,
+       "explain": "1978-yildan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tyananmen voqealari qachon bo'ldi?",
+       "options": [
+        "1978-yil",
+        "1997-yil",
+        "1989-yil",
+        "2008-yil"
+       ],
+       "answer": 2,
+       "explain": "Pekinda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2010-yilda Xitoy iqtisodi dunyoda nechanchi o'ringa chiqdi?",
+       "options": [
+        "Birinchi",
+        "Beshinchi",
+        "Ikkinchi",
+        "O'ninchi"
+       ],
+       "answer": 2,
+       "explain": "Yaponiyadan o'tdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Gonkong va Makaoda qaysi tamoyil qo'llandi?",
+       "options": [
+        "\"Bitta oila — bitta farzand\"",
+        "\"Ochiq osmon\"",
+        "\"Bir mamlakat, ikki tizim\"",
+        "\"Yangi kurs\""
+       ],
+       "answer": 2,
+       "explain": "Maxsus ma'muriy hududlar."
+      }
+     ],
+     "pages": "63–67",
+     "id": "11-jahon-15"
+    },
+    {
+     "n": 16,
+     "title": "Yaponiya va Koreya",
+     "text": [
+      "## Yaponiya inqirozi",
+      "1980-yillarda Yaponiya elektronika va avtomobil sanoatida dunyo yetakchisi edi. Yer va aksiyalar narxi haddan tashqari oshib ketdi. 1990-yillar boshida narxlar qulab, banklar qiynaldi. Bu davr \"yo'qotilgan o'n yillik\" deb ataldi.",
+      "## Yaponiya islohotlari",
+      "2001-yildan bosh vazir Dzyunitiro Koidzumi bank va davlat xizmatlarini isloh qildi. 2012–2020-yillarda Sindzo Abe \"Abenomika\" siyosatini yuritdi. U pul miqdorini oshirdi va eksportni qo'llab-quvvatladi. Ishsizlik kamaydi, ammo o'sish past bo'lib qoldi. Yaponiyada tug'ilish kam va aholi tez qarimoqda.",
+      "## Koreyaning bo'linishi",
+      "Ikkinchi jahon urushidan keyin Koreya ikkiga bo'lindi. 1950–1953-yillarda ikki qism o'rtasida urush bo'ldi. U sulh bilan to'xtadi, tinchlik shartnomasi imzolanmagan. 1991-yilda ikkala davlat BMTga a'zo bo'ldi.",
+      "## Shimoliy Koreya",
+      "Bu yerda yagona partiya va Kim oilasi hukmron. Kim Ir Sendan keyin 1994-yilda Kim Chen Ir, 2011-yilda Kim Chen In hokimiyatga keldi. Iqtisodiy ahvol og'ir bo'lsa ham, davlat yadro qurolini yaratdi. Shu sababli unga xalqaro sanksiyalar qo'yilgan.",
+      "## Janubiy Koreya",
+      "1980-yillar oxirida harbiy boshqaruvdan demokratiyaga o'tildi. 1997-yilgi moliyaviy inqirozdan mamlakat tez chiqib oldi. Samsung, Hyundai kabi kompaniyalar dunyoga mashhur. Koreys musiqasi, seriallari va taomlari ham keng tarqaldi. 2019-yilda O'zbekiston bilan alohida strategik sheriklik o'rnatildi."
+     ],
+     "terms": [
+      [
+       "Sulh",
+       "urush harakatlarini to'xtatish kelishuvi"
+      ],
+      [
+       "\"Yo'qotilgan o'n yillik\"",
+       "Yaponiyada 1990-yillardagi turg'unlik"
+      ],
+      [
+       "\"Osiyo yo'lbarslari\"",
+       "tez rivojlangan to'rtta Osiyo iqtisodiyoti"
+      ]
+     ],
+     "dates": [
+      [
+       "1950–1953-yillar",
+       "Koreya urushi"
+      ],
+      [
+       "1991-yil",
+       "ikkala Koreya BMTga kirdi"
+      ],
+      [
+       "2012–2020-yillar",
+       "\"Abenomika\""
+      ]
+     ],
+     "people": [
+      [
+       "Sindzo Abe",
+       "Yaponiya bosh vaziri"
+      ],
+      [
+       "Kim Chen In",
+       "Shimoliy Koreya rahbari"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Koreya urushi 1953-yilda sulh bilan to'xtagan.",
+       "answer": "To'g'ri",
+       "explain": "Tinchlik shartnomasi yo'q."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Yaponiya aholisi tez yosharmoqda.",
+       "answer": "Noto'g'ri",
+       "explain": "Aholi qarimoqda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shimoliy Koreyada yadro quroli bor.",
+       "answer": "To'g'ri",
+       "explain": "Shu sababli sanksiyalar qo'yilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ikkala Koreya BMTga 1948-yilda a'zo bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1991-yilda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Abenomika\" kimning siyosati?",
+       "options": [
+        "Kim Chen In",
+        "Dzyunitiro Koidzumi",
+        "Sindzo Abe",
+        "Ryutaro Xasimoto"
+       ],
+       "answer": 2,
+       "explain": "2012–2020-yillar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1990-yillar Yaponiyada qanday ataldi?",
+       "options": [
+        "\"Yo'qotilgan o'n yillik\"",
+        "\"Oltin asr\"",
+        "\"Katta sakrash\"",
+        "\"Yangi kurs\""
+       ],
+       "answer": 0,
+       "explain": "Iqtisodiy turg'unlik."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2011-yilda Shimoliy Koreya rahbari kim bo'ldi?",
+       "options": [
+        "Kim Ir Sen",
+        "Kim Chen Ir",
+        "Kim Chen In",
+        "Kim Yen Sam"
+       ],
+       "answer": 2,
+       "explain": "Otasidan keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Samsung qaysi mamlakat kompaniyasi?",
+       "options": [
+        "Yaponiya",
+        "Xitoy",
+        "Janubiy Koreya",
+        "Singapur"
+       ],
+       "answer": 2,
+       "explain": "Elektronika sanoati."
+      }
+     ],
+     "pages": "68–71",
+     "id": "11-jahon-16"
+    },
+    {
+     "n": 17,
+     "title": "Janubi-sharqiy Osiyo mamlakatlari",
+     "text": [
+      "## Mintaqa",
+      "Janubi-sharqiy Osiyoda o'n bitta davlat bor. Ulardan ko'pi 1967-yilda tuzilgan ASEAN tashkilotiga birlashgan. Tashkilot savdo va xavfsizlik bo'yicha hamkorlik qiladi. 1997-yilda Tailanddan boshlangan Osiyo moliyaviy inqirozi ko'p davlatlarga og'ir zarba berdi.",
+      "## Vyetnam, Laos, Kambodja",
+      "Vyetnamni Kommunistik partiya boshqaradi. 1986-yildan bozor islohotlari boshlandi, dehqonlar yerdan uzoq muddat foydalanish huquqini oldi. Mamlakat guruch va elektronika eksport qiladigan davlatga aylandi. Laosda ham bir partiyali tizim saqlangan. Kambodjada uzoq urushdan keyin BMT yordamida 1993-yilda saylov o'tkazildi.",
+      "## Malayziya va Singapur",
+      "Mahathir Muhammad davrida Malayziya xomashyo sotuvchi mamlakatdan sanoat davlatiga aylandi. Singapur 1965-yilda mustaqil bo'lgan kichik shahar-davlatdir. Ta'lim, tartib va poraxo'rlikka qarshi kurash unga muvaffaqiyat keltirdi. Bugun u yirik port va moliya markazi.",
+      "## Indoneziya",
+      "Indoneziya 17 mingdan ortiq oroldan iborat, u dunyodagi eng ko'p musulmon yashaydigan davlat. 1998-yilda 32 yil hukm surgan Suxarto iste'foga chiqdi. 2002-yilda Sharqiy Timor mustaqil bo'ldi. 2024-yilda Prabovo Subianto prezident etib saylandi.",
+      "## Filippin",
+      "Filippin uzoq vaqt Ispaniya, keyin AQSH mustamlakasi bo'lgan. 1946-yilda mustaqillikka erishdi. Rodrigo Duterte davrida giyohvand moddalarga qarshi kampaniyada minglab odam o'ldirildi. 2025-yilda u Xalqaro jinoyat sudi orderi bilan qamoqqa olindi."
+     ],
+     "terms": [
+      [
+       "ASEAN",
+       "Janubi-sharqiy Osiyo davlatlari assotsiatsiyasi"
+      ],
+      [
+       "Osiyo inqirozi",
+       "1997–1998-yillardagi moliyaviy inqiroz"
+      ],
+      [
+       "Shahar-davlat",
+       "bitta shahardan iborat davlat"
+      ]
+     ],
+     "dates": [
+      [
+       "1986-yil",
+       "Vyetnam islohotlari"
+      ],
+      [
+       "1997-yil",
+       "Osiyo moliyaviy inqirozi"
+      ],
+      [
+       "2002-yil",
+       "Sharqiy Timor mustaqilligi"
+      ]
+     ],
+     "people": [
+      [
+       "Mahathir Muhammad",
+       "Malayziya bosh vaziri"
+      ],
+      [
+       "Suxarto",
+       "Indoneziya prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Indoneziya 17 mingdan ortiq oroldan iborat.",
+       "answer": "To'g'ri",
+       "explain": "Yava va Sumatra ular orasida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Singapur — hududi juda katta davlat.",
+       "answer": "Noto'g'ri",
+       "explain": "Kichik shahar-davlat."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vyetnamda Kommunistik partiya hokimiyatda.",
+       "answer": "To'g'ri",
+       "explain": "Bozor islohotlarini ham o'tkazdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Filippin Fransiya mustamlakasi bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ispaniya, keyin AQSH."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "ASEAN nima?",
+       "options": [
+        "Janubi-sharqiy Osiyo davlatlari tashkiloti",
+        "Yapon kompaniyasi",
+        "Yevropa banki",
+        "Harbiy kema"
+       ],
+       "answer": 0,
+       "explain": "1967-yilda tuzilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1998-yilda kim iste'foga chiqdi?",
+       "options": [
+        "Mahathir Muhammad",
+        "Rodrigo Duterte",
+        "Prabovo Subianto",
+        "Suxarto"
+       ],
+       "answer": 3,
+       "explain": "Indoneziyani 32 yil boshqargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2002-yilda qaysi davlat mustaqil bo'ldi?",
+       "options": [
+        "Singapur",
+        "Sharqiy Timor",
+        "Laos",
+        "Bruney"
+       ],
+       "answer": 1,
+       "explain": "Indoneziyadan ajralgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Malayziyani sanoat davlatiga aylantirgan rahbar kim?",
+       "options": [
+        "Suxarto",
+        "Joko Vidodo",
+        "Ferdinand Markos",
+        "Mahathir Muhammad"
+       ],
+       "answer": 3,
+       "explain": "Uzoq yil bosh vazir bo'lgan."
+      }
+     ],
+     "pages": "72–75",
+     "id": "11-jahon-17"
+    },
+    {
+     "n": 18,
+     "title": "Hindiston Respublikasi",
+     "text": [
+      "## Bozor islohotlari",
+      "1991-yilda saylov kampaniyasi paytida sobiq bosh vazir Rajiv Gandi terrorchi tomonidan o'ldirildi. Yangi hukumatni Narasimha Rao boshqardi. U davlat aralashuvini kamaytirdi, soliqlarni isloh qildi va chet el sarmoyasiga yo'l ochdi. Iqtisodiyot tez o'sa boshladi.",
+      "## Siyosiy hayot",
+      "1998-yilda Bharatiya Janata partiyasi yetakchisi Atal Bihari Vajpayi bosh vazir bo'ldi. 2004-yilda Hindiston milliy kongressi yutib, hukumatni Manmohan Singh boshqardi. 2014-yildan bosh vazir Narendra Modi. Hindiston dunyodagi eng katta demokratiya hisoblanadi, saylovlarda yuz millionlab odam qatnashadi.",
+      "## Yuksak texnologiyalar",
+      "Hindiston dasturchilari butun dunyoda mashhur. Bangalor shahri axborot texnologiyalari markazidir. 2023-yilda hind kosmik apparati Oyning janubiy qutbi yaqiniga qo'ndi. Xarid qobiliyati bo'yicha mamlakat iqtisodiyoti Xitoy va AQSHdan keyin uchinchi o'rinda.",
+      "## Muammolar",
+      "Aholi 1,4 milliarddan oshdi va Hindiston bu bo'yicha Xitoydan o'tib, birinchi o'ringa chiqdi. Kambag'allik, savodsizlik va ishsizlik saqlanmoqda. Turli din va millatlar o'rtasida ba'zan to'qnashuv bo'ladi. Kashmir masalasi Pokiston bilan munosabatni keskinlashtiradi.",
+      "## Tashqi siyosat",
+      "Hindiston 1998-yilda yadro qurolini ochiq sinadi. U BRIKS, SHHT va G20 a'zosi. Mamlakat BMT Xavfsizlik kengashining doimiy a'zosi bo'lishga intiladi. Markaziy Osiyo davlatlari bilan muntazam muloqot olib boradi."
+     ],
+     "terms": [
+      [
+       "Devalvatsiya",
+       "milliy valyuta kursini pasaytirish"
+      ],
+      [
+       "Liberallashtirish",
+       "cheklovlarni kamaytirish"
+      ],
+      [
+       "G20",
+       "eng yirik iqtisodiyotlar guruhi"
+      ]
+     ],
+     "dates": [
+      [
+       "1991-yil",
+       "Rajiv Gandi o'ldirildi; bozor islohotlari"
+      ],
+      [
+       "1998-yil",
+       "yadro sinovlari"
+      ],
+      [
+       "2014-yil",
+       "Narendra Modi bosh vazir bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Narasimha Rao",
+       "islohotchi bosh vazir"
+      ],
+      [
+       "Manmohan Singh",
+       "bosh vazir, 2004–2014"
+      ],
+      [
+       "Narendra Modi",
+       "Hindiston bosh vaziri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Hindiston aholisi 1,4 milliarddan oshgan.",
+       "answer": "To'g'ri",
+       "explain": "Dunyoda birinchi o'rinda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Narasimha Rao bozor islohotlarini to'xtatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Aksincha, boshlab bergan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Hindiston yadro quroliga ega.",
+       "answer": "To'g'ri",
+       "explain": "1998-yilda ochiq sinagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bangalor — neft qazish markazi.",
+       "answer": "Noto'g'ri",
+       "explain": "Axborot texnologiyalari markazi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2014-yildan bosh vazir kim?",
+       "options": [
+        "Manmohan Singh",
+        "Atal Bihari Vajpayi",
+        "Narendra Modi",
+        "Rajiv Gandi"
+       ],
+       "answer": 2,
+       "explain": "Bharatiya Janata partiyasidan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kashmir masalasi Hindiston bilan qaysi davlat orasida?",
+       "options": [
+        "Yaponiya",
+        "Nepal",
+        "Indoneziya",
+        "Pokiston"
+       ],
+       "answer": 3,
+       "explain": "Munosabatni keskinlashtiradi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2023-yilda hind kosmik apparati qayerga qo'ndi?",
+       "options": [
+        "Marsga",
+        "Veneraga",
+        "Oyga",
+        "Yupiterga"
+       ],
+       "answer": 2,
+       "explain": "Janubiy qutb yaqiniga."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hindiston qaysi tashkilot a'zosi?",
+       "options": [
+        "NATO",
+        "Yevropa Ittifoqi",
+        "MDH",
+        "BRIKS"
+       ],
+       "answer": 3,
+       "explain": "SHHT va G20 ga ham a'zo."
+      }
+     ],
+     "pages": "76–79",
+     "id": "11-jahon-18"
+    },
+    {
+     "n": 19,
+     "title": "Turkiya Respublikasi",
+     "text": [
+      "## 1990-yillar",
+      "Turkiyada bir necha marta harbiylar davlat to'ntarishi qilgan. 1993-yilda prezident Turgut O'zal vafot etdi, o'rniga Sulaymon Demirel saylandi. Hukumatni Tansu Chiller boshqardi, u Turkiyaning birinchi ayol bosh vaziri edi. 1997-yilda bosh vazir Najmiddin Erbakan harbiylar bosimi ostida ketdi.",
+      "## Rejep Tayyip Erdog'an",
+      "2002-yilda \"Adolat va taraqqiyot\" partiyasi saylovda yutdi. 2003-yilda uning yetakchisi Rejep Tayyip Erdog'an bosh vazir bo'ldi. 2014-yilda xalq birinchi marta prezidentni to'g'ridan to'g'ri sayladi va Erdog'an g'olib chiqdi.",
+      "## To'ntarishga urinish",
+      "2016-yil iyulda harbiylarning bir qismi hokimiyatni egallashga urindi. Prezident xalqni ko'chaga chiqishga chaqirdi, isyon bostirildi. Favqulodda holat ikki yil davom etdi. 2017-yilgi referendum prezident vakolatini kuchaytirdi, bosh vazir lavozimi bekor qilindi.",
+      "## Iqtisodiyot",
+      "Turkiya to'qimachilik, avtomobil, maishiy texnika va qurilish sohasida kuchli. Har yili o'n millionlab sayyoh keladi. 2002–2012-yillarda iqtisodiyot tez o'sdi. Keyin lira qadrsizlandi va narxlar oshdi. Suriyadagi urushdan qochgan millionlab odam Turkiyaga joylashdi.",
+      "## Geografiya va hamkorlik",
+      "Istanbul ikki qit'ada — Yevropa va Osiyoda joylashgan. Mamlakat qirg'og'ini Qora, Marmar, Egey va O'rtayer dengizlari yuvadi. Turkiya NATO a'zosi. O'zbekiston bilan savdo 2017-yildan keyin ikki barobardan ko'proq oshdi, minglab qo'shma korxona ishlaydi."
+     ],
+     "terms": [
+      [
+       "Davlat to'ntarishi",
+       "hokimiyatni kuch bilan egallash"
+      ],
+      [
+       "Ekstraditsiya",
+       "gumonlanuvchini boshqa davlatga topshirish"
+      ],
+      [
+       "Lira",
+       "Turkiya valyutasi"
+      ]
+     ],
+     "dates": [
+      [
+       "2003-yil",
+       "Erdog'an bosh vazir bo'ldi"
+      ],
+      [
+       "2016-yil iyul",
+       "to'ntarishga urinish"
+      ],
+      [
+       "2017-yil",
+       "konstitutsiyaviy referendum"
+      ]
+     ],
+     "people": [
+      [
+       "Turgut O'zal",
+       "Turkiya prezidenti, 1989–1993"
+      ],
+      [
+       "Rejep Tayyip Erdog'an",
+       "Turkiya prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Istanbul Yevropa va Osiyoda joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "Ikki qit'adagi shahar."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkiyada hozir ham bosh vazir bor.",
+       "answer": "Noto'g'ri",
+       "explain": "Lavozim bekor qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2016-yilda harbiylar to'ntarishga uringan.",
+       "answer": "To'g'ri",
+       "explain": "Isyon bostirildi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkiya NATOga a'zo emas.",
+       "answer": "Noto'g'ri",
+       "explain": "A'zo."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Turkiyaning birinchi ayol bosh vaziri kim?",
+       "options": [
+        "Tansu Chiller",
+        "Najmiddin Erbakan",
+        "Mesut Yilmaz",
+        "Benazir Bhutto"
+       ],
+       "answer": 0,
+       "explain": "1993-yildan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Erdog'an qaysi partiyaga asos solgan?",
+       "options": [
+        "\"Ona vatan\"",
+        "\"To'g'ri yo'l\"",
+        "Demokratik so'l",
+        "\"Adolat va taraqqiyot\""
+       ],
+       "answer": 3,
+       "explain": "2002-yilda yutdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xalq prezidentni birinchi marta to'g'ridan to'g'ri qachon sayladi?",
+       "options": [
+        "1993-yil",
+        "2003-yil",
+        "2014-yil",
+        "2018-yil"
+       ],
+       "answer": 2,
+       "explain": "Ilgari parlament saylardi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi dengiz Turkiya qirg'og'ini yuvadi?",
+       "options": [
+        "Egey",
+        "Kaspiy",
+        "Qizil",
+        "Boltiq"
+       ],
+       "answer": 0,
+       "explain": "Qora, Marmar va O'rtayer dengizlari ham."
+      }
+     ],
+     "pages": "80–83",
+     "id": "11-jahon-19"
+    },
+    {
+     "n": 20,
+     "title": "Eron Islom Respublikasi",
+     "text": [
+      "## Islom inqilobidan keyin",
+      "1979-yilgi inqilob Eronda shoh hokimiyatini ag'dardi. Mamlakat Islom Respublikasi bo'ldi, oliy hokimiyat diniy rahbar qo'liga o'tdi. Prezident va parlament ham saylanadi. Inqilobdan keyin Eronning AQSH va Isroil bilan munosabati keskin yomonlashdi.",
+      "## Islohotlar va orqaga qaytish",
+      "1997-yilda Muhammad Hotamiy prezident bo'ldi. U jamiyatga ko'proq erkinlik berish va G'arb bilan muloqot qilish tarafdori edi. 2005-yilda saylangan Mahmud Ahmadinejod qattiqqo'l siyosat yuritdi va avvalgi islohotlarni to'xtatdi.",
+      "## Yadro dasturi",
+      "G'arb davlatlari Eronni yadro quroli yaratishda aybladi, Eron dasturi tinch maqsadda ekanini aytdi. 2015-yilda prezident Hasan Ruhoniy davrida oltita davlat bilan kelishuv imzolandi. 2018-yilda AQSH undan chiqdi va sanksiyalarni qaytardi.",
+      "## So'nggi voqealar",
+      "2021-yilda Ibrohim Raisiy prezident bo'ldi, 2024-yilda u vertolyot halokatida vafot etdi. O'rniga Mas'ud Pazishkiyon saylandi. 2025-yil iyunda Isroil Eronga zarba berdi, Eron raketalar bilan javob qaytardi. AQSH ham Eronning yadro obyektlarini bombardimon qildi. O'n ikki kunlik urush otashkesim bilan to'xtadi.",
+      "## Jamiyat va iqtisod",
+      "Eron neft va gazga juda boy. Ta'lim rivojlangan, talabalar orasida qizlar ko'p. 2009-yilda mamlakat o'z sun'iy yo'ldoshini uchirdi. Ammo sanksiyalar, suv tanqisligi va ishsizlik aholini qiynaydi. 2023-yilda O'zbekiston Prezidenti Eronga rasmiy tashrif buyurdi."
+     ],
+     "terms": [
+      [
+       "Teokratiya",
+       "diniy rahbarlar boshqaradigan davlat tuzumi"
+      ],
+      [
+       "Izolyatsiya",
+       "davlatni xalqaro hayotdan ajratib qo'yish"
+      ],
+      [
+       "Tolerantlik",
+       "boshqa qarashlarga bag'rikenglik"
+      ]
+     ],
+     "dates": [
+      [
+       "1979-yil",
+       "Islom inqilobi"
+      ],
+      [
+       "2015-yil",
+       "yadro kelishuvi"
+      ],
+      [
+       "2025-yil iyun",
+       "Isroil bilan o'n ikki kunlik urush"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad Hotamiy",
+       "islohotchi prezident, 1997–2005"
+      ],
+      [
+       "Hasan Ruhoniy",
+       "prezident, 2013–2021"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Islom inqilobi 1979-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Shoh hokimiyati ag'darildi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muhammad Hotamiy qattiqqo'l konservator edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Islohotchi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "AQSH 2018-yilda yadro kelishuvidan chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "Sanksiyalar qaytdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Eronda neft yo'q.",
+       "answer": "Noto'g'ri",
+       "explain": "Neft va gazga juda boy."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yadro kelishuvi qachon imzolandi?",
+       "options": [
+        "2015-yil",
+        "1997-yil",
+        "2005-yil",
+        "2024-yil"
+       ],
+       "answer": 0,
+       "explain": "Oltita davlat bilan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2024-yilda kim prezident etib saylandi?",
+       "options": [
+        "Hasan Ruhoniy",
+        "Ibrohim Raisiy",
+        "Mas'ud Pazishkiyon",
+        "Muhammad Hotamiy"
+       ],
+       "answer": 2,
+       "explain": "Raisiy halokatidan keyin."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Teokratiya nima?",
+       "options": [
+        "Harbiylar hokimiyati",
+        "Savdogarlar ittifoqi",
+        "Qirol saylovi",
+        "Diniy rahbarlar hokimiyati"
+       ],
+       "answer": 3,
+       "explain": "Yunoncha \"xudo hokimiyati\"."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2025-yil iyunda Eron bilan qaysi davlat urushdi?",
+       "options": [
+        "Isroil",
+        "Turkiya",
+        "Rossiya",
+        "Hindiston"
+       ],
+       "answer": 0,
+       "explain": "O'n ikki kunlik urush."
+      }
+     ],
+     "pages": "84–87",
+     "id": "11-jahon-20"
+    },
+    {
+     "n": 21,
+     "title": "Pokiston va Afg'oniston",
+     "text": [
+      "## Pokiston 1990-yillarda",
+      "1990-yillarda Pokistonda Benazir Bhutto va Navoz Sharif navbatma-navbat hukumatni boshqardi. Ularning hukumatlari poraxo'rlikda ayblanib iste'foga chiqarildi. 1998-yilda mamlakat yadro qurolini sinadi. 1999-yilda general Parvez Musharraf harbiy to'ntarish qildi.",
+      "## Pokiston XXI asrda",
+      "2001-yildan Musharraf terrorizmga qarshi kurashda AQSHni qo'llab-quvvatladi. 2007-yilda Benazir Bhutto suiqasdda halok bo'ldi. 2018-yilda sobiq kriket yulduzi Imron Xon bosh vazir bo'ldi, 2022-yilda parlament uni lavozimidan chetlatdi. Hukumatni Shahboz Sharif boshqardi. Pokiston 2017-yilda SHHTga a'zo bo'lgan.",
+      "## Afg'onistondagi ichki urush",
+      "1992-yilda mujohidlar Kobulni egalladi, ammo tez orada o'zaro urush boshladi. 1994-yilda tolibon harakati paydo bo'ldi va 1996-yilda hokimiyatni oldi. Ular qattiq tartib o'rnatdi, Bomiyondagi ulkan Budda haykallarini portlatdi. Usoma bin Lodin shu yerda boshpana topdi.",
+      "## 2001–2021-yillar",
+      "11-sentabr hujumlaridan keyin AQSH va ittifoqchilari tolibon hukumatini ag'dardi. 2004-yilda Hamid Karzay, 2014-yilda Ashraf G'ani prezident bo'ldi. Yangi konstitutsiya ayollarga teng huquq berdi. Lekin urush to'xtamadi.",
+      "## Tolibonning qaytishi",
+      "2021-yil 15-avgustda xorijiy qo'shinlar chiqib ketayotgan paytda tolibon Kobulni qayta egalladi. Qizlarning oltinchi sinfdan keyin o'qishi taqiqlandi, ayollarning ishlashi cheklandi. O'zbekiston qo'shni sifatida insonparvarlik yordami beradi va Termizda savdo markazi ochgan."
+     ],
+     "terms": [
+      [
+       "Tolibon",
+       "Afg'onistondagi diniy-siyosiy harakat"
+      ],
+      [
+       "Mujohidlar",
+       "sovet qo'shinlariga qarshi kurashgan qurolli guruhlar"
+      ],
+      [
+       "Loyya Jirg'a",
+       "umumafg'on oqsoqollar kengashi"
+      ]
+     ],
+     "dates": [
+      [
+       "1996-yil",
+       "tolibon Kobulni egalladi"
+      ],
+      [
+       "1999-yil",
+       "Pokistonda harbiy to'ntarish"
+      ],
+      [
+       "2021-yil 15-avgust",
+       "tolibon hokimiyatga qaytdi"
+      ]
+     ],
+     "people": [
+      [
+       "Benazir Bhutto",
+       "Pokistonning birinchi ayol bosh vaziri"
+      ],
+      [
+       "Hamid Karzay",
+       "Afg'oniston prezidenti, 2004–2014"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Tolibon 2021-yil avgustda Kobulni qayta egallagan.",
+       "answer": "To'g'ri",
+       "explain": "15-avgust."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Parvez Musharraf saylov orqali hokimiyatga kelgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1999-yilgi harbiy to'ntarish bilan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Pokiston SHHTga a'zo.",
+       "answer": "To'g'ri",
+       "explain": "2017-yildan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Budda haykallarini Hamid Karzay hukumati portlatgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Tolibon portlatgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Benazir Bhutto kim?",
+       "options": [
+        "Pokiston bosh vaziri",
+        "Afg'on shoiri",
+        "Hind olimasi",
+        "Eron prezidenti"
+       ],
+       "answer": 0,
+       "explain": "2007-yilda halok bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2018-yilda Pokiston bosh vaziri kim bo'ldi?",
+       "options": [
+        "Navoz Sharif",
+        "Parvez Musharraf",
+        "Asif Ali Zardariy",
+        "Imron Xon"
+       ],
+       "answer": 3,
+       "explain": "Sobiq kriketchi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2004-yilda Afg'oniston prezidenti kim bo'ldi?",
+       "options": [
+        "Hamid Karzay",
+        "Ashraf G'ani",
+        "Muhammad Najibullo",
+        "Mulla Umar"
+       ],
+       "answer": 0,
+       "explain": "Yangi konstitutsiya bo'yicha."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Loyya Jirg'a nima?",
+       "options": [
+        "Pokiston puli",
+        "Harbiy qism",
+        "Milliy taom",
+        "Afg'on oqsoqollar kengashi"
+       ],
+       "answer": 3,
+       "explain": "Umumafg'on yig'ilishi."
+      }
+     ],
+     "pages": "88–91",
+     "id": "11-jahon-21"
+    },
+    {
+     "n": 22,
+     "title": "Suriya va Iroq",
+     "text": [
+      "## Suriyada Asadlar hukmronligi",
+      "1970-yilda Hofiz Asad Suriyada hokimiyatni egalladi. 2000-yilda u vafot etgach, o'g'li Bashar Asad prezident bo'ldi. Dastlab ayrim islohotlar o'tkazildi. Biroq qurg'oqchilik, ishsizlik va erkinlik yo'qligi norozilikni kuchaytirdi.",
+      "## Fuqarolar urushi",
+      "2011-yilda \"Arab bahori\" Suriyaga ham yetib keldi. Daraa shahridagi namoyishlar kuch bilan bostirildi va urush boshlandi. Rossiya va Eron Asadni, AQSH va Turkiya turli muxolif kuchlarni qo'lladi. 2014-yilda ISHID terrorchi guruhi Suriya va Iroqning katta qismini egalladi. 2017–2019-yillarda u mag'lub etildi. Millionlab suriyaliklar qochqin bo'ldi.",
+      "## Asadning qulashi",
+      "2024-yil oxirida qurolli muxolifat tez hujum bilan Halab va Damashqni egalladi. Bashar Asad Rossiyaga qochdi. Yangi rahbarlar tinchlik o'rnatishga va davlatni tiklashga va'da berdi.",
+      "## Iroq",
+      "1990-yilda Saddam Husayn Kuvaytga bostirib kirdi va mag'lub bo'ldi. 2003-yilda AQSH va Britaniya Iroqqa qo'shin kiritib, uni ag'dardi. Urushga sabab qilib ko'rsatilgan ommaviy qirg'in quroli topilmadi. Mamlakatda uzoq zo'ravonlik davri boshlandi. 2005-yilgi Konstitutsiya Iroqni federativ respublika deb belgiladi. Unda shia, sunniy va kurdlar yashaydi.",
+      "## \"Mehr\" operatsiyasi",
+      "2019-yildan O'zbekiston urush hududlarida qolgan fuqarolarini qaytardi. Beshta \"Mehr\" operatsiyasida 500 dan ortiq ayol va bola vataniga olib kelindi."
+     ],
+     "terms": [
+      [
+       "\"Arab bahori\"",
+       "2010–2012-yillarda arab davlatlaridagi qo'zg'olonlar"
+      ],
+      [
+       "ISHID",
+       "\"Iroq va Shom islom davlati\" terrorchi guruhi"
+      ],
+      [
+       "Qochqin",
+       "urush yoki ta'qib tufayli vatanini tark etgan odam"
+      ]
+     ],
+     "dates": [
+      [
+       "2003-yil",
+       "AQSH Iroqqa bostirib kirdi"
+      ],
+      [
+       "2011-yil",
+       "Suriyada urush boshlandi"
+      ],
+      [
+       "2024-yil dekabr",
+       "Asad hokimiyati quladi"
+      ]
+     ],
+     "people": [
+      [
+       "Saddam Husayn",
+       "Iroq prezidenti"
+      ],
+      [
+       "Bashar Asad",
+       "Suriya prezidenti, 2000–2024"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Suriyadagi urush 2011-yilda boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "\"Arab bahori\" davrida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bashar Asad 2025-yilda ham Suriyani boshqargan.",
+       "answer": "Noto'g'ri",
+       "explain": "2024-yil oxirida ag'darildi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Saddam Husayn 2003-yilda hokimiyatdan ayrilgan.",
+       "answer": "To'g'ri",
+       "explain": "AQSH va Britaniya hujumidan keyin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Iroqda ommaviy qirg'in quroli topilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Topilmadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "ISHID nima?",
+       "options": [
+        "Savdo tashkiloti",
+        "Terrorchi guruh",
+        "Universitet",
+        "Telekanal"
+       ],
+       "answer": 1,
+       "explain": "Suriya va Iroqda hududlarni egallagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Mehr\" operatsiyasining maqsadi nima?",
+       "options": [
+        "Neft olish",
+        "Harbiy hujum",
+        "Savdo qilish",
+        "O'zbekistonlik ayol va bolalarni vataniga qaytarish"
+       ],
+       "answer": 3,
+       "explain": "500 dan ortiq kishi qaytarildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Iroq 1990-yilda qaysi davlatga bostirib kirdi?",
+       "options": [
+        "Kuvayt",
+        "Turkiya",
+        "Eron",
+        "Iordaniya"
+       ],
+       "answer": 0,
+       "explain": "Keyin chekindi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bashar Asad qayerga qochdi?",
+       "options": [
+        "Rossiyaga",
+        "Misrga",
+        "AQSHga",
+        "Turkiyaga"
+       ],
+       "answer": 0,
+       "explain": "2024-yil dekabr."
+      }
+     ],
+     "pages": "92–94",
+     "id": "11-jahon-22"
+    },
+    {
+     "n": 23,
+     "title": "Ko'rfaz arab mamlakatlari",
+     "text": [
+      "## Saudiya Arabistoni",
+      "Ko'rfaz arab mamlakatlariga oltita davlat kiradi. Eng kattasi — Saudiya Arabistoni. Uning boyligi neftga tayanadi. Makka va Madina musulmonlar uchun muqaddas shaharlardir. Hozir podshoh Salmon, ammo amalda ko'p ishni valiahd Muhammad bin Salmon boshqaradi. U turizm va yangi sohalarni rivojlantirmoqda, ayollarga ko'proq huquq berildi.",
+      "## Birlashgan Arab Amirliklari",
+      "Bu davlat 1971-yilda yettita amirlikdan tashkil topgan. Poytaxti — Abu Dabi. Aholining ko'p qismi chet ellik ishchilardir. Dubay savdo va turizm markaziga aylandi. U yerdagi Burj Xalifa binosi 828 metr bo'lib, dunyoda eng baland.",
+      "## Kuvayt",
+      "Kuvayt 1961-yilda mustaqil bo'ldi va neft hisobiga boyidi. 1990-yil avgustda Iroq uni bosib oldi. 1991-yil fevralda xalqaro kuchlar mamlakatni ozod qildi. Chekinayotgan Iroq qo'shini neft quduqlarini yoqib yubordi.",
+      "## Qatar va Bahrayn",
+      "Qatar tabiiy gazga juda boy, aholi jon boshiga daromadi dunyoda eng yuqorilar qatorida. 2022-yilda bu yerda futbol bo'yicha jahon chempionati o'tdi. Bahrayn 30 dan ortiq oroldan iborat, u moliya va neftni qayta ishlash markazidir.",
+      "## O'mon va umumiy yo'l",
+      "O'monda 1996-yilda birinchi konstitutsiya qabul qilingan. Bu davlatlar neft bir kun tugashini biladi. Shuning uchun ular iqtisodini xilma-xil qilmoqda: turizm, sanoat, quyosh energiyasi rivojlanmoqda. Ularning kompaniyalari O'zbekistonda ham elektr stansiyalari qurmoqda."
+     ],
+     "terms": [
+      [
+       "Amirlik",
+       "amir boshqaradigan davlat yoki hudud"
+      ],
+      [
+       "Diversifikatsiya",
+       "iqtisodiyotni xilma-xil qilish"
+      ],
+      [
+       "Arxipelag",
+       "bir-biriga yaqin orollar guruhi"
+      ]
+     ],
+     "dates": [
+      [
+       "1971-yil",
+       "Amirliklar, Qatar va Bahrayn mustaqilligi"
+      ],
+      [
+       "1990–1991-yillar",
+       "Iroqning Kuvaytga hujumi"
+      ],
+      [
+       "2022-yil",
+       "Qatarda jahon chempionati"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad bin Salmon",
+       "Saudiya Arabistoni valiahdi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Birlashgan Arab Amirliklari yettita amirlikdan iborat.",
+       "answer": "To'g'ri",
+       "explain": "1971-yilda tuzilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Makka va Madina Qatarda joylashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Saudiya Arabistonida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "2022-yilgi futbol jahon chempionati Qatarda o'tgan.",
+       "answer": "To'g'ri",
+       "explain": "Arab davlatida birinchi marta."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kuvaytni 1990-yilda Eron bosib olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Iroq."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Burj Xalifa qaysi shaharda?",
+       "options": [
+        "Doha",
+        "Ar-Riyod",
+        "Maskat",
+        "Dubay"
+       ],
+       "answer": 3,
+       "explain": "Balandligi 828 metr."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amirliklar poytaxti qaysi?",
+       "options": [
+        "Dubay",
+        "Abu Dabi",
+        "Sharja",
+        "Manama"
+       ],
+       "answer": 1,
+       "explain": "Neftning ko'pi ham shu amirlikda."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nega bu davlatlar turizmni rivojlantirmoqda?",
+       "options": [
+        "Neft sotish taqiqlangani uchun",
+        "Aholi kamaygani uchun",
+        "Urush uchun",
+        "Faqat neftga qaram bo'lmaslik uchun"
+       ],
+       "answer": 3,
+       "explain": "Iqtisodni xilma-xil qilish."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bahrayn qanday davlat?",
+       "options": [
+        "Tog'li",
+        "O'rmonli",
+        "Orollardan iborat",
+        "Dengizga chiqmaydigan"
+       ],
+       "answer": 2,
+       "explain": "30 dan ortiq orol."
+      }
+     ],
+     "pages": "95–98",
+     "id": "11-jahon-23"
+    },
+    {
+     "n": 24,
+     "title": "Falastin va Isroil: ikki xalq uchun ikki davlat",
+     "text": [
+      "## Muammoning boshlanishi",
+      "1947-yilda BMT Falastinda ikki davlat — yahudiy va arab davlatlarini tuzishni taklif qildi. Yahudiylar rejani qabul qildi, arablar uni adolatsiz deb rad etdi. 1948-yilda Isroil davlati e'lon qilindi va birinchi arab–isroil urushi boshlandi. Yuz minglab falastinlik uyidan ayrildi. 1967-yilgi urushda Isroil G'arbiy sohil, G'azo va Sharqiy Quddusni egalladi.",
+      "## Tinchlikka urinish",
+      "Falastin kurashiga Yosir Arofat boshchiligidagi Falastinni ozod qilish tashkiloti rahbarlik qildi. 1993-yilda Oslo kelishuvi imzolandi, tomonlar bir-birini tan oldi. Falastin avtonomiyasi tuzildi. 1994-yilda Arofat, Is'hoq Rabin va Shimon Peres Nobel mukofotini oldi. 1995-yilda Rabinni kelishuvga qarshi bo'lgan yahudiy o'ldirdi.",
+      "## Yangi ziddiyat",
+      "2000-yilda Kemp-Deviddagi muzokara natijasiz tugadi. Eng qiyin masala Quddus maqomi edi. Arofatdan keyin Mahmud Abbos rahbar bo'ldi. 2007-yilda G'azo \"Hamas\" nazoratiga o'tdi.",
+      "## G'azodagi urush",
+      "2023-yil 7-oktabrda \"Hamas\" Isroilga hujum qildi, 1200 ga yaqin odam halok bo'ldi. Isroilning javob urushida G'azo vayron bo'ldi, o'n minglab falastinlik halok bo'ldi. BMT og'ir gumanitar falokat haqida ogohlantirdi.",
+      "## Ikki davlat yechimi",
+      "Ko'p davlat tinchlik uchun ikki mustaqil davlat bo'lishi kerak deb hisoblaydi. O'zbekiston ham shu fikrda. 2012-yilda Falastin BMTda kuzatuvchi davlat maqomini oldi. O'zbekiston yarador falastinlik ayol va bolalarni davoladi."
+     ],
+     "terms": [
+      [
+       "Ikki davlat yechimi",
+       "Isroil va Falastinning yonma-yon mustaqil yashashi"
+      ],
+      [
+       "Intifada",
+       "falastinliklar qo'zg'oloni"
+      ],
+      [
+       "Gumanitar falokat",
+       "aholi oziq-ovqat, suv va dorisiz qolgan holat"
+      ]
+     ],
+     "dates": [
+      [
+       "1947-yil",
+       "BMTning ikki davlat rejasi"
+      ],
+      [
+       "1993-yil",
+       "Oslo kelishuvi"
+      ],
+      [
+       "2012-yil",
+       "Falastin BMTda kuzatuvchi davlat"
+      ]
+     ],
+     "people": [
+      [
+       "Yosir Arofat",
+       "Falastin rahbari"
+      ],
+      [
+       "Is'hoq Rabin",
+       "Isroil bosh vaziri"
+      ],
+      [
+       "Mahmud Abbos",
+       "Falastin prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Isroil davlati 1948-yilda e'lon qilingan.",
+       "answer": "To'g'ri",
+       "explain": "BMT rejasidan keyin."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Oslo kelishuvida tomonlar bir-birini tan olgan.",
+       "answer": "To'g'ri",
+       "explain": "1993-yil."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Falastin BMTning to'la huquqli a'zosi bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "2012-yilda kuzatuvchi davlat maqomini olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "O'zbekiston ikki davlat yechimiga qarshi.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni qo'llab-quvvatlaydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Falastinni ozod qilish tashkilotiga kim boshchilik qildi?",
+       "options": [
+        "Is'hoq Rabin",
+        "Yosir Arofat",
+        "Binyamin Netanyaxu",
+        "Ariel Sharon"
+       ],
+       "answer": 1,
+       "explain": "Nobel mukofoti sohibi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Muzokaralarda eng qiyin masala nima edi?",
+       "options": [
+        "Valyuta nomi",
+        "Sport o'yinlari",
+        "Quddus maqomi",
+        "Til darslari"
+       ],
+       "answer": 2,
+       "explain": "Uch din uchun muqaddas shahar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bosh vazir Is'hoq Rabin qachon o'ldirildi?",
+       "options": [
+        "1995-yil",
+        "1967-yil",
+        "2000-yil",
+        "2023-yil"
+       ],
+       "answer": 0,
+       "explain": "Kelishuv muxoliflaridan biri tomonidan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "G'azodagi oxirgi yirik urush qachon boshlandi?",
+       "options": [
+        "2023-yil oktabr",
+        "2012-yil noyabr",
+        "2006-yil iyul",
+        "1993-yil sentabr"
+       ],
+       "answer": 0,
+       "explain": "\"Hamas\" hujumidan keyin."
+      }
+     ],
+     "pages": "99–102",
+     "id": "11-jahon-24"
+    },
+    {
+     "n": 25,
+     "title": "Lotin Amerikasi mamlakatlari",
+     "text": [
+      "## Mintaqa",
+      "Lotin Amerikasida 33 ta mustaqil davlat bor. Aholi asosan ispan va portugal tillarida gapiradi. XX asr oxirida harbiy diktaturalar o'rniga saylangan hukumatlar keldi. Ko'p davlatda prezidentlik boshqaruvi o'rnatilgan.",
+      "## Neoliberal islohotlar",
+      "1990-yillarda davlat korxonalari sotildi, bozor erkinlashtirildi. Chilida bu yo'l o'sish keltirdi. Boshqa joylarda inqiroz bo'ldi: 1994-yilda Meksikada pul keskin qadrsizlandi. 2001-yilda Argentina qarzini to'lay olmasligini e'lon qildi. Bu defolt deyiladi.",
+      "## Ijtimoiy norozilik",
+      "Boylar va kambag'allar orasidagi farq juda katta. 1994-yilda Meksikada hindular yer va huquq talab qilib qo'zg'oldi. Boliviya, Ekvador va Peruda ham mahalliy xalqlar o'z huquqi uchun kurashdi. Kolumbiyada narkotik savdosi og'ir muammo bo'lib qoldi.",
+      "## Yirik davlatlar",
+      "Braziliya mintaqaning eng katta iqtisodiyoti va BRIKS a'zosidir. 2003-yildan prezident Lula da Silva kambag'al oilalarga yordam dasturini yo'lga qo'ydi. Meksika AQSH va Kanada bilan erkin savdo hududiga kirgan, eksportining ko'p qismi sanoat mahsulotlari. 2023-yilda Argentinada Xaver Miley prezident bo'ldi va davlat xarajatlarini keskin qisqartirdi.",
+      "## Kuba va Venesuela",
+      "Kubada 1959-yildan kommunistik tuzum saqlanmoqda. SSSR yordami to'xtagach, orolda ahvol og'irlashdi. Venesuelada Ugo Chaves sotsialistik siyosat yuritdi va AQSHga qarshi chiqdi. Keyinroq mamlakat chuqur iqtisodiy inqirozga tushdi."
+     ],
+     "terms": [
+      [
+       "Defolt",
+       "qarz majburiyatini bajara olmaslik"
+      ],
+      [
+       "Neoliberalizm",
+       "erkin bozor va davlat rolini kamaytirish siyosati"
+      ],
+      [
+       "Populizm",
+       "xalqqa yoqadigan va'dalar bilan siyosat yuritish"
+      ]
+     ],
+     "dates": [
+      [
+       "1994-yil",
+       "Meksikada inqiroz va hindular qo'zg'oloni"
+      ],
+      [
+       "2001-yil",
+       "Argentina defolti"
+      ],
+      [
+       "2003-yil",
+       "Lula da Silva prezident bo'ldi"
+      ]
+     ],
+     "people": [
+      [
+       "Lula da Silva",
+       "Braziliya prezidenti"
+      ],
+      [
+       "Ugo Chaves",
+       "Venesuela prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Argentina 2001-yilda defolt e'lon qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Qarzini to'lay olmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Braziliyada asosan ingliz tilida gapirishadi.",
+       "answer": "Noto'g'ri",
+       "explain": "Portugal tilida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Meksika AQSH va Kanada bilan erkin savdo hududida.",
+       "answer": "To'g'ri",
+       "explain": "1994-yildan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kubada 1959-yilda qirollik tiklangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Inqilob bo'lib, keyin kommunistik tuzum o'rnatilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Defolt nima?",
+       "options": [
+        "Yangi valyuta",
+        "Saylov",
+        "Boylik",
+        "Qarzni to'lay olmaslik"
+       ],
+       "answer": 3,
+       "explain": "Argentina misoli."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mintaqadan BRIKSga a'zo davlat qaysi?",
+       "options": [
+        "Chili",
+        "Meksika",
+        "Braziliya",
+        "Kuba"
+       ],
+       "answer": 2,
+       "explain": "Mintaqaning eng katta iqtisodiyoti."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2023-yilda Argentina prezidenti kim bo'ldi?",
+       "options": [
+        "Nestor Kirshner",
+        "Xaver Miley",
+        "Lula da Silva",
+        "Ugo Chaves"
+       ],
+       "answer": 1,
+       "explain": "Xarajatlarni qisqartirdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Lotin Amerikasida nechta mustaqil davlat bor?",
+       "options": [
+        "12",
+        "54",
+        "33",
+        "27"
+       ],
+       "answer": 2,
+       "explain": "Qaram hududlar ham bor."
+      }
+     ],
+     "pages": "103–106",
+     "id": "11-jahon-25"
+    },
+    {
+     "n": 26,
+     "title": "Afrika mamlakatlari",
+     "text": [
+      "## Misr",
+      "2011-yilda \"Arab bahori\" paytida 30 yil hukm surgan Husni Muborak iste'foga chiqdi. 2012-yilda \"Musulmon birodarlar\" vakili Muhammad Mursiy prezident bo'ldi. 2013-yilda armiya uni ag'dardi. 2014-yildan mamlakatni Abdulfattoh as-Sisi boshqaradi. Misr iqtisodi turizm va Suvaysh kanaliga tayanadi.",
+      "## Liviya va Sudan",
+      "Liviyani Muammar Qazzofiy 42 yil boshqardi. Neft daromadi ta'lim va tibbiyotga sarflandi, lekin siyosiy erkinlik bo'lmadi. 2011-yilda qo'zg'olon va NATO zarbalaridan keyin u o'ldirildi, mamlakat parchalanib ketdi. 2011-yilda Janubiy Sudan Sudandan ajraldi.",
+      "## Ruanda fojiasi",
+      "1994-yilda Ruandada xutu radikallari tutsi xalqini qirg'in qildi. Taxminan yuz kunda 800 mingga yaqin odam o'ldirildi. Bu genotsid XX asrning eng og'ir fojialaridan biridir. Liberiya va Syerra Leonedagi urushlar ham ko'p qurbon keltirdi.",
+      "## Kongo va Janubiy Afrika",
+      "1997-yilda Kongoda Mobutu diktaturasi ag'darildi. Keyingi urushga ko'p qo'shni davlat aralashdi. Janubiy Afrikada esa irqchilikka asoslangan aparteid tuzumi tugadi. 1994-yilda Nelson Mandela birinchi qora tanli prezident bo'ldi.",
+      "## Muammo va umid",
+      "Afrikaning ko'p davlatida kambag'allik, kasallik va poraxo'rlik saqlanmoqda. Aholi dunyodagi eng yosh va eng tez o'sayotgan aholidir. Shu bilan birga, XXI asrda ko'p davlatda iqtisodiyot o'sa boshladi. 2002-yilda Afrika Ittifoqi tuzildi, u qit'a davlatlarini hamkorlikka chorlaydi."
+     ],
+     "terms": [
+      [
+       "Genotsid",
+       "xalqni ataylab ommaviy qirish"
+      ],
+      [
+       "Aparteid",
+       "Janubiy Afrikadagi irqiy ajratish tuzumi"
+      ],
+      [
+       "Afrika Ittifoqi",
+       "qit'a davlatlari tashkiloti"
+      ]
+     ],
+     "dates": [
+      [
+       "1994-yil",
+       "Ruanda genotsidi; Mandela prezident bo'ldi"
+      ],
+      [
+       "2002-yil",
+       "Afrika Ittifoqi"
+      ],
+      [
+       "2011-yil",
+       "Misr va Liviyada hokimiyat almashdi"
+      ]
+     ],
+     "people": [
+      [
+       "Nelson Mandela",
+       "aparteidga qarshi kurashchi, prezident"
+      ],
+      [
+       "Muammar Qazzofiy",
+       "Liviya rahbari"
+      ],
+      [
+       "Abdulfattoh as-Sisi",
+       "Misr prezidenti"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Husni Muborak 2011-yilda iste'foga chiqqan.",
+       "answer": "To'g'ri",
+       "explain": "\"Arab bahori\" paytida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ruandadagi genotsid 2011-yilda bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1994-yilda."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nelson Mandela Janubiy Afrikaning birinchi qora tanli prezidenti.",
+       "answer": "To'g'ri",
+       "explain": "1994-yil."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Afrika aholisi tez qarimoqda.",
+       "answer": "Noto'g'ri",
+       "explain": "Dunyodagi eng yosh aholi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Liviyani 42 yil kim boshqardi?",
+       "options": [
+        "Husni Muborak",
+        "Mobutu",
+        "Muammar Qazzofiy",
+        "Muhammad Mursiy"
+       ],
+       "answer": 2,
+       "explain": "2011-yilda o'ldirilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "2011-yilda qaysi yangi davlat paydo bo'ldi?",
+       "options": [
+        "Liviya",
+        "Ruanda",
+        "Namibiya",
+        "Janubiy Sudan"
+       ],
+       "answer": 3,
+       "explain": "Sudandan ajralgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ruandada qaysi xalq qirg'in qilindi?",
+       "options": [
+        "Tutsi",
+        "Berber",
+        "Arab",
+        "Zulu"
+       ],
+       "answer": 0,
+       "explain": "800 mingga yaqin qurbon."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Misr iqtisodi uchun qaysi kanal muhim?",
+       "options": [
+        "Panama",
+        "La-Mansh",
+        "Korinf",
+        "Suvaysh"
+       ],
+       "answer": 3,
+       "explain": "Kemalardan haq olinadi."
+      }
+     ],
+     "pages": "107–111",
+     "id": "11-jahon-26"
+    }
+   ]
+  },
+  {
+   "title": "5-bob. Jahon sivilizatsiyasi muammolari",
+   "topics": [
+    {
+     "n": 27,
+     "title": "Globallashuv muammolari, harbiy, ekstremistik va ekologik xavf-xatarlar",
+     "text": [
+      "## Globallashuv",
+      "Globallashuv mamlakatlarni iqtisodiy va madaniy jihatdan bir-biriga bog'laydi. Internet, aviatsiya va xalqaro savdo bu jarayonni tezlashtirdi. Uning foydasi ham, xavfi ham bor. Bir mamlakatdagi inqiroz tezda boshqalarga o'tadi. Ko'p xalqlar o'z tili va madaniyatini yo'qotib qo'yishdan xavotirda.",
+      "## Harbiy va texnogen xavf",
+      "Yadro quroli butun insoniyatni yo'q qila oladi. Unga ega davlatlar soni oshgan. Texnogen halokatlar ham katta zarar yetkazadi. 1984-yilda Hindistonning Bhopal shahridagi kimyo zavodidan zaharli gaz chiqdi. 1986-yilda Chernobil, 2011-yilda Fukusima atom elektr stansiyalarida halokat bo'ldi.",
+      "## Ekstremizm va terrorizm",
+      "Ekstremizm — maqsadga zo'ravonlik va qonunga zid yo'l bilan erishishni yoqlash. Terrorizm uning eng xavfli ko'rinishi bo'lib, aholini qo'rqitishga tayanadi. Terrorchilar ba'zan dinni niqob qiladi, ammo ularning ishi hech bir din mohiyatiga to'g'ri kelmaydi. Ular yoshlarni ijtimoiy tarmoqlar orqali yo'ldan urishga harakat qiladi. Shuning uchun internetdagi ma'lumotni tekshirish muhim.",
+      "## Ekologiya",
+      "Zavod, transport va elektr stansiyalari havoga issiqxona gazlarini chiqaradi. Yer iqlimi isib bormoqda, muzliklar erimoqda. Dengiz sathi ko'tarilsa, qirg'oqdagi shaharlar suv ostida qolishi mumkin. Ozon qatlamining yupqalashishi ham salomatlikka xavf tug'diradi.",
+      "## Birgalikdagi yechim",
+      "2015-yil dekabrda Parijda iqlim bo'yicha kelishuv qabul qilindi. Davlatlar isishni cheklash uchun zararli gazlarni kamaytirishga va'da berdi. Bunday muammolarni hech bir davlat yolg'iz hal qila olmaydi."
+     ],
+     "terms": [
+      [
+       "Ekstremizm",
+       "maqsadga zo'ravonlik bilan erishishni yoqlash"
+      ],
+      [
+       "Texnogen halokat",
+       "texnika yoki sanoat bilan bog'liq falokat"
+      ],
+      [
+       "Issiqxona gazlari",
+       "Yer havosini isitadigan gazlar"
+      ]
+     ],
+     "dates": [
+      [
+       "1986-yil",
+       "Chernobil halokati"
+      ],
+      [
+       "2011-yil",
+       "Fukusima halokati"
+      ],
+      [
+       "2015-yil",
+       "Parij iqlim kelishuvi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Parij iqlim kelishuvi 2015-yilda qabul qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Dekabr oyida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chernobil halokati 2011-yilda bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1986-yilda; 2011-yilda — Fukusima."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Terrorizm aholini qo'rqitishga tayanadi.",
+       "answer": "To'g'ri",
+       "explain": "Ekstremizmning eng xavfli shakli."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Globallashuvning faqat foydasi bor.",
+       "answer": "Noto'g'ri",
+       "explain": "Xavflari ham bor."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Iqlim isishining asosiy sababi nima?",
+       "options": [
+        "Issiqxona gazlari",
+        "Oyning harakati",
+        "Shamollar",
+        "Sho'r suv"
+       ],
+       "answer": 0,
+       "explain": "Zavod, transport va stansiyalardan chiqadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Fukusima atom stansiyasi qaysi mamlakatda?",
+       "options": [
+        "Ukraina",
+        "Hindiston",
+        "AQSH",
+        "Yaponiya"
+       ],
+       "answer": 3,
+       "explain": "2011-yilgi halokat."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bhopalda nima bo'ldi?",
+       "options": [
+        "Vulqon otildi",
+        "Kema cho'kdi",
+        "Poyezd ag'darildi",
+        "Zaharli gaz chiqdi"
+       ],
+       "answer": 3,
+       "explain": "1984-yil, kimyo zavodi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ekstremistlar yoshlarni ko'pincha qayerdan yollaydi?",
+       "options": [
+        "Muzeylardan",
+        "Ijtimoiy tarmoqlardan",
+        "Sport zalidan",
+        "Kutubxonadan"
+       ],
+       "answer": 1,
+       "explain": "Ma'lumotni tekshirish kerak."
+      }
+     ],
+     "pages": "112–115",
+     "id": "11-jahon-27"
+    },
+    {
+     "n": 28,
+     "title": "Barqaror rivojlanish va etno-ijtimoiy muammolar",
+     "text": [
+      "## Barqaror rivojlanish",
+      "Barqaror rivojlanish bugungi ehtiyojni kelajak avlodga zarar yetkazmasdan qondirishni anglatadi. Bunda iqtisodiyot, jamiyat va tabiat birga hisobga olinadi. 1992-yilda Rio-de-Janeyro shahrida atrof-muhit va taraqqiyot haqida yirik xalqaro konferensiya bo'ldi. Davlatlar XXI asr uchun harakat dasturini qabul qildi.",
+      "## BMTning 17 maqsadi",
+      "2015-yilda BMT 2030-yilgacha mo'ljallangan 17 ta Barqaror rivojlanish maqsadini tasdiqladi. Ular orasida qashshoqlik va ochlikni tugatish, sifatli ta'lim, toza suv, erkak va ayollar tengligi, iqlimni asrash bor. O'zbekiston ham bu maqsadlarga qo'shilgan.",
+      "## Irqchilikka qarshi kurash",
+      "Irqchilik bir irqni boshqasidan ustun qo'yadigan noilmiy qarashdir. Ko'p davlatda kamsitishga qarshi qonunlar qabul qilindi. Barak Obama AQSH prezidenti, Rishi Sunak Buyuk Britaniya bosh vaziri bo'ldi. Sodiq Xon London meri etib saylandi. Bu ozchilik vakillarining siyosatdagi o'rni oshganini ko'rsatadi.",
+      "## \"Qora tanlilar hayoti muhim\"",
+      "2013-yilda AQSHda shu nomli harakat paydo bo'ldi. 2020-yil mayda Minneapolis shahrida Jorj Floyd politsiya qo'lida halok bo'ldi. Voqeadan keyin ko'p mamlakatlarda irqchilikka qarshi namoyishlar o'tdi.",
+      "## Millatlararo munosabatlar",
+      "Dunyodagi davlatlarning ko'pi ko'p millatli. Ba'zi joylarda til, yer va huquq masalasi to'qnashuvga olib keladi. SSSR parchalangach, Kavkazda shunday mojarolar bo'ldi. Migratsiya ham jamiyatlar oldiga yangi vazifalar qo'ymoqda. O'zbekistonda 130 dan ortiq millat vakillari tinch yashaydi. Teng huquq va o'zaro hurmat nizolarning oldini oladi."
+     ],
+     "terms": [
+      [
+       "Barqaror rivojlanish",
+       "tabiat va kelajakni asrab rivojlanish"
+      ],
+      [
+       "Irqchilik",
+       "irqlarni tengsiz deb bilish"
+      ],
+      [
+       "Gender tenglik",
+       "erkak va ayollarning teng huquq va imkoniyati"
+      ]
+     ],
+     "dates": [
+      [
+       "1992-yil",
+       "Rio-de-Janeyro konferensiyasi"
+      ],
+      [
+       "2015-yil",
+       "BMTning 17 maqsadi"
+      ],
+      [
+       "2020-yil",
+       "irqchilikka qarshi namoyishlar"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "BMT 17 ta Barqaror rivojlanish maqsadini belgilagan.",
+       "answer": "To'g'ri",
+       "explain": "2030-yilgacha."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Irqchilik ilmiy asoslangan nazariya.",
+       "answer": "Noto'g'ri",
+       "explain": "Noilmiy qarash."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rio-de-Janeyro konferensiyasi 1992-yilda bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Atrof-muhit va taraqqiyot haqida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dunyodagi hamma davlatlar bir millatli.",
+       "answer": "Noto'g'ri",
+       "explain": "Ko'pi ko'p millatli."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Barqaror rivojlanish nimani anglatadi?",
+       "options": [
+        "Faqat tez boyishni",
+        "Kelajakka zarar yetkazmasdan rivojlanishni",
+        "Zavodlarni yopishni",
+        "Aholini kamaytirishni"
+       ],
+       "answer": 1,
+       "explain": "Tabiat ham hisobga olinadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jorj Floyd voqeasidan keyin nima bo'ldi?",
+       "options": [
+        "Yangi urush",
+        "Olimpiada",
+        "Irqchilikka qarshi namoyishlar",
+        "Soliq islohoti"
+       ],
+       "answer": 2,
+       "explain": "2020-yil."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rishi Sunak qaysi lavozimda ishlagan?",
+       "options": [
+        "AQSH prezidenti",
+        "BMT Bosh kotibi",
+        "Buyuk Britaniya bosh vaziri",
+        "London meri"
+       ],
+       "answer": 2,
+       "explain": "Oilasi Hindistondan kelib chiqqan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi biri BMTning 17 maqsadiga kiradi?",
+       "options": [
+        "Yagona til",
+        "Sifatli ta'lim",
+        "Kosmosni bo'lish",
+        "Pulni bekor qilish"
+       ],
+       "answer": 1,
+       "explain": "Toza suv va tenglik ham."
+      }
+     ],
+     "pages": "116–119",
+     "id": "11-jahon-28"
+    },
+    {
+     "n": 29,
+     "title": "Ilmiy-texnik taraqqiyot: ilm-fan, adabiyot, san'at",
+     "text": [
+      "## Ilmiy-texnik inqilob",
+      "XX asrning ikkinchi yarmida mashina, robot va kompyuterlar ishlab chiqarishni o'zgartirdi. Rivojlangan davlatlar axborot va xizmatlar yetakchi bo'lgan jamiyatga o'tdi. Internet dunyoni bir tarmoqqa ulab qo'ydi. XXI asrda smartfon, sun'iy intellekt, yashil energiya va kosmik texnologiyalar tez rivojlandi.",
+      "## Tibbiyot",
+      "Vaksinalar ko'p yuqumli kasallikni yengdi. Chechak dunyoda butunlay yo'q qilindi. OITS va COVID-19 kabi yangi kasalliklar ham paydo bo'ldi. Olimlar koronavirusga qarshi vaksinani bir yildan kam vaqtda yaratdi.",
+      "## Ta'lim",
+      "Zamonaviy ta'lim mehnat bozoriga mos bilim berishi kerak. Ko'p maktabda kompyuter va malakali o'qituvchi yetishmaydi. Inklyuziv ta'limda imkoniyati cheklangan bolalar tengdoshlari bilan birga o'qiydi. O'quvchining ruhiy holatiga ham e'tibor kuchaymoqda.",
+      "## Adabiyot",
+      "Asli afg'onistonlik amerikalik yozuvchi Xolid Husayniy \"Shamol ortidan yugurib\" romani bilan tanildi. Unda do'stlik, xiyonat va Afg'oniston taqdiri tasvirlangan. Braziliyalik Paulo Koelyoning \"Alkimyogar\" asari orzu sari intilish haqida. Xitoylik Yuy Xua \"Yashamoq\" romanida bir oila orqali mamlakat tarixini ko'rsatgan.",
+      "## Ommaviy madaniyat",
+      "Kino, serial, musiqa va ijtimoiy tarmoqlar keng ommaga mo'ljallangan madaniyatni yaratdi. U odamlarni yaqinlashtiradi va ko'ngilni ochadi. Lekin hamma mahsulot ham yuqori badiiy qiymatga ega emas. Kompyuter grafikasi va videosan'at kabi yangi yo'nalishlar paydo bo'ldi. Har bir odam yaxshi asarni oddiy ko'ngilochar narsadan ajrata bilishi kerak."
+     ],
+     "terms": [
+      [
+       "Ilmiy-texnik inqilob",
+       "fan va texnikaning ishlab chiqarishni tubdan o'zgartirishi"
+      ],
+      [
+       "Inklyuziv ta'lim",
+       "barcha bolalar birga o'qiydigan ta'lim"
+      ],
+      [
+       "Ommaviy madaniyat",
+       "keng ommaga mo'ljallangan kino, musiqa va san'at"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Xolid Husayniy",
+       "amerikalik yozuvchi"
+      ],
+      [
+       "Paulo Koelyo",
+       "braziliyalik yozuvchi"
+      ],
+      [
+       "Yuy Xua",
+       "xitoylik yozuvchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Chechak dunyoda butunlay yo'q qilingan.",
+       "answer": "To'g'ri",
+       "explain": "Emlash yordamida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Alkimyogar\" romanini Xolid Husayniy yozgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Paulo Koelyo."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Inklyuziv ta'limda barcha bolalar birga o'qiydi.",
+       "answer": "To'g'ri",
+       "explain": "Imkoniyati cheklanganlar ham."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ommaviy madaniyat faqat olimlar uchun yaratiladi.",
+       "answer": "Noto'g'ri",
+       "explain": "Keng omma uchun."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Shamol ortidan yugurib\" romani muallifi kim?",
+       "options": [
+        "Yuy Xua",
+        "Xolid Husayniy",
+        "Paulo Koelyo",
+        "Chingiz Aytmatov"
+       ],
+       "answer": 1,
+       "explain": "Asli afg'onistonlik."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vaksina nima uchun kerak?",
+       "options": [
+        "Yuqumli kasallikdan himoyalanish uchun",
+        "Uxlash uchun",
+        "Ovqat pishirish uchun",
+        "Suv tozalash uchun"
+       ],
+       "answer": 0,
+       "explain": "Emlashda ishlatiladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yuy Xuaning romani qaysi?",
+       "options": [
+        "\"Alkimyogar\"",
+        "\"Yashamoq\"",
+        "\"Ming quyosh shu'lasi\"",
+        "\"Yulduzli tunlar\""
+       ],
+       "answer": 1,
+       "explain": "Xitoy tarixi bir oila orqali."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Axborot jamiyatida nima yetakchi?",
+       "options": [
+        "Ovchilik",
+        "Faqat dehqonchilik",
+        "Hunarmandchilik",
+        "Axborot va xizmatlar"
+       ],
+       "answer": 3,
+       "explain": "Sanoat bosqichidan keyin keladi."
+      }
+     ],
+     "pages": "120–124",
+     "id": "11-jahon-29"
+    }
+   ]
+  }
+ ]
+}
