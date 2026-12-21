@@ -3,28 +3,10 @@
 // Qoida va izohlar o'zbekcha; **...** ichidagi bo'lak — inglizcha (qalin, lang="en").
 // Savolda options[0] — to'g'ri javob; ekranda variantlar aralashtiriladi.
 // =============================================================================
-import { bank, type BankQuestion } from './english'
+import { bank } from './english'
+import type { LessonTopic } from './lesson'
 
-export const ENGLISH_TOPIC_IDS = ['grammar', 'tenses', 'vocabulary', 'phrasal', 'reading', 'cloze'] as const
-export type EnglishTopicId = (typeof ENGLISH_TOPIC_IDS)[number]
-
-export type EnglishBlock =
-  | { t: 'h' | 'p' | 'w'; x: string }
-  | { t: 'l'; items: string[] }
-  | { t: 'tb'; head: string[]; rows: string[][] }
-
-export interface EnglishExample { q: string; steps: string[]; answer: string }
-export interface EnglishPassage { title: string; text: string }
-/** Matnli mavzularda har matnga o'z savollari; boshqalarida bitta guruh. */
-export interface EnglishGroup { passage?: EnglishPassage; questions: BankQuestion[] }
-export interface EnglishTopic {
-  id: EnglishTopicId
-  theory: EnglishBlock[]
-  examples: EnglishExample[]
-  groups: EnglishGroup[]
-}
-
-export const ENGLISH_TOPICS: EnglishTopic[] = [
+export const ENGLISH_TOPICS: LessonTopic[] = [
   // ───────────────────────── Grammatika ─────────────────────────
   {
     id: 'grammar',
@@ -415,6 +397,3 @@ export const ENGLISH_TOPICS: EnglishTopic[] = [
     ],
   },
 ]
-
-export const englishTopic = (id: string | undefined) => ENGLISH_TOPICS.find(tp => tp.id === id)
-export const topicQuestions = (tp: EnglishTopic) => tp.groups.flatMap(g => g.questions)

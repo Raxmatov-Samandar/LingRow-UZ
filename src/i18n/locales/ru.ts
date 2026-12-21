@@ -1369,10 +1369,18 @@ export const ru: Translation = {
       },
     },
     native: {
-      title: 'Родной язык (Ona tili va Adabiyot)',
-      subtitle: en.dtm.native.subtitle,
+      title: "Родной язык и литература",
+      subtitle: "Темы DTM по узбекскому языку и литературе: фонетика, лексика, морфология, синтаксис и литература.",
       startDrill: 'Начать',
-      t: en.dtm.native.t,
+      t: {
+        fonetika: "Фонетика", fonetikaDesc: "Звуки, ударение, слоги.",
+        leksika: "Лексикология", leksikaDesc: "Значения слов, синонимы, антонимы, омонимы.",
+        morfologiya: "Морфология", morfologiyaDesc: "Части речи и их формы.",
+        sintaksis: "Синтаксис", sintaksisDesc: "Члены предложения, простые и сложные предложения.",
+        imlo: "Орфография и пунктуация", imloDesc: "Правила письма и знаки препинания.",
+        uslubiyat: "Стилистика", uslubiyatDesc: "Стили речи и средства выразительности.",
+        adabiyot: "Литература", adabiyotDesc: "Жанры, авторы и произведения узбекской литературы.",
+      },
     },
     textbooks: {
       title: "Школьные учебники",

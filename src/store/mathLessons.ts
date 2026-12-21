@@ -23,5 +23,8 @@ const lessonStore = (name: string) => create<LessonsState>()(
   ),
 )
 
+export type LessonStore = ReturnType<typeof lessonStore>
+
 export const useMathLessons = lessonStore('lr-math-lessons')
 export const useEnglishLessons = lessonStore('lr-english-lessons')
+export const useNativeLessons = lessonStore('lr-native-lessons')

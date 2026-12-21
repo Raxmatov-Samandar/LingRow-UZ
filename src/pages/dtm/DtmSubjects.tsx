@@ -14,8 +14,10 @@ import { Cosmos } from '@/components/layout/Cosmos'
 import { AppShell } from '@/components/layout/AppShell'
 import { Topbar } from '@/components/layout/Topbar'
 import { useHistorySchool } from '@/store/historySchool'
-import { useEnglishLessons, useMathLessons } from '@/store/mathLessons'
-import { ENGLISH_TOPICS, topicQuestions } from '@/data/dtm/englishLessons'
+import { useEnglishLessons, useMathLessons, useNativeLessons, type LessonStore } from '@/store/mathLessons'
+import { ENGLISH_TOPICS } from '@/data/dtm/englishLessons'
+import { NATIVE_TOPICS } from '@/data/dtm/nativeLessons'
+import { topicQuestions, type LessonTopic } from '@/data/dtm/lesson'
 import { MATH_PLANNED, MATH_SECTIONS, MATH_TOPICS } from '@/data/dtm/math'
 import { READY_BOOKS, bookTopics, passedOf } from '@/data/dtm/school'
 
@@ -149,33 +151,49 @@ function MathTopics() {
   )
 }
 
-// ───────────────────── English ─────────────────────
+// ───────────────────── English, Native ─────────────────────
 export function DtmEnglish() {
+  return <LessonSubjectPage subject="english" topics={ENGLISH_TOPICS} store={useEnglishLessons} emoji="📖" image="/icons/dtm/english.webp" accent="rgba(126,247,211,0.10)" />
+}
+
+export function DtmNative() {
+  return <LessonSubjectPage subject="native" topics={NATIVE_TOPICS} store={useNativeLessons} emoji="✍️" image="/icons/dtm/native-book.webp" accent="rgba(167,139,250,0.10)" />
+}
+
+/** Mavzular ro'yxati: har kartada savollar soni yoki eng yaxshi natija. */
+function LessonSubjectPage({ subject, topics, store: useLessons, emoji, image, accent }: {
+  subject: 'english' | 'native'
+  topics: LessonTopic[]
+  store: LessonStore
+  emoji: string
+  image: string
+  accent: string
+}) {
   const { t } = useTranslation()
-  const results = useEnglishLessons(s => s.results)
-  const start = ENGLISH_TOPICS.find(tp => !passedOf(results[tp.id])) ?? ENGLISH_TOPICS[0]
+  const results = useLessons(s => s.results)
+  const start = topics.find(tp => !passedOf(results[tp.id])) ?? topics[0]
   return (
     <Shell
-      titleKey="dtm.english.title"
-      subtitleKey="dtm.english.subtitle"
-      emoji="📖"
-      image="/icons/dtm/english.webp"
-      accent="rgba(126,247,211,0.10)"
-      ctaTo={`/dtm/english/${start.id}`}
+      titleKey={`dtm.${subject}.title`}
+      subtitleKey={`dtm.${subject}.subtitle`}
+      emoji={emoji}
+      image={image}
+      accent={accent}
+      ctaTo={`/dtm/${subject}/${start.id}`}
       ctaKey="dtm.math.startLesson"
     >
       <div>
         <h3 className="text-base font-bold text-white mb-3">{t('dtm.shell.topics')}</h3>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
-          {ENGLISH_TOPICS.map((tp, i) => {
+          {topics.map((tp, i) => {
             const best = results[tp.id]
             return (
-              <Link key={tp.id} to={`/dtm/english/${tp.id}`}
+              <Link key={tp.id} to={`/dtm/${subject}/${tp.id}`}
                     className="glass-panel flex items-start gap-3 p-4 hover:bg-white/[0.08] active:scale-[0.99] transition">
                 <span className="grid place-items-center w-8 h-8 shrink-0 rounded-lg bg-white/[0.06] text-[13px] font-bold text-cosmic-mint">{i + 1}</span>
                 <span className="flex-1 min-w-0">
-                  <span className="block text-sm font-bold text-white">{t(`dtm.english.t.${tp.id}`)}</span>
-                  <span className="mt-1 block text-[11.5px] text-slate-400 leading-relaxed">{t(`dtm.english.t.${tp.id}Desc`)}</span>
+                  <span className="block text-sm font-bold text-white">{t(`dtm.${subject}.t.${tp.id}`)}</span>
+                  <span className="mt-1 block text-[11.5px] text-slate-400 leading-relaxed">{t(`dtm.${subject}.t.${tp.id}Desc`)}</span>
                 </span>
                 <span className={`shrink-0 text-[11px] font-semibold ${passedOf(best) ? 'text-cosmic-mint' : 'text-slate-400'}`}>
                   {best ? `${best.correct}/${best.total}` : t('dtm.history.school.questionsN', { n: topicQuestions(tp).length })}
@@ -186,30 +204,6 @@ export function DtmEnglish() {
         </div>
       </div>
     </Shell>
-  )
-}
-
-// ───────────────────── Native (Ona tili) ─────────────────────
-export function DtmNative() {
-  return (
-    <Shell
-      titleKey="dtm.native.title"
-      subtitleKey="dtm.native.subtitle"
-      emoji="✍️"
-      image="/icons/dtm/native-book.webp"
-      accent="rgba(167,139,250,0.10)"
-      ctaTo="/dtm/native"
-      ctaKey="dtm.native.startDrill"
-      topics={[
-        { titleKey: 'dtm.native.t.fonetika',   descKey: 'dtm.native.t.fonetikaDesc',   count: 0 },
-        { titleKey: 'dtm.native.t.leksika',    descKey: 'dtm.native.t.leksikaDesc',    count: 0 },
-        { titleKey: 'dtm.native.t.morfologiya', descKey: 'dtm.native.t.morfologiyaDesc', count: 0 },
-        { titleKey: 'dtm.native.t.sintaksis',  descKey: 'dtm.native.t.sintaksisDesc',  count: 0 },
-        { titleKey: 'dtm.native.t.imlo',       descKey: 'dtm.native.t.imloDesc',       count: 0 },
-        { titleKey: 'dtm.native.t.uslubiyat',  descKey: 'dtm.native.t.uslubiyatDesc',  count: 0 },
-        { titleKey: 'dtm.native.t.adabiyot',   descKey: 'dtm.native.t.adabiyotDesc',   count: 0 },
-      ]}
-    />
   )
 }
 

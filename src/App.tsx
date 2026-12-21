@@ -68,6 +68,7 @@ const DtmHome       = named(() => import('@/pages/dtm/DtmHome'), 'DtmHome');
 const DtmMath       = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmMath');
 const DtmMathLesson = named(() => import('@/pages/dtm/DtmMathLesson'), 'DtmMathLesson');
 const DtmEnglishLesson = named(() => import('@/pages/dtm/DtmEnglishLesson'), 'DtmEnglishLesson');
+const DtmNativeLesson = named(() => import('@/pages/dtm/DtmNativeLesson'), 'DtmNativeLesson');
 const DtmDaily = named(() => import('@/pages/dtm/DtmDaily'), 'DtmDaily');
 const DtmEnglish    = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmEnglish');
 const DtmNative     = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmNative');
@@ -150,6 +151,7 @@ export default function App() {
           <Route path="/dtm/english"     element={<DtmEnglish />} />
           <Route path="/dtm/english/:id" element={<DtmEnglishLesson />} />
           <Route path="/dtm/native"      element={<DtmNative />} />
+          <Route path="/dtm/native/:id"  element={<DtmNativeLesson />} />
           <Route path="/dtm/history"     element={<DtmHistory />} />
           <Route path="/dtm/history/test" element={<DtmHistoryTest />} />
           <Route path="/dtm/history/school" element={<DtmHistorySchool />} />
