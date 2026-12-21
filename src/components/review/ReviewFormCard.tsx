@@ -1,7 +1,7 @@
 // Profil → "Fikr bildirish": baho + matn → /r/:id dagi QR'li poster. Ilovadagi
 // `reviews_screen.dart` bilan bir xil cheklovlar (submit_review, migratsiya 0034).
-import { useCallback, useEffect, useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Star } from 'lucide-react'
 import { cn } from '@/lib/cn'
@@ -18,6 +18,13 @@ export function ReviewFormCard() {
 
   const load = useCallback(() => { myReviews.list().then(setList).catch(() => setList([])) }, [])
   useEffect(load, [load])
+
+  // Yon menyudagi "Fikr bildirish" (/profile#review) shu kartaga olib keladi; qayta bosilsa ham.
+  const cardRef = useRef<HTMLDivElement>(null)
+  const { hash, key } = useLocation()
+  useEffect(() => {
+    if (hash === '#review') cardRef.current?.scrollIntoView({ block: 'start' })
+  }, [hash, key])
 
   const len = text.trim().length
   const ok = len >= REVIEW_MIN && len <= REVIEW_MAX
@@ -47,7 +54,7 @@ export function ReviewFormCard() {
   }
 
   return (
-    <div className="glass-panel p-5">
+    <div ref={cardRef} id="review" className="glass-panel p-5">
       <h3 className="text-lg font-bold text-white">{t('reviewForm.title')}</h3>
       <p className="text-xs text-slate-400 mt-1 leading-relaxed">{t('reviewForm.sub')}</p>
 
