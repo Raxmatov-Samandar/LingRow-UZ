@@ -2,7 +2,7 @@ import { InlineIcon } from '../../components/ui/InlineIcon'
 // =============================================================================
 // DTM subject pages — three core subjects per Uzbekistan university entrance
 // exam: Mathematics, English, Native language (Ona tili va Adabiyot), History (Tarix).
-// Plus Mock Tests, Past Papers and personal Stats.
+// Plus Past Papers. Mock tests and Stats live in DtmMock.tsx and DtmStats.tsx.
 //
 // Each subject page follows the same shell. Real exercises will be wired in
 // once content (PDFs, structured questions) is uploaded via Dev Panel.
@@ -268,26 +268,6 @@ function HistoryBooks() {
   )
 }
 
-// ───────────────────── Mock Tests ─────────────────────
-export function DtmMock() {
-  return (
-    <Shell
-      titleKey="dtm.mock.title"
-      subtitleKey="dtm.mock.subtitle"
-      emoji="🎯"
-      image="/icons/dtm/mock.png"
-      accent="rgba(251,191,36,0.10)"
-      ctaTo="/dtm/mock"
-      ctaKey="dtm.mock.startDrill"
-      topics={[
-        { titleKey: 'dtm.mock.t.full',  descKey: 'dtm.mock.t.fullDesc',  count: 0 },
-        { titleKey: 'dtm.mock.t.mini',  descKey: 'dtm.mock.t.miniDesc',  count: 0 },
-        { titleKey: 'dtm.mock.t.timed', descKey: 'dtm.mock.t.timedDesc', count: 0 },
-      ]}
-    />
-  )
-}
-
 // ───────────────────── Past Papers ─────────────────────
 export function DtmPastPapers() {
   return (
@@ -306,38 +286,5 @@ export function DtmPastPapers() {
         { titleKey: 'dtm.past.t.y2022', descKey: 'dtm.past.t.yDesc', count: 0 },
       ]}
     />
-  )
-}
-
-// ───────────────────── Stats ─────────────────────
-export function DtmStats() {
-  const { t } = useTranslation()
-  return (
-    <>
-      <Cosmos />
-      <AppShell>
-        <Topbar variant="banner" bannerEmoji="📊" bannerTitle={t('dtm.stats.title')} bannerSubtitle={t('dtm.stats.subtitle')} />
-        <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5 [&>*]:shrink-0">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <Tile label={t('dtm.stats.solved')}     value="0" />
-            <Tile label={t('dtm.stats.accuracy')}   value="—" />
-            <Tile label={t('dtm.stats.streak')}     value="0" />
-            <Tile label={t('dtm.stats.predicted')}  value="—" />
-          </div>
-          <div className="glass-panel p-6 text-center text-sm text-slate-400">
-            {t('dtm.stats.empty')}
-          </div>
-        </section>
-      </AppShell>
-    </>
-  )
-}
-
-function Tile({ label, value }: { label: string; value: string }) {
-  return (
-    <div className="glass-panel p-5">
-      <p className="text-3xl font-extrabold text-white">{value}</p>
-      <p className="text-xs uppercase tracking-wider text-cosmic-mint mt-1.5 font-bold">{label}</p>
-    </div>
   )
 }

@@ -4,6 +4,9 @@
 // =============================================================================
 import { bank } from './english'
 
+/** Shu o'rindan boshlab adabiyot savollari (majburiy blokda faqat ona tili so'raladi). */
+export const FIRST_LITERATURE = 37
+
 export const NATIVE_QUESTIONS = bank('ona', [
   // Fonetika va imlo
   ["O'zbek adabiy tilida nechta unli tovush bor?", ['6 ta', '5 ta', '8 ta', '10 ta'], "Unlilar: a, e, i, o, u, o'."],

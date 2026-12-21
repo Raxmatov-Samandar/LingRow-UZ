@@ -6,7 +6,8 @@ import { Cosmos } from '@/components/layout/Cosmos'
 import { AppShell } from '@/components/layout/AppShell'
 import { Topbar } from '@/components/layout/Topbar'
 import { QuizRunner } from '@/components/dtm/QuizRunner'
-import { DAILY_SUBJECTS, dailySet } from '@/data/dtm/daily'
+import { DTM_SUBJECTS, tally } from '@/data/dtm/bank'
+import { dailySet } from '@/data/dtm/daily'
 import { useActivity } from '@/store/activity'
 import { useDtmDaily } from '@/store/dtmDaily'
 
@@ -24,7 +25,7 @@ export function DtmDaily() {
     const n = r.filter(Boolean).length
     setRight(r)
     save(round, n, items.length)
-    log('quiz_submitted', { source: 'dtm_daily', correct: n, total: items.length })
+    log('quiz_submitted', { source: 'dtm_daily', correct: n, total: items.length, subjects: tally(items, r) })
   }
   const again = () => {
     setRight(null)
@@ -46,11 +47,11 @@ export function DtmDaily() {
               <p className="text-5xl font-extrabold text-white">{correct}/{items.length}</p>
               <p className="mt-2 text-sm text-slate-300">{correct >= 7 ? t('dtm.daily.good') : t('dtm.daily.again')}</p>
               <ul className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
-                {DAILY_SUBJECTS.map(s => {
-                  const own = right.filter((_, i) => items[i].subject === s)
+                {DTM_SUBJECTS.map(s => {
+                  const own = tally(items, right)[s] ?? { correct: 0, total: 0 }
                   return (
                     <li key={s} className="rounded-xl border border-white/12 bg-white/[0.04] p-3">
-                      <p className="text-xl font-extrabold text-white">{own.filter(Boolean).length}/{own.length}</p>
+                      <p className="text-xl font-extrabold text-white">{own.correct}/{own.total}</p>
                       <p className="mt-1 text-[11.5px] text-slate-400">{t(`dtm.subjects.${s}.title`)}</p>
                     </li>
                   )
