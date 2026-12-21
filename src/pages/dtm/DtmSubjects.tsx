@@ -8,25 +8,26 @@
 // =============================================================================
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { BookOpen } from 'lucide-react'
 import { Cosmos } from '@/components/layout/Cosmos'
 import { AppShell } from '@/components/layout/AppShell'
 import { Topbar } from '@/components/layout/Topbar'
-import { HISTORY_QUESTIONS, HISTORY_TOPICS } from '@/data/dtm/history'
-import { READY_BOOKS, bookTopics } from '@/data/dtm/school'
+import { useHistorySchool } from '@/store/historySchool'
+import { READY_BOOKS, bookTopics, passedOf } from '@/data/dtm/school'
 
 interface Topic { titleKey: string; descKey: string; count: number; to?: string }
 
-function Shell({ titleKey, subtitleKey, accent, emoji, image, topics, ctaTo, ctaKey, extra }: {
+function Shell({ titleKey, subtitleKey, accent, emoji, image, topics = [], ctaTo, ctaKey, children }: {
   titleKey:    string
   subtitleKey: string
   accent:      string
   emoji:       string
   image?:      string
-  topics:      Topic[]
+  topics?:     Topic[]
   ctaTo:       string
   ctaKey:      string
-  /** Hero ostidagi qo'shimcha blok (masalan, Tarix: darsliklar bo'yicha darslar). */
-  extra?:      React.ReactNode
+  /** Mavzular to'ri o'rniga chiqadigan blok (Tarix: darsliklar). */
+  children?:   React.ReactNode
 }) {
   const { t } = useTranslation()
   return (
@@ -54,31 +55,30 @@ function Shell({ titleKey, subtitleKey, accent, emoji, image, topics, ctaTo, cta
             <Link to={ctaTo} className="btn-mint shrink-0">{t(ctaKey)}</Link>
           </div>
 
-          {extra}
-
-          {/* Topics */}
-          <div>
-            <h3 className="text-base font-bold text-white mb-3">{t('dtm.shell.topics')}</h3>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
-              {topics.map((tp, i) => (
-                <Link key={i} to={tp.to ?? '#'} onClick={e => { if (!tp.to) e.preventDefault() }}
-                      className="glass-panel p-4 hover:bg-white/[0.05] transition group cursor-pointer block">
-                  <div className="flex items-center justify-between">
-                    <p className="text-sm font-bold text-white">{t(tp.titleKey)}</p>
-                    <span className="text-[10px] px-2 py-0.5 rounded-full bg-cosmic-mint/15 text-cosmic-mint font-bold border border-cosmic-mint/30">
-                      {tp.count}
-                    </span>
-                  </div>
-                  <p className="mt-1.5 text-[11.5px] text-slate-400 leading-relaxed">{t(tp.descKey)}</p>
-                  <div className="mt-3 h-1 rounded-full bg-white/8 overflow-hidden">
-                    <div className="h-full w-0 bg-gradient-to-r from-cosmic-mint to-cosmic-sky group-hover:w-1/4 transition-all duration-500" />
-                  </div>
-                </Link>
-              ))}
+          {children ?? (
+            <div>
+              <h3 className="text-base font-bold text-white mb-3">{t('dtm.shell.topics')}</h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                {topics.map((tp, i) => (
+                  <Link key={i} to={tp.to ?? '#'} onClick={e => { if (!tp.to) e.preventDefault() }}
+                        className="glass-panel p-4 hover:bg-white/[0.05] transition group cursor-pointer block">
+                    <div className="flex items-center justify-between">
+                      <p className="text-sm font-bold text-white">{t(tp.titleKey)}</p>
+                      <span className="text-[10px] px-2 py-0.5 rounded-full bg-cosmic-mint/15 text-cosmic-mint font-bold border border-cosmic-mint/30">
+                        {tp.count}
+                      </span>
+                    </div>
+                    <p className="mt-1.5 text-[11.5px] text-slate-400 leading-relaxed">{t(tp.descKey)}</p>
+                    <div className="mt-3 h-1 rounded-full bg-white/8 overflow-hidden">
+                      <div className="h-full w-0 bg-gradient-to-r from-cosmic-mint to-cosmic-sky group-hover:w-1/4 transition-all duration-500" />
+                    </div>
+                  </Link>
+                ))}
+              </div>
             </div>
-          </div>
+          )}
 
-          {!topics.some(tp => tp.to) && (
+          {!children && !topics.some(tp => tp.to) && (
             <p className="text-[11px] text-slate-500 italic text-center mt-2">
               {t('dtm.shell.comingSoon')}
             </p>
@@ -163,8 +163,6 @@ export function DtmNative() {
 }
 
 // ───────────────────── History (Tarix) ─────────────────────
-const historyCount = (k: (typeof HISTORY_TOPICS)[number]) => HISTORY_QUESTIONS.filter(q => q.topic === k).length
-
 export function DtmHistory() {
   return (
     <Shell
@@ -175,37 +173,53 @@ export function DtmHistory() {
       accent="rgba(246,196,83,0.10)"
       ctaTo="/dtm/history/test"
       ctaKey="dtm.history.startDrill"
-      extra={<SchoolLessonsCard />}
-      topics={[
-        { titleKey: 'dtm.history.t.ancientUz',     descKey: 'dtm.history.t.ancientUzDesc',     count: historyCount('ancientUz'), to: '/dtm/history/test?topic=ancientUz' },
-        { titleKey: 'dtm.history.t.medievalUz',    descKey: 'dtm.history.t.medievalUzDesc',    count: historyCount('medievalUz'), to: '/dtm/history/test?topic=medievalUz' },
-        { titleKey: 'dtm.history.t.khanates',      descKey: 'dtm.history.t.khanatesDesc',      count: historyCount('khanates'), to: '/dtm/history/test?topic=khanates' },
-        { titleKey: 'dtm.history.t.colonial',      descKey: 'dtm.history.t.colonialDesc',      count: historyCount('colonial'), to: '/dtm/history/test?topic=colonial' },
-        { titleKey: 'dtm.history.t.soviet',        descKey: 'dtm.history.t.sovietDesc',        count: historyCount('soviet'), to: '/dtm/history/test?topic=soviet' },
-        { titleKey: 'dtm.history.t.independence',  descKey: 'dtm.history.t.independenceDesc',  count: historyCount('independence'), to: '/dtm/history/test?topic=independence' },
-        { titleKey: 'dtm.history.t.ancientWorld',  descKey: 'dtm.history.t.ancientWorldDesc',  count: historyCount('ancientWorld'), to: '/dtm/history/test?topic=ancientWorld' },
-        { titleKey: 'dtm.history.t.medievalWorld', descKey: 'dtm.history.t.medievalWorldDesc', count: historyCount('medievalWorld'), to: '/dtm/history/test?topic=medievalWorld' },
-        { titleKey: 'dtm.history.t.modernWorld',   descKey: 'dtm.history.t.modernWorldDesc',   count: historyCount('modernWorld'), to: '/dtm/history/test?topic=modernWorld' },
-      ]}
-    />
+    >
+      <HistoryBooks />
+    </Shell>
   )
 }
 
-function SchoolLessonsCard() {
+/** 5–11-sinf darsliklari: har sinf — bitta karta, ichida kitoblar va o'zlashtirish hisobi. */
+function HistoryBooks() {
   const { t } = useTranslation()
-  const topics = READY_BOOKS.reduce((n, b) => n + bookTopics(b.data!).length, 0)
+  const results = useHistorySchool(s => s.results)
+  const grades = [...new Set(READY_BOOKS.map(b => b.grade))]
+  const total = READY_BOOKS.reduce((n, b) => n + bookTopics(b.data!).length, 0)
   return (
-    <Link to="/dtm/history/school"
-          className="glass-panel p-5 flex flex-col sm:flex-row sm:items-center gap-4 hover:bg-white/[0.05] transition">
-      <span className="text-4xl">📚</span>
-      <div className="flex-1">
-        <p className="text-base font-bold text-white">{t('dtm.history.school.title')}</p>
-        <p className="mt-1 text-[12px] text-slate-300 leading-relaxed">{t('dtm.history.school.sub')}</p>
+    <div>
+      <div className="flex items-center gap-3 flex-wrap">
+        <h3 className="text-base font-bold text-white">{t('dtm.history.school.books')}</h3>
+        <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-cosmic-mint/15 text-cosmic-mint font-bold border border-cosmic-mint/30">
+          {t('dtm.history.school.cardCount', { g: READY_BOOKS.length, n: total })}
+        </span>
       </div>
-      <span className="text-[11px] px-3 py-1 rounded-full bg-cosmic-mint/15 text-cosmic-mint font-bold border border-cosmic-mint/30 shrink-0">
-        {t('dtm.history.school.cardCount', { g: READY_BOOKS.length, n: topics })}
-      </span>
-    </Link>
+      <p className="mt-1 mb-3 text-[12px] text-slate-400 leading-relaxed">{t('dtm.history.school.sub')}</p>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+        {grades.map(g => (
+          <div key={g} className="glass-panel p-4">
+            <p className="mb-2 text-sm font-bold text-white">{t('dtm.textbooks.grade', { n: g })}</p>
+            <div className="flex flex-col gap-1.5">
+              {READY_BOOKS.filter(b => b.grade === g).map(b => {
+                const topics = bookTopics(b.data!)
+                const done = topics.filter(tp => passedOf(results[tp.id])).length
+                return (
+                  <Link key={b.id} to={`/dtm/history/school?book=${b.id}`}
+                        className="flex items-center gap-2.5 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2.5
+                                   hover:bg-white/[0.08] active:scale-[0.99] transition">
+                    <BookOpen className="w-4 h-4 shrink-0 text-cosmic-mint" />
+                    <span className="flex-1 text-[13px] leading-snug text-slate-100">{b.subject}</span>
+                    <span title={t('dtm.history.school.progress', { done, total: topics.length })}
+                          className="shrink-0 text-[11px] font-semibold text-slate-400">
+                      {done}/{topics.length}
+                    </span>
+                  </Link>
+                )
+              })}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
   )
 }
 

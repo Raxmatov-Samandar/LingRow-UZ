@@ -66,6 +66,7 @@ export interface SchoolBook {
 
 export const TF_OPTIONS = ["To'g'ri", "Noto'g'ri", 'Berilmagan'] as const
 export const PASS_SHARE = 0.75
+export const passedOf = (r?: { correct: number; total: number }) => !!r && r.correct >= Math.ceil(PASS_SHARE * r.total)
 
 const DATA: Record<string, SchoolBookData> = {
   '5': book5 as unknown as SchoolBookData,

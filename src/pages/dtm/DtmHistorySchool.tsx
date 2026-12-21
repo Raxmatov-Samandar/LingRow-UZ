@@ -14,7 +14,7 @@ import { NOTE_COLORS, useHistorySchool, type NoteColor, type TextNote } from '@/
 import {
   PASS_SHARE, READY_BOOKS, SCHOOL_BOOKS, TF_OPTIONS, bookById, bookTopics, findTopic, isCorrect,
   type SchoolBook, type SchoolQuestion, type SchoolTopic,
-  topicNo,
+  topicNo, passedOf,
 } from '@/data/dtm/school'
 
 const BANNER = '/icons/dtm/history.svg'
@@ -27,8 +27,6 @@ const COLOR_STYLE: Record<NoteColor, { bg: string; line: string }> = {
   pink: { bg: '#fbcfe8', line: '#db2777' },
   orange: { bg: '#fed7aa', line: '#ea580c' },
 }
-
-const passedOf = (r?: { correct: number; total: number }) => !!r && r.correct >= Math.ceil(PASS_SHARE * r.total)
 
 // ───────────────────────── Kitoblar drawer'i ─────────────────────────
 
