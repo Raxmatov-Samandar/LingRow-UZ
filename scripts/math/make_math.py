@@ -6,16 +6,18 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from mathlib import E, agree, NotNumeric, check_text, check_chain, norm, holds, xset, GRID
 import re
-import b1, b1_2, b1_3, b2_1, b2_2, b2_3, b2_4, b3_1, b3_2, b3_3, b4_1, b4_2, b4_3
+import b1, b1_2, b1_3, b2_1, b2_2, b2_3, b2_4, b3_1, b3_2, b3_3, b4_1, b4_2, b4_3, b5_1, b5_2, b5_3, b5_4
 
 OUT = Path(__file__).resolve().parents[2] / 'src/data/dtm/math'
 SECTIONS = {1: b1.TOPICS + b1_2.TOPICS + b1_3.TOPICS,
             2: b2_1.TOPICS + b2_2.TOPICS + b2_3.TOPICS + b2_4.TOPICS,
             3: b3_1.TOPICS + b3_2.TOPICS + b3_3.TOPICS,
-            4: b4_1.TOPICS + b4_2.TOPICS + b4_3.TOPICS}
+            4: b4_1.TOPICS + b4_2.TOPICS + b4_3.TOPICS,
+            5: b5_1.TOPICS + b5_2.TOPICS + b5_3.TOPICS + b5_4.TOPICS}
 
 def opt_value(s):
     if s.count('$') != 2 or s[0] != '$' or s[-1] != '$' or '=' in s or ';' in s or ',' in s.replace('{,}', '').replace('\\,', ''): return s
+    if '\\pi' in s and re.search(r'(?<![a-z\\])n', s): return s   # umumiy yechim: to'plam bo'yicha solishtiriladi
     try: return E(s.strip('$'))
     except NotNumeric: return s
 
@@ -30,7 +32,7 @@ def build(tp, stats):
     w = tp['id']
     for b in tp['theory']:
         if b['t'] == 'f': check_chain(b['x'], w, stats); continue
-        if b['t'] == 'g': continue
+        if b['t'] in 'gc': continue
         for s in [b.get('x', '')] + b.get('items', []) + [c for r in b.get('rows', []) for c in r]: check_text(s, w, stats)
     assert len(tp['examples']) == 4, w
     for i, e in enumerate(tp['examples'], 1):

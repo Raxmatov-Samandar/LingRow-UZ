@@ -8,7 +8,7 @@ import { AlertTriangle, ArrowLeft } from 'lucide-react'
 import { Cosmos } from '@/components/layout/Cosmos'
 import { AppShell } from '@/components/layout/AppShell'
 import { MathFormula, MathText } from '@/components/ui/MathText'
-import { MathGraph } from '@/components/ui/MathGraph'
+import { MathCircle, MathGraph } from '@/components/ui/MathGraph'
 import { MATH_TOPICS, mathTopic, type MathBlock, type MathExample, type MathQuestion, type MathTopic } from '@/data/dtm/math'
 import { passedOf } from '@/data/dtm/school'
 import { useMathLessons } from '@/store/mathLessons'
@@ -146,6 +146,7 @@ function Block({ b }: { b: MathBlock }) {
       </div>
     )
     case 'g': return <MathGraph g={b} />
+    case 'c': return <MathCircle c={b} />
     case 'l': return (
       <ul className="mb-3 list-disc pl-5 space-y-1">
         {b.items.map((x, i) => <li key={i}><MathText>{x}</MathText></li>)}
@@ -194,14 +195,15 @@ function QuestionCard({ num, q, value, submitted, onChange }: {
   const right = submitted && value === q.answer
   const wrong = submitted && !right
   // Uzun ifodali variantlar tor ustunda ikki qatorli to'rga sig'maydi.
-  const long = q.options.some(x => x.replace(/\\infty/g, 'oo').replace(/\\[a-z]+|[${}\\]/g, '').length > 8)
+  const size = Math.max(...q.options.map(x => x.replace(/\\(infty|pi)/g, 'oo').replace(/\\(alpha|beta|pm|circ|sqrt)/g, 'o').replace(/\\(arc)?(sin|cos|tg|ctg)/g, '$1$2').replace(/\\[a-z]+|[${}\\]/g, '').length))
+  const cols = size > 18 ? 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-1' : size > 8 ? 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 min-[1440px]:grid-cols-2' : 'grid-cols-2'
   return (
     <div className={`rounded-xl p-3.5 border transition
                      ${right ? 'border-emerald-500/60 bg-emerald-500/10' : wrong ? 'border-rose-500/60 bg-rose-500/10' : 'border-slate-300 bg-white/60'}`}>
       <div className="mb-2.5 text-[15px] leading-8 text-slate-800">
         <b className="text-slate-900 mr-2">{num}.</b><MathText>{q.prompt}</MathText>
       </div>
-      <div className={`grid gap-1.5 ${long ? 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 min-[1440px]:grid-cols-2' : 'grid-cols-2'}`}>
+      <div className={`grid gap-1.5 ${cols}`}>
         {q.options.map((o, i) => (
           <button key={i} type="button" disabled={submitted} onClick={() => onChange(i)} aria-pressed={value === i}
                   className={`flex items-center gap-2 text-left rounded-lg px-3 py-2 text-[14.5px] border transition disabled:cursor-default

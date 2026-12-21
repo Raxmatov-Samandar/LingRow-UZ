@@ -29,19 +29,26 @@ def DQ(p, right, wrong, explain, expr, sol=()):
     """Aniqlanish sohasi: to'g'ri variant ifoda ma'noga ega bo'lgan nuqtalar bo'yicha topiladi."""
     want = lambda: tuple(at(expr, {'x': x}) is not None for x in GRID)
     return Q(p, right, wrong, explain, lambda: only(o for o in [right, *wrong] if xset(o) == want()), sol=[right, *sol])
-def G(exprs, xr, yr, dots=(), asym=()):
-    """Grafik: exprs — x ning LaTeX ifodalari, dots — [x, y] nuqtalar (grafikda yotishi tekshiriladi), asym — vertikal asimptotalar."""
-    for x, y in dots: assert any(value(e, {'x': F(x)}) == F(y) for e in exprs), f'nuqta grafikda emas: {x}, {y}'
+def G(exprs, xr, yr, dots=(), asym=(), pi=False):
+    """Grafik: exprs — x ning LaTeX ifodalari, dots — [x, y] nuqtalar (grafikda yotishi tekshiriladi), asym — vertikal asimptotalar.
+    pi=True: x o'qining birligi π/2 (xr, dots, asym ham shu birlikda)."""
+    X = (lambda u: float(u) * math.pi / 2) if pi else F
+    for x, y in dots: assert any(at(e, {'x': X(x)}) == F(y) for e in exprs), f'nuqta grafikda emas: {x}, {y}'
     lines = []
     for e in exprs:
         pts = []   # None — uzilish (aniqlanmagan yoki chizmadan tashqaridagi qism)
-        for k in range(xr[0] * 10, xr[1] * 10 + 1):
-            y = at(e, {'x': F(k, 10)})
-            if y is not None and yr[0] <= y <= yr[1]: pts.append([k / 10, round(float(y), 3)])
+        d = 20 if pi else 10
+        for k in range(xr[0] * d, xr[1] * d + 1):
+            y = at(e, {'x': X(F(k, d))})
+            if y is not None and yr[0] <= y <= yr[1]: pts.append([k / d, round(float(y), 3)])
             elif pts and pts[-1]: pts.append(None)
         lines.append({'x': f'$y={e}$', 'pts': pts if pts[-1] else pts[:-1]})
     g = {'t': 'g', 'xr': list(xr), 'yr': list(yr), 'lines': lines, 'dots': [[float(x), float(y)] for x, y in dots]}
+    if pi: g['pi'] = True
     return {**g, 'asym': list(asym)} if asym else g
+def C(pts):
+    """Birlik aylana: pts — [gradus, yozuv]."""
+    return {'t': 'c', 'pts': [[d, x] for d, x in pts]}
 def topic(n, title, theory, examples, questions):
     return {'id': f'math-{n}', 'n': n, 'title': title, 'theory': theory, 'examples': examples, 'questions': questions}
 
@@ -70,15 +77,33 @@ def _point(seed):
     env = dict(zip('abcdefghijlopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ', r.sample(pool, 49)))
     env.update(zip('mnk', r.sample(range(2, 8), 3)))
     env.update(zip(('x_1', 'x_2', 'y_1', 'y_2'), r.sample(pool, 4)))
-    return {k: abs(v) for k, v in env.items()} if seed > 4 else env
+    env = {k: abs(v) for k, v in env.items()} if seed > 4 else env
+    r = random.Random(seed + 100)   # burchaklar (radian); oxirgi ikki nuqtada — o'tkir
+    return {**env, **{c: F(r.randint(1, 29), 20) if seed > 4 else r.choice(pool) for c in 'αβφ'}}
 POINTS = [_point(s) for s in (1, 2, 3, 4, 5, 6)]   # oxirgi ikkitasi musbat — ildizli ayniyatlar uchun
 
+_GREEK = {'\\alpha': 'α', '\\beta': 'β', '\\varphi': 'φ', '\\pi': 'π', '^\\circ': '°'}
+def _trig(f, v):
+    v = float(v)
+    if f in ('\\sin', '\\cos'): return (math.sin if f == '\\sin' else math.cos)(v)
+    if f in ('\\tg', '\\ctg'):
+        a, b = math.sin(v), math.cos(v)
+        if f == '\\ctg': a, b = b, a
+        if abs(b) < 1e-12: raise Undefined(v)
+        return a / b
+    if f == '\\arctg': return math.atan(v)
+    if f == '\\arcctg': return math.pi / 2 - math.atan(v)
+    if abs(v) > 1 + 1e-12: raise Undefined(v)
+    return (math.asin if f == '\\arcsin' else math.acos)(max(-1, min(1, v)))
+TRIG = ('\\arcsin', '\\arccos', '\\arctg', '\\arcctg', '\\sin', '\\cos', '\\tg', '\\ctg')
+
 def _tokens(s):
+    for a, b in _GREEK.items(): s = s.replace(a, b)
     s = s.replace('\\,', '').replace('{,}', '.').replace('\\left', '').replace('\\right', '').replace('\\cdot', '*')
     # \log_2 8 va 2^3 da bir belgili asos/ko'rsatkich qavsga olinadi — bo'shliq o'chganda keyingi son bilan qo'shilmasin
     s = re.sub(r'(\\log_|\^)(\w)', r'\1{\2}', s)
     s = re.sub(r'\s+', '', s)
-    out = re.findall(r'\d+\.\d*\(\d+\)|\d+\.\d+|\d+|\\frac|\\sqrt|\\%|\\log_|\\lg|[a-zA-Z]_\d|[a-zA-Z]_[a-z]|[a-zA-Z]_\{[^}]*\}|[a-zA-Z]|[-+*:^(){}\[\]|]', s)
+    out = re.findall(r'\d+\.\d*\(\d+\)|\d+\.\d+|\d+|\\frac|\\sqrt|\\%|\\log_|\\lg|\\arc(?:sin|cos|tg|ctg)|\\sin|\\cos|\\tg|\\ctg|°|[αβφπ]|[a-zA-Z]_\d|[a-zA-Z]_[a-z]|[a-zA-Z]_\{[^}]*\}|[a-zA-Z]|[-+*:^(){}\[\]|]', s)
     if ''.join(out) != s: raise NotNumeric(s)
     return out
 
@@ -92,6 +117,7 @@ def value(s, env=None):
     env = env or {}
     tk = _tokens(s); i = 0
     if not tk: raise NotNumeric(s)
+    trig = 'π' in tk or '°' in tk or any(t in TRIG for t in tk)
     def peek(): return tk[i] if i < len(tk) else None
     def eat(x=None):
         nonlocal i
@@ -105,7 +131,7 @@ def value(s, env=None):
         v = sign * term()
         while peek() in ('+', '-'): v = v + term() if eat() == '+' else v - term()
         return v
-    def implicit(): return peek() is not None and (peek() in ('(', '[', '\\frac', '\\sqrt', '\\log_', '\\lg') or peek()[0].isalpha())
+    def implicit(): return peek() is not None and (peek() in ('(', '[', '\\frac', '\\sqrt', '\\log_', '\\lg', *TRIG) or peek()[0].isalpha())
     def term():
         v = power(); div = False
         while peek() in ('*', ':') or implicit():
@@ -124,7 +150,13 @@ def value(s, env=None):
                 c = eat(); e = letter(c) if c.isalpha() else F(c)
             v = powr(v, e)
         return v
+    def targ():   # sin 2x, sin\frac{x}{2}, sin(x+1): argument qavs yoki son, harf, kasrlar ko'paytmasi
+        if peek() in ('(', '|', '\\sqrt') or peek() in TRIG: return atom()
+        v = power()
+        while peek() is not None and (peek() == '\\frac' or peek()[0].isalpha()): v = v * power()
+        return v
     def letter(c):
+        if c == 'π': return math.pi
         if c not in env: raise NotNumeric(s)
         return F(env[c]) if isinstance(env[c], int) else env[c]
     def atom():
@@ -142,20 +174,28 @@ def value(s, env=None):
             k = 1
             if peek() == '^': eat(); eat('{'); k = int(expr()); eat('}')
             return log(power(), b) ** k
+        if c in TRIG:
+            k = 1
+            if peek() == '^': eat(); eat('{'); k = int(expr()); eat('}')
+            return _trig(c, targ()) ** k
         if c[0].isalpha(): return letter(c)
         if not c[0].isdigit(): raise NotNumeric(s)
         v = _num(c)
         if peek() == '\\frac': eat(); v += frac()   # aralash son
         if peek() == '\\%': eat(); v /= 100
+        if peek() == '°': eat(); v = float(v) * math.pi / 180
         return v
     def frac():
-        eat('{'); a = expr(); eat('}'); eat('{'); b = expr(); eat('}'); return a / b if isinstance(a, float) else F(a) / b
+        eat('{'); a = expr(); eat('}'); eat('{'); b = expr(); eat('}')
+        if trig and abs(b) < 1e-12: raise ZeroDivisionError
+        return a / b if isinstance(a, float) else F(a) / b
     v = expr()
     if i != len(tk): raise NotNumeric(s)
     return v if isinstance(v, float) else F(v)
 
 def root2(v):
     """Kvadrat ildiz: aniq chiqsa Fraction, bo'lmasa float."""
+    if isinstance(v, float) and -1e-12 < v < 0: return 0.0   # 1-sin^2 kabi ayirmaning yaxlitlash xatosi
     if v < 0: raise Undefined(v)
     if isinstance(v, float): return math.sqrt(v)
     p, q = math.isqrt(F(v).numerator), math.isqrt(F(v).denominator)
@@ -271,6 +311,138 @@ def rts(eq):
         return a == b or (isinstance(a, float) or isinstance(b, float)) and abs(a - b) <= 1e-10 * max(abs(a), abs(b))
     return [x for x in GRID if ok(x)]
 
+# --- Trigonometriya ---
+class Roots(list): pass    # trigonometrik tenglama ildizlari (root= uchun)
+class TSol(list): pass     # trigonometrik tengsizlik yechimlari (sol= uchun)
+LO, HI = -16.05, 16.05   # 5π gacha: 2πn o'rniga 3πn yozilsa ham seziladi
+def family(o, lo=LO, hi=HI):
+    """"$\\pm\\frac{\\pi}{3}+2\\pi n$ va $\\pi n$" — butun n larda [lo; hi] ga tushadigan qiymatlar."""
+    out = []
+    if o in ("Ildizi yo'q", "Yechimi yo'q"): return out
+    for p in o.split(' va '):
+        p = p.replace('Faqat ', '').strip('$ ')
+        for q in ([p.replace('\\pm', '', 1) if p.startswith('\\pm') else p.replace('\\pm', '+'), p.replace('\\pm', '-')] if '\\pm' in p else [p]):
+            has_n = re.search(r'(?<![a-z\\])n', q)
+            out += [float(value(q, {'n': F(n)})) for n in (range(-45, 46) if has_n else [0])]
+    out = sorted(v for v in out if lo <= v <= hi)
+    return [v for i, v in enumerate(out) if i == 0 or v - out[i-1] > 1e-7]
+
+_RT = {}
+def troots(eq, lo=LO, hi=HI):
+    """Trigonometrik tenglamaning [lo; hi] dagi hamma ildizlari: |l-r| ning nolga teng minimumlari."""
+    if (eq, lo, hi) in _RT: return _RT[eq, lo, hi]
+    l, r = eq.split('==')
+    def f(x):
+        try: return abs(float(value(l, {'x': x})) - float(value(r, {'x': x})))
+        except (Undefined, ZeroDivisionError): return 1e9
+    N = round((hi - lo) / .01) + 4
+    xs = [lo - .0169 + i * .01 for i in range(N)]; ys = [f(x) for x in xs]; out = []
+    for i in range(1, N - 1):
+        if ys[i] < .8 and ys[i] <= ys[i-1] and ys[i] <= ys[i+1]:
+            a, b = xs[i-1], xs[i+1]
+            for _ in range(60):
+                c, d = a + (b - a) / 3, b - (b - a) / 3
+                if f(c) < f(d): b = d
+                else: a = c
+            x = (a + b) / 2; s = round(x * 360 / math.pi) * math.pi / 360
+            if abs(x - s) < 1e-5: x = s if f(s) < 1e-9 else None
+            elif f(x) > 1e-9: x = None
+            if x is not None and lo - 1e-9 <= x <= hi + 1e-9 and (not out or x - out[-1] > 1e-6): out.append(x)
+    _RT[eq, lo, hi] = out
+    return out
+def inr(eq, a, b): return [x for x in troots(eq, -7.05, 7.05) if float(value(a)) - 1e-9 <= x <= float(value(b)) + 1e-9]
+def close(a, b): return len(a) == len(b) and all(abs(x - y) < 1e-7 for x, y in zip(a, b))
+def S(*eqs): return Roots({'x': x} for e in eqs for x in troots(e))
+
+def TQ(p, right, wrong, explain, eq, *more):
+    """Trigonometrik tenglama: umumiy yechim ildizlar to'plami bo'yicha topiladi. more — izohdagi chet ildizli tenglamalar."""
+    return Q(p, right, wrong, explain, lambda: only(o for o in [right, *wrong] if close(family(o), troots(eq))), S(eq, *more))
+def LQ(p, right, wrong, explain, eq, a, b):
+    """Berilgan oraliqdagi ildizlar ro'yxati."""
+    def chk():
+        o = only(o for o in [right, *wrong] if close(family(o), inr(eq, a, b)))
+        return E(o.strip('$')) if ' va ' not in o and not o.startswith('Faqat') else o
+    return Q(p, right, wrong, explain, chk, S(eq))
+def TE(p, steps, a, eq, *more, on=None):
+    assert close(family(a), inr(eq, *on) if on else troots(eq)), f'misol javobi: {p}'
+    return EX(p, steps, a, S(eq, *more))
+
+TGRID = [k * math.pi / 24 for k in range(-48, 49)] + [k * math.pi / 24 + .05 for k in range(-48, 48)]
+_TS = {}
+def tset(o):
+    """Trigonometrik tengsizlik yoki "$\\left(2\\pi n;\\pi+2\\pi n\\right)$" ko'rinishidagi to'plam TGRID nuqtalarida."""
+    if o in _TS: return _TS[o]
+    def mark(p):
+        p = p.strip('$ ')
+        if '\\ne' in p:
+            bad = family(p.split('\\ne')[1], -10, 10)
+            return [all(abs(x - b) > 1e-9 for b in bad) for x in TGRID]
+        m = re.fullmatch(r'(.*\\pi n)(<|\\le )x(<|\\le(?: |(?=\\)))(.*)', p)   # a+2πn<x<b+2πn → oraliq
+        if m: p = ('(' if m[2] == '<' else '[') + m[1] + ';' + m[4] + (')' if m[3] == '<' else ']')
+        if ';' in p:
+            res = [False] * len(TGRID)
+            for iv in p.replace('\\left', '').replace('\\right', '').split('\\cup'):
+                iv = iv.strip(); a, b = iv[1:-1].split(';'); L_, R_ = iv[0] == '[', iv[-1] == ']'
+                for n in range(-25, 26):
+                    u, v = float(value(a, {'n': F(n)})), float(value(b, {'n': F(n)}))
+                    for i, x in enumerate(TGRID):
+                        if u + 1e-9 < x < v - 1e-9 or L_ and abs(x - u) <= 1e-9 or R_ and abs(x - v) <= 1e-9: res[i] = True
+            return res
+        return [holds(p, {'x': x}) for x in TGRID]
+    if o == "Yechimi yo'q": r = [False] * len(TGRID)
+    elif o == "Istalgan son": r = [True] * len(TGRID)
+    else: r = [any(v) for v in zip(*(mark(p) for p in o.split(' yoki ')))]
+    _TS[o] = tuple(r)
+    return _TS[o]
+def _all(ineqs): return tuple(all(v) for v in zip(*(tset(i) for i in ineqs)))
+def TI(p, right, wrong, explain, ineqs, sol=()):
+    ineqs = [ineqs] if isinstance(ineqs, str) else ineqs
+    return Q(p, right, wrong, explain, lambda: only(o for o in [right, *wrong] if tset(o) == _all(ineqs)), sol=TSol([right, *ineqs, *sol]))
+def TIE(p, steps, a, ineqs, sol=()):
+    ineqs = [ineqs] if isinstance(ineqs, str) else ineqs
+    assert tset(a) == _all(ineqs), f'misol javobi: {p}'
+    return EX(p, steps, a, sol=TSol([a, *ineqs, *sol]))
+def _dom(expr): return tuple(at(expr, {'x': x}) is not None for x in TGRID)
+def TD(p, right, wrong, explain, expr):
+    """Trigonometrik funksiyaning aniqlanish sohasi."""
+    return Q(p, right, wrong, explain, lambda: only(o for o in [right, *wrong] if tset(o) == _dom(expr)))
+
+def vrange(expr):
+    vs = [v for k in range(-1440, 1441) if (v := at(expr, {'x': k * math.pi / 720})) is not None]
+    return min(vs), max(vs)
+def RQ(p, right, wrong, explain, expr):
+    """Qiymatlar to'plami $[a;b]$: eng kichik va eng katta qiymat hisoblab topiladi."""
+    def chk():
+        m = vrange(expr)
+        return only(o for o in [right, *wrong] if all(abs(float(value(a)) - float(b)) < 1e-4 for a, b in zip(o.strip('$')[1:-1].split(';'), m)))
+    return Q(p, right, wrong, explain, chk)
+def period(expr, T):
+    xs = [.137 + k * .2173 for k in range(60)]
+    ps = [(at(expr, {'x': x}), at(expr, {'x': x + T})) for x in xs]
+    return all((a is None) == (b is None) and (a is None or abs(a - b) < 1e-6 * max(1, abs(a))) for a, b in ps)
+def PQ(p, right, wrong, explain, expr):
+    """Eng kichik musbat davr."""
+    def chk():
+        good = [o for o in [right, *wrong] if period(expr, float(value(o.strip('$'))))]
+        best = min(good, key=lambda o: float(value(o.strip('$')))); T = float(value(best.strip('$')))
+        assert not any(period(expr, T / k) for k in range(2, 9)), f'kichikroq davr bor: {expr}'
+        return E(best.strip('$'))
+    return Q(p, right, wrong, explain, chk)
+
+def EQ(expr, right, wrong, explain, pre='Hisoblang: '):
+    return Q(f'{pre}${expr}$', right, wrong, explain, lambda: E(expr))
+def SQ(expr, right, wrong, explain): return EQ(expr, right, wrong, explain, 'Soddalashtiring: ')
+def AN(quarter, c='α', **kw):
+    """Berilgan chorakdagi burchak: AN(2, sin='3/5')."""
+    (f, v), = kw.items(); v = float(F(v))
+    base = {'sin': math.asin, 'cos': math.acos, 'tg': math.atan}[f](v)
+    fn = {'sin': math.sin, 'cos': math.cos, 'tg': math.tan}[f]
+    xs = {round(x % (2 * math.pi), 13) for b in (base, -base, math.pi - base, math.pi + base) for x in [b]}
+    return {c: only(x for x in xs if abs(fn(x) - v) < 1e-9 and int(x // (math.pi / 2)) + 1 == quarter)}
+def CQ(p, right, wrong, explain, env, target):
+    """Shartli hisoblash: target ning env dagi qiymati."""
+    return Q(p, right, wrong, explain, lambda: norm(value(target, env)), env)
+
 def quad(eq):
     """Kvadrat tenglamaning haqiqiy ildizlari (o'sish tartibida)."""
     l, r = eq.strip('$').split('==')
@@ -307,26 +479,48 @@ def check_chain(m, where, stats, root=None, sol=None):
             sides = part.split('==')
             if root is None: stats['skip'].append(f'{where}: {part}'); continue
             envs = root if isinstance(root, list) else [root]
+            if isinstance(root, Roots) and not root:   # ildizsiz tenglama: haqiqatan yo'qligini tekshiramiz
+                assert not troots(part), f'{where}: ildizi bor: {part}'
+                stats['ok'] += 1; continue
+            if sides[0].strip() == 'y' and not any('y' in e for e in envs):   # funksiya ta'rifi
+                stats['skip'].append(f'{where}: {part}'); continue
+            if isinstance(root, Roots) and ('\\pm' in part or re.search(r'\\pi (?:[nk]\b)|\{\\pi n\}', part)):
+                l, r = sides; vals = family(r, -70, 70)
+                hit = [any(abs(float(value(l, e)) - v) < 1e-7 for v in vals) for e in envs]
+                assert any(hit), f'{where}: ildizlar mos emas: {part}'
+                mine = [e['x'] for e in envs]; l0 = float(value(l, {'x': 0})); k = float(value(l, {'x': 1})) - l0   # l(x) chiziqli
+                xs = [(v - l0) / k for v in vals]
+                assert all(any(abs(x - m) < 1e-7 for m in mine) for x in xs if LO < x < HI), f'{where}: ortiqcha ildiz: {part}'
+                stats['ok'] += 1; continue
             def fits(r):
                 rows = [[at(x, {**p, **r}) for x in sides] for p in POINTS]
                 return all(None not in v and same(v) for v in rows)
             try: ok = any(fits(r) for r in envs)
             except NotNumeric: stats['skip'].append(f'{where}: {part}'); continue
             assert ok, f'{where}: ildizda bajarilmaydi: {part}'
+            if isinstance(root, Roots) and len(sides) == 2 and re.search(r'\\(?:sin|cos|tg|ctg)', part):
+                mine = [e['x'] for e in envs]
+                assert all(any(abs(x - m) < 1e-6 for m in mine) for x in troots(part)), f'{where}: boshqa ildizi ham bor: {part}'
             stats['ok'] += 1; continue
-        if sol and (_OP.search(part) and 'x' in part or re.match(r'[(\[][^;]*;[^;]*[)\]]', part)):
-            try: got = xset(part)
+        if sol and (_OP.search(part) and 'x' in part or re.match(r'(?:\\left)?[(\[][^;]*;[^;]*[)\]]', part)):
+            xs = tset if isinstance(sol, TSol) else xset
+            try: got = xs(part)
             except NotNumeric: stats['skip'].append(f'{where}: {part}'); continue
-            assert any(got == xset(o) for o in sol), f'{where}: yechim boshqa: {part}'
+            assert any(got == xs(o) for o in sol), f'{where}: yechim boshqa: {part}'
             stats['ok'] += 1; continue
         if '=' in part:
             try: rows = [[at(x, p) for x in part.split('=')] for p in POINTS]
             except NotNumeric: stats['skip'].append(f'{where}: {part}'); continue
+            if '\\arc' in part and sum(None not in v for v in rows) < 2:   # arksinus uchun harflar [-1; 1] ga siqiladi
+                rows = [[at(x, {k: v / 9 for k, v in p.items()}) for x in part.split('=')] for p in POINTS]
             rows = [v for v in rows if None not in v]
             assert len(rows) >= 2, f'{where}: tekshirib bo\'lmadi: {part}'
             for v in rows: assert same(v), f'{where}: XATO {part} -> {[str(x) for x in v]}'
             stats['ok'] += 1
         elif _OP.search(part):
+            if root and not isinstance(root, Roots) and re.search(r'\\(alpha|beta)', part):
+                assert any(holds(part, {**POINTS[0], **r}) for r in (root if isinstance(root, list) else [root])), f'{where}: shart bajarilmaydi: {part}'
+                stats['ok'] += 1; continue
             try: ok = [holds(part, p) for p in POINTS]
             except NotNumeric: ok = [False, True]
             if all(ok): stats['ok'] += 1; continue
