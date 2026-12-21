@@ -7,6 +7,7 @@ import { useTranslation } from 'react-i18next';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useWordNotes } from '@/store/wordNotes';
+import { getLang } from '@/i18n';
 
 interface Props { children: string; }
 
@@ -131,6 +132,7 @@ function NotePopover({
   return (
     <motion.div
       ref={popRef}
+      lang={getLang()}
       initial={{ opacity: 0, y: -6, scale: 0.95 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
       exit   ={{ opacity: 0, y: -6, scale: 0.95 }}
@@ -140,7 +142,7 @@ function NotePopover({
     >
       {/* Header */}
       <div className="px-4 py-3 bg-gradient-to-r from-blue-50 to-indigo-50 border-b border-slate-200 flex items-baseline gap-2">
-        <h3 className="text-lg font-bold text-slate-900 lowercase">{word}</h3>
+        <h3 lang="en" className="text-lg font-bold text-slate-900 lowercase">{word}</h3>
         {existing && (
           <span className="text-[10px] uppercase tracking-wider px-1.5 py-0.5 rounded bg-amber-200 text-amber-800 font-semibold">
             saved

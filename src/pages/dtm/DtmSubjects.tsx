@@ -239,7 +239,7 @@ function HistoryBooks() {
                         className="flex items-center gap-2.5 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2.5
                                    hover:bg-white/[0.08] active:scale-[0.99] transition">
                     <BookOpen className="w-4 h-4 shrink-0 text-cosmic-mint" />
-                    <span className="flex-1 text-[13px] leading-snug text-slate-100">{b.subject}</span>
+                    <span lang="uz" className="flex-1 text-[13px] leading-snug text-slate-100">{b.subject}</span>
                     <span title={t('dtm.history.school.progress', { done, total: topics.length })}
                           className="shrink-0 text-[11px] font-semibold text-slate-400">
                       {done}/{topics.length}

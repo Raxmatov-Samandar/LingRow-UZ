@@ -265,9 +265,9 @@ export function Lesson() {
         {activeLesson.cues?.length ? <div className="lesson-transcript"><SyncedTranscript cues={activeLesson.cues} currentTime={currentTime} syncable={syncable} onSeek={seconds => playerRef.current?.seekTo(seconds)} /></div>
           : <section className="lesson-word-practice" aria-label="Pronunciation practice">
             <span className="lesson-word-count">{String(activeIdx + 1).padStart(2, '0')} / {String(SUBTITLE_CARDS.length).padStart(2, '0')}</span>
-            <button className="lesson-featured-word" onClick={() => speak(card.en)} aria-label={t('ui.lsn.hear', { w: card.en })}><strong>{card.en}</strong><em>{card.ipa}</em></button>
+            <button className="lesson-featured-word" onClick={() => speak(card.en)} aria-label={t('ui.lsn.hear', { w: card.en })}><strong lang="en">{card.en}</strong><em>{card.ipa}</em></button>
             <div className="lesson-word-choices">{SUBTITLE_CARDS.map((item, index) => <button key={item.num} onClick={() => choose(index)} className={index === activeIdx ? 'is-active' : ''} aria-pressed={index === activeIdx}>
-              <strong>{item.en}</strong><em>{item.ipa}</em>
+              <strong lang="en">{item.en}</strong><em>{item.ipa}</em>
             </button>)}</div>
           </section>}
       </section>
@@ -276,9 +276,9 @@ export function Lesson() {
           <div className="lesson-vocabulary-heading"><h2 id="lesson-vocabulary-title">{t('ui.lsn.vocabTitle')}</h2><span>{t('ui.lsn.wordsCount', { n: vocabRows.length })}</span></div>
           <div className="lesson-vocabulary-list" tabIndex={0} aria-label={t('ui.lsn.vocabTitle')}>
             {words.map(word => <button key={word.word} className={`lesson-vocab-word ${word.word === activeWord ? 'is-active' : ''}`} onClick={() => { setActiveWord(word.word); setPhase(2); const index = SUBTITLE_CARDS.findIndex(item => item.en === word.word); if (index >= 0) setActiveIdx(index); speak(word.word); }}>
-              <span className="lesson-vocab-title"><i /><strong>{word.word}</strong><em>{word.ipa}</em><b>{word.uz}</b></span>
-              <span className="lesson-definition"><small>EN</small><span>{word.defEn}</span></span>
-              <span className="lesson-definition"><small>{isRu ? 'RU' : 'UZ'}</small><span>{word.defUz}</span></span>
+              <span className="lesson-vocab-title"><i /><strong lang="en">{word.word}</strong><em>{word.ipa}</em><b lang={isRu && VOCAB_RU[word.word] ? 'ru' : 'uz'}>{word.uz}</b></span>
+              <span className="lesson-definition"><small>EN</small><span lang="en">{word.defEn}</span></span>
+              <span className="lesson-definition"><small>{isRu ? 'RU' : 'UZ'}</small><span lang={isRu && VOCAB_RU[word.word] ? 'ru' : 'uz'}>{word.defUz}</span></span>
             </button>)}
             {!words.length && <p className="lesson-empty">{t('ui.lsn.noWords')}</p>}
           </div>

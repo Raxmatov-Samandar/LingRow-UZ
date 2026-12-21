@@ -181,7 +181,7 @@ function ArticlesList() {
 
         <span className="text-slate-600 text-xs">·</span>
 
-        <div className="flex gap-1.5 flex-wrap">
+        <div lang="en" className="flex gap-1.5 flex-wrap">
           {allTopics.map(t => (
             <button key={t} onClick={() => toggle(topicFilter, t, setTopic)}
                     className={`px-2 py-0.5 rounded-full text-[10px] uppercase tracking-wide transition
@@ -230,13 +230,13 @@ function FeaturedCard({ article }: { article: Article }) {
             <span className={`px-2 py-0.5 rounded text-[10px] font-bold border ${CEFR_COLORS[article.cefr]}`}>{article.cefr}</span>
             <span className="px-2 py-0.5 rounded-full bg-white/[0.04] border border-white/8 text-[10px] text-slate-300">{article.readingMin} {t('library.minRead')}</span>
             {article.topics.map(t => (
-              <span key={t} className="px-2 py-0.5 rounded-full text-[10px] uppercase tracking-wide bg-white/[0.04] border border-white/8 text-slate-300">{t}</span>
+              <span lang="en" key={t} className="px-2 py-0.5 rounded-full text-[10px] uppercase tracking-wide bg-white/[0.04] border border-white/8 text-slate-300">{t}</span>
             ))}
           </div>
-          <h2 className="text-2xl font-bold text-white leading-tight group-hover:text-cosmic-mint transition">
+          <h2 lang="en" className="text-2xl font-bold text-white leading-tight group-hover:text-cosmic-mint transition">
             {article.title}
           </h2>
-          {article.subtitle && <p className="text-sm text-slate-300 leading-relaxed">{article.subtitle}</p>}
+          {article.subtitle && <p lang="en" className="text-sm text-slate-300 leading-relaxed">{article.subtitle}</p>}
           <span className="mt-auto inline-flex items-center gap-1.5 text-cosmic-mint text-sm font-bold">
             {t('library.readNow')} <span aria-hidden>→</span>
           </span>
@@ -262,10 +262,10 @@ function ArchiveCard({ a }: { a: Article }) {
           <span className={`px-1.5 py-0.5 rounded text-[9px] font-bold border ${CEFR_COLORS[a.cefr]}`}>{a.cefr}</span>
           <span className="text-[10px] text-slate-400">{a.readingMin} {t('ui.lib.minShort')}</span>
           <span className="text-slate-600">·</span>
-          {a.topics.slice(0, 2).map(t => <span key={t} className="text-[10px] text-slate-400 uppercase tracking-wide">{t}</span>)}
+          {a.topics.slice(0, 2).map(t => <span lang="en" key={t} className="text-[10px] text-slate-400 uppercase tracking-wide">{t}</span>)}
         </div>
-        <h3 className="text-base font-bold text-white leading-snug group-hover:text-cosmic-mint transition">{a.title}</h3>
-        {a.subtitle && <p className="text-xs text-slate-400 line-clamp-2">{a.subtitle}</p>}
+        <h3 lang="en" className="text-base font-bold text-white leading-snug group-hover:text-cosmic-mint transition">{a.title}</h3>
+        {a.subtitle && <p lang="en" className="text-xs text-slate-400 line-clamp-2">{a.subtitle}</p>}
       </div>
     </Link>
   );

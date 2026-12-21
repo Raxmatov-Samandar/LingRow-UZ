@@ -118,7 +118,7 @@ function DailyArticleStrip() {
       <span className="px-1.5 py-0.5 rounded-full bg-cosmic-mint text-slate-900 text-[8px] font-bold tracking-widest uppercase whitespace-nowrap">📰 {t('dashboard.todayBadge')}</span>
       <span className="px-1 py-0.5 rounded text-[9px] font-bold border bg-blue-500/15 text-blue-200 border-blue-500/40">{a.cefr}</span>
       <span className="text-[10px] text-slate-400 whitespace-nowrap">{a.readingMin} {t('dashboard.minRead')}</span>
-      <h3 className="text-sm font-bold text-white truncate flex-1 min-w-0 group-hover:text-cosmic-mint transition">{a.title}</h3>
+      <h3 lang="en" className="text-sm font-bold text-white truncate flex-1 min-w-0 group-hover:text-cosmic-mint transition">{a.title}</h3>
       <span className="text-cosmic-mint text-xs font-bold whitespace-nowrap shrink-0">{t('dashboard.readArrow')}</span>
     </Link>
   );

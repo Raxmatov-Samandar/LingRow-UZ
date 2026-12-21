@@ -185,7 +185,7 @@ function Part1({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
 
   return (
     <div className="flex flex-col gap-4 h-full">
-      <div className="flex flex-wrap gap-1.5">
+      <div lang="en" className="flex flex-wrap gap-1.5">
         {SPEAKING_TEST.part1.map((t, i) => (
           <button key={t.topic} onClick={() => { setTopicIdx(i); setQIdx(0); }}
                   className={`px-3 py-1.5 rounded-full text-[11px] transition
@@ -200,7 +200,7 @@ function Part1({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
       <div className="glass-soft rounded-2xl p-6 flex-1 flex flex-col items-center justify-center text-center">
         <SpeakingOrb stream={mic.stream} />
         <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">QUESTION {qIdx + 1} / {topic.questions.length}</p>
-        <p className="text-2xl text-white font-bold leading-snug max-w-xl">{question}</p>
+        <p lang="en" className="text-2xl text-white font-bold leading-snug max-w-xl">{question}</p>
 
         <div className="flex max-w-full flex-wrap justify-center gap-2 mt-6">
           <button onClick={() => setQIdx(i => Math.max(0, i - 1))} disabled={qIdx === 0}
@@ -253,7 +253,7 @@ function Part2({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
 
   return (
     <div className="flex flex-col gap-4 h-full">
-      <div className="rounded-2xl p-5 border-2 border-dashed border-cosmic-mint/40 bg-cosmic-mint/[0.04]">
+      <div lang="en" className="rounded-2xl p-5 border-2 border-dashed border-cosmic-mint/40 bg-cosmic-mint/[0.04]">
         <p className="text-[10px] tracking-[0.25em] text-cosmic-mint mb-2">CUE CARD</p>
         <p className="text-xl font-bold text-white">{p2.cueCard}</p>
         <p className="mt-3 text-sm text-slate-300">You should say:</p>
@@ -312,11 +312,11 @@ function Part3({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
   const { theme, q } = qs[qIdx];
   return (
     <div className="flex flex-col gap-4 h-full">
-      <p className="text-[10px] tracking-[0.25em] text-slate-400">DISCUSSION · {theme}</p>
+      <p lang="en" className="text-[10px] tracking-[0.25em] text-slate-400">DISCUSSION · {theme}</p>
       <div className="glass-soft rounded-2xl p-6 flex-1 flex flex-col items-center justify-center text-center">
         <SpeakingOrb stream={mic.stream} />
         <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">QUESTION {qIdx + 1} / {qs.length}</p>
-        <p className="text-xl text-white font-semibold leading-snug max-w-xl">{q}</p>
+        <p lang="en" className="text-xl text-white font-semibold leading-snug max-w-xl">{q}</p>
 
         <div className="flex gap-2 mt-6 flex-wrap justify-center">
           <button onClick={() => setQIdx(i => Math.max(0, i - 1))} disabled={qIdx === 0}

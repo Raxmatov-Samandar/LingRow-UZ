@@ -273,7 +273,7 @@ export function Listening() {
         {/* Audio + Questions — PAPER STYLE */}
         <section className="grid lg:grid-cols-[1.05fr_1fr] grid-cols-1 gap-3 lg:gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
           <div className="paper-panel flex flex-col gap-5 overflow-auto">
-            <header>
+            <header lang="en">
               <p className="text-[10px] tracking-[0.25em] text-slate-500 mb-1">{part.title}</p>
               {part.groupTitle && <h2 className="text-xl font-bold text-slate-900">{part.groupTitle}</h2>}
               {part.scenario && <p className="text-sm text-slate-700 italic mt-1">{part.scenario}</p>}
@@ -282,18 +282,18 @@ export function Listening() {
             <AudioPlayer key={`${test.id}-${part.partNum}`} src={partAudioSrc} label={t('ui.tst.partAudio', { n: part.partNum })} />
 
             {part.intro && (
-              <div className="rounded-xl px-4 py-3 bg-white/70 border border-slate-300 text-[13px] text-slate-800 leading-relaxed">
+              <div lang="en" className="rounded-xl px-4 py-3 bg-white/70 border border-slate-300 text-[13px] text-slate-800 leading-relaxed">
                 {part.intro}
               </div>
             )}
 
             {part.image && (
-              <img src={part.image} alt={part.groupTitle ?? part.title} loading="lazy"
+              <img lang="en" src={part.image} alt={part.groupTitle ?? part.title} loading="lazy"
                    className="w-full rounded-xl border border-slate-300 bg-white" />
             )}
 
             {part.paper && (
-              <div className="rounded-xl px-4 py-3 bg-white/70 border border-slate-300">
+              <div lang="en" className="rounded-xl px-4 py-3 bg-white/70 border border-slate-300">
                 <p className="text-[10px] tracking-[0.2em] text-slate-500 mb-2">QUESTION PAPER</p>
                 <p className="text-[12.5px] text-slate-800 leading-relaxed whitespace-pre-wrap">{part.paper}</p>
               </div>
@@ -305,7 +305,7 @@ export function Listening() {
             </div>
           </div>
 
-          <aside className="paper-panel overflow-auto flex flex-col gap-3">
+          <aside lang="en" className="paper-panel overflow-auto flex flex-col gap-3">
             {part.questions.length > 0 && (
               <p className="text-[10px] tracking-[0.25em] text-slate-500">
                 QUESTIONS {part.questions[0].num}–{part.questions[part.questions.length - 1].num}

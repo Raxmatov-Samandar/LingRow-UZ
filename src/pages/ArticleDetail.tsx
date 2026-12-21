@@ -44,7 +44,7 @@ export function ArticleDetail() {
         <Cosmos />
         <AppShell>
           <Topbar variant="search" />
-          <div className="grid place-items-center flex-1 text-slate-300 text-center">
+          <div lang="en" className="grid place-items-center flex-1 text-slate-300 text-center">
             <div>
               <p className="text-3xl mb-2">📭</p>
               Article not found.
@@ -72,7 +72,7 @@ export function ArticleDetail() {
       <AppShell>
         <Topbar variant="banner" bannerTitle="Daily Read" bannerSubtitle="Tap any word to save its meaning." />
 
-        <section className="grid lg:grid-cols-[1fr_320px] grid-cols-1 gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
+        <section lang="en" className="grid lg:grid-cols-[1fr_320px] grid-cols-1 gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
           {/* Article (paper) */}
           <article className="paper-panel overflow-auto">
             <div className="flex items-center justify-between mb-4 sticky top-0 -mx-6 -mt-6 px-6 py-3 z-10
@@ -164,7 +164,7 @@ export function ArticleDetail() {
                     <p className="text-[11.5px] text-slate-300 leading-snug">
                       <span className="text-slate-500 font-mono text-[9px] mr-1">EN</span>{g.defEn}
                     </p>
-                    <p className="text-[11.5px] text-slate-300/85 leading-snug mt-0.5">
+                    <p lang="uz" className="text-[11.5px] text-slate-300/85 leading-snug mt-0.5">
                       <span className="text-slate-500 font-mono text-[9px] mr-1">UZ</span>{g.defUz}
                     </p>
                   </div>

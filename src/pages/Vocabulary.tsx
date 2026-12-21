@@ -25,6 +25,11 @@ import { lookupWord, loadFullDictionary } from '@/data/vocabulary/lookup';
 const EXTRAS_LIMIT = 60;
 import { ruFor } from '@/data/vocabulary/ru';
 
+/** Language of what gloss() returns. */
+function glossLang(en: string, ru: boolean): 'ru' | 'uz' {
+  return ru && ruFor(en) ? 'ru' : 'uz';
+}
+
 /** In Russian UI show the Russian gloss first, Uzbek after it. */
 function gloss(en: string, uz: string, ru: boolean): string {
   const r = ru ? ruFor(en) : undefined;
@@ -146,7 +151,7 @@ export function Vocabulary() {
 
           <span className="text-slate-500 text-xs">·</span>
 
-          <div className="flex gap-1.5 flex-wrap max-w-md">
+          <div lang="en" className="flex gap-1.5 flex-wrap max-w-md">
             {ALL_TOPICS.map(t => (
               <button key={t} onClick={() => toggleTopic(t)}
                       className={`px-2 py-0.5 rounded-full text-[10px] uppercase tracking-wide transition
@@ -170,9 +175,9 @@ export function Vocabulary() {
               <div className="rounded-2xl p-4 mb-3 border border-cosmic-mint/30 bg-cosmic-mint/[0.05]">
                 <p className="text-[10px] tracking-[0.2em] text-cosmic-mint mb-1">{t('vocab.wordOfTheDay')}</p>
                 <button onClick={() => setSelectedId(wordOfTheDay.id)} className="text-left w-full">
-                  <p className="text-2xl font-bold text-white">{wordOfTheDay.headword}</p>
-                  <p className="text-xs text-slate-300 mt-0.5">{gloss(wordOfTheDay.headword, wordOfTheDay.uz, isRu)}</p>
-                  <p className="text-[10px] text-slate-400 mt-2 line-clamp-2">{wordOfTheDay.senses[0].defEn}</p>
+                  <p lang="en" className="text-2xl font-bold text-white">{wordOfTheDay.headword}</p>
+                  <p lang={glossLang(wordOfTheDay.headword, isRu)} className="text-xs text-slate-300 mt-0.5">{gloss(wordOfTheDay.headword, wordOfTheDay.uz, isRu)}</p>
+                  <p lang="en" className="text-[10px] text-slate-400 mt-2 line-clamp-2">{wordOfTheDay.senses[0].defEn}</p>
                 </button>
               </div>
             )}
@@ -187,10 +192,10 @@ export function Vocabulary() {
                                       : 'border border-transparent hover:bg-white/[0.04]'}`}>
                   <div className="flex items-center gap-2 mb-0.5">
                     <span className={`px-1.5 py-0.5 rounded text-[9px] font-bold border ${CEFR_COLORS[e.cefr]}`}>{e.cefr}</span>
-                    <span className="text-sm font-bold text-white truncate">{e.headword}</span>
+                    <span lang="en" className="text-sm font-bold text-white truncate">{e.headword}</span>
                     {saved.has(e.id) && <span className="ml-auto text-yellow-300 text-xs">★</span>}
                   </div>
-                  <p className="text-[11px] text-cosmic-mint truncate">{gloss(e.headword, e.uz, isRu)}</p>
+                  <p lang={glossLang(e.headword, isRu)} className="text-[11px] text-cosmic-mint truncate">{gloss(e.headword, e.uz, isRu)}</p>
                   <p className="text-[10px] text-slate-500 italic">{e.pron.uk}</p>
                 </button>
               ))}
@@ -205,17 +210,17 @@ export function Vocabulary() {
                   {extras.slice(0, EXTRAS_LIMIT).map(e => (
                     <div key={e.id} className="rounded-xl p-2.5 border border-transparent">
                       <div className="flex items-center gap-2 mb-0.5">
-                        <span className="text-sm font-bold text-white truncate">{e.en}</span>
+                        <span lang="en" className="text-sm font-bold text-white truncate">{e.en}</span>
                         {e.sublist && (
                           <span className="ml-auto shrink-0 px-1.5 py-0.5 rounded text-[9px] font-bold border border-white/15 text-slate-300">
                             AWL {e.sublist}
                           </span>
                         )}
                       </div>
-                      <p className="text-[11px] text-cosmic-mint truncate">{gloss(e.en, e.uz, isRu)}</p>
+                      <p lang={glossLang(e.en, isRu)} className="text-[11px] text-cosmic-mint truncate">{gloss(e.en, e.uz, isRu)}</p>
                       {e.phonetic && <p className="text-[10px] text-slate-500 italic">{e.pos ? `${e.pos} · ` : ''}{e.phonetic}</p>}
-                      {e.defUz && <p className="text-[10px] text-slate-400 mt-1 leading-snug">{e.defUz}</p>}
-                      {e.exampleEn && <p className="text-[10px] text-slate-300 italic mt-1 leading-snug">"{e.exampleEn}"</p>}
+                      {e.defUz && <p lang="uz" className="text-[10px] text-slate-400 mt-1 leading-snug">{e.defUz}</p>}
+                      {e.exampleEn && <p lang="en" className="text-[10px] text-slate-300 italic mt-1 leading-snug">"{e.exampleEn}"</p>}
                     </div>
                   ))}
                   {extras.length > EXTRAS_LIMIT && (
@@ -247,7 +252,7 @@ function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSav
       {/* Header */}
       <header>
         <div className="flex items-baseline gap-3 flex-wrap">
-          <h1 className="text-5xl font-extrabold text-white tracking-tight">{e.headword}</h1>
+          <h1 lang="en" className="text-5xl font-extrabold text-white tracking-tight">{e.headword}</h1>
           <span className={`px-2 py-1 rounded text-[11px] font-bold border ${CEFR_COLORS[e.cefr]}`}>{e.cefr}</span>
           <button onClick={onSave}
                   className={`ml-auto px-3 py-1.5 rounded-full text-xs font-bold border transition
@@ -258,8 +263,8 @@ function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSav
             {saved ? t('vocab.saved') : t('vocab.save')}
           </button>
         </div>
-        {ru && <p className="mt-2 text-xl text-cosmic-mint font-semibold"><span className="text-slate-500 font-mono text-[10px] mr-2">RU</span>{ru}</p>}
-        <p className={ru ? "mt-1 text-base text-slate-200" : "mt-2 text-xl text-cosmic-mint font-semibold"}>{ru && <span className="text-slate-500 font-mono text-[10px] mr-2">UZ</span>}{e.uz}{e.uzAlt && e.uzAlt.length > 0 && <span className="text-slate-400 text-base"> · {e.uzAlt.join(', ')}</span>}</p>
+        {ru && <p lang="ru" className="mt-2 text-xl text-cosmic-mint font-semibold"><span className="text-slate-500 font-mono text-[10px] mr-2">RU</span>{ru}</p>}
+        <p lang="uz" className={ru ? "mt-1 text-base text-slate-200" : "mt-2 text-xl text-cosmic-mint font-semibold"}>{ru && <span className="text-slate-500 font-mono text-[10px] mr-2">UZ</span>}{e.uz}{e.uzAlt && e.uzAlt.length > 0 && <span className="text-slate-400 text-base"> · {e.uzAlt.join(', ')}</span>}</p>
 
         {/* Pronunciation */}
         <div className="mt-4 flex gap-4 flex-wrap">
@@ -269,7 +274,7 @@ function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSav
 
         {/* Topics */}
         {e.topics && e.topics.length > 0 && (
-          <div className="mt-3 flex gap-1.5 flex-wrap">
+          <div lang="en" className="mt-3 flex gap-1.5 flex-wrap">
             {e.topics.map(t => (
               <span key={t} className="px-2 py-0.5 rounded-full text-[10px] uppercase tracking-wide bg-white/[0.04] border border-white/8 text-slate-300">{t}</span>
             ))}
@@ -285,7 +290,7 @@ function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSav
       {/* Word family */}
       {e.wordFamily && e.wordFamily.length > 0 && (
         <Section title={t('vocab.sections.wordFamily')}>
-          <div className="flex flex-wrap gap-2">
+          <div lang="en" className="flex flex-wrap gap-2">
             {e.wordFamily.map((w, i) => (
               <span key={i} className="px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/10 text-sm">
                 <b className="text-white">{w.word}</b>
@@ -299,7 +304,7 @@ function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSav
       {/* Etymology */}
       {e.etymology && (
         <Section title={t('vocab.sections.etymology')}>
-          <p className="text-[13px] text-slate-300 italic leading-relaxed">{e.etymology}</p>
+          <p lang="en" className="text-[13px] text-slate-300 italic leading-relaxed">{e.etymology}</p>
         </Section>
       )}
 
@@ -309,10 +314,10 @@ function EntryDetail({ e, saved, onSave }: { e: DictEntry; saved: boolean; onSav
           <div className="flex flex-col gap-3">
             {e.idioms.map((id, i) => (
               <div key={i} className="rounded-xl p-4 border border-white/10 bg-white/[0.03]">
-                <p className="font-bold text-white">{id.phrase}</p>
-                <p className="text-[12px] text-slate-300 mt-1"><span className="text-slate-500 font-mono text-[10px] mr-2">EN</span>{id.meaningEn}</p>
-                <p className="text-[12px] text-slate-300"><span className="text-slate-500 font-mono text-[10px] mr-2">UZ</span>{id.meaningUz}</p>
-                {id.example && <p className="text-[11px] text-cosmic-mint italic mt-1.5">"{id.example}"</p>}
+                <p lang="en" className="font-bold text-white">{id.phrase}</p>
+                <p lang="en" className="text-[12px] text-slate-300 mt-1"><span className="text-slate-500 font-mono text-[10px] mr-2">EN</span>{id.meaningEn}</p>
+                <p lang="uz" className="text-[12px] text-slate-300"><span className="text-slate-500 font-mono text-[10px] mr-2">UZ</span>{id.meaningUz}</p>
+                {id.example && <p lang="en" className="text-[11px] text-cosmic-mint italic mt-1.5">"{id.example}"</p>}
               </div>
             ))}
           </div>
@@ -327,7 +332,7 @@ function SenseBlock({ s, idx }: { s: Sense; idx: number }) {
   return (
     <div className="rounded-2xl border border-white/10 bg-white/[0.025] p-5">
       {/* tags row */}
-      <div className="flex items-center gap-2 mb-3 flex-wrap">
+      <div lang="en" className="flex items-center gap-2 mb-3 flex-wrap">
         <span className="w-6 h-6 rounded-full bg-cosmic-mint/20 text-cosmic-mint text-xs font-bold grid place-items-center">{idx}</span>
         <span className="px-2 py-0.5 rounded text-[10px] uppercase font-bold tracking-wider text-cosmic-sky bg-cosmic-sky/10 border border-cosmic-sky/30">{s.pos}</span>
         {s.grammar && <span className="text-[10px] text-slate-400 italic">{s.grammar}</span>}
@@ -336,8 +341,8 @@ function SenseBlock({ s, idx }: { s: Sense; idx: number }) {
       </div>
 
       {/* Definitions */}
-      <p className="text-base text-slate-100 leading-relaxed">{s.defEn}</p>
-      <p className="mt-1.5 text-[13px] text-slate-300 leading-relaxed">
+      <p lang="en" className="text-base text-slate-100 leading-relaxed">{s.defEn}</p>
+      <p lang="uz" className="mt-1.5 text-[13px] text-slate-300 leading-relaxed">
         <span className="text-slate-500 font-mono text-[10px] mr-2">UZ</span>{s.defUz}
       </p>
 
@@ -346,8 +351,8 @@ function SenseBlock({ s, idx }: { s: Sense; idx: number }) {
         <div className="mt-4 flex flex-col gap-2">
           {s.examples.map((ex, i) => (
             <div key={i} className="rounded-lg p-3 border border-white/5 bg-black/15">
-              <p className="text-[13px] text-slate-100 italic">"{ex.en}"</p>
-              <p className="text-[12px] text-slate-400 mt-0.5">— {ex.uz}</p>
+              <p lang="en" className="text-[13px] text-slate-100 italic">"{ex.en}"</p>
+              <p lang="uz" className="text-[12px] text-slate-400 mt-0.5">— {ex.uz}</p>
             </div>
           ))}
         </div>
@@ -372,7 +377,7 @@ function Chips({ label, items, color }: { label: string; items: string[]; color:
   return (
     <div>
       <p className="text-slate-400 mb-1.5 uppercase tracking-wide text-[10px]">{label}</p>
-      <div className="flex flex-wrap gap-1.5">
+      <div lang="en" className="flex flex-wrap gap-1.5">
         {items.map(s => (
           <span key={s} className={`px-2 py-0.5 rounded-full border ${cls}`}>{s}</span>
         ))}

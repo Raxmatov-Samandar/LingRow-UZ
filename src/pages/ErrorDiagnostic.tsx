@@ -98,12 +98,12 @@ export function ErrorDiagnostic() {
             </div>
           ) : (
             <>
-              <span className="inline-block mb-3 px-2.5 py-1 rounded-full text-[10px] uppercase tracking-wider font-bold bg-cosmic-mint/10 border border-cosmic-mint/30 text-cosmic-mint w-fit">
+              <span lang="en" className="inline-block mb-3 px-2.5 py-1 rounded-full text-[10px] uppercase tracking-wider font-bold bg-cosmic-mint/10 border border-cosmic-mint/30 text-cosmic-mint w-fit">
                 {question.category.replace('_', ' ')}
               </span>
-              <h1 className="text-2xl font-bold text-white mb-6 leading-snug">{question.prompt}</h1>
+              <h1 lang="en" className="text-2xl font-bold text-white mb-6 leading-snug">{question.prompt}</h1>
 
-              <div className="flex flex-col gap-3">
+              <div lang="en" className="flex flex-col gap-3">
                 {question.options.map((opt, i) => {
                   const isPicked  = selected === i;
                   const isRight   = check && i === check.correctIndex;
@@ -127,10 +127,10 @@ export function ErrorDiagnostic() {
 
               {check && (
                 <div className={`mt-5 rounded-2xl p-4 border ${check.correct ? 'border-cosmic-mint/30 bg-cosmic-mint/[0.05]' : 'border-amber-300/30 bg-amber-300/[0.05]'}`}>
-                  <p className="text-sm font-bold mb-1.5">
+                  <p lang="uz" className="text-sm font-bold mb-1.5">
                     {check.correct ? '✅ To\'g\'ri!' : '❌ Noto\'g\'ri'}
                   </p>
-                  <p className="text-sm text-slate-200 leading-relaxed">💡 {check.explanation}</p>
+                  <p lang="uz" className="text-sm text-slate-200 leading-relaxed">💡 {check.explanation}</p>
                   <button onClick={next}
                           className="mt-4 btn-mint text-sm px-5 py-2">
                     {isLast ? t('ui.dna.seeResults') : t('ui.dna.nextQuestion')}

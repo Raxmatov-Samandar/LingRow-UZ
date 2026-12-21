@@ -137,7 +137,7 @@ function WritingTestView({ test: WRITING_TEST, picker }: { test: WritingTest; pi
                    style={{ background: 'linear-gradient(180deg,#f5efe1 0%,#ede5d2 100%)', color: '#1a1f3a',
                             border: '1px solid rgba(255,255,255,0.18)',
                             boxShadow: '0 18px 50px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.5)' }}>
-            <header>
+            <header lang="en">
               <p className="text-[10px] tracking-[0.25em] text-slate-600 mb-1">WRITING TASK {task.taskNum}</p>
               <p className="text-sm text-slate-700 mb-3">You should spend about <b>{task.durationMin} minutes</b> on this task. Write at least <b>{task.minWords}</b> words.</p>
 
@@ -167,6 +167,7 @@ function WritingTestView({ test: WRITING_TEST, picker }: { test: WritingTest; pi
             </header>
 
             <textarea
+              lang="en"
               value={state.text}
               onChange={e => setState({ ...state, text: e.target.value })}
               disabled={state.submitted}

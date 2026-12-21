@@ -18,6 +18,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useActivity } from '@/store/activity'
 import { useProgress } from '@/store/progress'
+import { getLang } from '@/i18n'
 
 // ─────────────────────────── Types ───────────────────────────
 
@@ -344,7 +345,7 @@ function PlayingScreen({
         <p className="text-xs uppercase tracking-[0.2em] text-slate-400 font-bold mb-2">
           What does this mean?
         </p>
-        <h2 className="text-5xl font-extrabold text-white tracking-tight"
+        <h2 lang="en" className="text-5xl font-extrabold text-white tracking-tight"
             style={{ textShadow: '0 4px 30px rgba(120,180,255,0.5)' }}>
           {q.word}
         </h2>
@@ -383,7 +384,7 @@ function PlayingScreen({
                 <span className="w-9 h-9 grid place-items-center bg-white/15 rounded-lg shrink-0">
                   <Shape kind={tile.shape} />
                 </span>
-                <span className="flex-1 leading-snug">{opt}</span>
+                <span lang={getLang() === 'ru' ? 'ru' : 'uz'} className="flex-1 leading-snug">{opt}</span>
                 {isCorrect && <span className="text-2xl">✓</span>}
                 {isWrong   && <span className="text-2xl">✕</span>}
               </div>

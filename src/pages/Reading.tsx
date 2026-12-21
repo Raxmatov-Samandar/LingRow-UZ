@@ -304,7 +304,7 @@ export function Reading() {
 
         {/* Two-column passage / questions — PAPER STYLE for focus */}
         <section className="grid lg:grid-cols-2 grid-cols-1 gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
-          <article className="paper-panel overflow-auto" ref={passageRef}>
+          <article lang="en" className="paper-panel overflow-auto" ref={passageRef}>
             <p className="text-[10px] tracking-[0.25em] text-slate-500 mb-1">{section.title}</p>
             <h2 className="text-xl font-bold text-slate-900 mb-1">{part.title}</h2>
             {part.subtitle && <p className="text-sm text-slate-700 italic mb-3">{part.subtitle}</p>}
@@ -325,7 +325,7 @@ export function Reading() {
             <NotesSummary />
           </article>
 
-          <aside className="paper-panel overflow-auto flex flex-col gap-4">
+          <aside lang="en" className="paper-panel overflow-auto flex flex-col gap-4">
             {hasQuestions ? (
               <>
                 <p className="text-[10px] tracking-[0.25em] text-slate-500">
@@ -459,8 +459,8 @@ function NotesSummary() {
                className="rounded-lg p-2.5 bg-amber-50 border border-amber-200 text-[12px] flex items-start gap-2">
             <div className="flex-1 min-w-0">
               <p className="font-bold text-slate-900 lowercase">{n.word}</p>
-              {n.translation && <p className="text-slate-700">{n.translation}</p>}
-              {n.note && <p className="text-slate-500 italic mt-0.5">— {n.note}</p>}
+              {n.translation && <p lang="" className="text-slate-700">{n.translation}</p>}
+              {n.note && <p lang="" className="text-slate-500 italic mt-0.5">— {n.note}</p>}
             </div>
             <button onClick={() => remove(n.word)}
                     className="text-slate-400 hover:text-rose-600 leading-none text-base"

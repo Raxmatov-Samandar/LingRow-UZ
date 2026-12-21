@@ -91,8 +91,8 @@ export default function DtmHistoryTest() {
                 <div className="h-full bg-gradient-to-r from-cosmic-mint to-cosmic-sky transition-all"
                      style={{ width: `${((idx + (picked !== null ? 1 : 0)) / items.length) * 100}%` }} />
               </div>
-              <h2 className="mt-5 text-lg font-bold text-white leading-snug">{cur.q}</h2>
-              <div className="mt-4 flex flex-col gap-2.5">
+              <h2 lang="uz" className="mt-5 text-lg font-bold text-white leading-snug">{cur.q}</h2>
+              <div lang="uz" className="mt-4 flex flex-col gap-2.5">
                 {cur.options.map((o, i) => {
                   const state = picked === null ? 'border-white/12 bg-white/[0.04] hover:bg-white/[0.08]'
                     : i === cur.correct ? 'border-emerald-400 bg-emerald-500/25'
@@ -110,7 +110,7 @@ export default function DtmHistoryTest() {
                   <p className={`text-sm font-bold ${picked === cur.correct ? 'text-emerald-300' : 'text-rose-300'}`}>
                     {picked === cur.correct ? t('dtm.history.test.correct') : t('dtm.history.test.wrong', { a: cur.options[cur.correct] })}
                   </p>
-                  {cur.note && <p className="text-[12.5px] text-slate-300 leading-relaxed">{cur.note}</p>}
+                  {cur.note && <p lang="uz" className="text-[12.5px] text-slate-300 leading-relaxed">{cur.note}</p>}
                   <button onClick={next} className="btn-mint self-end">
                     {idx + 1 >= items.length ? t('dtm.history.test.finish') : t('dtm.history.test.next')}
                   </button>

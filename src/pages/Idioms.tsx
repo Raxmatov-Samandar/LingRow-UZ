@@ -92,8 +92,8 @@ export function Idioms() {
                           x.id === topic.id && !query
                             ? 'bg-cosmic-mint/15 border-cosmic-mint/40 text-cosmic-mint'
                             : 'border-white/5 text-slate-300 hover:bg-white/[0.04]')}>
-                  <span className="block text-sm whitespace-nowrap lg:whitespace-normal">{en ? x.en : x.uz}</span>
-                  {!en && <span className="hidden lg:block text-[11px] text-slate-500">{x.en}</span>}
+                  <span lang={en ? 'en' : 'uz'} className="block text-sm whitespace-nowrap lg:whitespace-normal">{en ? x.en : x.uz}</span>
+                  {!en && <span lang="en" className="hidden lg:block text-[11px] text-slate-500">{x.en}</span>}
                 </button>
               ))}
             </div>
@@ -109,9 +109,9 @@ export function Idioms() {
                 <div className="flex items-start gap-3 flex-wrap mb-4">
                   <div className="flex-1 min-w-[200px]">
                     <h2 className="text-xl font-bold text-white">
-                      {query ? t('idioms.results', { n: list.length }) : (en ? topic.en : topic.uz)}
+                      {query ? t('idioms.results', { n: list.length }) : <span lang={en ? 'en' : 'uz'}>{en ? topic.en : topic.uz}</span>}
                     </h2>
-                    {!query && !en && <p className="text-sm text-slate-400">{topic.en}</p>}
+                    {!query && !en && <p lang="en" className="text-sm text-slate-400">{topic.en}</p>}
                   </div>
                   {!query && (
                     <button type="button" onClick={() => startQuiz(en ? topic.en : topic.uz, idiomsOf(topic.id), idiomsOf(topic.id))}
@@ -150,7 +150,7 @@ function IdiomCard({ idiom }: { idiom: Idiom }) {
   return (
     <article className="rounded-2xl border border-white/8 bg-white/[0.03] p-4">
       <div className="flex items-start gap-2">
-        <h3 className="flex-1 text-base font-bold text-white">{idiom.idiom}</h3>
+        <h3 lang="en" className="flex-1 text-base font-bold text-white">{idiom.idiom}</h3>
         <span className={cn('px-2 py-0.5 rounded-full text-[10px] font-bold border', LEVEL_COLORS[idiom.level])}>{idiom.level}</span>
       </div>
       <div className="flex gap-1.5 mt-2">
@@ -162,10 +162,10 @@ function IdiomCard({ idiom }: { idiom: Idiom }) {
         ))}
       </div>
       <p className="mt-2 text-cosmic-mint font-semibold leading-snug">{meaning(idiom)}</p>
-      {lang !== 'en' && <p className="text-xs text-slate-400 mt-1">{lang === 'ru' ? 'UZ' : 'RU'}: {second}</p>}
-      {lang !== 'en' && <p className="text-xs text-slate-500 mt-1">{idiom.en}</p>}
+      {lang !== 'en' && <p className="text-xs text-slate-400 mt-1">{lang === 'ru' ? 'UZ' : 'RU'}: <span lang={lang === 'ru' ? 'uz' : 'ru'}>{second}</span></p>}
+      {lang !== 'en' && <p lang="en" className="text-xs text-slate-500 mt-1">{idiom.en}</p>}
       <div className="mt-3 flex items-start gap-2">
-        <p className="flex-1 text-sm italic text-slate-200 leading-relaxed">
+        <p lang="en" className="flex-1 text-sm italic text-slate-200 leading-relaxed">
           {pre}<span className="text-cosmic-mint font-semibold not-italic">{form}</span>{post}
         </p>
         <button type="button" onClick={() => speak(exampleText(idiom))} aria-label={t('idioms.listen')}
@@ -217,14 +217,14 @@ function IdiomQuiz({ title, questions, onAgain, onClose }: {
       <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-5">
         {q.kind === 'gap' ? (
           <>
-            <p className="text-lg text-white leading-relaxed">{pre}<span className="text-cosmic-mint">_____</span>{post}</p>
+            <p lang="en" className="text-lg text-white leading-relaxed">{pre}<span className="text-cosmic-mint">_____</span>{post}</p>
             <p className="text-sm text-slate-400 mt-2">{t('idioms.gapQ')}</p>
           </>
         ) : (
           <p className="text-lg text-white">{t('idioms.meaningQ', { idiom: q.idiom.idiom })}</p>
         )}
       </div>
-      <div className="mt-4 grid gap-2">
+      <div lang={q.kind === 'gap' ? 'en' : undefined} className="mt-4 grid gap-2">
         {q.options.map((o, i) => (
           <button key={o} type="button" disabled={picked !== null}
                   onClick={() => { setPicked(i); if (i === q.correct) setScore(s => s + 1); }}
@@ -240,9 +240,9 @@ function IdiomQuiz({ title, questions, onAgain, onClose }: {
       {picked !== null && (
         <div className="mt-4">
           <p className="text-sm text-slate-300">
-            <b className="text-white">{q.idiom.idiom}</b> — {meaning(q.idiom)}
+            <b lang="en" className="text-white">{q.idiom.idiom}</b> — {meaning(q.idiom)}
           </p>
-          <p className="text-xs text-slate-400 italic mt-1">{exampleText(q.idiom)}</p>
+          <p lang="en" className="text-xs text-slate-400 italic mt-1">{exampleText(q.idiom)}</p>
           <button type="button" onClick={() => setN(x => x + 1)}
                   className="mt-4 w-full px-4 py-2.5 rounded-xl text-sm font-bold text-slate-900 bg-cosmic-mint active:scale-[0.98] transition">
             {n + 1 === questions.length ? t('idioms.finish') : t('idioms.next')}

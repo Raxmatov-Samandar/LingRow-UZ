@@ -79,13 +79,13 @@ export function VocabReview() {
 
               <div className="flex-1 grid place-items-center text-center">
                 <div>
-                  <p className="text-4xl font-extrabold text-white mb-2">{current.word}</p>
+                  <p lang="en" className="text-4xl font-extrabold text-white mb-2">{current.word}</p>
                   <p className="text-slate-400 italic mb-6">{current.phonetic}</p>
 
                   {revealed ? (
                     <div className="max-w-sm">
                       <p className="text-slate-100">{current.definition}</p>
-                      {current.example && <p className="text-sm text-cosmic-mint italic mt-3">"{current.example}"</p>}
+                      {current.example && <p lang="en" className="text-sm text-cosmic-mint italic mt-3">"{current.example}"</p>}
                     </div>
                   ) : (
                     <button onClick={() => setRevealed(true)}

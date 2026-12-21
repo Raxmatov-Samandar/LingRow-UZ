@@ -122,7 +122,7 @@ function BlockList() {
                 <div key={id} className="crystal-card p-4 flex flex-col gap-3" data-testid={`block-${id}`}>
                   <div>
                     <div className="text-xs uppercase tracking-wide text-slate-400">{t('blocks.blockN', { n: blockNumber(id) })}</div>
-                    <div className="text-base font-semibold text-white">{b.topic}</div>
+                    <div lang="uz" className="text-base font-semibold text-white">{b.topic}</div>
                   </div>
                   <div className="grid grid-cols-2 gap-2">
                     {PARTS.map(p => {
@@ -331,9 +331,9 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
 
           <div className="grid gap-5 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
             <div className="crystal-card p-5">
-              <h2 className="text-lg font-semibold text-white mb-3">{content.title}</h2>
+              <h2 lang="en" className="text-lg font-semibold text-white mb-3">{content.title}</h2>
               {part === 'reading' ? (
-                <p className="text-slate-100 leading-7 whitespace-pre-line">{block.reading.text}</p>
+                <p lang="en" className="text-slate-100 leading-7 whitespace-pre-line">{block.reading.text}</p>
               ) : (
                 <div className="flex flex-col gap-3">
                   <p className="text-sm text-slate-300">{t('blocks.listenHint')}</p>
@@ -343,7 +343,7 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
                     <div className="mt-2 flex flex-col gap-1.5" data-testid="transcript">
                       <div className="text-xs uppercase tracking-wide text-slate-400">{t('blocks.transcript')}</div>
                       {block.listening.lines.map((l, i) => (
-                        <p key={i} className="text-sm text-slate-100"><b className="text-slate-300">{l.speaker}:</b> {l.text}</p>
+                        <p lang="en" key={i} className="text-sm text-slate-100"><b className="text-slate-300">{l.speaker}:</b> {l.text}</p>
                       ))}
                     </div>
                   )}
@@ -354,8 +354,8 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
             <div className="flex flex-col gap-3">
               {questions.map((q, qi) => (
                 <div key={q.id} className="crystal-card p-4">
-                  <div className="text-sm font-medium text-white mb-2">{qi + 1}. {q.prompt}</div>
-                  <div className="flex flex-wrap gap-2">
+                  <div lang="en" className="text-sm font-medium text-white mb-2">{qi + 1}. {q.prompt}</div>
+                  <div lang="en" className="flex flex-wrap gap-2">
                     {q.options.map((o, oi) => {
                       const chosen = answers[qi] === oi;
                       const right = submitted && oi === q.correctIndex;
@@ -374,7 +374,7 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
                     })}
                   </div>
                   {submitted && answers[qi] !== q.correctIndex && (
-                    <p className="text-xs text-slate-300 mt-2">{q.explanation}</p>
+                    <p lang="en" className="text-xs text-slate-300 mt-2">{q.explanation}</p>
                   )}
                 </div>
               ))}

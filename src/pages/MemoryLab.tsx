@@ -119,7 +119,7 @@ export function MemoryLab() {
         </div>
 
         {/* Stage card */}
-        <section className="flex-1 grid place-items-center min-h-0 overflow-auto pb-6">
+        <section lang="en" className="flex-1 grid place-items-center min-h-0 overflow-auto pb-6">
           <AnimatePresence mode="wait">
             <motion.div
               key={`${word.id}-${stage}`}
@@ -151,11 +151,11 @@ function Stage1Exposure({ word, onNext }: { word: DictEntry; onNext(): void }) {
       <StageHeader stage={1} />
       <h1 className="mt-6 text-6xl font-extrabold text-white tracking-tight">{word.headword}</h1>
       <p className="mt-2 text-lg text-slate-300 italic">{word.pron.uk}</p>
-      <p className="mt-4 text-2xl text-cosmic-mint font-semibold">{word.uz}</p>
+      <p lang="uz" className="mt-4 text-2xl text-cosmic-mint font-semibold">{word.uz}</p>
 
       <div className="mt-6 rounded-2xl p-5 bg-white/[0.04] border border-white/10 text-left">
         <p className="text-sm text-slate-200 leading-relaxed">{word.senses[0].defEn}</p>
-        <p className="mt-2 text-sm text-slate-300 leading-relaxed">
+        <p lang="uz" className="mt-2 text-sm text-slate-300 leading-relaxed">
           <span className="text-slate-500 font-mono text-[10px] mr-2">UZ</span>{word.senses[0].defUz}
         </p>
         {word.senses[0].examples[0] && (
@@ -306,7 +306,7 @@ function Stage6Master({ word, draft, onNext, onBack }:
                   transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
                   className="mt-6 text-7xl">{draft.imageEmoji ?? '🌟'}</motion.div>
       <h2 className="mt-3 text-3xl font-extrabold text-white">{word.headword}</h2>
-      <p className="text-sm text-cosmic-mint">{word.uz}</p>
+      <p lang="uz" className="text-sm text-cosmic-mint">{word.uz}</p>
 
       <div className="mt-6 grid gap-2 text-left text-[13px]">
         <SummaryRow label="Image"   value={draft.imageAnchor ?? ''} />
