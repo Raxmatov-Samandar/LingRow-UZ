@@ -9,13 +9,19 @@ import {
   BRAND_NAME, BRAND_DOMAIN, COPYRIGHT_YEAR_START, mailto,
 } from '@/lib/contacts'
 
-export function LandingFooter() {
+export function LandingFooter({ compact = false }: { compact?: boolean } = {}) {
   const { t } = useTranslation()
   const yearNow = new Date().getFullYear()
   const yearLabel = yearNow > COPYRIGHT_YEAR_START ? `${COPYRIGHT_YEAR_START}–${yearNow}` : String(COPYRIGHT_YEAR_START)
 
   return (
     <footer className="w-full max-w-5xl mt-14 mx-auto px-4 pb-6">
+      {compact ? (
+        <div className="flex justify-center gap-5 text-sm text-slate-300">
+          <Link to="/legal/privacy">{t('footer.privacy')}</Link>
+          <Link to="/legal/terms">{t('footer.terms')}</Link>
+        </div>
+      ) : (
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <ContactCard
           icon={<MailIcon />}
@@ -58,6 +64,7 @@ export function LandingFooter() {
         />
       </div>
 
+      )}
       {/* Bottom bar: brand + copyright */}
       <div className="mt-7 flex items-center justify-center gap-2 text-[11px] text-slate-500">
         <span className="font-bold text-slate-300">{BRAND_NAME}</span>

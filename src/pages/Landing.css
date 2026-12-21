@@ -127,3 +127,76 @@
 .lr-scene {z-index:0;pointer-events:none}
 .lr-reader {pointer-events:auto}
 .lr-reader>* {pointer-events:none}
+.lr-support summary {
+  display:grid; place-items:center; width:42px; height:42px; cursor:pointer;
+  border-radius:50%; border:1px solid #ffffff50; background:#10154466;
+}
+.lr-support summary::-webkit-details-marker {display:none}
+.lr-support[open] summary,.lr-support summary:hover {color:var(--mint);border-color:currentColor}
+.lr-support>div {
+  position:absolute; right:0; top:calc(50% + 30px); width:min(360px,90vw);
+  padding:8px; background:#101535; border:1px solid #979aff66;
+  box-shadow:0 18px 46px #01021899; border-radius:22px;
+  max-height:calc(100dvh - 100px); overflow:auto;
+}
+.lr-support a {display:flex;gap:14px;padding:14px;border-radius:15px;font-size:15px}
+.lr-support a:hover,.lr-support a:focus-visible {background:#ffffff10}
+.lr-support svg {flex:none}
+.lr-support a svg {color:var(--mint)}
+.lr-support b,.lr-support small {display:block;font-size:12px;color:#b7c4e3}
+.lr-support b {color:var(--mint);letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:420px){
+  .lr-support summary{width:36px;height:36px}
+  .lr-intro header strong img{width:35px}
+  .lr-intro header strong{font-size:18px}
+  .lr-tools>a{padding:8px}
+}
+@media(max-width:365px){.lr-intro header strong{font-size:0}}
+
+.lr-feedback-head {
+  width:var(--rail);margin:0 auto 24px;display:flex;align-items:center;justify-content:space-between;
+}
+.lr-feedback-head h2 {font-size:clamp(25px,3vw,40px);font-weight:950;letter-spacing:-.035em}
+.lr-reel {overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.lr-belt,.lr-row {display:flex;width:max-content}
+.lr-belt {animation:lr-scroll linear infinite}
+.lr-row {gap:18px;padding:6px 18px 8px 0}
+.lr-row>* {
+  --accent:#71fddd;
+  display:flex;flex-direction:column;position:relative;overflow:hidden;
+  width:clamp(285px,30vw,380px);padding:22px 24px 18px;border-radius:24px;
+  border:1px solid color-mix(in srgb,var(--accent) 28%,#151839);
+  background:radial-gradient(ellipse at 95% -20%,color-mix(in srgb,var(--accent) 24%,transparent),transparent 64%),
+    linear-gradient(125deg,#202652,#101432);
+}
+.lr-row>*:nth-child(4n+2) {--accent:#91ceff}
+.lr-row>*:nth-child(4n+3) {--accent:#d5acff}
+.lr-row>*:nth-child(4n) {--accent:#ffb390}
+.lr-row>*>svg {color:var(--accent);transform:rotate(180deg)}
+.lr-row>*::before {
+  content:'';position:absolute;right:-36px;top:-60px;width:142px;height:110px;border-radius:50%;
+  border:1px solid var(--accent);opacity:.23;box-shadow:0 0 0 10px #ffffff22,0 0 0 21px #ffffff14;
+}
+.lr-row>*::after {content:'✦';position:absolute;top:19px;right:53px;color:var(--accent);font-size:22px;text-shadow:0 0 13px currentColor}
+.lr-row p {margin:12px 0 20px;font-size:17px;font-weight:650;color:#f6f6ff;line-height:1.5;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.lr-row>*>div,.lr-row span {display:flex;align-items:center;gap:10px;color:var(--accent)}
+.lr-row>*>div {margin-top:auto;border-top:1px solid #ffffff1c;padding-top:14px}
+.lr-row i {display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:var(--accent);color:#101432;font:800 18px sans-serif;overflow:hidden}
+.lr-row img {width:100%;height:40px;object-fit:contain}
+.lr-row b {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lr-row small {margin-left:auto;padding:4px 10px;border-radius:20px;background:#ffffff0c;border:1px solid #ffffff22;color:#d6dbf8;font-size:12px}
+.lr-row span {margin-left:auto;color:#ffd574;gap:5px}
+.lr-row>*:hover {border-color:var(--accent)}
+@media(prefers-reduced-motion:no-preference){
+  .lr-row>* {transition:transform .22s,border-color .22s}
+  .lr-row>*:hover {transform:translateY(-4px)}
+}
+.lr-reel:focus-within {overflow-x:auto;mask-image:none}
+.lr-reel:active .lr-belt,.lr-reel:focus-within .lr-belt {animation-play-state:paused}
+@media(hover:hover){.lr-reel:hover .lr-belt {animation-play-state:paused}}
+@keyframes lr-scroll {to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){
+  .lr-reel {overflow-x:auto;mask-image:none}
+  .lr-belt {animation:none}
+  .lr-row[aria-hidden=true],.lr-row>[aria-hidden=true] {display:none}
+}

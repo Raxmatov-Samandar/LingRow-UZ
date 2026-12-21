@@ -1,13 +1,15 @@
-import { useEffect, useState } from 'react';
+import { StudentReviews } from './StudentReviews';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Smartphone, ArrowRight, Dna, UsersRound, Sparkles } from 'lucide-react';
+import { Headset, Mail, ShieldCheck, Smartphone, ArrowRight, Dna, UsersRound, Sparkles } from 'lucide-react';
 import '@fontsource-variable/nunito/index.css';
 
 import { Gamepad2, GraduationCap, Bot, Hand, Check, RotateCcw } from 'lucide-react';
 import { LanguageSwitcher } from '@/components/ui/LanguageSwitcher';
 import { LandingFooter } from '@/components/layout/LandingFooter';
 import { isNativeApp } from '@/lib/platform';
+import { EMAIL_HELLO, EMAIL_SUPPORT, EMAIL_LEGAL, mailto } from '@/lib/contacts';
 import './Landing.css';
 
 const headlines = {
@@ -79,6 +81,46 @@ function MiniQuiz({ words }: {words:string[]}) {
   </section>;
 }
 
+function SupportMenu() {
+  const { t } = useTranslation();
+  const menu = useRef<HTMLDetailsElement>(null);
+  useEffect(() => {
+    function closeOutside(event: Event) {
+      if (menu.current?.open && !menu.current.contains(event.target as Node)) menu.current.open = false;
+    }
+    function onKey(event: KeyboardEvent) {
+      if (event.key === 'Escape' && menu.current?.open) {
+        menu.current.open = false;
+        menu.current.querySelector('summary')?.focus();
+      }
+    }
+    document.addEventListener('pointerdown', closeOutside);
+    document.addEventListener('focusin', closeOutside);
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('pointerdown', closeOutside);
+      document.removeEventListener('focusin', closeOutside);
+      document.removeEventListener('keydown', onKey);
+    };
+  }, []);
+  const contacts = [
+    { Icon: Mail, key: 'contact', email: EMAIL_HELLO, subject: 'Hello LingRow' },
+    { Icon: Headset, key: 'support', email: EMAIL_SUPPORT, subject: 'Support request' },
+    { Icon: ShieldCheck, key: 'legal', email: EMAIL_LEGAL, subject: 'Legal inquiry' },
+  ];
+  return <details ref={menu} className="lr-support">
+    <summary aria-label={t('footer.supportTitle')} title={t('footer.supportTitle')}><Headset size={21}/></summary>
+    <div>
+      {contacts.map(({Icon,key,email,subject}) => (
+        <a key={key} href={mailto(email, subject)}>
+          <Icon size={20} aria-hidden />
+          <span><b>{t('footer.'+key+'Title')}</b>{email}<small>{t('footer.'+key+'Hint')}</small></span>
+        </a>
+      ))}
+    </div>
+  </details>;
+}
+
 export function Landing() {
   const { t, i18n } = useTranslation();
   const [first, accent, last, description] = headlines[i18n.language.split('-')[0] as keyof typeof headlines] ?? headlines.en;
@@ -102,7 +144,7 @@ export function Landing() {
         <header>
           <strong><img src="/logo.png" alt=""/>LingRow</strong>
           <nav><a href="#features">{features}</a><a href="#mini-quiz">{words[1]}</a></nav>
-          <div className="lr-tools"><LanguageSwitcher /><Link to="/login">{t('common.signIn')}</Link></div>
+          <div className="lr-tools"><LanguageSwitcher /><SupportMenu /><Link to="/login">{t('common.signIn')}</Link></div>
         </header>
         <main>
           <div className="lr-copy">
@@ -132,7 +174,8 @@ export function Landing() {
         </div>
         <MiniQuiz words={words} />
       </div>
-      <LandingFooter />
+      <StudentReviews />
+      <LandingFooter compact />
     </div>
   </>;
 }
