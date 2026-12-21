@@ -64,7 +64,7 @@ function Lesson({ topic }: { topic: MathTopic }) {
           </Link>
           <div className="min-w-0 flex-1">
             <p className="text-[11px] text-slate-400 truncate">{t('dtm.math.title')}</p>
-            <p className="text-sm font-bold text-white truncate">{topic.n}. {topic.title}</p>
+            <p className="text-sm font-bold text-white truncate" lang="uz">{topic.n}. {topic.title}</p>
           </div>
           {best && <span className="hidden sm:inline text-[11px] text-slate-400">{t('dtm.history.school.best', { c: best.correct, n: best.total })}</span>}
           <span className="text-xs text-slate-400">{t('dtm.history.school.answered', { n: answered, total })}</span>
@@ -75,7 +75,7 @@ function Lesson({ topic }: { topic: MathTopic }) {
             <p className="text-[10px] tracking-[0.25em] text-slate-500 mb-1">
               {t('dtm.history.school.topicN', { n: topic.n }).toUpperCase()}
             </p>
-            <h2 className="text-2xl font-bold text-slate-900 mb-3">{topic.title}</h2>
+            <h2 className="text-2xl font-bold text-slate-900 mb-3" lang="uz">{topic.title}</h2>
             <div className="text-[15.5px] leading-[1.85] text-slate-800">
               {topic.theory.map((b, i) => <Block key={i} b={b} />)}
             </div>
@@ -122,8 +122,8 @@ function Lesson({ topic }: { topic: MathTopic }) {
             )}
 
             <div className="flex justify-between gap-2 text-[12px] pt-1">
-              {prev ? <Link to={`/dtm/math/${prev.n}`} className="text-slate-600 hover:text-slate-900">← {prev.n}. {prev.title}</Link> : <span />}
-              {next && <Link to={`/dtm/math/${next.n}`} className="text-slate-600 hover:text-slate-900 text-right">{next.n}. {next.title} →</Link>}
+              {prev ? <Link lang="uz" to={`/dtm/math/${prev.n}`} className="text-slate-600 hover:text-slate-900">← {prev.n}. {prev.title}</Link> : <span />}
+              {next && <Link lang="uz" to={`/dtm/math/${next.n}`} className="text-slate-600 hover:text-slate-900 text-right">{next.n}. {next.title} →</Link>}
             </div>
           </aside>
         </section>

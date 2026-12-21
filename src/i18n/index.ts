@@ -16,6 +16,9 @@ export type Lang = 'en' | 'uz' | 'ru'
 export const SUPPORTED_LANGS: Lang[] = ['en', 'uz', 'ru']
 const STORAGE_KEY = 'lr-lang'
 
+// Brauzer tarjimasi va ekran o'qigich uchun <html lang> interfeys tiliga mos turadi.
+i18n.on('languageChanged', () => { document.documentElement.lang = getLang() })
+
 void i18n
   .use(LanguageDetector)
   .use(initReactI18next)

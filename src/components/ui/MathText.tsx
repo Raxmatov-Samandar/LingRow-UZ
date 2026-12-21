@@ -21,7 +21,7 @@ export function MathFormula({ children }: { children: string }) {
   )
 }
 
-/** Oddiy matn ichida $formula$ va **qalin** bo'laklar. Kasrlar o'qiladigan bo'lishi uchun to'liq o'lchamda. */
+/** Dars matni (doim o'zbekcha, interfeys tili boshqa bo'lsa ham). Oddiy matn ichida $formula$ va **qalin** bo'laklar. Kasrlar o'qiladigan bo'lishi uchun to'liq o'lchamda. */
 export function MathText({ children }: { children: string }) {
   const parts = useMemo(() => children.split(/(\$[^$]+\$|\*\*[^*]+\*\*)/).filter(Boolean), [children])
   return (
@@ -31,7 +31,7 @@ export function MathText({ children }: { children: string }) {
           return <span key={i} dangerouslySetInnerHTML={{ __html: tex(p.slice(1, -1)) }} />
         }
         if (p.startsWith('**')) return <b key={i}><MathText>{p.slice(2, -2)}</MathText></b>
-        return <span key={i}>{p}</span>
+        return <span key={i} lang="uz">{p}</span>
       })}
     </>
   )

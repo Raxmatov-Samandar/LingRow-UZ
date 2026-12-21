@@ -133,7 +133,7 @@ function MathTopics() {
                 <Link key={topic.id} to={`/dtm/math/${topic.n}`}
                       className="glass-panel flex items-center gap-3 p-3 hover:bg-white/[0.08] active:scale-[0.99] transition">
                   <span className="grid place-items-center w-8 h-8 shrink-0 rounded-lg bg-white/[0.06] text-[13px] font-bold text-cosmic-mint">{topic.n}</span>
-                  <span className="flex-1 text-[13px] leading-snug text-slate-100">{topic.title}</span>
+                  <span className="flex-1 text-[13px] leading-snug text-slate-100" lang="uz">{topic.title}</span>
                   <span className={`shrink-0 text-[11px] font-semibold ${passedOf(best) ? 'text-cosmic-mint' : 'text-slate-400'}`}>
                     {best ? `${best.correct}/${best.total}` : t('dtm.history.school.questionsN', { n: topic.questions.length })}
                   </span>
