@@ -4,9 +4,14 @@ import { Link } from 'react-router-dom';
 import { Quote, Star } from 'lucide-react';
 import { getReview, type PublicReview } from '@/lib/reviews';
 
-// Only explicitly featured public reviews belong on the landing page.
-const ids = Array.from(new Set((String(import.meta.env.VITE_FEATURED_REVIEW_IDS ?? ''))
-  .split(',').map(id => id.trim()).filter(id => /^[a-f0-9-]{36}$/i.test(id)))).slice(0, 12);
+// Only explicitly featured public reviews belong on the landing page. Ids come from /r/:id links;
+// a review hidden or deleted in Dev Panel → Fikrlar drops out of the reel by itself.
+const ids = [
+  'c5f3e80f-1081-4d25-94ce-814ee2ea1ac3',
+  'e1202a38-d9d1-48bd-aa0c-a41a34a5d8fe',
+  'eb3772e4-cf53-4fc1-b15c-2f9a0c823a71',
+  '432ad291-bc16-4c84-ad21-89a3e617e0de',
+];
 
 const headings = { uz: 'O‘quvchilarning fikri', en: 'What students say', ru: 'Отзывы учеников' };
 
@@ -15,11 +20,10 @@ export function StudentReviews() {
   const heading = headings[i18n.language.split('-')[0] as keyof typeof headings] ?? headings.en;
   const { data: cards = [] } = useQuery({
     queryKey: ['featured-reviews', ids],
-    enabled: ids.length > 0,
     queryFn: async () => (await Promise.all(ids.map(id => getReview(id).catch(() => null))))
       .filter((r): r is PublicReview => !!r),
   });
-  // No real featured reviews yet: hide the whole section.
+  // Nothing loaded (or all hidden): no section at all.
   if (!cards.length) return null;
   const row = Array.from({length: Math.ceil(6 / cards.length)}, () => cards).flat();
   return <section className="lr-feedback" aria-labelledby="lr-feedback-title">
