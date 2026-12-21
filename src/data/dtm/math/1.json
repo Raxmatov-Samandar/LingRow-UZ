@@ -1,0 +1,773 @@
+{
+ "section": 1,
+ "topics": [
+  {
+   "id": "math-1",
+   "n": 1,
+   "title": "Natural sonlar ustida arifmetik amallar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Natural sonlar"
+    },
+    {
+     "t": "p",
+     "x": "Sanashda ishlatiladigan $1, 2, 3, 4, \\ldots$ sonlari **natural sonlar** deyiladi. Eng kichik natural son — $1$, eng kattasi esa yo'q. **Nol natural son emas.**"
+    },
+    {
+     "t": "h",
+     "x": "Amallarning tarkibiy qismlari"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Amal",
+      "Yozuvi",
+      "Noma'lumni topish"
+     ],
+     "rows": [
+      [
+       "Qo'shish",
+       "$a+b=c$",
+       "Qo'shiluvchi = yig'indi − ikkinchi qo'shiluvchi"
+      ],
+      [
+       "Ayirish",
+       "$a-b=c$",
+       "Kamayuvchi: $a=c+b$. Ayiriluvchi: $b=a-c$"
+      ],
+      [
+       "Ko'paytirish",
+       "$a\\cdot b=c$",
+       "Ko'paytuvchi = ko'paytma : ikkinchi ko'paytuvchi"
+      ],
+      [
+       "Bo'lish",
+       "$a:b=c$",
+       "Bo'linuvchi: $a=c\\cdot b$. Bo'luvchi: $b=a:c$"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Amallar tartibi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Avval **qavs ichidagi** amallar (ichki qavsdan tashqarisiga qarab).",
+      "Keyin **ko'paytirish va bo'lish** — chapdan o'ngga, qaysi biri oldin kelsa.",
+      "Oxirida **qo'shish va ayirish** — chapdan o'ngga."
+     ]
+    },
+    {
+     "t": "w",
+     "x": "Ko'paytirish bo'lishdan ustun emas! $24:4\\cdot 2=6\\cdot 2=12$. Avval $4\\cdot 2$ ni hisoblash — testlardagi eng ko'p uchraydigan xato."
+    },
+    {
+     "t": "h",
+     "x": "Amallarning xossalari"
+    },
+    {
+     "t": "f",
+     "x": "a+b=b+a, \\qquad a\\cdot b=b\\cdot a"
+    },
+    {
+     "t": "f",
+     "x": "(a+b)+c=a+(b+c), \\qquad (a\\cdot b)\\cdot c=a\\cdot(b\\cdot c)"
+    },
+    {
+     "t": "f",
+     "x": "a\\cdot(b+c)=a\\cdot b+a\\cdot c, \\qquad a\\cdot(b-c)=a\\cdot b-a\\cdot c"
+    },
+    {
+     "t": "p",
+     "x": "Shu xossalar hisobni tezlashtiradi. Yodda tuting: $4\\cdot 25=100$, $8\\cdot 125=1000$, $2\\cdot 5=10$."
+    },
+    {
+     "t": "h",
+     "x": "Nol va bir"
+    },
+    {
+     "t": "p",
+     "x": "$a+0=a$, $a\\cdot 1=a$, $a\\cdot 0=0$, $0:a=0$ (bunda $a\\ne 0$). **Nolga bo'lish mumkin emas.**"
+    },
+    {
+     "t": "h",
+     "x": "Qoldiqli bo'lish"
+    },
+    {
+     "t": "p",
+     "x": "$a$ sonini $b$ ga bo'lganda bo'linma $q$, qoldiq $r$ bo'lsa:"
+    },
+    {
+     "t": "f",
+     "x": "a=b\\cdot q+r, \\qquad 0\\le r<b"
+    },
+    {
+     "t": "p",
+     "x": "Qoldiq har doim bo'luvchidan **kichik**. Masalan, $7$ ga bo'lganda qoldiq ko'pi bilan $6$ bo'ladi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Hisoblang: $48:6\\cdot 2+(35-17):9$",
+     "steps": [
+      "Qavs: $35-17=18$.",
+      "Chapdan o'ngga: $48:6\\cdot 2=8\\cdot 2=16$ va $18:9=2$.",
+      "Yig'indi: $16+2=18$."
+     ],
+     "answer": "$18$"
+    },
+    {
+     "prompt": "Qulay usulda hisoblang: $25\\cdot 37\\cdot 4$",
+     "steps": [
+      "O'rin almashtiramiz: $25\\cdot 37\\cdot 4=(25\\cdot 4)\\cdot 37$.",
+      "$100\\cdot 37=3700$."
+     ],
+     "answer": "$3700$"
+    },
+    {
+     "prompt": "Qulay usulda hisoblang: $68\\cdot 47+68\\cdot 53$",
+     "steps": [
+      "Umumiy ko'paytuvchini qavsdan chiqaramiz: $68\\cdot 47+68\\cdot 53=68\\cdot(47+53)$.",
+      "$68\\cdot 100=6800$."
+     ],
+     "answer": "$6800$"
+    },
+    {
+     "prompt": "Natural son $13$ ga bo'linganda bo'linma $24$, qoldiq $7$ chiqdi. Shu sonni toping.",
+     "steps": [
+      "$a=b\\cdot q+r$ formulasiga qo'yamiz: $13\\cdot 24+7$.",
+      "$13\\cdot 24+7=312+7=319$."
+     ],
+     "answer": "$319$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hisoblang: $36:4\\cdot 3-5$",
+     "options": [
+      "$-2$",
+      "$22$",
+      "$4$",
+      "$32$"
+     ],
+     "answer": 1,
+     "explain": "Chapdan o'ngga: $36:4\\cdot 3-5=9\\cdot 3-5=27-5=22$."
+    },
+    {
+     "prompt": "Hisoblang: $125\\cdot 73\\cdot 8$",
+     "options": [
+      "$73\\,000$",
+      "$7300$",
+      "$72\\,000$",
+      "$730\\,000$"
+     ],
+     "answer": 0,
+     "explain": "$125\\cdot 8=1000$, demak $1000\\cdot 73=73\\,000$."
+    },
+    {
+     "prompt": "Hisoblang: $84\\cdot 39-84\\cdot 29$",
+     "options": [
+      "$84$",
+      "$740$",
+      "$840$",
+      "$8400$"
+     ],
+     "answer": 2,
+     "explain": "$84\\cdot(39-29)=84\\cdot 10=840$."
+    },
+    {
+     "prompt": "Hisoblang: $(420-180:6):13$",
+     "options": [
+      "$3$",
+      "$29$",
+      "$40$",
+      "$30$"
+     ],
+     "answer": 3,
+     "explain": "Qavs ichida avval bo'lish: $180:6=30$, $420-30=390$. So'ng $390:13=30$."
+    },
+    {
+     "prompt": "Natural son $17$ ga bo'linganda bo'linma $15$, qoldiq $9$ chiqdi. Shu sonni toping.",
+     "options": [
+      "$152$",
+      "$246$",
+      "$264$",
+      "$255$"
+     ],
+     "answer": 2,
+     "explain": "$17\\cdot 15+9=255+9=264$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $650-x=287$",
+     "options": [
+      "$373$",
+      "$463$",
+      "$363$",
+      "$937$"
+     ],
+     "answer": 2,
+     "explain": "Noma'lum ayiriluvchi: $650-287=363$."
+    },
+    {
+     "prompt": "$7$ ga bo'linganda bo'linmasi $12$ ga teng bo'ladigan eng katta natural sonni toping.",
+     "options": [
+      "$90$",
+      "$84$",
+      "$89$",
+      "$91$"
+     ],
+     "answer": 0,
+     "explain": "Qoldiq eng katta bo'lishi kerak: $7$ ga bo'lganda u $6$ ga teng. $7\\cdot 12+6=90$."
+    },
+    {
+     "prompt": "Hisoblang: $900:[75-5\\cdot(23-12)]\\cdot 2$",
+     "options": [
+      "$22{,}5$",
+      "$90$",
+      "$45$",
+      "$180$"
+     ],
+     "answer": 1,
+     "explain": "$23-12=11$; $75-5\\cdot 11=20$; $900:20\\cdot 2=45\\cdot 2=90$."
+    },
+    {
+     "prompt": "Kitob $320$ sahifadan iborat. Nodira $4$ kun davomida kuniga $35$ sahifadan o'qidi, qolganini $6$ kunda teng bo'lib o'qib tugatdi. U keyingi kunlarda kuniga necha sahifadan o'qigan?",
+     "options": [
+      "$30$",
+      "$18$",
+      "$36$",
+      "$45$"
+     ],
+     "answer": 0,
+     "explain": "$35\\cdot 4=140$ sahifa o'qilgan, $320-140=180$ qolgan. $180:6=30$."
+    },
+    {
+     "prompt": "Uchta ketma-ket natural sonning yig'indisi $246$ ga teng. Shu sonlarning eng kattasini toping.",
+     "options": [
+      "$81$",
+      "$82$",
+      "$84$",
+      "$83$"
+     ],
+     "answer": 3,
+     "explain": "O'rtancha son: $246:3=82$. Sonlar: $81, 82, 83$. Eng kattasi $83$."
+    }
+   ]
+  },
+  {
+   "id": "math-2",
+   "n": 2,
+   "title": "Bo'linish alomatlari. Tub ko'paytuvchilar. EKUB va EKUK",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Bo'luvchi va karrali"
+    },
+    {
+     "t": "p",
+     "x": "$a$ soni $b$ ga qoldiqsiz bo'linsa, $b$ — $a$ ning **bo'luvchisi**, $a$ esa $b$ ning **karralisi** deyiladi. Masalan, $24:6=4$: $6$ — $24$ ning bo'luvchisi, $24$ — $6$ ning karralisi."
+    },
+    {
+     "t": "h",
+     "x": "Bo'linish alomatlari"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Songa",
+      "Qachon bo'linadi"
+     ],
+     "rows": [
+      [
+       "$2$",
+       "Oxirgi raqami juft: $0, 2, 4, 6, 8$"
+      ],
+      [
+       "$3$",
+       "Raqamlari yig'indisi $3$ ga bo'linadi"
+      ],
+      [
+       "$4$",
+       "Oxirgi ikki raqamidan tuzilgan son $4$ ga bo'linadi (yoki $00$)"
+      ],
+      [
+       "$5$",
+       "Oxirgi raqami $0$ yoki $5$"
+      ],
+      [
+       "$8$",
+       "Oxirgi uch raqamidan tuzilgan son $8$ ga bo'linadi (yoki $000$)"
+      ],
+      [
+       "$9$",
+       "Raqamlari yig'indisi $9$ ga bo'linadi"
+      ],
+      [
+       "$10$",
+       "Oxirgi raqami $0$"
+      ],
+      [
+       "$11$",
+       "Toq va juft o'rindagi raqamlar yig'indilarining ayirmasi $11$ ga bo'linadi yoki $0$ ga teng"
+      ],
+      [
+       "$25$",
+       "Oxiri $00$, $25$, $50$ yoki $75$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Boshqa sonlar uchun uni **o'zaro tub** ko'paytuvchilarga ajratamiz: $6=2\\cdot 3$, $12=3\\cdot 4$, $15=3\\cdot 5$, $18=2\\cdot 9$, $36=4\\cdot 9$, $45=5\\cdot 9$. Son ikkala ko'paytuvchiga ham bo'linsa, ko'paytmaga ham bo'linadi."
+    },
+    {
+     "t": "w",
+     "x": "$12$ uchun $2$ va $6$ ni tekshirish yetarli emas, chunki ular o'zaro tub emas: $18$ soni $2$ ga ham, $6$ ga ham bo'linadi, lekin $12$ ga bo'linmaydi."
+    },
+    {
+     "t": "p",
+     "x": "Raqamlar yig'indisi **qoldiqni** ham beradi: sonni $9$ ga (yoki $3$ ga) bo'lgandagi qoldiq raqamlari yig'indisini bo'lgandagi qoldiqqa teng."
+    },
+    {
+     "t": "h",
+     "x": "Tub va murakkab sonlar"
+    },
+    {
+     "t": "p",
+     "x": "Faqat ikkita bo'luvchisi ($1$ va o'zi) bor son — **tub son**. Bo'luvchisi ikkitadan ko'p bo'lsa — **murakkab son**. $1$ tub ham, murakkab ham emas. $2$ — yagona juft tub son."
+    },
+    {
+     "t": "p",
+     "x": "$50$ gacha tub sonlar: $2$, $3$, $5$, $7$, $11$, $13$, $17$, $19$, $23$, $29$, $31$, $37$, $41$, $43$, $47$."
+    },
+    {
+     "t": "h",
+     "x": "Tub ko'paytuvchilarga ajratish va bo'luvchilar soni"
+    },
+    {
+     "t": "p",
+     "x": "Har bir murakkab son tub sonlar ko'paytmasi shaklida yoziladi: $360=2^3\\cdot 3^2\\cdot 5$. Agar $n=p^a\\cdot q^b\\cdot r^c$ bo'lsa ($p, q, r$ — turli tub sonlar), uning natural bo'luvchilari soni:"
+    },
+    {
+     "t": "f",
+     "x": "(a+1)(b+1)(c+1)"
+    },
+    {
+     "t": "h",
+     "x": "EKUB va EKUK"
+    },
+    {
+     "t": "l",
+     "items": [
+      "**EKUB** (eng katta umumiy bo'luvchi) — umumiy tub ko'paytuvchilarni **kichik** darajasi bilan olib ko'paytiramiz.",
+      "**EKUK** (eng kichik umumiy karrali) — uchragan barcha tub ko'paytuvchilarni **katta** darajasi bilan olib ko'paytiramiz."
+     ]
+    },
+    {
+     "t": "f",
+     "x": "\\text{EKUB}(a,b)\\cdot \\text{EKUK}(a,b)=a\\cdot b"
+    },
+    {
+     "t": "p",
+     "x": "$\\text{EKUB}(a,b)=1$ bo'lsa, $a$ va $b$ **o'zaro tub** sonlar deyiladi. Masalan, $8$ va $15$ — ikkalasi ham murakkab, lekin o'zaro tub."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$3{*}58$ soni $9$ ga bo'linishi uchun yulduzcha o'rniga qaysi raqam qo'yiladi?",
+     "steps": [
+      "Ma'lum raqamlar yig'indisi: $3+5+8=16$.",
+      "$16$ dan keyingi $9$ ga karrali son — $18$. $18-16=2$.",
+      "Tekshiramiz: $3258:9=362$."
+     ],
+     "answer": "$2$"
+    },
+    {
+     "prompt": "$504$ sonining nechta natural bo'luvchisi bor?",
+     "steps": [
+      "Tub ko'paytuvchilarga ajratamiz: $504=2^3\\cdot 3^2\\cdot 7$.",
+      "Darajalarga bittadan qo'shib ko'paytiramiz: $(3+1)\\cdot(2+1)\\cdot(1+1)=24$."
+     ],
+     "answer": "$24$ ta"
+    },
+    {
+     "prompt": "$84$ va $126$ sonlarining EKUB va EKUK ini toping.",
+     "steps": [
+      "$84=2^2\\cdot 3\\cdot 7$ va $126=2\\cdot 3^2\\cdot 7$.",
+      "EKUB — kichik darajalar: $2\\cdot 3\\cdot 7=42$.",
+      "EKUK — katta darajalar: $2^2\\cdot 3^2\\cdot 7=252$.",
+      "Tekshiramiz: $42\\cdot 252=84\\cdot 126$."
+     ],
+     "answer": "EKUB $=42$, EKUK $=252$"
+    },
+    {
+     "prompt": "$7583$ ni $9$ ga bo'lgandagi qoldiqni toping.",
+     "steps": [
+      "Raqamlar yig'indisi: $7+5+8+3=23$.",
+      "$23=9\\cdot 2+5$, demak qoldiq $5$."
+     ],
+     "answer": "$5$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Quyidagi sonlardan qaysi biri $3$ ga bo'linadi, lekin $9$ ga bo'linmaydi?",
+     "options": [
+      "$5274$",
+      "$7124$",
+      "$8361$",
+      "$4152$"
+     ],
+     "answer": 3,
+     "explain": "$4+1+5+2=12$: $3$ ga bo'linadi, $9$ ga bo'linmaydi. $5274$ va $8361$ da yig'indi $18$ (ikkalasiga bo'linadi), $7124$ da $14$ (hech biriga bo'linmaydi)."
+    },
+    {
+     "prompt": "$63{*}41$ soni $9$ ga bo'linishi uchun yulduzcha o'rniga qaysi raqam qo'yiladi?",
+     "options": [
+      "$3$",
+      "$5$",
+      "$4$",
+      "$6$"
+     ],
+     "answer": 2,
+     "explain": "$6+3+4+1=14$. $18-14=4$."
+    },
+    {
+     "prompt": "$30$ dan $50$ gacha nechta tub son bor?",
+     "options": [
+      "$4$",
+      "$6$",
+      "$5$",
+      "$7$"
+     ],
+     "answer": 2,
+     "explain": "Ular: $31, 37, 41, 43, 47$ — jami $5$ ta."
+    },
+    {
+     "prompt": "$720$ sonining nechta natural bo'luvchisi bor?",
+     "options": [
+      "$30$",
+      "$8$",
+      "$24$",
+      "$32$"
+     ],
+     "answer": 0,
+     "explain": "$720=2^4\\cdot 3^2\\cdot 5$, demak $(4+1)\\cdot(2+1)\\cdot(1+1)=30$."
+    },
+    {
+     "prompt": "$\\text{EKUB}(180, 252)$ ni toping.",
+     "options": [
+      "$12$",
+      "$18$",
+      "$72$",
+      "$36$"
+     ],
+     "answer": 3,
+     "explain": "$180=2^2\\cdot 3^2\\cdot 5$ va $252=2^2\\cdot 3^2\\cdot 7$. Umumiy qismi: $2^2\\cdot 3^2=36$."
+    },
+    {
+     "prompt": "$\\text{EKUK}(24, 36, 40)$ ni toping.",
+     "options": [
+      "$120$",
+      "$360$",
+      "$240$",
+      "$720$"
+     ],
+     "answer": 1,
+     "explain": "$24=2^3\\cdot 3$, $36=2^2\\cdot 3^2$, $40=2^3\\cdot 5$. Katta darajalar: $2^3\\cdot 3^2\\cdot 5=360$."
+    },
+    {
+     "prompt": "Qaysi juftlik o'zaro tub sonlardan iborat?",
+     "options": [
+      "$(21; 49)$",
+      "$(35; 48)$",
+      "$(26; 39)$",
+      "$(34; 51)$"
+     ],
+     "answer": 1,
+     "explain": "$35=5\\cdot 7$ va $48=2^4\\cdot 3$ — umumiy ko'paytuvchi yo'q. Qolganlarida umumiy bo'luvchi bor: mos ravishda $7$, $13$ va $17$."
+    },
+    {
+     "prompt": "$84\\,352$ ni $25$ ga bo'lgandagi qoldiqni toping.",
+     "options": [
+      "$2$",
+      "$7$",
+      "$12$",
+      "$22$"
+     ],
+     "answer": 0,
+     "explain": "$100$ soni $25$ ga bo'linadi, shuning uchun faqat oxirgi ikki raqam muhim: $52=25\\cdot 2+2$. Qoldiq $2$."
+    },
+    {
+     "prompt": "Bekatdan birinchi avtobus har $18$ daqiqada, ikkinchisi har $24$ daqiqada jo'naydi. Ular soat $8{:}00$ da birga jo'nadi. Keyingi safar soat nechada birga jo'naydi?",
+     "options": [
+      "$8{:}42$",
+      "$9{:}00$",
+      "$9{:}24$",
+      "$9{:}12$"
+     ],
+     "answer": 3,
+     "explain": "$18=2\\cdot 3^2$, $24=2^3\\cdot 3$, EKUK: $2^3\\cdot 3^2=72$ daqiqa, ya'ni $1$ soat $12$ daqiqa. Javob: $9{:}12$."
+    },
+    {
+     "prompt": "Ikki natural sonning ko'paytmasi $2160$, EKUB i $12$ ga teng. Ularning EKUK ini toping.",
+     "options": [
+      "$180$",
+      "$168$",
+      "$216$",
+      "$360$"
+     ],
+     "answer": 0,
+     "explain": "EKUB va EKUK ko'paytmasi sonlar ko'paytmasiga teng: $2160:12=180$. (Masalan, $36$ va $60$.)"
+    }
+   ]
+  },
+  {
+   "id": "math-3",
+   "n": 3,
+   "title": "Oddiy kasrlar ustida amallar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Kasr nima"
+    },
+    {
+     "t": "p",
+     "x": "$\\frac{a}{b}$ yozuvida $b$ — **maxraj** (butun nechta teng bo'lakka bo'lingan), $a$ — **surat** (shundan nechta bo'lak olingan). Kasr chizig'i — bo'lish belgisi: $\\frac{a}{b}=a:b$, $b\\ne 0$."
+    },
+    {
+     "t": "p",
+     "x": "Surati maxrajidan kichik kasr — **to'g'ri kasr**, aks holda — **noto'g'ri kasr**. Noto'g'ri kasrdan butun qismini ajratsak, **aralash son** chiqadi:"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{17}{5}=3\\frac{2}{5}, \\qquad 3\\frac{2}{5}=\\frac{3\\cdot 5+2}{5}=\\frac{17}{5}"
+    },
+    {
+     "t": "h",
+     "x": "Asosiy xossa va qisqartirish"
+    },
+    {
+     "t": "p",
+     "x": "Surat va maxrajni bir xil ($0$ dan farqli) songa ko'paytirsak yoki bo'lsak, kasr qiymati o'zgarmaydi. To'liq qisqartirish uchun ikkalasini EKUB iga bo'lamiz: $\\frac{18}{24}=\\frac{3}{4}$ (EKUB $=6$)."
+    },
+    {
+     "t": "h",
+     "x": "Qo'shish va ayirish"
+    },
+    {
+     "t": "p",
+     "x": "Kasrlarni **umumiy maxrajga** keltiramiz (eng qulayi — maxrajlar EKUK i), so'ng faqat suratlar bilan ishlaymiz:"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{a}{c}+\\frac{b}{c}=\\frac{a+b}{c}, \\qquad \\frac{a}{c}-\\frac{b}{c}=\\frac{a-b}{c}"
+    },
+    {
+     "t": "w",
+     "x": "Maxrajlar hech qachon qo'shilmaydi: $\\frac{1}{2}+\\frac{1}{3}=\\frac{5}{6}$, $\\frac{2}{5}$ emas."
+    },
+    {
+     "t": "h",
+     "x": "Ko'paytirish va bo'lish"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{a\\cdot c}{b\\cdot d}, \\qquad \\frac{a}{b}:\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}"
+    },
+    {
+     "t": "p",
+     "x": "Bo'lishda ikkinchi kasr ag'dariladi. **Aralash sonlarni ko'paytirish va bo'lishdan oldin albatta noto'g'ri kasrga aylantiring.** Ko'paytirishdan oldin qisqartirib olsangiz, sonlar kichik bo'ladi."
+    },
+    {
+     "t": "h",
+     "x": "Kasrlarni taqqoslash"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Maxrajlari teng bo'lsa, surati kattasi katta: $\\frac{5}{9}>\\frac{4}{9}$.",
+      "Suratlari teng bo'lsa, maxraji **kichigi** katta: $\\frac{3}{5}>\\frac{3}{7}$.",
+      "Boshqa holatda umumiy maxrajga keltiramiz."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Sonning qismi"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Savol",
+      "Amal",
+      "Misol"
+     ],
+     "rows": [
+      [
+       "Sonning qismini topish",
+       "Songa **ko'paytiramiz**",
+       "$60$ ning $\\frac{2}{3}$ qismi: $60\\cdot\\frac{2}{3}=40$"
+      ],
+      [
+       "Qismi bo'yicha sonni topish",
+       "Kasrga **bo'lamiz**",
+       "$\\frac{2}{3}$ qismi $40$ bo'lgan son: $40:\\frac{2}{3}=60$"
+      ]
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Hisoblang: $\\frac{5}{12}+\\frac{7}{18}$",
+     "steps": [
+      "$12$ va $18$ ning EKUK i — $36$.",
+      "$\\frac{5}{12}=\\frac{15}{36}$ va $\\frac{7}{18}=\\frac{14}{36}$.",
+      "$\\frac{15}{36}+\\frac{14}{36}=\\frac{29}{36}$."
+     ],
+     "answer": "$\\frac{29}{36}$"
+    },
+    {
+     "prompt": "Hisoblang: $3\\frac{1}{4}-1\\frac{5}{6}$",
+     "steps": [
+      "Noto'g'ri kasrga aylantiramiz: $3\\frac{1}{4}=\\frac{13}{4}$, $1\\frac{5}{6}=\\frac{11}{6}$.",
+      "Umumiy maxraj $12$: $\\frac{13}{4}-\\frac{11}{6}=\\frac{39}{12}-\\frac{22}{12}=\\frac{17}{12}$.",
+      "Butun qismini ajratamiz: $\\frac{17}{12}=1\\frac{5}{12}$."
+     ],
+     "answer": "$1\\frac{5}{12}$"
+    },
+    {
+     "prompt": "Hisoblang: $\\left(2\\frac{1}{3}:1\\frac{5}{9}-\\frac{3}{4}\\right)\\cdot\\frac{8}{9}$",
+     "steps": [
+      "Bo'lish: $2\\frac{1}{3}:1\\frac{5}{9}=\\frac{7}{3}:\\frac{14}{9}=\\frac{7}{3}\\cdot\\frac{9}{14}=\\frac{3}{2}$.",
+      "Ayirish: $\\frac{3}{2}-\\frac{3}{4}=\\frac{3}{4}$.",
+      "Ko'paytirish: $\\frac{3}{4}\\cdot\\frac{8}{9}=\\frac{2}{3}$."
+     ],
+     "answer": "$\\frac{2}{3}$"
+    },
+    {
+     "prompt": "Sonning $\\frac{3}{7}$ qismi $45$ ga teng. Shu sonni toping.",
+     "steps": [
+      "Qismi ma'lum, son noma'lum — kasrga bo'lamiz.",
+      "$45:\\frac{3}{7}=45\\cdot\\frac{7}{3}=105$."
+     ],
+     "answer": "$105$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Kasrni qisqartiring: $\\frac{84}{126}$",
+     "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{7}$",
+      "$\\frac{6}{7}$",
+      "$\\frac{2}{3}$"
+     ],
+     "answer": 3,
+     "explain": "EKUB $=42$: $\\frac{84}{126}=\\frac{84:42}{126:42}=\\frac{2}{3}$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{7}{15}+\\frac{3}{10}$",
+     "options": [
+      "$\\frac{2}{5}$",
+      "$\\frac{23}{30}$",
+      "$\\frac{7}{10}$",
+      "$\\frac{5}{6}$"
+     ],
+     "answer": 1,
+     "explain": "Umumiy maxraj $30$: $\\frac{14}{30}+\\frac{9}{30}=\\frac{23}{30}$."
+    },
+    {
+     "prompt": "Hisoblang: $5\\frac{1}{8}-2\\frac{5}{6}$",
+     "options": [
+      "$2\\frac{7}{24}$",
+      "$2\\frac{1}{2}$",
+      "$2\\frac{17}{24}$",
+      "$3\\frac{7}{24}$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{41}{8}-\\frac{17}{6}=\\frac{123}{24}-\\frac{68}{24}=\\frac{55}{24}=2\\frac{7}{24}$."
+    },
+    {
+     "prompt": "Hisoblang: $2\\frac{2}{5}\\cdot 1\\frac{7}{8}$",
+     "options": [
+      "$2\\frac{7}{20}$",
+      "$3\\frac{1}{2}$",
+      "$4\\frac{1}{2}$",
+      "$4\\frac{1}{4}$"
+     ],
+     "answer": 2,
+     "explain": "$\\frac{12}{5}\\cdot\\frac{15}{8}=\\frac{9}{2}=4\\frac{1}{2}$. Butun va kasr qismlarni alohida ko'paytirish — xato."
+    },
+    {
+     "prompt": "Hisoblang: $3\\frac{1}{3}:2\\frac{2}{9}$",
+     "options": [
+      "$1\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$1\\frac{1}{3}$",
+      "$2\\frac{1}{2}$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{10}{3}:\\frac{20}{9}=\\frac{10}{3}\\cdot\\frac{9}{20}=\\frac{3}{2}=1\\frac{1}{2}$."
+    },
+    {
+     "prompt": "Quyidagi kasrlardan eng kattasini toping.",
+     "options": [
+      "$\\frac{5}{8}$",
+      "$\\frac{7}{12}$",
+      "$\\frac{11}{18}$",
+      "$\\frac{2}{3}$"
+     ],
+     "answer": 3,
+     "explain": "Umumiy maxraj $72$: $\\frac{2}{3}=\\frac{48}{72}$, $\\frac{5}{8}=\\frac{45}{72}$, $\\frac{7}{12}=\\frac{42}{72}$, $\\frac{11}{18}=\\frac{44}{72}$."
+    },
+    {
+     "prompt": "$240$ ning $\\frac{5}{8}$ qismini toping.",
+     "options": [
+      "$90$",
+      "$160$",
+      "$150$",
+      "$384$"
+     ],
+     "answer": 2,
+     "explain": "Qismini topish — ko'paytirish: $240\\cdot\\frac{5}{8}=150$."
+    },
+    {
+     "prompt": "Sonning $\\frac{4}{9}$ qismi $36$ ga teng. Shu sonni toping.",
+     "options": [
+      "$16$",
+      "$81$",
+      "$45$",
+      "$72$"
+     ],
+     "answer": 1,
+     "explain": "Sonning o'zini topish — bo'lish: $36:\\frac{4}{9}=36\\cdot\\frac{9}{4}=81$."
+    },
+    {
+     "prompt": "Hisoblang: $\\left(1\\frac{1}{2}+\\frac{2}{3}\\right):3\\frac{1}{4}+\\frac{1}{6}$",
+     "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{5}{6}$",
+      "$1\\frac{1}{6}$"
+     ],
+     "answer": 2,
+     "explain": "$\\frac{3}{2}+\\frac{2}{3}=\\frac{13}{6}$; $\\frac{13}{6}:\\frac{13}{4}=\\frac{2}{3}$; $\\frac{2}{3}+\\frac{1}{6}=\\frac{5}{6}$."
+    },
+    {
+     "prompt": "Baxtiyor pulining $\\frac{1}{3}$ qismiga kitob, **qolganining** $\\frac{1}{4}$ qismiga daftar oldi. Shundan so'ng unda $45\\,000$ so'm qoldi. Dastlab necha so'm bor edi?",
+     "options": [
+      "$60\\,000$",
+      "$108\\,000$",
+      "$135\\,000$",
+      "$90\\,000$"
+     ],
+     "answer": 3,
+     "explain": "Kitobdan keyin $\\frac{2}{3}$ qismi qoladi, daftardan keyin uning $\\frac{3}{4}$ qismi: $\\frac{2}{3}\\cdot\\frac{3}{4}=\\frac{1}{2}$. Demak $45\\,000:\\frac{1}{2}=90\\,000$."
+    }
+   ]
+  }
+ ]
+}

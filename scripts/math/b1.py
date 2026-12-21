@@ -1,0 +1,210 @@
+# 1-bo'lim. Mavzular tartibi "Usmonov matematika" mundarijasidan; matn, misol va testlar LingRow uchun yozilgan.
+# Formulalar $...$ ichida (LaTeX): bo'lish — ":", aralash son — 2\frac{1}{3}, minglik — 45\,000, o'nli vergul — 2{,}5.
+# Test: Q(savol, to'g'ri javob, [3 ta noto'g'ri], yechim, tekshiruv). Tekshiruv — javobni mustaqil hisoblaydigan funksiya.
+from fractions import Fraction as F
+from math import gcd, lcm
+from mathlib import *
+
+def primes(a, b): return [n for n in range(max(a, 2), b + 1) if all(n % d for d in range(2, int(n**.5) + 1))]
+def ndiv(n): return sum(n % d == 0 for d in range(1, n + 1))
+
+T1 = topic(1, "Natural sonlar ustida arifmetik amallar", [
+  H("Natural sonlar"),
+  P("Sanashda ishlatiladigan $1, 2, 3, 4, \\ldots$ sonlari **natural sonlar** deyiladi. Eng kichik natural son — $1$, eng kattasi esa yo'q. **Nol natural son emas.**"),
+  H("Amallarning tarkibiy qismlari"),
+  TB(["Amal", "Yozuvi", "Noma'lumni topish"], [
+    ["Qo'shish", "$a+b=c$", "Qo'shiluvchi = yig'indi − ikkinchi qo'shiluvchi"],
+    ["Ayirish", "$a-b=c$", "Kamayuvchi: $a=c+b$. Ayiriluvchi: $b=a-c$"],
+    ["Ko'paytirish", "$a\\cdot b=c$", "Ko'paytuvchi = ko'paytma : ikkinchi ko'paytuvchi"],
+    ["Bo'lish", "$a:b=c$", "Bo'linuvchi: $a=c\\cdot b$. Bo'luvchi: $b=a:c$"],
+  ]),
+  H("Amallar tartibi"),
+  L(["Avval **qavs ichidagi** amallar (ichki qavsdan tashqarisiga qarab).",
+     "Keyin **ko'paytirish va bo'lish** — chapdan o'ngga, qaysi biri oldin kelsa.",
+     "Oxirida **qo'shish va ayirish** — chapdan o'ngga."]),
+  W("Ko'paytirish bo'lishdan ustun emas! $24:4\\cdot 2=6\\cdot 2=12$. Avval $4\\cdot 2$ ni hisoblash — testlardagi eng ko'p uchraydigan xato."),
+  H("Amallarning xossalari"),
+  FM("a+b=b+a, \\qquad a\\cdot b=b\\cdot a"),
+  FM("(a+b)+c=a+(b+c), \\qquad (a\\cdot b)\\cdot c=a\\cdot(b\\cdot c)"),
+  FM("a\\cdot(b+c)=a\\cdot b+a\\cdot c, \\qquad a\\cdot(b-c)=a\\cdot b-a\\cdot c"),
+  P("Shu xossalar hisobni tezlashtiradi. Yodda tuting: $4\\cdot 25=100$, $8\\cdot 125=1000$, $2\\cdot 5=10$."),
+  H("Nol va bir"),
+  P("$a+0=a$, $a\\cdot 1=a$, $a\\cdot 0=0$, $0:a=0$ (bunda $a\\ne 0$). **Nolga bo'lish mumkin emas.**"),
+  H("Qoldiqli bo'lish"),
+  P("$a$ sonini $b$ ga bo'lganda bo'linma $q$, qoldiq $r$ bo'lsa:"),
+  FM("a=b\\cdot q+r, \\qquad 0\\le r<b"),
+  P("Qoldiq har doim bo'luvchidan **kichik**. Masalan, $7$ ga bo'lganda qoldiq ko'pi bilan $6$ bo'ladi."),
+], [
+  EX("Hisoblang: $48:6\\cdot 2+(35-17):9$", [
+     "Qavs: $35-17=18$.",
+     "Chapdan o'ngga: $48:6\\cdot 2=8\\cdot 2=16$ va $18:9=2$.",
+     "Yig'indi: $16+2=18$."], "$18$"),
+  EX("Qulay usulda hisoblang: $25\\cdot 37\\cdot 4$", [
+     "O'rin almashtiramiz: $25\\cdot 37\\cdot 4=(25\\cdot 4)\\cdot 37$.",
+     "$100\\cdot 37=3700$."], "$3700$"),
+  EX("Qulay usulda hisoblang: $68\\cdot 47+68\\cdot 53$", [
+     "Umumiy ko'paytuvchini qavsdan chiqaramiz: $68\\cdot 47+68\\cdot 53=68\\cdot(47+53)$.",
+     "$68\\cdot 100=6800$."], "$6800$"),
+  EX("Natural son $13$ ga bo'linganda bo'linma $24$, qoldiq $7$ chiqdi. Shu sonni toping.", [
+     "$a=b\\cdot q+r$ formulasiga qo'yamiz: $13\\cdot 24+7$.",
+     "$13\\cdot 24+7=312+7=319$."], "$319$"),
+], [
+  Q("Hisoblang: $36:4\\cdot 3-5$", "$22$", ["$-2$", "$4$", "$32$"],
+    "Chapdan o'ngga: $36:4\\cdot 3-5=9\\cdot 3-5=27-5=22$.", lambda: 36//4*3-5),
+  Q("Hisoblang: $125\\cdot 73\\cdot 8$", "$73\\,000$", ["$7300$", "$72\\,000$", "$730\\,000$"],
+    "$125\\cdot 8=1000$, demak $1000\\cdot 73=73\\,000$.", lambda: 125*73*8),
+  Q("Hisoblang: $84\\cdot 39-84\\cdot 29$", "$840$", ["$84$", "$740$", "$8400$"],
+    "$84\\cdot(39-29)=84\\cdot 10=840$.", lambda: 84*39-84*29),
+  Q("Hisoblang: $(420-180:6):13$", "$30$", ["$3$", "$29$", "$40$"],
+    "Qavs ichida avval bo'lish: $180:6=30$, $420-30=390$. So'ng $390:13=30$.", lambda: F(420-180//6, 13)),
+  Q("Natural son $17$ ga bo'linganda bo'linma $15$, qoldiq $9$ chiqdi. Shu sonni toping.", "$264$", ["$152$", "$246$", "$255$"],
+    "$17\\cdot 15+9=255+9=264$.", lambda: only(n for n in range(1, 2000) if n//17 == 15 and n % 17 == 9)),
+  Q("Tenglamani yeching: $650-x=287$", "$363$", ["$373$", "$463$", "$937$"],
+    "Noma'lum ayiriluvchi: $650-287=363$.", lambda: only(x for x in range(2000) if 650-x == 287)),
+  Q("$7$ ga bo'linganda bo'linmasi $12$ ga teng bo'ladigan eng katta natural sonni toping.", "$90$", ["$84$", "$89$", "$91$"],
+    "Qoldiq eng katta bo'lishi kerak: $7$ ga bo'lganda u $6$ ga teng. $7\\cdot 12+6=90$.", lambda: max(n for n in range(1, 999) if n//7 == 12)),
+  Q("Hisoblang: $900:[75-5\\cdot(23-12)]\\cdot 2$", "$90$", ["$22{,}5$", "$45$", "$180$"],
+    "$23-12=11$; $75-5\\cdot 11=20$; $900:20\\cdot 2=45\\cdot 2=90$.", lambda: F(900, 75-5*(23-12))*2),
+  Q("Kitob $320$ sahifadan iborat. Nodira $4$ kun davomida kuniga $35$ sahifadan o'qidi, qolganini $6$ kunda teng bo'lib o'qib tugatdi. U keyingi kunlarda kuniga necha sahifadan o'qigan?", "$30$", ["$18$", "$36$", "$45$"],
+    "$35\\cdot 4=140$ sahifa o'qilgan, $320-140=180$ qolgan. $180:6=30$.", lambda: F(320-4*35, 6)),
+  Q("Uchta ketma-ket natural sonning yig'indisi $246$ ga teng. Shu sonlarning eng kattasini toping.", "$83$", ["$81$", "$82$", "$84$"],
+    "O'rtancha son: $246:3=82$. Sonlar: $81, 82, 83$. Eng kattasi $83$.", lambda: only(n for n in range(3, 999) if 3*n-3 == 246)),
+])
+
+T2 = topic(2, "Bo'linish alomatlari. Tub ko'paytuvchilar. EKUB va EKUK", [
+  H("Bo'luvchi va karrali"),
+  P("$a$ soni $b$ ga qoldiqsiz bo'linsa, $b$ — $a$ ning **bo'luvchisi**, $a$ esa $b$ ning **karralisi** deyiladi. Masalan, $24:6=4$: $6$ — $24$ ning bo'luvchisi, $24$ — $6$ ning karralisi."),
+  H("Bo'linish alomatlari"),
+  TB(["Songa", "Qachon bo'linadi"], [
+    ["$2$", "Oxirgi raqami juft: $0, 2, 4, 6, 8$"],
+    ["$3$", "Raqamlari yig'indisi $3$ ga bo'linadi"],
+    ["$4$", "Oxirgi ikki raqamidan tuzilgan son $4$ ga bo'linadi (yoki $00$)"],
+    ["$5$", "Oxirgi raqami $0$ yoki $5$"],
+    ["$8$", "Oxirgi uch raqamidan tuzilgan son $8$ ga bo'linadi (yoki $000$)"],
+    ["$9$", "Raqamlari yig'indisi $9$ ga bo'linadi"],
+    ["$10$", "Oxirgi raqami $0$"],
+    ["$11$", "Toq va juft o'rindagi raqamlar yig'indilarining ayirmasi $11$ ga bo'linadi yoki $0$ ga teng"],
+    ["$25$", "Oxiri $00$, $25$, $50$ yoki $75$"],
+  ]),
+  P("Boshqa sonlar uchun uni **o'zaro tub** ko'paytuvchilarga ajratamiz: $6=2\\cdot 3$, $12=3\\cdot 4$, $15=3\\cdot 5$, $18=2\\cdot 9$, $36=4\\cdot 9$, $45=5\\cdot 9$. Son ikkala ko'paytuvchiga ham bo'linsa, ko'paytmaga ham bo'linadi."),
+  W("$12$ uchun $2$ va $6$ ni tekshirish yetarli emas, chunki ular o'zaro tub emas: $18$ soni $2$ ga ham, $6$ ga ham bo'linadi, lekin $12$ ga bo'linmaydi."),
+  P("Raqamlar yig'indisi **qoldiqni** ham beradi: sonni $9$ ga (yoki $3$ ga) bo'lgandagi qoldiq raqamlari yig'indisini bo'lgandagi qoldiqqa teng."),
+  H("Tub va murakkab sonlar"),
+  P("Faqat ikkita bo'luvchisi ($1$ va o'zi) bor son — **tub son**. Bo'luvchisi ikkitadan ko'p bo'lsa — **murakkab son**. $1$ tub ham, murakkab ham emas. $2$ — yagona juft tub son."),
+  P("$50$ gacha tub sonlar: $2$, $3$, $5$, $7$, $11$, $13$, $17$, $19$, $23$, $29$, $31$, $37$, $41$, $43$, $47$."),
+  H("Tub ko'paytuvchilarga ajratish va bo'luvchilar soni"),
+  P("Har bir murakkab son tub sonlar ko'paytmasi shaklida yoziladi: $360=2^3\\cdot 3^2\\cdot 5$. Agar $n=p^a\\cdot q^b\\cdot r^c$ bo'lsa ($p, q, r$ — turli tub sonlar), uning natural bo'luvchilari soni:"),
+  FM("(a+1)(b+1)(c+1)"),
+  H("EKUB va EKUK"),
+  L(["**EKUB** (eng katta umumiy bo'luvchi) — umumiy tub ko'paytuvchilarni **kichik** darajasi bilan olib ko'paytiramiz.",
+     "**EKUK** (eng kichik umumiy karrali) — uchragan barcha tub ko'paytuvchilarni **katta** darajasi bilan olib ko'paytiramiz."]),
+  FM("\\text{EKUB}(a,b)\\cdot \\text{EKUK}(a,b)=a\\cdot b"),
+  P("$\\text{EKUB}(a,b)=1$ bo'lsa, $a$ va $b$ **o'zaro tub** sonlar deyiladi. Masalan, $8$ va $15$ — ikkalasi ham murakkab, lekin o'zaro tub."),
+], [
+  EX("$3{*}58$ soni $9$ ga bo'linishi uchun yulduzcha o'rniga qaysi raqam qo'yiladi?", [
+     "Ma'lum raqamlar yig'indisi: $3+5+8=16$.",
+     "$16$ dan keyingi $9$ ga karrali son — $18$. $18-16=2$.",
+     "Tekshiramiz: $3258:9=362$."], "$2$"),
+  EX("$504$ sonining nechta natural bo'luvchisi bor?", [
+     "Tub ko'paytuvchilarga ajratamiz: $504=2^3\\cdot 3^2\\cdot 7$.",
+     "Darajalarga bittadan qo'shib ko'paytiramiz: $(3+1)\\cdot(2+1)\\cdot(1+1)=24$."], "$24$ ta"),
+  EX("$84$ va $126$ sonlarining EKUB va EKUK ini toping.", [
+     "$84=2^2\\cdot 3\\cdot 7$ va $126=2\\cdot 3^2\\cdot 7$.",
+     "EKUB — kichik darajalar: $2\\cdot 3\\cdot 7=42$.",
+     "EKUK — katta darajalar: $2^2\\cdot 3^2\\cdot 7=252$.",
+     "Tekshiramiz: $42\\cdot 252=84\\cdot 126$."], "EKUB $=42$, EKUK $=252$"),
+  EX("$7583$ ni $9$ ga bo'lgandagi qoldiqni toping.", [
+     "Raqamlar yig'indisi: $7+5+8+3=23$.",
+     "$23=9\\cdot 2+5$, demak qoldiq $5$."], "$5$"),
+], [
+  Q("Quyidagi sonlardan qaysi biri $3$ ga bo'linadi, lekin $9$ ga bo'linmaydi?", "$4152$", ["$5274$", "$7124$", "$8361$"],
+    "$4+1+5+2=12$: $3$ ga bo'linadi, $9$ ga bo'linmaydi. $5274$ va $8361$ da yig'indi $18$ (ikkalasiga bo'linadi), $7124$ da $14$ (hech biriga bo'linmaydi).",
+    lambda: only(n for n in (4152, 5274, 7124, 8361) if n % 3 == 0 and n % 9)),
+  Q("$63{*}41$ soni $9$ ga bo'linishi uchun yulduzcha o'rniga qaysi raqam qo'yiladi?", "$4$", ["$3$", "$5$", "$6$"],
+    "$6+3+4+1=14$. $18-14=4$.", lambda: only(d for d in range(10) if (63041+100*d) % 9 == 0)),
+  Q("$30$ dan $50$ gacha nechta tub son bor?", "$5$", ["$4$", "$6$", "$7$"],
+    "Ular: $31, 37, 41, 43, 47$ — jami $5$ ta.", lambda: len(primes(30, 50))),
+  Q("$720$ sonining nechta natural bo'luvchisi bor?", "$30$", ["$8$", "$24$", "$32$"],
+    "$720=2^4\\cdot 3^2\\cdot 5$, demak $(4+1)\\cdot(2+1)\\cdot(1+1)=30$.", lambda: ndiv(720)),
+  Q("$\\text{EKUB}(180, 252)$ ni toping.", "$36$", ["$12$", "$18$", "$72$"],
+    "$180=2^2\\cdot 3^2\\cdot 5$ va $252=2^2\\cdot 3^2\\cdot 7$. Umumiy qismi: $2^2\\cdot 3^2=36$.", lambda: gcd(180, 252)),
+  Q("$\\text{EKUK}(24, 36, 40)$ ni toping.", "$360$", ["$120$", "$240$", "$720$"],
+    "$24=2^3\\cdot 3$, $36=2^2\\cdot 3^2$, $40=2^3\\cdot 5$. Katta darajalar: $2^3\\cdot 3^2\\cdot 5=360$.", lambda: lcm(24, 36, 40)),
+  Q("Qaysi juftlik o'zaro tub sonlardan iborat?", "$(35; 48)$", ["$(21; 49)$", "$(26; 39)$", "$(34; 51)$"],
+    "$35=5\\cdot 7$ va $48=2^4\\cdot 3$ — umumiy ko'paytuvchi yo'q. Qolganlarida umumiy bo'luvchi bor: mos ravishda $7$, $13$ va $17$.",
+    lambda: "$(%d; %d)$" % only(p for p in ((35, 48), (21, 49), (26, 39), (34, 51)) if gcd(*p) == 1)),
+  Q("$84\\,352$ ni $25$ ga bo'lgandagi qoldiqni toping.", "$2$", ["$7$", "$12$", "$22$"],
+    "$100$ soni $25$ ga bo'linadi, shuning uchun faqat oxirgi ikki raqam muhim: $52=25\\cdot 2+2$. Qoldiq $2$.", lambda: 84352 % 25),
+  Q("Bekatdan birinchi avtobus har $18$ daqiqada, ikkinchisi har $24$ daqiqada jo'naydi. Ular soat $8{:}00$ da birga jo'nadi. Keyingi safar soat nechada birga jo'naydi?", "$9{:}12$", ["$8{:}42$", "$9{:}00$", "$9{:}24$"],
+    "$18=2\\cdot 3^2$, $24=2^3\\cdot 3$, EKUK: $2^3\\cdot 3^2=72$ daqiqa, ya'ni $1$ soat $12$ daqiqa. Javob: $9{:}12$.",
+    lambda: "$%d{:}%02d$" % divmod(480+next(m for m in range(1, 999) if m % 18 == 0 and m % 24 == 0), 60)),
+  Q("Ikki natural sonning ko'paytmasi $2160$, EKUB i $12$ ga teng. Ularning EKUK ini toping.", "$180$", ["$168$", "$216$", "$360$"],
+    "EKUB va EKUK ko'paytmasi sonlar ko'paytmasiga teng: $2160:12=180$. (Masalan, $36$ va $60$.)",
+    lambda: only({lcm(a, 2160//a) for a in range(1, 2161) if 2160 % a == 0 and gcd(a, 2160//a) == 12})),
+])
+
+T3 = topic(3, "Oddiy kasrlar ustida amallar", [
+  H("Kasr nima"),
+  P("$\\frac{a}{b}$ yozuvida $b$ — **maxraj** (butun nechta teng bo'lakka bo'lingan), $a$ — **surat** (shundan nechta bo'lak olingan). Kasr chizig'i — bo'lish belgisi: $\\frac{a}{b}=a:b$, $b\\ne 0$."),
+  P("Surati maxrajidan kichik kasr — **to'g'ri kasr**, aks holda — **noto'g'ri kasr**. Noto'g'ri kasrdan butun qismini ajratsak, **aralash son** chiqadi:"),
+  FM("\\frac{17}{5}=3\\frac{2}{5}, \\qquad 3\\frac{2}{5}=\\frac{3\\cdot 5+2}{5}=\\frac{17}{5}"),
+  H("Asosiy xossa va qisqartirish"),
+  P("Surat va maxrajni bir xil ($0$ dan farqli) songa ko'paytirsak yoki bo'lsak, kasr qiymati o'zgarmaydi. To'liq qisqartirish uchun ikkalasini EKUB iga bo'lamiz: $\\frac{18}{24}=\\frac{3}{4}$ (EKUB $=6$)."),
+  H("Qo'shish va ayirish"),
+  P("Kasrlarni **umumiy maxrajga** keltiramiz (eng qulayi — maxrajlar EKUK i), so'ng faqat suratlar bilan ishlaymiz:"),
+  FM("\\frac{a}{c}+\\frac{b}{c}=\\frac{a+b}{c}, \\qquad \\frac{a}{c}-\\frac{b}{c}=\\frac{a-b}{c}"),
+  W("Maxrajlar hech qachon qo'shilmaydi: $\\frac{1}{2}+\\frac{1}{3}=\\frac{5}{6}$, $\\frac{2}{5}$ emas."),
+  H("Ko'paytirish va bo'lish"),
+  FM("\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{a\\cdot c}{b\\cdot d}, \\qquad \\frac{a}{b}:\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}"),
+  P("Bo'lishda ikkinchi kasr ag'dariladi. **Aralash sonlarni ko'paytirish va bo'lishdan oldin albatta noto'g'ri kasrga aylantiring.** Ko'paytirishdan oldin qisqartirib olsangiz, sonlar kichik bo'ladi."),
+  H("Kasrlarni taqqoslash"),
+  L(["Maxrajlari teng bo'lsa, surati kattasi katta: $\\frac{5}{9}>\\frac{4}{9}$.",
+     "Suratlari teng bo'lsa, maxraji **kichigi** katta: $\\frac{3}{5}>\\frac{3}{7}$.",
+     "Boshqa holatda umumiy maxrajga keltiramiz."]),
+  H("Sonning qismi"),
+  TB(["Savol", "Amal", "Misol"], [
+    ["Sonning qismini topish", "Songa **ko'paytiramiz**", "$60$ ning $\\frac{2}{3}$ qismi: $60\\cdot\\frac{2}{3}=40$"],
+    ["Qismi bo'yicha sonni topish", "Kasrga **bo'lamiz**", "$\\frac{2}{3}$ qismi $40$ bo'lgan son: $40:\\frac{2}{3}=60$"],
+  ]),
+], [
+  EX("Hisoblang: $\\frac{5}{12}+\\frac{7}{18}$", [
+     "$12$ va $18$ ning EKUK i — $36$.",
+     "$\\frac{5}{12}=\\frac{15}{36}$ va $\\frac{7}{18}=\\frac{14}{36}$.",
+     "$\\frac{15}{36}+\\frac{14}{36}=\\frac{29}{36}$."], "$\\frac{29}{36}$"),
+  EX("Hisoblang: $3\\frac{1}{4}-1\\frac{5}{6}$", [
+     "Noto'g'ri kasrga aylantiramiz: $3\\frac{1}{4}=\\frac{13}{4}$, $1\\frac{5}{6}=\\frac{11}{6}$.",
+     "Umumiy maxraj $12$: $\\frac{13}{4}-\\frac{11}{6}=\\frac{39}{12}-\\frac{22}{12}=\\frac{17}{12}$.",
+     "Butun qismini ajratamiz: $\\frac{17}{12}=1\\frac{5}{12}$."], "$1\\frac{5}{12}$"),
+  EX("Hisoblang: $\\left(2\\frac{1}{3}:1\\frac{5}{9}-\\frac{3}{4}\\right)\\cdot\\frac{8}{9}$", [
+     "Bo'lish: $2\\frac{1}{3}:1\\frac{5}{9}=\\frac{7}{3}:\\frac{14}{9}=\\frac{7}{3}\\cdot\\frac{9}{14}=\\frac{3}{2}$.",
+     "Ayirish: $\\frac{3}{2}-\\frac{3}{4}=\\frac{3}{4}$.",
+     "Ko'paytirish: $\\frac{3}{4}\\cdot\\frac{8}{9}=\\frac{2}{3}$."], "$\\frac{2}{3}$"),
+  EX("Sonning $\\frac{3}{7}$ qismi $45$ ga teng. Shu sonni toping.", [
+     "Qismi ma'lum, son noma'lum — kasrga bo'lamiz.",
+     "$45:\\frac{3}{7}=45\\cdot\\frac{7}{3}=105$."], "$105$"),
+], [
+  Q("Kasrni qisqartiring: $\\frac{84}{126}$", "$\\frac{2}{3}$", ["$\\frac{3}{4}$", "$\\frac{4}{7}$", "$\\frac{6}{7}$"],
+    "EKUB $=42$: $\\frac{84}{126}=\\frac{84:42}{126:42}=\\frac{2}{3}$.", lambda: F(84, 126)),
+  Q("Hisoblang: $\\frac{7}{15}+\\frac{3}{10}$", "$\\frac{23}{30}$", ["$\\frac{2}{5}$", "$\\frac{7}{10}$", "$\\frac{5}{6}$"],
+    "Umumiy maxraj $30$: $\\frac{14}{30}+\\frac{9}{30}=\\frac{23}{30}$.", lambda: F(7, 15)+F(3, 10)),
+  Q("Hisoblang: $5\\frac{1}{8}-2\\frac{5}{6}$", "$2\\frac{7}{24}$", ["$2\\frac{1}{2}$", "$2\\frac{17}{24}$", "$3\\frac{7}{24}$"],
+    "$\\frac{41}{8}-\\frac{17}{6}=\\frac{123}{24}-\\frac{68}{24}=\\frac{55}{24}=2\\frac{7}{24}$.", lambda: F(41, 8)-F(17, 6)),
+  Q("Hisoblang: $2\\frac{2}{5}\\cdot 1\\frac{7}{8}$", "$4\\frac{1}{2}$", ["$2\\frac{7}{20}$", "$3\\frac{1}{2}$", "$4\\frac{1}{4}$"],
+    "$\\frac{12}{5}\\cdot\\frac{15}{8}=\\frac{9}{2}=4\\frac{1}{2}$. Butun va kasr qismlarni alohida ko'paytirish — xato.", lambda: F(12, 5)*F(15, 8)),
+  Q("Hisoblang: $3\\frac{1}{3}:2\\frac{2}{9}$", "$1\\frac{1}{2}$", ["$\\frac{2}{3}$", "$1\\frac{1}{3}$", "$2\\frac{1}{2}$"],
+    "$\\frac{10}{3}:\\frac{20}{9}=\\frac{10}{3}\\cdot\\frac{9}{20}=\\frac{3}{2}=1\\frac{1}{2}$.", lambda: F(10, 3)/F(20, 9)),
+  Q("Quyidagi kasrlardan eng kattasini toping.", "$\\frac{2}{3}$", ["$\\frac{5}{8}$", "$\\frac{7}{12}$", "$\\frac{11}{18}$"],
+    "Umumiy maxraj $72$: $\\frac{2}{3}=\\frac{48}{72}$, $\\frac{5}{8}=\\frac{45}{72}$, $\\frac{7}{12}=\\frac{42}{72}$, $\\frac{11}{18}=\\frac{44}{72}$.",
+    lambda: max(F(2, 3), F(5, 8), F(7, 12), F(11, 18))),
+  Q("$240$ ning $\\frac{5}{8}$ qismini toping.", "$150$", ["$90$", "$160$", "$384$"],
+    "Qismini topish — ko'paytirish: $240\\cdot\\frac{5}{8}=150$.", lambda: 240*F(5, 8)),
+  Q("Sonning $\\frac{4}{9}$ qismi $36$ ga teng. Shu sonni toping.", "$81$", ["$16$", "$45$", "$72$"],
+    "Sonning o'zini topish — bo'lish: $36:\\frac{4}{9}=36\\cdot\\frac{9}{4}=81$.", lambda: only(n for n in range(1, 999) if n*F(4, 9) == 36)),
+  Q("Hisoblang: $\\left(1\\frac{1}{2}+\\frac{2}{3}\\right):3\\frac{1}{4}+\\frac{1}{6}$", "$\\frac{5}{6}$", ["$\\frac{1}{2}$", "$\\frac{2}{3}$", "$1\\frac{1}{6}$"],
+    "$\\frac{3}{2}+\\frac{2}{3}=\\frac{13}{6}$; $\\frac{13}{6}:\\frac{13}{4}=\\frac{2}{3}$; $\\frac{2}{3}+\\frac{1}{6}=\\frac{5}{6}$.", lambda: (F(3, 2)+F(2, 3))/F(13, 4)+F(1, 6)),
+  Q("Baxtiyor pulining $\\frac{1}{3}$ qismiga kitob, **qolganining** $\\frac{1}{4}$ qismiga daftar oldi. Shundan so'ng unda $45\\,000$ so'm qoldi. Dastlab necha so'm bor edi?", "$90\\,000$", ["$60\\,000$", "$108\\,000$", "$135\\,000$"],
+    "Kitobdan keyin $\\frac{2}{3}$ qismi qoladi, daftardan keyin uning $\\frac{3}{4}$ qismi: $\\frac{2}{3}\\cdot\\frac{3}{4}=\\frac{1}{2}$. Demak $45\\,000:\\frac{1}{2}=90\\,000$.",
+    lambda: only(n for n in range(1000, 300000, 1000) if F(n)*(1-F(1, 3))*(1-F(1, 4)) == 45000)),
+])
+
+TOPICS = [T1, T2, T3]
