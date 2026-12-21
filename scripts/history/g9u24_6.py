@@ -1,0 +1,132 @@
+"""9-sinf «O'zbekiston tarixi» (2024, yangi nashr) — IV bob, 21–25-§. Matn o'z so'zlarimiz bilan, faktlar darslikdan.
+
+Tuzatishlar:
+- Kichik juz xoni Abulxayrxon XV asrdagi Abulxayrxondan boshqa shaxs (izoh qo'shildi).
+- Massaget va bijanaklar bilan bog'liqlik olimlar taxmini sifatida berildi.
+"""
+from helpers import mcq, tf, topic
+
+CHAPTER = "XVI–XIX asrlarda qoraqalpoqlar"
+
+TEXT = {
+    21: [
+        "## Kelib chiqishi",
+        "Olimlar qoraqalpoqlarning uzoq ajdodlarini Orol bo'yidagi massagetlar, keyinroq turkiy bijanaklar bilan bog'laydi. Darslikka ko'ra, xalq bo'lib shakllanish jarayoni XI asrda Amudaryoning quyi qismida yakunlangan. XII asr rus solnomalarida \"chyorniye klobuki\", ya'ni \"qora qalpoqlilar\" tilga olinadi.",
+        "## Nomi",
+        "Nom qabilalar kiygan qora qalpoqdan kelib chiqqan deb hisoblanadi. Qoraqalpoq xalqining nomi aniq shaklda birinchi marta Abdullaxon II ning 1598-yilda Sig'noqdagi maqbaraga bergan yorlig'ida uchraydi.",
+        "## No'g'ay xonligidan Sirdaryoga",
+        "Qoraqalpoqlar avval Oltin O'rda, so'ng No'g'ay xonligi tarkibida bo'lgan. 1556-yilda Rossiya Ashtarxonni olgach, o'zaro nizolar boshlandi, 1557–1558-yillarda esa ocharchilik bo'ldi. Shuning uchun ular Sirdaryo bo'ylariga ko'chdi. O'sha paytda Amudaryoning quyi qismi suvsiz edi. XVII asr boshida daryo yana Orolga quyila boshlagach, ko'plar u yerga qaytdi.",
+        "## 1714-yilgi birlashma",
+        "XVIII asr boshida Sirdaryo qoraqalpoqlari Eshmuhammadxon boshchiligida birlashdi. Bu davlat Kichik juz qozoq xonligiga qaram bo'lib qoldi, unga soliq — yasoq to'ladi va jangchi berdi.",
+        "## Jung'orlar bosqini",
+        "1723-yilda jung'orlar hujumi xalqni bo'lib yubordi. Bir qismi uzoq o'lkalarga ketdi, boshqalari O'rta Osiyoga tarqaldi. Bir guruh Farg'ona vodiysiga ko'chdi. XIX asr boshida ko'pchilik qozoq xonlari siquvi tufayli Amudaryo etagiga o'tib joylashdi.",
+    ],
+    22: [
+        "## Rossiyaga yaqinlashish",
+        "Qoraqalpoqlar Rossiya bilan savdoni kengaytirish va jung'orlardan himoyalanishni istagan. Rossiyaga esa ularning yeridan o'tadigan karvon yo'llari kerak edi. 1721-yilda Eshmuhammadxon Rossiyaga elchi yubordi. 1723-yilgi jung'or bosqinidan so'ng qoraqalpoqlar \"yuqori\" va \"quyi\" guruhlarga ajraldi.",
+        "## Rossiya fuqaroligi",
+        "1731-yilda Tevkelev elchiligidan keyin Kichik juz qozoqlari va quyi qoraqalpoqlar Rossiya fuqaroligini qabul qildi. 1743-yilda Mamanbiy Peterburgga borib, soliqni to'g'ridan to'g'ri Rossiyaga to'lash haqida yorliq oldi. Biroq amalda yordam kelmadi: Kichik juz xoni Abulxayrxon qoraqalpoqlarga hujum qilib, ularni yana bo'ysundirdi.",
+        "## Yangi yerlar",
+        "Zulmdan qochgan aholi Yangidaryo va Quvondaryo bo'ylariga ko'chdi. Ular og'ir mehnat bilan katta sug'orish tizimi yaratdi. Bu yerda orolbo'yi o'zbeklari bilan ittifoq tuzib, Xiva xonlariga birga qarshi turdi.",
+        "## Xiva tarkibida",
+        "Muhammad Amin inoq davrida qoraqalpoqlarning bir qismi Xiva fuqaroligini ixtiyoriy qabul qildi, chunki tinchlik zarur edi. 1811-yilda Muhammad Rahimxon I ularni to'liq bo'ysundirdi.",
+        "## Oydo'stbiy qo'zg'oloni",
+        "Muhammad Rahimxon I Oydo'stbiyni biylar biyi etib tayinlab, unga katta imtiyozlar bergan edi. Olloqulixon bu imtiyozlarni bekor qildi va soliqlarni oshirdi. 1827-yilda Oydo'stbiy xalqni qo'zg'olonga chaqirdi. Xiva qo'shini qo'zg'olonni bostirdi, Oydo'stbiy ikki o'g'li bilan halok bo'ldi.",
+    ],
+    23: [
+        "## Jamiyat tuzilishi",
+        "Qoraqalpoqlarda urug'chilik kuchli edi. Urug'ni biy, jangchilarni botir boshqargan. Ovul eng kichik ma'muriy bo'g'in bo'lib, uni oqsoqollar kengashi idora qilgan. Biylar avval yig'inda saylangan, Xivaga bo'ysungach esa bosh biyni xon tayinlagan. Qo'ng'irot va Chimboy ma'muriy markazlarga aylandi.",
+        "## Mulkiy tengsizlik",
+        "Yerga jamoa bo'lib egalik qilish asta-sekin yo'qoldi, yirik yer egalari paydo bo'ldi. Baliqqa boy ko'llar ham ayrim shaxslar qo'liga o'tdi. Kambag'allar yerni ijaraga olib yoki boylarning molini boqib kun ko'rgan.",
+        "## Xo'jalik",
+        "Xo'jalik uch tarmoqqa tayangan: dehqonchilik, chorvachilik va baliqchilik. Bug'doy, arpa, tariq ekilgan. Kegayli, Chimboy, Qo'ng'irot dehqonchilik vohalariga aylandi. Omoch, mola, ketmon ishlatilgan. Qoramol, qo'y, ot va tuya boqilgan, qishga qamish g'amlangan. Orol bo'yida baliq ovlangan.",
+        "## Hunarmandchilik va uy-joy",
+        "Ovullarda duradgor, egarchi, etikdo'z, zargar va kulollar bo'lgan. Ayollar gilam, sholcha va kigiz tayyorlagan. Eng ko'p tarqalgan uy o'tov bo'lib, \"qora uy\" deb atalgan. Loydan qurilgan uylar va yerto'lalar ham bor edi, boylar esa paxsa devorli hovlilarda yashagan.",
+        "## Soliqlar",
+        "Dehqonlar yer solig'i — salg'ut, chorvadorlar zakot to'lagan, ruhoniylar uchun ushur yig'ilgan. Urush xavfi tug'ilganda har bir xo'jalikdan qozon solig'i olingan. Bundan tashqari, xalq ariq qazish va tozalashga majburiy chiqarilgan, yigitlar harbiy xizmatga olingan.",
+    ],
+    24: [
+        "## Og'zaki ijod",
+        "Qoraqalpoq xalqi so'zga usta kishilarni juda qadrlagan. \"Qirqqiz\", \"Alpomish\", \"Qublon\", \"Edigey\" kabi dostonlarda xalq tarixi va botirlar jasorati kuylanadi. Ular avloddan avlodga og'izdan og'izga o'tib kelgan. \"Qirqqiz\" Nodirshohga qarshi kurashni aks ettiradi. Latifalar qahramoni O'mirbek laqqi adolatsiz amaldorlar ustidan kulgan.",
+        "## Ijrochilar",
+        "Doston aytuvchilar uch guruhga bo'lingan. Jirovlar qahramonlik dostonlarini qo'biz jo'rligida, baxshilar dutor va g'ijjak bilan kuylagan. Qissaxonlar esa qo'lyozmalarni o'qib yoki yoddan aytib bergan.",
+        "## Tasviriy san'at",
+        "Gilam, kashta va yog'och o'ymakorligi keng tarqalgan. Naqshlarda ko'pincha to'lqin tasvirlangan, chunki xalq azaldan daryo va ko'l bo'yida yashagan.",
+        "## Shoirlar",
+        "Jiyen Jirov (1730–1784) baxshi va hajvchi shoir edi. Kunxo'ja (1799–1880) \"O'roqchilar\", \"Cho'ponlar\" she'rlarida mehnatkashlar hayotini ko'rsatdi. Ajiniyoz (1824–1878) Xivadagi Sherg'ozixon madrasasida o'qigan, \"Bo'zatov\" dostonida o'z yurtidan quvilgan xalq dardini tasvirlagan. 2024-yilda uning 200 yilligi nishonlandi.",
+        "## Berdaq",
+        "Berdimurod Qarg'aboy o'g'li — Berdaq (1827–1900) qoraqalpoq adabiyotining asoschisi hisoblanadi. U Navoiy, Fuzuliy, Maxtumquli asarlarini o'qib ulg'aygan, yoshligidan do'mbira chalib she'r aytgan. \"Bo'lgan emas\", \"Umrim\" she'rlarida zulmni qoralagan, \"Oydo'stbiy\", \"Ernazarbiy\" asarlarida xalq qahramonlarini ulug'lagan, yoshlarni ilmga chaqirgan.",
+    ],
+    25: [
+        "## Matolar",
+        "Kiyim uchun matoni mahalliy to'quvchilar tayyorlagan. Bo'zdan tashqari yo'l-yo'l alacha, ayollar ko'ylagi uchun katak-katak shatirash, tuya junidan movut to'qilgan. Po'stin, qalpoq va poyabzal uchun teri oshlangan.",
+        "## Erkaklar kiyimi",
+        "Erkaklar ko'ylak, shalvar va chopon kiygan, bu kiyimlar Xorazmnikiga o'xshab ketadi. Shalvar poychasi etik ichiga tiqilgan. Shekpen, ya'ni chakmon jun matodan tikilgan. Bayramda yaltiroq chopon ustidan belbog' yoki kamar bog'langan. Qishda po'stin va katta qalpoq kiyilgan, sallani faqat din peshvolari o'ragan. Yosh va keksalar kiyimi deyarli farq qilmagan, keksalarniki biroz keng va uzun bo'lgan.",
+        "## Ayollar kiyimi",
+        "Ayollar ko'ylak, lozim, kamzul va yengsiz chopon kiygan. Bayram ko'ylagi Buxoro shoyisidan tikilib, yoqasi va yenglari kashtalangan. Azador ayollar gulsiz ko'k ko'ylakda yurgan. Keksa ayollar oq jegde yopingan.",
+        "## Kimishek va savkele",
+        "Kimishek — boshga kiyiladigan, yuz uchun ochiq joyi bo'lgan bezakli yopinchiq. Uni har bir qiz o'zi tikib, to'y kuni kiygan. Savkele esa boy bezatilgan bosh kiyimi bo'lgan. Ular qoraqalpoq ayollarini boshqa xalqlardan ajratib turgan.",
+        "## Taqinchoqlar va bezaklar",
+        "Haykel deb atalgan ko'krak taqinchog'i va tumorlar keng tarqalgan. Kiyimga qizil guldor matodan tikilgan alohida yeng — jengse ulangan. Bolalar uchun kurte va kichik choponlar, boshiga takiya tikilgan. Kiyimlar kishining yoshi, oilaviy ahvoli va boyligini ham bildirgan.",
+    ],
+}
+
+TOPICS = [
+    topic(21, "XVI–XIX asrning birinchi yarmida qoraqalpoqlar", TEXT[21], [
+        tf("XII asr rus solnomalarida \"chyorniye klobuki\" tilga olinadi.", "T", "Bu \"qora qalpoqlilar\" degani."),
+        tf("Qoraqalpoqlar 1550-yillarda Sirdaryo bo'yiga boylik izlab ko'chgan.", "F", "Bunga nizolar va ocharchilik sabab bo'lgan."),
+        tf("1714-yilda Sirdaryo qoraqalpoqlari Eshmuhammadxon boshchiligida birlashgan.", "T", "Ammo davlat Kichik juzga qaram bo'lib qolgan."),
+        tf("Eshmuhammadxon Xivada o'qigan.", "N", "Uning ta'limi haqida matnda aytilmagan."),
+        mcq("Qoraqalpoq nomi aniq shaklda birinchi marta qaysi hujjatda uchraydi?", ["Abdullaxon II ning 1598-yilgi yorlig'ida", "\"Boburnoma\"da", "Pyotr I farmonida", "\"Shajarayi turk\"da"], "Yorliq Sig'noqdagi maqbaraga berilgan."),
+        mcq("XVI asr o'rtasida Amudaryo etagiga qaytishga nima to'sqinlik qilgan?", ["Suvsizlik", "Safaviylar bosqini", "Vabo", "Xiva xonining taqiqi"], "Daryo Orolga yana XVII asr boshida quyila boshlagan."),
+        mcq("1723-yilda qoraqalpoqlarga kim hujum qildi?", ["Jung'orlar", "Ruslar", "Eronliklar", "Usmoniylar"], "Bu hujum xalqni bir necha guruhga bo'lib yuborgan."),
+        mcq("Ashtarxon olingunga qadar qoraqalpoqlar qaysi davlat tarkibida bo'lgan?", ["No'g'ay xonligi", "Buxoro amirligi", "Qo'qon xonligi", "Safaviylar davlati"], "Bu XV asr ikkinchi yarmi – XVI asr o'rtalariga to'g'ri keladi."),
+    ], terms=[("Yasoq", "qaram xalqdan olinadigan soliq, o'lpon"), ("Jung'orlar", "g'arbiy mo'g'ul qabilalari davlati")],
+       dates=[("1598-yil", "qoraqalpoq nomi yorliqda uchraydi"), ("1714-yil", "Sirdaryo qoraqalpoqlari birlashmasi"), ("1723-yil", "jung'orlar bosqini")],
+       people=[("Eshmuhammadxon", "Sirdaryo qoraqalpoqlari xoni")]),
+    topic(22, "Qoraqalpoqlarning qo'shni xalqlar bilan munosabatlari", TEXT[22], [
+        tf("Mamanbiy 1743-yilda Peterburgga borgan.", "T", "U yorliq olib qaytgan."),
+        tf("Rossiya qoraqalpoqlarni Kichik juz hujumidan amalda himoya qilgan.", "F", "Yorliq unutilib, Abulxayrxon ularni qayta bo'ysundirgan."),
+        tf("Oydo'stbiy qo'zg'oloni soliqlar oshgani uchun ham boshlangan.", "T", "Imtiyozlarining bekor qilinishi ham sabab bo'lgan."),
+        tf("Tevkelev qoraqalpoq tilini bilgan.", "N", "Matnda bu haqda ma'lumot yo'q."),
+        mcq("Qoraqalpoqlar Xiva xonligiga qachon to'liq bo'ysundirildi?", ["1811-yilda", "1743-yilda", "1770-yilda", "1827-yilda"], "Buni Muhammad Rahimxon I amalga oshirgan."),
+        mcq("Oydo'stbiyga imtiyozlarni kim bergan edi?", ["Muhammad Rahimxon I", "Olloqulixon", "Abulxayrxon", "Muhammad Amin inoq"], "Olloqulixon esa bu imtiyozlarni bekor qilgan."),
+        mcq("Yangidaryo bo'ylarida qoraqalpoqlar nima yaratdi?", ["Sug'orish tizimi", "Katta qal'a", "Bandargoh", "Madrasalar"], "Bu ularning og'ir mehnati natijasi edi."),
+        mcq("Rossiya uchun qoraqalpoqlar yeri nimasi bilan muhim edi?", ["U yerdan karvon yo'llari o'tgan", "Oltin konlari bo'lgan", "Dengiz porti bo'lgan", "Paxta zavodlari bo'lgan"], "Yo'llar O'rta Osiyo xonliklariga olib borgan."),
+    ], terms=[("Biy", "urug' yoki qabila boshlig'i"), ("Biylar biyi", "barcha biylarga boshliq bo'lgan biy")],
+       dates=[("1731-yil", "quyi qoraqalpoqlar Rossiya fuqaroligini qabul qildi"), ("1811-yil", "Xivaga to'liq bo'ysunish"), ("1827-yil", "Oydo'stbiy qo'zg'oloni")],
+       people=[("Mamanbiy", "Peterburgga borgan elchi, botir"), ("Oydo'stbiy", "qo'zg'olon boshlig'i"), ("Abulxayrxon", "Kichik juz xoni (XVIII asr)")]),
+    topic(23, "Qoraqalpoqlarning turmush tarzi", TEXT[23], [
+        tf("Ovulni oqsoqollar kengashi boshqargan.", "T", "Ovul eng kichik ma'muriy bo'g'in edi."),
+        tf("Xivaga bo'ysungandan keyin ham bosh biy xalq tomonidan saylangan.", "F", "Uni Xiva xoni tayinlagan."),
+        tf("Qoraqalpoqlar o'tovni \"qora uy\" deb atagan.", "T", "O'tov eng ko'p tarqalgan uy edi."),
+        tf("Har ovulda yuztadan o'tov bo'lgan.", "N", "O'tovlar soni matnda yo'q."),
+        mcq("Yer solig'i qanday atalgan?", ["Salg'ut", "Zakot", "Yasoq", "Qozon solig'i"], "Uni dehqonlar to'lagan."),
+        mcq("Qozon solig'i qachon yig'ilgan?", ["Harbiy xavf paytida", "Har oyda", "To'ylarda", "Hosil bayramida"], "U har bir xo'jalikdan olingan."),
+        mcq("Qoraqalpoqlar xo'jaligining asosiy tarmoqlari qaysi?", ["Dehqonchilik, chorvachilik, baliqchilik", "Ipakchilik, choychilik, konchilik", "Kemasozlik, shishasozlik, qog'ozchilik", "Paxtachilik, uzumchilik, asalarichilik"], "Orol va daryolar baliqchilikka sharoit yaratgan."),
+        mcq("Jangchilarga kim boshchilik qilgan?", ["Botir", "Qozi", "Mirob", "Xo'ja"], "Urug'ni esa biy boshqargan."),
+    ], terms=[("Botir", "harbiy guruh boshlig'i, jasur jangchi"), ("Omoch", "yer haydaydigan qurol"), ("Sholcha", "tuksiz to'shama")],
+       dates=[("XVIII–XIX asrlar", "Kegayli, Chimboy, Qo'ng'irot vohalarining paydo bo'lishi")]),
+    topic(24, "Qoraqalpoqlarning madaniy hayoti", TEXT[24], [
+        tf("Jirovlar dostonlarni qo'biz jo'rligida kuylagan.", "T", "Baxshilar esa dutor va g'ijjak chalgan."),
+        tf("\"Bo'zatov\" dostonini Berdaq yozgan.", "F", "Muallifi — Ajiniyoz."),
+        tf("Naqshlardagi to'lqin xalqning suv bo'yida yashagani bilan bog'liq.", "T", "Ular daryo va ko'l bo'ylarida yashagan."),
+        tf("Kunxo'ja Buxoro madrasasida o'qigan.", "N", "Uning qayerda o'qigani matnda aytilmagan."),
+        mcq("Qoraqalpoq adabiyotining asoschisi kim?", ["Berdaq", "Jiyen Jirov", "Kunxo'ja", "O'mirbek laqqi"], "Uning asl ismi Berdimurod Qarg'aboy o'g'li."),
+        mcq("Ajiniyoz qayerda tahsil olgan?", ["Sherg'ozixon madrasasida", "Mir Arab madrasasida", "Sherdor madrasasida", "Ko'kaldosh madrasasida"], "Bu madrasa Xivada joylashgan."),
+        mcq("O'mirbek laqqi kim?", ["Latifalar qahramoni", "Xiva xoni", "Sarkarda", "Me'mor"], "U o'zbeklarning Afandisiga o'xshaydi."),
+        mcq("\"Qirqqiz\" dostonida nima tasvirlangan?", ["Nodirshohga qarshi kurash", "Boburning Hindistonga yurishi", "Xivaning qurilishi", "Ipak yo'li savdosi"], "Unda xalqning ozodlik kurashi kuylangan."),
+    ], terms=[("Jirov", "qo'biz bilan qahramonlik dostonlarini kuylovchi"), ("Qissaxon", "dostonni o'qib yoki yoddan aytib beruvchi"), ("Qo'biz", "torli-kamonli cholg'u")],
+       dates=[("1824–1878", "Ajiniyoz hayoti"), ("1827–1900", "Berdaq hayoti")],
+       people=[("Berdaq", "qoraqalpoq adabiyoti asoschisi"), ("Ajiniyoz", "shoir, taxallusi Zevar"), ("Jiyen Jirov", "baxshi, hajvchi shoir"), ("Kunxo'ja", "shoir")]),
+    topic(25, "Qoraqalpoqlarning milliy kiyimlari", TEXT[25], [
+        tf("Kimishekni qizning o'zi tikkan.", "T", "Uni to'y kuni kiygan."),
+        tf("Barcha erkaklar har kuni salla o'ragan.", "F", "Sallani faqat din peshvolari o'ragan."),
+        tf("Bayram ko'ylagi uchun Buxoro shoyisi ishlatilgan.", "T", "Yoqasi va yenglari kashtalangan."),
+        tf("Savkele Toshkentda tikilgan.", "N", "Qayerda tikilgani matnda aytilmagan."),
+        mcq("Shekpen nima?", ["Jun matodan chakmon", "Ayollar taqinchog'i", "Bolalar poyabzali", "Yog'och idish"], "Uni erkaklar kiygan."),
+        mcq("Azador ayollar qanday ko'ylak kiygan?", ["Gulsiz ko'k", "Qizil guldor", "Oq kashtali", "Sariq shoyi"], "Bayram ko'ylagi esa kashtali bo'lgan."),
+        mcq("Haykel nima?", ["Ko'krak taqinchog'i", "Erkaklar qalpog'i", "Jun paypoq", "Bolalar choponi"], "Uni ayollar taqqan."),
+        mcq("Erkaklar kiyimi qaysi o'lkanikiga o'xshagan?", ["Xorazmnikiga", "Farg'onanikiga", "Hindistonnikiga", "Rossiyanikiga"], "Qo'shnichilik kiyimga ham ta'sir qilgan."),
+    ], terms=[("Kimishek", "ayollarning bezakli bosh yopinchig'i"), ("Savkele", "bezatilgan bosh kiyimi"), ("Jegde", "boshga tashlab yuriladigan chopon"), ("Jengse", "kiyimga ulanadigan bezakli yeng")]),
+]

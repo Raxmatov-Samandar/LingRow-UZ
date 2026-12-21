@@ -1,0 +1,161 @@
+"""9-sinf «O'zbekiston tarixi» (2024, yangi nashr) — V bob, 31–36-§. Matn o'z so'zlarimiz bilan, faktlar darslikdan.
+
+Tuzatishlar:
+- «Xorazmning sug'orilish tarixi» kitobining muallifi — Yahyo G'ulomov (darslikda I. Mo'minov deyilgan).
+- Changling (1758–1838) — Xitoy amaldori, hukmdor emas; talablar uning nomi bilan berilmadi.
+- Birinchi jamoat temir yo'li 1825-yilda Angliyada ochilgan — aniqlashtirildi.
+- Hasanbek Rumlu — Eron (safaviylar) tarixchisi, mahalliy Xiva tarixchisi emas; matnga kiritilmadi.
+- Gulxaniyning tug'ilgan joyi manbalarda turlicha — savolda so'ralmaydi.
+- Minglar davlatini 1709-yildan sanash an'anaviy hisob.
+"""
+from helpers import mcq, tf, topic
+
+CHAPTER = "Minglar hukmronligi davri"
+
+TEXT = {
+    31: [
+        "## Maktab",
+        "Ta'lim ikki bosqichdan iborat edi: maktab va madrasa. Masjidlar qoshidagi quyi maktabda 10–30 bola ikki yildan besh yilgacha o'qigan. Shahar va katta qishloqlarda yuqori maktablar ham bo'lgan. Darslar quyosh chiqqandan kechgacha davom etgan, juma va bayram kunlari dam olingan.",
+        "## Nimalar o'qitilgan",
+        "Bolalar avval arab alifbosini yodlagan, so'ng \"Haftiyak\" va Qur'on o'qigan. Keyin So'fi Olloyor, Sa'diy, Hofiz va Navoiy asarlari o'rganilgan. Husnixat va hisob ham o'qitilgan.",
+        "## Qizlar ta'limi",
+        "Qizlar maktabi alohida bo'lib, ularga otinoyilar dars bergan. Shoira Dilshodi Barno ellik bir yil maktabdorlik qilib, 890 ta qizni savodli qilgan. Uning shogirdlaridan biri Anbar Otin edi.",
+        "## Madrasalar",
+        "XIX asr o'rtalarida xonlik shaharlarida 350 dan ortiq madrasa ishlagan. Qo'qondagi Norbo'tabiy, Jome va Modarixon, Xo'janddagi Muslihiddin, Toshkentdagi Beklarbegi madrasalari mashhur edi. Ularda din va huquq ilmi, arab tili, mantiq, matematika, tibbiyot va adabiyot o'qitilgan. Madrasalar vaqf daromadi hisobiga yashagan. Biroq tabiiy va aniq fanlar ilg'or mamlakatlardan orqada edi.",
+        "## Tarixchilik",
+        "Minglar davri haqida she'r va nasrda 40 ga yaqin tarixiy asar yozilgan. Ular orqali biz xonlikning siyosati, urushlari va xalq hayotini bilamiz. Kitoblarni xattotlar qo'lda ko'chirgan, naqqoshlar bezagan.",
+    ],
+    32: [
+        "## Umarxon va shoirlar",
+        "Umarxon Amiriy taxallusi bilan o'zbek va fors tillarida she'r yozgan. U Navoiy, Lutfiy, Fuzuliy, Bedil an'analarini davom ettirgan. Saroyida 70 dan ortiq shoir to'plangan. 1821-yilda Fazliy Namangoniy \"Majmuayi shoiron\" to'plamini tuzdi. Bu muhit keyin Muqimiy va Furqat ijodiga ham yo'l ochdi.",
+        "## Maxmur va Gulxaniy",
+        "Maxmur zolim amaldorlarni hajv qilgan. \"Hapalak\" she'rida bir qishloq misolida butun xalqning qashshoqligini ko'rsatgan. Gulxaniy hammomda o't yoquvchi bo'lib ishlagan, taxallusi ham shundan. Uning \"Zarbulmasal\" asarida qushlar suhbati orqali jamiyat tanqid qilinadi, unda 400 ga yaqin maqol bor.",
+        "## Uvaysiy",
+        "Jahon Otin Uvaysiy Marg'ilonda yashagan, qizlarga dars bergan. U saroyda Nodiraga she'r ilmidan ustoz bo'lgan. She'rlari bugun ham kuylanadi. Marg'ilonda uning uy-muzeyi bor.",
+        "## Nodira",
+        "Mohlaroyim — Nodira Umarxonning rafiqasi edi. 1822-yilda eri vafot etgach, 14 yoshli o'g'li Muhammad Alixon taxtga chiqdi, davlat ishlarida esa Nodira katta rol o'ynadi. U madrasa, masjid, bozor va karvonsaroylar qurdirdi, xattotlarni rag'batlantirdi.",
+        "## Fojiali yakun",
+        "1842-yilda Buxoro amiri Nasrulla Qo'qonni egallab, Nodirani, o'g'illarini va nabirasini qatl ettirdi. Uvaysiy shundan so'ng Marg'ilonga qaytib, umrining oxirigacha shu yerda yashadi. Adabiy muhit og'ir zarba yedi, lekin uning an'analari yo'qolmadi.",
+    ],
+    33: [
+        "## Xitoy bilan munosabatlar",
+        "1757–1759-yillarda Xitoy Sharqiy Turkistonni bosib oldi. Bu xavf tufayli Erdona afg'on hukmdori Ahmadshoh Durroniyni ittifoqqa chaqirdi. Shu bilan birga, Xitoy bilan savdo to'xtamadi. Norbo'ta Pekinga uch marta elchi yubordi. Koshg'arda qo'qonlik savdogarlar manfaatini himoya qiladigan rasmiy vakil — xudoydod faoliyat yuritgan.",
+        "## 1831-yilgi shartnoma",
+        "Muhammad Alixon davridagi kurashlardan so'ng Xitoy yon berdi. 1831-yilgi kelishuvga ko'ra, Qo'qon Koshg'ardagi tashqi savdoni nazorat qilish va boj yig'ish huquqini oldi. Evaziga xonlik Koshg'ar xo'jalari avlodini chegaradan o'tkazmaslikka va'da berdi.",
+        "## Rossiya, Usmoniylar, Hindiston",
+        "Rossiya bilan elchilik aloqalari 1810-yildan boshlandi. Umarxon va Muhammad Alixon Istanbulga ham elchi yuborib, qo'shinni zamonaviylashtirishda yordam so'radi. Muhim gaplar maktubga yozilmay, elchi orqali og'zaki yetkazilgan. 1837-yilda Hindistonga birinchi elchilik jo'natildi.",
+        "## Buxoro va Xiva",
+        "Buxoro Qo'qonni o'zidan ajralgan hudud deb bilgan va uning mustaqilligini tan olmagan. O'ratepa va Xo'jand uchun ko'p urush bo'lgan. Xiva bilan esa munosabat ancha yaqin edi.",
+        "## Natija",
+        "Xonlar 1820-yillardayoq Rossiya xavfini sezib, tashqaridan yordam qidirdi. Biroq real yordam kelmadi. Uch davlatning o'zaro dushmanligi esa ularning har birini yanada zaiflashtirdi.",
+    ],
+    34: [
+        "## Qo'shin turlari",
+        "Shayboniylar qo'shinining asosi otliqlar edi. Ular o'q-yoy, nayza, qilich va gurzi bilan qurollangan. Abdullaxon II davrida pilta miltiq va kichik to'plar ham ishlatilgan. Keyingi asrlarda doimiy navkarlardan tashqari, urush paytida ko'ngillilar — qora cherik yig'ilgan.",
+        "## Buxoro islohoti",
+        "1837-yilda amir Nasrulla muntazam qo'shin tuzdi. U piyoda sarbozlar, otliq navkarlar va to'pchilardan iborat edi. Askarlarga bir xil kiyim va qurolni davlat bergan.",
+        "## Xiva va Qo'qon",
+        "Xivada Muhammad Rahimxon I ikki ming kishilik doimiy qo'shin tuzgan, tinchlik paytida u xonni qo'riqlagan. Uning maxsus kiyimi bo'lmagan. Qo'qon qo'shini ham otliq, to'pchi va sarbozlardan iborat edi.",
+        "## Qo'mondonlik",
+        "Oliy qo'mondon xon yoki amir bo'lgan. Qo'shinni amalda Xivada yasovulboshi, Qo'qonda mingboshi boshqargan. Jangda oldingi qism, qanotlar, markaz va pistirma bo'lgan. Karnay-surnay va bayroqlar askarlar ruhini ko'targan.",
+        "## Qurollar va orqada qolish",
+        "Jangchilar sovut, dubulg'a va qalqon taqqan. Issiqda temir qizib ketmasligi uchun sovut ustidan chopon kiyilgan. O'ratepada to'p va miltiq yasaydigan katta ustaxona bo'lgan, qurollar Eron va Rossiyadan ham keltirilgan. Mahalliy mis to'plar pardozi bilan yevropaliklarni hayratga solgan. Lekin umumiy qurollanish va harbiy tayyorgarlikda xonliklar Yevropa armiyalaridan ancha orqada qoldi.",
+    ],
+    35: [
+        "## Bo'linish",
+        "Temuriylar davlati o'rnida XVI asr boshida Buxoro va Xiva, XVIII asr boshida esa Qo'qon xonligi paydo bo'ldi. Buxoroda mang'it, Xivada qo'ng'irot, Qo'qonda ming sulolasi hukm surdi. Ular birlashish o'rniga hudud uchun o'zaro urushdi.",
+        "## Yevropadagi o'zgarishlar",
+        "Bu paytda Buyuk Britaniyada sanoat to'ntarishi yuz berdi: qo'l mehnati o'rnini mashina egalladi. 1825-yilda Angliyada birinchi jamoat temir yo'li ochildi. Metall ishlab chiqarish, banklar va dengiz floti tez o'sdi. Iqtisodiyotda sanoat yetakchi bo'lib qoldi.",
+        "## Nega orqada qoldik",
+        "Turkistonda yerning ko'pi davlatniki edi, ijarachi dehqon esa uni yaxshilashga intilmagan. Meros mayda bo'laklarga bo'lingani uchun katta sarmoya to'planmadi. Hunarmandchilik oilaviy bo'lib qoldi, fabrikaga aylanmadi. Qurg'oqchilik ham xo'jalikka zarar yetkazdi.",
+        "## Boshqa sabablar",
+        "Yagona ichki bozor shakllanmadi. Dengiz yo'llari ochilgach, Ipak yo'lining ahamiyati kamaydi. Tinimsiz urushlar xazinani bo'shatdi, dalalar qarovsiz qoldi. Hukmdorlar savdo va iqtisodiy birlik haqida o'ylamadi, xalqni birlashtira oladigan yetakchi ham chiqmadi.",
+        "## Oqibat",
+        "Bo'linish va iqtisodiy qoloqlik tufayli xonliklar tashqi bosqinga birgalikda qarshi tura olmadi. Bu XIX asrning ikkinchi yarmida Rossiya imperiyasining Turkistonni bosib olishiga yo'l ochdi. Bu davrdan olinadigan saboq — birlik, ilm-fan va kuchli iqtisodiyot mustaqillikning asosidir.",
+    ],
+    36: [
+        "## Arxiv hujjatlari",
+        "Tarixni yozishda birinchi o'rinda hujjatlar turadi. Ular arxivlarda saqlanadi. O'zbekiston davlat arxividagi hujjatlar soliq, pul, yer egaligi, ma'muriy bo'linish va tashqi siyosat haqida ma'lumot beradi. Tarixchi ularni bir-biri bilan solishtirib, xulosa chiqaradi.",
+        "## Shayboniylar va ashtarxoniylar",
+        "Kamoliddin Binoiy \"Shayboniynoma\"da Shayboniyxon yurishlarini yozgan. Mirzo Muhammad Haydarning \"Tarixi Rashidiy\" asarida Bobur haqida qimmatli ma'lumotlar bor. Hofiz Tanish Buxoriy \"Abdullanoma\"da Abdullaxon II davrini ko'pincha guvohlar so'zi asosida tasvirlagan. Abdurahmon Tole \"Tarixi Abulfayzxon\"da Ubaydullaxon II ning o'ldirilishini bayon qilgan.",
+        "## Mang'itlar",
+        "Doniyolbiyning o'g'li Muhammad Yoqub \"Gulshan ul-mulk\" asarini yozgan. U Shohmurod, Haydar va Nasrulla davri voqealariga o'zi guvoh bo'lgan.",
+        "## Xiva",
+        "Abulg'ozixonning \"Shajarayi turk\" asari turkiy qabilalar tarixini yoritadi. Munis va Ogahiy \"Firdavs ul-iqbol\"da, Ogahiy \"Shohidi iqbol\"da xonlik tarixini yozdi. Bayoniy uni XX asr boshigacha davom ettirdi. Yahyo G'ulomovning Xorazm sug'orilishi haqidagi kitobi ham muhim tadqiqotdir.",
+        "## Qo'qon",
+        "Abdulkarim Namangoniyning \"Umarnoma\" dostoni Umarxon hokimiyatini oqlash uchun yozilgan. Muhammad Hakimxon to'ra, Ibrat va Mirzo Olim asarlari ham xonlik tarixi uchun muhim. Saroy tarixchisi hukmdorni maqtashi mumkin. Shuning uchun har bir manbaga tanqidiy qarash va uni boshqa manbalar bilan taqqoslash kerak.",
+    ],
+}
+
+TOPICS = [
+    topic(31, "Qo'qon xonligida ta'lim va madaniyat", TEXT[31], [
+        tf("Qizlarga otinoyilar dars bergan.", "T", "Qizlar maktabi alohida bo'lgan."),
+        tf("Madrasalar asosan talabalar to'lovi hisobiga yashagan.", "F", "Asosiy mablag' vaqf mulkidan kelgan."),
+        tf("Anbar Otin Dilshodi Barnoning shogirdi bo'lgan.", "T", "Dilshodi Barno 51 yil dars bergan."),
+        tf("Modarixon madrasasida yuz talaba o'qigan.", "N", "Talabalar soni matnda aytilmagan."),
+        mcq("XIX asr o'rtalarida xonlikda nechta madrasa bo'lgan?", ["350 dan ortiq", "40 ga yaqin", "100 ga yaqin", "1000 dan ortiq"], "Ular Qo'qon, Marg'ilon, Toshkent va boshqa shaharlarda edi."),
+        mcq("Quyi maktabda o'qish necha yil davom etgan?", ["2–5 yil", "1 yil", "8–10 yil", "12 yil"], "Muddat o'quvchi va o'qituvchiga bog'liq bo'lgan."),
+        mcq("Maktabda avval nima o'rganilgan?", ["Arab alifbosi", "Falsafa", "Tibbiyot", "Fuzuliy g'azallari"], "Harflar yozib yodlangan."),
+        mcq("Dilshodi Barno nechta qizning savodini chiqargan?", ["890 ta", "51 ta", "200 ta", "350 ta"], "Buni u o'z xotiralarida yozgan."),
+    ], terms=[("Otinoyi", "qizlarga dars beradigan ayol"), ("Haftiyak", "Qur'onning yettidan bir qismi ko'chirilgan kitob"), ("Vaqf", "diniy va ta'lim muassasalariga berilgan mulk")],
+       people=[("Dilshodi Barno", "shoira, muallima"), ("Anbar Otin", "shoira, uning shogirdi")]),
+    topic(32, "Qo'qon adabiy muhiti", TEXT[32], [
+        tf("Umarxon Amiriy taxallusi bilan ijod qilgan.", "T", "U ikki tilda she'r yozgan."),
+        tf("\"Zarbulmasal\" asarini Maxmur yozgan.", "F", "Muallifi — Gulxaniy."),
+        tf("Uvaysiy Nodiraga she'riyatdan ustozlik qilgan.", "T", "U saroydagi boshqa ayollarga ham dars bergan."),
+        tf("Nodira Istanbulga safar qilgan.", "N", "Matnda bunday safar haqida aytilmagan."),
+        mcq("\"Majmuayi shoiron\"ni kim tuzgan?", ["Fazliy Namangoniy", "Muqimiy", "Maxmur", "Uvaysiy"], "To'plam 1821-yilda tuzilgan."),
+        mcq("\"Hapalak\" she'rida nima tasvirlangan?", ["Xalqning qashshoqligi", "Xon saroyi", "Oqmasjid jangi", "Xitoy bilan savdo"], "She'r muallifi Maxmur."),
+        mcq("Nodiraning asl ismi nima?", ["Mohlaroyim", "Jahon Otin", "Xonzodabegim", "Oftoboyim"], "Jahon Otin — Uvaysiyning ismi."),
+        mcq("Nodirani kim qatl ettirgan?", ["Amir Nasrulla", "Musulmonqul", "Perovskiy", "Shohmurod"], "Bu 1842-yilda Qo'qon egallangach sodir bo'lgan."),
+    ], terms=[("Hajviya", "kamchilikni kulgi orqali tanqid qiluvchi asar"), ("Taxallus", "ijodkorning adabiy nomi"), ("Devon", "shoir she'rlari to'plami")],
+       dates=[("1821-yil", "\"Majmuayi shoiron\" tuzildi"), ("1842-yil", "Nodiraning qatl etilishi")],
+       people=[("Nodira", "shoira va davlat arbobi"), ("Uvaysiy", "Marg'ilonlik shoira"), ("Maxmur", "hajvchi shoir"), ("Gulxaniy", "\"Zarbulmasal\" muallifi")]),
+    topic(33, "Qo'qon xonligining tashqi siyosati", TEXT[33], [
+        tf("Erdona afg'on hukmdorini ittifoqqa chaqirgan.", "T", "U Ahmadshoh Durroniyga maktub yuborgan."),
+        tf("Buxoro Qo'qon mustaqilligini tinch yo'l bilan tan olgan.", "F", "Bu ko'p urushlarga sabab bo'lgan."),
+        tf("Ba'zi muhim xabarlar elchi orqali og'zaki yetkazilgan.", "T", "Shunday qilib, sirlar dushman qo'liga tushmagan."),
+        tf("Qo'qon elchisi Londonda qirolicha bilan uchrashgan.", "N", "Matnda bunday uchrashuv aytilmagan."),
+        mcq("Koshg'ardagi Qo'qon vakili qanday atalgan?", ["Xudoydod", "Beklarbegi", "Shig'ovul", "Dodxoh"], "U savdogarlar manfaatini himoya qilgan."),
+        mcq("1831-yilgi kelishuv Qo'qonga nima berdi?", ["Koshg'arda boj yig'ish huquqini", "Pekin shahrini", "Xiva ustidan nazoratni", "Dengiz portini"], "Tashqi savdo ham Qo'qon nazoratiga o'tgan."),
+        mcq("Istanbuldan qanday yordam so'ralgan?", ["Harbiy", "Oziq-ovqat", "Tibbiy", "Qurilish"], "Qo'shinni zamonaviylashtirish kerak edi."),
+        mcq("Qaysi davlat bilan munosabat yaqinroq bo'lgan?", ["Xiva", "Buxoro", "Xitoy", "Rossiya"], "Ikkalasi ham Buxoro bilan raqobatda edi."),
+    ], terms=[("Xudoydod", "Koshg'ardagi Qo'qon vakili (konsulga o'xshash)"), ("Ittifoq", "davlatlarning birgalikda harakat qilish kelishuvi")],
+       dates=[("1757–1759", "Xitoy Sharqiy Turkistonni egalladi"), ("1831-yil", "Qo'qon–Pekin shartnomasi"), ("1837-yil", "Hindistonga birinchi elchilik")],
+       people=[("Erdona", "faol tashqi siyosat yuritgan hukmdor"), ("Xoja Mir Qurbon", "Istanbul va Peterburgga borgan elchi")]),
+    topic(34, "O'zbek davlatlarining harbiy salohiyati", TEXT[34], [
+        tf("Shayboniylar qo'shinining asosi otliqlar bo'lgan.", "T", "Piyodalar ham bor edi."),
+        tf("Xiva muntazam qo'shinining alohida formasi bo'lgan.", "F", "Darslikka ko'ra, maxsus kiyim bo'lmagan."),
+        tf("Sovut ustidan chopon kiyilgan.", "T", "Bu temirning qizib ketishidan saqlagan."),
+        tf("Qo'qon qo'shinida fillar bo'lgan.", "N", "Matnda fillar haqida aytilmagan."),
+        mcq("Buxoroda muntazam qo'shinni kim tuzdi?", ["Amir Nasrulla", "Shohmurod", "Abulfayzxon", "Muhammad Rahimbiy"], "Islohot 1837-yilda o'tkazilgan."),
+        mcq("Sarbozlar kimlar?", ["Piyoda askarlar", "To'pchilar", "Musiqachilar", "Elchilar"], "Otliqlar esa navkar deb atalgan."),
+        mcq("Katta qurol ustaxonasi qayerda bo'lgan?", ["O'ratepada", "Urganchda", "Shahrixonda", "Chimboyda"], "U yerda to'p, miltiq va tig'li qurollar yasalgan."),
+        mcq("Qo'qonda qo'shinni amalda kim boshqargan?", ["Mingboshi", "Yasovulboshi", "Mehtar", "Shayxulislom"], "Xivada bu vazifani yasovulboshi bajargan."),
+    ], terms=[("Sarboz", "muntazam qo'shindagi piyoda askar"), ("Navkar", "otliq jangchi"), ("Qora cherik", "urush paytida yig'iladigan nomuntazam qo'shin"), ("Pistirma", "yashirinib turgan qism")],
+       dates=[("1837-yil", "Buxorodagi harbiy islohot")],
+       people=[("Amir Nasrulla", "muntazam qo'shin tuzgan amir"), ("Muhammad Rahimxon I", "Xivada doimiy qo'shin tuzgan xon")]),
+    topic(35, "Turkistonning uch xonlikka bo'linib ketishi va uning oqibatlari", TEXT[35], [
+        tf("Sanoat to'ntarishi Buyuk Britaniyada boshlangan.", "T", "Qo'l mehnati o'rnini mashinalar egallagan."),
+        tf("Xonliklar iqtisodiy ittifoq tuzgan.", "F", "Ular ko'proq o'zaro urushgan."),
+        tf("Dengiz yo'llari ochilgach, Ipak yo'lining ahamiyati kamaygan.", "T", "Savdoning katta qismi dengizga ko'chgan."),
+        tf("Turkistonda birinchi temir yo'l 1825-yilda qurilgan.", "F", "1825-yilda temir yo'l Angliyada ochilgan."),
+        mcq("Uchinchi o'zbek davlati bo'lib qaysi xonlik ajralib chiqqan?", ["Qo'qon", "Xiva", "Buxoro", "Qashg'ar"], "Bu XVIII asr boshida yuz bergan."),
+        mcq("Nega dehqon yerni yaxshilashga kam intilgan?", ["Yer uniki bo'lmagani uchun", "Suv ko'p bo'lgani uchun", "Mashinalar ko'p bo'lgani uchun", "Soliq bo'lmagani uchun"], "Yerning ko'pi davlatniki bo'lib, ijaraga berilgan."),
+        mcq("Bo'linishning eng og'ir oqibati nima bo'ldi?", ["Rossiya bosqiniga yo'l ochildi", "Aholi butunlay ko'chib ketdi", "Savdo butunlay to'xtadi", "Yozuv yo'qoldi"], "Xonliklar bosqinga birgalikda qarshi tura olmadi."),
+        mcq("Xiva xonligida qaysi sulola hukmronlik qilgan?", ["Qo'ng'irotlar", "Minglar", "Mang'itlar", "Qojarlar"], "Minglar Qo'qonda, mang'itlar Buxoroda hukm surgan."),
+        tf("Buxoro amiri sanoat uchun Britaniyadan bug' mashinasi sotib olgan.", "N", "Matnda bu haqda ma'lumot yo'q."),
+    ], terms=[("Sanoat to'ntarishi", "qo'l mehnatidan mashinali ishlab chiqarishga o'tish"), ("Ichki bozor", "mamlakat ichidagi umumiy savdo maydoni"), ("Mustamlaka", "boshqa davlat bosib olgan va boshqaradigan o'lka")],
+       dates=[("1709-yil", "Qo'qon davlatining tashkil topishi"), ("1825-yil", "Angliyada birinchi jamoat temir yo'li")]),
+    topic(36, "O'zbek davlatlari tarixi bo'yicha manbalar", TEXT[36], [
+        tf("\"Abdullanoma\"ni Hofiz Tanish Buxoriy yozgan.", "T", "Asar Abdullaxon II davriga bag'ishlangan."),
+        tf("\"Shajarayi turk\" muallifi — Munis.", "F", "Muallifi Xiva xoni Abulg'ozixon."),
+        tf("\"Gulshan ul-mulk\" muallifi mang'itlar sulolasidan edi.", "T", "Muhammad Yoqub Doniyolbiyning o'g'li bo'lgan."),
+        tf("\"Umarnoma\" Istanbulda bosilgan.", "N", "Matnda uning nashri haqida aytilmagan."),
+        mcq("Tarixiy hujjatlar saqlanadigan muassasa nima?", ["Arxiv", "Karvonsaroy", "Devon", "Teatr"], "Tarixchilar hujjatlarni shu yerda o'rganadi."),
+        mcq("Boburga oid ma'lumotlar qaysi asarda bor?", ["\"Tarixi Rashidiy\"", "\"Shohidi iqbol\"", "\"Umarnoma\"", "\"Gulshan ul-mulk\""], "Muallifi Mirzo Muhammad Haydar."),
+        mcq("Xorazmning sug'orilish tarixini qaysi olim tadqiq qilgan?", ["Yahyo G'ulomov", "Abdulkarim Namangoniy", "Abdurahmon Tole", "Kamoliddin Binoiy"], "Bu XX asrdagi ilmiy tadqiqot."),
+        mcq("Saroy tarixchisining asariga nega tanqidiy qarash kerak?", ["U hukmdorni maqtashi mumkin", "U doim she'r bilan yozilgan", "U faqat urush haqida bo'ladi", "U arxivda saqlanmaydi"], "Shuning uchun manbalar o'zaro taqqoslanadi."),
+    ], terms=[("Arxiv", "hujjatlar saqlanadigan muassasa"), ("Manba", "o'tmish haqida ma'lumot beruvchi hujjat, asar yoki buyum"), ("Shajara", "avlodlar ro'yxati, nasabnoma")],
+       people=[("Abulg'ozixon", "\"Shajarayi turk\" muallifi, Xiva xoni"), ("Hofiz Tanish Buxoriy", "\"Abdullanoma\" muallifi"), ("Muhammad Yoqub", "\"Gulshan ul-mulk\" muallifi"), ("Bayoniy", "Xiva tarixchisi")]),
+]

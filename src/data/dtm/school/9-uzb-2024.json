@@ -1,0 +1,4425 @@
+{
+ "book": "9-uzb-2024",
+ "grade": 9,
+ "subject": "O'zbekiston tarixi",
+ "source": "9-sinf «O'zbekiston tarixi» darsligi (2024, yangi nashr)",
+ "chapters": [
+  {
+   "title": "XV asrning oxiri – XVI asrning boshlarida Turonda siyosiy vaziyat",
+   "topics": [
+    {
+     "n": 1,
+     "title": "Qipchoq dashti va Movarounnahrdagi siyosiy vaziyat",
+     "text": [
+      "## Abulxayrxon davlati",
+      "Jo'jixonning o'g'li Shaybon avlodidan bo'lgan Abulxayrxon 1428-yilda Turada xon qilib ko'tarildi va Sharqiy Qipchoq dashtini birlashtirdi. Bu davlat manbalarda \"O'zbek ulusi\" deb ataladi. 1430-yilda u Xorazmni qisqa muddatga egalladi, 1446-yilda esa Sig'noq va qo'shni shaharlarni olib, poytaxtini Sig'noqqa ko'chirdi.",
+      "## Qozoq xonligining boshlanishi",
+      "Abulxayrxondan yengilgan Girayxon va Jonibekxon Mo'g'uliston xoni huzuriga qochdi. Ularga Chu vodiysi va Yettisuvdan yer berildi. 1465–1466-yillarda shu yerda Qozoq xonligiga asos solindi.",
+      "## Temuriylar parokandaligi",
+      "Ulug'bek o'ldirilgach, taxt uchun kurash kuchaydi. Abu Said Abulxayrxon yordamida Samarqandni egalladi, 1459-yilda Hirotni ham uzil-kesil oldi. 1469-yilda Hirot taxtiga Husayn Boyqaro o'tirdi va temuriylar davlati ikkiga — Movarounnahr va Xurosonga bo'lindi.",
+      "## Boburning kurashi",
+      "1494-yilda Farg'ona hokimi Umarshayx Mirzo vafot etib, taxtga 12 yoshli o'g'li Bobur o'tirdi. U 1497-yilda yetti oylik qamaldan keyin Samarqandni oldi, ammo Andijondagi isyon tufayli shaharni tashlab ketdi. 1501-yil aprelda Saripul jangida Shayboniyxondan yengildi. 1504-yilda Movarounnahrni tark etib, G'azna va Kobulni egalladi.",
+      "## Hindiston va ijod",
+      "1526-yil aprelda Panipat jangida Bobur 12 ming kishilik qo'shin bilan Dehli sultoni Ibrohim Lo'diyning yuz minglik lashkarini yengdi va boburiylar davlatiga asos soldi. Undan \"Boburnoma\", islom huquqiga oid \"Mubayyin\" va ko'plab g'azal hamda ruboiylar qolgan."
+     ],
+     "terms": [
+      [
+       "O'zbek ulusi",
+       "Abulxayrxonning Sharqiy Qipchoq dashtidagi davlati"
+      ],
+      [
+       "Navkar",
+       "hukmdor yoki bek xizmatidagi jangchi"
+      ]
+     ],
+     "dates": [
+      [
+       "1428-yil",
+       "Abulxayrxon xon qilib ko'tarildi"
+      ],
+      [
+       "1465–1466",
+       "Qozoq xonligiga asos solindi"
+      ],
+      [
+       "1494-yil",
+       "Bobur Farg'ona taxtida"
+      ],
+      [
+       "1526-yil",
+       "Panipat jangi"
+      ]
+     ],
+     "people": [
+      [
+       "Abulxayrxon",
+       "O'zbek ulusi asoschisi"
+      ],
+      [
+       "Zahiriddin Muhammad Bobur",
+       "shoir, sarkarda, boburiylar sulolasi asoschisi"
+      ],
+      [
+       "Ibrohim Lo'diy",
+       "Dehli sultoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Abulxayrxon poytaxtini Turadan Sig'noqqa ko'chirgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu 1446-yilda bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bobur taxtga o'tirganda 12 yoshda edi.",
+       "answer": "To'g'ri",
+       "explain": "1494-yilda otasi Umarshayx Mirzo vafot etgach, taxtga o'tirdi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Panipat jangida Bobur qo'shini raqibnikidan ko'p edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Boburda 12 ming, Ibrohim Lo'diyda yuz mingga yaqin askar bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bobur Panipat jangida yaralangan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda Boburning yaralangani haqida aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qozoq xonligiga kimlar asos solgan?",
+       "options": [
+        "Abu Said va Husayn Boyqaro",
+        "Girayxon va Jonibekxon",
+        "Shohbudog' va Boyshayx",
+        "Humoyun va Komron"
+       ],
+       "answer": 1,
+       "explain": "Ular Abulxayrxondan qochib, Yettisuv va Chu vodiysida o'rnashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1469-yilda Hirot taxtini kim egalladi?",
+       "options": [
+        "Husayn Boyqaro",
+        "Abdulloh Mirzo",
+        "Umarshayx Mirzo",
+        "Abulqosim Bobur"
+       ],
+       "answer": 0,
+       "explain": "Shundan keyin temuriylar davlati ikki qismga bo'lindi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bobur Movarounnahrni qachon tark etib, Kobulga ketdi?",
+       "options": [
+        "1504-yilda",
+        "1494-yilda",
+        "1497-yilda",
+        "1526-yilda"
+       ],
+       "answer": 0,
+       "explain": "1504-yilda Hisor tog'lari orqali Afg'onistonga o'tgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Boburning islom huquqiga oid asari qaysi?",
+       "options": [
+        "\"Abdullanoma\"",
+        "\"Mubayyin\"",
+        "\"Shayboniynoma\"",
+        "\"Haft iqlim\""
+       ],
+       "answer": 1,
+       "explain": "\"Mubayyin\" o'g'illari uchun qo'llanma sifatida yozilgan."
+      }
+     ],
+     "pages": "6–13",
+     "label": "1–2",
+     "id": "9-uzb-2024-1"
+    },
+    {
+     "n": 3,
+     "title": "Movarounnahrda Shayboniy hukmronligining o'rnatilishi",
+     "text": [
+      "## Muhammad Shayboniyning yuksalishi",
+      "Muhammad Shayboniy Abulxayrxonning nabirasi, Shohbudog' Sultonning o'g'li edi. Otasidan erta ayrilib, bobosi qaramog'ida o'sdi. 1468-yilda qulagan O'zbek ulusini 1480-yilda qayta tikladi va temuriylar nizosidan foydalanib, 1499-yilda Movarounnahrga yurish boshladi.",
+      "## Samarqand uchun kurash",
+      "1500-yilda Sulton Ali Mirzo Samarqandni unga jangsiz topshirdi. Bobur shaharni o'sha yiliyoq qaytarib oldi, lekin 1501-yilda Saripul jangida yengildi. Bir necha oylik qamaldan so'ng Samarqand uzil-kesil Shayboniyxon qo'liga o'tdi.",
+      "## Yagona davlat",
+      "1503-yilda Shayboniyxon Toshkent xoni Mahmudxon va Boburning birlashgan qo'shinini tor-mor qildi. 1505–1507-yillarda Urganch, Balx va Hirot ham olindi. Davlat Sirdaryodan Qandahorgacha, Kaspiy dengizidan Xitoy chegaralarigacha yetdi. 1510-yilda esa u Marv yaqinida Eron shohi Ismoil Safaviy bilan jangda halok bo'ldi.",
+      "## Boburning so'nggi urinishi",
+      "Bobur shoh Ismoil bilan ittifoq tuzib, 1511-yilda Samarqandni uchinchi marta egalladi. Ammo shia qo'shin bilan kelgani aholini norozi qildi. 1512-yil 28-aprelda Ko'li Malikda, noyabrda G'ijduvonda yengilib, Kobulga qaytdi va e'tiborini Hindistonga qaratdi.",
+      "## Keyingi shayboniylar",
+      "Ubaydullaxon 1533-yilda poytaxtni Samarqanddan Buxoroga ko'chirdi, davlat Buxoro xonligi deb atala boshladi. Uning vafotidan keyin Buxoro va Samarqandda ikki hokimiyat yuzaga keldi. Abdullaxon II 1557-yilda Buxoroni olib, mamlakatni qayta birlashtirdi, 1583-yilda rasman oliy xon bo'ldi. 1598-yilda u, olti oydan so'ng o'g'li Abdulmo'min ham vafot etdi. 1601-yilda sulola barham topdi."
+     ],
+     "terms": [
+      [
+       "Qo'shhokimiyatchilik",
+       "bir davlatda ikki hukmdorning bir vaqtda hukm yuritishi"
+      ]
+     ],
+     "dates": [
+      [
+       "1501-yil",
+       "Samarqand uzil-kesil Shayboniyxon qo'lida"
+      ],
+      [
+       "1510-yil",
+       "Marv jangi"
+      ],
+      [
+       "1512-yil",
+       "Ko'li Malik va G'ijduvon janglari"
+      ],
+      [
+       "1601-yil",
+       "shayboniylar sulolasining tugashi"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad Shayboniyxon",
+       "shayboniylar davlati asoschisi"
+      ],
+      [
+       "Ubaydullaxon",
+       "poytaxtni Buxoroga ko'chirgan xon"
+      ],
+      [
+       "Abdullaxon II",
+       "davlatni qayta birlashtirgan xon"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Muhammad Shayboniy Abulxayrxonning nabirasi edi.",
+       "answer": "To'g'ri",
+       "explain": "U Shohbudog' Sultonning o'g'li."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sulton Ali Mirzo Samarqandni uzoq jangdan keyin topshirgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1500-yilda shaharni jangsiz topshirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shayboniyxon Marv yaqinidagi jangda halok bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "1510-yilda Ismoil Safaviy qo'shinidan yengilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ubaydullaxon Hirotda madrasa qurdirgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bu haqda ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Davlat poytaxti qachon Samarqanddan Buxoroga ko'chirildi?",
+       "options": [
+        "1533-yilda",
+        "1501-yilda",
+        "1557-yilda",
+        "1598-yilda"
+       ],
+       "answer": 0,
+       "explain": "Buni Ubaydullaxon amalga oshirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1511-yilda Bobur kim bilan ittifoq tuzgan?",
+       "options": [
+        "Mahmudxon bilan",
+        "Shoh Ismoil bilan",
+        "Husayn Boyqaro bilan",
+        "Suyunchxo'ja bilan"
+       ],
+       "answer": 1,
+       "explain": "Eron shohi yordamida Samarqandni uchinchi marta oldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bobur Movarounnahrdan umidini uzishiga qaysi mag'lubiyat sabab bo'ldi?",
+       "options": [
+        "Panipat jangi",
+        "G'ijduvon jangi",
+        "Marv jangi",
+        "Saripul jangi"
+       ],
+       "answer": 1,
+       "explain": "1512-yil noyabrdagi mag'lubiyatdan keyin u Kobulga qaytdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Parchalangan davlatni XVI asr ikkinchi yarmida kim qayta birlashtirdi?",
+       "options": [
+        "Abdulazizxon",
+        "Abdullaxon II",
+        "Abdullatifxon",
+        "Pir Muhammadxon II"
+       ],
+       "answer": 1,
+       "explain": "U 1557-yilda Buxoroni olishdan boshlagan."
+      }
+     ],
+     "pages": "14–18",
+     "id": "9-uzb-2024-3"
+    },
+    {
+     "n": 4,
+     "title": "Shayboniylar davrida davlat boshqaruvi",
+     "text": [
+      "## Boshqaruv asoslari",
+      "Shayboniylar davlati ikki an'anani birlashtirdi: o'troq aholining murakkab idora tizimi va yarimko'chmanchilar udumlari. Oliy boshqaruv organi dargoh edi. Devonlarning vazifalari asta-sekin dargoh xizmatlariga o'tdi, devonlar ahamiyati pasaydi.",
+      "## Xon va taxt vorisi",
+      "Davlat tepasida xon turgan. Yangi xon oq kigizga solib ko'tarilgan, kigizning to'rt uchini urug' vakillari, amirlar va ulamolar ushlagan. Taxt avval suloladagi eng yoshi ulug' shahzodaga o'tgan. Abdullaxon II davrida otadan o'g'ilga qoldirish odati shakllandi. Valiahd \"qolg'a\" deb atalgan, unga Balx viloyati berilgan.",
+      "## Yirik mansablar",
+      "Naqib xonning ichki va tashqi siyosat hamda harbiy ishlardagi eng yaqin maslahatchisi edi. Otaliq shahzodalarni tarbiyalagan. Parvonachi xon yorliqlarini egasiga yetkazgan. Dodxoh aholi arzlarini qabul qilgan va elchilar bilan ishlagan. Ko'kaldosh xonga eng yaqin kishilardan, odatda u bilan bir onani emgan shaxs bo'lgan. Bosh vazir — devonbegi moliya, soliq va yer-suv ishlarini boshqargan.",
+      "## Saroy xizmatlari va qozilar",
+      "Mirshab tungi qo'riqlash boshlig'i, miroxur xon otlariga mas'ul, qushbegi ov ishlariga javobgar, shig'ovul elchilarni kutib oluvchi amaldor edi. Sud ishlarini shariat asosida qozilar yuritgan. Buxoro qozisi qozikalon deb atalgan va viloyat qozilari unga bo'ysungan. Qo'shinda qozi askar bo'lgan.",
+      "## Qo'shin",
+      "Qo'shin otliq va piyoda qismlardan tuzilgan, nayza, qilich, manjaniq va shotular ishlatilgan. XVI asrning ikkinchi yarmidan Usmoniylar davlati va Rossiyadan keltirilgan pilta miltiq va zambaraklar paydo bo'ldi."
+     ],
+     "terms": [
+      [
+       "Dargoh",
+       "oliy boshqaruv organi, xon saroyi"
+      ],
+      [
+       "Qolg'a",
+       "taxt vorisi"
+      ],
+      [
+       "Mirshab",
+       "tungi qo'riqlash boshlig'i"
+      ],
+      [
+       "Miroxur",
+       "xon otlariga mas'ul amaldor"
+      ]
+     ],
+     "dates": [
+      [
+       "XVI asr 2-yarmi",
+       "qo'shinda pilta miltiq va zambaraklar"
+      ]
+     ],
+     "people": [
+      [
+       "Suyunchxo'ja",
+       "Ko'chkunchixon davridagi qolg'a"
+      ],
+      [
+       "Abdullaxon II",
+       "taxtni o'g'ilga qoldirish tartibini mustahkamlagan"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Yangi xon oq kigizga solib ko'tarilgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu yarimko'chmanchilar udumi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dastlab taxt faqat otadan o'g'ilga o'tgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Avval suloladagi eng yoshi ulug' shahzodaga o'tgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Valiahdga Balx viloyati berilgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu tartibni Abdullaxon II kiritgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Naqib mansabiga faqat Balxliklar tayinlangan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda naqiblarning qayerdan bo'lgani aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shahzodalar tarbiyasiga kim mas'ul bo'lgan?",
+       "options": [
+        "Dodxoh",
+        "Mirshab",
+        "Miroxur",
+        "Otaliq"
+       ],
+       "answer": 3,
+       "explain": "Otaliq odatda tajribali amirlardan tanlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aholining arzlarini qabul qilgan amaldor kim?",
+       "options": [
+        "Parvonachi",
+        "Qushbegi",
+        "Dodxoh",
+        "Ko'kaldosh"
+       ],
+       "answer": 2,
+       "explain": "Dodxoh adolat tartiblarini ham nazorat qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Moliya va soliq ishlarini boshqargan bosh vazir qanday atalgan?",
+       "options": [
+        "Naqib",
+        "Devonbegi",
+        "Shig'ovul",
+        "Qolg'a"
+       ],
+       "answer": 1,
+       "explain": "Devonbegi xonga har kuni hisobot bergan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoro shahrining bosh qozisi qanday atalgan?",
+       "options": [
+        "Qozikalon",
+        "Qozi askar",
+        "Muftiy",
+        "Muhtasib"
+       ],
+       "answer": 0,
+       "explain": "Viloyat qozilari unga bo'ysungan."
+      }
+     ],
+     "pages": "19–21",
+     "id": "9-uzb-2024-4"
+    },
+    {
+     "n": 5,
+     "title": "Shayboniylar davrida ijtimoiy-iqtisodiy hayot",
+     "text": [
+      "## Aholi qatlamlari",
+      "Jamiyat xon sulolasi, amirlar, amaldorlar, harbiylar, dindorlar, mulkdorlar, dehqon, hunarmand, savdogar va kambag'allardan iborat edi. Aholining ko'pi sug'oriladigan vohalarda yashagan. Yarimko'chmanchi qarluq, qang'li, barlos, jaloyir kabi urug'lar lalmikor yerlarda dehqonchilik va chorvachilik bilan shug'ullangan.",
+      "## Dehqonchilikni tiklash",
+      "Urushlar ko'p xo'jaliklarni xonavayron qilgan edi. Shayboniyxon xazinaga soliq tushumi kamaymasligi uchun qochib ketgan dehqonlarni yerlariga qaytardi va ularga soliq imtiyozlari berdi.",
+      "## Suv inshootlari",
+      "Shayboniyxon Zarafshonning Oqdaryo va Qoradaryoga ajralish joyida suvayirg'ich qurdirdi. Abdullaxon II davrida Zarafshondan Jizzax vohasigacha Tuyatortar arig'i tortildi, Murg'ob vohasida Hovuzixon suv ombori, Puli Karmana va Puli Mehtar kabi ko'priklar barpo etildi. 1582-yilda uning buyrug'i bilan Nurota tog'larida Abdullaxon bandi qurila boshladi. To'g'onning uchdan ikki qismi hozir ham saqlangan.",
+      "## Hunarmandchilik",
+      "Samarqand qozilik hujjatlarida oltmishdan ortiq hunar tilga olinadi. To'qimachilik yetakchi soha bo'lgan: bo'z, olacha, zandanachi, atlas, baxmal, kimxob to'qilgan. Samarqandning qirmizi baxmali va qog'ozi chet ellarda ham mashhur edi, Bobur ularni \"Boburnoma\"da maqtagan. Qog'oz juvozlari Konigilda joylashgan.",
+      "## Boshqa sohalar",
+      "Kulolchilik, yog'och va teriga ishlov berish, kemasozlik, zargarlik, qurolsozlik ham rivojlandi. Temirchilar mehnat qurollari, idishlar, dubulg'a va sovutlar yasagan. Mahsulotlar qo'shni shahar va mamlakatlarga ham sotilgan."
+     ],
+     "terms": [
+      [
+       "Lalmi yer",
+       "faqat yomg'ir suvi bilan ekiladigan yer"
+      ],
+      [
+       "Band",
+       "suv to'playdigan to'g'on"
+      ],
+      [
+       "Juvoz",
+       "bu yerda: qog'oz tayyorlaydigan qurilma"
+      ]
+     ],
+     "dates": [
+      [
+       "1582-yil",
+       "Abdullaxon bandini qurishga buyruq"
+      ]
+     ],
+     "people": [
+      [
+       "Hofiz Tanish Buxoriy",
+       "Abdullaxon II davri tarixchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Shayboniyxon qaytgan dehqonlarga soliq imtiyozi bergan.",
+       "answer": "To'g'ri",
+       "explain": "Maqsad — xazina tushumini saqlab qolish edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tuyatortar arig'i suvni Zarafshondan Jizzax vohasiga olib borgan.",
+       "answer": "To'g'ri",
+       "explain": "U Abdullaxon II davrida tortilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Abdullaxon bandidan hozir hech narsa qolmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "To'g'onning uchdan ikki qismi saqlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tuyatortar arig'ini qazishda ming kishi ishlagan.",
+       "answer": "Berilmagan",
+       "explain": "Ishchilar soni matnda keltirilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Abdullaxon bandi qayerda joylashgan?",
+       "options": [
+        "Murg'ob vohasida",
+        "Farg'ona vodiysida",
+        "Xorazmda",
+        "Nurota tog'larida"
+       ],
+       "answer": 3,
+       "explain": "U hozirgi Navoiy viloyati hududida."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Samarqandning chet elda ham mashhur bo'lgan mahsulotlari qaysi?",
+       "options": [
+        "Gilam va choy",
+        "Baxmal va qog'oz",
+        "Chinni va shakar",
+        "Marvarid va doka"
+       ],
+       "answer": 1,
+       "explain": "Bobur ham bu mahsulotlarni maqtagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Samarqand hujjatlarida nechta hunar tilga olinadi?",
+       "options": [
+        "Oltmishdan ortiq",
+        "Yigirmata",
+        "O'ttizta",
+        "Yuzdan ortiq"
+       ],
+       "answer": 0,
+       "explain": "Bu qozilik hujjatlarida ko'rsatilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oqdaryo va Qoradaryo ajralishidagi suvayirg'ichni kim qurdirgan?",
+       "options": [
+        "Abdullaxon II",
+        "Muhammad Shayboniyxon",
+        "Ubaydullaxon",
+        "Bobur"
+       ],
+       "answer": 1,
+       "explain": "Bu Zarafshon daryosidagi inshoot."
+      }
+     ],
+     "pages": "22–27",
+     "id": "9-uzb-2024-5"
+    },
+    {
+     "n": 6,
+     "title": "Shayboniylar davrida ichki va tashqi savdo",
+     "text": [
+      "## Savdo markazlari",
+      "Shayboniylar davrida savdo o'sdi. 1558-yilda Buxoroga kelgan ingliz diplomati Antoni Jenkinson shaharda har yili Hindiston, Eron, Balx va Rossiyadan kelgan savdogarlar yig'ilishini yozgan. Samarqandda har bir hunarning alohida bozori bo'lgan, buni Bobur ham ta'kidlagan.",
+      "## Tashqi savdo",
+      "Hind savdogarlari qimmatbaho toshlar, marvarid, doka, kimxob, shakar, xina, shol va qo'lyozmalar olib kelgan. Ular bu yerdan o'z yurtlarida xaridorgir mollarni olib ketgan. Karvon yo'llarida ko'prik, rabot va sardobalar qurilgani savdoni osonlashtirgan.",
+      "## Pul muomalasi",
+      "Oltin ashrafiy, kumush tanga va mis dinorlar ishlatilgan. Muhammad Shayboniyxon har xil og'irlikdagi tangalar o'rniga 5,2 grammlik bir xil kumush tanga chiqardi. Bitta kumush tanga 20–21 mis tangaga teng bo'lgan.",
+      "## Abdullaxon II islohoti",
+      "Kumush narxi oshib, tangalar chet elga olib chiqib ketildi va zarbxonalarga metall yetishmay qoldi. Abdullaxon II pul islohoti o'tkazdi: kichik oltin tanga zarb etildi, kumush tanganing qiymati bir yarim baravar oshdi. Zarb ishlari markazlashtirildi, asosiy zarbxona Buxoroda edi. Balx, Samarqand va Toshkentda ham tanga zarb qilingan.",
+      "## Soliqlar",
+      "Asosiy yer solig'i xiroj yoki mol deb atalgan. Bog' va polizdan tanob puli, bedazordan alaf puli olingan, ikkalasi ba'zan tanobona deyilgan. Ixrojot saroy va qo'shin xarajatlari uchun yig'ilgan. Zakot daromadning qirqdan bir qismi bo'lgan: 40 qo'ydan bittasi. Aholi ariq qazish, qal'a va devor ta'mirlash kabi majburiyatlarni ham bajargan."
+     ],
+     "terms": [
+      [
+       "Ashrafiy",
+       "oltin tanga"
+      ],
+      [
+       "Xiroj",
+       "asosiy yer solig'i"
+      ],
+      [
+       "Tanobona",
+       "tanob puli va alaf pulining umumiy nomi"
+      ],
+      [
+       "Ixrojot",
+       "saroy va qo'shin xarajatlari uchun soliqlar"
+      ]
+     ],
+     "dates": [
+      [
+       "1558-yil",
+       "A. Jenkinsonning Buxoroga kelishi"
+      ]
+     ],
+     "people": [
+      [
+       "Antoni Jenkinson",
+       "ingliz sayyohi, savdo agenti va diplomat"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Antoni Jenkinson Buxoroda turli mamlakat savdogarlarini ko'rgan.",
+       "answer": "To'g'ri",
+       "explain": "U Hindiston, Eron, Balx va Rossiya savdogarlarini tilga olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shayboniyxon kumush tanganing og'irligini bir xil qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Tanga 5,2 gramm bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Asosiy zarbxona Toshkentda bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Asosiy zarbxona Buxoroda edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Jenkinson Buxoroda uy sotib olgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bu haqda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Zakot daromadning qancha qismini tashkil qilgan?",
+       "options": [
+        "1/40",
+        "1/10",
+        "1/20",
+        "1/4"
+       ],
+       "answer": 0,
+       "explain": "Masalan, 40 qo'ydan bittasi berilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Asosiy yer solig'i qanday atalgan?",
+       "options": [
+        "Alaf puli",
+        "Zakot",
+        "Tog'ar",
+        "Xiroj"
+       ],
+       "answer": 3,
+       "explain": "Xiroj \"mol\" deb ham atalgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kumush tanga tanqisligiga nima sabab bo'lgan?",
+       "options": [
+        "Zarbxonalarning yopilishi",
+        "Tangalarning chet elga olib chiqilishi",
+        "Savdoning to'xtashi",
+        "Oltinning ko'payishi"
+       ],
+       "answer": 1,
+       "explain": "Kumush narxi oshgani uchun tangalar mamlakatdan chiqib ketgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bedazorlardan olingan soliq qaysi?",
+       "options": [
+        "Tanob puli",
+        "Ixrojot",
+        "Zakot",
+        "Alaf puli"
+       ],
+       "answer": 3,
+       "explain": "Tanob puli esa bog' va polizlardan olingan."
+      }
+     ],
+     "pages": "28–30",
+     "id": "9-uzb-2024-6"
+    },
+    {
+     "n": 7,
+     "title": "Shayboniylar davrida madaniy hayot",
+     "text": [
+      "## Madaniy markazlar",
+      "Madaniy hayot markazlari Samarqand va Buxoro edi. Manbalarga ko'ra, Abdullaxon II davrida mingdan ortiq inshoot — madrasa, masjid, xonaqoh, rabot, sardoba va ko'prik qurilgan. Adabiyot, tarix, xattotlik, musiqa, matematika, astronomiya va tibbiyot rivojlandi.",
+      "## Ijodkor hukmdorlar",
+      "Shayboniyxon, Ubaydullaxon va Abdullaxon II she'r yozgan. Shayboniyxonning \"Devon\"i Istanbulda, \"Bahr ul-hudo\" asari Britaniya muzeyida saqlanadi. Uning davrida o'zbek tilining mavqeyi oshdi: \"Zafarnoma\" va boshqa asarlar turkiy tilga tarjima qilindi.",
+      "## Asarlar",
+      "Muhammad Solihning \"Shayboniynoma\" dostoni Shayboniyxon hayotini 1505-yilgacha bo'lgan voqealar bilan tasvirlaydi. Hasanxo'ja Nisoriyning \"Muzakkiri ahbob\" tazkirasi O'rta Osiyo, Eron va Hindiston adabiy muhiti haqida ma'lumot beradi. Hofiz Tanish Buxoriy \"Abdullanoma\"ni, Mutribiy esa \"Tazkirat ush-shuaro\"ni yozdi. Tabib Sulton Ali \"Dastur al-iloj\" asarini yaratdi.",
+      "## Miniatyura va kutubxonalar",
+      "Miniatyuralarda endi oddiy odamlar — baliqchi, bog'bon, o'tinchilar ham tasvirlandi, portret janri rivojlandi. Buxoro rassomligiga safaviylar va hind uslubi ta'sir qildi. Abdulazizxon kutubxonasida mashhur xattotlar ko'chirgan qo'lyozmalar saqlangan, Abdullaxon II ham katta kutubxona tashkil etgan.",
+      "## Ta'lim islohoti",
+      "Shayboniyxonga bilimli amaldorlar kerak edi, shuning uchun ko'p bosqichli ta'lim joriy qilindi. Bolalar 6 yoshdan maktabga borib, ikki yil o'qigan, keyin madrasaga o'tgan. Madrasa uch bosqichdan iborat bo'lib, har biri sakkiz yil davom etgan."
+     ],
+     "terms": [
+      [
+       "Tazkira",
+       "shoirlar haqida ma'lumot va ularning she'rlaridan namunalar to'plami"
+      ],
+      [
+       "Miniatyura",
+       "qo'lyozma kitoblarga chizilgan kichik rasm"
+      ]
+     ],
+     "dates": [
+      [
+       "1505-yil",
+       "\"Shayboniynoma\" voqealari shu yilgacha boradi"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad Solih",
+       "shoir, \"Shayboniynoma\" muallifi"
+      ],
+      [
+       "Hasanxo'ja Nisoriy",
+       "\"Muzakkiri ahbob\" muallifi"
+      ],
+      [
+       "Sulton Ali",
+       "tabib, \"Dastur al-iloj\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Shayboniyxon davrida o'zbek tilining mavqeyi oshgan.",
+       "answer": "To'g'ri",
+       "explain": "Ko'p asarlar turkiy tilga tarjima qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Shayboniynoma\" dostonini Hasanxo'ja Nisoriy yozgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Muallifi — Muhammad Solih."
+      },
+      {
+       "kind": "tf",
+       "prompt": "XVI asr miniatyuralarida oddiy odamlar ham tasvirlangan.",
+       "answer": "To'g'ri",
+       "explain": "Baliqchi, bog'bon, o'tinchilar chizilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muhammad Solih Buxoroda madrasa mudarrisi bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bu haqda ma'lumot berilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Madrasadagi har bir bosqich necha yil davom etgan?",
+       "options": [
+        "8 yil",
+        "2 yil",
+        "3 yil",
+        "6 yil"
+       ],
+       "answer": 0,
+       "explain": "Madrasa uch bosqichli bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bolalar maktabga necha yoshdan borgan?",
+       "options": [
+        "8 yoshdan",
+        "10 yoshdan",
+        "5 yoshdan",
+        "6 yoshdan"
+       ],
+       "answer": 3,
+       "explain": "Maktabda ikki yil o'qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Muzakkiri ahbob\" qanday asar?",
+       "options": [
+        "Tibbiyot qo'llanmasi",
+        "Soliq daftari",
+        "Adabiy muhit haqidagi tazkira",
+        "Geografik xarita"
+       ],
+       "answer": 2,
+       "explain": "Uni Hasanxo'ja Nisoriy yozgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ta'lim islohotining asosiy maqsadi nima edi?",
+       "options": [
+        "Soliqlarni kamaytirish",
+        "Qo'shinni ko'paytirish",
+        "Bilimli amaldorlar tayyorlash",
+        "Savdoni cheklash"
+       ],
+       "answer": 2,
+       "explain": "Boshqaruvga ilmli kishilar kerak bo'lgan."
+      }
+     ],
+     "pages": "31–34",
+     "id": "9-uzb-2024-7"
+    },
+    {
+     "n": 8,
+     "title": "Shayboniylar davri me'morchiligi",
+     "text": [
+      "## Umumiy manzara",
+      "Shayboniylar 1500–1601-yillarda temuriylar me'morchiligi an'analarini davom ettirdi. Buxoroning mudofaa devorlari mustahkamlandi, ko'chalarida mahobatli binolar paydo bo'ldi. Qurilishlarda Movarounnahr, Hirot va Balx ustalari ishladi.",
+      "## Mir Arab va Abdullaxon madrasalari",
+      "Mir Arab madrasasi Buxoroda Minorayi kalon qarshisida 1530-yillarda shayx Sayyid Abdulloh Yamaniy — xalq orasidagi nomi bilan Mir Arab tomonidan qurila boshladi. U 1536-yilda vafot etgach, ishni kuyovi Shayx Zakariyo tugatdi. Madrasada Ubaydullaxon ham dafn etilgan. Abdullaxon II esa onasiga atab Modarixon madrasasini, uning ro'parasida o'z nomidagi madrasani qurdirdi. Ikki bino \"qo'sh\" uslubining namunasidir.",
+      "## Toqlar va hammomlar",
+      "Toq — chorrahada qurilgan gumbazli savdo binosi. Toqi Zargaronda 36 ta zargarlik ustaxonasi va do'kon bo'lgan, bu yerga arab, hind, xitoy, rus savdogarlari kelgan. Hammomlar pol ostidagi kanallardan o'tgan issiq havo bilan isitilgan. Jenkinson Buxoro hammomlarining go'zalligiga qoyil qolgan. Bozori Kord hammomi hozir ham ishlaydi.",
+      "## Toshkent yodgorliklari",
+      "Ko'kaldosh madrasasi 1551–1575-yillar oralig'ida Chorsuda qurilgan, unda 38 ta hujra bo'lgan. Baroqxon madrasasini Toshkent hokimi Suyunchxo'janing o'g'li Navro'z Ahmadxon, ya'ni Baroqxon qurdirgan. U ikki maqbarani o'z ichiga olgan, ko'k gumbazi 22 metrga yetgan.",
+      "## Qurilish uslubi",
+      "Madrasalar baland peshtoqli bo'lib, kirishning ikki tomonida darsxona va masjid joylashgan. Ichki hovlini hujralar o'ragan. Devorlar sirkor parchin, girih va ganch naqshlar bilan bezatilgan."
+     ],
+     "terms": [
+      [
+       "Toq",
+       "chorrahada qurilgan gumbazli savdo binosi"
+      ],
+      [
+       "Peshtoq",
+       "binoning kirish qismidagi baland ravoqli old tomoni"
+      ],
+      [
+       "Hujra",
+       "madrasa talabasi yashaydigan xona"
+      ],
+      [
+       "Girih",
+       "geometrik naqsh"
+      ]
+     ],
+     "dates": [
+      [
+       "1536-yil",
+       "Mir Arabning vafoti"
+      ],
+      [
+       "1551–1575",
+       "Ko'kaldosh madrasasi qurilishi"
+      ]
+     ],
+     "people": [
+      [
+       "Mir Arab",
+       "shayx, Buxorodagi madrasa asoschisi"
+      ],
+      [
+       "Baroqxon (Navro'z Ahmadxon)",
+       "Toshkentdagi madrasani qurdirgan shayboniy hukmdor"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Modarixon madrasasi Abdullaxon II ning onasiga atab qurilgan.",
+       "answer": "To'g'ri",
+       "explain": "U Abdullaxon madrasasining ro'parasida joylashgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mir Arab madrasasi Toshkentda joylashgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U Buxoroda, Minorayi kalon qarshisida."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buxoro hammomlari pol ostidan issiq havo bilan isitilgan.",
+       "answer": "To'g'ri",
+       "explain": "Issiq havo maxsus kanallardan o'tgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Toqi Zargaronni o'n yil davomida qurishgan.",
+       "answer": "Berilmagan",
+       "explain": "Qurilish muddati matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkentdagi Ko'kaldosh madrasasi qachon qurilgan?",
+       "options": [
+        "1500–1510-yillarda",
+        "1530–1536-yillarda",
+        "1551–1575-yillarda",
+        "1595–1601-yillarda"
+       ],
+       "answer": 2,
+       "explain": "Madrasa Chorsu maydonida joylashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toqi Zargaron nima uchun qurilgan?",
+       "options": [
+        "Dars berish uchun",
+        "Savdo va zargarlik uchun",
+        "Askarlar yashashi uchun",
+        "Suv saqlash uchun"
+       ],
+       "answer": 1,
+       "explain": "Unda 36 ta ustaxona va do'kon bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mir Arabning asl ismi nima?",
+       "options": [
+        "Shayx Zakariyo",
+        "Navro'z Ahmad",
+        "Hasanxo'ja Nisoriy",
+        "Sayyid Abdulloh Yamaniy"
+       ],
+       "answer": 3,
+       "explain": "Shayx Zakariyo uning kuyovi bo'lib, qurilishni tugatgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Baroqxon kimning o'g'li edi?",
+       "options": [
+        "Abdullaxon II ning",
+        "Suyunchxo'janing",
+        "Ubaydullaxonning",
+        "Ko'chkunchixonning"
+       ],
+       "answer": 1,
+       "explain": "Suyunchxo'ja Toshkent hokimi bo'lgan."
+      }
+     ],
+     "pages": "35–42",
+     "id": "9-uzb-2024-8"
+    },
+    {
+     "n": 9,
+     "title": "Shayboniylarning tashqi siyosati",
+     "text": [
+      "## Xuroson uchun kurash",
+      "XVI asrda mintaqada uch kuch — shayboniylar, Erondagi safaviylar va Hindistondagi boburiylar to'qnashdi. Asosiy bahs Xuroson ustida edi. Muhammad Shayboniyxon, Ubaydullaxon va Abdullaxon II davrida shayboniylar ustun keldi, boshqa vaqtlarda safaviylar g'olib bo'ldi.",
+      "## Usmoniylar bilan aloqa",
+      "Usmoniylar davlati ham safaviylarga raqib bo'lgani uchun shayboniylar u bilan ittifoqqa intildi. 1576-yildan keyin Eronda inqiroz boshlandi, sulton Murod III safaviylarga qarshi urush ochdi. Abdullaxon II bundan foydalanib, Mashhad, Nishopur va boshqa shaharlarni egalladi.",
+      "## Boburiylar bilan munosabat",
+      "Boburiylar safaviylarga qarshi kurashga faol qo'shilmadi. Abdullaxon II Badaxshonni olgach, Akbarshohga Mir Quraysh boshchiligida elchi yubordi. 1586-yilda Hindistondan Hakim Humom va Sadr Jahon elchiligi keldi — Akbarshoh munosabatni keskinlashtirmaslikni tanladi.",
+      "## Qozoq va Sibir xonliklari",
+      "Qozoq sultonlari Movarounnahrga hujum qilib turgan. 1509-yilda Shayboniyxon ularga zarba berib, Sig'noq, Yassi va Savronni oldi, Ahmad Yassaviy maqbarasini ta'mirlashni buyurdi. 1563-yilda Kuchumxon Abdullaxon II yordamida Sibir xoni bo'ldi. 1574-yilda u Buxorodan islomni yoyish uchun sayyid va shayxlar so'radi.",
+      "## Moskva davlati",
+      "Ivan Grozniy 1552-yilda Qozonni, 1556-yilda Ashtarxonni bosib oldi. 1581-yildan Yermak kazaklari Sibirga yurish qildi. Sibirdagi ruslar mol yetishmasligidan shikoyat qilgach, rus hukumati buxorolik savdogarlarni soliq va bojdan ozod etdi. Shu tariqa savdo va elchilik aloqalari kengaydi."
+     ],
+     "terms": [
+      [
+       "Safaviylar",
+       "XVI–XVIII asrlarda Eronni boshqargan sulola"
+      ],
+      [
+       "Boj",
+       "chegaradan o'tgan mol uchun olinadigan to'lov"
+      ]
+     ],
+     "dates": [
+      [
+       "1509-yil",
+       "Shayboniyxonning qozoq sultonlariga zarbasi"
+      ],
+      [
+       "1552-yil",
+       "Qozonning bosib olinishi"
+      ],
+      [
+       "1586-yil",
+       "Akbarshoh elchilari Buxoroda"
+      ]
+     ],
+     "people": [
+      [
+       "Kuchumxon",
+       "Sibir xoni"
+      ],
+      [
+       "Akbarshoh",
+       "boburiy hukmdor"
+      ],
+      [
+       "Murod III",
+       "usmoniylar sultoni"
+      ],
+      [
+       "Yermak",
+       "Sibirga yurish qilgan kazaklar boshlig'i"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Shayboniylar va safaviylar Xuroson uchun kurashgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu hudud siyosiy va iqtisodiy jihatdan muhim edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Boburiylar safaviylarga qarshi shayboniylar bilan birga faol jang qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular bu kurashga aralashmaslikni afzal ko'rgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kuchumxon Sibirda hokimiyatga Abdullaxon II yordami bilan kelgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu 1563-yilda bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mir Quraysh Hindistonda uch yil qolgan.",
+       "answer": "Berilmagan",
+       "explain": "Elchi u yerda qancha turgani aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ivan Grozniy Ashtarxon xonligini qachon bosib oldi?",
+       "options": [
+        "1552-yilda",
+        "1556-yilda",
+        "1563-yilda",
+        "1581-yilda"
+       ],
+       "answer": 1,
+       "explain": "1552-yilda esa Qozon xonligi olingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kuchumxon 1574-yilda Abdullaxon II dan nimani so'radi?",
+       "options": [
+        "Islomni yoyish uchun shayxlar",
+        "Oltin va kumush",
+        "Zambaraklar",
+        "Savdo kemalari"
+       ],
+       "answer": 0,
+       "explain": "Xon bu iltimosni bajargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1586-yilda Buxoroga elchi yuborgan hukmdor kim?",
+       "options": [
+        "Murod III",
+        "Shoh Ismoil",
+        "Akbarshoh",
+        "Ivan Grozniy"
+       ],
+       "answer": 2,
+       "explain": "Elchilikka Hakim Humom va Sadr Jahon boshchilik qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rus hukumati nega buxorolik savdogarlarga imtiyoz berdi?",
+       "options": [
+        "Sibirda mol yetishmagani uchun",
+        "Usmoniylar talab qilgani uchun",
+        "Buxoro urushda yutgani uchun",
+        "Eron bilan savdoni to'xtatish uchun"
+       ],
+       "answer": 0,
+       "explain": "Sibirdagi ruslar savdogarlar kelishini so'ragan."
+      }
+     ],
+     "pages": "43–46",
+     "id": "9-uzb-2024-9"
+    }
+   ]
+  },
+  {
+   "title": "Mamlakatimiz tarixida ashtarxoniylar va mang'itlar sulolasi",
+   "topics": [
+    {
+     "n": 10,
+     "title": "Ashtarxoniylarning hukmronlik davri",
+     "text": [
+      "## Sulolaning kelib chiqishi",
+      "1556-yilda Ashtarxon xonligi Rossiya tomonidan bosib olingach, Yor Muhammadxon Buxoroga ko'chib keldi. Shayboniy Iskandarxon qizi Zuhrabonuni uning o'g'li Joni Muhammadga berdi. Bu nikohdan Din Muhammad, Boqi Muhammad va Vali Muhammad tug'ildi.",
+      "## Hokimiyat almashuvi",
+      "So'nggi shayboniy Pir Muhammadxon II ashtarxoniylar bilan jangda halok bo'ldi. 1601-yilda taxtni Boqi Muhammadxon egalladi. U ajralib ketgan Balx, Marv, Badaxshonni qaytarish uchun kurashdi, safaviylar va qozoq xonlariga qarshi turdi. Undan keyin Vali Muhammadxon olti yil hukmronlik qildi.",
+      "## Imomqulixon",
+      "Vali Muhammad Eron shohi Abbos bilan murosa qilgani amaldorlarni norozi etdi. 1611-yilda taxtga Samarqand hokimi Imomquli chiqarildi. U davlatni o'ttiz yildan ortiq boshqardi, o'zaro urushlarni jilovladi va chegaralarni mustahkamladi. Eng yirik tayanchi Yalangto'sh Bahodir edi — u 1626-yildan Samarqandni idora qilgan.",
+      "## Ichki nizolar",
+      "1642-yilda taxtga kelgan Nadr Muhammadxon zodagonlarning mulkini tortib olib, viloyatlarni qarindoshlariga bo'lib berdi. Norozi amirlar 1645-yilda uning o'g'li Abdulazizni xon deb e'lon qildi. Keyingi xonlar davrida Toshkent, Balx, Hisor kabi viloyatlar deyarli mustaqil bo'lib oldi.",
+      "## Nodirshoh bosqini",
+      "1740-yilda Eron shohi Nodirshoh Buxoroga yurish qildi. Abulfayzxon jangsiz taslim bo'ldi va faqat nomigagina xon bo'lib qoldi. Shartnomaga ko'ra, Buxoro ko'p miqdorda g'alla va o'n ming kishilik qo'shin berdi. Qo'shinga Muhammad Hakimbiyning o'g'li Muhammad Rahim boshchilik qildi."
+     ],
+     "terms": [
+      [
+       "Ashtarxoniylar",
+       "1601-yildan Buxoro xonligini boshqargan sulola"
+      ]
+     ],
+     "dates": [
+      [
+       "1601-yil",
+       "ashtarxoniylar hokimiyatga keldi"
+      ],
+      [
+       "1611–1642",
+       "Imomqulixon hukmronligi"
+      ],
+      [
+       "1740-yil",
+       "Nodirshohning Buxoroga yurishi"
+      ]
+     ],
+     "people": [
+      [
+       "Boqi Muhammadxon",
+       "ashtarxoniylardan birinchi xon"
+      ],
+      [
+       "Imomqulixon",
+       "sulolaning eng uzoq hukm surgan xonlaridan"
+      ],
+      [
+       "Yalangto'sh Bahodir",
+       "davlat va harbiy arbob"
+      ],
+      [
+       "Nodirshoh",
+       "Eron shohi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ashtarxoniylar shayboniylar bilan nikoh orqali qarindosh bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Joni Muhammad Iskandarxonning qizi Zuhrabonuga uylangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Imomqulixon atigi uch yil hukmronlik qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U o'ttiz yildan ortiq — 1611–1642-yillarda boshqargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1740-yilda Abulfayzxon Nodirshohga jangsiz taslim bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Undan keyin nomigagina xon bo'lib qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Zuhrabonu Samarqandda tug'ilgan.",
+       "answer": "Berilmagan",
+       "explain": "Uning tug'ilgan joyi matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ashtarxoniylardan birinchi bo'lib taxtga kim chiqdi?",
+       "options": [
+        "Nadr Muhammadxon",
+        "Boqi Muhammadxon",
+        "Abdulazizxon",
+        "Imomqulixon"
+       ],
+       "answer": 1,
+       "explain": "Bu 1601-yilda bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yalangto'sh Bahodir qaysi shaharni boshqargan?",
+       "options": [
+        "Toshkentni",
+        "Marvni",
+        "Samarqandni",
+        "Xo'jandni"
+       ],
+       "answer": 2,
+       "explain": "U 1626-yildan Samarqandni idora qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Vali Muhammadxondan amaldorlar nega norozi bo'ldi?",
+       "options": [
+        "Poytaxtni ko'chirgani uchun",
+        "Pul islohoti uchun",
+        "Safaviylar bilan murosa qilgani uchun",
+        "Hajga ketgani uchun"
+       ],
+       "answer": 2,
+       "explain": "Shundan keyin taxtga Imomquli chiqarildi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1645-yilda amirlar kimni xon deb e'lon qildi?",
+       "options": [
+        "Subhonqulini",
+        "Abdulazizni",
+        "Ubaydullani",
+        "Yalangto'shni"
+       ],
+       "answer": 1,
+       "explain": "U Nadr Muhammadxonning o'g'li edi."
+      }
+     ],
+     "pages": "48–52",
+     "id": "9-uzb-2024-10"
+    },
+    {
+     "n": 11,
+     "title": "Ashtarxoniylar davrida davlat boshqaruvi va tashqi siyosat",
+     "text": [
+      "## Boshqaruv tizimi",
+      "Ashtarxoniylar boshqaruvi shayboniylarnikidan kam farq qilgan. Dargoh asosiy idora bo'lib qoldi. Naqib, otaliq, parvonachi, dodxoh, devonbegi kabi mansablar saqlandi. Otaliq va qushbegining mavqeyi oshdi: qushbegi xon yorlig'isiz ham mansab berishi va yozma ko'rsatma chiqarishi mumkin edi. Chuhra oqosi xonning shaxsiy soqchilariga boshliq bo'lgan.",
+      "## Eron va Usmoniylar",
+      "Xuroson masalasi bu davrda ham hal bo'lmadi, Balxning janubiy chegaralarini himoya qilish muhim vazifa edi. Usmoniylar xavfi kuchayganda safaviylar Buxoroga do'stlik elchilarini yuborgan. 1691-yilda usmoniy sulton Ahmad II elchisi Mustafo Subhonqulixonga Eronga qarshi birga kurashishni taklif qildi.",
+      "## Hindiston",
+      "Imomqulixon Jahongirshoh huzuriga elchi yubordi va u hurmat bilan qabul qilindi. 1657-yilda Abdulazizxon naqshbandiya tariqati vakilini elchi qilib jo'natdi. Hindistondan Yakkatozxon elchiligi keldi. Ikki tomon safaviylarga qarshi birga kurashish rejalarini muhokama qilgan.",
+      "## Rossiya bilan aloqalar",
+      "1671-yilda Moskvaga Mulla Farrux elchiligi bordi. Rossiya buxorolik savdogarlarga metall va metall buyumlarni olib chiqishni taqiqladi, chunki u qurol tayyorlashda kerak edi. Buxoroga Ivan Xoxlov, aka-uka Pazuxinlar va boshqa rus elchilari keldi. Ular yo'llar, aholi va shaharlar haqida ma'lumot ham to'plagan.",
+      "## Florio Beneveni",
+      "Pyotr I ning elchisi Florio Beneveni 1721–1725-yillarda Buxoroda bo'ldi. Unga harbiy ittifoq taklif qilish, xonga rus soldatlaridan gvardiya tavsiya etish, Buxoro oltini va qo'shni davlatlar qo'shini haqida ma'lumot yig'ish topshirilgan edi."
+     ],
+     "terms": [
+      [
+       "Chuhra oqosi",
+       "xonning shaxsiy soqchilari boshlig'i"
+      ],
+      [
+       "Gvardiya",
+       "hukmdorning saralangan qo'shini"
+      ]
+     ],
+     "dates": [
+      [
+       "1671-yil",
+       "Mulla Farrux elchiligi"
+      ],
+      [
+       "1691-yil",
+       "usmoniy elchi Buxoroda"
+      ],
+      [
+       "1721–1725",
+       "F. Benevenining Buxorodagi faoliyati"
+      ]
+     ],
+     "people": [
+      [
+       "Florio Beneveni",
+       "Pyotr I ning elchisi"
+      ],
+      [
+       "Mulla Farrux",
+       "Moskvaga borgan Buxoro elchisi"
+      ],
+      [
+       "Subhonqulixon",
+       "ashtarxoniy xon (1681–1702)"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Bu davrda qushbegi va otaliqning mavqeyi oshgan.",
+       "answer": "To'g'ri",
+       "explain": "Qushbegi xon yorlig'isiz ham ko'rsatma bera olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rossiya buxorolik savdogarlarga metallni erkin sotgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Metall va undan yasalgan buyumlarni olib chiqish taqiqlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Florio Beneveni Pyotr I ning elchisi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "U Buxoroda 1721–1725-yillarda bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Mulla Farrux Moskvada kasal bo'lib qolgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bu haqda ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Usmoniy elchi Mustafo nimani taklif qildi?",
+       "options": [
+        "Rossiya bilan savdoni to'xtatishni",
+        "Hindistonga yurishni",
+        "Yangi madrasa qurishni",
+        "Eronga qarshi birga kurashishni"
+       ],
+       "answer": 3,
+       "explain": "Elchi 1691-yilda Subhonqulixon saroyiga kelgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xonning shaxsiy soqchilariga kim boshliq bo'lgan?",
+       "options": [
+        "Dodxoh",
+        "Naqib",
+        "Chuhra oqosi",
+        "Munshiy"
+       ],
+       "answer": 2,
+       "explain": "Bu lavozimga xonning ishonchli kishisi tayinlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Imomqulixon Hindistonda qaysi hukmdorga elchi yubordi?",
+       "options": [
+        "Jahongirshohga",
+        "Boburga",
+        "Humoyunga",
+        "Akbarshohga"
+       ],
+       "answer": 0,
+       "explain": "Jahongir Akbarshohning o'g'li edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Beneveniga berilgan topshiriqlardan biri qaysi?",
+       "options": [
+        "Buxoroda zavod qurish",
+        "Xonni Moskvaga olib borish",
+        "Soliqlarni yig'ish",
+        "Buxoro oltini haqida ma'lumot yig'ish"
+       ],
+       "answer": 3,
+       "explain": "U harbiy ittifoq ham taklif qilishi kerak edi."
+      }
+     ],
+     "pages": "53–55",
+     "id": "9-uzb-2024-11"
+    },
+    {
+     "n": 12,
+     "title": "Ashtarxoniylar davrida ijtimoiy-iqtisodiy hayot",
+     "text": [
+      "## Dehqonchilik va chorvachilik",
+      "Bug'doyning yigirmadan ortiq navi, sholi, g'o'za, arpa, tariq, kunjut, zig'ir, sabzavot va bo'yoq o'simliklari ekilgan. Bog'dorchilik va pillachilik ham rivojlandi. Chorva boylik belgisi edi: Nadr Muhammadxonning 8 ming oti va 80 ming qorako'l qo'yi bo'lgan.",
+      "## Yer munosabatlari",
+      "Davlat yerlari ko'paydi. Ular amaldor va dindorlarga xizmati uchun suyurg'ol, iqto yoki tanho tarzida berilgan. Yeri yo'q aholi esa yerni ijaraga olib ekkan. \"Buxoro yer hujjatlari\" to'plami vaqf va xususiy yer masalalari qanday hal qilinganini ko'rsatadi.",
+      "## Hunarmandchilik",
+      "To'qimachilik, duradgorlik, temirchilik, kulolchilik, zargarlik va qurolsozlik asosiy sohalar bo'lib qoldi. Mahsulotlar ichki bozorda ham, qo'shni mamlakatlarda ham sotilgan.",
+      "## 1708-yilgi pul islohoti",
+      "XVII asr ikkinchi yarmidan tangadagi kumush asta-sekin kamaytirildi, siyosiy beqarorlik xazinani bo'shatib qo'ydi. 1708-yilda Ubaydullaxon tarkibida bor-yo'g'i 9 foiz kumush bo'lgan yangi tanga chiqarib, uni 35 foiz kumushli eski tangaga teng deb e'lon qildi. Savdogar va hunarmandlar norozi bo'lib qo'zg'olon ko'tardi, u shafqatsiz bostirildi. XVIII asrda oltin ashrafiy muntazam zarb etildi, bittasi 50–80 kumush tangaga teng edi.",
+      "## Soliqlar va zaiflashuv",
+      "Aholi xiroj, ushr, tanob puli, alaf puli va zakot to'lagan, mehnat majburiyatlarini ham bajargan. Tarixchilar Imomqulixonni adolatli hukmdor sifatida ta'riflaydi. Keyinchalik esa markaziy hokimiyat zaiflashdi, mamlakat Yevropadagi fan va harbiy texnika yangiliklaridan uzilib qoldi."
+     ],
+     "terms": [
+      [
+       "Suyurg'ol",
+       "xizmati uchun beriladigan yer-mulk"
+      ],
+      [
+       "Tanho",
+       "amaldor yoki harbiyga xizmati evaziga berilgan yer daromadi"
+      ],
+      [
+       "Vaqf",
+       "diniy va xayriya muassasalariga ajratilgan mulk"
+      ]
+     ],
+     "dates": [
+      [
+       "1708-yil",
+       "Ubaydullaxonning pul islohoti"
+      ]
+     ],
+     "people": [
+      [
+       "Ubaydullaxon II",
+       "ashtarxoniy xon (1702–1711)"
+      ],
+      [
+       "Nadr Muhammadxon",
+       "katta chorva egasi bo'lgan xon"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Bug'doyning yigirmadan ortiq navi ekilgan.",
+       "answer": "To'g'ri",
+       "explain": "Dehqonchilik iqtisodiyotning asosi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1708-yilgi yangi tangada kumush eskisidan ko'p bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yangi tangada 9, eskisida 35 foiz kumush bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Pul islohoti qo'zg'olonga sabab bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Savdogar va hunarmandlar norozi bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'zg'olonda besh ming kishi qatnashgan.",
+       "answer": "Berilmagan",
+       "explain": "Qatnashchilar soni matnda yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1708-yilgi pul islohotini kim o'tkazdi?",
+       "options": [
+        "Ubaydullaxon",
+        "Imomqulixon",
+        "Abulfayzxon",
+        "Abdulazizxon"
+       ],
+       "answer": 0,
+       "explain": "Maqsad — bo'shab qolgan xazinani to'ldirish edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Buxoro yer hujjatlari\" nima haqida?",
+       "options": [
+        "Harbiy yurishlar",
+        "Elchilar qabuli",
+        "Yer va vaqf munosabatlari",
+        "Hunarmandlar mahsuloti"
+       ],
+       "answer": 2,
+       "explain": "Bu yer huquqiga oid muhim manba."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bir oltin ashrafiy nechta kumush tangaga teng bo'lgan?",
+       "options": [
+        "5–10 ta",
+        "20–21 ta",
+        "100–150 ta",
+        "50–80 ta"
+       ],
+       "answer": 3,
+       "explain": "XVIII asrda oltin tanga muntazam zarb etilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yeri yo'q aholi qanday kun ko'rgan?",
+       "options": [
+        "Yerni ijaraga olib",
+        "Faqat savdo qilib",
+        "Qo'shinda xizmat qilib",
+        "Boshqa davlatga ko'chib"
+       ],
+       "answer": 0,
+       "explain": "Davlat yerlari esa amaldorlarga berilgan."
+      }
+     ],
+     "pages": "56–59",
+     "id": "9-uzb-2024-12"
+    },
+    {
+     "n": 13,
+     "title": "Ashtarxoniylar davrida me'morchilik va ta'lim",
+     "text": [
+      "## Samarqand me'morchiligi",
+      "Yalangto'sh Bahodir Registon maydonida ikki madrasa qurdirdi: Sherdor (1619–1636) va Tillakori (1646–1660). Ulug'bek madrasasi bilan birga ular hozirgi mashhur ansamblni tashkil etadi.",
+      "## Buxoro me'morchiligi",
+      "Vazir Nodir devonbegi mablag'iga madrasa, xonaqoh va hovuzdan iborat ansambl qurildi. Abdulazizxon madrasasi 1652-yilda Ulug'bek madrasasi qarshisida barpo etildi, naqshlarida semurg' va ajdarlar tasvirlangan. Jo'ybori Kalon madrasasining kutubxonasida 8 ming jilddan ortiq kitob saqlangan.",
+      "## Tibbiyot",
+      "Subhonqulixon 1682-yilda Buxoro arki yonida Dor ush-shifo — shifoxona qurdirdi. U madrasa vazifasini ham bajargan: talabalar tabobat va ilohiyotni o'rgangan. Xonning o'zi \"Ihyo at-tibbi Subhoniy\" asarini yozgan, uning qo'lyozmasi Budapeshtda saqlanadi. Yozgi ich ketishning oldini olish uchun u nonga kunjut sepishni buyurgan.",
+      "## Adabiyot va tarix",
+      "Bu davrda Sayido Nasafiy, Turobiy, So'fi Olloyor, Mashrab ijod qildi. Subhonqulixon \"Nishoniy\" taxallusi bilan she'r yozgan. Mahmud ibn Valining \"Bahr ul-asror\", Muhammad Yusuf Munshiyning \"Muqimxon tarixi\", Mir Muhammad Amin Buxoriyning \"Ubaydullanoma\" asarlari muhim tarixiy manbalardir.",
+      "## Kitob san'ati",
+      "Abdulazizxon mohir xattot edi. Buxoro miniatyura maktabida Muhammad Sharif, Muhammad Murod Samarqandiy va boshqalar ishladi. Muhammad Murod \"Shohnoma\" qo'lyozmasiga 115 ta miniatyura chizgan. Hind va Buxoro musavvirlari bir-birining uslubini boyitdi. Miniatyuralar hozir Parij, Dublin va Vashingtonda ham saqlanadi."
+     ],
+     "terms": [
+      [
+       "Dor ush-shifo",
+       "shifoxona"
+      ],
+      [
+       "Xonaqoh",
+       "darveshlar yashaydigan va ibodat qiladigan bino"
+      ],
+      [
+       "Islimiy naqsh",
+       "o'simliksimon naqsh"
+      ]
+     ],
+     "dates": [
+      [
+       "1619–1636",
+       "Sherdor madrasasi qurilishi"
+      ],
+      [
+       "1646–1660",
+       "Tillakori madrasasi qurilishi"
+      ],
+      [
+       "1682-yil",
+       "Dor ush-shifo qurildi"
+      ]
+     ],
+     "people": [
+      [
+       "Nodir devonbegi",
+       "vazir, Buxorodagi ansambl homiysi"
+      ],
+      [
+       "Subhonqulixon",
+       "xon, tibbiyotga oid asar muallifi"
+      ],
+      [
+       "Muhammad Murod Samarqandiy",
+       "miniatyurachi musavvir"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sherdor va Tillakori madrasalarini Yalangto'sh Bahodir qurdirgan.",
+       "answer": "To'g'ri",
+       "explain": "Ular Registon maydonida joylashgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dor ush-shifoda faqat davolashgan, dars berilmagan.",
+       "answer": "Noto'g'ri",
+       "explain": "U madrasa vazifasini ham bajargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Subhonqulixon tibbiyotga oid asar yozgan.",
+       "answer": "To'g'ri",
+       "explain": "Asari — \"Ihyo at-tibbi Subhoniy\"."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nodir devonbegi she'r ham yozgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bu haqda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Abdulazizxon madrasasi qachon qurilgan?",
+       "options": [
+        "1601-yilda",
+        "1652-yilda",
+        "1682-yilda",
+        "1740-yilda"
+       ],
+       "answer": 1,
+       "explain": "U Buxorodagi Ulug'bek madrasasi qarshisida joylashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Subhonqulixon nonga kunjut sepishni nega buyurgan?",
+       "options": [
+        "Non narxini oshirish uchun",
+        "Bayram munosabati bilan",
+        "Savdogarlar iltimosi bilan",
+        "Yozgi kasallikning oldini olish uchun"
+       ],
+       "answer": 3,
+       "explain": "Kunjut shifobaxsh deb bilingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Shohnoma\"ga 115 ta miniatyura ishlagan musavvir kim?",
+       "options": [
+        "Kamoliddin Behzod",
+        "Sayido Nasafiy",
+        "Mahmud ibn Vali",
+        "Muhammad Murod Samarqandiy"
+       ],
+       "answer": 3,
+       "explain": "U Buxoro miniatyura maktabi vakili."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Muqimxon tarixi\" muallifi kim?",
+       "options": [
+        "Mashrab",
+        "Muhammad Yusuf Munshiy",
+        "So'fi Olloyor",
+        "Hofiz Tanish Buxoriy"
+       ],
+       "answer": 1,
+       "explain": "Bu ashtarxoniylar davri tarixiy asari."
+      }
+     ],
+     "pages": "60–67",
+     "id": "9-uzb-2024-13"
+    },
+    {
+     "n": 14,
+     "title": "Mang'itlar boshqaruvi davri",
+     "text": [
+      "## Mang'itlarning yuksalishi",
+      "XVIII asrda Farg'ona vodiysi ajralib chiqdi, Nodirshoh bosqini Buxoroni yanada zaiflashtirdi. Saroyda mang'itlar yetakchisi Muhammad Hakimbiy kuchaydi: u devonbegi, otaliq va bosh vazir bo'ldi. 1743-yilda vafot etgach, o'rnini o'g'li Muhammad Rahimbiy oldi. 1747-yilda Nodirshoh o'ldirilgani unga yo'l ochdi.",
+      "## Buxoro amirligi",
+      "Muhammad Rahimbiy 1756-yilda hokimiyatni to'liq egalladi. Mang'itlar Chingizxon avlodidan emas edi, shu bois davlat asta-sekin Buxoro amirligi deb atala boshladi. Sulola 1920-yilgacha hukm surdi. Rahimbiydan keyin davlatni amakisi Doniyolbiy boshqardi.",
+      "## Shohmurod",
+      "1785-yilgi qo'zg'olondan keyin taxtga Shohmurod chiqdi. U buxoroliklarni ko'p soliqlardan ozod etuvchi tarxon yorlig'ini berdi, bo'sh yerlarni aholiga tarqatdi, Marvni qaytarib oldi. Oddiy hayot kechirgani uchun xalq uni \"amiri ma'sum\", ya'ni begunoh amir deb atagan.",
+      "## Amir Nasrulla",
+      "Nasrulla qo'shinni qayta tuzdi va Shahrisabzni uzoq yurishlardan so'ng bo'ysundirdi. 1842-yilda Qo'qonni egalladi, ammo noibi Ibrohim parvonachining zulmi qo'zg'olonga sabab bo'ldi. Ikki oydan so'ng Sherali Qo'qonni qaytarib oldi.",
+      "## Davlat boshqaruvi",
+      "Amirdan keyingi ikkinchi shaxs qushbegi — bosh vazir edi, u Arkda o'tirgan. Devonbegi moliya va zakotga mas'ul bo'lib, quyi qushbegi deb ham atalgan. Qo'shinni to'pchiboshi boshqargan, xavfsizlikka ko'kaldosh, davlat bayrog'iga to'qsabo javob bergan. Dodxoh arzlarni amirga yetkazgan. Qozikalon muftiylarni tayinlagan."
+     ],
+     "terms": [
+      [
+       "Tarxon yorlig'i",
+       "soliqlardan ozod qiluvchi hujjat"
+      ],
+      [
+       "Qushbegi",
+       "Buxoro amirligida bosh vazir"
+      ],
+      [
+       "Noib",
+       "hukmdor o'rniga boshqaradigan vakil"
+      ]
+     ],
+     "dates": [
+      [
+       "1756-yil",
+       "mang'itlar hokimiyatni to'liq egalladi"
+      ],
+      [
+       "1785–1800",
+       "Shohmurod hukmronligi"
+      ],
+      [
+       "1842-yil",
+       "Nasrullaning Qo'qonga yurishi"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad Rahimbiy",
+       "mang'itlar sulolasining asoschisi"
+      ],
+      [
+       "Shohmurod",
+       "\"amiri ma'sum\" nomini olgan hukmdor"
+      ],
+      [
+       "Amir Nasrulla",
+       "Buxoro amiri"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mang'itlar sulolasi 1920-yilgacha hukm surgan.",
+       "answer": "To'g'ri",
+       "explain": "Sulola hokimiyatni 1756-yilda to'liq egallagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shohmurod dabdabali hayotni yaxshi ko'rgan.",
+       "answer": "Noto'g'ri",
+       "explain": "U juda oddiy yashagan, xalq uni \"amiri ma'sum\" degan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amir Nasrulla 1842-yilda Qo'qonni egallagan.",
+       "answer": "To'g'ri",
+       "explain": "Lekin Buxoro hokimiyati u yerda ikki oy turgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Doniyolbiy Marvda tug'ilgan.",
+       "answer": "Berilmagan",
+       "explain": "Uning tug'ilgan joyi matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Mang'itlar davrida bosh vazir kim bo'lgan?",
+       "options": [
+        "To'qsabo",
+        "Dodxoh",
+        "Inoq",
+        "Qushbegi"
+       ],
+       "answer": 3,
+       "explain": "Qushbegi amirdan keyingi ikkinchi shaxs edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tarxon yorlig'i nima bergan?",
+       "options": [
+        "Harbiy xizmatga chaqirgan",
+        "Savdoni taqiqlagan",
+        "Yangi soliq joriy etgan",
+        "Soliqlardan ozod qilgan"
+       ],
+       "answer": 3,
+       "explain": "Uni Shohmurod buxoroliklarga bergan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoroliklarga qarshi Qo'qonni kim qaytarib oldi?",
+       "options": [
+        "Olloqulixon",
+        "Ibrohim parvonachi",
+        "Umarxon",
+        "Sherali"
+       ],
+       "answer": 3,
+       "explain": "Ibrohim parvonachi Buxoro noibi edi va xalqqa zulm qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Davlat bayrog'iga qaysi mansabdor javob bergan?",
+       "options": [
+        "To'qsabo",
+        "Ko'kaldosh",
+        "Devonbegi",
+        "Otaliq"
+       ],
+       "answer": 0,
+       "explain": "To'qsabo bayroqdor deb ham atalgan."
+      }
+     ],
+     "pages": "68–73",
+     "id": "9-uzb-2024-14"
+    },
+    {
+     "n": 15,
+     "title": "Mang'itlar davrida ijtimoiy-iqtisodiy hayot",
+     "text": [
+      "## Aholi",
+      "Aholining ko'pi vohalarda yashovchi o'troq dehqon, hunarmand va savdogarlar edi. Mang'it, qipchoq, nayman, kenagas, saroy kabi urug'lar alohida hududlarda joylashgan. Amirlikda arab, fors, turkman, qoraqalpoq, qozoq, yahudiy, hind, tatar va boshqa xalqlar ham yashagan.",
+      "## Dehqonchilik",
+      "Zarafshon vohasida eski ariqlar tozalandi, Darg'om arig'idagi to'g'on tiklandi. Suvli yerlardan yiliga ikki marta hosil olingan. Bug'doy, sholi, jo'xori, kunjut, tamaki va bo'yoq o'simliklari ekilgan. Rossiyada talab oshgani uchun paxta maydonlari kengaydi. 1832-yilda Buxoroga kelgan ingliz Aleksandr Byorns bu yerning qovunlariga tengi yo'q deb yozgan.",
+      "## Shaharlar va savdo",
+      "Mang'it amirlari Samarqandni qayta tikladi va unga aholi ko'chirdi. Buxoro, Qarshi va Shahrisabz ham savdo tufayli o'sdi. Ammo boyligi ortgan amaldor va savdogarlar foydani ishlab chiqarishga emas, yangi yer va do'konlar sotib olishga sarfladi. Bu iqtisodiy taraqqiyotni sekinlashtirdi.",
+      "## Pul islohoti",
+      "1785-yilda Shohmurod pul islohoti o'tkazdi. Kichik, dumaloq, sof kumushli tanga chiqarildi, eskilari muomaladan olindi.",
+      "## Tashqi siyosat",
+      "Usmoniylar Shohmuroddan Rossiyaga qarshi chiqishni so'radi, u esa qurol yuborilishini shart qildi. Amirlik Istanbuldan ustalar va kitoblar so'ragan, lekin faqat kitob olgan. XIX asrda inglizlar — Murkroft, Byorns, Konolli va Stoddart Buxoroga kelib, yo'llar va siyosiy ahvolni o'rgandi. Konolli bilan Stoddart 1842-yilda qatl etildi. Rossiya esa raqobatdan xavotirlanib, Turkistonni egallash rejasini tuza boshladi."
+     ],
+     "terms": [
+      [
+       "Suvli yer",
+       "ariq suvi bilan sug'oriladigan yer"
+      ],
+      [
+       "Ro'yon",
+       "qizil bo'yoq olinadigan o'simlik"
+      ]
+     ],
+     "dates": [
+      [
+       "1785-yil",
+       "Shohmurodning pul islohoti"
+      ],
+      [
+       "1832-yil",
+       "A. Byornsning Buxoroga kelishi"
+      ]
+     ],
+     "people": [
+      [
+       "Aleksandr Byorns",
+       "Buxoroga kelgan ingliz elchisi"
+      ],
+      [
+       "Shohmurod",
+       "pul islohotini o'tkazgan amir"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Suvli yerlardan yiliga ikki marta hosil olingan.",
+       "answer": "To'g'ri",
+       "explain": "Suvli yerlar lalmi yerlardan ko'p bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Boylar foydani asosan ishlab chiqarishga sarflagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular yangi yer va do'konlar sotib olgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rossiyada talab oshgani paxta maydonlarini kengaytirgan.",
+       "answer": "To'g'ri",
+       "explain": "Paxta tashqi savdoda muhim tovar bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Byorns Buxoroda qovun ekkan.",
+       "answer": "Berilmagan",
+       "explain": "U qovunlarni maqtagan, ekkani haqida ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shohmurod pul islohotini qachon o'tkazdi?",
+       "options": [
+        "1708-yilda",
+        "1785-yilda",
+        "1756-yilda",
+        "1842-yilda"
+       ],
+       "answer": 1,
+       "explain": "Sof kumushli kichik tanga chiqarilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Istanbul Buxoroning iltimosiga javoban nima yubordi?",
+       "options": [
+        "Zambaraklar",
+        "Harbiy ustalar",
+        "Faqat kitoblar",
+        "Qo'shin"
+       ],
+       "answer": 2,
+       "explain": "Buxoro qurol va ustalar ham so'ragan edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoroda qatl etilgan inglizlar kimlar?",
+       "options": [
+        "Konolli va Stoddart",
+        "Murkroft va Trebek",
+        "Byorns va Jenkinson",
+        "Nyuton va Leybnis"
+       ],
+       "answer": 0,
+       "explain": "Bu 1842-yilda bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amirlar qaysi shaharni qayta tiklab, aholi ko'chirgan?",
+       "options": [
+        "Samarqandni",
+        "Xivani",
+        "Qo'qonni",
+        "Toshkentni"
+       ],
+       "answer": 0,
+       "explain": "Samarqand avval bo'shab qolgan edi."
+      }
+     ],
+     "pages": "74–82",
+     "id": "9-uzb-2024-15"
+    },
+    {
+     "n": 16,
+     "title": "Mang'itlar davrida ilm-fan va madaniyat",
+     "text": [
+      "## Ilm-fan ahvoli",
+      "Bu davrda madrasalar ishlab turdi, yangilari ham qurildi. Lekin Yevropada Nyuton va Leybnis kashfiyotlar qilgan paytda Buxoroda aniq fanlar deyarli rivojlanmadi, dunyo yangiliklaridan xabarsizlik kuchaydi.",
+      "## Shohmurod va Samarqand",
+      "Shohmurod davrida bo'shab qolgan Samarqand tiklandi: 24 ta mavze qurilib, sharqiy viloyatlardan oilalar ko'chirib keltirildi. Shahar markazida olti qirrali Chorsu barpo etildi. Uning oltita yo'lagi shahar darvozalari soniga mos kelgan. Bino hozir ko'rgazma zali sifatida ishlaydi.",
+      "## Buxoro yodgorliklari",
+      "Xalifa Xudoydod majmuasi masjid, madrasa va sardobadan iborat bo'lib, XVIII asr oxirida qurila boshlagan. Chor minor 1807-yilda Xalifa Niyozqul mablag'iga barpo etilgan. Uning to'rt minorali darvozaxonasi ichida kutubxona bo'lgan. Buxoroning tarixiy markazi 1993-yilda YUNESKO merosi ro'yxatiga kirdi.",
+      "## Madrasalar",
+      "XIX asr birinchi yarmida Buxoroda 360 ga yaqin masjid bo'lgan. Byorns shaharda 366 ta katta-kichik madrasa borligini yozgan. Turli mamlakatlardan kelgan talabalar yetti-sakkiz yil o'qigan. Amir Haydar Samarqandda madrasa qurdirdi. Qarshida esa sut sotuvchi ayol — Guli mablag'iga madrasa qurilgan.",
+      "## Asarlar",
+      "Tarix bo'yicha \"Tuhfat al-xoniy\", \"Tarixi amir Haydar\", \"Fathnomayi sultoniy\" kabi asarlar yozildi. Muhammad Sharif Buxoriyning tibbiyotga oid asariga sharhlar bitildi. Shunday qilib, ilm asosan tarix, adabiyot, din va an'anaviy tibbiyot doirasida qoldi, tabiiy fanlar esa orqada edi."
+     ],
+     "terms": [
+      [
+       "Chorsu",
+       "chorrahadagi usti yopiq bozor binosi"
+      ],
+      [
+       "Sardoba",
+       "usti gumbazli suv ombori"
+      ],
+      [
+       "Mavze",
+       "shahar dahasi, mahalla"
+      ]
+     ],
+     "dates": [
+      [
+       "1807-yil",
+       "Chor minor qurildi"
+      ],
+      [
+       "1800–1826",
+       "Amir Haydar hukmronligi"
+      ]
+     ],
+     "people": [
+      [
+       "Xalifa Xudoydod",
+       "Buxorodagi majmua asoschisi"
+      ],
+      [
+       "Xalifa Niyozqul",
+       "Chor minorni qurdirgan boy"
+      ],
+      [
+       "Amir Haydar",
+       "Samarqandda madrasa qurdirgan amir"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Samarqanddagi olti qirrali Chorsu Shohmurod davrida qurilgan.",
+       "answer": "To'g'ri",
+       "explain": "Olti yo'lak shahar darvozalari soniga mos."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bu davrda Buxoroda aniq fanlar Yevropadagidek rivojlangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Dunyo yangiliklaridan xabarsizlik kuchaygan edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chor minor 1807-yilda qurilgan.",
+       "answer": "To'g'ri",
+       "explain": "U Xalifa Niyozqul mablag'iga barpo etilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Leybnis Buxoroga xat yozgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bu haqda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Byorns Buxoroda nechta madrasa borligini yozgan?",
+       "options": [
+        "100 ta",
+        "24 ta",
+        "39 ta",
+        "366 ta"
+       ],
+       "answer": 3,
+       "explain": "U katta va kichik madrasalarni birga sanagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qarshidagi madrasalardan biri kimning mablag'iga qurilgan?",
+       "options": [
+        "Sut sotuvchi Gulining",
+        "Amir Nasrullaning",
+        "Yalangto'sh Bahodirning",
+        "Ingliz elchisining"
+       ],
+       "answer": 0,
+       "explain": "Bu Amir Haydar davrida bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoro tarixiy markazi YUNESKO ro'yxatiga qachon kirgan?",
+       "options": [
+        "1807-yilda",
+        "1920-yilda",
+        "2015-yilda",
+        "1993-yilda"
+       ],
+       "answer": 3,
+       "explain": "Ro'yxatga Buxoroning butun tarixiy markazi kiritilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shohmurod Samarqandda nechta mavze qurdirgan?",
+       "options": [
+        "6 ta",
+        "12 ta",
+        "24 ta",
+        "360 ta"
+       ],
+       "answer": 2,
+       "explain": "Bu yerga sharqiy viloyatlardan oilalar ko'chirilgan."
+      }
+     ],
+     "pages": "83–88",
+     "id": "9-uzb-2024-16"
+    }
+   ]
+  },
+  {
+   "title": "Qo'ng'irotlar boshqaruvi",
+   "topics": [
+    {
+     "n": 17,
+     "title": "Xiva xonligining tashkil topishi",
+     "text": [
+      "## Xiva xonligining tuzilishi",
+      "1505-yilda Shayboniyxon Xorazmni egalladi, 1510-yildan u safaviylar qo'liga o'tdi. 1511-yilda Vazir shahrining qozisi Umar Shayx boshchiligida qo'zg'olon ko'tarilib, eroniy noiblar quvildi. Xorazmliklar Shaybon avlodidan Elbarsxonni taxtga taklif qilishdi. Shu tariqa ikkinchi o'zbek davlati — Xiva xonligi va arabshohiylar sulolasi paydo bo'ldi.",
+      "## Buxoro bilan kurash",
+      "Ubaydullaxon Xorazmni bosib oldi, lekin 1538-yilda Dinmuhammad sulton uni ozod qildi. 1593-yilda Abdullaxon II butun Xorazmni bo'ysundirdi, uning vafotidan so'ng arabshohiylar taxtni qaytarib oldi. 1740-yilgi Nodirshoh bosqinidan keyin esa xonlar tez-tez almashadigan bo'ldi.",
+      "## Qo'ng'irotlar",
+      "Otaliq mansabidagi qo'ng'irot yetakchisi Muhammad Amin inoq raqiblarini yengib, 1770-yilda hokimiyatni o'z qo'liga oldi. Shundan qo'ng'irotlar sulolasi davri boshlandi.",
+      "## Boshqaruv",
+      "Arabshohiylarda taxt suloladagi eng yoshi ulug' sultonga o'tgan, shaharlar xon qarindoshlariga mulk qilib berilgan. Abulg'ozixon aholini to'rt to'pga bo'ldi: uyg'ur-nayman, qiyot-qo'ng'irot, nukus-mang'it, qang'li-qipchoq.",
+      "## Muhammad Rahimxon I islohoti",
+      "Muhammad Rahimxon I davlat lavozimlarini 360 tadan 100 taga qisqartirdi, quyi hududlarda masjid jamoalarini joriy etdi. Xiva xonligida bosh vazir mehtar deb atalgan, qushbegi soliq va qo'shin ta'minotiga javob bergan. Oliy va Kichik Kengash bo'lgan. Bekliklarni hokimlar boshqargan, ammo o'lim jazosini faqat xon tayinlagan."
+     ],
+     "terms": [
+      [
+       "Arabshohiylar",
+       "1511–1770-yillarda Xorazmni boshqargan sulola"
+      ],
+      [
+       "Mehtar",
+       "Xiva xonligida bosh vazir"
+      ],
+      [
+       "Inoq",
+       "saroydagi yuqori mansablardan biri"
+      ]
+     ],
+     "dates": [
+      [
+       "1511-yil",
+       "Xiva xonligi tuzildi"
+      ],
+      [
+       "1593-yil",
+       "Abdullaxon II Xorazmni bo'ysundirdi"
+      ],
+      [
+       "1770-yil",
+       "qo'ng'irotlar hokimiyatga keldi"
+      ]
+     ],
+     "people": [
+      [
+       "Elbarsxon",
+       "Xiva xonligining birinchi xoni"
+      ],
+      [
+       "Muhammad Amin inoq",
+       "qo'ng'irotlar sulolasi asoschisi"
+      ],
+      [
+       "Muhammad Rahimxon I",
+       "ma'muriy islohot o'tkazgan xon"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xiva xonligi 1511-yilda tashkil topgan.",
+       "answer": "To'g'ri",
+       "explain": "Taxtga Elbarsxon taklif qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Arabshohiylarda taxt faqat otadan o'g'ilga o'tgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Taxt suloladagi eng yoshi ulug' sultonga o'tgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Muhammad Rahimxon I davlat lavozimlarini qisqartirgan.",
+       "answer": "To'g'ri",
+       "explain": "360 ta lavozimdan 100 tasi qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Umar Shayx keyin Buxoroda qozi bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Uning keyingi hayoti haqida matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'ng'irotlar hokimiyatini kim o'rnatdi?",
+       "options": [
+        "Abulg'ozixon",
+        "Elbarsxon",
+        "Dinmuhammad sulton",
+        "Muhammad Amin inoq"
+       ],
+       "answer": 3,
+       "explain": "Bu 1770-yilda bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xiva xonligida bosh vazir qanday atalgan?",
+       "options": [
+        "Mehtar",
+        "Qushbegi",
+        "Dodxoh",
+        "Naqib"
+       ],
+       "answer": 0,
+       "explain": "Buxoroda bosh vazir qushbegi edi, Xivada esa mehtar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Aholini to'rt to'pga bo'lgan xon kim?",
+       "options": [
+        "Sherg'ozixon",
+        "Abulg'ozixon",
+        "Olloqulixon",
+        "Arab Muhammadxon"
+       ],
+       "answer": 1,
+       "explain": "Maqsad — urug'larning boshqaruvdagi ishtirokini tartibga solish edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1511-yilgi qo'zg'olon kimga qarshi ko'tarilgan?",
+       "options": [
+        "Rus qo'shiniga",
+        "Safaviylar noiblariga",
+        "Mang'itlarga",
+        "Jung'orlarga"
+       ],
+       "answer": 1,
+       "explain": "Xorazm 1510-yildan safaviylar qo'lida edi."
+      }
+     ],
+     "pages": "90–94",
+     "id": "9-uzb-2024-17"
+    },
+    {
+     "n": 18,
+     "title": "Xiva xonligining tashqi siyosati",
+     "text": [
+      "## Aloqalar doirasi",
+      "Xiva xonlari Buxoro, Qo'qon, qozoq juzlari, Eron, Rossiya, Hindiston va Usmoniylar davlati bilan elchi almashgan. XVI–XIX asrlarda Rossiyaga ellikka yaqin elchilik yuborilgan. Muzokaralarda bojsiz savdo, o'g'irlangan mollarni qaytarish va karvonlar xavfsizligi muhokama qilingan.",
+      "## Bekovich-Cherkasskiy yurishi",
+      "Pyotr I Xivani o'ziga bo'ysundirib, Hindistonga yo'l ochmoqchi edi. 1717-yilda Aleksandr Bekovich-Cherkasskiy 6 ming kishilik qo'shin bilan keldi. Sherg'ozixon ochiq jangdan qochib, dushmanni mayda guruhlarga bo'lib joylashtirdi va yo'q qildi.",
+      "## Eron bilan munosabat",
+      "1740-yilda Nodirshoh Xorazmni bosib oldi, xon Elbars halok bo'ldi, o'lkani Eron noiblari boshqardi. Keyinroq qojarlar sulolasi davrida elchilar chegaradagi talonchilik, asirlarni ozod qilish va qul savdosini to'xtatish haqida kelishishga urindi.",
+      "## Usmoniylar va qozoqlar",
+      "Usmoniylar bilan aloqa do'stona edi, chunki hajga va O'rta dengizga boradigan yo'llar ularning yeridan o'tgan. Kichik juz qozoqlari Rossiya fuqaroligini qabul qilgach, Xiva bilan Rossiya o'rtasida bahs chiqdi: Xiva Sirdaryo bo'yidagi ovullardan zakot olishni davom ettirdi va ruslarga qarshi kurashgan sultonlarni qo'llab-quvvatladi.",
+      "## Perovskiy yurishi",
+      "Rus asirlari haqidagi muzokaralar natija bermagach, 1839-yil kuzida Orenburgdan general Perovskiy 5 ming kishilik qo'shin bilan yo'lga chiqdi. Qattiq sovuq va qalin qor yurishni barbod qildi. Shundan keyin Rossiya vaqtincha yana muzokaraga qaytdi."
+     ],
+     "terms": [
+      [
+       "Juz",
+       "qozoq qabilalari birlashmasi (Katta, O'rta, Kichik)"
+      ],
+      [
+       "Qojarlar",
+       "XVIII asr oxiri – 1925-yilda Eronni boshqargan sulola"
+      ]
+     ],
+     "dates": [
+      [
+       "1717-yil",
+       "Bekovich-Cherkasskiy yurishi"
+      ],
+      [
+       "1740-yil",
+       "Nodirshoh bosqini"
+      ],
+      [
+       "1839-yil",
+       "Perovskiy yurishi"
+      ]
+     ],
+     "people": [
+      [
+       "Sherg'ozixon",
+       "rus qo'shinini yenggan Xiva xoni"
+      ],
+      [
+       "A. Bekovich-Cherkasskiy",
+       "1717-yilgi yurish boshlig'i"
+      ],
+      [
+       "V. Perovskiy",
+       "1839-yilgi yurish boshlig'i"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sherg'ozixon Bekovich-Cherkasskiy qo'shinini bo'lib tashlab yenggan.",
+       "answer": "To'g'ri",
+       "explain": "U ochiq jangdan qochgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Perovskiy yurishi g'alaba bilan tugagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Qattiq qish yurishni barbod qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Usmoniylar bilan munosabat do'stona bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Haj yo'llari ularning yeridan o'tgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bekovich-Cherkasskiy Xivada kasal bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bu haqda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Pyotr I ning asosiy maqsadlaridan biri nima edi?",
+       "options": [
+        "Xivada madrasa qurish",
+        "Eronga yordam berish",
+        "Hindistonga yo'l ochish",
+        "Qozoqlarni ozod qilish"
+       ],
+       "answer": 2,
+       "explain": "Buning uchun Xivani bo'ysundirmoqchi bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Perovskiy qo'shini qaysi shahardan yo'lga chiqqan?",
+       "options": [
+        "Ashtarxondan",
+        "Moskvadan",
+        "Qozondan",
+        "Orenburgdan"
+       ],
+       "answer": 3,
+       "explain": "Yurish 1839-yil kuzida boshlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xiva bilan qojarlar Eroni muzokaralarida nima muhokama qilingan?",
+       "options": [
+        "Yangi kanal qazish",
+        "Umumiy pul chiqarish",
+        "Birgalikda Hindistonga yurish",
+        "Asirlarni ozod qilish"
+       ],
+       "answer": 3,
+       "explain": "Qul savdosini to'xtatish masalasi ham ko'tarilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xiva va Rossiya nega qozoqlar masalasida bahslashgan?",
+       "options": [
+        "Qozoqlar Eronga ko'chgani uchun",
+        "Qozoqlar savdoni to'xtatgani uchun",
+        "Ikkalasi ham ularni o'ziniki deb bilgani uchun",
+        "Usmoniylar talab qilgani uchun"
+       ],
+       "answer": 2,
+       "explain": "Xiva Sirdaryo bo'yidagi ovullardan zakot olgan."
+      }
+     ],
+     "pages": "95–98",
+     "id": "9-uzb-2024-18"
+    },
+    {
+     "n": 19,
+     "title": "Qo'ng'irotlar davrida ijtimoiy-iqtisodiy hayot",
+     "text": [
+      "## Hudud va aholi",
+      "Xorazm Amudaryoning quyi oqimida, savdo yo'llari chorrahasida joylashgan. Xonlik daryo bo'yidagi Suvbo'yi va Kopetdog' etagidagi Tog'bo'yi qismlariga ajratilgan. Bu yerda o'zbeklar bilan birga qoraqalpoq va turkmanlar yashagan.",
+      "## Dehqonchilik va chorvachilik",
+      "Ekin yerlarining 93 foizi janubda edi. Dehqonchilik butunlay sun'iy sug'orishga tayangan, suv chig'ir bilan chiqarilgan. Tuproq unumsiz bo'lgani uchun dala bir necha marta haydalgan, almashlab ekish qo'llangan. Asosiy ekin bug'doy edi. Xorazm qovunining qoqisi Hindiston va Xitoyga ham sotilgan. Ot, qo'y va tuya boqilgan, turkman oti ayniqsa qadrlangan.",
+      "## Yer egaligi",
+      "Yerlar uch turli bo'lgan: davlat yerlari, xususiy yerlar va vaqf. Davlat yerlari dehqonlarga soliq evaziga ijaraga berilgan. Vorissiz qolgan, musodara qilingan va yangi o'zlashtirilgan yerlar ham davlatniki hisoblangan. Qo'ng'irotlar davrida katta ariqlar qazilib, bu yerlar ko'paydi.",
+      "## Hunarmandchilik",
+      "Ustalar mato, egar-jabduq, chig'ir, qayiq va kemalar yasagan. Kigiz, po'stin va qorako'l telpak — cho'girma tikish rivojlangan, turkmanlar gilam to'qigan. Mahsulotning bir qismi dasht ko'chmanchilariga sotilgan.",
+      "## Ta'lim",
+      "Deyarli har bir mahallada masjid qoshida maktab bo'lgan. Bolalar 5–6 yoshdan 15–16 yoshgacha o'qigan, ayrim joylarda qizlar uchun alohida sinflar ochilgan. Madrasalarning ko'pi Xivada edi. Xattotlik va musiqa san'ati ham rivojlangan."
+     ],
+     "terms": [
+      [
+       "Chig'ir",
+       "suv chiqaradigan g'ildirakli qurilma"
+      ],
+      [
+       "Almashlab ekish",
+       "bir dalaga ekinlarni navbat bilan ekish"
+      ],
+      [
+       "Musodara",
+       "mol-mulkni davlat foydasiga tortib olish"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Arminiy Vamberi",
+       "Xorazm mevalarini maqtagan venger sayyohi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Xorazm dehqonchiligi asosan yomg'irga tayangan.",
+       "answer": "Noto'g'ri",
+       "explain": "U butunlay sun'iy sug'orishga asoslangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ekin yerlarining ko'pi janubda joylashgan.",
+       "answer": "To'g'ri",
+       "explain": "93 foizi janubiy qismga to'g'ri kelgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Vorissiz qolgan yer davlatga o'tgan.",
+       "answer": "To'g'ri",
+       "explain": "Musodara qilingan yerlar ham davlatniki bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xivada bosmaxona ishlagan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bosmaxona haqida so'z yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xorazmning chet elda ham sotilgan mashhur mahsuloti qaysi?",
+       "options": [
+        "Choy",
+        "Shakar",
+        "Chinni",
+        "Quritilgan qovun"
+       ],
+       "answer": 3,
+       "explain": "Qovun qoqisi Hindiston va Xitoyga borgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Suvni ekin maydoniga chiqaradigan g'ildirakli qurilma nima?",
+       "options": [
+        "Juvoz",
+        "Omoch",
+        "Chig'ir",
+        "Sardoba"
+       ],
+       "answer": 2,
+       "explain": "Chig'irni mahalliy ustalar yasagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Cho'girma nima?",
+       "options": [
+        "Yog'och kema",
+        "Yer solig'i",
+        "Qorako'l teridan telpak",
+        "Paxta mato"
+       ],
+       "answer": 2,
+       "explain": "Uni Xorazm ustalari tikkan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Maktablar odatda qayerda joylashgan?",
+       "options": [
+        "Mahalla masjidlari qoshida",
+        "Xon saroyida",
+        "Karvonsaroylarda",
+        "Bozorlarda"
+       ],
+       "answer": 0,
+       "explain": "Ular deyarli har mahallada bo'lgan."
+      }
+     ],
+     "pages": "99–106",
+     "id": "9-uzb-2024-19"
+    },
+    {
+     "n": 20,
+     "title": "Qo'ng'irotlar davrida Xiva me'morchiligi",
+     "text": [
+      "## Vayronalik va tiklanish",
+      "1740-yilgi Eron bosqini va 1768-yildagi o'lat Xivani xarobaga aylantirdi. Tarixchi Munis shaharda atigi 40 oila qolganini yozgan. Qo'ng'irotlar davrida qurilish yana jonlandi. Munisning \"Firdavs ul-iqbol\" asarini u vafot etgach, Ogahiy tugatgan.",
+      "## Ichan qal'a",
+      "Xiva XVII asr boshida, Arab Muhammadxon davrida poytaxt bo'lgan. Shahar ikki qismdan iborat edi: ichki — Ichan qal'a va tashqi — Dishan qal'a. Ichan qal'a 26 gektar joyni egallaydi, 1990-yildan YUNESKO merosi ro'yxatida. 1842-yilda shahar atrofida 6 kilometrlik yangi devor qurildi.",
+      "## Madrasalar",
+      "Arab Muhammadxon madrasasi 1616-yilda qurilgan. Sherg'ozixon madrasasi 1719–1726-yillarda bunyod etilib, \"Olimlar maskani\" nomini olgan. Olloqulixon davrida Toshhovli saroyi, madrasa, karvonsaroy va tim barpo etildi.",
+      "## Kaltaminor",
+      "Muhammad Aminxon musulmon olamidagi eng baland minorani qurmoqchi bo'ldi. Ish 1852-yilda boshlandi, ammo 1855-yilda xon Saraxs yaqinidagi jangda halok bo'lgach to'xtadi. Minora 29 metrda qoldi va butunlay sirli koshin bilan qoplangani uchun Ko'kminor ham deyiladi.",
+      "## Anushaxon hammomi va darvozalar",
+      "XVII asrda Abulg'ozi Bahodirxon jasorat ko'rsatgan o'g'li Anushaxon sharafiga hammom qurdirdi. U yerda bod kabi kasalliklar ham davolangan. Sharqiy Polvon darvoza shoir va pahlavon Pahlavon Mahmud nomi bilan atalgan. Uning maqbarasi Xivaning eng mashhur ziyoratgohidir."
+     ],
+     "terms": [
+      [
+       "Ichan qal'a",
+       "Xivaning ichki, devor bilan o'ralgan shahri"
+      ],
+      [
+       "Dishan qal'a",
+       "Xivaning tashqi shahri"
+      ],
+      [
+       "Tim",
+       "usti yopiq savdo rastasi"
+      ]
+     ],
+     "dates": [
+      [
+       "1616-yil",
+       "Arab Muhammadxon madrasasi"
+      ],
+      [
+       "1842-yil",
+       "Xivaning yangi tashqi devori"
+      ],
+      [
+       "1855-yil",
+       "Kaltaminor qurilishi to'xtadi"
+      ]
+     ],
+     "people": [
+      [
+       "Munis Xorazmiy",
+       "shoir va tarixchi, \"Firdavs ul-iqbol\" muallifi"
+      ],
+      [
+       "Ogahiy",
+       "shoir va tarixchi, asarni yakunlagan"
+      ],
+      [
+       "Pahlavon Mahmud",
+       "Xivalik shoir va pahlavon"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ichan qal'a Xivaning ichki shahri hisoblanadi.",
+       "answer": "To'g'ri",
+       "explain": "Tashqi qism Dishan qal'a deb ataladi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kaltaminor rejalashtirilgan balandlikka yetgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Xon halok bo'lgach, qurilish 29 metrda to'xtagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Firdavs ul-iqbol\" asarini Ogahiy yakunlagan.",
+       "answer": "To'g'ri",
+       "explain": "Asarni Munis boshlagan edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kaltaminorni ikki ming usta qurgan.",
+       "answer": "Berilmagan",
+       "explain": "Ustalar soni matnda keltirilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ichan qal'a YUNESKO ro'yxatiga qachon kiritilgan?",
+       "options": [
+        "1990-yilda",
+        "1842-yilda",
+        "1997-yilda",
+        "2001-yilda"
+       ],
+       "answer": 0,
+       "explain": "U 26 gektar maydonni egallaydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Kaltaminorni kim qurdira boshlagan?",
+       "options": [
+        "Muhammad Aminxon",
+        "Olloqulixon",
+        "Sherg'ozixon",
+        "Anushaxon"
+       ],
+       "answer": 0,
+       "explain": "Qurilish 1852–1855-yillarda davom etgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Olimlar maskani\" nomini olgan madrasa qaysi?",
+       "options": [
+        "Sherg'ozixon madrasasi",
+        "Arab Muhammadxon madrasasi",
+        "Mir Arab madrasasi",
+        "Abdulazizxon madrasasi"
+       ],
+       "answer": 0,
+       "explain": "U 1719–1726-yillarda qurilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshhovli saroyi qaysi xon davrida qurilgan?",
+       "options": [
+        "Arab Muhammadxon",
+        "Elbarsxon",
+        "Olloqulixon",
+        "Abulg'ozixon"
+       ],
+       "answer": 2,
+       "explain": "U davrda madrasa, karvonsaroy va tim ham barpo etilgan."
+      }
+     ],
+     "pages": "107–118",
+     "id": "9-uzb-2024-20"
+    }
+   ]
+  },
+  {
+   "title": "XVI–XIX asrlarda qoraqalpoqlar",
+   "topics": [
+    {
+     "n": 21,
+     "title": "XVI–XIX asrning birinchi yarmida qoraqalpoqlar",
+     "text": [
+      "## Kelib chiqishi",
+      "Olimlar qoraqalpoqlarning uzoq ajdodlarini Orol bo'yidagi massagetlar, keyinroq turkiy bijanaklar bilan bog'laydi. Darslikka ko'ra, xalq bo'lib shakllanish jarayoni XI asrda Amudaryoning quyi qismida yakunlangan. XII asr rus solnomalarida \"chyorniye klobuki\", ya'ni \"qora qalpoqlilar\" tilga olinadi.",
+      "## Nomi",
+      "Nom qabilalar kiygan qora qalpoqdan kelib chiqqan deb hisoblanadi. Qoraqalpoq xalqining nomi aniq shaklda birinchi marta Abdullaxon II ning 1598-yilda Sig'noqdagi maqbaraga bergan yorlig'ida uchraydi.",
+      "## No'g'ay xonligidan Sirdaryoga",
+      "Qoraqalpoqlar avval Oltin O'rda, so'ng No'g'ay xonligi tarkibida bo'lgan. 1556-yilda Rossiya Ashtarxonni olgach, o'zaro nizolar boshlandi, 1557–1558-yillarda esa ocharchilik bo'ldi. Shuning uchun ular Sirdaryo bo'ylariga ko'chdi. O'sha paytda Amudaryoning quyi qismi suvsiz edi. XVII asr boshida daryo yana Orolga quyila boshlagach, ko'plar u yerga qaytdi.",
+      "## 1714-yilgi birlashma",
+      "XVIII asr boshida Sirdaryo qoraqalpoqlari Eshmuhammadxon boshchiligida birlashdi. Bu davlat Kichik juz qozoq xonligiga qaram bo'lib qoldi, unga soliq — yasoq to'ladi va jangchi berdi.",
+      "## Jung'orlar bosqini",
+      "1723-yilda jung'orlar hujumi xalqni bo'lib yubordi. Bir qismi uzoq o'lkalarga ketdi, boshqalari O'rta Osiyoga tarqaldi. Bir guruh Farg'ona vodiysiga ko'chdi. XIX asr boshida ko'pchilik qozoq xonlari siquvi tufayli Amudaryo etagiga o'tib joylashdi."
+     ],
+     "terms": [
+      [
+       "Yasoq",
+       "qaram xalqdan olinadigan soliq, o'lpon"
+      ],
+      [
+       "Jung'orlar",
+       "g'arbiy mo'g'ul qabilalari davlati"
+      ]
+     ],
+     "dates": [
+      [
+       "1598-yil",
+       "qoraqalpoq nomi yorliqda uchraydi"
+      ],
+      [
+       "1714-yil",
+       "Sirdaryo qoraqalpoqlari birlashmasi"
+      ],
+      [
+       "1723-yil",
+       "jung'orlar bosqini"
+      ]
+     ],
+     "people": [
+      [
+       "Eshmuhammadxon",
+       "Sirdaryo qoraqalpoqlari xoni"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "XII asr rus solnomalarida \"chyorniye klobuki\" tilga olinadi.",
+       "answer": "To'g'ri",
+       "explain": "Bu \"qora qalpoqlilar\" degani."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qoraqalpoqlar 1550-yillarda Sirdaryo bo'yiga boylik izlab ko'chgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bunga nizolar va ocharchilik sabab bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "1714-yilda Sirdaryo qoraqalpoqlari Eshmuhammadxon boshchiligida birlashgan.",
+       "answer": "To'g'ri",
+       "explain": "Ammo davlat Kichik juzga qaram bo'lib qolgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Eshmuhammadxon Xivada o'qigan.",
+       "answer": "Berilmagan",
+       "explain": "Uning ta'limi haqida matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoraqalpoq nomi aniq shaklda birinchi marta qaysi hujjatda uchraydi?",
+       "options": [
+        "\"Boburnoma\"da",
+        "Pyotr I farmonida",
+        "\"Shajarayi turk\"da",
+        "Abdullaxon II ning 1598-yilgi yorlig'ida"
+       ],
+       "answer": 3,
+       "explain": "Yorliq Sig'noqdagi maqbaraga berilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "XVI asr o'rtasida Amudaryo etagiga qaytishga nima to'sqinlik qilgan?",
+       "options": [
+        "Suvsizlik",
+        "Safaviylar bosqini",
+        "Vabo",
+        "Xiva xonining taqiqi"
+       ],
+       "answer": 0,
+       "explain": "Daryo Orolga yana XVII asr boshida quyila boshlagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1723-yilda qoraqalpoqlarga kim hujum qildi?",
+       "options": [
+        "Ruslar",
+        "Jung'orlar",
+        "Eronliklar",
+        "Usmoniylar"
+       ],
+       "answer": 1,
+       "explain": "Bu hujum xalqni bir necha guruhga bo'lib yuborgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ashtarxon olingunga qadar qoraqalpoqlar qaysi davlat tarkibida bo'lgan?",
+       "options": [
+        "Buxoro amirligi",
+        "Qo'qon xonligi",
+        "Safaviylar davlati",
+        "No'g'ay xonligi"
+       ],
+       "answer": 3,
+       "explain": "Bu XV asr ikkinchi yarmi – XVI asr o'rtalariga to'g'ri keladi."
+      }
+     ],
+     "pages": "120–122",
+     "id": "9-uzb-2024-21"
+    },
+    {
+     "n": 22,
+     "title": "Qoraqalpoqlarning qo'shni xalqlar bilan munosabatlari",
+     "text": [
+      "## Rossiyaga yaqinlashish",
+      "Qoraqalpoqlar Rossiya bilan savdoni kengaytirish va jung'orlardan himoyalanishni istagan. Rossiyaga esa ularning yeridan o'tadigan karvon yo'llari kerak edi. 1721-yilda Eshmuhammadxon Rossiyaga elchi yubordi. 1723-yilgi jung'or bosqinidan so'ng qoraqalpoqlar \"yuqori\" va \"quyi\" guruhlarga ajraldi.",
+      "## Rossiya fuqaroligi",
+      "1731-yilda Tevkelev elchiligidan keyin Kichik juz qozoqlari va quyi qoraqalpoqlar Rossiya fuqaroligini qabul qildi. 1743-yilda Mamanbiy Peterburgga borib, soliqni to'g'ridan to'g'ri Rossiyaga to'lash haqida yorliq oldi. Biroq amalda yordam kelmadi: Kichik juz xoni Abulxayrxon qoraqalpoqlarga hujum qilib, ularni yana bo'ysundirdi.",
+      "## Yangi yerlar",
+      "Zulmdan qochgan aholi Yangidaryo va Quvondaryo bo'ylariga ko'chdi. Ular og'ir mehnat bilan katta sug'orish tizimi yaratdi. Bu yerda orolbo'yi o'zbeklari bilan ittifoq tuzib, Xiva xonlariga birga qarshi turdi.",
+      "## Xiva tarkibida",
+      "Muhammad Amin inoq davrida qoraqalpoqlarning bir qismi Xiva fuqaroligini ixtiyoriy qabul qildi, chunki tinchlik zarur edi. 1811-yilda Muhammad Rahimxon I ularni to'liq bo'ysundirdi.",
+      "## Oydo'stbiy qo'zg'oloni",
+      "Muhammad Rahimxon I Oydo'stbiyni biylar biyi etib tayinlab, unga katta imtiyozlar bergan edi. Olloqulixon bu imtiyozlarni bekor qildi va soliqlarni oshirdi. 1827-yilda Oydo'stbiy xalqni qo'zg'olonga chaqirdi. Xiva qo'shini qo'zg'olonni bostirdi, Oydo'stbiy ikki o'g'li bilan halok bo'ldi."
+     ],
+     "terms": [
+      [
+       "Biy",
+       "urug' yoki qabila boshlig'i"
+      ],
+      [
+       "Biylar biyi",
+       "barcha biylarga boshliq bo'lgan biy"
+      ]
+     ],
+     "dates": [
+      [
+       "1731-yil",
+       "quyi qoraqalpoqlar Rossiya fuqaroligini qabul qildi"
+      ],
+      [
+       "1811-yil",
+       "Xivaga to'liq bo'ysunish"
+      ],
+      [
+       "1827-yil",
+       "Oydo'stbiy qo'zg'oloni"
+      ]
+     ],
+     "people": [
+      [
+       "Mamanbiy",
+       "Peterburgga borgan elchi, botir"
+      ],
+      [
+       "Oydo'stbiy",
+       "qo'zg'olon boshlig'i"
+      ],
+      [
+       "Abulxayrxon",
+       "Kichik juz xoni (XVIII asr)"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mamanbiy 1743-yilda Peterburgga borgan.",
+       "answer": "To'g'ri",
+       "explain": "U yorliq olib qaytgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Rossiya qoraqalpoqlarni Kichik juz hujumidan amalda himoya qilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Yorliq unutilib, Abulxayrxon ularni qayta bo'ysundirgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Oydo'stbiy qo'zg'oloni soliqlar oshgani uchun ham boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Imtiyozlarining bekor qilinishi ham sabab bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tevkelev qoraqalpoq tilini bilgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bu haqda ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoraqalpoqlar Xiva xonligiga qachon to'liq bo'ysundirildi?",
+       "options": [
+        "1743-yilda",
+        "1811-yilda",
+        "1770-yilda",
+        "1827-yilda"
+       ],
+       "answer": 1,
+       "explain": "Buni Muhammad Rahimxon I amalga oshirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oydo'stbiyga imtiyozlarni kim bergan edi?",
+       "options": [
+        "Olloqulixon",
+        "Abulxayrxon",
+        "Muhammad Amin inoq",
+        "Muhammad Rahimxon I"
+       ],
+       "answer": 3,
+       "explain": "Olloqulixon esa bu imtiyozlarni bekor qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yangidaryo bo'ylarida qoraqalpoqlar nima yaratdi?",
+       "options": [
+        "Katta qal'a",
+        "Bandargoh",
+        "Madrasalar",
+        "Sug'orish tizimi"
+       ],
+       "answer": 3,
+       "explain": "Bu ularning og'ir mehnati natijasi edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Rossiya uchun qoraqalpoqlar yeri nimasi bilan muhim edi?",
+       "options": [
+        "Oltin konlari bo'lgan",
+        "Dengiz porti bo'lgan",
+        "Paxta zavodlari bo'lgan",
+        "U yerdan karvon yo'llari o'tgan"
+       ],
+       "answer": 3,
+       "explain": "Yo'llar O'rta Osiyo xonliklariga olib borgan."
+      }
+     ],
+     "pages": "123–127",
+     "id": "9-uzb-2024-22"
+    },
+    {
+     "n": 23,
+     "title": "Qoraqalpoqlarning turmush tarzi",
+     "text": [
+      "## Jamiyat tuzilishi",
+      "Qoraqalpoqlarda urug'chilik kuchli edi. Urug'ni biy, jangchilarni botir boshqargan. Ovul eng kichik ma'muriy bo'g'in bo'lib, uni oqsoqollar kengashi idora qilgan. Biylar avval yig'inda saylangan, Xivaga bo'ysungach esa bosh biyni xon tayinlagan. Qo'ng'irot va Chimboy ma'muriy markazlarga aylandi.",
+      "## Mulkiy tengsizlik",
+      "Yerga jamoa bo'lib egalik qilish asta-sekin yo'qoldi, yirik yer egalari paydo bo'ldi. Baliqqa boy ko'llar ham ayrim shaxslar qo'liga o'tdi. Kambag'allar yerni ijaraga olib yoki boylarning molini boqib kun ko'rgan.",
+      "## Xo'jalik",
+      "Xo'jalik uch tarmoqqa tayangan: dehqonchilik, chorvachilik va baliqchilik. Bug'doy, arpa, tariq ekilgan. Kegayli, Chimboy, Qo'ng'irot dehqonchilik vohalariga aylandi. Omoch, mola, ketmon ishlatilgan. Qoramol, qo'y, ot va tuya boqilgan, qishga qamish g'amlangan. Orol bo'yida baliq ovlangan.",
+      "## Hunarmandchilik va uy-joy",
+      "Ovullarda duradgor, egarchi, etikdo'z, zargar va kulollar bo'lgan. Ayollar gilam, sholcha va kigiz tayyorlagan. Eng ko'p tarqalgan uy o'tov bo'lib, \"qora uy\" deb atalgan. Loydan qurilgan uylar va yerto'lalar ham bor edi, boylar esa paxsa devorli hovlilarda yashagan.",
+      "## Soliqlar",
+      "Dehqonlar yer solig'i — salg'ut, chorvadorlar zakot to'lagan, ruhoniylar uchun ushur yig'ilgan. Urush xavfi tug'ilganda har bir xo'jalikdan qozon solig'i olingan. Bundan tashqari, xalq ariq qazish va tozalashga majburiy chiqarilgan, yigitlar harbiy xizmatga olingan."
+     ],
+     "terms": [
+      [
+       "Botir",
+       "harbiy guruh boshlig'i, jasur jangchi"
+      ],
+      [
+       "Omoch",
+       "yer haydaydigan qurol"
+      ],
+      [
+       "Sholcha",
+       "tuksiz to'shama"
+      ]
+     ],
+     "dates": [
+      [
+       "XVIII–XIX asrlar",
+       "Kegayli, Chimboy, Qo'ng'irot vohalarining paydo bo'lishi"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ovulni oqsoqollar kengashi boshqargan.",
+       "answer": "To'g'ri",
+       "explain": "Ovul eng kichik ma'muriy bo'g'in edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xivaga bo'ysungandan keyin ham bosh biy xalq tomonidan saylangan.",
+       "answer": "Noto'g'ri",
+       "explain": "Uni Xiva xoni tayinlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qoraqalpoqlar o'tovni \"qora uy\" deb atagan.",
+       "answer": "To'g'ri",
+       "explain": "O'tov eng ko'p tarqalgan uy edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Har ovulda yuztadan o'tov bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "O'tovlar soni matnda yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yer solig'i qanday atalgan?",
+       "options": [
+        "Zakot",
+        "Yasoq",
+        "Salg'ut",
+        "Qozon solig'i"
+       ],
+       "answer": 2,
+       "explain": "Uni dehqonlar to'lagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qozon solig'i qachon yig'ilgan?",
+       "options": [
+        "Harbiy xavf paytida",
+        "Har oyda",
+        "To'ylarda",
+        "Hosil bayramida"
+       ],
+       "answer": 0,
+       "explain": "U har bir xo'jalikdan olingan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoraqalpoqlar xo'jaligining asosiy tarmoqlari qaysi?",
+       "options": [
+        "Ipakchilik, choychilik, konchilik",
+        "Dehqonchilik, chorvachilik, baliqchilik",
+        "Kemasozlik, shishasozlik, qog'ozchilik",
+        "Paxtachilik, uzumchilik, asalarichilik"
+       ],
+       "answer": 1,
+       "explain": "Orol va daryolar baliqchilikka sharoit yaratgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Jangchilarga kim boshchilik qilgan?",
+       "options": [
+        "Qozi",
+        "Botir",
+        "Mirob",
+        "Xo'ja"
+       ],
+       "answer": 1,
+       "explain": "Urug'ni esa biy boshqargan."
+      }
+     ],
+     "pages": "128–131",
+     "id": "9-uzb-2024-23"
+    },
+    {
+     "n": 24,
+     "title": "Qoraqalpoqlarning madaniy hayoti",
+     "text": [
+      "## Og'zaki ijod",
+      "Qoraqalpoq xalqi so'zga usta kishilarni juda qadrlagan. \"Qirqqiz\", \"Alpomish\", \"Qublon\", \"Edigey\" kabi dostonlarda xalq tarixi va botirlar jasorati kuylanadi. Ular avloddan avlodga og'izdan og'izga o'tib kelgan. \"Qirqqiz\" Nodirshohga qarshi kurashni aks ettiradi. Latifalar qahramoni O'mirbek laqqi adolatsiz amaldorlar ustidan kulgan.",
+      "## Ijrochilar",
+      "Doston aytuvchilar uch guruhga bo'lingan. Jirovlar qahramonlik dostonlarini qo'biz jo'rligida, baxshilar dutor va g'ijjak bilan kuylagan. Qissaxonlar esa qo'lyozmalarni o'qib yoki yoddan aytib bergan.",
+      "## Tasviriy san'at",
+      "Gilam, kashta va yog'och o'ymakorligi keng tarqalgan. Naqshlarda ko'pincha to'lqin tasvirlangan, chunki xalq azaldan daryo va ko'l bo'yida yashagan.",
+      "## Shoirlar",
+      "Jiyen Jirov (1730–1784) baxshi va hajvchi shoir edi. Kunxo'ja (1799–1880) \"O'roqchilar\", \"Cho'ponlar\" she'rlarida mehnatkashlar hayotini ko'rsatdi. Ajiniyoz (1824–1878) Xivadagi Sherg'ozixon madrasasida o'qigan, \"Bo'zatov\" dostonida o'z yurtidan quvilgan xalq dardini tasvirlagan. 2024-yilda uning 200 yilligi nishonlandi.",
+      "## Berdaq",
+      "Berdimurod Qarg'aboy o'g'li — Berdaq (1827–1900) qoraqalpoq adabiyotining asoschisi hisoblanadi. U Navoiy, Fuzuliy, Maxtumquli asarlarini o'qib ulg'aygan, yoshligidan do'mbira chalib she'r aytgan. \"Bo'lgan emas\", \"Umrim\" she'rlarida zulmni qoralagan, \"Oydo'stbiy\", \"Ernazarbiy\" asarlarida xalq qahramonlarini ulug'lagan, yoshlarni ilmga chaqirgan."
+     ],
+     "terms": [
+      [
+       "Jirov",
+       "qo'biz bilan qahramonlik dostonlarini kuylovchi"
+      ],
+      [
+       "Qissaxon",
+       "dostonni o'qib yoki yoddan aytib beruvchi"
+      ],
+      [
+       "Qo'biz",
+       "torli-kamonli cholg'u"
+      ]
+     ],
+     "dates": [
+      [
+       "1824–1878",
+       "Ajiniyoz hayoti"
+      ],
+      [
+       "1827–1900",
+       "Berdaq hayoti"
+      ]
+     ],
+     "people": [
+      [
+       "Berdaq",
+       "qoraqalpoq adabiyoti asoschisi"
+      ],
+      [
+       "Ajiniyoz",
+       "shoir, taxallusi Zevar"
+      ],
+      [
+       "Jiyen Jirov",
+       "baxshi, hajvchi shoir"
+      ],
+      [
+       "Kunxo'ja",
+       "shoir"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Jirovlar dostonlarni qo'biz jo'rligida kuylagan.",
+       "answer": "To'g'ri",
+       "explain": "Baxshilar esa dutor va g'ijjak chalgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Bo'zatov\" dostonini Berdaq yozgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Muallifi — Ajiniyoz."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Naqshlardagi to'lqin xalqning suv bo'yida yashagani bilan bog'liq.",
+       "answer": "To'g'ri",
+       "explain": "Ular daryo va ko'l bo'ylarida yashagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Kunxo'ja Buxoro madrasasida o'qigan.",
+       "answer": "Berilmagan",
+       "explain": "Uning qayerda o'qigani matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qoraqalpoq adabiyotining asoschisi kim?",
+       "options": [
+        "Jiyen Jirov",
+        "Kunxo'ja",
+        "Berdaq",
+        "O'mirbek laqqi"
+       ],
+       "answer": 2,
+       "explain": "Uning asl ismi Berdimurod Qarg'aboy o'g'li."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ajiniyoz qayerda tahsil olgan?",
+       "options": [
+        "Mir Arab madrasasida",
+        "Sherg'ozixon madrasasida",
+        "Sherdor madrasasida",
+        "Ko'kaldosh madrasasida"
+       ],
+       "answer": 1,
+       "explain": "Bu madrasa Xivada joylashgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "O'mirbek laqqi kim?",
+       "options": [
+        "Xiva xoni",
+        "Latifalar qahramoni",
+        "Sarkarda",
+        "Me'mor"
+       ],
+       "answer": 1,
+       "explain": "U o'zbeklarning Afandisiga o'xshaydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Qirqqiz\" dostonida nima tasvirlangan?",
+       "options": [
+        "Nodirshohga qarshi kurash",
+        "Boburning Hindistonga yurishi",
+        "Xivaning qurilishi",
+        "Ipak yo'li savdosi"
+       ],
+       "answer": 0,
+       "explain": "Unda xalqning ozodlik kurashi kuylangan."
+      }
+     ],
+     "pages": "132–135",
+     "id": "9-uzb-2024-24"
+    },
+    {
+     "n": 25,
+     "title": "Qoraqalpoqlarning milliy kiyimlari",
+     "text": [
+      "## Matolar",
+      "Kiyim uchun matoni mahalliy to'quvchilar tayyorlagan. Bo'zdan tashqari yo'l-yo'l alacha, ayollar ko'ylagi uchun katak-katak shatirash, tuya junidan movut to'qilgan. Po'stin, qalpoq va poyabzal uchun teri oshlangan.",
+      "## Erkaklar kiyimi",
+      "Erkaklar ko'ylak, shalvar va chopon kiygan, bu kiyimlar Xorazmnikiga o'xshab ketadi. Shalvar poychasi etik ichiga tiqilgan. Shekpen, ya'ni chakmon jun matodan tikilgan. Bayramda yaltiroq chopon ustidan belbog' yoki kamar bog'langan. Qishda po'stin va katta qalpoq kiyilgan, sallani faqat din peshvolari o'ragan. Yosh va keksalar kiyimi deyarli farq qilmagan, keksalarniki biroz keng va uzun bo'lgan.",
+      "## Ayollar kiyimi",
+      "Ayollar ko'ylak, lozim, kamzul va yengsiz chopon kiygan. Bayram ko'ylagi Buxoro shoyisidan tikilib, yoqasi va yenglari kashtalangan. Azador ayollar gulsiz ko'k ko'ylakda yurgan. Keksa ayollar oq jegde yopingan.",
+      "## Kimishek va savkele",
+      "Kimishek — boshga kiyiladigan, yuz uchun ochiq joyi bo'lgan bezakli yopinchiq. Uni har bir qiz o'zi tikib, to'y kuni kiygan. Savkele esa boy bezatilgan bosh kiyimi bo'lgan. Ular qoraqalpoq ayollarini boshqa xalqlardan ajratib turgan.",
+      "## Taqinchoqlar va bezaklar",
+      "Haykel deb atalgan ko'krak taqinchog'i va tumorlar keng tarqalgan. Kiyimga qizil guldor matodan tikilgan alohida yeng — jengse ulangan. Bolalar uchun kurte va kichik choponlar, boshiga takiya tikilgan. Kiyimlar kishining yoshi, oilaviy ahvoli va boyligini ham bildirgan."
+     ],
+     "terms": [
+      [
+       "Kimishek",
+       "ayollarning bezakli bosh yopinchig'i"
+      ],
+      [
+       "Savkele",
+       "bezatilgan bosh kiyimi"
+      ],
+      [
+       "Jegde",
+       "boshga tashlab yuriladigan chopon"
+      ],
+      [
+       "Jengse",
+       "kiyimga ulanadigan bezakli yeng"
+      ]
+     ],
+     "dates": [],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Kimishekni qizning o'zi tikkan.",
+       "answer": "To'g'ri",
+       "explain": "Uni to'y kuni kiygan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Barcha erkaklar har kuni salla o'ragan.",
+       "answer": "Noto'g'ri",
+       "explain": "Sallani faqat din peshvolari o'ragan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Bayram ko'ylagi uchun Buxoro shoyisi ishlatilgan.",
+       "answer": "To'g'ri",
+       "explain": "Yoqasi va yenglari kashtalangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Savkele Toshkentda tikilgan.",
+       "answer": "Berilmagan",
+       "explain": "Qayerda tikilgani matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Shekpen nima?",
+       "options": [
+        "Ayollar taqinchog'i",
+        "Bolalar poyabzali",
+        "Yog'och idish",
+        "Jun matodan chakmon"
+       ],
+       "answer": 3,
+       "explain": "Uni erkaklar kiygan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Azador ayollar qanday ko'ylak kiygan?",
+       "options": [
+        "Gulsiz ko'k",
+        "Qizil guldor",
+        "Oq kashtali",
+        "Sariq shoyi"
+       ],
+       "answer": 0,
+       "explain": "Bayram ko'ylagi esa kashtali bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Haykel nima?",
+       "options": [
+        "Erkaklar qalpog'i",
+        "Jun paypoq",
+        "Bolalar choponi",
+        "Ko'krak taqinchog'i"
+       ],
+       "answer": 3,
+       "explain": "Uni ayollar taqqan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Erkaklar kiyimi qaysi o'lkanikiga o'xshagan?",
+       "options": [
+        "Farg'onanikiga",
+        "Xorazmnikiga",
+        "Hindistonnikiga",
+        "Rossiyanikiga"
+       ],
+       "answer": 1,
+       "explain": "Qo'shnichilik kiyimga ham ta'sir qilgan."
+      }
+     ],
+     "pages": "136–140",
+     "id": "9-uzb-2024-25"
+    }
+   ]
+  },
+  {
+   "title": "Minglar hukmronligi davri",
+   "topics": [
+    {
+     "n": 26,
+     "title": "Minglar hukmronligi davrida siyosat",
+     "text": [
+      "## Xonlikning paydo bo'lishi",
+      "Ashtarxoniylar zaiflashgach, ming urug'idan Shohruxbiy 1709-yilda Farg'onada mustaqil hokimiyat o'rnatdi. Shu davlat keyin Qo'qon xonligi deb ataldi. Hokimiyatni oqlash uchun minglarni Bobur avlodiga bog'laydigan \"Oltin beshik\" afsonasi yaratilgan. Shohruxbiyning o'g'li Abdurahim Samarqand va Jizzaxni ham vaqtincha egalladi.",
+      "## Erdona va Norbo'ta",
+      "Abdukarim jung'orlar hujumini qaytardi. Erdona davrida O'sh, O'zgand, Xo'jand va O'ratepa bo'ysundirildi. So'nggi izlanishlarga ko'ra, 1763-yilgi maktubda u xon deb atalgan. Norbo'ta uzoq va nisbatan tinch hukmronlik qildi, xo'jalik rivojlandi.",
+      "## Olimxon va Muhammad Alixon",
+      "Olimxon qo'shinda qattiq intizom o'rnatdi, imtiyozli yer hujjatlarini tekshirib, soxtalarini aniqladi. Muhammad Alixon davrida Qorategin, Ko'lob va Darvoz bosib olindi. 1842-yilda Buxoro amiri Nasrulla Qo'qonni egalladi, lekin uning noibi og'ir soliqlar solgani uchun ikki oyda quvildi.",
+      "## Qipchoqlar hokimiyati",
+      "Taxtga Sheralixon chiqdi. 1845-yilda u o'ldirilgach, qipchoq Musulmonqul yosh Xudoyorni xon qilib, amalda davlatni o'zi boshqardi. 1852-yilda qipchoqlar yengildi, Musulmonqul qatl etildi.",
+      "## Rossiya xavfi",
+      "1853-yilda general Perovskiy Oqmasjid qal'asini oldi, himoyachilarning ko'pi halok bo'ldi. Shundan keyin Qo'qon bilan Rossiya munosabatlari keskinlashdi. Ichki nizolar esa xonlikning qarshilik ko'rsatish kuchini kamaytirdi."
+     ],
+     "terms": [
+      [
+       "Minglar",
+       "Qo'qon xonligini boshqargan o'zbek urug'i va sulolasi"
+      ],
+      [
+       "Mingboshi",
+       "Qo'qonda bosh vazir va lashkarboshi"
+      ]
+     ],
+     "dates": [
+      [
+       "1709-yil",
+       "Shohruxbiy hokimiyati"
+      ],
+      [
+       "1842-yil",
+       "Nasrulla Qo'qonni egalladi"
+      ],
+      [
+       "1853-yil",
+       "Oqmasjidning olinishi"
+      ]
+     ],
+     "people": [
+      [
+       "Shohruxbiy",
+       "minglar sulolasi asoschisi"
+      ],
+      [
+       "Olimxon",
+       "harbiy islohot o'tkazgan xon"
+      ],
+      [
+       "Musulmonqul",
+       "qipchoqlar yetakchisi, mingboshi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Qo'qon xonligiga ming urug'idan Shohruxbiy asos solgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu voqea 1709-yil bilan belgilanadi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Oltin beshik\" afsonasi minglarni Chingizxonga bog'laydi.",
+       "answer": "Noto'g'ri",
+       "explain": "Afsona ularni Boburga bog'laydi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Musulmonqul qipchoqlar yetakchisi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "U yosh Xudoyorxon nomidan davlatni boshqargan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shohruxbiy Oqmasjidda qal'a qurdirgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bu haqda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Olimxon nimani tekshirtirdi?",
+       "options": [
+        "Kitoblarning qo'lyozmalarini",
+        "Imtiyozli yer hujjatlarini",
+        "Elchilarning maktublarini",
+        "Madrasa darslarini"
+       ],
+       "answer": 1,
+       "explain": "Soxta hujjatlar xazina daromadini kamaytirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Oqmasjidni 1853-yilda kim egalladi?",
+       "options": [
+        "Bekovich-Cherkasskiy",
+        "Nasrulla",
+        "Musulmonqul",
+        "Perovskiy"
+       ],
+       "answer": 3,
+       "explain": "Shundan so'ng Qo'qon–Rossiya munosabatlari keskinlashdi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoro noibi Qo'qondan nega quvildi?",
+       "options": [
+        "Eronga ketgani uchun",
+        "Madrasalarni yopgani uchun",
+        "Og'ir soliqlar solgani uchun",
+        "Ruslar bilan savdo qilgani uchun"
+       ],
+       "answer": 2,
+       "explain": "U shaharni ikki oy boshqargan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qorategin, Ko'lob va Darvoz qaysi xon davrida qo'shib olingan?",
+       "options": [
+        "Norbo'ta",
+        "Erdona",
+        "Sheralixon",
+        "Muhammad Alixon"
+       ],
+       "answer": 3,
+       "explain": "Bu xonlikning eng katta kengaygan davri edi."
+      }
+     ],
+     "pages": "142–147",
+     "id": "9-uzb-2024-26"
+    },
+    {
+     "n": 27,
+     "title": "Qo'qon xonligida davlat boshqaruvi",
+     "text": [
+      "## Markaziy boshqaruv",
+      "Davlatni xon boshqargan, oliy idora dargoh deb atalgan. Dastlab bosh vazir Buxorodagidek qushbegi edi. Umarxon davrida bu vazifa mingboshiga o'tdi. U ayni paytda qo'shinga ham qo'mondonlik qilgan, chunki xonlikka uch tomondan xavf bor edi.",
+      "## Mansablar",
+      "Devonbegi xazina kirim-chiqimini nazorat qilgan. Mehtar unga yordam bergan, shig'ovul elchilarni kutib olgan. Shayxulislom eng yuqori diniy mansab, qozikalon sud ishlari boshlig'i, qozi askar esa harbiylar qozisi bo'lgan.",
+      "## Toshkent beklarbegisi",
+      "Toshkent poytaxtdan uzoqda edi. Shu sababli 1831-yilda Muhammad Alixon uning hokimiga beklarbegi unvonini berdi. Beklarbegi Turkiston, Chimkent va Avliyoota ustidan ham nazorat qilgan.",
+      "## Mahalliy boshqaruv",
+      "Viloyatlarni xon tayinlagan hokimlar boshqargan. Ularga sarkor va boturboshi yordam bergan. Viloyatlar sarkorlik, oqsoqollik va aminliklarga bo'lingan. Eng quyi bo'g'in oqsoqollik edi: unga bitta katta yoki bir necha kichik qishloq kirgan.",
+      "## Hudud va aholi",
+      "Xonlikning o'zagi Farg'ona vodiysi bo'lgan. Olimxon Toshkentni qo'shib oldi, Umarxon dasht tomonga kengaydi. Marg'ilon, Andijon, Namangan, Xo'jand, O'ratepa, Turkiston yirik viloyatlar edi. Qo'qon shahrini xonning o'zi boshqargan, 1850-yillarda u yerda 30 mingga yaqin kishi yashagan. Aholining asosini o'zbeklar tashkil qilgan, tojik, qirg'iz, qoraqalpoq, hind va boshqa xalqlar ham bo'lgan."
+     ],
+     "terms": [
+      [
+       "Dargoh",
+       "xonlikning oliy boshqaruv idorasi"
+      ],
+      [
+       "Shig'ovul",
+       "elchilarni kutib oluvchi mansabdor"
+      ],
+      [
+       "Beklarbegi",
+       "Toshkent hokimining yuqori unvoni"
+      ]
+     ],
+     "dates": [
+      [
+       "1831-yil",
+       "beklarbegi unvoni joriy etildi"
+      ]
+     ],
+     "people": [
+      [
+       "Umarxon",
+       "mingboshi lavozimini kuchaytirgan xon"
+      ],
+      [
+       "Muhammad Alixon",
+       "beklarbegi unvonini joriy qilgan xon"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Mingboshi ham bosh vazir, ham lashkarboshi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu tartib Umarxon davrida joriy qilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Viloyat hokimlarini xalq saylagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ularni xon tayinlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Beklarbegi unvoni Toshkent hokimiga berilgan.",
+       "answer": "To'g'ri",
+       "explain": "Uni 1831-yilda Muhammad Alixon joriy qilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Shig'ovul besh tilni bilgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda uning til bilishi haqida so'z yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Elchilarni kim kutib olgan?",
+       "options": [
+        "Devonbegi",
+        "Mirob",
+        "Shig'ovul",
+        "Qozikalon"
+       ],
+       "answer": 2,
+       "explain": "U elchilarni joylashtirgan ham."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'qon xonligida eng quyi ma'muriy bo'g'in qaysi?",
+       "options": [
+        "Viloyat",
+        "Beklarbegilik",
+        "Dargoh",
+        "Oqsoqollik"
+       ],
+       "answer": 3,
+       "explain": "Unga bir yoki bir necha qishloq kirgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkentni xonlikka kim qo'shib oldi?",
+       "options": [
+        "Olimxon",
+        "Shohruxbiy",
+        "Xudoyorxon",
+        "Erdona"
+       ],
+       "answer": 0,
+       "explain": "Shundan keyin xonlik ancha kengaydi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Devonbegi nimaga javob bergan?",
+       "options": [
+        "Harbiy sudga",
+        "Masjidlar qurilishiga",
+        "Ovga",
+        "Xazina kirim-chiqimiga"
+       ],
+       "answer": 3,
+       "explain": "Kirim-chiqim maxsus daftarlarga yozilgan."
+      }
+     ],
+     "pages": "148–151",
+     "id": "9-uzb-2024-27"
+    },
+    {
+     "n": 28,
+     "title": "Qo'qon xonligida ijtimoiy-iqtisodiy hayot",
+     "text": [
+      "## Dehqonchilik",
+      "Farg'ona vodiysida don, sabzavot, poliz ekinlari yetishtirilgan, bog'dorchilik rivojlangan. Jo'xori kambag'allarning asosiy ovqati va chorva ozig'i bo'lgan. XIX asrda paxta maydonlari kengaydi. Isfara, Konibodom va Xo'jand o'rigi bilan mashhur edi. Pillachilik uchun ko'plab tut ekilgan.",
+      "## Yer egaligi",
+      "Yerlar davlat, xususiy va vaqf yerlariga bo'lingan. Xonga qarashli amlok yerlar dehqonlarga ijaraga berilgan, ular hosilning beshdan bir qismini to'lagan. Vaqf yerlaridan tushgan daromad masjid va madrasalarga sarflangan. Xizmati uchun maxsus yorliq bilan yer olganlar ham bo'lgan.",
+      "## Yangi ariqlar",
+      "XIX asrda sug'orish ishlari keng yo'lga qo'yildi. Shahrixonsoy, Andijonsoy va Yangiariq qazildi. Yangiariq Norindan suv olgan, Umarxon uni 1819-yilda 120 chaqirimgacha uzaytirgan. 1868–1871-yillarda Xudoyorxon davrida qurilgan Ulug'nahr vodiydagi eng katta ariq bo'ldi. Natijada yangi yerlar o'zlashtirildi va qishloqlar paydo bo'ldi.",
+      "## Hunarmandchilik",
+      "Har bir hunarning o'z mahallasi bo'lgan, mahalla nomi ham ko'pincha shu kasbdan olingan. Marg'ilon shoyisi, Chust va Shahrixon pichoqlari, Qo'qon qog'ozi va yog'och o'ymakorligi dong taratgan. Shoyi matolar elchilar orqali hukmdorlarga sovg'a qilingan.",
+      "## Kitob tayyorlash",
+      "Qo'lyozma kitoblarni tayyorlash va muqovalash — sahhoflik yuqori darajada edi. Qo'qonda ishlangan nodir kitoblar bugun dunyoning yirik kutubxona va muzeylarida saqlanadi. Bu xonlikdagi madaniy hayot darajasini ham ko'rsatadi."
+     ],
+     "terms": [
+      [
+       "Amlok",
+       "xon ixtiyoridagi davlat yeri"
+      ],
+      [
+       "Sahhof",
+       "kitob tayyorlovchi va muqovalovchi usta"
+      ],
+      [
+       "Chaqirim",
+       "taxminan 1 kilometrlik masofa o'lchovi"
+      ]
+     ],
+     "dates": [
+      [
+       "1819-yil",
+       "Yangiariq uzaytirildi"
+      ],
+      [
+       "1868–1871",
+       "Ulug'nahr qurilishi"
+      ]
+     ],
+     "people": [
+      [
+       "Xudoyorxon",
+       "Ulug'nahr qurilgan davrdagi xon"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Ulug'nahr Farg'ona vodiysidagi eng katta ariq bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "U 1868–1871-yillarda qurilgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Amlok yerlari madrasalarga qarashli edi.",
+       "answer": "Noto'g'ri",
+       "explain": "Amlok xonga qarashli yer, madrasalarniki esa vaqf."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ayrim mahallalar hunar nomi bilan atalgan.",
+       "answer": "To'g'ri",
+       "explain": "Nom aholining kasbini ko'rsatgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Chust pichoqlari Londonda sotilgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bu haqda ma'lumot yo'q."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ipak matolari bilan ayniqsa mashhur shahar qaysi?",
+       "options": [
+        "Chust",
+        "Marg'ilon",
+        "Isfara",
+        "O'ratepa"
+       ],
+       "answer": 1,
+       "explain": "Chust esa pichoqlari bilan tanilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Amlok yerini ijaraga olgan dehqon qancha soliq to'lagan?",
+       "options": [
+        "Hosilning yarmini",
+        "Hosilning 1/40 qismini",
+        "Hech narsa",
+        "Hosilning 1/5 qismini"
+       ],
+       "answer": 3,
+       "explain": "Soliq xazinaga tushgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yangiariq qaysi daryodan suv olgan?",
+       "options": [
+        "Norindan",
+        "Zarafshondan",
+        "Amudaryodan",
+        "Chirchiqdan"
+       ],
+       "answer": 0,
+       "explain": "U Namangan tomondagi yerlarni sug'organ."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sahhoflik nima?",
+       "options": [
+        "Pichoq yasash",
+        "Ipak to'qish",
+        "Ariq qazish",
+        "Qo'lyozma kitob tayyorlash"
+       ],
+       "answer": 3,
+       "explain": "Qo'qon kitoblari hozir ham muzeylarda bor."
+      }
+     ],
+     "pages": "152–156",
+     "id": "9-uzb-2024-28"
+    },
+    {
+     "n": 29,
+     "title": "Qo'qon xonligida kiyinish madaniyati",
+     "text": [
+      "## Matolar",
+      "Qo'qon xonligida paxta, ipak, jun va charmga talab katta edi. To'quvchilar atlas, adras, beqasam, shoyi, chit va bo'z to'qigan. Bu matolar mahalliy aholini ham, qo'shni o'lkalarni ham ta'minlagan. Boy oilalar ipak, oddiy odamlar esa chit va bo'z kiygan.",
+      "## Ayollar kiyimi",
+      "Ayollar keng ko'ylak ustidan munisak yoki kamzul kiygan. Munisak astarli bo'lib, qish uchun paxta solib qavilgan. Keyinroq uning o'rnini torroq va kaltaroq kamzul egalladi. Kundalik ishda doka ro'mol, bayramda zar ipli ro'mol o'ralgan. Qizlar kashtali yoki iroqi do'ppi kiygan.",
+      "## Erkaklar kiyimi",
+      "Erkaklar ko'ylak ustidan to'n kiygan. To'n, chakmon, kamzul va boshqa ustki kiyimlarning oldi ochiq bo'lgan. Ularni asosan sokin rangli, yo'l-yo'l matodan tikishgan.",
+      "## Bosh kiyim",
+      "Salla barcha hududda o'ralgan, uning rangi va o'ralishi kishining yoshi, kelib chiqishi va mavqeini bildirgan. Baland kigiz kulohni darvishlar, pastrog'ini mulla, qozi va mudarrislar kiygan. XIX asrda kuloh o'rnini do'ppi egallay boshladi. Farg'ona, Chust, Toshkent va Namangan do'ppilari bir-biridan farq qilgan.",
+      "## Poyabzal",
+      "Kundalik poyabzal mahsi va kavush edi. Qishda hamda loy paytida yog'och poshnali kavush kiyilgan. Bichim, rang va bezaklar avloddan avlodga o'tib, milliy qadriyatga aylangan. Bugungi atlas, adras va do'ppilarda ham shu an'analar saqlanib qolgan."
+     ],
+     "terms": [
+      [
+       "Munisak",
+       "ayollarning astarli ustki kiyimi"
+      ],
+      [
+       "Kuloh",
+       "konus shaklidagi kigiz bosh kiyim"
+      ],
+      [
+       "Beqasam",
+       "yo'l-yo'l yarimipak mato"
+      ]
+     ],
+     "dates": [],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sallaning o'ralishi kishining mavqeini bildirishi mumkin edi.",
+       "answer": "To'g'ri",
+       "explain": "Yoshi va kelib chiqishi ham bilingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Baland kulohni qozilar kiygan.",
+       "answer": "Noto'g'ri",
+       "explain": "Baland kulohni darvishlar, pastrog'ini qozi va mullalar kiygan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qishki munisaklar paxta solib qavilgan.",
+       "answer": "To'g'ri",
+       "explain": "Munisak astarli ustki kiyim edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Atlas birinchi marta Qo'qonda to'qilgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda atlasning qayerda paydo bo'lgani aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Munisak o'rnini keyin nima egalladi?",
+       "options": [
+        "Kamzul",
+        "Chakmon",
+        "Kuloh",
+        "Yaxtak"
+       ],
+       "answer": 0,
+       "explain": "Kamzul torroq va kaltaroq bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Ayollar kundalik ishda nima o'ragan?",
+       "options": [
+        "Zar ro'mol",
+        "Salla",
+        "Doka ro'mol",
+        "Qalpoq"
+       ],
+       "answer": 2,
+       "explain": "Zar ro'mol bayramda o'ralgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "XIX asrda kuloh o'rnini nima egallay boshladi?",
+       "options": [
+        "Telpak",
+        "Dubulg'a",
+        "Do'ppi",
+        "Shlyapa"
+       ],
+       "answer": 2,
+       "explain": "Salla do'ppi ustidan o'raladigan bo'ldi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Yog'och poshnali kavush qachon kiyilgan?",
+       "options": [
+        "Qishda va loyda",
+        "Faqat to'yda",
+        "Yozgi issiqda",
+        "Faqat uyda"
+       ],
+       "answer": 0,
+       "explain": "U oyoqni namdan saqlagan."
+      }
+     ],
+     "pages": "157–161",
+     "id": "9-uzb-2024-29"
+    },
+    {
+     "n": 30,
+     "title": "Ichki va tashqi savdo. Soliq tizimi",
+     "text": [
+      "## Ichki savdo",
+      "Xonlar savdoni qo'llab-quvvatlab, bozor va karvonsaroylar qurgan. Dehqon va hunarmandlar o'z mahsulotini, chorvadorlar mol va terini bozorga olib chiqqan. Qo'qon eng katta savdo markazi edi. Vodiydan Toshkentga paxta, ipak va quruq meva, Toshkentdan vodiyga esa yiliga 10 mingdan ortiq tuyada don va metall buyumlar kelgan.",
+      "## Xitoy bilan savdo",
+      "Qo'qonliklar Xitoy mollarini O'rta Osiyoga yetkazishda asosiy vositachi bo'lgan. Xitoydan choy, chinni, ipak, qog'oz va kumush keltirilgan. 1831-yilgi kelishuvdan keyin Koshg'ardagi tashqi savdo Qo'qon nazoratiga o'tdi, bojni ham qo'qonliklar yig'di.",
+      "## Boshqa mamlakatlar",
+      "Buxoroga yiliga 1000 tuyada ipak jo'natilgan. Hindistonga ipak, quritilgan meva va echki momig'i ketgan, u yerdan ziravor, dori giyohlar, choy va kashmir ro'mollari kelgan. Rossiya, Eron va Afg'oniston bilan ham savdo qilingan. Qo'qon qog'ozi Buxoroda yaxshi sotilgan.",
+      "## Soliqlar",
+      "Asosiy soliqlar xiroj, tanobona va zakot edi. Xiroj don va paxta hosilining beshdan bir qismidan uchdan bir qismigacha bo'lgan. Bog' va polizdan pul bilan tanobona, mol-mulkdan qirqdan bir ulushda zakot olingan.",
+      "## Soliqchilar",
+      "Soliqni sarkor, amlokdor va mirzolar yig'gan, oqsoqol va miroblar yordam bergan. Kirim-chiqim maxsus daftarlarga yozilgan. Asosiy soliqlardan tashqari, turli xizmatlar uchun qo'shimcha yig'imlar ham bo'lgan. Og'ir soliqlar bir necha bor qo'zg'olonga sabab bo'lgan."
+     ],
+     "terms": [
+      [
+       "Xiroj",
+       "hosildan olinadigan yer solig'i"
+      ],
+      [
+       "Tanobona",
+       "bog' va polizdan pul bilan olinadigan soliq"
+      ],
+      [
+       "Boj",
+       "chegarada tovar uchun to'lanadigan yig'im"
+      ]
+     ],
+     "dates": [
+      [
+       "1831-yil",
+       "Qo'qon–Pekin kelishuvi"
+      ]
+     ],
+     "people": [
+      [
+       "Muhammad Alixon",
+       "choy savdosini nazoratga olgan xon"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Qo'qon savdogarlari Xitoy mollarini O'rta Osiyoga yetkazgan.",
+       "answer": "To'g'ri",
+       "explain": "Ular asosiy vositachi edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Tanobona g'alla bilan to'langan.",
+       "answer": "Noto'g'ri",
+       "explain": "Tanobona bog' va polizdan pul bilan olingan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Zakot mol-mulkning qirqdan bir qismini tashkil qilgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu 2,5 foizga teng."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'qonda choy yetishtirilgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda faqat choy keltirilgani aytiladi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Koshg'ardagi tashqi savdo qaysi kelishuvdan keyin Qo'qon nazoratiga o'tdi?",
+       "options": [
+        "1709-yilgi",
+        "1853-yilgi",
+        "1831-yilgi",
+        "1868-yilgi"
+       ],
+       "answer": 2,
+       "explain": "Kelishuv Pekin bilan tuzilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Don va paxta hosilidan olingan yer solig'i qaysi?",
+       "options": [
+        "Zakot",
+        "Xiroj",
+        "Tanobona",
+        "Yasoq"
+       ],
+       "answer": 1,
+       "explain": "U hosilning 1/5–1/3 qismi bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Hindistondan nima keltirilgan?",
+       "options": [
+        "G'alla va cho'yan",
+        "Qorako'l terilari",
+        "Ziravor va kashmir ro'mollari",
+        "Qovun qoqisi"
+       ],
+       "answer": 2,
+       "explain": "Hindistonga esa ipak va quruq meva yuborilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Toshkentdan vodiyga asosan nima kelgan?",
+       "options": [
+        "Ipak va qog'oz",
+        "O'rik va tut",
+        "Don va metall buyumlar",
+        "Chinni va choy"
+       ],
+       "answer": 2,
+       "explain": "Yiliga 10 mingdan ortiq tuya yuk tashigan."
+      }
+     ],
+     "pages": "162–164",
+     "id": "9-uzb-2024-30"
+    },
+    {
+     "n": 31,
+     "title": "Qo'qon xonligida ta'lim va madaniyat",
+     "text": [
+      "## Maktab",
+      "Ta'lim ikki bosqichdan iborat edi: maktab va madrasa. Masjidlar qoshidagi quyi maktabda 10–30 bola ikki yildan besh yilgacha o'qigan. Shahar va katta qishloqlarda yuqori maktablar ham bo'lgan. Darslar quyosh chiqqandan kechgacha davom etgan, juma va bayram kunlari dam olingan.",
+      "## Nimalar o'qitilgan",
+      "Bolalar avval arab alifbosini yodlagan, so'ng \"Haftiyak\" va Qur'on o'qigan. Keyin So'fi Olloyor, Sa'diy, Hofiz va Navoiy asarlari o'rganilgan. Husnixat va hisob ham o'qitilgan.",
+      "## Qizlar ta'limi",
+      "Qizlar maktabi alohida bo'lib, ularga otinoyilar dars bergan. Shoira Dilshodi Barno ellik bir yil maktabdorlik qilib, 890 ta qizni savodli qilgan. Uning shogirdlaridan biri Anbar Otin edi.",
+      "## Madrasalar",
+      "XIX asr o'rtalarida xonlik shaharlarida 350 dan ortiq madrasa ishlagan. Qo'qondagi Norbo'tabiy, Jome va Modarixon, Xo'janddagi Muslihiddin, Toshkentdagi Beklarbegi madrasalari mashhur edi. Ularda din va huquq ilmi, arab tili, mantiq, matematika, tibbiyot va adabiyot o'qitilgan. Madrasalar vaqf daromadi hisobiga yashagan. Biroq tabiiy va aniq fanlar ilg'or mamlakatlardan orqada edi.",
+      "## Tarixchilik",
+      "Minglar davri haqida she'r va nasrda 40 ga yaqin tarixiy asar yozilgan. Ular orqali biz xonlikning siyosati, urushlari va xalq hayotini bilamiz. Kitoblarni xattotlar qo'lda ko'chirgan, naqqoshlar bezagan."
+     ],
+     "terms": [
+      [
+       "Otinoyi",
+       "qizlarga dars beradigan ayol"
+      ],
+      [
+       "Haftiyak",
+       "Qur'onning yettidan bir qismi ko'chirilgan kitob"
+      ],
+      [
+       "Vaqf",
+       "diniy va ta'lim muassasalariga berilgan mulk"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Dilshodi Barno",
+       "shoira, muallima"
+      ],
+      [
+       "Anbar Otin",
+       "shoira, uning shogirdi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Qizlarga otinoyilar dars bergan.",
+       "answer": "To'g'ri",
+       "explain": "Qizlar maktabi alohida bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Madrasalar asosan talabalar to'lovi hisobiga yashagan.",
+       "answer": "Noto'g'ri",
+       "explain": "Asosiy mablag' vaqf mulkidan kelgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Anbar Otin Dilshodi Barnoning shogirdi bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Dilshodi Barno 51 yil dars bergan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Modarixon madrasasida yuz talaba o'qigan.",
+       "answer": "Berilmagan",
+       "explain": "Talabalar soni matnda aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "XIX asr o'rtalarida xonlikda nechta madrasa bo'lgan?",
+       "options": [
+        "40 ga yaqin",
+        "100 ga yaqin",
+        "1000 dan ortiq",
+        "350 dan ortiq"
+       ],
+       "answer": 3,
+       "explain": "Ular Qo'qon, Marg'ilon, Toshkent va boshqa shaharlarda edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Quyi maktabda o'qish necha yil davom etgan?",
+       "options": [
+        "1 yil",
+        "8–10 yil",
+        "2–5 yil",
+        "12 yil"
+       ],
+       "answer": 2,
+       "explain": "Muddat o'quvchi va o'qituvchiga bog'liq bo'lgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Maktabda avval nima o'rganilgan?",
+       "options": [
+        "Falsafa",
+        "Tibbiyot",
+        "Fuzuliy g'azallari",
+        "Arab alifbosi"
+       ],
+       "answer": 3,
+       "explain": "Harflar yozib yodlangan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Dilshodi Barno nechta qizning savodini chiqargan?",
+       "options": [
+        "51 ta",
+        "200 ta",
+        "350 ta",
+        "890 ta"
+       ],
+       "answer": 3,
+       "explain": "Buni u o'z xotiralarida yozgan."
+      }
+     ],
+     "pages": "165–166",
+     "id": "9-uzb-2024-31"
+    },
+    {
+     "n": 32,
+     "title": "Qo'qon adabiy muhiti",
+     "text": [
+      "## Umarxon va shoirlar",
+      "Umarxon Amiriy taxallusi bilan o'zbek va fors tillarida she'r yozgan. U Navoiy, Lutfiy, Fuzuliy, Bedil an'analarini davom ettirgan. Saroyida 70 dan ortiq shoir to'plangan. 1821-yilda Fazliy Namangoniy \"Majmuayi shoiron\" to'plamini tuzdi. Bu muhit keyin Muqimiy va Furqat ijodiga ham yo'l ochdi.",
+      "## Maxmur va Gulxaniy",
+      "Maxmur zolim amaldorlarni hajv qilgan. \"Hapalak\" she'rida bir qishloq misolida butun xalqning qashshoqligini ko'rsatgan. Gulxaniy hammomda o't yoquvchi bo'lib ishlagan, taxallusi ham shundan. Uning \"Zarbulmasal\" asarida qushlar suhbati orqali jamiyat tanqid qilinadi, unda 400 ga yaqin maqol bor.",
+      "## Uvaysiy",
+      "Jahon Otin Uvaysiy Marg'ilonda yashagan, qizlarga dars bergan. U saroyda Nodiraga she'r ilmidan ustoz bo'lgan. She'rlari bugun ham kuylanadi. Marg'ilonda uning uy-muzeyi bor.",
+      "## Nodira",
+      "Mohlaroyim — Nodira Umarxonning rafiqasi edi. 1822-yilda eri vafot etgach, 14 yoshli o'g'li Muhammad Alixon taxtga chiqdi, davlat ishlarida esa Nodira katta rol o'ynadi. U madrasa, masjid, bozor va karvonsaroylar qurdirdi, xattotlarni rag'batlantirdi.",
+      "## Fojiali yakun",
+      "1842-yilda Buxoro amiri Nasrulla Qo'qonni egallab, Nodirani, o'g'illarini va nabirasini qatl ettirdi. Uvaysiy shundan so'ng Marg'ilonga qaytib, umrining oxirigacha shu yerda yashadi. Adabiy muhit og'ir zarba yedi, lekin uning an'analari yo'qolmadi."
+     ],
+     "terms": [
+      [
+       "Hajviya",
+       "kamchilikni kulgi orqali tanqid qiluvchi asar"
+      ],
+      [
+       "Taxallus",
+       "ijodkorning adabiy nomi"
+      ],
+      [
+       "Devon",
+       "shoir she'rlari to'plami"
+      ]
+     ],
+     "dates": [
+      [
+       "1821-yil",
+       "\"Majmuayi shoiron\" tuzildi"
+      ],
+      [
+       "1842-yil",
+       "Nodiraning qatl etilishi"
+      ]
+     ],
+     "people": [
+      [
+       "Nodira",
+       "shoira va davlat arbobi"
+      ],
+      [
+       "Uvaysiy",
+       "Marg'ilonlik shoira"
+      ],
+      [
+       "Maxmur",
+       "hajvchi shoir"
+      ],
+      [
+       "Gulxaniy",
+       "\"Zarbulmasal\" muallifi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Umarxon Amiriy taxallusi bilan ijod qilgan.",
+       "answer": "To'g'ri",
+       "explain": "U ikki tilda she'r yozgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Zarbulmasal\" asarini Maxmur yozgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Muallifi — Gulxaniy."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Uvaysiy Nodiraga she'riyatdan ustozlik qilgan.",
+       "answer": "To'g'ri",
+       "explain": "U saroydagi boshqa ayollarga ham dars bergan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Nodira Istanbulga safar qilgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bunday safar haqida aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Majmuayi shoiron\"ni kim tuzgan?",
+       "options": [
+        "Muqimiy",
+        "Fazliy Namangoniy",
+        "Maxmur",
+        "Uvaysiy"
+       ],
+       "answer": 1,
+       "explain": "To'plam 1821-yilda tuzilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "\"Hapalak\" she'rida nima tasvirlangan?",
+       "options": [
+        "Xon saroyi",
+        "Oqmasjid jangi",
+        "Xalqning qashshoqligi",
+        "Xitoy bilan savdo"
+       ],
+       "answer": 2,
+       "explain": "She'r muallifi Maxmur."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nodiraning asl ismi nima?",
+       "options": [
+        "Mohlaroyim",
+        "Jahon Otin",
+        "Xonzodabegim",
+        "Oftoboyim"
+       ],
+       "answer": 0,
+       "explain": "Jahon Otin — Uvaysiyning ismi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nodirani kim qatl ettirgan?",
+       "options": [
+        "Musulmonqul",
+        "Perovskiy",
+        "Amir Nasrulla",
+        "Shohmurod"
+       ],
+       "answer": 2,
+       "explain": "Bu 1842-yilda Qo'qon egallangach sodir bo'lgan."
+      }
+     ],
+     "pages": "167–171",
+     "id": "9-uzb-2024-32"
+    },
+    {
+     "n": 33,
+     "title": "Qo'qon xonligining tashqi siyosati",
+     "text": [
+      "## Xitoy bilan munosabatlar",
+      "1757–1759-yillarda Xitoy Sharqiy Turkistonni bosib oldi. Bu xavf tufayli Erdona afg'on hukmdori Ahmadshoh Durroniyni ittifoqqa chaqirdi. Shu bilan birga, Xitoy bilan savdo to'xtamadi. Norbo'ta Pekinga uch marta elchi yubordi. Koshg'arda qo'qonlik savdogarlar manfaatini himoya qiladigan rasmiy vakil — xudoydod faoliyat yuritgan.",
+      "## 1831-yilgi shartnoma",
+      "Muhammad Alixon davridagi kurashlardan so'ng Xitoy yon berdi. 1831-yilgi kelishuvga ko'ra, Qo'qon Koshg'ardagi tashqi savdoni nazorat qilish va boj yig'ish huquqini oldi. Evaziga xonlik Koshg'ar xo'jalari avlodini chegaradan o'tkazmaslikka va'da berdi.",
+      "## Rossiya, Usmoniylar, Hindiston",
+      "Rossiya bilan elchilik aloqalari 1810-yildan boshlandi. Umarxon va Muhammad Alixon Istanbulga ham elchi yuborib, qo'shinni zamonaviylashtirishda yordam so'radi. Muhim gaplar maktubga yozilmay, elchi orqali og'zaki yetkazilgan. 1837-yilda Hindistonga birinchi elchilik jo'natildi.",
+      "## Buxoro va Xiva",
+      "Buxoro Qo'qonni o'zidan ajralgan hudud deb bilgan va uning mustaqilligini tan olmagan. O'ratepa va Xo'jand uchun ko'p urush bo'lgan. Xiva bilan esa munosabat ancha yaqin edi.",
+      "## Natija",
+      "Xonlar 1820-yillardayoq Rossiya xavfini sezib, tashqaridan yordam qidirdi. Biroq real yordam kelmadi. Uch davlatning o'zaro dushmanligi esa ularning har birini yanada zaiflashtirdi."
+     ],
+     "terms": [
+      [
+       "Xudoydod",
+       "Koshg'ardagi Qo'qon vakili (konsulga o'xshash)"
+      ],
+      [
+       "Ittifoq",
+       "davlatlarning birgalikda harakat qilish kelishuvi"
+      ]
+     ],
+     "dates": [
+      [
+       "1757–1759",
+       "Xitoy Sharqiy Turkistonni egalladi"
+      ],
+      [
+       "1831-yil",
+       "Qo'qon–Pekin shartnomasi"
+      ],
+      [
+       "1837-yil",
+       "Hindistonga birinchi elchilik"
+      ]
+     ],
+     "people": [
+      [
+       "Erdona",
+       "faol tashqi siyosat yuritgan hukmdor"
+      ],
+      [
+       "Xoja Mir Qurbon",
+       "Istanbul va Peterburgga borgan elchi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Erdona afg'on hukmdorini ittifoqqa chaqirgan.",
+       "answer": "To'g'ri",
+       "explain": "U Ahmadshoh Durroniyga maktub yuborgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buxoro Qo'qon mustaqilligini tinch yo'l bilan tan olgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Bu ko'p urushlarga sabab bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Ba'zi muhim xabarlar elchi orqali og'zaki yetkazilgan.",
+       "answer": "To'g'ri",
+       "explain": "Shunday qilib, sirlar dushman qo'liga tushmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'qon elchisi Londonda qirolicha bilan uchrashgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bunday uchrashuv aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Koshg'ardagi Qo'qon vakili qanday atalgan?",
+       "options": [
+        "Xudoydod",
+        "Beklarbegi",
+        "Shig'ovul",
+        "Dodxoh"
+       ],
+       "answer": 0,
+       "explain": "U savdogarlar manfaatini himoya qilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "1831-yilgi kelishuv Qo'qonga nima berdi?",
+       "options": [
+        "Pekin shahrini",
+        "Xiva ustidan nazoratni",
+        "Koshg'arda boj yig'ish huquqini",
+        "Dengiz portini"
+       ],
+       "answer": 2,
+       "explain": "Tashqi savdo ham Qo'qon nazoratiga o'tgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Istanbuldan qanday yordam so'ralgan?",
+       "options": [
+        "Oziq-ovqat",
+        "Harbiy",
+        "Tibbiy",
+        "Qurilish"
+       ],
+       "answer": 1,
+       "explain": "Qo'shinni zamonaviylashtirish kerak edi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qaysi davlat bilan munosabat yaqinroq bo'lgan?",
+       "options": [
+        "Xiva",
+        "Buxoro",
+        "Xitoy",
+        "Rossiya"
+       ],
+       "answer": 0,
+       "explain": "Ikkalasi ham Buxoro bilan raqobatda edi."
+      }
+     ],
+     "pages": "172–175",
+     "id": "9-uzb-2024-33"
+    },
+    {
+     "n": 34,
+     "title": "O'zbek davlatlarining harbiy salohiyati",
+     "text": [
+      "## Qo'shin turlari",
+      "Shayboniylar qo'shinining asosi otliqlar edi. Ular o'q-yoy, nayza, qilich va gurzi bilan qurollangan. Abdullaxon II davrida pilta miltiq va kichik to'plar ham ishlatilgan. Keyingi asrlarda doimiy navkarlardan tashqari, urush paytida ko'ngillilar — qora cherik yig'ilgan.",
+      "## Buxoro islohoti",
+      "1837-yilda amir Nasrulla muntazam qo'shin tuzdi. U piyoda sarbozlar, otliq navkarlar va to'pchilardan iborat edi. Askarlarga bir xil kiyim va qurolni davlat bergan.",
+      "## Xiva va Qo'qon",
+      "Xivada Muhammad Rahimxon I ikki ming kishilik doimiy qo'shin tuzgan, tinchlik paytida u xonni qo'riqlagan. Uning maxsus kiyimi bo'lmagan. Qo'qon qo'shini ham otliq, to'pchi va sarbozlardan iborat edi.",
+      "## Qo'mondonlik",
+      "Oliy qo'mondon xon yoki amir bo'lgan. Qo'shinni amalda Xivada yasovulboshi, Qo'qonda mingboshi boshqargan. Jangda oldingi qism, qanotlar, markaz va pistirma bo'lgan. Karnay-surnay va bayroqlar askarlar ruhini ko'targan.",
+      "## Qurollar va orqada qolish",
+      "Jangchilar sovut, dubulg'a va qalqon taqqan. Issiqda temir qizib ketmasligi uchun sovut ustidan chopon kiyilgan. O'ratepada to'p va miltiq yasaydigan katta ustaxona bo'lgan, qurollar Eron va Rossiyadan ham keltirilgan. Mahalliy mis to'plar pardozi bilan yevropaliklarni hayratga solgan. Lekin umumiy qurollanish va harbiy tayyorgarlikda xonliklar Yevropa armiyalaridan ancha orqada qoldi."
+     ],
+     "terms": [
+      [
+       "Sarboz",
+       "muntazam qo'shindagi piyoda askar"
+      ],
+      [
+       "Navkar",
+       "otliq jangchi"
+      ],
+      [
+       "Qora cherik",
+       "urush paytida yig'iladigan nomuntazam qo'shin"
+      ],
+      [
+       "Pistirma",
+       "yashirinib turgan qism"
+      ]
+     ],
+     "dates": [
+      [
+       "1837-yil",
+       "Buxorodagi harbiy islohot"
+      ]
+     ],
+     "people": [
+      [
+       "Amir Nasrulla",
+       "muntazam qo'shin tuzgan amir"
+      ],
+      [
+       "Muhammad Rahimxon I",
+       "Xivada doimiy qo'shin tuzgan xon"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Shayboniylar qo'shinining asosi otliqlar bo'lgan.",
+       "answer": "To'g'ri",
+       "explain": "Piyodalar ham bor edi."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xiva muntazam qo'shinining alohida formasi bo'lgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Darslikka ko'ra, maxsus kiyim bo'lmagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Sovut ustidan chopon kiyilgan.",
+       "answer": "To'g'ri",
+       "explain": "Bu temirning qizib ketishidan saqlagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Qo'qon qo'shinida fillar bo'lgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda fillar haqida aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Buxoroda muntazam qo'shinni kim tuzdi?",
+       "options": [
+        "Amir Nasrulla",
+        "Shohmurod",
+        "Abulfayzxon",
+        "Muhammad Rahimbiy"
+       ],
+       "answer": 0,
+       "explain": "Islohot 1837-yilda o'tkazilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Sarbozlar kimlar?",
+       "options": [
+        "To'pchilar",
+        "Piyoda askarlar",
+        "Musiqachilar",
+        "Elchilar"
+       ],
+       "answer": 1,
+       "explain": "Otliqlar esa navkar deb atalgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Katta qurol ustaxonasi qayerda bo'lgan?",
+       "options": [
+        "Urganchda",
+        "Shahrixonda",
+        "Chimboyda",
+        "O'ratepada"
+       ],
+       "answer": 3,
+       "explain": "U yerda to'p, miltiq va tig'li qurollar yasalgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Qo'qonda qo'shinni amalda kim boshqargan?",
+       "options": [
+        "Yasovulboshi",
+        "Mehtar",
+        "Mingboshi",
+        "Shayxulislom"
+       ],
+       "answer": 2,
+       "explain": "Xivada bu vazifani yasovulboshi bajargan."
+      }
+     ],
+     "pages": "176–180",
+     "id": "9-uzb-2024-34"
+    },
+    {
+     "n": 35,
+     "title": "Turkistonning uch xonlikka bo'linib ketishi va uning oqibatlari",
+     "text": [
+      "## Bo'linish",
+      "Temuriylar davlati o'rnida XVI asr boshida Buxoro va Xiva, XVIII asr boshida esa Qo'qon xonligi paydo bo'ldi. Buxoroda mang'it, Xivada qo'ng'irot, Qo'qonda ming sulolasi hukm surdi. Ular birlashish o'rniga hudud uchun o'zaro urushdi.",
+      "## Yevropadagi o'zgarishlar",
+      "Bu paytda Buyuk Britaniyada sanoat to'ntarishi yuz berdi: qo'l mehnati o'rnini mashina egalladi. 1825-yilda Angliyada birinchi jamoat temir yo'li ochildi. Metall ishlab chiqarish, banklar va dengiz floti tez o'sdi. Iqtisodiyotda sanoat yetakchi bo'lib qoldi.",
+      "## Nega orqada qoldik",
+      "Turkistonda yerning ko'pi davlatniki edi, ijarachi dehqon esa uni yaxshilashga intilmagan. Meros mayda bo'laklarga bo'lingani uchun katta sarmoya to'planmadi. Hunarmandchilik oilaviy bo'lib qoldi, fabrikaga aylanmadi. Qurg'oqchilik ham xo'jalikka zarar yetkazdi.",
+      "## Boshqa sabablar",
+      "Yagona ichki bozor shakllanmadi. Dengiz yo'llari ochilgach, Ipak yo'lining ahamiyati kamaydi. Tinimsiz urushlar xazinani bo'shatdi, dalalar qarovsiz qoldi. Hukmdorlar savdo va iqtisodiy birlik haqida o'ylamadi, xalqni birlashtira oladigan yetakchi ham chiqmadi.",
+      "## Oqibat",
+      "Bo'linish va iqtisodiy qoloqlik tufayli xonliklar tashqi bosqinga birgalikda qarshi tura olmadi. Bu XIX asrning ikkinchi yarmida Rossiya imperiyasining Turkistonni bosib olishiga yo'l ochdi. Bu davrdan olinadigan saboq — birlik, ilm-fan va kuchli iqtisodiyot mustaqillikning asosidir."
+     ],
+     "terms": [
+      [
+       "Sanoat to'ntarishi",
+       "qo'l mehnatidan mashinali ishlab chiqarishga o'tish"
+      ],
+      [
+       "Ichki bozor",
+       "mamlakat ichidagi umumiy savdo maydoni"
+      ],
+      [
+       "Mustamlaka",
+       "boshqa davlat bosib olgan va boshqaradigan o'lka"
+      ]
+     ],
+     "dates": [
+      [
+       "1709-yil",
+       "Qo'qon davlatining tashkil topishi"
+      ],
+      [
+       "1825-yil",
+       "Angliyada birinchi jamoat temir yo'li"
+      ]
+     ],
+     "people": [],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "Sanoat to'ntarishi Buyuk Britaniyada boshlangan.",
+       "answer": "To'g'ri",
+       "explain": "Qo'l mehnati o'rnini mashinalar egallagan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Xonliklar iqtisodiy ittifoq tuzgan.",
+       "answer": "Noto'g'ri",
+       "explain": "Ular ko'proq o'zaro urushgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Dengiz yo'llari ochilgach, Ipak yo'lining ahamiyati kamaygan.",
+       "answer": "To'g'ri",
+       "explain": "Savdoning katta qismi dengizga ko'chgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Turkistonda birinchi temir yo'l 1825-yilda qurilgan.",
+       "answer": "Noto'g'ri",
+       "explain": "1825-yilda temir yo'l Angliyada ochilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Uchinchi o'zbek davlati bo'lib qaysi xonlik ajralib chiqqan?",
+       "options": [
+        "Qo'qon",
+        "Xiva",
+        "Buxoro",
+        "Qashg'ar"
+       ],
+       "answer": 0,
+       "explain": "Bu XVIII asr boshida yuz bergan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Nega dehqon yerni yaxshilashga kam intilgan?",
+       "options": [
+        "Suv ko'p bo'lgani uchun",
+        "Yer uniki bo'lmagani uchun",
+        "Mashinalar ko'p bo'lgani uchun",
+        "Soliq bo'lmagani uchun"
+       ],
+       "answer": 1,
+       "explain": "Yerning ko'pi davlatniki bo'lib, ijaraga berilgan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Bo'linishning eng og'ir oqibati nima bo'ldi?",
+       "options": [
+        "Rossiya bosqiniga yo'l ochildi",
+        "Aholi butunlay ko'chib ketdi",
+        "Savdo butunlay to'xtadi",
+        "Yozuv yo'qoldi"
+       ],
+       "answer": 0,
+       "explain": "Xonliklar bosqinga birgalikda qarshi tura olmadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xiva xonligida qaysi sulola hukmronlik qilgan?",
+       "options": [
+        "Qo'ng'irotlar",
+        "Minglar",
+        "Mang'itlar",
+        "Qojarlar"
+       ],
+       "answer": 0,
+       "explain": "Minglar Qo'qonda, mang'itlar Buxoroda hukm surgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "Buxoro amiri sanoat uchun Britaniyadan bug' mashinasi sotib olgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda bu haqda ma'lumot yo'q."
+      }
+     ],
+     "pages": "181–183",
+     "id": "9-uzb-2024-35"
+    },
+    {
+     "n": 36,
+     "title": "O'zbek davlatlari tarixi bo'yicha manbalar",
+     "text": [
+      "## Arxiv hujjatlari",
+      "Tarixni yozishda birinchi o'rinda hujjatlar turadi. Ular arxivlarda saqlanadi. O'zbekiston davlat arxividagi hujjatlar soliq, pul, yer egaligi, ma'muriy bo'linish va tashqi siyosat haqida ma'lumot beradi. Tarixchi ularni bir-biri bilan solishtirib, xulosa chiqaradi.",
+      "## Shayboniylar va ashtarxoniylar",
+      "Kamoliddin Binoiy \"Shayboniynoma\"da Shayboniyxon yurishlarini yozgan. Mirzo Muhammad Haydarning \"Tarixi Rashidiy\" asarida Bobur haqida qimmatli ma'lumotlar bor. Hofiz Tanish Buxoriy \"Abdullanoma\"da Abdullaxon II davrini ko'pincha guvohlar so'zi asosida tasvirlagan. Abdurahmon Tole \"Tarixi Abulfayzxon\"da Ubaydullaxon II ning o'ldirilishini bayon qilgan.",
+      "## Mang'itlar",
+      "Doniyolbiyning o'g'li Muhammad Yoqub \"Gulshan ul-mulk\" asarini yozgan. U Shohmurod, Haydar va Nasrulla davri voqealariga o'zi guvoh bo'lgan.",
+      "## Xiva",
+      "Abulg'ozixonning \"Shajarayi turk\" asari turkiy qabilalar tarixini yoritadi. Munis va Ogahiy \"Firdavs ul-iqbol\"da, Ogahiy \"Shohidi iqbol\"da xonlik tarixini yozdi. Bayoniy uni XX asr boshigacha davom ettirdi. Yahyo G'ulomovning Xorazm sug'orilishi haqidagi kitobi ham muhim tadqiqotdir.",
+      "## Qo'qon",
+      "Abdulkarim Namangoniyning \"Umarnoma\" dostoni Umarxon hokimiyatini oqlash uchun yozilgan. Muhammad Hakimxon to'ra, Ibrat va Mirzo Olim asarlari ham xonlik tarixi uchun muhim. Saroy tarixchisi hukmdorni maqtashi mumkin. Shuning uchun har bir manbaga tanqidiy qarash va uni boshqa manbalar bilan taqqoslash kerak."
+     ],
+     "terms": [
+      [
+       "Arxiv",
+       "hujjatlar saqlanadigan muassasa"
+      ],
+      [
+       "Manba",
+       "o'tmish haqida ma'lumot beruvchi hujjat, asar yoki buyum"
+      ],
+      [
+       "Shajara",
+       "avlodlar ro'yxati, nasabnoma"
+      ]
+     ],
+     "dates": [],
+     "people": [
+      [
+       "Abulg'ozixon",
+       "\"Shajarayi turk\" muallifi, Xiva xoni"
+      ],
+      [
+       "Hofiz Tanish Buxoriy",
+       "\"Abdullanoma\" muallifi"
+      ],
+      [
+       "Muhammad Yoqub",
+       "\"Gulshan ul-mulk\" muallifi"
+      ],
+      [
+       "Bayoniy",
+       "Xiva tarixchisi"
+      ]
+     ],
+     "questions": [
+      {
+       "kind": "tf",
+       "prompt": "\"Abdullanoma\"ni Hofiz Tanish Buxoriy yozgan.",
+       "answer": "To'g'ri",
+       "explain": "Asar Abdullaxon II davriga bag'ishlangan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Shajarayi turk\" muallifi — Munis.",
+       "answer": "Noto'g'ri",
+       "explain": "Muallifi Xiva xoni Abulg'ozixon."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Gulshan ul-mulk\" muallifi mang'itlar sulolasidan edi.",
+       "answer": "To'g'ri",
+       "explain": "Muhammad Yoqub Doniyolbiyning o'g'li bo'lgan."
+      },
+      {
+       "kind": "tf",
+       "prompt": "\"Umarnoma\" Istanbulda bosilgan.",
+       "answer": "Berilmagan",
+       "explain": "Matnda uning nashri haqida aytilmagan."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Tarixiy hujjatlar saqlanadigan muassasa nima?",
+       "options": [
+        "Karvonsaroy",
+        "Arxiv",
+        "Devon",
+        "Teatr"
+       ],
+       "answer": 1,
+       "explain": "Tarixchilar hujjatlarni shu yerda o'rganadi."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Boburga oid ma'lumotlar qaysi asarda bor?",
+       "options": [
+        "\"Shohidi iqbol\"",
+        "\"Umarnoma\"",
+        "\"Tarixi Rashidiy\"",
+        "\"Gulshan ul-mulk\""
+       ],
+       "answer": 2,
+       "explain": "Muallifi Mirzo Muhammad Haydar."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Xorazmning sug'orilish tarixini qaysi olim tadqiq qilgan?",
+       "options": [
+        "Abdulkarim Namangoniy",
+        "Abdurahmon Tole",
+        "Yahyo G'ulomov",
+        "Kamoliddin Binoiy"
+       ],
+       "answer": 2,
+       "explain": "Bu XX asrdagi ilmiy tadqiqot."
+      },
+      {
+       "kind": "mcq",
+       "prompt": "Saroy tarixchisining asariga nega tanqidiy qarash kerak?",
+       "options": [
+        "U doim she'r bilan yozilgan",
+        "U faqat urush haqida bo'ladi",
+        "U hukmdorni maqtashi mumkin",
+        "U arxivda saqlanmaydi"
+       ],
+       "answer": 2,
+       "explain": "Shuning uchun manbalar o'zaro taqqoslanadi."
+      }
+     ],
+     "pages": "184–188",
+     "id": "9-uzb-2024-36"
+    }
+   ]
+  }
+ ]
+}

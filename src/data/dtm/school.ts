@@ -11,6 +11,7 @@ import book8uzb from './school/8-uzb.json'
 import book8uzb2019 from './school/8-uzb-2019.json'
 import book8jahon from './school/8-jahon.json'
 import book9uzb from './school/9-uzb.json'
+import book9uzb2024 from './school/9-uzb-2024.json'
 import book9jahon from './school/9-jahon.json'
 import book9jahon19 from './school/9-jahon-2019.json'
 import book10uzb from './school/10-uzb.json'
@@ -77,6 +78,7 @@ const DATA: Record<string, SchoolBookData> = {
   '8-uzb-2019': book8uzb2019 as unknown as SchoolBookData,
   '8-jahon': book8jahon as unknown as SchoolBookData,
   '9-uzb': book9uzb as unknown as SchoolBookData,
+  '9-uzb-2024': book9uzb2024 as unknown as SchoolBookData,
   '9-jahon': book9jahon as unknown as SchoolBookData,
   '9-jahon-2019': book9jahon19 as unknown as SchoolBookData,
   '10-uzb': book10uzb as unknown as SchoolBookData,
@@ -105,8 +107,9 @@ const CATALOG: Omit<SchoolBook, 'data'>[] = [
   { id: '8-jahon', grade: 8, subject: 'Jahon tarixi', planned: 25 },
   { id: '8-uzb-2019', grade: 8, subject: "O'zbekiston tarixi (2019 nashri)", planned: 40 },
   { id: '8-jahon-2019', grade: 8, subject: 'Jahon tarixi (2019 nashri)', planned: 32 },
-  { id: '9-uzb', grade: 9, subject: "O'zbekiston tarixi", planned: 39 },
+  { id: '9-uzb-2024', grade: 9, subject: "O'zbekiston tarixi", planned: 35 },
   { id: '9-jahon', grade: 9, subject: 'Jahon tarixi', planned: 31 },
+  { id: '9-uzb', grade: 9, subject: "O'zbekiston tarixi (2019 nashri)", planned: 39 },
   { id: '9-jahon-2019', grade: 9, subject: 'Jahon tarixi (2019 nashri)', planned: 41 },
   { id: '10-uzb', grade: 10, subject: "O'zbekiston tarixi", planned: 32 },
   { id: '10-jahon', grade: 10, subject: 'Jahon tarixi', planned: 31 },
