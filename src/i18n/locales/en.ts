@@ -1547,6 +1547,16 @@ export const en = {
       pastPapers: 'Past Papers',
       stats: 'My Progress',
     },
+    daily: {
+      title: "Daily warm-up",
+      subtitle: "10 mixed questions: maths, English, native language and history.",
+      home: "DTM home",
+      good: "Great result! Come back tomorrow for more.",
+      again: "You have read the explanations. Now try 10 more questions.",
+      more: "10 more questions",
+      lesson: "Open the topic lesson",
+      today: "Today: {{c}}/{{n}}",
+    },
     home: {
       title: 'DTM Exam Prep',
       subtitle: 'Welcome {{name}} — let\'s get you ready for the university entrance exam.',

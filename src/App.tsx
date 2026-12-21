@@ -67,6 +67,7 @@ const DeleteAccount = named(() => import('@/pages/Legal'), 'DeleteAccount');
 const DtmHome       = named(() => import('@/pages/dtm/DtmHome'), 'DtmHome');
 const DtmMath       = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmMath');
 const DtmMathLesson = named(() => import('@/pages/dtm/DtmMathLesson'), 'DtmMathLesson');
+const DtmDaily = named(() => import('@/pages/dtm/DtmDaily'), 'DtmDaily');
 const DtmEnglish    = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmEnglish');
 const DtmNative     = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmNative');
 const DtmHistory    = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmHistory');
@@ -142,6 +143,7 @@ export default function App() {
         {/* DTM routes — separate landing for the Uzbekistan university entrance exam track */}
         <Route element={<ProtectedRoute roles={['dtm']} />}>
           <Route path="/dtm/home"        element={<DtmHome />} />
+          <Route path="/dtm/daily"       element={<DtmDaily />} />
           <Route path="/dtm/math"        element={<DtmMath />} />
           <Route path="/dtm/math/:n"     element={<DtmMathLesson />} />
           <Route path="/dtm/english"     element={<DtmEnglish />} />

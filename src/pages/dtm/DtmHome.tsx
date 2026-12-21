@@ -7,6 +7,7 @@ import { AppShell } from '@/components/layout/AppShell'
 import { Topbar } from '@/components/layout/Topbar'
 import { useAuth } from '@/store/auth'
 import { useActivity } from '@/store/activity'
+import { todayResult, useDtmDaily } from '@/store/dtmDaily'
 import './DtmHome.css'
 
 const subjects = [
@@ -28,6 +29,7 @@ export function DtmHome() {
   const { t, i18n } = useTranslation()
   const user = useAuth(s => s.user)
   const events = useActivity(s => s.events)
+  const daily = useDtmDaily(todayResult)
   const lang = i18n.language.split('-')[0]
   const [hello,time,weekly,days] = labels[lang as keyof typeof labels] ?? labels.en
   const name = user?.name?.trim().split(' ')[0]
@@ -71,8 +73,10 @@ export function DtmHome() {
               </div>
               <strong>{t('dtm.home.todayLabel')}</strong>
               <h2>{t('dtm.home.todayTitle').split(': ').pop()}</h2>
-              <span><Clock size="1.2em"/> {time}</span>
-              <Link to="/dtm/math">{t('dtm.home.startBtn')} <ArrowRight strokeWidth={3}/></Link>
+              <span>{daily
+                ? <><SquareCheck size="1.2em"/> {t('dtm.daily.today', { c: daily.correct, n: daily.total })}</>
+                : <><Clock size="1.2em"/> {time}</>}</span>
+              <Link to="/dtm/daily">{daily ? t('dtm.daily.more') : t('dtm.home.startBtn')} <ArrowRight strokeWidth={3}/></Link>
             </div>
             <h2 className="dtm-heading">{t('dtm.home.subjectsTitle')}</h2>
             <div className="dtm-tiles">

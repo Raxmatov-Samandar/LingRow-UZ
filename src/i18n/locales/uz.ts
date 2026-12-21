@@ -1527,6 +1527,16 @@ export const uz: Translation = {
       pastPapers: "O'tgan yillar",
       stats: 'Mening progressim',
     },
+    daily: {
+      title: "Kunlik isish",
+      subtitle: "10 ta aralash savol: matematika, ingliz tili, ona tili va tarix.",
+      home: "DTM bosh sahifasi",
+      good: "Zo'r natija! Ertaga ham davom eting.",
+      again: "Xatolaringiz izohini o'qidingiz — endi yana 10 ta savol bilan mustahkamlang.",
+      more: "Yana 10 ta savol",
+      lesson: "Mavzu darsini ochish",
+      today: "Bugungi natija: {{c}}/{{n}}",
+    },
     home: {
       title: 'DTM imtihoniga tayyorgarlik',
       subtitle: "Xush kelibsiz {{name}} — oliy o'quv yurti kirish imtihoniga tayyorlanaylik.",
