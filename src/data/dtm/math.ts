@@ -7,6 +7,7 @@ import section1 from './math/1.json'
 import section2 from './math/2.json'
 import section3 from './math/3.json'
 import section4 from './math/4.json'
+import section7 from './math/7.json'
 const section5 = import.meta.glob('./math/5.json', { eager: true, import: 'default' })
 
 export type MathBlock =
@@ -18,7 +19,8 @@ export type MathBlock =
 
 /** Funksiya grafiklari: nuqtalar generatorda hisoblangan, `dots` — belgilab ko'rsatiladigan nuqtalar,
  *  `pts` dagi null — grafik uziladigan joy, `asym` — vertikal asimptotalar,
- *  `pi` — x o'qining birligi π/2 (hamma x lar shu birlikda). */
+ *  `pi` — x o'qining birligi π/2 (hamma x lar shu birlikda),
+ *  `fill` — birinchi chiziq bilan ikkinchisi (yoki Ox) orasidagi bo'yalgan qism chegaralari. */
 export interface MathGraphBlock {
   t: 'g'
   xr: [number, number]
@@ -27,6 +29,7 @@ export interface MathGraphBlock {
   dots: [number, number][]
   asym?: number[]
   pi?: boolean
+  fill?: [number, number]
 }
 
 /** Birlik aylana: [gradus, yozuv]. */
@@ -46,6 +49,6 @@ export interface MathTopic {
 /** Butun kurs rejasidagi mavzular soni. */
 export const MATH_PLANNED = 107
 
-export const MATH_SECTIONS = [section1, section2, section3, section4, ...Object.values(section5)] as unknown as { section: number; topics: MathTopic[] }[]
+export const MATH_SECTIONS = [section1, section2, section3, section4, ...Object.values(section5), section7] as unknown as { section: number; topics: MathTopic[] }[]
 export const MATH_TOPICS = MATH_SECTIONS.flatMap(s => s.topics)
 export const mathTopic = (n: number) => MATH_TOPICS.find(tp => tp.n === n)

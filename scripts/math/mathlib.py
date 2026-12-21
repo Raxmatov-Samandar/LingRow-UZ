@@ -6,7 +6,7 @@
 Tengsizliklar: EX/Q ga sol=[...] berilsa, matndagi har bir x li tengsizlik va oraliq shu to'plamlardan
        biriga aynan teng ekani son o'qidagi nuqtalarda tekshiriladi (IQ buni o'zi qiladi).
 """
-import math, random, re
+import functools, math, random, re
 from fractions import Fraction as F
 
 def H(t): return {'t': 'h', 'x': t}
@@ -29,9 +29,10 @@ def DQ(p, right, wrong, explain, expr, sol=()):
     """Aniqlanish sohasi: to'g'ri variant ifoda ma'noga ega bo'lgan nuqtalar bo'yicha topiladi."""
     want = lambda: tuple(at(expr, {'x': x}) is not None for x in GRID)
     return Q(p, right, wrong, explain, lambda: only(o for o in [right, *wrong] if xset(o) == want()), sol=[right, *sol])
-def G(exprs, xr, yr, dots=(), asym=(), pi=False):
+def G(exprs, xr, yr, dots=(), asym=(), pi=False, fill=None):
     """Grafik: exprs — x ning LaTeX ifodalari, dots — [x, y] nuqtalar (grafikda yotishi tekshiriladi), asym — vertikal asimptotalar.
-    pi=True: x o'qining birligi π/2 (xr, dots, asym ham shu birlikda)."""
+    pi=True: x o'qining birligi π/2 (xr, dots, asym ham shu birlikda).
+    fill=(a, b): birinchi chiziq bilan ikkinchisi (bo'lmasa Ox) orasi [a; b] da bo'yaladi."""
     X = (lambda u: float(u) * math.pi / 2) if pi else F
     for x, y in dots: assert any(at(e, {'x': X(x)}) == F(y) for e in exprs), f'nuqta grafikda emas: {x}, {y}'
     lines = []
@@ -45,6 +46,7 @@ def G(exprs, xr, yr, dots=(), asym=(), pi=False):
         lines.append({'x': f'$y={e}$', 'pts': pts if pts[-1] else pts[:-1]})
     g = {'t': 'g', 'xr': list(xr), 'yr': list(yr), 'lines': lines, 'dots': [[float(x), float(y)] for x, y in dots]}
     if pi: g['pi'] = True
+    if fill: g['fill'] = list(fill)
     return {**g, 'asym': list(asym)} if asym else g
 def C(pts):
     """Birlik aylana: pts — [gradus, yozuv]."""
@@ -97,13 +99,15 @@ def _trig(f, v):
     return (math.asin if f == '\\arcsin' else math.acos)(max(-1, min(1, v)))
 TRIG = ('\\arcsin', '\\arccos', '\\arctg', '\\arcctg', '\\sin', '\\cos', '\\tg', '\\ctg')
 
+@functools.lru_cache(4096)
 def _tokens(s):
+    s = s.replace('\\left.', '⟦').replace('\\right|_', '⟧')   # Nyuton–Leybnis qavsi: F(x)|_a^b
     for a, b in _GREEK.items(): s = s.replace(a, b)
     s = s.replace('\\,', '').replace('{,}', '.').replace('\\left', '').replace('\\right', '').replace('\\cdot', '*')
     # \log_2 8 va 2^3 da bir belgili asos/ko'rsatkich qavsga olinadi — bo'shliq o'chganda keyingi son bilan qo'shilmasin
-    s = re.sub(r'(\\log_|\^)(\w)', r'\1{\2}', s)
+    s = re.sub(r'(\\log_|\\int_|⟧|\^)(\w)', r'\1{\2}', s)
     s = re.sub(r'\s+', '', s)
-    out = re.findall(r'\d+\.\d*\(\d+\)|\d+\.\d+|\d+|\\frac|\\sqrt|\\%|\\log_|\\lg|\\arc(?:sin|cos|tg|ctg)|\\sin|\\cos|\\tg|\\ctg|°|[αβφπ]|[a-zA-Z]_\d|[a-zA-Z]_[a-z]|[a-zA-Z]_\{[^}]*\}|[a-zA-Z]|[-+*:^(){}\[\]|]', s)
+    out = re.findall(r'\d+\.\d*\(\d+\)|\d+\.\d+|\d+|\\frac|\\sqrt|\\%|\\log_|\\lg|\\ln|\\int_|\\int|[⟦⟧\']|\\arc(?:sin|cos|tg|ctg)|\\sin|\\cos|\\tg|\\ctg|°|[αβφπ]|[a-zA-Z]_\d|[a-zA-Z]_[a-z]|[a-zA-Z]_\{[^}]*\}|[a-zA-Z]|[-+*:^(){}\[\]|]', s)
     if ''.join(out) != s: raise NotNumeric(s)
     return out
 
@@ -115,7 +119,7 @@ def _num(t):
 def value(s, env=None):
     """LaTeX ifodaning aniq qiymati (Fraction); env — harflar qiymati."""
     env = env or {}
-    tk = _tokens(s); i = 0
+    tk = s if isinstance(s, list) else _tokens(s); i = 0   # ro'yxat — ifodaning bir bo'lagi (hosila, integral ichi)
     if not tk: raise NotNumeric(s)
     trig = 'π' in tk or '°' in tk or any(t in TRIG for t in tk)
     def peek(): return tk[i] if i < len(tk) else None
@@ -125,13 +129,19 @@ def value(s, env=None):
         if c is None or (x and c != x): raise NotNumeric(s)
         i += 1
         return c
+    def set_i(j):
+        nonlocal i
+        i = j
+    def bounds():
+        eat('{'); lo = expr(); eat('}'); eat('^'); eat('{'); hi = expr(); eat('}')
+        return lo, hi
     def expr():
         sign = 1
         if peek() == '-': eat(); sign = -1
         v = sign * term()
         while peek() in ('+', '-'): v = v + term() if eat() == '+' else v - term()
         return v
-    def implicit(): return peek() is not None and (peek() in ('(', '[', '\\frac', '\\sqrt', '\\log_', '\\lg', *TRIG) or peek()[0].isalpha())
+    def implicit(): return peek() is not None and (peek() in ('(', '[', '\\frac', '\\sqrt', '\\log_', '\\lg', '\\ln', '\\int', '\\int_', '⟦', *TRIG) or peek()[0].isalpha())
     def term():
         v = power(); div = False
         while peek() in ('*', ':') or implicit():
@@ -157,11 +167,48 @@ def value(s, env=None):
         return v
     def letter(c):
         if c == 'π': return math.pi
+        if c == 'e': return math.e
+        if c in DEFS:   # f(2), f'(x), u'v: ta'rifi DEFS da
+            var, body, called = DEFS[c]; k = primes(); x = env.get(var)
+            if called and peek() == '(': eat(); x = expr(); eat(')')
+            f = lambda t: value(body, {**env, var: t})
+            for _ in range(k): f = (lambda g: lambda t: deriv(g, t))(f)
+            return f(x)
         if c not in env: raise NotNumeric(s)
         return F(env[c]) if isinstance(env[c], int) else env[c]
+    def primes():
+        k = 0
+        while peek() == "'": eat(); k += 1
+        return k
     def atom():
-        c = eat()
-        if c in '([': v = expr(); eat(')' if c == '(' else ']'); return v
+        c = eat(); a = i
+        if c in '([':
+            v = expr(); eat(')' if c == '(' else ']'); body = tk[a:i-1]; k = primes()
+            if k:   # (x^3)' — qavs ichining hosilasi
+                var = 't' if 't' in body and 'x' not in body else 'x'
+                f = lambda t: value(body, {**env, var: t})
+                for _ in range(k): f = (lambda g: lambda t: deriv(g, t))(f)
+                v = f(env[var])
+            return v
+        if c == '⟦':
+            v = None; b = tk.index('⟧', a); body = tk[a:b]; set_i(b + 1)
+            lo, hi = bounds(); var = 't' if 't' in body and 'x' not in body else 'x'
+            return value(body, {**env, var: hi}) - value(body, {**env, var: lo})
+        if c in ('\\int', '\\int_'):
+            if c == '\\int_': lo, hi = bounds()
+            a = i; b = next((j for j in range(a, len(tk) - 1) if tk[j] == 'd' and tk[j+1] in ('x', 't')), None)
+            if b is None: raise NotNumeric(s)
+            body, var = tk[a:b], tk[b+1]; set_i(b + 2)
+            f = lambda t: value(body, {**env, var: t}) if body else 1
+            if c == '\\int_': return quadr(f, lo, hi, '|' in body)
+            if '_x0' not in env: raise NotNumeric(s)
+            return f(env['_x0']) * (env[var] - env['_x0'])   # hosilasi x0 da integral ostidagi funksiyaga teng
+        if c == '\\ln':
+            k = 1
+            if peek() == '^': eat(); eat('{'); k = int(expr()); eat('}')
+            v = power()
+            if v <= 0: raise Undefined(v)
+            return (_ln(v) if v != 1 else F(0)) ** k
         if c == '|': v = abs(expr()); eat('|'); return v
         if c == '\\frac': return frac()
         if c == '\\sqrt':
@@ -192,6 +239,49 @@ def value(s, env=None):
     v = expr()
     if i != len(tk): raise NotNumeric(s)
     return v if isinstance(v, float) else F(v)
+
+NUM = [False]
+DEFS = {}   # nom → (o'zgaruvchi, ifoda, f(x) ko'rinishidami); savol matnidagi "f(x)=..." dan olinadi
+def define(texts, base=None):
+    """Matnlardagi "$f(x)=...$" va "$y=...$" ta'riflarini DEFS ga yozadi."""
+    DEFS.clear(); DEFS.update(base or {}); _SETS.clear(); NUM[0] = bool(base)
+    for t in texts:
+        for m in re.findall(r'\$([^$]*)\$', t):
+            d = re.match(r"([a-zA-Z])\(([xt])\)=([^=<>]+)$|(y)=([^=<>]+)$", m)
+            if d: DEFS[d[1] or 'y'] = (d[2], d[3], True) if d[1] else ('x', d[5], False)
+
+def deriv(f, x):
+    """Sonli hosila: 8-tartibli markaziy ayirma. Ko'phad va kasrlarda Fraction bilan amalda aniq."""
+    W = ((1, F(4, 5)), (2, F(-1, 5)), (3, F(4, 105)), (4, F(-1, 280)))
+    f0 = f(x)
+    def d(h):
+        ps = [(f(x + k * h), f(x - k * h), w) for k, w in W]
+        if any(isinstance(v, float) for p in ps for v in p[:2]): return sum(float(w) * float(a - b) for a, b, w in ps) / float(h)
+        return sum(w * (a - b) for a, b, w in ps) / h
+    if not isinstance(f0, float) and not isinstance(x, float):
+        try: v = d(F(1, 1000))
+        except (Undefined, ZeroDivisionError): v = 0.0
+        if not isinstance(v, float): return v if v.denominator < 10 ** 12 else float(v)
+    x = float(x); h = .02
+    for _ in range(9):
+        try:
+            a, b = d(h), d(h / 3)
+            if abs(a - b) <= 1e-9 * max(1, abs(a)): return a
+        except (Undefined, ZeroDivisionError): pass
+        h /= 4
+    raise Undefined(x)
+
+_TS_NODES = [(math.tanh(math.pi / 2 * math.sinh(k / 12)), math.pi / 24 * math.cosh(k / 12) / math.cosh(math.pi / 2 * math.sinh(k / 12)) ** 2) for k in range(-37, 38)]
+def quadr(f, a, b, split=False):
+    """Aniq integral (tanh-sinh). split: |...| bor — butun va yarim nuqtalarda bo'linadi."""
+    a, b = float(a), float(b)
+    if a > b: return -quadr(f, b, a, split)
+    cuts = [a, *(k / 2 for k in range(math.floor(a * 2) + 1, math.ceil(b * 2)) if split), b]; tot = 0.0
+    for u, v in zip(cuts, cuts[1:]):
+        for t, w in _TS_NODES:
+            x = (u + v) / 2 + (v - u) / 2 * t
+            if u < x < v: tot += w * (v - u) / 2 * float(f(x))
+    return tot
 
 def root2(v):
     """Kvadrat ildiz: aniq chiqsa Fraction, bo'lmasa float."""
@@ -241,6 +331,8 @@ def at(s, env):
     except (Undefined, ZeroDivisionError): return None
 
 def same(xs):
+    # Hosila va integral sonli hisoblanadi — shu mavzularda (define asosiy funksiyalar bilan chaqirilgan) nisbiy xato 2e-8 gacha.
+    if NUM[0]: return all(abs(float(a) - float(b)) <= 2e-8 * max(1, abs(float(a))) for a, b in zip(xs, xs[1:]))
     return all(abs(a - b) <= 1e-9 * max(1, abs(a)) if isinstance(a, float) or isinstance(b, float) else a == b for a, b in zip(xs, xs[1:]))
 
 # --- Tengsizliklar ---
@@ -507,6 +599,14 @@ def check_chain(m, where, stats, root=None, sol=None):
             try: got = xs(part)
             except NotNumeric: stats['skip'].append(f'{where}: {part}'); continue
             assert any(got == xs(o) for o in sol), f'{where}: yechim boshqa: {part}'
+            stats['ok'] += 1; continue
+        if '\\int ' in part or '\\int\\' in part or '\\int(' in part:   # aniqmas integral: tomonlarning hosilasi solishtiriladi
+            rows = []
+            for p in POINTS:
+                try: rows.append([deriv(lambda x: value(s, {**p, 'x': x, '_x0': p['x']}), p['x']) for s in part.split('=')])
+                except (Undefined, ZeroDivisionError): pass
+            assert len(rows) >= 2, f'{where}: tekshirib bo\'lmadi: {part}'
+            for v in rows: assert same(v), f'{where}: XATO {part} -> {v}'
             stats['ok'] += 1; continue
         if '=' in part:
             try: rows = [[at(x, p) for x in part.split('=')] for p in POINTS]

@@ -26,6 +26,11 @@ export function MathGraph({ g }: { g: MathGraphBlock }) {
         {range(g.yr).map(y => <line key={y} y1={Y(y)} y2={Y(y)} x1={0} x2={w} stroke="#e2e8f0" />)}
         <path d={`M0 ${Y(0)}H${w}m-7 -4l7 4l-7 4M${X(0)} ${h}V0m-4 7l4 -7l4 7`} fill="none" stroke="#475569" strokeWidth={1.4} />
         {g.asym?.map(x => <line key={x} x1={X(x)} x2={X(x)} y1={0} y2={h} stroke="#64748b" strokeWidth={1.4} strokeDasharray="5 4" />)}
+        {g.fill && (() => {
+          const cut = (i: number) => (g.lines[i]?.pts ?? []).filter((p): p is [number, number] => !!p && p[0] >= g.fill![0] && p[0] <= g.fill![1])
+          const back: [number, number][] = g.lines[1] ? cut(1).reverse() : [[g.fill[1], 0], [g.fill[0], 0]]
+          return <path d={'M' + [...cut(0), ...back].map(p => `${X(p[0])} ${Y(p[1])}`).join('L') + 'Z'} fill="#2563eb" fillOpacity={0.18} />
+        })()}
         {g.lines.map((l, i) => (
           <path key={l.x} d={l.pts.map((p, k) => (p ? `${l.pts[k - 1] ? 'L' : 'M'}${X(p[0])} ${Y(p[1])}` : '')).join('')} fill="none"
                     stroke={COLORS[i]} strokeWidth={2.2} strokeLinejoin="round" strokeLinecap="round" />

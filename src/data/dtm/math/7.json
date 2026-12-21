@@ -1,0 +1,4626 @@
+{
+ "section": 7,
+ "topics": [
+  {
+   "id": "math-95",
+   "n": 95,
+   "title": "Hosila. Darajali funksiyaning hosilasi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Hosila nima"
+    },
+    {
+     "t": "p",
+     "x": "Hosila — funksiyaning **o'zgarish tezligi**. Argument $x$ dan $x+h$ ga o'zgarsa, funksiya $f(x+h)-f(x)$ ga o'zgaradi. $\\frac{f(x+h)-f(x)}{h}$ nisbat $h$ nolga yaqinlashganda qaysi songa intilsa, o'sha son $f'(x)$."
+    },
+    {
+     "t": "p",
+     "x": "Masalan, $x^2$ uchun: $\\frac{(x+h)^2-x^2}{h}=2x+h$. $h$ nolga intilsa, $2x$ qoladi, demak $(x^2)'=2x$."
+    },
+    {
+     "t": "h",
+     "x": "Darajali funksiya"
+    },
+    {
+     "t": "f",
+     "x": "(x^n)'=nx^{n-1}"
+    },
+    {
+     "t": "p",
+     "x": "Ko'rsatkich oldinga ko'paytuvchi bo'lib tushadi, o'zi esa bittaga kamayadi. Formula manfiy va kasr ko'rsatkichda ham ishlaydi."
+    },
+    {
+     "t": "h",
+     "x": "Ko'p uchraydigan hollar"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Funksiya",
+      "Hosilasi"
+     ],
+     "rows": [
+      [
+       "$C$ (o'zgarmas son)",
+       "$(C)'=0$"
+      ],
+      [
+       "$x$",
+       "$(x)'=1$"
+      ],
+      [
+       "$kx+b$",
+       "$(kx+b)'=k$"
+      ],
+      [
+       "$\\sqrt{x}$",
+       "$(\\sqrt{x})'=\\frac{1}{2\\sqrt{x}}$"
+      ],
+      [
+       "$\\frac{1}{x}$",
+       "$\\left(\\frac{1}{x}\\right)'=-\\frac{1}{x^2}$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ildiz va kasrni avval daraja ko'rinishida yozing: $\\sqrt[3]{x}=x^{\\frac{1}{3}}$, $\\frac{1}{x^4}=x^{-4}$."
+    },
+    {
+     "t": "w",
+     "x": "Manfiy ko'rsatkichdan $1$ ni ayirganda ko'rsatkich **uzoqlashadi**: $(x^{-2})'=-2x^{-3}$, $x^{-1}$ emas."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$f(x)=x^7$ bo'lsa, $f'(x)$ ni toping.",
+     "steps": [
+      "Ko'rsatkichni oldinga tushiramiz: $f'(x)=7x^6$."
+     ],
+     "answer": "$7x^6$"
+    },
+    {
+     "prompt": "$f(x)=\\frac{1}{x^3}$ bo'lsa, $f'(x)$ ni toping.",
+     "steps": [
+      "$\\frac{1}{x^3}=x^{-3}$.",
+      "$f'(x)=-3x^{-4}=-\\frac{3}{x^4}$."
+     ],
+     "answer": "$-\\frac{3}{x^4}$"
+    },
+    {
+     "prompt": "$f(x)=x\\sqrt{x}$ bo'lsa, $f'(4)$ ni toping.",
+     "steps": [
+      "$x\\sqrt{x}=x^{\\frac{3}{2}}$.",
+      "$f'(x)=\\frac{3}{2}\\sqrt{x}$.",
+      "$f'(4)=\\frac{3}{2}\\cdot 2=3$."
+     ],
+     "answer": "$3$"
+    },
+    {
+     "prompt": "$f(x)=x^3$ funksiya uchun $f'(x)=12$ tenglamani yeching.",
+     "steps": [
+      "$f'(x)=3x^2$.",
+      "$3x^2=12$, $x^2=4$.",
+      "$x=-2$ yoki $x=2$."
+     ],
+     "answer": "$-2$ va $2$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hosilasini toping: $f(x)=x^9$",
+     "options": [
+      "$9x^9$",
+      "$9x^8$",
+      "$8x^9$",
+      "$x^8$"
+     ],
+     "answer": 1,
+     "explain": "$(x^9)'=9x^8$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=\\sqrt[4]{x^3}$",
+     "options": [
+      "$\\frac{4}{3}\\sqrt[3]{x}$",
+      "$\\frac{3}{4}\\sqrt[4]{x}$",
+      "$\\frac{3}{4\\sqrt[4]{x}}$",
+      "$\\frac{3}{4\\sqrt[4]{x^3}}$"
+     ],
+     "answer": 2,
+     "explain": "$\\sqrt[4]{x^3}=x^{\\frac{3}{4}}$, hosilasi $\\frac{3}{4}x^{-\\frac{1}{4}}$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=\\frac{1}{x^5}$",
+     "options": [
+      "$\\frac{5}{x^6}$",
+      "$-\\frac{5}{x^4}$",
+      "$\\frac{1}{5x^4}$",
+      "$-\\frac{5}{x^6}$"
+     ],
+     "answer": 3,
+     "explain": "$(x^{-5})'=-5x^{-6}$."
+    },
+    {
+     "prompt": "$f(x)=x^4$ bo'lsa, $f'(2)$ ni toping.",
+     "options": [
+      "$32$",
+      "$16$",
+      "$8$",
+      "$64$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=4x^3$, $f'(2)=4\\cdot 8=32$."
+    },
+    {
+     "prompt": "$f(x)=\\sqrt{x}$ bo'lsa, $f'(9)$ ni toping.",
+     "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{18}$"
+     ],
+     "answer": 2,
+     "explain": "$f'(x)=\\frac{1}{2\\sqrt{x}}$, $f'(9)=\\frac{1}{2\\cdot 3}=\\frac{1}{6}$."
+    },
+    {
+     "prompt": "$f(x)=7$ bo'lsa, $f'(3)$ ni toping.",
+     "options": [
+      "$0$",
+      "$7$",
+      "$1$",
+      "$3$"
+     ],
+     "answer": 0,
+     "explain": "O'zgarmas sonning hosilasi nol: $f'(x)=0$."
+    },
+    {
+     "prompt": "$f(x)=x^2\\cdot x^3$ bo'lsa, $f'(-1)$ ni toping.",
+     "options": [
+      "$-5$",
+      "$6$",
+      "$5$",
+      "$-6$"
+     ],
+     "answer": 2,
+     "explain": "$x^2\\cdot x^3=x^5$, $f'(x)=5x^4$, $f'(-1)=5$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=\\frac{x^8}{x^2}$",
+     "options": [
+      "$4x^7$",
+      "$8x^7$",
+      "$6x^7$",
+      "$6x^5$"
+     ],
+     "answer": 3,
+     "explain": "$\\frac{x^8}{x^2}=x^6$, hosilasi $6x^5$."
+    },
+    {
+     "prompt": "$f(x)=x^3$ bo'lsa, $f'(x)=27$ tenglamaning musbat ildizini toping.",
+     "options": [
+      "$9$",
+      "$\\sqrt{3}$",
+      "$1$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explain": "$3x^2=27$, $x^2=9$, musbat ildizi $3$."
+    },
+    {
+     "prompt": "$f(x)=x^n$ va $f'(1)=5$ bo'lsa, $n$ ni toping.",
+     "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$1$"
+     ],
+     "answer": 1,
+     "explain": "$f'(x)=nx^{n-1}$, $f'(1)=n$, demak $n=5$."
+    }
+   ]
+  },
+  {
+   "id": "math-96",
+   "n": 96,
+   "title": "Differensiallash qoidalari",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Yig'indi va o'zgarmas ko'paytuvchi"
+    },
+    {
+     "t": "f",
+     "x": "(u+v)'=u'+v', \\qquad (u-v)'=u'-v'"
+    },
+    {
+     "t": "f",
+     "x": "(Cu)'=Cu'"
+    },
+    {
+     "t": "p",
+     "x": "Ko'phadning har bir hadini alohida differensiallaymiz, sonli ko'paytuvchi joyida qoladi, ozod had yo'qoladi."
+    },
+    {
+     "t": "h",
+     "x": "Ko'paytma"
+    },
+    {
+     "t": "f",
+     "x": "(uv)'=u'v+uv'"
+    },
+    {
+     "t": "h",
+     "x": "Bo'linma"
+    },
+    {
+     "t": "f",
+     "x": "\\left(\\frac{u}{v}\\right)'=\\frac{u'v-uv'}{v^2}"
+    },
+    {
+     "t": "p",
+     "x": "Chiziqli funksiyalar nisbati uchun tayyor formula: $\\left(\\frac{ax+b}{cx+d}\\right)'=\\frac{ad-bc}{(cx+d)^2}$."
+    },
+    {
+     "t": "h",
+     "x": "Avval soddalashtiring"
+    },
+    {
+     "t": "l",
+     "items": [
+      "$\\frac{x^3+x}{x}$ da oldin bo'ling: $x^2+1$, hosilasi $2x$.",
+      "$(x-1)(x+1)$ da oldin ko'paytiring: $x^2-1$."
+     ]
+    },
+    {
+     "t": "w",
+     "x": "Ko'paytmaning hosilasi hosilalar ko'paytmasi **emas**: $(x\\cdot x)'=2x$, $x'\\cdot x'$ esa $1$ ga teng. Bo'linmada ham suratdagi **ayirish tartibi** muhim."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$f(x)=2x^3-5x^2+4x-7$ bo'lsa, $f'(x)$ ni toping.",
+     "steps": [
+      "Hadma-had: $(2x^3)'=6x^2$, $(5x^2)'=10x$, $(4x)'=4$, $(7)'=0$.",
+      "$f'(x)=6x^2-10x+4$."
+     ],
+     "answer": "$6x^2-10x+4$"
+    },
+    {
+     "prompt": "$f(x)=(x^2+1)(x-3)$ bo'lsa, $f'(1)$ ni toping.",
+     "steps": [
+      "$f'(x)=2x(x-3)+(x^2+1)\\cdot 1$.",
+      "$f'(1)=2\\cdot(-2)+2=-2$."
+     ],
+     "answer": "$-2$"
+    },
+    {
+     "prompt": "$f(x)=\\frac{x^2}{x+1}$ bo'lsa, $f'(x)$ ni toping.",
+     "steps": [
+      "$f'(x)=\\frac{2x(x+1)-x^2\\cdot 1}{(x+1)^2}$.",
+      "$f'(x)=\\frac{x^2+2x}{(x+1)^2}$."
+     ],
+     "answer": "$\\frac{x^2+2x}{(x+1)^2}$"
+    },
+    {
+     "prompt": "$f(x)=\\frac{3x-2}{x+4}$ bo'lsa, $f'(-3)$ ni toping.",
+     "steps": [
+      "$ad-bc$ ni hisoblaymiz: $3\\cdot 4-(-2)\\cdot 1=14$.",
+      "$f'(x)=\\frac{14}{(x+4)^2}$, $f'(-3)=14$."
+     ],
+     "answer": "$14$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hosilasini toping: $f(x)=3x^4-2x^2+5$",
+     "options": [
+      "$12x^3-4x+5$",
+      "$12x^4-4x^2$",
+      "$12x^3-4x$",
+      "$7x^3-4x$"
+     ],
+     "answer": 2,
+     "explain": "$(3x^4)'=12x^3$, $(2x^2)'=4x$, $(5)'=0$."
+    },
+    {
+     "prompt": "$f(x)=x^3-6x+1$ bo'lsa, $f'(2)$ ni toping.",
+     "options": [
+      "$-3$",
+      "$12$",
+      "$7$",
+      "$6$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=3x^2-6$, $f'(2)=12-6=6$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=(2x+1)(x-3)$",
+     "options": [
+      "$2$",
+      "$4x-5$",
+      "$4x-3$",
+      "$4x-7$"
+     ],
+     "answer": 1,
+     "explain": "$(2x+1)(x-3)=2x^2-5x-3$, hosilasi $4x-5$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=\\frac{x}{x-2}$",
+     "options": [
+      "$\\frac{2}{(x-2)^2}$",
+      "$-\\frac{2}{(x-2)^2}$",
+      "$\\frac{1}{(x-2)^2}$",
+      "$-\\frac{2x}{(x-2)^2}$"
+     ],
+     "answer": 1,
+     "explain": "$\\frac{1\\cdot(x-2)-x\\cdot 1}{(x-2)^2}=-\\frac{2}{(x-2)^2}$."
+    },
+    {
+     "prompt": "$f(x)=\\frac{2x+3}{x+1}$ bo'lsa, $f'(0)$ ni toping.",
+     "options": [
+      "$-1$",
+      "$1$",
+      "$2$",
+      "$-5$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=\\frac{2\\cdot 1-3\\cdot 1}{(x+1)^2}=-\\frac{1}{(x+1)^2}$, $f'(0)=-1$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=\\frac{x^3-4x}{x}$",
+     "options": [
+      "$2x$",
+      "$3x^2-4$",
+      "$2x-4$",
+      "$x^2-4$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{x^3-4x}{x}=x^2-4$, hosilasi $2x$."
+    },
+    {
+     "prompt": "$f(x)=4\\sqrt{x}+\\frac{8}{x}$ bo'lsa, $f'(4)$ ni toping.",
+     "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{2}$",
+      "$1$",
+      "$-\\frac{1}{2}$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=\\frac{2}{\\sqrt{x}}-\\frac{8}{x^2}$, $f'(4)=1-\\frac{1}{2}=\\frac{1}{2}$."
+    },
+    {
+     "prompt": "$f(x)=x^2-8x+3$ bo'lsa, $f'(x)=0$ tenglamani yeching.",
+     "options": [
+      "$8$",
+      "$-4$",
+      "$2$",
+      "$4$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=2x-8$, $2x-8=0$, $x=4$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=x^2(x^3+2)$",
+     "options": [
+      "$6x^3$",
+      "$5x^4+2$",
+      "$5x^4+4x$",
+      "$3x^4+4x$"
+     ],
+     "answer": 2,
+     "explain": "$x^2(x^3+2)=x^5+2x^2$, hosilasi $5x^4+4x$."
+    },
+    {
+     "prompt": "$f(x)=ax^2+3x$ va $f'(2)=11$ bo'lsa, $a$ ni toping.",
+     "options": [
+      "$4$",
+      "$2$",
+      "$1$",
+      "$\\frac{5}{4}$"
+     ],
+     "answer": 1,
+     "explain": "$f'(x)=2ax+3$, $f'(2)=4a+3$, $4a+3=11$, $a=2$."
+    }
+   ]
+  },
+  {
+   "id": "math-97",
+   "n": 97,
+   "title": "Ba'zi elementar funksiyalarning hosilalari",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ko'rsatkichli va logarifmik"
+    },
+    {
+     "t": "f",
+     "x": "(e^x)'=e^x, \\qquad (a^x)'=a^x\\ln a"
+    },
+    {
+     "t": "f",
+     "x": "(\\ln x)'=\\frac{1}{x}, \\qquad (\\log_a x)'=\\frac{1}{x\\ln a}"
+    },
+    {
+     "t": "p",
+     "x": "$e$ — taxminan $2{,}718$ ga teng son, $\\ln x$ — uning asosidagi logarifm. $e^x$ — hosilasi o'ziga teng funksiya."
+    },
+    {
+     "t": "h",
+     "x": "Trigonometrik"
+    },
+    {
+     "t": "f",
+     "x": "(\\sin x)'=\\cos x, \\qquad (\\cos x)'=-\\sin x"
+    },
+    {
+     "t": "f",
+     "x": "(\\tg x)'=\\frac{1}{\\cos^2 x}, \\qquad (\\ctg x)'=-\\frac{1}{\\sin^2 x}"
+    },
+    {
+     "t": "h",
+     "x": "Teskari trigonometrik"
+    },
+    {
+     "t": "f",
+     "x": "(\\arcsin x)'=\\frac{1}{\\sqrt{1-x^2}}, \\qquad (\\arccos x)'=-\\frac{1}{\\sqrt{1-x^2}}"
+    },
+    {
+     "t": "f",
+     "x": "(\\arctg x)'=\\frac{1}{1+x^2}, \\qquad (\\arcctg x)'=-\\frac{1}{1+x^2}"
+    },
+    {
+     "t": "p",
+     "x": "Eslab qolish: nomi «ko» bilan boshlanadiganlarning (kosinus, kotangens, arkkosinus, arkkotangens) hosilasida **minus** bor."
+    },
+    {
+     "t": "w",
+     "x": "$2^x$ — ko'rsatkichli, $x^2$ — darajali funksiya: $(2^x)'=2^x\\ln 2$, $(x^2)'=2x$. $(2^x)'$ ni $x\\cdot 2^{x-1}$ deb yozish — xato."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$f(x)=3e^x-\\ln x$ bo'lsa, $f'(1)$ ni toping.",
+     "steps": [
+      "$f'(x)=3e^x-\\frac{1}{x}$.",
+      "$f'(1)=3e-1$."
+     ],
+     "answer": "$3e-1$"
+    },
+    {
+     "prompt": "$f(x)=x\\sin x$ bo'lsa, $f'(x)$ ni toping.",
+     "steps": [
+      "Ko'paytma qoidasi: $f'(x)=1\\cdot\\sin x+x\\cos x$."
+     ],
+     "answer": "$\\sin x+x\\cos x$"
+    },
+    {
+     "prompt": "$f(x)=5\\cos x+2x$ bo'lsa, $f'\\left(\\frac{\\pi}{2}\\right)$ ni toping.",
+     "steps": [
+      "$f'(x)=-5\\sin x+2$.",
+      "$f'\\left(\\frac{\\pi}{2}\\right)=-5+2=-3$."
+     ],
+     "answer": "$-3$"
+    },
+    {
+     "prompt": "$f(x)=\\frac{\\ln x}{x}$ bo'lsa, $f'(x)$ ni toping.",
+     "steps": [
+      "$f'(x)=\\frac{\\frac{1}{x}\\cdot x-\\ln x}{x^2}=\\frac{1-\\ln x}{x^2}$."
+     ],
+     "answer": "$\\frac{1-\\ln x}{x^2}$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hosilasini toping: $f(x)=4\\sin x-3\\cos x$",
+     "options": [
+      "$4\\cos x-3\\sin x$",
+      "$-4\\cos x+3\\sin x$",
+      "$4\\sin x+3\\cos x$",
+      "$4\\cos x+3\\sin x$"
+     ],
+     "answer": 3,
+     "explain": "$(\\cos x)'=-\\sin x$, shuning uchun $-3\\cos x$ ning hosilasi $3\\sin x$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=5^x$",
+     "options": [
+      "$x\\cdot 5^{x-1}$",
+      "$5^x$",
+      "$5^x\\ln 5$",
+      "$\\frac{5^x}{\\ln 5}$"
+     ],
+     "answer": 2,
+     "explain": "$(a^x)'=a^x\\ln a$."
+    },
+    {
+     "prompt": "$f(x)=e^x+x^2$ bo'lsa, $f'(0)$ ni toping.",
+     "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$e$"
+     ],
+     "answer": 1,
+     "explain": "$f'(x)=e^x+2x$, $f'(0)=1+0=1$."
+    },
+    {
+     "prompt": "$f(x)=6\\ln x$ bo'lsa, $f'(3)$ ni toping.",
+     "options": [
+      "$6\\ln 3$",
+      "$18$",
+      "$\\frac{1}{2}$",
+      "$2$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=\\frac{6}{x}$, $f'(3)=2$."
+    },
+    {
+     "prompt": "$f(x)=\\tg x$ bo'lsa, $f'(\\frac{\\pi}{4})$ ni toping.",
+     "options": [
+      "$2$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$\\sqrt{2}$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=\\frac{1}{\\cos^2 x}$, $\\cos^2\\frac{\\pi}{4}=\\frac{1}{2}$, javob $2$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=xe^x$",
+     "options": [
+      "$e^x$",
+      "$(x+1)e^x$",
+      "$xe^x$",
+      "$(x-1)e^x$"
+     ],
+     "answer": 1,
+     "explain": "$1\\cdot e^x+xe^x=(x+1)e^x$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=\\log_2 x$",
+     "options": [
+      "$\\frac{1}{x}$",
+      "$\\frac{1}{x\\ln 2}$",
+      "$\\frac{\\ln 2}{x}$",
+      "$\\frac{2}{x}$"
+     ],
+     "answer": 1,
+     "explain": "$(\\log_a x)'=\\frac{1}{x\\ln a}$."
+    },
+    {
+     "prompt": "$f(x)=\\sin x+\\cos x$ bo'lsa, $f'(\\pi)$ ni toping.",
+     "options": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "$-2$"
+     ],
+     "answer": 2,
+     "explain": "$f'(x)=\\cos x-\\sin x$, $f'(\\pi)=-1-0=-1$."
+    },
+    {
+     "prompt": "$f(x)=2\\arctg x$ bo'lsa, $f'(1)$ ni toping.",
+     "options": [
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$\\frac{\\pi}{2}$",
+      "$1$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=\\frac{2}{1+x^2}$, $f'(1)=1$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=\\frac{\\sin x}{x}$",
+     "options": [
+      "$\\frac{x\\cos x-\\sin x}{x^2}$",
+      "$\\cos x$",
+      "$\\frac{x\\cos x+\\sin x}{x^2}$",
+      "$\\frac{\\sin x-x\\cos x}{x^2}$"
+     ],
+     "answer": 0,
+     "explain": "Bo'linma qoidasi: $\\frac{\\cos x\\cdot x-\\sin x\\cdot 1}{x^2}$."
+    }
+   ]
+  },
+  {
+   "id": "math-98",
+   "n": 98,
+   "title": "Hosilaning fizik ma'nosi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Tezlik va tezlanish"
+    },
+    {
+     "t": "p",
+     "x": "Nuqta to'g'ri chiziq bo'ylab $S(t)$ qonun bilan harakatlansa:"
+    },
+    {
+     "t": "l",
+     "items": [
+      "tezlik — yo'lning hosilasi: $v(t)=S'(t)$;",
+      "tezlanish — tezlikning hosilasi: $a(t)=v'(t)$, ya'ni $a(t)=S''(t)$."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tekis tezlanuvchan harakatda $S(t)=v_0t+\\frac{at^2}{2}$ ni differensiallasak, $S'(t)=v_0+at$ va $S''(t)=a$ chiqadi."
+    },
+    {
+     "t": "h",
+     "x": "Ikkinchi tartibli hosila"
+    },
+    {
+     "t": "p",
+     "x": "$f''(x)$ — hosilaning hosilasi. Masalan, $(x^3)''=6x$."
+    },
+    {
+     "t": "h",
+     "x": "Tipik savollar"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Savol",
+      "Nima qilamiz"
+     ],
+     "rows": [
+      [
+       "qachon to'xtaydi",
+       "$v(t)=0$ ni yechamiz"
+      ],
+      [
+       "boshlang'ich tezlik",
+       "$t=0$ ni qo'yamiz"
+      ],
+      [
+       "eng katta tezlik qachon",
+       "$a(t)=0$ ni yechamiz"
+      ],
+      [
+       "oniy tezlik",
+       "$S'(t)$ ga vaqtni qo'yamiz"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Boshqa kattaliklarda ham shunday: zaryadning hosilasi — tok kuchi, ishning vaqt bo'yicha hosilasi — quvvat."
+    },
+    {
+     "t": "w",
+     "x": "O'rtacha tezlik bilan oniy tezlikni adashtirmang. O'rtacha tezlik — yo'lning vaqtga **nisbati**, oniy tezlik — **hosila**."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$S(t)=t^3-2t^2+5$ (m). $t=3$ s dagi tezlikni toping.",
+     "steps": [
+      "$S'(t)=3t^2-4t$.",
+      "$S'(3)=27-12=15$."
+     ],
+     "answer": "$15$ m/s"
+    },
+    {
+     "prompt": "$S(t)=2t^3-t$ (m). $t=2$ s dagi tezlanishni toping.",
+     "steps": [
+      "$S'(t)=6t^2-1$, $S''(t)=12t$.",
+      "$S''(2)=24$."
+     ],
+     "answer": "$24$ m/s$^2$"
+    },
+    {
+     "prompt": "$S(t)=12t-t^2$ (m). Jism qachon to'xtaydi?",
+     "steps": [
+      "$S'(t)=12-2t$.",
+      "$12-2t=0$, $t=6$."
+     ],
+     "answer": "$6$ s"
+    },
+    {
+     "prompt": "$S(t)=t^2+3t$ (m). Birinchi $4$ sekunddagi o'rtacha tezlikni va $4$-sekund oxiridagi oniy tezlikni toping.",
+     "steps": [
+      "O'rtacha: $\\frac{S(4)-S(0)}{4}=\\frac{28}{4}=7$.",
+      "Oniy: $S'(t)=2t+3$, $S'(4)=11$."
+     ],
+     "answer": "$7$ m/s va $11$ m/s"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$S(t)=5t^2+2t$ (m). $t=2$ s dagi tezlikni toping (m/s).",
+     "options": [
+      "$12$",
+      "$24$",
+      "$20$",
+      "$22$"
+     ],
+     "answer": 3,
+     "explain": "$S'(t)=10t+2$, $S'(2)=22$."
+    },
+    {
+     "prompt": "$S(t)=t^3+4t$ (m). $t=3$ s dagi tezlanishni toping (m/s$^2$).",
+     "options": [
+      "$31$",
+      "$18$",
+      "$6$",
+      "$27$"
+     ],
+     "answer": 1,
+     "explain": "$S''(t)=6t$, $S''(3)=18$."
+    },
+    {
+     "prompt": "$S(t)=20t-2t^2$ (m). Jism necha sekunddan keyin to'xtaydi?",
+     "options": [
+      "$5$",
+      "$10$",
+      "$4$",
+      "$20$"
+     ],
+     "answer": 0,
+     "explain": "$S'(t)=20-4t$, $20-4t=0$, $t=5$."
+    },
+    {
+     "prompt": "$S(t)=3t^2-4t+7$ (m). Boshlang'ich tezlikning modulini toping (m/s).",
+     "options": [
+      "$7$",
+      "$3$",
+      "$4$",
+      "$6$"
+     ],
+     "answer": 2,
+     "explain": "$S'(t)=6t-4$, $S'(0)=-4$, moduli $4$."
+    },
+    {
+     "prompt": "$S(t)=t^3-3t^2$ (m) qonun bilan harakatlangan nuqtaning tezlanishi qachon nolga teng (s)?",
+     "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$6$"
+     ],
+     "answer": 0,
+     "explain": "$S''(t)=6t-6$, $6t-6=0$, $t=1$."
+    },
+    {
+     "prompt": "$S(t)=t^2+t$ (m). Tezlik $9$ m/s bo'lgan paytni toping (s).",
+     "options": [
+      "$5$",
+      "$4$",
+      "$9$",
+      "$2$"
+     ],
+     "answer": 1,
+     "explain": "$S'(t)=2t+1$, $2t+1=9$, $t=4$."
+    },
+    {
+     "prompt": "Tosh yuqoriga otildi, balandligi $h(t)=30t-5t^2$ (m). U ko'tarilgan eng katta balandlikni toping (m).",
+     "options": [
+      "$30$",
+      "$90$",
+      "$45$",
+      "$25$"
+     ],
+     "answer": 2,
+     "explain": "$h'(t)=30-10t$, $30-10t=0$, $t=3$. $h(3)=90-45=45$."
+    },
+    {
+     "prompt": "Zaryad $q(t)=2t^2+3t$ (Kl) qonun bilan o'zgaradi. $t=5$ s dagi tok kuchini toping (A).",
+     "options": [
+      "$23$",
+      "$65$",
+      "$13$",
+      "$20$"
+     ],
+     "answer": 0,
+     "explain": "$q'(t)=4t+3$, $q'(5)=23$."
+    },
+    {
+     "prompt": "$S(t)=\\frac{t^3}{3}-2t^2+10t$ (m). Tezlikning eng kichik qiymatini toping (m/s).",
+     "options": [
+      "$10$",
+      "$2$",
+      "$4$",
+      "$6$"
+     ],
+     "answer": 3,
+     "explain": "$S'(t)=t^2-4t+10=(t-2)^2+6$, eng kichigi $6$."
+    },
+    {
+     "prompt": "Ikki nuqta $S(t)=t^2+5t$ va $P(t)=9t-t^2$ qonunlar bilan harakatlanyapti. Ularning tezliklari qachon teng bo'ladi (s)?",
+     "options": [
+      "$2$",
+      "$4$",
+      "$0{,}5$",
+      "$1$"
+     ],
+     "answer": 3,
+     "explain": "$S'(t)=2t+5$, $P'(t)=9-2t$. $2t+5=9-2t$, $t=1$."
+    }
+   ]
+  },
+  {
+   "id": "math-99",
+   "n": 99,
+   "title": "Murakkab funksiyaning hosilasi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Zanjir qoidasi"
+    },
+    {
+     "t": "p",
+     "x": "Murakkab funksiya — funksiya ichidagi funksiya: $\\sin 3x$ da ichki funksiya $3x$, tashqisi — sinus."
+    },
+    {
+     "t": "f",
+     "x": "(f(g(x)))'=f'(g(x))\\cdot g'(x)"
+    },
+    {
+     "t": "p",
+     "x": "Ya'ni tashqi funksiyaning hosilasini (ichini **o'zgartirmasdan**) ichki funksiyaning hosilasiga ko'paytiramiz."
+    },
+    {
+     "t": "h",
+     "x": "Ko'p ishlatiladigan shakllar"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Funksiya",
+      "Hosilasi"
+     ],
+     "rows": [
+      [
+       "$u^n$",
+       "$nu^{n-1}\\cdot u'$"
+      ],
+      [
+       "$\\sqrt{u}$",
+       "$\\frac{u'}{2\\sqrt{u}}$"
+      ],
+      [
+       "$e^u$",
+       "$e^u\\cdot u'$"
+      ],
+      [
+       "$\\ln u$",
+       "$\\frac{u'}{u}$"
+      ],
+      [
+       "$\\sin u$",
+       "$\\cos u\\cdot u'$"
+      ],
+      [
+       "$\\cos u$",
+       "$-\\sin u\\cdot u'$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Chiziqli ichki funksiya uchun: $((kx+b)^n)'=kn(kx+b)^{n-1}$, $(e^{kx+b})'=ke^{kx+b}$."
+    },
+    {
+     "t": "h",
+     "x": "Uch qavatli funksiya"
+    },
+    {
+     "t": "p",
+     "x": "$\\sin^2 5x$ da tashqarida kvadrat, o'rtada sinus, ichida $5x$: $(\\sin^2 5x)'=2\\sin 5x\\cdot\\cos 5x\\cdot 5=5\\sin 10x$."
+    },
+    {
+     "t": "w",
+     "x": "$(\\cos 4x)'$ ni $-\\sin 4x$ deb qoldirmang — $4$ ko'paytuvchini unutish eng ko'p uchraydigan xato. To'g'risi $-4\\sin 4x$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$f(x)=(3x-1)^5$ bo'lsa, $f'(x)$ ni toping.",
+     "steps": [
+      "$f'(x)=5(3x-1)^4\\cdot 3=15(3x-1)^4$."
+     ],
+     "answer": "$15(3x-1)^4$"
+    },
+    {
+     "prompt": "$f(x)=\\sqrt{x^2+9}$ bo'lsa, $f'(4)$ ni toping.",
+     "steps": [
+      "$f'(x)=\\frac{2x}{2\\sqrt{x^2+9}}=\\frac{x}{\\sqrt{x^2+9}}$.",
+      "$f'(4)=\\frac{4}{5}$."
+     ],
+     "answer": "$\\frac{4}{5}$"
+    },
+    {
+     "prompt": "$f(x)=\\ln(x^2+1)$ bo'lsa, $f'(x)$ ni toping.",
+     "steps": [
+      "$f'(x)=\\frac{(x^2+1)'}{x^2+1}=\\frac{2x}{x^2+1}$."
+     ],
+     "answer": "$\\frac{2x}{x^2+1}$"
+    },
+    {
+     "prompt": "$f(x)=\\cos^3 x$ bo'lsa, $f'(x)$ ni toping.",
+     "steps": [
+      "$f'(x)=3\\cos^2 x\\cdot(-\\sin x)$."
+     ],
+     "answer": "$-3\\cos^2 x\\sin x$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hosilasini toping: $f(x)=\\sin 6x$",
+     "options": [
+      "$6\\cos 6x$",
+      "$\\cos 6x$",
+      "$-6\\cos 6x$",
+      "$6\\cos x$"
+     ],
+     "answer": 0,
+     "explain": "Ichki funksiya $6x$, hosilasi $6$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=(2x+7)^4$",
+     "options": [
+      "$4(2x+7)^3$",
+      "$2(2x+7)^3$",
+      "$8(2x+7)^3$",
+      "$8(2x+7)^4$"
+     ],
+     "answer": 2,
+     "explain": "$4(2x+7)^3\\cdot 2=8(2x+7)^3$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=e^{-3x}$",
+     "options": [
+      "$e^{-3x}$",
+      "$-3e^{-3x}$",
+      "$3e^{-3x}$",
+      "$-3e^{3x}$"
+     ],
+     "answer": 1,
+     "explain": "$(-3x)'=-3$."
+    },
+    {
+     "prompt": "$f(x)=\\sqrt{4x+1}$ bo'lsa, $f'(2)$ ni toping.",
+     "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{2}{3}$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=\\frac{4}{2\\sqrt{4x+1}}=\\frac{2}{\\sqrt{4x+1}}$, $f'(2)=\\frac{2}{3}$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=\\ln(5x-2)$",
+     "options": [
+      "$\\frac{5}{5x-2}$",
+      "$\\frac{1}{5x-2}$",
+      "$\\frac{5}{x-2}$",
+      "$\\frac{1}{x}$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{(5x-2)'}{5x-2}=\\frac{5}{5x-2}$."
+    },
+    {
+     "prompt": "$f(x)=\\cos^2 x$ bo'lsa, $f'(\\frac{\\pi}{4})$ ni toping.",
+     "options": [
+      "$1$",
+      "$0$",
+      "$-1$",
+      "$-\\frac{1}{2}$"
+     ],
+     "answer": 2,
+     "explain": "$f'(x)=-2\\cos x\\sin x=-\\sin 2x$, $f'\\left(\\frac{\\pi}{4}\\right)=-1$."
+    },
+    {
+     "prompt": "$f(x)=(x^2-3)^3$ bo'lsa, $f'(2)$ ni toping.",
+     "options": [
+      "$3$",
+      "$6$",
+      "$24$",
+      "$12$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=3(x^2-3)^2\\cdot 2x$, $f'(2)=3\\cdot 1\\cdot 4=12$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=e^{x^2}$",
+     "options": [
+      "$e^{x^2}$",
+      "$2xe^{x^2}$",
+      "$x^2e^{x^2-1}$",
+      "$2e^{x^2}$"
+     ],
+     "answer": 1,
+     "explain": "$(x^2)'=2x$."
+    },
+    {
+     "prompt": "Hosilasini toping: $f(x)=\\frac{1}{(3x+2)^2}$",
+     "options": [
+      "$-\\frac{6}{(3x+2)^3}$",
+      "$-\\frac{2}{(3x+2)^3}$",
+      "$\\frac{6}{(3x+2)^3}$",
+      "$-\\frac{6}{3x+2}$"
+     ],
+     "answer": 0,
+     "explain": "$((3x+2)^{-2})'=-2(3x+2)^{-3}\\cdot 3$."
+    },
+    {
+     "prompt": "$f(x)=\\ln(\\cos x)$ bo'lsa, $f'(\\frac{\\pi}{3})$ ni toping.",
+     "options": [
+      "$\\sqrt{3}$",
+      "$2$",
+      "$-\\sqrt{3}$",
+      "$-\\frac{\\sqrt{3}}{3}$"
+     ],
+     "answer": 2,
+     "explain": "$f'(x)=\\frac{-\\sin x}{\\cos x}=-\\tg x$, $f'\\left(\\frac{\\pi}{3}\\right)=-\\sqrt{3}$."
+    }
+   ]
+  },
+  {
+   "id": "math-100",
+   "n": 100,
+   "title": "Hosilaning geometrik ma'nosi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Urinmaning burchak koeffitsiyenti"
+    },
+    {
+     "t": "p",
+     "x": "$f'(x_0)$ — $f(x)$ grafigiga abssissasi $x_0$ bo'lgan nuqtada o'tkazilgan **urinmaning burchak koeffitsiyenti**. Agar urinma $Ox$ o'qining musbat yo'nalishi bilan $\\alpha$ burchak hosil qilsa:"
+    },
+    {
+     "t": "f",
+     "x": "k=f'(x_0)=\\tg\\alpha"
+    },
+    {
+     "t": "h",
+     "x": "Urinma tenglamasi"
+    },
+    {
+     "t": "f",
+     "x": "y=f(x_0)+f'(x_0)(x-x_0)"
+    },
+    {
+     "t": "g",
+     "xr": [
+      -3,
+      4
+     ],
+     "yr": [
+      -2,
+      5
+     ],
+     "lines": [
+      {
+       "x": "$y=\\frac{x^2}{2}$",
+       "pts": [
+        [
+         -3.0,
+         4.5
+        ],
+        [
+         -2.9,
+         4.205
+        ],
+        [
+         -2.8,
+         3.92
+        ],
+        [
+         -2.7,
+         3.645
+        ],
+        [
+         -2.6,
+         3.38
+        ],
+        [
+         -2.5,
+         3.125
+        ],
+        [
+         -2.4,
+         2.88
+        ],
+        [
+         -2.3,
+         2.645
+        ],
+        [
+         -2.2,
+         2.42
+        ],
+        [
+         -2.1,
+         2.205
+        ],
+        [
+         -2.0,
+         2.0
+        ],
+        [
+         -1.9,
+         1.805
+        ],
+        [
+         -1.8,
+         1.62
+        ],
+        [
+         -1.7,
+         1.445
+        ],
+        [
+         -1.6,
+         1.28
+        ],
+        [
+         -1.5,
+         1.125
+        ],
+        [
+         -1.4,
+         0.98
+        ],
+        [
+         -1.3,
+         0.845
+        ],
+        [
+         -1.2,
+         0.72
+        ],
+        [
+         -1.1,
+         0.605
+        ],
+        [
+         -1.0,
+         0.5
+        ],
+        [
+         -0.9,
+         0.405
+        ],
+        [
+         -0.8,
+         0.32
+        ],
+        [
+         -0.7,
+         0.245
+        ],
+        [
+         -0.6,
+         0.18
+        ],
+        [
+         -0.5,
+         0.125
+        ],
+        [
+         -0.4,
+         0.08
+        ],
+        [
+         -0.3,
+         0.045
+        ],
+        [
+         -0.2,
+         0.02
+        ],
+        [
+         -0.1,
+         0.005
+        ],
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.1,
+         0.005
+        ],
+        [
+         0.2,
+         0.02
+        ],
+        [
+         0.3,
+         0.045
+        ],
+        [
+         0.4,
+         0.08
+        ],
+        [
+         0.5,
+         0.125
+        ],
+        [
+         0.6,
+         0.18
+        ],
+        [
+         0.7,
+         0.245
+        ],
+        [
+         0.8,
+         0.32
+        ],
+        [
+         0.9,
+         0.405
+        ],
+        [
+         1.0,
+         0.5
+        ],
+        [
+         1.1,
+         0.605
+        ],
+        [
+         1.2,
+         0.72
+        ],
+        [
+         1.3,
+         0.845
+        ],
+        [
+         1.4,
+         0.98
+        ],
+        [
+         1.5,
+         1.125
+        ],
+        [
+         1.6,
+         1.28
+        ],
+        [
+         1.7,
+         1.445
+        ],
+        [
+         1.8,
+         1.62
+        ],
+        [
+         1.9,
+         1.805
+        ],
+        [
+         2.0,
+         2.0
+        ],
+        [
+         2.1,
+         2.205
+        ],
+        [
+         2.2,
+         2.42
+        ],
+        [
+         2.3,
+         2.645
+        ],
+        [
+         2.4,
+         2.88
+        ],
+        [
+         2.5,
+         3.125
+        ],
+        [
+         2.6,
+         3.38
+        ],
+        [
+         2.7,
+         3.645
+        ],
+        [
+         2.8,
+         3.92
+        ],
+        [
+         2.9,
+         4.205
+        ],
+        [
+         3.0,
+         4.5
+        ],
+        [
+         3.1,
+         4.805
+        ]
+       ]
+      },
+      {
+       "x": "$y=x-\\frac{1}{2}$",
+       "pts": [
+        [
+         -1.5,
+         -2.0
+        ],
+        [
+         -1.4,
+         -1.9
+        ],
+        [
+         -1.3,
+         -1.8
+        ],
+        [
+         -1.2,
+         -1.7
+        ],
+        [
+         -1.1,
+         -1.6
+        ],
+        [
+         -1.0,
+         -1.5
+        ],
+        [
+         -0.9,
+         -1.4
+        ],
+        [
+         -0.8,
+         -1.3
+        ],
+        [
+         -0.7,
+         -1.2
+        ],
+        [
+         -0.6,
+         -1.1
+        ],
+        [
+         -0.5,
+         -1.0
+        ],
+        [
+         -0.4,
+         -0.9
+        ],
+        [
+         -0.3,
+         -0.8
+        ],
+        [
+         -0.2,
+         -0.7
+        ],
+        [
+         -0.1,
+         -0.6
+        ],
+        [
+         0.0,
+         -0.5
+        ],
+        [
+         0.1,
+         -0.4
+        ],
+        [
+         0.2,
+         -0.3
+        ],
+        [
+         0.3,
+         -0.2
+        ],
+        [
+         0.4,
+         -0.1
+        ],
+        [
+         0.5,
+         0.0
+        ],
+        [
+         0.6,
+         0.1
+        ],
+        [
+         0.7,
+         0.2
+        ],
+        [
+         0.8,
+         0.3
+        ],
+        [
+         0.9,
+         0.4
+        ],
+        [
+         1.0,
+         0.5
+        ],
+        [
+         1.1,
+         0.6
+        ],
+        [
+         1.2,
+         0.7
+        ],
+        [
+         1.3,
+         0.8
+        ],
+        [
+         1.4,
+         0.9
+        ],
+        [
+         1.5,
+         1.0
+        ],
+        [
+         1.6,
+         1.1
+        ],
+        [
+         1.7,
+         1.2
+        ],
+        [
+         1.8,
+         1.3
+        ],
+        [
+         1.9,
+         1.4
+        ],
+        [
+         2.0,
+         1.5
+        ],
+        [
+         2.1,
+         1.6
+        ],
+        [
+         2.2,
+         1.7
+        ],
+        [
+         2.3,
+         1.8
+        ],
+        [
+         2.4,
+         1.9
+        ],
+        [
+         2.5,
+         2.0
+        ],
+        [
+         2.6,
+         2.1
+        ],
+        [
+         2.7,
+         2.2
+        ],
+        [
+         2.8,
+         2.3
+        ],
+        [
+         2.9,
+         2.4
+        ],
+        [
+         3.0,
+         2.5
+        ],
+        [
+         3.1,
+         2.6
+        ],
+        [
+         3.2,
+         2.7
+        ],
+        [
+         3.3,
+         2.8
+        ],
+        [
+         3.4,
+         2.9
+        ],
+        [
+         3.5,
+         3.0
+        ],
+        [
+         3.6,
+         3.1
+        ],
+        [
+         3.7,
+         3.2
+        ],
+        [
+         3.8,
+         3.3
+        ],
+        [
+         3.9,
+         3.4
+        ],
+        [
+         4.0,
+         3.5
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       1.0,
+       0.5
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rasmda $\\frac{x^2}{2}$ paraboliga abssissasi $1$ bo'lgan nuqtada urinma o'tkazilgan: hosila $x$ ga teng, demak burchak koeffitsiyenti $1$."
+    },
+    {
+     "t": "h",
+     "x": "Urinma vaziyatlari"
+    },
+    {
+     "t": "l",
+     "items": [
+      "$f'(x_0)=0$ — urinma $Ox$ ga parallel.",
+      "$f'(x_0)>0$ — burchak o'tkir, $f'(x_0)<0$ — o'tmas.",
+      "Urinma $y=kx+b$ ga parallel bo'lsa: $f'(x_0)=k$.",
+      "Unga perpendikular bo'lsa: $f'(x_0)\\cdot k=-1$."
+     ]
+    },
+    {
+     "t": "w",
+     "x": "Urinma tenglamasiga $f'(x)$ ni emas, uning $x_0$ nuqtadagi **son qiymatini** qo'ying — urinma to'g'ri chiziq, unda $x^2$ bo'lmaydi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$f(x)=x^2-3x$ ga abssissasi $2$ bo'lgan nuqtada o'tkazilgan urinma tenglamasini tuzing.",
+     "steps": [
+      "$f(2)=-2$, $f'(x)=2x-3$, $f'(2)=1$.",
+      "$y$ uchun: $-2+1\\cdot(x-2)=x-4$."
+     ],
+     "answer": "$y=x-4$"
+    },
+    {
+     "prompt": "$f(x)=x^3$ ga $1$ nuqtada o'tkazilgan urinmaning burchak koeffitsiyentini toping.",
+     "steps": [
+      "$f'(x)=3x^2$, $f'(1)=3$."
+     ],
+     "answer": "$3$"
+    },
+    {
+     "prompt": "$f(x)=x^2+x$ grafigining qaysi nuqtasidagi urinma $y=5x-1$ to'g'ri chiziqqa parallel?",
+     "steps": [
+      "$f'(x)=2x+1$.",
+      "$2x+1=5$, $x=2$.",
+      "$f(2)=6$."
+     ],
+     "answer": "$(2;6)$"
+    },
+    {
+     "prompt": "$f(x)=\\frac{\\sqrt{3}}{2}x^2$ ga abssissasi $1$ bo'lgan nuqtadagi urinma $Ox$ o'qi bilan qanday burchak hosil qiladi?",
+     "steps": [
+      "$f'(x)=\\sqrt{3}x$, $f'(1)=\\sqrt{3}$.",
+      "$\\tg 60^\\circ=\\sqrt{3}$."
+     ],
+     "answer": "$60^\\circ$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$f(x)=2x^2-x$ ga abssissasi $3$ bo'lgan nuqtada o'tkazilgan urinmaning burchak koeffitsiyentini toping.",
+     "options": [
+      "$11$",
+      "$15$",
+      "$12$",
+      "$5$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=4x-1$, $f'(3)=11$."
+    },
+    {
+     "prompt": "$f(x)=x^2$ ga abssissasi $1$ bo'lgan nuqtada o'tkazilgan urinma tenglamasini toping.",
+     "options": [
+      "$y=2x+1$",
+      "$y=2x-1$",
+      "$y=x$",
+      "$y=2x$"
+     ],
+     "answer": 1,
+     "explain": "$f(1)=1$, $f'(1)=2$: $1+2(x-1)=2x-1$."
+    },
+    {
+     "prompt": "$f(x)=x^3-2x$ ga abssissasi $-1$ bo'lgan nuqtada o'tkazilgan urinma tenglamasini toping.",
+     "options": [
+      "$y=x$",
+      "$y=-x+2$",
+      "$y=x+2$",
+      "$y=5x+6$"
+     ],
+     "answer": 2,
+     "explain": "$f(-1)=1$, $f'(-1)=3-2=1$: $1+1\\cdot(x+1)=x+2$."
+    },
+    {
+     "prompt": "$f(x)=x^2-6x+5$ grafigiga abssissasi qanday nuqtada o'tkazilgan urinma $Ox$ o'qiga parallel bo'ladi?",
+     "options": [
+      "$1$",
+      "$5$",
+      "$6$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=2x-6$, $2x-6=0$, $x=3$."
+    },
+    {
+     "prompt": "$f(x)=\\frac{x^2}{2}$ ga abssissasi $1$ bo'lgan nuqtadagi urinma $Ox$ o'qi bilan qanday burchak hosil qiladi?",
+     "options": [
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$135^\\circ$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=x$, $f'(1)=1$, $\\tg 45^\\circ=1$."
+    },
+    {
+     "prompt": "$f(x)=x^2+3x$ grafigining qaysi nuqtasidagi urinma $y=7x+2$ ga parallel? Nuqta abssissasini toping.",
+     "options": [
+      "$5$",
+      "$7$",
+      "$2$",
+      "$\\frac{7}{2}$"
+     ],
+     "answer": 2,
+     "explain": "$f'(x)=2x+3$, $2x+3=7$, $x=2$."
+    },
+    {
+     "prompt": "$f(x)=\\ln x$ ga abssissasi $e$ bo'lgan nuqtada o'tkazilgan urinma qaysi nuqtadan o'tadi?",
+     "options": [
+      "$(0;1)$",
+      "$(0;0)$",
+      "$(1;0)$",
+      "$(e;0)$"
+     ],
+     "answer": 1,
+     "explain": "$f'(e)=\\frac{1}{e}$: $1+\\frac{1}{e}(x-e)=\\frac{x}{e}$ — koordinata boshidan o'tadi."
+    },
+    {
+     "prompt": "$f(x)=x^2+ax$ ga abssissasi $1$ bo'lgan nuqtadagi urinma $y=5x+3$ ga parallel. $a$ ni toping.",
+     "options": [
+      "$5$",
+      "$3$",
+      "$2$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explain": "$f'(x)=2x+a$, $f'(1)=2+a$, $2+a=5$, $a=3$."
+    },
+    {
+     "prompt": "$f(x)=\\frac{1}{x}$ ga abssissasi $1$ bo'lgan nuqtadagi urinma koordinata o'qlari bilan hosil qilgan uchburchak yuzini toping.",
+     "options": [
+      "$1$",
+      "$4$",
+      "$\\frac{1}{2}$",
+      "$2$"
+     ],
+     "answer": 3,
+     "explain": "$f(1)=1$, $f'(1)=-1$: urinma $1-(x-1)=2-x$. O'qlarni $2$ va $2$ da kesadi, yuzi $\\frac{2\\cdot 2}{2}=2$."
+    },
+    {
+     "prompt": "$f(x)=x^3-3x^2$ grafigida urinmasi $Ox$ o'qiga parallel bo'lgan nechta nuqta bor?",
+     "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$3$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=3x^2-6x=3x(x-2)$; $3x(x-2)=0$ ning ildizlari $0$ va $2$."
+    }
+   ]
+  },
+  {
+   "id": "math-101",
+   "n": 101,
+   "title": "Funksiyaning o'sishi va kamayishi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Hosila ishorasi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Oraliqda $f'(x)>0$ bo'lsa, funksiya shu oraliqda **o'sadi**.",
+      "Oraliqda $f'(x)<0$ bo'lsa, funksiya **kamayadi**."
+     ]
+    },
+    {
+     "t": "g",
+     "xr": [
+      -3,
+      3
+     ],
+     "yr": [
+      -4,
+      4
+     ],
+     "lines": [
+      {
+       "x": "$y=x^3-3x$",
+       "pts": [
+        [
+         -2.1,
+         -2.961
+        ],
+        [
+         -2.0,
+         -2.0
+        ],
+        [
+         -1.9,
+         -1.159
+        ],
+        [
+         -1.8,
+         -0.432
+        ],
+        [
+         -1.7,
+         0.187
+        ],
+        [
+         -1.6,
+         0.704
+        ],
+        [
+         -1.5,
+         1.125
+        ],
+        [
+         -1.4,
+         1.456
+        ],
+        [
+         -1.3,
+         1.703
+        ],
+        [
+         -1.2,
+         1.872
+        ],
+        [
+         -1.1,
+         1.969
+        ],
+        [
+         -1.0,
+         2.0
+        ],
+        [
+         -0.9,
+         1.971
+        ],
+        [
+         -0.8,
+         1.888
+        ],
+        [
+         -0.7,
+         1.757
+        ],
+        [
+         -0.6,
+         1.584
+        ],
+        [
+         -0.5,
+         1.375
+        ],
+        [
+         -0.4,
+         1.136
+        ],
+        [
+         -0.3,
+         0.873
+        ],
+        [
+         -0.2,
+         0.592
+        ],
+        [
+         -0.1,
+         0.299
+        ],
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.1,
+         -0.299
+        ],
+        [
+         0.2,
+         -0.592
+        ],
+        [
+         0.3,
+         -0.873
+        ],
+        [
+         0.4,
+         -1.136
+        ],
+        [
+         0.5,
+         -1.375
+        ],
+        [
+         0.6,
+         -1.584
+        ],
+        [
+         0.7,
+         -1.757
+        ],
+        [
+         0.8,
+         -1.888
+        ],
+        [
+         0.9,
+         -1.971
+        ],
+        [
+         1.0,
+         -2.0
+        ],
+        [
+         1.1,
+         -1.969
+        ],
+        [
+         1.2,
+         -1.872
+        ],
+        [
+         1.3,
+         -1.703
+        ],
+        [
+         1.4,
+         -1.456
+        ],
+        [
+         1.5,
+         -1.125
+        ],
+        [
+         1.6,
+         -0.704
+        ],
+        [
+         1.7,
+         -0.187
+        ],
+        [
+         1.8,
+         0.432
+        ],
+        [
+         1.9,
+         1.159
+        ],
+        [
+         2.0,
+         2.0
+        ],
+        [
+         2.1,
+         2.961
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       -1.0,
+       2.0
+      ],
+      [
+       1.0,
+       -2.0
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rasmdagi $x^3-3x$ funksiya $-1$ gacha o'sadi, $-1$ dan $1$ gacha kamayadi, keyin yana o'sadi."
+    },
+    {
+     "t": "h",
+     "x": "Ish tartibi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Aniqlanish sohasini toping.",
+      "$f'(x)$ ni hisoblang.",
+      "$f'(x)=0$ ni yeching va ildizlarni son o'qida belgilang.",
+      "Oraliqlar usuli bilan hosila ishoralarini aniqlang."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Butun sonlar o'qida monoton funksiya"
+    },
+    {
+     "t": "p",
+     "x": "Uchinchi darajali $ax^3+bx^2+cx+d$ ($a>0$) hamma joyda o'sishi uchun hosilasi $3ax^2+2bx+c$ manfiy bo'lmasligi, ya'ni uning diskriminanti $0$ dan katta bo'lmasligi kerak."
+    },
+    {
+     "t": "p",
+     "x": "Oraliq uchlarini (funksiya uzluksiz bo'lsa) javobga qo'shish ham, qo'shmaslik ham mumkin — testda variantlardagi yozuvga qarang."
+    },
+    {
+     "t": "w",
+     "x": "Ikki o'sish oralig'ini har doim ham birlashtirib bo'lmaydi: $-\\frac{1}{x}$ ikkala oraliqda ham o'sadi, lekin $-1$ dagi qiymati $1$, $1$ dagisi esa $-1$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$f(x)=x^2-4x+1$ ning o'sish oralig'ini toping.",
+     "steps": [
+      "$f'(x)=2x-4$.",
+      "$2x-4>0$, $x>2$."
+     ],
+     "answer": "$(2;+\\infty)$"
+    },
+    {
+     "prompt": "$f(x)=x^3-12x$ ning kamayish oralig'ini toping.",
+     "steps": [
+      "$f'(x)=3x^2-12$.",
+      "$3x^2-12<0$, ya'ni $x^2<4$.",
+      "$-2<x<2$."
+     ],
+     "answer": "$(-2;2)$"
+    },
+    {
+     "prompt": "$f(x)=x+\\frac{4}{x}$ ning kamayish oraliqlarini toping.",
+     "steps": [
+      "$f'(x)=1-\\frac{4}{x^2}$; $x$ nolga teng bo'la olmaydi.",
+      "Hosila $-2$ va $2$ orasida, noldan tashqari, manfiy."
+     ],
+     "answer": "$(-2;0)\\cup(0;2)$"
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatlarida $f(x)=x^3+3x^2+ax$ hamma joyda o'sadi?",
+     "steps": [
+      "$f'(x)=3x^2+6x+a$.",
+      "$D\\le 0$ bo'lishi kerak: $36-12a\\le 0$, $a\\ge 3$."
+     ],
+     "answer": "$a\\ge 3$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$f(x)=x^2+6x$ ning o'sish oralig'ini toping.",
+     "options": [
+      "$(-\\infty;-3)$",
+      "$(-3;+\\infty)$",
+      "$(3;+\\infty)$",
+      "$(-6;0)$"
+     ],
+     "answer": 1,
+     "explain": "$f'(x)=2x+6$, $2x+6>0$, $x>-3$."
+    },
+    {
+     "prompt": "$f(x)=5-8x-x^2$ ning kamayish oralig'ini toping.",
+     "options": [
+      "$(-\\infty;-4)$",
+      "$(4;+\\infty)$",
+      "$(-\\infty;4)$",
+      "$(-4;+\\infty)$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=-8-2x$, $-8-2x<0$, $x>-4$."
+    },
+    {
+     "prompt": "$f(x)=x^3-27x$ ning kamayish oralig'ini toping.",
+     "options": [
+      "$(-\\infty;-3)$",
+      "$(3;+\\infty)$",
+      "$(-3;3)$",
+      "$(-9;9)$"
+     ],
+     "answer": 2,
+     "explain": "$f'(x)=3x^2-27$, $3x^2-27<0$, $-3<x<3$."
+    },
+    {
+     "prompt": "$f(x)=2x^3-3x^2-12x$ ning o'sish oraliqlarini toping.",
+     "options": [
+      "$(-1;2)$",
+      "$(-\\infty;-1)\\cup(2;+\\infty)$",
+      "$(-\\infty;-2)\\cup(1;+\\infty)$",
+      "$(2;+\\infty)$"
+     ],
+     "answer": 1,
+     "explain": "$f'(x)=6x^2-6x-12=6(x+1)(x-2)$, u $(-\\infty;-1)\\cup(2;+\\infty)$ da musbat."
+    },
+    {
+     "prompt": "$f(x)=x^4-2x^2$ ning kamayish oraliqlarini toping.",
+     "options": [
+      "$(-1;0)\\cup(1;+\\infty)$",
+      "$(-1;1)$",
+      "$(-\\infty;0)$",
+      "$(-\\infty;-1)\\cup(0;1)$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=4x(x-1)(x+1)$; $4x(x-1)(x+1)<0$ ni oraliqlar usuli bilan yechamiz."
+    },
+    {
+     "prompt": "Qaysi funksiya butun sonlar o'qida o'sadi?",
+     "options": [
+      "$x^3+x$",
+      "$x^2+x$",
+      "$x^3-x$",
+      "$5-2x$"
+     ],
+     "answer": 0,
+     "explain": "$(x^3+x)'=3x^2+1$ — hamma joyda musbat."
+    },
+    {
+     "prompt": "$f(x)=\\frac{x}{x^2+1}$ ning o'sish oralig'ini toping.",
+     "options": [
+      "$(-\\infty;-1)$",
+      "$(1;+\\infty)$",
+      "$(-1;1)$",
+      "$(-\\infty;1)$"
+     ],
+     "answer": 2,
+     "explain": "$f'(x)=\\frac{1-x^2}{(x^2+1)^2}$, $1-x^2>0$, $-1<x<1$."
+    },
+    {
+     "prompt": "$f(x)=xe^x$ ning kamayish oralig'ini toping.",
+     "options": [
+      "$(-\\infty;-1)$",
+      "$(-1;+\\infty)$",
+      "$(-\\infty;0)$",
+      "$(-\\infty;1)$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=(x+1)e^x$, $e^x$ har doim musbat, demak $x+1<0$."
+    },
+    {
+     "prompt": "$f(x)=x-\\ln x$ ning o'sish oralig'ini toping.",
+     "options": [
+      "$(0;1)$",
+      "$(0;+\\infty)$",
+      "$(-\\infty;0)\\cup(1;+\\infty)$",
+      "$(1;+\\infty)$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=1-\\frac{1}{x}$, aniqlanish sohasi musbat sonlar, hosila $1$ dan keyin musbat."
+    },
+    {
+     "prompt": "$f(x)=x^3-6x^2+ax$ butun sonlar o'qida o'sishi uchun $a$ ning eng kichik butun qiymatini toping.",
+     "options": [
+      "$6$",
+      "$12$",
+      "$9$",
+      "$36$"
+     ],
+     "answer": 1,
+     "explain": "$f'(x)=3x^2-12x+a$, $D\\le 0$: $144-12a\\le 0$, $a\\ge 12$."
+    }
+   ]
+  },
+  {
+   "id": "math-102",
+   "n": 102,
+   "title": "Funksiyaning ekstremumlari",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ekstremum nuqtalar"
+    },
+    {
+     "t": "p",
+     "x": "**Maksimum nuqtasi** — funksiya qiymati atrofidagi nuqtalarnikidan katta bo'lgan nuqta, **minimum nuqtasi** — kichik bo'lgan nuqta. Ikkalasi birga — ekstremum nuqtalar."
+    },
+    {
+     "t": "h",
+     "x": "Topish tartibi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "$f'(x)$ ni topamiz va $f'(x)=0$ ni yechamiz. Ildizlar — **statsionar** nuqtalar. Hosila mavjud bo'lmagan nuqtalarni ham olamiz.",
+      "Hosila ishorasi **plyusdan minusga** almashsa — maksimum.",
+      "**Minusdan plyusga** almashsa — minimum.",
+      "Ishora almashmasa — ekstremum yo'q."
+     ]
+    },
+    {
+     "t": "g",
+     "xr": [
+      -3,
+      3
+     ],
+     "yr": [
+      -4,
+      4
+     ],
+     "lines": [
+      {
+       "x": "$y=x^3-3x$",
+       "pts": [
+        [
+         -2.1,
+         -2.961
+        ],
+        [
+         -2.0,
+         -2.0
+        ],
+        [
+         -1.9,
+         -1.159
+        ],
+        [
+         -1.8,
+         -0.432
+        ],
+        [
+         -1.7,
+         0.187
+        ],
+        [
+         -1.6,
+         0.704
+        ],
+        [
+         -1.5,
+         1.125
+        ],
+        [
+         -1.4,
+         1.456
+        ],
+        [
+         -1.3,
+         1.703
+        ],
+        [
+         -1.2,
+         1.872
+        ],
+        [
+         -1.1,
+         1.969
+        ],
+        [
+         -1.0,
+         2.0
+        ],
+        [
+         -0.9,
+         1.971
+        ],
+        [
+         -0.8,
+         1.888
+        ],
+        [
+         -0.7,
+         1.757
+        ],
+        [
+         -0.6,
+         1.584
+        ],
+        [
+         -0.5,
+         1.375
+        ],
+        [
+         -0.4,
+         1.136
+        ],
+        [
+         -0.3,
+         0.873
+        ],
+        [
+         -0.2,
+         0.592
+        ],
+        [
+         -0.1,
+         0.299
+        ],
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.1,
+         -0.299
+        ],
+        [
+         0.2,
+         -0.592
+        ],
+        [
+         0.3,
+         -0.873
+        ],
+        [
+         0.4,
+         -1.136
+        ],
+        [
+         0.5,
+         -1.375
+        ],
+        [
+         0.6,
+         -1.584
+        ],
+        [
+         0.7,
+         -1.757
+        ],
+        [
+         0.8,
+         -1.888
+        ],
+        [
+         0.9,
+         -1.971
+        ],
+        [
+         1.0,
+         -2.0
+        ],
+        [
+         1.1,
+         -1.969
+        ],
+        [
+         1.2,
+         -1.872
+        ],
+        [
+         1.3,
+         -1.703
+        ],
+        [
+         1.4,
+         -1.456
+        ],
+        [
+         1.5,
+         -1.125
+        ],
+        [
+         1.6,
+         -0.704
+        ],
+        [
+         1.7,
+         -0.187
+        ],
+        [
+         1.8,
+         0.432
+        ],
+        [
+         1.9,
+         1.159
+        ],
+        [
+         2.0,
+         2.0
+        ],
+        [
+         2.1,
+         2.961
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       -1.0,
+       2.0
+      ],
+      [
+       1.0,
+       -2.0
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Ikkinchi hosila yordamida"
+    },
+    {
+     "t": "p",
+     "x": "$f'(x_0)=0$ bo'lsa: $f''(x_0)<0$ — maksimum, $f''(x_0)>0$ — minimum."
+    },
+    {
+     "t": "h",
+     "x": "Nuqta va qiymat"
+    },
+    {
+     "t": "p",
+     "x": "Maksimum **nuqtasi** — $x_0$, funksiyaning **maksimumi** — $f(x_0)$. $x^3-3x$ da maksimum nuqtasi $-1$, maksimumi $2$. Savolda qaysi biri so'ralganiga qarang."
+    },
+    {
+     "t": "w",
+     "x": "$f'(x_0)=0$ ekstremum bo'lishi uchun yetarli emas: $x^3$ ning hosilasi $0$ nuqtada nol, lekin ishorasi almashmaydi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$f(x)=x^3-3x^2$ ning ekstremum nuqtalarini toping.",
+     "steps": [
+      "$f'(x)=3x^2-6x=3x(x-2)$.",
+      "$3x(x-2)=0$: $x=0$ va $x=2$.",
+      "$0$ da ishora plyusdan minusga — maksimum, $2$ da minusdan plyusga — minimum."
+     ],
+     "answer": "$0$ — maksimum, $2$ — minimum"
+    },
+    {
+     "prompt": "$f(x)=x^2-10x+4$ ning minimumini toping.",
+     "steps": [
+      "$f'(x)=2x-10$, $2x-10=0$, $x=5$.",
+      "$f(5)=25-50+4=-21$."
+     ],
+     "answer": "$-21$"
+    },
+    {
+     "prompt": "$f(x)=x^4$ uchun $0$ nuqta ekstremummi?",
+     "steps": [
+      "$f'(x)=4x^3$, $f'(0)=0$.",
+      "Hosila $0$ gacha manfiy, keyin musbat — minimum nuqtasi."
+     ],
+     "answer": "Ha, minimum nuqtasi"
+    },
+    {
+     "prompt": "$f(x)=x+\\frac{9}{x}$ ning maksimum nuqtasini toping.",
+     "steps": [
+      "$f'(x)=1-\\frac{9}{x^2}$.",
+      "$1-\\frac{9}{x^2}=0$: $x=-3$ va $x=3$.",
+      "$-3$ da ishora plyusdan minusga almashadi."
+     ],
+     "answer": "$-3$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$f(x)=x^2-8x+10$ ning minimum nuqtasini toping.",
+     "options": [
+      "$-6$",
+      "$4$",
+      "$8$",
+      "$10$"
+     ],
+     "answer": 1,
+     "explain": "$f'(x)=2x-8$, $2x-8=0$, $x=4$."
+    },
+    {
+     "prompt": "$f(x)=x^3-12x+5$ ning maksimum nuqtasini toping.",
+     "options": [
+      "$2$",
+      "$21$",
+      "$-2$",
+      "$0$"
+     ],
+     "answer": 2,
+     "explain": "$f'(x)=3x^2-12$ ning ildizlari $-2$ va $2$. $-2$ da ishora plyusdan minusga almashadi."
+    },
+    {
+     "prompt": "$f(x)=x^3-3x+4$ ning maksimumini toping.",
+     "options": [
+      "$-1$",
+      "$2$",
+      "$6$",
+      "$4$"
+     ],
+     "answer": 2,
+     "explain": "Maksimum nuqtasi $-1$: $f(-1)=-1+3+4=6$."
+    },
+    {
+     "prompt": "$f(x)=x^3+6x$ ning nechta ekstremum nuqtasi bor?",
+     "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$0$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=3x^2+6$ hech qachon nolga teng emas — funksiya o'sadi."
+    },
+    {
+     "prompt": "$f(x)=x^4-8x^2$ ning nechta ekstremum nuqtasi bor?",
+     "options": [
+      "$3$",
+      "$1$",
+      "$2$",
+      "$4$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=4x^3-16x=4x(x-2)(x+2)$ — uchta ildiz, har birida ishora almashadi."
+    },
+    {
+     "prompt": "$f(x)=2x^3-9x^2+12x$ ning minimumini toping.",
+     "options": [
+      "$5$",
+      "$2$",
+      "$1$",
+      "$4$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=6(x-1)(x-2)$, minimum nuqtasi $2$: $f(2)=16-36+24=4$."
+    },
+    {
+     "prompt": "$f(x)=x^3-6x^2+9x$ ning ekstremum nuqtalari yig'indisini toping.",
+     "options": [
+      "$4$",
+      "$3$",
+      "$6$",
+      "$9$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=3x^2-12x+9$, ildizlari $1$ va $3$."
+    },
+    {
+     "prompt": "$f(x)=xe^{-x}$ ning maksimum nuqtasini toping.",
+     "options": [
+      "$-1$",
+      "$1$",
+      "$0$",
+      "$e$"
+     ],
+     "answer": 1,
+     "explain": "$f'(x)=(1-x)e^{-x}$, $1$ da ishora plyusdan minusga almashadi."
+    },
+    {
+     "prompt": "$f(x)=x^3+ax^2$ ning ekstremum nuqtalaridan biri $4$. $a$ ni toping.",
+     "options": [
+      "$6$",
+      "$-4$",
+      "$-12$",
+      "$-6$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=3x^2+2ax$, $f'(4)=48+8a$, $48+8a=0$, $a=-6$."
+    },
+    {
+     "prompt": "Hosilasi $f'(x)=(x-1)(x-3)^2$ bo'lgan funksiyaning nechta ekstremum nuqtasi bor?",
+     "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$3$"
+     ],
+     "answer": 2,
+     "explain": "$1$ da hosila ishorasi almashadi. $3$ da kvadrat turibdi, ishora almashmaydi."
+    }
+   ]
+  },
+  {
+   "id": "math-103",
+   "n": 103,
+   "title": "Hosilaning funksiya grafiklarini yasashda qo'llanilishi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Tekshirish rejasi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Aniqlanish sohasi va juft-toqligi.",
+      "O'qlar bilan kesishish nuqtalari.",
+      "Hosila, statsionar nuqtalar, o'sish va kamayish oraliqlari.",
+      "Ekstremum qiymatlari.",
+      "Nuqtalarni belgilab, silliq chiziq bilan tutashtirish."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Namuna"
+    },
+    {
+     "t": "p",
+     "x": "$f(x)=x^3-3x^2$. $f(0)=0$ va $f(3)=0$ — $Ox$ bilan umumiy nuqtalar. $f'(x)=3x(x-2)$: $0$ da maksimum, $2$ da minimum, $f(2)=-4$."
+    },
+    {
+     "t": "g",
+     "xr": [
+      -2,
+      4
+     ],
+     "yr": [
+      -5,
+      3
+     ],
+     "lines": [
+      {
+       "x": "$y=x^3-3x^2$",
+       "pts": [
+        [
+         -1.1,
+         -4.961
+        ],
+        [
+         -1.0,
+         -4.0
+        ],
+        [
+         -0.9,
+         -3.159
+        ],
+        [
+         -0.8,
+         -2.432
+        ],
+        [
+         -0.7,
+         -1.813
+        ],
+        [
+         -0.6,
+         -1.296
+        ],
+        [
+         -0.5,
+         -0.875
+        ],
+        [
+         -0.4,
+         -0.544
+        ],
+        [
+         -0.3,
+         -0.297
+        ],
+        [
+         -0.2,
+         -0.128
+        ],
+        [
+         -0.1,
+         -0.031
+        ],
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.1,
+         -0.029
+        ],
+        [
+         0.2,
+         -0.112
+        ],
+        [
+         0.3,
+         -0.243
+        ],
+        [
+         0.4,
+         -0.416
+        ],
+        [
+         0.5,
+         -0.625
+        ],
+        [
+         0.6,
+         -0.864
+        ],
+        [
+         0.7,
+         -1.127
+        ],
+        [
+         0.8,
+         -1.408
+        ],
+        [
+         0.9,
+         -1.701
+        ],
+        [
+         1.0,
+         -2.0
+        ],
+        [
+         1.1,
+         -2.299
+        ],
+        [
+         1.2,
+         -2.592
+        ],
+        [
+         1.3,
+         -2.873
+        ],
+        [
+         1.4,
+         -3.136
+        ],
+        [
+         1.5,
+         -3.375
+        ],
+        [
+         1.6,
+         -3.584
+        ],
+        [
+         1.7,
+         -3.757
+        ],
+        [
+         1.8,
+         -3.888
+        ],
+        [
+         1.9,
+         -3.971
+        ],
+        [
+         2.0,
+         -4.0
+        ],
+        [
+         2.1,
+         -3.969
+        ],
+        [
+         2.2,
+         -3.872
+        ],
+        [
+         2.3,
+         -3.703
+        ],
+        [
+         2.4,
+         -3.456
+        ],
+        [
+         2.5,
+         -3.125
+        ],
+        [
+         2.6,
+         -2.704
+        ],
+        [
+         2.7,
+         -2.187
+        ],
+        [
+         2.8,
+         -1.568
+        ],
+        [
+         2.9,
+         -0.841
+        ],
+        [
+         3.0,
+         0.0
+        ],
+        [
+         3.1,
+         0.961
+        ],
+        [
+         3.2,
+         2.048
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       2.0,
+       -4.0
+      ],
+      [
+       3.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Tenglama ildizlari soni"
+    },
+    {
+     "t": "p",
+     "x": "$f(x)=a$ tenglama ildizlari soni — grafikning $y=a$ gorizontal chiziq bilan kesishish nuqtalari soni. Yuqoridagi grafik uchun: $-4<a<0$ da uchta, $a=0$ yoki $a=-4$ da ikkita, qolganlarida bitta ildiz."
+    },
+    {
+     "t": "h",
+     "x": "Hosila grafigini o'qish"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Hosila grafigi $Ox$ dan yuqorida — funksiya o'sadi, pastda — kamayadi.",
+      "Hosila grafigi $Ox$ ni kesib o'tgan nuqta — ekstremum."
+     ]
+    },
+    {
+     "t": "w",
+     "x": "Rasmda **funksiya** grafigi berilganmi yoki **hosila** grafigimi — avval shuni aniqlang. Hosila grafigining tepaligi funksiyaning maksimumi emas."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$f(x)=x^4-2x^2$ ni tekshiring.",
+     "steps": [
+      "Juft, $f(0)=0$.",
+      "$f'(x)=4x(x-1)(x+1)$: $0$ — maksimum, $-1$ va $1$ — minimum nuqtalari.",
+      "$f(1)=-1$ va $f(-1)=-1$."
+     ],
+     "answer": "Maksimumi $0$, minimumi $-1$"
+    },
+    {
+     "prompt": "$x^3-3x=1$ tenglamaning nechta ildizi bor?",
+     "steps": [
+      "$f(x)=x^3-3x$ ning maksimumi $f(-1)=2$, minimumi $f(1)=-2$.",
+      "$1$ soni $-2$ va $2$ orasida — chiziq grafikni uch marta kesadi."
+     ],
+     "answer": "$3$ ta"
+    },
+    {
+     "prompt": "$f(x)=x^2-4x+3$ grafigi qaysi choraklardan o'tmaydi?",
+     "steps": [
+      "Minimum: $f(2)=-1$. Nollari $1$ va $3$, $f(0)=3$.",
+      "$x$ manfiy bo'lsa, qiymat musbat."
+     ],
+     "answer": "III chorakdan"
+    },
+    {
+     "prompt": "Hosila grafigi $Ox$ ni $-2$ da pastdan yuqoriga, $5$ da yuqoridan pastga kesadi. Funksiyaning ekstremumlarini toping.",
+     "steps": [
+      "$-2$ da ishora minusdan plyusga — minimum.",
+      "$5$ da plyusdan minusga — maksimum."
+     ],
+     "answer": "$-2$ — minimum, $5$ — maksimum nuqtasi"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$x^3-3x=0$ tenglamaning nechta ildizi bor?",
+     "options": [
+      "$0$",
+      "$1$",
+      "$3$",
+      "$2$"
+     ],
+     "answer": 2,
+     "explain": "$f(x)=x^3-3x$ ning maksimumi $2$, minimumi $-2$. $0$ ular orasida."
+    },
+    {
+     "prompt": "$x^3-3x=5$ tenglamaning nechta ildizi bor?",
+     "options": [
+      "$0$",
+      "$2$",
+      "$3$",
+      "$1$"
+     ],
+     "answer": 3,
+     "explain": "Maksimumi $2$, $5$ undan katta — bitta kesishish."
+    },
+    {
+     "prompt": "$x^3-12x=a$ tenglama uchta ildizga ega bo'ladigan $a$ ning nechta butun qiymati bor?",
+     "options": [
+      "$16$",
+      "$32$",
+      "$33$",
+      "$31$"
+     ],
+     "answer": 3,
+     "explain": "$f(x)=x^3-12x$ uchun $f(-2)=16$, $f(2)=-16$. $a$ soni $-16$ va $16$ orasida qat'iy: $31$ ta butun son."
+    },
+    {
+     "prompt": "$f(x)=x^3-3x^2+1$ grafigining minimum nuqtasi koordinatalarini toping.",
+     "options": [
+      "$(0;1)$",
+      "$(2;1)$",
+      "$(2;-3)$",
+      "$(1;-1)$"
+     ],
+     "answer": 2,
+     "explain": "$f'(x)=3x(x-2)$, minimum $2$ da: $f(2)=8-12+1=-3$."
+    },
+    {
+     "prompt": "$f(x)=x^4-2x^2+3$ grafigi $Ox$ o'qini nechta nuqtada kesadi?",
+     "options": [
+      "$1$",
+      "$2$",
+      "$0$",
+      "$4$"
+     ],
+     "answer": 2,
+     "explain": "Minimum qiymati $f(1)=1-2+3=2$ — musbat, grafik $Ox$ dan yuqorida."
+    },
+    {
+     "prompt": "$x^4-2x^2=-1$ tenglamaning nechta ildizi bor?",
+     "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$4$"
+     ],
+     "answer": 0,
+     "explain": "$f(x)=x^4-2x^2$ ning eng kichik qiymati $f(1)=-1$, u $-1$ va $1$ nuqtalarda."
+    },
+    {
+     "prompt": "Hosilasi $f'(x)=(x+1)(x-4)$ bo'lgan funksiya qaysi oraliqda kamayadi?",
+     "options": [
+      "$(-4;1)$",
+      "$(-1;4)$",
+      "$(-\\infty;-1)$",
+      "$(4;+\\infty)$"
+     ],
+     "answer": 1,
+     "explain": "$(x+1)(x-4)<0$, demak $-1<x<4$."
+    },
+    {
+     "prompt": "$f(x)=ax^3+bx$ grafigi $(1;-2)$ nuqtada minimumga ega. $a$ ni toping.",
+     "options": [
+      "$1$",
+      "$-1$",
+      "$2$",
+      "$3$"
+     ],
+     "answer": 0,
+     "explain": "$f(1)=a+b$, $f'(1)=3a+b$. $a+b=-2$ va $3a+b=0$, bundan $2a=2$, $a=1$."
+    },
+    {
+     "prompt": "$f(x)=\\frac{x^2+1}{x}$ ning musbat $x$ lardagi eng kichik qiymatini toping.",
+     "options": [
+      "$1$",
+      "$0$",
+      "$-2$",
+      "$2$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=1-\\frac{1}{x^2}$, musbat ildizi $1$: $f(1)=2$."
+    },
+    {
+     "prompt": "$f(x)=(x-1)^2(x+2)$ grafigi $Ox$ o'qi bilan nechta umumiy nuqtaga ega?",
+     "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$0$"
+     ],
+     "answer": 1,
+     "explain": "$(x-1)^2(x+2)=0$: $x=1$ (urinadi) va $x=-2$ (kesib o'tadi)."
+    }
+   ]
+  },
+  {
+   "id": "math-104",
+   "n": 104,
+   "title": "Funksiyaning eng katta va eng kichik qiymati",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Kesmada"
+    },
+    {
+     "t": "p",
+     "x": "$[a;b]$ kesmada uzluksiz funksiya eng katta va eng kichik qiymatiga yo **kesma uchlarida**, yo **statsionar nuqtalarda** erishadi."
+    },
+    {
+     "t": "l",
+     "items": [
+      "$f'(x)=0$ ni yechamiz va faqat $[a;b]$ ga tushgan ildizlarni olamiz.",
+      "$f(a)$, $f(b)$ va shu nuqtalardagi qiymatlarni hisoblaymiz.",
+      "Ulardan eng kattasi va eng kichigini tanlaymiz."
+     ]
+    },
+    {
+     "t": "g",
+     "xr": [
+      -3,
+      3
+     ],
+     "yr": [
+      -3,
+      3
+     ],
+     "lines": [
+      {
+       "x": "$y=x^3-3x$",
+       "pts": [
+        [
+         -2.1,
+         -2.961
+        ],
+        [
+         -2.0,
+         -2.0
+        ],
+        [
+         -1.9,
+         -1.159
+        ],
+        [
+         -1.8,
+         -0.432
+        ],
+        [
+         -1.7,
+         0.187
+        ],
+        [
+         -1.6,
+         0.704
+        ],
+        [
+         -1.5,
+         1.125
+        ],
+        [
+         -1.4,
+         1.456
+        ],
+        [
+         -1.3,
+         1.703
+        ],
+        [
+         -1.2,
+         1.872
+        ],
+        [
+         -1.1,
+         1.969
+        ],
+        [
+         -1.0,
+         2.0
+        ],
+        [
+         -0.9,
+         1.971
+        ],
+        [
+         -0.8,
+         1.888
+        ],
+        [
+         -0.7,
+         1.757
+        ],
+        [
+         -0.6,
+         1.584
+        ],
+        [
+         -0.5,
+         1.375
+        ],
+        [
+         -0.4,
+         1.136
+        ],
+        [
+         -0.3,
+         0.873
+        ],
+        [
+         -0.2,
+         0.592
+        ],
+        [
+         -0.1,
+         0.299
+        ],
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.1,
+         -0.299
+        ],
+        [
+         0.2,
+         -0.592
+        ],
+        [
+         0.3,
+         -0.873
+        ],
+        [
+         0.4,
+         -1.136
+        ],
+        [
+         0.5,
+         -1.375
+        ],
+        [
+         0.6,
+         -1.584
+        ],
+        [
+         0.7,
+         -1.757
+        ],
+        [
+         0.8,
+         -1.888
+        ],
+        [
+         0.9,
+         -1.971
+        ],
+        [
+         1.0,
+         -2.0
+        ],
+        [
+         1.1,
+         -1.969
+        ],
+        [
+         1.2,
+         -1.872
+        ],
+        [
+         1.3,
+         -1.703
+        ],
+        [
+         1.4,
+         -1.456
+        ],
+        [
+         1.5,
+         -1.125
+        ],
+        [
+         1.6,
+         -0.704
+        ],
+        [
+         1.7,
+         -0.187
+        ],
+        [
+         1.8,
+         0.432
+        ],
+        [
+         1.9,
+         1.159
+        ],
+        [
+         2.0,
+         2.0
+        ],
+        [
+         2.1,
+         2.961
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       -1.0,
+       2.0
+      ],
+      [
+       1.0,
+       -2.0
+      ],
+      [
+       2.0,
+       2.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rasmdagi $x^3-3x$ uchun $[0;2]$ kesmada: $0$ da $0$, $1$ da $-2$, $2$ da $2$. Eng kattasi $2$, eng kichigi $-2$."
+    },
+    {
+     "t": "h",
+     "x": "Matnli masalalar"
+    },
+    {
+     "t": "p",
+     "x": "Izlanayotgan kattalikni bitta o'zgaruvchi orqali yozamiz, hosilasini nolga tenglaymiz. Tayyor natijalar:"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Yig'indisi berilgan ikki musbat sonning ko'paytmasi sonlar **teng** bo'lganda eng katta.",
+      "Ko'paytmasi berilgan ikki musbat sonning yig'indisi sonlar **teng** bo'lganda eng kichik.",
+      "Perimetri berilgan to'g'ri to'rtburchaklar ichida yuzi eng kattasi — **kvadrat**."
+     ]
+    },
+    {
+     "t": "w",
+     "x": "Kesmaga kirmagan statsionar nuqtadagi qiymatni solishtirmang. Va ekstremum qiymatni topib to'xtamang — uchlarni ham hisoblang."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$f(x)=x^2-4x+1$ ning $[0;5]$ kesmadagi eng katta va eng kichik qiymatini toping.",
+     "steps": [
+      "$f'(x)=2x-4$, $2x-4=0$, $x=2$ — kesmada.",
+      "$f(0)=1$, $f(2)=-3$, $f(5)=6$."
+     ],
+     "answer": "$6$ va $-3$"
+    },
+    {
+     "prompt": "$f(x)=x^3-12x$ ning $[0;3]$ kesmadagi eng katta qiymatini toping.",
+     "steps": [
+      "$f'(x)=3x^2-12$; $3x^2-12=0$ ning kesmadagi ildizi $2$.",
+      "$f(0)=0$, $f(2)=-16$, $f(3)=-9$."
+     ],
+     "answer": "$0$"
+    },
+    {
+     "prompt": "$12$ sonini ko'paytmasi eng katta bo'ladigan ikki qo'shiluvchiga ajrating.",
+     "steps": [
+      "Birinchisi $x$, ikkinchisi $12-x$. $f(x)=x(12-x)$.",
+      "$f'(x)=12-2x$, $12-2x=0$, $x=6$."
+     ],
+     "answer": "$6$ va $6$"
+    },
+    {
+     "prompt": "$f(x)=x+\\frac{16}{x}$ ning musbat $x$ lardagi eng kichik qiymatini toping.",
+     "steps": [
+      "$f'(x)=1-\\frac{16}{x^2}$, musbat ildizi $4$.",
+      "$f(4)=4+4=8$."
+     ],
+     "answer": "$8$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$f(x)=x^2-6x+2$ ning $[1;4]$ kesmadagi eng kichik qiymatini toping.",
+     "options": [
+      "$-3$",
+      "$-6$",
+      "$2$",
+      "$-7$"
+     ],
+     "answer": 3,
+     "explain": "$f'(x)=2x-6$, $x=3$ kesmada. $f(1)=-3$, $f(3)=-7$, $f(4)=-6$."
+    },
+    {
+     "prompt": "$f(x)=x^3-3x^2$ ning $[1;4]$ kesmadagi eng katta qiymatini toping.",
+     "options": [
+      "$16$",
+      "$0$",
+      "$-2$",
+      "$4$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=3x(x-2)$. $f(1)=-2$, $f(2)=-4$, $f(4)=64-48=16$."
+    },
+    {
+     "prompt": "$f(x)=x^4-2x^2+3$ ning $[-2;1]$ kesmadagi eng katta va eng kichik qiymatlari yig'indisini toping.",
+     "options": [
+      "$5$",
+      "$13$",
+      "$14$",
+      "$11$"
+     ],
+     "answer": 1,
+     "explain": "$f(-2)=11$, $f(-1)=2$, $f(0)=3$, $f(1)=2$: $11+2=13$."
+    },
+    {
+     "prompt": "$f(x)=5-2x$ ning $[-1;3]$ kesmadagi eng katta qiymatini toping.",
+     "options": [
+      "$-1$",
+      "$7$",
+      "$5$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explain": "$f'(x)=-2$ — funksiya kamayadi, eng kattasi chap uchda: $f(-1)=7$."
+    },
+    {
+     "prompt": "$f(x)=x+\\frac{9}{x}$ ning $[1;9]$ kesmadagi eng kichik qiymatini toping.",
+     "options": [
+      "$6$",
+      "$10$",
+      "$3$",
+      "$9$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=1-\\frac{9}{x^2}$, musbat ildizi $3$. $f(1)=10$, $f(3)=6$, $f(9)=10$."
+    },
+    {
+     "prompt": "$f(x)=2\\cos x+x$ ning $\\left[0;\\frac{\\pi}{2}\\right]$ kesmadagi eng katta qiymatini toping.",
+     "options": [
+      "$2$",
+      "$\\frac{\\pi}{2}$",
+      "$\\sqrt{3}+\\frac{\\pi}{6}$",
+      "$1+\\frac{\\pi}{3}$"
+     ],
+     "answer": 2,
+     "explain": "$f'(x)=1-2\\sin x$, kesmadagi ildizi $\\frac{\\pi}{6}$. $f\\left(\\frac{\\pi}{6}\\right)=\\sqrt{3}+\\frac{\\pi}{6}$, $f(0)=2$, $f\\left(\\frac{\\pi}{2}\\right)=\\frac{\\pi}{2}$."
+    },
+    {
+     "prompt": "Yig'indisi $20$ bo'lgan ikki musbat son ko'paytmasining eng katta qiymatini toping.",
+     "options": [
+      "$96$",
+      "$100$",
+      "$75$",
+      "$400$"
+     ],
+     "answer": 1,
+     "explain": "$f(x)=x(20-x)$, $f'(x)=20-2x$, $x=10$: $f(10)=100$."
+    },
+    {
+     "prompt": "Perimetri $36$ sm bo'lgan to'g'ri to'rtburchak yuzining eng katta qiymatini toping (sm$^2$).",
+     "options": [
+      "$72$",
+      "$80$",
+      "$324$",
+      "$81$"
+     ],
+     "answer": 3,
+     "explain": "Tomonlari $x$ va $18-x$: $f(x)=x(18-x)$, $x=9$ da eng katta, $f(9)=81$."
+    },
+    {
+     "prompt": "Tomoni $12$ sm bo'lgan kvadrat tunukaning burchaklaridan bir xil kvadratlar qirqib, ochiq quti yasaldi. Quti hajmi eng katta bo'lishi uchun qirqilgan kvadrat tomoni necha sm bo'lishi kerak?",
+     "options": [
+      "$3$",
+      "$4$",
+      "$2$",
+      "$1$"
+     ],
+     "answer": 2,
+     "explain": "$f(x)=x(12-2x)^2$, $f'(x)=(12-2x)(12-6x)$. $6$ da hajm nol, ikkinchi ildizi $2$."
+    },
+    {
+     "prompt": "$f(x)=x^2+ax+5$ ning eng kichik qiymatiga $3$ nuqtada erishiladi. Shu qiymatni toping.",
+     "options": [
+      "$-4$",
+      "$5$",
+      "$-6$",
+      "$3$"
+     ],
+     "answer": 0,
+     "explain": "$f'(x)=2x+a$, $f'(3)=6+a$, $6+a=0$, $a=-6$. $9-18+5=-4$."
+    }
+   ]
+  },
+  {
+   "id": "math-105",
+   "n": 105,
+   "title": "Boshlang'ich funksiya",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ta'rif"
+    },
+    {
+     "t": "p",
+     "x": "$F'(x)=f(x)$ bo'lsa, $F(x)$ — $f(x)$ ning **boshlang'ich funksiyasi**. Bu — differensiallashga teskari amal."
+    },
+    {
+     "t": "p",
+     "x": "Boshlang'ich funksiya bitta emas: $x^2$, $x^2+1$, $x^2-7$ ning hosilasi bir xil, $2x$. Shuning uchun $F(x)+C$ yozamiz, $C$ — ixtiyoriy son."
+    },
+    {
+     "t": "h",
+     "x": "Jadval"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Funksiya",
+      "Boshlang'ich funksiyasi"
+     ],
+     "rows": [
+      [
+       "$k$",
+       "$kx+C$"
+      ],
+      [
+       "$x^n$, $n\\ne -1$",
+       "$\\frac{x^{n+1}}{n+1}+C$"
+      ],
+      [
+       "$\\frac{1}{x}$",
+       "$\\ln|x|+C$"
+      ],
+      [
+       "$e^x$",
+       "$e^x+C$"
+      ],
+      [
+       "$a^x$",
+       "$\\frac{a^x}{\\ln a}+C$"
+      ],
+      [
+       "$\\sin x$",
+       "$-\\cos x+C$"
+      ],
+      [
+       "$\\cos x$",
+       "$\\sin x+C$"
+      ],
+      [
+       "$\\frac{1}{\\cos^2 x}$",
+       "$\\tg x+C$"
+      ],
+      [
+       "$\\frac{1}{\\sin^2 x}$",
+       "$-\\ctg x+C$"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Qoidalar"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Yig'indi hadma-had integrallanadi, sonli ko'paytuvchi oldinga chiqadi.",
+      "Ichida $kx+b$ bo'lsa, natija $k$ ga **bo'linadi**: $\\cos 3x$ uchun $\\frac{1}{3}\\sin 3x+C$."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Berilgan nuqtadan o'tuvchi boshlang'ich funksiya"
+    },
+    {
+     "t": "p",
+     "x": "Avval $F(x)+C$ ni topamiz, keyin nuqta koordinatalarini qo'yib, $C$ ni aniqlaymiz."
+    },
+    {
+     "t": "w",
+     "x": "Sinus va kosinusda ishorani adashtirmang: $(-\\cos x)'=\\sin x$, shuning uchun $\\sin x$ ning boshlang'ich funksiyasi **minus** kosinus."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$f(x)=6x^2-4x+3$ ning boshlang'ich funksiyalarini toping.",
+     "steps": [
+      "Hadma-had: $\\frac{6x^3}{3}-\\frac{4x^2}{2}+3x$.",
+      "Tekshiramiz: $(2x^3-2x^2+3x)'=6x^2-4x+3$."
+     ],
+     "answer": "$2x^3-2x^2+3x+C$"
+    },
+    {
+     "prompt": "$f(x)=2x$ ning $(3;5)$ nuqtadan o'tuvchi boshlang'ich funksiyasini toping.",
+     "steps": [
+      "$F(x)$ ning ko'rinishi $x^2+C$.",
+      "$9+C=5$, $C=-4$."
+     ],
+     "answer": "$x^2-4$"
+    },
+    {
+     "prompt": "$f(x)=(2x+1)^3$ ning boshlang'ich funksiyalarini toping.",
+     "steps": [
+      "Daraja bittaga oshadi, $4$ ga va ichki koeffitsiyent $2$ ga bo'lamiz: $\\frac{(2x+1)^4}{4\\cdot 2}$.",
+      "Tekshiramiz: $\\left(\\frac{(2x+1)^4}{8}\\right)'=(2x+1)^3$."
+     ],
+     "answer": "$\\frac{(2x+1)^4}{8}+C$"
+    },
+    {
+     "prompt": "$f(x)=e^{2x}+\\frac{3}{x}$ ning boshlang'ich funksiyalarini toping.",
+     "steps": [
+      "$\\left(\\frac{e^{2x}}{2}\\right)'=e^{2x}$, $(3\\ln|x|)'=\\frac{3}{x}$."
+     ],
+     "answer": "$\\frac{e^{2x}}{2}+3\\ln|x|+C$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Boshlang'ich funksiyalarini toping: $f(x)=4x^3$",
+     "options": [
+      "$12x^2+C$",
+      "$x^4+C$",
+      "$4x^4+C$",
+      "$\\frac{x^4}{4}+C$"
+     ],
+     "answer": 1,
+     "explain": "$\\frac{4x^4}{4}=x^4$; $(x^4)'=4x^3$."
+    },
+    {
+     "prompt": "Boshlang'ich funksiyalarini toping: $f(x)=3x^2-2x+5$",
+     "options": [
+      "$6x-2+C$",
+      "$x^3-2x^2+5x+C$",
+      "$x^3-x^2+5x+C$",
+      "$3x^3-2x^2+5x+C$"
+     ],
+     "answer": 2,
+     "explain": "$(x^3-x^2+5x)'=3x^2-2x+5$."
+    },
+    {
+     "prompt": "Boshlang'ich funksiyalarini toping: $f(x)=\\sin x+2\\cos x$",
+     "options": [
+      "$2\\sin x-\\cos x+C$",
+      "$\\cos x-2\\sin x+C$",
+      "$2\\sin x+\\cos x+C$",
+      "$-2\\sin x-\\cos x+C$"
+     ],
+     "answer": 0,
+     "explain": "$(-\\cos x)'=\\sin x$, $(2\\sin x)'=2\\cos x$."
+    },
+    {
+     "prompt": "Boshlang'ich funksiyalarini toping: $f(x)=\\cos 5x$",
+     "options": [
+      "$5\\sin 5x+C$",
+      "$-\\frac{1}{5}\\sin 5x+C$",
+      "$\\sin 5x+C$",
+      "$\\frac{1}{5}\\sin 5x+C$"
+     ],
+     "answer": 3,
+     "explain": "Ichki koeffitsiyent $5$ ga bo'lamiz: $\\left(\\frac{1}{5}\\sin 5x\\right)'=\\cos 5x$."
+    },
+    {
+     "prompt": "Boshlang'ich funksiyalarini toping: $f(x)=\\frac{1}{x^2}$",
+     "options": [
+      "$\\frac{1}{x}+C$",
+      "$-\\frac{2}{x^3}+C$",
+      "$-\\frac{1}{x}+C$",
+      "$\\ln x^2+C$"
+     ],
+     "answer": 2,
+     "explain": "$\\frac{1}{x^2}=x^{-2}$; $\\left(-\\frac{1}{x}\\right)'=\\frac{1}{x^2}$."
+    },
+    {
+     "prompt": "Boshlang'ich funksiyalarini toping: $f(x)=\\sqrt{x}$",
+     "options": [
+      "$\\frac{3}{2}x\\sqrt{x}+C$",
+      "$\\frac{1}{2\\sqrt{x}}+C$",
+      "$\\frac{2}{3}\\sqrt{x}+C$",
+      "$\\frac{2}{3}x\\sqrt{x}+C$"
+     ],
+     "answer": 3,
+     "explain": "$\\sqrt{x}=x^{\\frac{1}{2}}$, ko'rsatkich $\\frac{3}{2}$ bo'ladi va unga bo'lamiz: $\\left(\\frac{2}{3}x\\sqrt{x}\\right)'=\\sqrt{x}$."
+    },
+    {
+     "prompt": "Boshlang'ich funksiyalarini toping: $f(x)=e^{3x}$",
+     "options": [
+      "$3e^{3x}+C$",
+      "$e^{3x}+C$",
+      "$\\frac{e^{3x}}{3}+C$",
+      "$\\frac{e^{3x+1}}{3x+1}+C$"
+     ],
+     "answer": 2,
+     "explain": "$\\left(\\frac{e^{3x}}{3}\\right)'=e^{3x}$."
+    },
+    {
+     "prompt": "$f(x)=3x^2+1$ ning $(1;6)$ nuqtadan o'tuvchi boshlang'ich funksiyasini toping.",
+     "options": [
+      "$x^3+x+4$",
+      "$x^3+x+6$",
+      "$x^3+x-4$",
+      "$6x$"
+     ],
+     "answer": 0,
+     "explain": "Boshlang'ich funksiyasi $x^3+x+C$: $1+1+C=6$, $C=4$."
+    },
+    {
+     "prompt": "$F(x)$ — $f(x)=4x-1$ ning boshlang'ich funksiyasi va $F(0)=3$. $F(2)$ ni toping.",
+     "options": [
+      "$9$",
+      "$6$",
+      "$7$",
+      "$10$"
+     ],
+     "answer": 0,
+     "explain": "Ko'rinishi $2x^2-x+C$, $C=3$, demak $F(x)=2x^2-x+3$. $F(2)=8-2+3=9$."
+    },
+    {
+     "prompt": "Boshlang'ich funksiyalarini toping: $f(x)=\\frac{4}{2x-1}$",
+     "options": [
+      "$4\\ln|2x-1|+C$",
+      "$2\\ln|2x-1|+C$",
+      "$\\ln|2x-1|+C$",
+      "$-\\frac{4}{(2x-1)^2}+C$"
+     ],
+     "answer": 1,
+     "explain": "$(\\ln|2x-1|)'=\\frac{2}{2x-1}$, demak $2$ ga ko'paytiramiz."
+    }
+   ]
+  },
+  {
+   "id": "math-106",
+   "n": 106,
+   "title": "Integral",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Aniqmas integral"
+    },
+    {
+     "t": "p",
+     "x": "Funksiyaning barcha boshlang'ich funksiyalari to'plami — **aniqmas integral**:"
+    },
+    {
+     "t": "f",
+     "x": "\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C, \\qquad \\int\\frac{1}{x}\\,dx=\\ln|x|+C"
+    },
+    {
+     "t": "h",
+     "x": "Aniq integral"
+    },
+    {
+     "t": "p",
+     "x": "$F(x)$ — $f(x)$ ning boshlang'ich funksiyasi bo'lsa (**Nyuton–Leybnis formulasi**):"
+    },
+    {
+     "t": "f",
+     "x": "\\int_a^b f(x)\\,dx=F(b)-F(a)"
+    },
+    {
+     "t": "p",
+     "x": "Masalan, $\\int_1^3 2x\\,dx=\\left.x^2\\right|_1^3=9-1=8$. Aniq integral — **son**, unda $C$ yozilmaydi."
+    },
+    {
+     "t": "h",
+     "x": "Xossalari"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Chegaralar almashsa, ishora o'zgaradi: $\\int_b^a f(x)\\,dx=-\\int_a^b f(x)\\,dx$.",
+      "Oraliqni bo'lish mumkin: $\\int_a^b f(x)\\,dx=\\int_a^c f(x)\\,dx+\\int_c^b f(x)\\,dx$.",
+      "Simmetrik kesmada toq funksiyaning integrali nol: $\\int_{-2}^{2}x^3\\,dx=0$; juft funksiyaniki yarmining ikkilangani: $\\int_{-2}^{2}x^2\\,dx=2\\int_0^2 x^2\\,dx$."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Modulli integral"
+    },
+    {
+     "t": "p",
+     "x": "Modul ishorasi almashadigan nuqtada kesmani bo'lamiz: $\\int_{-1}^{2}|x|\\,dx=\\int_{-1}^{0}(-x)\\,dx+\\int_0^2 x\\,dx=\\frac{1}{2}+2=2{,}5$."
+    },
+    {
+     "t": "w",
+     "x": "$F(b)-F(a)$ da pastki chegaradagi qiymat **nol bo'lmasligi** mumkin: $\\int_0^1 e^x\\,dx=e-1$, $e$ emas."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Hisoblang: $\\int_0^2(3x^2-2x)\\,dx$",
+     "steps": [
+      "$\\left.(x^3-x^2)\\right|_0^2=8-4-0=4$."
+     ],
+     "answer": "$4$"
+    },
+    {
+     "prompt": "Hisoblang: $\\int_0^{\\pi}\\sin x\\,dx$",
+     "steps": [
+      "$\\left.(-\\cos x)\\right|_0^{\\pi}=-\\cos\\pi+\\cos 0=1+1=2$."
+     ],
+     "answer": "$2$"
+    },
+    {
+     "prompt": "Hisoblang: $\\int_1^4\\frac{1}{\\sqrt{x}}\\,dx$",
+     "steps": [
+      "$\\frac{1}{2\\sqrt{x}}$ — $\\sqrt{x}$ ning hosilasi, demak boshlang'ich funksiya $2\\sqrt{x}$.",
+      "$\\left.2\\sqrt{x}\\right|_1^4=4-2=2$."
+     ],
+     "answer": "$2$"
+    },
+    {
+     "prompt": "$\\int_0^a 2x\\,dx=9$ tenglikdan musbat $a$ ni toping.",
+     "steps": [
+      "$\\int_0^a 2x\\,dx=a^2$.",
+      "$a^2=9$, $a=3$."
+     ],
+     "answer": "$3$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hisoblang: $\\int_1^2 4x^3\\,dx$",
+     "options": [
+      "$16$",
+      "$36$",
+      "$12$",
+      "$15$"
+     ],
+     "answer": 3,
+     "explain": "$\\left.x^4\\right|_1^2=16-1=15$."
+    },
+    {
+     "prompt": "Hisoblang: $\\int_0^3(x^2+1)\\,dx$",
+     "options": [
+      "$9$",
+      "$10$",
+      "$12$",
+      "$30$"
+     ],
+     "answer": 2,
+     "explain": "$\\left.\\left(\\frac{x^3}{3}+x\\right)\\right|_0^3=9+3=12$."
+    },
+    {
+     "prompt": "Hisoblang: $\\int_0^{\\frac{\\pi}{2}}\\cos x\\,dx$",
+     "options": [
+      "$0$",
+      "$-1$",
+      "$\\frac{\\pi}{2}$",
+      "$1$"
+     ],
+     "answer": 3,
+     "explain": "$\\left.\\sin x\\right|_0^{\\frac{\\pi}{2}}=1-0=1$."
+    },
+    {
+     "prompt": "Hisoblang: $\\int_1^{e^2}\\frac{1}{x}\\,dx$",
+     "options": [
+      "$1$",
+      "$e^2-1$",
+      "$2$",
+      "$e$"
+     ],
+     "answer": 2,
+     "explain": "$\\left.\\ln x\\right|_1^{e^2}=2-0=2$."
+    },
+    {
+     "prompt": "Hisoblang: $\\int_{-3}^{3}(x^3+x)\\,dx$",
+     "options": [
+      "$0$",
+      "$9$",
+      "$45$",
+      "$18$"
+     ],
+     "answer": 0,
+     "explain": "Toq funksiya, kesma nolga nisbatan simmetrik."
+    },
+    {
+     "prompt": "Integralni toping: $\\int (6x^2+\\frac{2}{x})\\,dx$",
+     "options": [
+      "$2x^3+2\\ln|x|+C$",
+      "$12x-\\frac{2}{x^2}+C$",
+      "$6x^3+2\\ln|x|+C$",
+      "$2x^3+\\ln|x|+C$"
+     ],
+     "answer": 0,
+     "explain": "$\\int 6x^2\\,dx=2x^3+C$, $\\int\\frac{2}{x}\\,dx=2\\ln|x|+C$."
+    },
+    {
+     "prompt": "Hisoblang: $\\int_0^4|x-1|\\,dx$",
+     "options": [
+      "$4$",
+      "$5$",
+      "$4{,}5$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explain": "$\\int_0^1(1-x)\\,dx+\\int_1^4(x-1)\\,dx=\\frac{1}{2}+\\frac{9}{2}=5$."
+    },
+    {
+     "prompt": "Hisoblang: $\\int_0^1(2x+1)^2\\,dx$",
+     "options": [
+      "$\\frac{26}{3}$",
+      "$9$",
+      "$\\frac{27}{6}$",
+      "$\\frac{13}{3}$"
+     ],
+     "answer": 3,
+     "explain": "$\\left.\\frac{(2x+1)^3}{6}\\right|_0^1=\\frac{27-1}{6}=\\frac{13}{3}$."
+    },
+    {
+     "prompt": "$\\int_1^a(2x-1)\\,dx=6$ bo'lsa, musbat $a$ ni toping.",
+     "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$6$"
+     ],
+     "answer": 1,
+     "explain": "$\\int_1^a(2x-1)\\,dx=a^2-a$, $a^2-a=6$, $a=3$."
+    },
+    {
+     "prompt": "$f(x)$ uchun $\\int_0^5 f(x)\\,dx=12$ va $\\int_0^2 f(x)\\,dx=5$. $\\int_2^5 f(x)\\,dx$ ni toping.",
+     "options": [
+      "$7$",
+      "$17$",
+      "$-7$",
+      "$60$"
+     ],
+     "answer": 0,
+     "explain": "$12-5=7$ — oraliqni bo'lish xossasi."
+    }
+   ]
+  },
+  {
+   "id": "math-107",
+   "n": 107,
+   "title": "Yuzalarni integrallar yordamida hisoblash",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Egri chiziqli trapetsiya"
+    },
+    {
+     "t": "p",
+     "x": "$[a;b]$ da $f(x)\\ge 0$ bo'lsa, grafik, $Ox$ o'qi va $x=a$, $x=b$ chiziqlar bilan chegaralangan shakl yuzi:"
+    },
+    {
+     "t": "f",
+     "x": "S=\\int_a^b f(x)\\,dx"
+    },
+    {
+     "t": "g",
+     "xr": [
+      -3,
+      3
+     ],
+     "yr": [
+      -1,
+      5
+     ],
+     "lines": [
+      {
+       "x": "$y=4-x^2$",
+       "pts": [
+        [
+         -2.2,
+         -0.84
+        ],
+        [
+         -2.1,
+         -0.41
+        ],
+        [
+         -2.0,
+         0.0
+        ],
+        [
+         -1.9,
+         0.39
+        ],
+        [
+         -1.8,
+         0.76
+        ],
+        [
+         -1.7,
+         1.11
+        ],
+        [
+         -1.6,
+         1.44
+        ],
+        [
+         -1.5,
+         1.75
+        ],
+        [
+         -1.4,
+         2.04
+        ],
+        [
+         -1.3,
+         2.31
+        ],
+        [
+         -1.2,
+         2.56
+        ],
+        [
+         -1.1,
+         2.79
+        ],
+        [
+         -1.0,
+         3.0
+        ],
+        [
+         -0.9,
+         3.19
+        ],
+        [
+         -0.8,
+         3.36
+        ],
+        [
+         -0.7,
+         3.51
+        ],
+        [
+         -0.6,
+         3.64
+        ],
+        [
+         -0.5,
+         3.75
+        ],
+        [
+         -0.4,
+         3.84
+        ],
+        [
+         -0.3,
+         3.91
+        ],
+        [
+         -0.2,
+         3.96
+        ],
+        [
+         -0.1,
+         3.99
+        ],
+        [
+         0.0,
+         4.0
+        ],
+        [
+         0.1,
+         3.99
+        ],
+        [
+         0.2,
+         3.96
+        ],
+        [
+         0.3,
+         3.91
+        ],
+        [
+         0.4,
+         3.84
+        ],
+        [
+         0.5,
+         3.75
+        ],
+        [
+         0.6,
+         3.64
+        ],
+        [
+         0.7,
+         3.51
+        ],
+        [
+         0.8,
+         3.36
+        ],
+        [
+         0.9,
+         3.19
+        ],
+        [
+         1.0,
+         3.0
+        ],
+        [
+         1.1,
+         2.79
+        ],
+        [
+         1.2,
+         2.56
+        ],
+        [
+         1.3,
+         2.31
+        ],
+        [
+         1.4,
+         2.04
+        ],
+        [
+         1.5,
+         1.75
+        ],
+        [
+         1.6,
+         1.44
+        ],
+        [
+         1.7,
+         1.11
+        ],
+        [
+         1.8,
+         0.76
+        ],
+        [
+         1.9,
+         0.39
+        ],
+        [
+         2.0,
+         0.0
+        ],
+        [
+         2.1,
+         -0.41
+        ],
+        [
+         2.2,
+         -0.84
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       -2.0,
+       0.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       0.0,
+       4.0
+      ]
+     ],
+     "fill": [
+      -2,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rasmdagi yuza: $\\int_{-2}^{2}(4-x^2)\\,dx=\\frac{32}{3}$."
+    },
+    {
+     "t": "h",
+     "x": "Ikki chiziq orasidagi yuza"
+    },
+    {
+     "t": "p",
+     "x": "$[a;b]$ da $f(x)$ grafigi $g(x)$ nikidan **yuqorida** bo'lsa:"
+    },
+    {
+     "t": "f",
+     "x": "S=\\int_a^b(f(x)-g(x))\\,dx"
+    },
+    {
+     "t": "g",
+     "xr": [
+      -2,
+      3
+     ],
+     "yr": [
+      -1,
+      5
+     ],
+     "lines": [
+      {
+       "x": "$y=x+2$",
+       "pts": [
+        [
+         -2.0,
+         0.0
+        ],
+        [
+         -1.9,
+         0.1
+        ],
+        [
+         -1.8,
+         0.2
+        ],
+        [
+         -1.7,
+         0.3
+        ],
+        [
+         -1.6,
+         0.4
+        ],
+        [
+         -1.5,
+         0.5
+        ],
+        [
+         -1.4,
+         0.6
+        ],
+        [
+         -1.3,
+         0.7
+        ],
+        [
+         -1.2,
+         0.8
+        ],
+        [
+         -1.1,
+         0.9
+        ],
+        [
+         -1.0,
+         1.0
+        ],
+        [
+         -0.9,
+         1.1
+        ],
+        [
+         -0.8,
+         1.2
+        ],
+        [
+         -0.7,
+         1.3
+        ],
+        [
+         -0.6,
+         1.4
+        ],
+        [
+         -0.5,
+         1.5
+        ],
+        [
+         -0.4,
+         1.6
+        ],
+        [
+         -0.3,
+         1.7
+        ],
+        [
+         -0.2,
+         1.8
+        ],
+        [
+         -0.1,
+         1.9
+        ],
+        [
+         0.0,
+         2.0
+        ],
+        [
+         0.1,
+         2.1
+        ],
+        [
+         0.2,
+         2.2
+        ],
+        [
+         0.3,
+         2.3
+        ],
+        [
+         0.4,
+         2.4
+        ],
+        [
+         0.5,
+         2.5
+        ],
+        [
+         0.6,
+         2.6
+        ],
+        [
+         0.7,
+         2.7
+        ],
+        [
+         0.8,
+         2.8
+        ],
+        [
+         0.9,
+         2.9
+        ],
+        [
+         1.0,
+         3.0
+        ],
+        [
+         1.1,
+         3.1
+        ],
+        [
+         1.2,
+         3.2
+        ],
+        [
+         1.3,
+         3.3
+        ],
+        [
+         1.4,
+         3.4
+        ],
+        [
+         1.5,
+         3.5
+        ],
+        [
+         1.6,
+         3.6
+        ],
+        [
+         1.7,
+         3.7
+        ],
+        [
+         1.8,
+         3.8
+        ],
+        [
+         1.9,
+         3.9
+        ],
+        [
+         2.0,
+         4.0
+        ],
+        [
+         2.1,
+         4.1
+        ],
+        [
+         2.2,
+         4.2
+        ],
+        [
+         2.3,
+         4.3
+        ],
+        [
+         2.4,
+         4.4
+        ],
+        [
+         2.5,
+         4.5
+        ],
+        [
+         2.6,
+         4.6
+        ],
+        [
+         2.7,
+         4.7
+        ],
+        [
+         2.8,
+         4.8
+        ],
+        [
+         2.9,
+         4.9
+        ],
+        [
+         3.0,
+         5.0
+        ]
+       ]
+      },
+      {
+       "x": "$y=x^2$",
+       "pts": [
+        [
+         -2.0,
+         4.0
+        ],
+        [
+         -1.9,
+         3.61
+        ],
+        [
+         -1.8,
+         3.24
+        ],
+        [
+         -1.7,
+         2.89
+        ],
+        [
+         -1.6,
+         2.56
+        ],
+        [
+         -1.5,
+         2.25
+        ],
+        [
+         -1.4,
+         1.96
+        ],
+        [
+         -1.3,
+         1.69
+        ],
+        [
+         -1.2,
+         1.44
+        ],
+        [
+         -1.1,
+         1.21
+        ],
+        [
+         -1.0,
+         1.0
+        ],
+        [
+         -0.9,
+         0.81
+        ],
+        [
+         -0.8,
+         0.64
+        ],
+        [
+         -0.7,
+         0.49
+        ],
+        [
+         -0.6,
+         0.36
+        ],
+        [
+         -0.5,
+         0.25
+        ],
+        [
+         -0.4,
+         0.16
+        ],
+        [
+         -0.3,
+         0.09
+        ],
+        [
+         -0.2,
+         0.04
+        ],
+        [
+         -0.1,
+         0.01
+        ],
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.1,
+         0.01
+        ],
+        [
+         0.2,
+         0.04
+        ],
+        [
+         0.3,
+         0.09
+        ],
+        [
+         0.4,
+         0.16
+        ],
+        [
+         0.5,
+         0.25
+        ],
+        [
+         0.6,
+         0.36
+        ],
+        [
+         0.7,
+         0.49
+        ],
+        [
+         0.8,
+         0.64
+        ],
+        [
+         0.9,
+         0.81
+        ],
+        [
+         1.0,
+         1.0
+        ],
+        [
+         1.1,
+         1.21
+        ],
+        [
+         1.2,
+         1.44
+        ],
+        [
+         1.3,
+         1.69
+        ],
+        [
+         1.4,
+         1.96
+        ],
+        [
+         1.5,
+         2.25
+        ],
+        [
+         1.6,
+         2.56
+        ],
+        [
+         1.7,
+         2.89
+        ],
+        [
+         1.8,
+         3.24
+        ],
+        [
+         1.9,
+         3.61
+        ],
+        [
+         2.0,
+         4.0
+        ],
+        [
+         2.1,
+         4.41
+        ],
+        [
+         2.2,
+         4.84
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       -1.0,
+       1.0
+      ],
+      [
+       2.0,
+       4.0
+      ]
+     ],
+     "fill": [
+      -1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Chegaralar — kesishish nuqtalari: $x^2=x+2$ dan $-1$ va $2$. Yuza: $\\int_{-1}^{2}(x+2-x^2)\\,dx=4{,}5$."
+    },
+    {
+     "t": "h",
+     "x": "Tez formula"
+    },
+    {
+     "t": "p",
+     "x": "Parabola $ax^2+bx+c$ va $Ox$ (yoki to'g'ri chiziq) orasidagi yuza $\\frac{|a|(x_2-x_1)^3}{6}$ ga teng, bu yerda $x_1$, $x_2$ — kesishish abssissalari."
+    },
+    {
+     "t": "w",
+     "x": "Shakl $Ox$ dan pastda bo'lsa, integral **manfiy** chiqadi, yuza esa uning moduli. Grafik $Ox$ ni kesib o'tsa, bo'laklarni alohida hisoblab, modullarini qo'shing."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$x^2$ parabola, $Ox$ o'qi va $x=3$ to'g'ri chiziq bilan chegaralangan shakl yuzini toping.",
+     "steps": [
+      "Chegaralar $0$ va $3$.",
+      "$\\int_0^3 x^2\\,dx=9$."
+     ],
+     "answer": "$9$"
+    },
+    {
+     "prompt": "$x^2-4x$ parabola va $Ox$ bilan chegaralangan shakl yuzini toping.",
+     "steps": [
+      "$x^2-4x=0$: $x=0$ va $x=4$. Shakl $Ox$ dan pastda.",
+      "$\\int_0^4(x^2-4x)\\,dx=-\\frac{32}{3}$, yuza — moduli."
+     ],
+     "answer": "$\\frac{32}{3}$"
+    },
+    {
+     "prompt": "$2x$ to'g'ri chiziq va $x^2$ parabola orasidagi yuzani toping.",
+     "steps": [
+      "$x^2=2x$: $x=0$ va $x=2$.",
+      "$[0;2]$ da to'g'ri chiziq yuqorida: $\\int_0^2(2x-x^2)\\,dx=4-\\frac{8}{3}=\\frac{4}{3}$."
+     ],
+     "answer": "$\\frac{4}{3}$"
+    },
+    {
+     "prompt": "$\\sin x$ grafigi va $Ox$ ning $[0;2\\pi]$ kesmasi orasidagi yuzani toping.",
+     "steps": [
+      "$[0;\\pi]$ da: $\\int_0^{\\pi}\\sin x\\,dx=2$.",
+      "$[\\pi;2\\pi]$ da: $\\int_{\\pi}^{2\\pi}\\sin x\\,dx=-2$, moduli $2$.",
+      "$2+2=4$."
+     ],
+     "answer": "$4$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$3x^2$ parabola, $Ox$ o'qi, $x=1$ va $x=2$ chiziqlar bilan chegaralangan shakl yuzini toping.",
+     "options": [
+      "$8$",
+      "$7$",
+      "$9$",
+      "$6$"
+     ],
+     "answer": 1,
+     "explain": "$\\int_1^2 3x^2\\,dx=\\left.x^3\\right|_1^2=8-1=7$."
+    },
+    {
+     "prompt": "$9-x^2$ parabola va $Ox$ bilan chegaralangan shakl yuzini toping.",
+     "options": [
+      "$18$",
+      "$27$",
+      "$54$",
+      "$36$"
+     ],
+     "answer": 3,
+     "explain": "$\\int_{-3}^{3}(9-x^2)\\,dx=2\\int_0^3(9-x^2)\\,dx=2(27-9)=36$."
+    },
+    {
+     "prompt": "$x^2$ va $4$ chiziqlari bilan chegaralangan shakl yuzini toping.",
+     "options": [
+      "$\\frac{16}{3}$",
+      "$8$",
+      "$\\frac{32}{3}$",
+      "$16$"
+     ],
+     "answer": 2,
+     "explain": "Kesishish: $-2$ va $2$. $\\int_{-2}^{2}(4-x^2)\\,dx=16-\\frac{16}{3}=\\frac{32}{3}$."
+    },
+    {
+     "prompt": "$x$ va $x^2$ grafiklari orasidagi yuzani toping.",
+     "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{6}$"
+     ],
+     "answer": 2,
+     "explain": "Kesishish: $0$ va $1$. $\\int_0^1(x-x^2)\\,dx=\\frac{1}{2}-\\frac{1}{3}=\\frac{1}{6}$."
+    },
+    {
+     "prompt": "$\\cos x$ grafigi va $Ox$ ning $\\left[-\\frac{\\pi}{2};\\frac{\\pi}{2}\\right]$ kesmasi orasidagi yuzani toping.",
+     "options": [
+      "$1$",
+      "$2$",
+      "$\\pi$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explain": "$\\left.\\sin x\\right|_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}=1-(-1)=2$."
+    },
+    {
+     "prompt": "$x^3$ grafigi va $Ox$ ning $[-1;2]$ kesmasi orasidagi yuzani toping.",
+     "options": [
+      "$\\frac{17}{4}$",
+      "$\\frac{15}{4}$",
+      "$4$",
+      "$\\frac{9}{4}$"
+     ],
+     "answer": 0,
+     "explain": "$[-1;0]$ da moduli $\\frac{1}{4}$, $[0;2]$ da $\\int_0^2 x^3\\,dx=4$: $4+\\frac{1}{4}=\\frac{17}{4}$."
+    },
+    {
+     "prompt": "$\\frac{1}{x}$ giperbola, $Ox$ o'qi, $x=1$ va $x=e^3$ chiziqlar bilan chegaralangan shakl yuzini toping.",
+     "options": [
+      "$3$",
+      "$1$",
+      "$e^3-1$",
+      "$\\ln 3$"
+     ],
+     "answer": 0,
+     "explain": "$\\int_1^{e^3}\\frac{1}{x}\\,dx=3$."
+    },
+    {
+     "prompt": "$\\sqrt{x}$ grafigi, $Ox$ o'qi va $x=9$ to'g'ri chiziq bilan chegaralangan shakl yuzini toping.",
+     "options": [
+      "$18$",
+      "$27$",
+      "$9$",
+      "$12$"
+     ],
+     "answer": 0,
+     "explain": "$\\int_0^9\\sqrt{x}\\,dx=\\left.\\frac{2}{3}x\\sqrt{x}\\right|_0^9=18$."
+    },
+    {
+     "prompt": "$x^2-2x$ va $x$ grafiklari orasidagi yuzani toping.",
+     "options": [
+      "$9$",
+      "$\\frac{4}{3}$",
+      "$4{,}5$",
+      "$3$"
+     ],
+     "answer": 2,
+     "explain": "$x^2-2x=x$: $x=0$ va $x=3$. $\\int_0^3(3x-x^2)\\,dx=13{,}5-9=4{,}5$."
+    },
+    {
+     "prompt": "$2x$ to'g'ri chiziq, $Ox$ o'qi va $x=a$ ($a>0$) chiziq hosil qilgan shakl yuzi $16$ ga teng. $a$ ni toping.",
+     "options": [
+      "$8$",
+      "$2$",
+      "$16$",
+      "$4$"
+     ],
+     "answer": 3,
+     "explain": "$\\int_0^a 2x\\,dx=a^2$, $a^2=16$, $a=4$."
+    }
+   ]
+  }
+ ]
+}
