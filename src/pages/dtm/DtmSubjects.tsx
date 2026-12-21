@@ -9,6 +9,7 @@ import { InlineIcon } from '../../components/ui/InlineIcon'
 // =============================================================================
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { LineChart } from 'lucide-react'
 import { BookOpen } from 'lucide-react'
 import { Cosmos } from '@/components/layout/Cosmos'
 import { AppShell } from '@/components/layout/AppShell'
@@ -109,8 +110,24 @@ export function DtmMath() {
       ctaTo={`/dtm/math/${start.n}`}
       ctaKey="dtm.math.startLesson"
     >
+      <MathLabCard />
       <MathTopics />
     </Shell>
+  )
+}
+
+/** Interaktiv laboratoriyaga kirish (56 mavzu, 15 bo'lim). */
+function MathLabCard() {
+  const { t } = useTranslation()
+  return (
+    <Link to="/dtm/math/lab" className="glass-panel mb-1 flex flex-wrap items-center gap-4 border-cosmic-mint/30 p-5 transition hover:bg-white/[0.08] active:scale-[0.99]">
+      <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-cosmic-mint/15 text-cosmic-mint"><LineChart aria-hidden className="h-7 w-7" /></span>
+      <span className="min-w-0 flex-1 basis-48">
+        <span className="block text-base font-extrabold text-white">{t('dtm.math.lab.title')}</span>
+        <span className="mt-1 block text-[13px] leading-relaxed text-slate-300">{t('dtm.math.lab.desc')}</span>
+      </span>
+      <span className="btn-mint shrink-0">{t('dtm.math.lab.open')}</span>
+    </Link>
   )
 }
 

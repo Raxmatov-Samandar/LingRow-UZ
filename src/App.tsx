@@ -67,6 +67,7 @@ const DeleteAccount = named(() => import('@/pages/Legal'), 'DeleteAccount');
 const DtmHome       = named(() => import('@/pages/dtm/DtmHome'), 'DtmHome');
 const DtmMath       = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmMath');
 const DtmMathLesson = named(() => import('@/pages/dtm/DtmMathLesson'), 'DtmMathLesson');
+const DtmMathLab    = named(() => import('@/pages/dtm/DtmMathLab'), 'DtmMathLab');
 const DtmEnglishLesson = named(() => import('@/pages/dtm/DtmEnglishLesson'), 'DtmEnglishLesson');
 const DtmNativeLesson = named(() => import('@/pages/dtm/DtmNativeLesson'), 'DtmNativeLesson');
 const DtmDaily = named(() => import('@/pages/dtm/DtmDaily'), 'DtmDaily');
@@ -148,6 +149,7 @@ export default function App() {
           <Route path="/dtm/home"        element={<DtmHome />} />
           <Route path="/dtm/daily"       element={<DtmDaily />} />
           <Route path="/dtm/math"        element={<DtmMath />} />
+          <Route path="/dtm/math/lab"    element={<DtmMathLab />} />
           <Route path="/dtm/math/:n"     element={<DtmMathLesson />} />
           <Route path="/dtm/english"     element={<DtmEnglish />} />
           <Route path="/dtm/english/:id" element={<DtmEnglishLesson />} />

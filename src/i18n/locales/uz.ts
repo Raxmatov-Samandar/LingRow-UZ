@@ -1568,6 +1568,7 @@ export const uz: Translation = {
       comingSoon: 'Drillar Dev Panel orqali kontent yuklangandan keyin faollashadi.',
     },
     math: {
+      lab: { title: "Matematika laboratoriyasi", desc: "56 ta interaktiv mavzu: grafikni suring, sonlarni o'zgartiring, 3D shakllarni aylantiring va yechimni bosqichma-bosqich o'qing.", open: "Ochish", loading: "Laboratoriya yuklanmoqda…" },
       title: 'Matematika',
       subtitle: "DTM matematikasi mavzuma-mavzu: qoida, yechib ko'rsatilgan misollar va yechimli testlar.",
       startLesson: "Darsni boshlash",

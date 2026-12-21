@@ -1588,6 +1588,7 @@ export const en = {
       comingSoon: 'Drills will activate after content is uploaded via Dev Panel.',
     },
     math: {
+      lab: { title: "Math lab", desc: "56 interactive topics: drag graphs, change the numbers, rotate 3D shapes and read step-by-step solutions. Content is in Uzbek.", open: "Open", loading: "Loading the lab…" },
       title: 'Mathematics',
       subtitle: "DTM maths topic by topic: rules, worked examples and tests with solutions.",
       startLesson: "Start lesson",
