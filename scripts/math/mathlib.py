@@ -75,8 +75,10 @@ POINTS = [_point(s) for s in (1, 2, 3, 4, 5, 6)]   # oxirgi ikkitasi musbat — 
 
 def _tokens(s):
     s = s.replace('\\,', '').replace('{,}', '.').replace('\\left', '').replace('\\right', '').replace('\\cdot', '*')
+    # \log_2 8 va 2^3 da bir belgili asos/ko'rsatkich qavsga olinadi — bo'shliq o'chganda keyingi son bilan qo'shilmasin
+    s = re.sub(r'(\\log_|\^)(\w)', r'\1{\2}', s)
     s = re.sub(r'\s+', '', s)
-    out = re.findall(r'\d+\.\d*\(\d+\)|\d+\.\d+|\d+|\\frac|\\sqrt|\\%|[a-zA-Z]_\d|[a-zA-Z]|[-+*:^(){}\[\]|]', s)
+    out = re.findall(r'\d+\.\d*\(\d+\)|\d+\.\d+|\d+|\\frac|\\sqrt|\\%|\\log_|\\lg|[a-zA-Z]_\d|[a-zA-Z]_[a-z]|[a-zA-Z]_\{[^}]*\}|[a-zA-Z]|[-+*:^(){}\[\]|]', s)
     if ''.join(out) != s: raise NotNumeric(s)
     return out
 
@@ -103,7 +105,7 @@ def value(s, env=None):
         v = sign * term()
         while peek() in ('+', '-'): v = v + term() if eat() == '+' else v - term()
         return v
-    def implicit(): return peek() is not None and (peek() in ('(', '[', '\\frac', '\\sqrt') or peek()[0].isalpha())
+    def implicit(): return peek() is not None and (peek() in ('(', '[', '\\frac', '\\sqrt', '\\log_', '\\lg') or peek()[0].isalpha())
     def term():
         v = power(); div = False
         while peek() in ('*', ':') or implicit():
@@ -120,11 +122,7 @@ def value(s, env=None):
             if peek() == '{': eat(); e = expr(); eat('}')
             else:
                 c = eat(); e = letter(c) if c.isalpha() else F(c)
-            e = F(norm(e))
-            if e.denominator != 1:   # kasr ko'rsatkich: faqat manfiy bo'lmagan asosda
-                if v < 0: raise Undefined(v)
-                v = rootn(v, e.denominator)
-            v = (v if isinstance(v, float) else F(v)) ** e.numerator
+            v = powr(v, e)
         return v
     def letter(c):
         if c not in env: raise NotNumeric(s)
@@ -138,6 +136,12 @@ def value(s, env=None):
             n = 2
             if peek() == '[': eat(); n = int(expr()); eat(']')
             eat('{'); v = expr(); eat('}'); return rootn(v, n)
+        if c in ('\\log_', '\\lg'):   # argument — bitta ko'paytuvchi: \\log_2 x^3, \\log_2(x+1); \\log_2^2 x — logarifm kvadrati
+            b = 10
+            if c == '\\log_': eat('{'); b = expr(); eat('}')
+            k = 1
+            if peek() == '^': eat(); eat('{'); k = int(expr()); eat('}')
+            return log(power(), b) ** k
         if c[0].isalpha(): return letter(c)
         if not c[0].isdigit(): raise NotNumeric(s)
         v = _num(c)
@@ -166,6 +170,25 @@ def rootn(v, n):
     if isinstance(v, float): return v ** (1 / n)
     p, q = (round(x ** (1 / n)) for x in (F(v).numerator, F(v).denominator))
     return F(p, q) if F(p, q) ** n == v else float(v) ** (1 / n)
+
+def powr(v, e):
+    """v^e: kasr ko'rsatkich faqat manfiy bo'lmagan asosda; aniq chiqsa Fraction."""
+    n = norm(e)
+    if not isinstance(n, float) and F(n).denominator == 1: return (v if isinstance(v, float) else F(v)) ** int(n)
+    if v < 0: raise Undefined(v)
+    if v == 0:
+        if e < 0: raise ZeroDivisionError
+        return F(0)
+    r = v if isinstance(n, float) else rootn(v, F(n).denominator)
+    if not isinstance(n, float) and not isinstance(r, float): return r ** F(n).numerator
+    return math.exp(min(700, float(e) * _ln(v)))
+
+def _ln(v): return math.log(v) if isinstance(v, float) else math.log(F(v).numerator) - math.log(F(v).denominator)
+def log(v, b):
+    if v <= 0 or b <= 0 or b == 1: raise Undefined(v)
+    x = _ln(v) / _ln(b); f = F(x).limit_denominator(12)
+    exact = not isinstance(v, float) and not isinstance(b, float) and abs(f - x) < 1e-9 and F(v) ** f.denominator == F(b) ** f.numerator
+    return f if exact else x
 
 def norm(v):
     if not isinstance(v, float): return v
@@ -238,6 +261,15 @@ def roots(eq, lo=-30, hi=30):
     """Tenglamaning [lo; hi] dagi ildizlari, qadam 1/2 (kvadrat tenglamalarni to'liq tekshirish uchun)."""
     l, r = eq.split('==')
     return [F(k, 2) for k in range(2 * lo, 2 * hi + 1) if value(l, {'x': F(k, 2)}) == value(r, {'x': F(k, 2)})]
+
+def rts(eq):
+    """Irratsional/darajali tenglamaning GRID dagi ildizlari (aniqlanish sohasi hisobga olinadi)."""
+    l, r = eq.split('==')
+    def ok(x):   # nisbiy solishtirish: 3^(-20) kabi juda kichik qiymatlar teng deb olinmasin
+        try: a, b = value(l, {'x': x}), value(r, {'x': x})
+        except (Undefined, ZeroDivisionError): return False
+        return a == b or (isinstance(a, float) or isinstance(b, float)) and abs(a - b) <= 1e-10 * max(abs(a), abs(b))
+    return [x for x in GRID if ok(x)]
 
 def quad(eq):
     """Kvadrat tenglamaning haqiqiy ildizlari (o'sish tartibida)."""

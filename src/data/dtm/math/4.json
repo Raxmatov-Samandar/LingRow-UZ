@@ -1,0 +1,6537 @@
+{
+ "section": 4,
+ "topics": [
+  {
+   "id": "math-53",
+   "n": 53,
+   "title": "Arifmetik progressiya",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ta'rif"
+    },
+    {
+     "t": "p",
+     "x": "Har bir hadi oldingisiga **bir xil** son qo'shishdan hosil bo'ladigan ketma-ketlik — **arifmetik progressiya**. Qo'shiladigan son $d$ — progressiya **ayirmasi**: $d=a_{n+1}-a_n$."
+    },
+    {
+     "t": "p",
+     "x": "$3$, $7$, $11$, $15$ ... da $d=4$. $d>0$ bo'lsa progressiya o'sadi, $d<0$ bo'lsa kamayadi."
+    },
+    {
+     "t": "h",
+     "x": "n-had formulasi"
+    },
+    {
+     "t": "f",
+     "x": "a_n=a_1+(n-1)d"
+    },
+    {
+     "t": "p",
+     "x": "Ixtiyoriy ikki had ma'lum bo'lsa, ayirma darhol topiladi:"
+    },
+    {
+     "t": "f",
+     "x": "d=\\frac{a_m-a_n}{m-n}"
+    },
+    {
+     "t": "h",
+     "x": "Xossalari"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Har bir had qo'shni hadlarning **o'rta arifmetigi**: $a_n=\\frac{a_{n-1}+a_{n+1}}{2}$.",
+      "Nomerlari yig'indisi teng bo'lgan juftliklar teng: $a_2+a_9=a_4+a_7$.",
+      "$x$, $y$, $z$ sonlar arifmetik progressiya tashkil etadi, agar $2y=x+z$ bo'lsa."
+     ]
+    },
+    {
+     "t": "w",
+     "x": "$a_{10}$ ni topishda $d$ ni $10$ ga emas, $9$ ga ko'paytiramiz: birinchi haddan o'ninchigacha $9$ ta qadam bor."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$5$, $9$, $13$ ... progressiyaning $10$-hadini toping.",
+     "steps": [
+      "$a_1=5$, $d=4$.",
+      "$a_{10}=5+9\\cdot 4$, demak $a_{10}=41$."
+     ],
+     "answer": "$41$"
+    },
+    {
+     "prompt": "$a_3=7$, $a_8=22$ bo'lsa, $a_1$ va $d$ ni toping.",
+     "steps": [
+      "$d=\\frac{22-7}{8-3}$, $d=3$.",
+      "$a_1=a_3-2d$, demak $a_1=1$."
+     ],
+     "answer": "$a_1=1$, $d=3$"
+    },
+    {
+     "prompt": "$99$ soni $3$, $7$, $11$ ... progressiyaning nechanchi hadi?",
+     "steps": [
+      "$3+4(n-1)=99$.",
+      "$4(n-1)=96$, $n-1=24$, $n=25$."
+     ],
+     "answer": "$25$-hadi"
+    },
+    {
+     "prompt": "$x$ ning qanday qiymatida $x+1$, $2x+3$, $4x+1$ sonlar arifmetik progressiya tashkil etadi?",
+     "steps": [
+      "$2(2x+3)=(x+1)+(4x+1)$.",
+      "$4x+6=5x+2$, $x=4$.",
+      "Tekshiruv: $5$, $11$, $17$ — ayirma $6$."
+     ],
+     "answer": "$4$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$a_1=7$, $d=-3$ bo'lsa, $a_6$ ni toping.",
+     "options": [
+      "$-11$",
+      "$-5$",
+      "$22$",
+      "$-8$"
+     ],
+     "answer": 3,
+     "explain": "$a_6=7+5\\cdot(-3)$, ya'ni $-8$."
+    },
+    {
+     "prompt": "$2$, $9$, $16$ ... arifmetik progressiyaning $12$-hadini toping.",
+     "options": [
+      "$72$",
+      "$77$",
+      "$86$",
+      "$79$"
+     ],
+     "answer": 3,
+     "explain": "$d=7$, $a_{12}=2+11\\cdot 7$, ya'ni $79$."
+    },
+    {
+     "prompt": "$a_4=11$, $a_{10}=29$ bo'lsa, $d$ ni toping.",
+     "options": [
+      "$1{,}8$",
+      "$2$",
+      "$6$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explain": "$d=\\frac{29-11}{10-4}$, $\\frac{18}{6}=3$."
+    },
+    {
+     "prompt": "$a_1=40$, $d=-3$. Progressiyaning birinchi manfiy hadi nechanchi?",
+     "options": [
+      "$15$",
+      "$13$",
+      "$14$",
+      "$16$"
+     ],
+     "answer": 0,
+     "explain": "$a_{14}=40-13\\cdot 3$, ya'ni $1$; keyingi had $-2$ — manfiy. Demak $15$-hadi."
+    },
+    {
+     "prompt": "Arifmetik progressiyada $a_5+a_9=30$ bo'lsa, $a_7$ ni toping.",
+     "options": [
+      "$10$",
+      "$15$",
+      "$14$",
+      "$30$"
+     ],
+     "answer": 1,
+     "explain": "$a_7$ — $a_5$ va $a_9$ ning o'rtasi: $30:2=15$."
+    },
+    {
+     "prompt": "$103$ soni $4$, $7$, $10$ ... progressiyaning nechanchi hadi?",
+     "options": [
+      "$33$",
+      "$35$",
+      "$34$",
+      "$99$"
+     ],
+     "answer": 2,
+     "explain": "$4+3(n-1)=103$, $n-1=33$, $n=34$."
+    },
+    {
+     "prompt": "$5$ va $20$ sonlari orasiga $4$ ta son shunday qo'yildiki, hammasi arifmetik progressiya tashkil etdi. Uning ayirmasini toping.",
+     "options": [
+      "$2{,}5$",
+      "$3{,}75$",
+      "$3$",
+      "$4$"
+     ],
+     "answer": 2,
+     "explain": "Jami $6$ ta had, $5$ ta qadam: $(20-5):5=3$."
+    },
+    {
+     "prompt": "$x-2$, $8$, $2x$ sonlar arifmetik progressiya tashkil etsa, $x$ ni toping.",
+     "options": [
+      "$4$",
+      "$6$",
+      "$5$",
+      "$10$"
+     ],
+     "answer": 1,
+     "explain": "$2\\cdot 8=(x-2)+2x$, $3x=18$, $x=6$."
+    },
+    {
+     "prompt": "$7$ ga bo'linadigan nechta ikki xonali son bor?",
+     "options": [
+      "$12$",
+      "$14$",
+      "$13$",
+      "$15$"
+     ],
+     "answer": 2,
+     "explain": "$14$, $21$, ..., $98$: $14+7(n-1)=98$, $n=13$."
+    },
+    {
+     "prompt": "$a_2+a_5=17$, $a_3+a_7=26$ bo'lsa, $a_1$ ni toping.",
+     "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+     ],
+     "answer": 0,
+     "explain": "$2a_1+5d=17$ va $2a_1+8d=26$. Ayirsak: $3d=9$, $d=3$, demak $a_1=1$."
+    }
+   ]
+  },
+  {
+   "id": "math-54",
+   "n": 54,
+   "title": "Arifmetik progressiya yig'indisi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Yig'indi formulasi"
+    },
+    {
+     "t": "p",
+     "x": "Birinchi va oxirgi, ikkinchi va oxiridan ikkinchi hadlar yig'indisi teng. Shuning uchun hamma hadlar yig'indisi — shu juftlik yarmining hadlar soniga ko'paytmasi:"
+    },
+    {
+     "t": "f",
+     "x": "S_n=\\frac{a_1+a_n}{2}\\cdot n"
+    },
+    {
+     "t": "p",
+     "x": "$a_n$ o'rniga formulasini qo'ysak:"
+    },
+    {
+     "t": "f",
+     "x": "S_n=\\frac{2a_1+d(n-1)}{2}\\cdot n"
+    },
+    {
+     "t": "h",
+     "x": "Yig'indidan hadni topish"
+    },
+    {
+     "t": "f",
+     "x": "a_n=S_n-S_{n-1}, \\qquad a_1=S_1"
+    },
+    {
+     "t": "p",
+     "x": "$S_n$ — $n$ ga nisbatan **kvadrat** ifoda. $S_n=An^2+Bn$ bo'lsa, $d=2A$."
+    },
+    {
+     "t": "h",
+     "x": "Foydali yig'indilar"
+    },
+    {
+     "t": "f",
+     "x": "1+2+3+\\dots+n=\\frac{n(n+1)}{2}"
+    },
+    {
+     "t": "f",
+     "x": "1+3+5+\\dots+(2n-1)=n^2"
+    },
+    {
+     "t": "w",
+     "x": "Hadlar sonini to'g'ri sanang: $12$ dan $99$ gacha $3$ ga karralilar $(99-12):3+1=30$ ta. $1$ ni qo'shish esdan chiqmasin."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$a_1=3$, $d=2$ bo'lsa, $S_{20}$ ni toping.",
+     "steps": [
+      "$a_{20}=3+19\\cdot 2$, ya'ni $41$.",
+      "$S_{20}=\\frac{3+41}{2}\\cdot 20$, ya'ni $440$."
+     ],
+     "answer": "$440$"
+    },
+    {
+     "prompt": "$1$ dan $99$ gacha bo'lgan toq sonlar yig'indisini toping.",
+     "steps": [
+      "Hadlar soni: $(99-1):2+1=50$.",
+      "$\\frac{1+99}{2}\\cdot 50=2500$."
+     ],
+     "answer": "$2500$"
+    },
+    {
+     "prompt": "$S_n=n^2+3n$ bo'lsa, $a_5$ ni toping.",
+     "steps": [
+      "$S_5=5^2+3\\cdot 5$, ya'ni $40$.",
+      "$S_4=4^2+3\\cdot 4$, ya'ni $28$.",
+      "$a_5=40-28$, ya'ni $12$."
+     ],
+     "answer": "$12$"
+    },
+    {
+     "prompt": "$a_6+a_{15}=30$ bo'lsa, $S_{20}$ ni toping.",
+     "steps": [
+      "$6+15=1+20$, demak $a_1+a_{20}=30$.",
+      "$S_{20}=\\frac{30}{2}\\cdot 20$, ya'ni $300$."
+     ],
+     "answer": "$300$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$a_1=2$, $a_{15}=30$ bo'lsa, $S_{15}$ ni toping.",
+     "options": [
+      "$225$",
+      "$256$",
+      "$240$",
+      "$480$"
+     ],
+     "answer": 2,
+     "explain": "$\\frac{2+30}{2}\\cdot 15=240$."
+    },
+    {
+     "prompt": "$a_1=-4$, $d=3$ bo'lsa, $S_{10}$ ni toping.",
+     "options": [
+      "$95$",
+      "$85$",
+      "$110$",
+      "$190$"
+     ],
+     "answer": 0,
+     "explain": "$a_{10}=-4+9\\cdot 3$, ya'ni $23$; $\\frac{-4+23}{2}\\cdot 10=95$."
+    },
+    {
+     "prompt": "$3$ ga bo'linadigan hamma ikki xonali sonlar yig'indisini toping.",
+     "options": [
+      "$1566$",
+      "$1665$",
+      "$1683$",
+      "$3330$"
+     ],
+     "answer": 1,
+     "explain": "$12$, $15$, ..., $99$ — $30$ ta: $\\frac{12+99}{2}\\cdot 30=1665$."
+    },
+    {
+     "prompt": "$S_n=2n^2-n$ bo'lsa, progressiya ayirmasini toping.",
+     "options": [
+      "$1$",
+      "$4$",
+      "$2$",
+      "$5$"
+     ],
+     "answer": 1,
+     "explain": "$S_1=1$, demak $a_1=1$. $S_2=6$, demak $a_2=5$. $d=4$."
+    },
+    {
+     "prompt": "$a_1=5$, $d=2$, $S_n=140$ bo'lsa, $n$ ni toping.",
+     "options": [
+      "$9$",
+      "$10$",
+      "$12$",
+      "$14$"
+     ],
+     "answer": 1,
+     "explain": "$\\frac{2\\cdot 5+2(n-1)}{2}\\cdot n=140$, $n^2+4n-140=0$, $n=10$."
+    },
+    {
+     "prompt": "$a_3+a_{18}=44$ bo'lsa, $S_{20}$ ni toping.",
+     "options": [
+      "$220$",
+      "$462$",
+      "$880$",
+      "$440$"
+     ],
+     "answer": 3,
+     "explain": "$3+18=1+20$, demak $a_1+a_{20}=44$ va $\\frac{44}{2}\\cdot 20=440$."
+    },
+    {
+     "prompt": "$S_4=26$, $S_8=100$ bo'lsa, $a_1$ ni toping.",
+     "options": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$5$"
+     ],
+     "answer": 2,
+     "explain": "$4a_1+6d=26$ va $8a_1+28d=100$. Birinchisini $2$ ga ko'paytirib ayiramiz: $16d=48$, $d=3$, $a_1=2$."
+    },
+    {
+     "prompt": "Zalda $20$ qator bor. Birinchi qatorda $18$ o'rin, har keyingisida $2$ ta ko'p. Zalda jami nechta o'rin bor?",
+     "options": [
+      "$720$",
+      "$760$",
+      "$1120$",
+      "$740$"
+     ],
+     "answer": 3,
+     "explain": "Oxirgi qatorda $18+19\\cdot 2=56$ o'rin; $\\frac{18+56}{2}\\cdot 20=740$."
+    },
+    {
+     "prompt": "$S_n=3n^2$ bo'lsa, $a_{10}$ ni toping.",
+     "options": [
+      "$57$",
+      "$30$",
+      "$54$",
+      "$300$"
+     ],
+     "answer": 0,
+     "explain": "$a_{10}=S_{10}-S_9$, $300-243=57$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $(x+2)+(x+5)+(x+8)+\\dots+(x+29)=175$",
+     "options": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$5$"
+     ],
+     "answer": 2,
+     "explain": "Qavslar soni $(29-2):3+1=10$. Sonlar yig'indisi $\\frac{2+29}{2}\\cdot 10=155$, demak $10x+155=175$, $x=2$."
+    }
+   ]
+  },
+  {
+   "id": "math-55",
+   "n": 55,
+   "title": "Geometrik progressiya",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ta'rif"
+    },
+    {
+     "t": "p",
+     "x": "Har bir hadi oldingisini **bir xil** songa ko'paytirishdan hosil bo'ladigan ketma-ketlik — **geometrik progressiya**. $q$ — uning **maxraji**: $q=\\frac{b_{n+1}}{b_n}$. $b_1\\ne 0$, $q\\ne 0$."
+    },
+    {
+     "t": "p",
+     "x": "$3$, $6$, $12$, $24$ ... da $q=2$; $27$, $-9$, $3$ ... da $q=-\\frac{1}{3}$."
+    },
+    {
+     "t": "h",
+     "x": "n-had formulasi"
+    },
+    {
+     "t": "f",
+     "x": "b_n=b_1\\cdot q^{n-1}, \\qquad \\frac{b_m}{b_n}=q^{m-n}"
+    },
+    {
+     "t": "h",
+     "x": "Xossalari"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Had kvadrati qo'shnilari ko'paytmasiga teng: $b_n^2=b_{n-1}\\cdot b_{n+1}$.",
+      "Nomerlari yig'indisi teng juftliklar ko'paytmasi teng: $b_2\\cdot b_7=b_4\\cdot b_5$.",
+      "Hadlari musbat bo'lsa, har bir had qo'shnilarining **o'rta geometrigi**: $b_n=\\sqrt{b_{n-1}\\cdot b_{n+1}}$."
+     ]
+    },
+    {
+     "t": "tb",
+     "head": [
+      "",
+      "Arifmetik",
+      "Geometrik"
+     ],
+     "rows": [
+      [
+       "Qoida",
+       "$+d$",
+       "$\\cdot q$"
+      ],
+      [
+       "n-had",
+       "$a_1+(n-1)d$",
+       "$b_1q^{n-1}$"
+      ],
+      [
+       "$x$, $y$, $z$ uchun shart",
+       "$2y=x+z$",
+       "$y^2=xz$"
+      ]
+     ]
+    },
+    {
+     "t": "w",
+     "x": "$q^2=4$ dan $q=2$ yoki $q=-2$. Shartda «hadlari musbat» deyilgan bo'lsagina manfiysi tashlanadi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$3$, $6$, $12$ ... progressiyaning $7$-hadini toping.",
+     "steps": [
+      "$b_1=3$, $q=2$.",
+      "$b_7=3\\cdot 2^6$, ya'ni $192$."
+     ],
+     "answer": "$192$"
+    },
+    {
+     "prompt": "$b_2=6$, $b_5=48$ bo'lsa, $b_1$ va $q$ ni toping.",
+     "steps": [
+      "$q^3=\\frac{48}{6}$, $q^3=8$, $q=2$.",
+      "$b_1=6:2$, ya'ni $3$."
+     ],
+     "answer": "$b_1=3$, $q=2$"
+    },
+    {
+     "prompt": "$4$ va $9$ orasiga shunday musbat son qo'yingki, uchalasi geometrik progressiya tashkil etsin.",
+     "steps": [
+      "$x^2=4\\cdot 9$.",
+      "$x=\\sqrt{36}$, ya'ni $6$."
+     ],
+     "answer": "$6$"
+    },
+    {
+     "prompt": "$x-1$, $x+2$, $3x$ — hadlari musbat geometrik progressiya. $x$ ni toping.",
+     "steps": [
+      "$(x+2)^2=3x(x-1)$.",
+      "$2x^2-7x-4=0$, $x=4$ yoki $x=-0{,}5$.",
+      "$x=4$ da $3$, $6$, $12$ — musbat. Ikkinchi ildizda hadlar musbat emas."
+     ],
+     "answer": "$4$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$b_1=5$, $q=2$ bo'lsa, $b_5$ ni toping.",
+     "options": [
+      "$80$",
+      "$40$",
+      "$50$",
+      "$160$"
+     ],
+     "answer": 0,
+     "explain": "$b_5=5\\cdot 2^4$, ya'ni $80$."
+    },
+    {
+     "prompt": "$81$, $27$, $9$ ... geometrik progressiyaning $6$-hadini toping.",
+     "options": [
+      "$\\frac{1}{9}$",
+      "$1$",
+      "$3$",
+      "$\\frac{1}{3}$"
+     ],
+     "answer": 3,
+     "explain": "$q=\\frac{1}{3}$, $81\\cdot\\left(\\frac{1}{3}\\right)^5=\\frac{1}{3}$."
+    },
+    {
+     "prompt": "$b_3=12$, $b_6=96$ bo'lsa, $q$ ni toping.",
+     "options": [
+      "$3$",
+      "$4$",
+      "$2$",
+      "$8$"
+     ],
+     "answer": 2,
+     "explain": "$q^3=\\frac{96}{12}$, $q^3=8$, $q=2$."
+    },
+    {
+     "prompt": "$b_1=2$, $q=-3$ bo'lsa, $b_4$ ni toping.",
+     "options": [
+      "$-162$",
+      "$-18$",
+      "$-54$",
+      "$54$"
+     ],
+     "answer": 2,
+     "explain": "$b_4=2\\cdot(-3)^3$, ya'ni $-54$."
+    },
+    {
+     "prompt": "Hadlari musbat geometrik progressiyada $b_2\\cdot b_6=36$. $b_4$ ni toping.",
+     "options": [
+      "$6$",
+      "$9$",
+      "$12$",
+      "$18$"
+     ],
+     "answer": 0,
+     "explain": "$2+6=4+4$, demak $b_4^2=36$, $b_4=6$."
+    },
+    {
+     "prompt": "$486$ soni $2$, $6$, $18$ ... progressiyaning nechanchi hadi?",
+     "options": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$"
+     ],
+     "answer": 1,
+     "explain": "$2\\cdot 3^{n-1}=486$, $3^{n-1}=243$, $n-1=5$, $n=6$."
+    },
+    {
+     "prompt": "$3$ va $48$ orasiga $3$ ta musbat son qo'yib, geometrik progressiya hosil qilindi. Uning maxrajini toping.",
+     "options": [
+      "$3$",
+      "$2$",
+      "$4$",
+      "$16$"
+     ],
+     "answer": 1,
+     "explain": "Jami $5$ ta had: $3q^4=48$, $q^4=16$, $q=2$."
+    },
+    {
+     "prompt": "Bakteriya har $20$ daqiqada ikkiga bo'linadi. $1$ ta bakteriyadan $3$ soatda nechta hosil bo'ladi?",
+     "options": [
+      "$18$",
+      "$256$",
+      "$1024$",
+      "$512$"
+     ],
+     "answer": 3,
+     "explain": "$3$ soatda $180:20=9$ marta bo'linadi: $2^9=512$."
+    },
+    {
+     "prompt": "Hadlari musbat geometrik progressiyada $b_2-b_1=4$, $b_4-b_1=52$. $q$ ni toping.",
+     "options": [
+      "$3$",
+      "$2$",
+      "$4$",
+      "$13$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{b_1(q^3-1)}{b_1(q-1)}=13$, ya'ni $q^2+q+1=13$. $q^2+q-12=0$, musbat ildizi $q=3$."
+    },
+    {
+     "prompt": "Geometrik progressiyaning dastlabki $5$ ta hadi ko'paytmasi $243$. Uchinchi hadini toping.",
+     "options": [
+      "$9$",
+      "$27$",
+      "$3$",
+      "$48{,}6$"
+     ],
+     "answer": 2,
+     "explain": "$b_1b_5=b_3^2$ va $b_2b_4=b_3^2$, demak ko'paytma $b_3^5=243$, $b_3=3$."
+    }
+   ]
+  },
+  {
+   "id": "math-56",
+   "n": 56,
+   "title": "Geometrik progressiya yig'indisi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Yig'indi formulasi"
+    },
+    {
+     "t": "p",
+     "x": "$q\\ne 1$ bo'lganda dastlabki $n$ ta had yig'indisi:"
+    },
+    {
+     "t": "f",
+     "x": "S_n=\\frac{b_1(q^n-1)}{q-1}, \\qquad S_n=\\frac{b_nq-b_1}{q-1}"
+    },
+    {
+     "t": "p",
+     "x": "$|q|<1$ bo'lsa, surat va maxrajning ishorasini almashtirgan qulay: $S_n=\\frac{b_1(1-q^n)}{1-q}$. $q=1$ bo'lsa, $S_n=nb_1$."
+    },
+    {
+     "t": "h",
+     "x": "Formula qayerdan chiqadi"
+    },
+    {
+     "t": "p",
+     "x": "$S_n$ ni $q$ ga ko'paytirib, o'zini ayirsak, o'rtadagi hadlar qisqaradi va $qS_n-S_n=b_1q^n-b_1$ qoladi."
+    },
+    {
+     "t": "h",
+     "x": "Yig'indidan hadni topish"
+    },
+    {
+     "t": "p",
+     "x": "Arifmetik progressiyadagidek: $b_n=S_n-S_{n-1}$, $b_1=S_1$."
+    },
+    {
+     "t": "h",
+     "x": "Foydali nisbat"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{S_{2n}}{S_n}=q^n+1"
+    },
+    {
+     "t": "w",
+     "x": "Formulada $q$ ning darajasi **$n$**, $n-1$ emas. $n-1$ — had formulasida."
+    },
+    {
+     "t": "p",
+     "x": "Hadlar sanog'i berilmasa, avval oxirgi haddan nechta had borligini toping yoki oxirgi had qatnashgan ikkinchi formulani qo'llang."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$b_1=3$, $q=2$ bo'lsa, $S_6$ ni toping.",
+     "steps": [
+      "$S_6=\\frac{3(2^6-1)}{2-1}$.",
+      "$3\\cdot 63=189$."
+     ],
+     "answer": "$189$"
+    },
+    {
+     "prompt": "Hisoblang: $1+2+2^2+\\dots+2^9$",
+     "steps": [
+      "$10$ ta had, $b_1=1$, $q=2$.",
+      "$2^{10}-1=1023$."
+     ],
+     "answer": "$1023$"
+    },
+    {
+     "prompt": "Hadlari musbat geometrik progressiyada $b_1=5$, $S_3=65$. $q$ ni toping.",
+     "steps": [
+      "$5(1+q+q^2)=65$, $q^2+q-12=0$.",
+      "$q=3$ yoki $q=-4$. Hadlar musbat, demak $q=3$."
+     ],
+     "answer": "$3$"
+    },
+    {
+     "prompt": "$b_1=2$, $q=3$, $S_n=242$ bo'lsa, $n$ ni toping.",
+     "steps": [
+      "$\\frac{2(3^n-1)}{3-1}=242$, ya'ni $3^n-1=242$.",
+      "$3^n=243$, $n=5$."
+     ],
+     "answer": "$5$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$b_1=4$, $q=3$ bo'lsa, $S_4$ ni toping.",
+     "options": [
+      "$108$",
+      "$156$",
+      "$320$",
+      "$160$"
+     ],
+     "answer": 3,
+     "explain": "$\\frac{4(3^4-1)}{3-1}=160$."
+    },
+    {
+     "prompt": "$b_1=1$, $q=-2$ bo'lsa, $S_6$ ni toping.",
+     "options": [
+      "$-63$",
+      "$21$",
+      "$-21$",
+      "$63$"
+     ],
+     "answer": 2,
+     "explain": "$\\frac{(-2)^6-1}{-2-1}=\\frac{63}{-3}=-21$."
+    },
+    {
+     "prompt": "$b_1=64$, $q=\\frac{1}{2}$ bo'lsa, $S_6$ ni toping.",
+     "options": [
+      "$124$",
+      "$126$",
+      "$127$",
+      "$128$"
+     ],
+     "answer": 1,
+     "explain": "$64+32+16+8+4+2=126$."
+    },
+    {
+     "prompt": "$S_n=3^n-1$ bo'lsa, $b_3$ ni toping.",
+     "options": [
+      "$8$",
+      "$9$",
+      "$18$",
+      "$26$"
+     ],
+     "answer": 2,
+     "explain": "$b_3=S_3-S_2$, $26-8=18$."
+    },
+    {
+     "prompt": "$b_1=3$, $b_n=96$, $q=2$ bo'lsa, $S_n$ ni toping.",
+     "options": [
+      "$99$",
+      "$189$",
+      "$186$",
+      "$192$"
+     ],
+     "answer": 1,
+     "explain": "$\\frac{96\\cdot 2-3}{2-1}=189$."
+    },
+    {
+     "prompt": "$1$, $2$, $4$ ... progressiyaning nechta hadi yig'indisi $511$ ga teng?",
+     "options": [
+      "$8$",
+      "$10$",
+      "$11$",
+      "$9$"
+     ],
+     "answer": 3,
+     "explain": "$2^n-1=511$, $2^n=512$, $n=9$."
+    },
+    {
+     "prompt": "Hadlari musbat geometrik progressiyada $b_1+b_2=12$, $b_3+b_4=108$. $b_1$ ni toping.",
+     "options": [
+      "$2$",
+      "$4$",
+      "$6$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explain": "$b_3+b_4=q^2(b_1+b_2)$, $q^2=9$, $q=3$. $b_1+3b_1=12$, $b_1=3$."
+    },
+    {
+     "prompt": "Geometrik progressiyada $\\frac{S_6}{S_3}=9$. $q$ ni toping.",
+     "options": [
+      "$2$",
+      "$3$",
+      "$8$",
+      "$\\sqrt{3}$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{q^6-1}{q^3-1}=q^3+1$, demak $q^3+1=9$, $q^3=8$, $q=2$."
+    },
+    {
+     "prompt": "Bola birinchi kuni $1\\,000$ so'm, har keyingi kuni oldingisidan ikki marta ko'p pul yig'di. $10$ kunda jami necha so'm yig'di?",
+     "options": [
+      "$1\\,023\\,000$",
+      "$512\\,000$",
+      "$1\\,000\\,000$",
+      "$1\\,024\\,000$"
+     ],
+     "answer": 0,
+     "explain": "$1\\,000\\cdot(2^{10}-1)=1\\,023\\,000$."
+    },
+    {
+     "prompt": "Hisoblang: $2+6+18+\\dots+1458$",
+     "options": [
+      "$2186$",
+      "$1484$",
+      "$2184$",
+      "$4372$"
+     ],
+     "answer": 0,
+     "explain": "$q=3$, oxirgi had $1458$: $\\frac{1458\\cdot 3-2}{3-1}=2186$."
+    }
+   ]
+  },
+  {
+   "id": "math-57",
+   "n": 57,
+   "title": "Cheksiz kamayuvchi geometrik progressiya",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ta'rif"
+    },
+    {
+     "t": "p",
+     "x": "$|q|<1$ bo'lgan geometrik progressiya — **cheksiz kamayuvchi**. Uning hadlari nolga yaqinlashadi, shuning uchun cheksiz ko'p hadining yig'indisi ham aniq son bo'ladi:"
+    },
+    {
+     "t": "f",
+     "x": "S=\\frac{b_1}{1-q}"
+    },
+    {
+     "t": "p",
+     "x": "Masalan, $1+\\frac{1}{2}+\\frac{1}{4}+\\frac{1}{8}+\\dots$ yig'indi $1:\\left(1-\\frac{1}{2}\\right)=2$ ga teng."
+    },
+    {
+     "t": "w",
+     "x": "Formula faqat $|q|<1$ da ishlaydi. $1+2+4+\\dots$ uchun u $-1$ berardi — bu ma'nosiz."
+    },
+    {
+     "t": "h",
+     "x": "Davriy kasrlar"
+    },
+    {
+     "t": "p",
+     "x": "$0{,}(27)$ — bu $0{,}27+0{,}0027+\\dots$, ya'ni $b_1=0{,}27$, $q=0{,}01$ bo'lgan progressiya: $\\frac{0{,}27}{1-0{,}01}=\\frac{27}{99}$."
+    },
+    {
+     "t": "h",
+     "x": "Kvadratlar yig'indisi"
+    },
+    {
+     "t": "p",
+     "x": "Hadlarning kvadratlari ham geometrik progressiya: birinchi hadi $b_1^2$, maxraji $q^2$. Yig'indisi $\\frac{b_1^2}{1-q^2}$."
+    },
+    {
+     "t": "h",
+     "x": "Cheksiz ifodalar"
+    },
+    {
+     "t": "p",
+     "x": "$\\sqrt{2\\sqrt{2\\sqrt{2\\dots}}}$ da ko'rsatkichlar $\\frac{1}{2}+\\frac{1}{4}+\\frac{1}{8}+\\dots$ yig'indisi $1$ ga teng, demak ifoda $2^1=2$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$12+4+\\frac{4}{3}+\\dots$ yig'indini toping.",
+     "steps": [
+      "$b_1=12$, $q=\\frac{1}{3}$.",
+      "$12:\\left(1-\\frac{1}{3}\\right)=18$."
+     ],
+     "answer": "$18$"
+    },
+    {
+     "prompt": "$0{,}(27)$ ni oddiy kasrga aylantiring.",
+     "steps": [
+      "$b_1=0{,}27$, $q=0{,}01$.",
+      "$\\frac{0{,}27}{0{,}99}=\\frac{27}{99}=\\frac{3}{11}$."
+     ],
+     "answer": "$\\frac{3}{11}$"
+    },
+    {
+     "prompt": "$S=16$, $b_1=12$ bo'lsa, $q$ ni toping.",
+     "steps": [
+      "$1-q=\\frac{12}{16}$.",
+      "$q=1-\\frac{3}{4}$, ya'ni $\\frac{1}{4}$."
+     ],
+     "answer": "$\\frac{1}{4}$"
+    },
+    {
+     "prompt": "$|x|<1$ bo'lsa, tenglamani yeching: $x+x^2+x^3+\\dots=4$",
+     "steps": [
+      "$\\frac{x}{1-x}=4$.",
+      "$x=4-4x$, $5x=4$, $x=0{,}8$ — shart bajariladi."
+     ],
+     "answer": "$0{,}8$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$b_1=6$, $q=\\frac{1}{3}$ bo'lsa, cheksiz yig'indini toping.",
+     "options": [
+      "$8$",
+      "$12$",
+      "$9$",
+      "$18$"
+     ],
+     "answer": 2,
+     "explain": "$6:\\frac{2}{3}=9$."
+    },
+    {
+     "prompt": "Yig'indini toping: $8-4+2-1+\\dots$",
+     "options": [
+      "$4$",
+      "$5$",
+      "$5\\frac{1}{3}$",
+      "$16$"
+     ],
+     "answer": 2,
+     "explain": "$q=-\\frac{1}{2}$: $8:1\\frac{1}{2}=5\\frac{1}{3}$."
+    },
+    {
+     "prompt": "$S=10$, $b_1=6$ bo'lsa, $q$ ni toping.",
+     "options": [
+      "$0{,}2$",
+      "$0{,}4$",
+      "$0{,}5$",
+      "$0{,}6$"
+     ],
+     "answer": 1,
+     "explain": "$1-q=\\frac{6}{10}$, $q=0{,}4$."
+    },
+    {
+     "prompt": "$S=24$, $q=\\frac{1}{4}$ bo'lsa, $b_1$ ni toping.",
+     "options": [
+      "$18$",
+      "$6$",
+      "$20$",
+      "$32$"
+     ],
+     "answer": 0,
+     "explain": "$b_1=S(1-q)$, $24\\cdot\\frac{3}{4}=18$."
+    },
+    {
+     "prompt": "$0{,}(45)$ ni oddiy kasrga aylantiring.",
+     "options": [
+      "$\\frac{9}{20}$",
+      "$\\frac{5}{11}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{2}$"
+     ],
+     "answer": 1,
+     "explain": "$0{,}(45)=\\frac{45}{99}=\\frac{5}{11}$."
+    },
+    {
+     "prompt": "$b_2=3$, $q=\\frac{1}{2}$ bo'lsa, cheksiz yig'indini toping.",
+     "options": [
+      "$6$",
+      "$12$",
+      "$9$",
+      "$15$"
+     ],
+     "answer": 1,
+     "explain": "$b_1=6$, $6:\\frac{1}{2}=12$."
+    },
+    {
+     "prompt": "Tomoni $4$ sm kvadrat tomonlarining o'rtalari tutashtirilib, ichiga yangi kvadrat chizildi, unga ham shunday va hokazo cheksiz. Hamma kvadratlar yuzlari yig'indisini toping (sm$^2$).",
+     "options": [
+      "$16$",
+      "$24$",
+      "$64$",
+      "$32$"
+     ],
+     "answer": 3,
+     "explain": "Har keyingi kvadrat yuzi oldingisining yarmi: $16:\\left(1-\\frac{1}{2}\\right)=32$."
+    },
+    {
+     "prompt": "Koptok $10$ m balandlikdan tashlandi va har safar oldingi balandlikning yarmigacha sakradi. U to'xtaguncha jami necha metr yo'l bosadi?",
+     "options": [
+      "$15$",
+      "$20$",
+      "$30$",
+      "$40$"
+     ],
+     "answer": 2,
+     "explain": "Tushish: $10:\\frac{1}{2}=20$ m. Ko'tarilish: $5:\\frac{1}{2}=10$ m. Jami $20+10=30$."
+    },
+    {
+     "prompt": "Hisoblang: $\\sqrt{3\\sqrt{3\\sqrt{3\\dots}}}$",
+     "options": [
+      "$3$",
+      "$\\sqrt{3}$",
+      "$9$",
+      "$3\\sqrt{3}$"
+     ],
+     "answer": 0,
+     "explain": "Ko'rsatkichlar yig'indisi $\\frac{1}{2}+\\frac{1}{4}+\\dots$ $1$ ga teng: $3^1=3$."
+    },
+    {
+     "prompt": "Cheksiz kamayuvchi geometrik progressiya yig'indisi $9$, hadlari kvadratlarining yig'indisi $40{,}5$. $q$ ni toping.",
+     "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{3}$"
+     ],
+     "answer": 3,
+     "explain": "$b_1=9(1-q)$ va $\\frac{b_1^2}{1-q^2}=40{,}5$. Bo'lsak: $\\frac{b_1}{1+q}=4{,}5$, demak $9(1-q)=4{,}5(1+q)$, $q=\\frac{1}{3}$."
+    }
+   ]
+  },
+  {
+   "id": "math-58",
+   "n": 58,
+   "title": "Ko'rsatkichli funksiya",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ta'rif"
+    },
+    {
+     "t": "p",
+     "x": "$y=a^x$ ($a>0$, $a\\ne 1$) — **ko'rsatkichli funksiya**. Asos o'zgarmas, o'zgaruvchi ko'rsatkichda turadi."
+    },
+    {
+     "t": "g",
+     "xr": [
+      -4,
+      4
+     ],
+     "yr": [
+      -1,
+      6
+     ],
+     "lines": [
+      {
+       "x": "$y=2^x$",
+       "pts": [
+        [
+         -4.0,
+         0.062
+        ],
+        [
+         -3.9,
+         0.067
+        ],
+        [
+         -3.8,
+         0.072
+        ],
+        [
+         -3.7,
+         0.077
+        ],
+        [
+         -3.6,
+         0.082
+        ],
+        [
+         -3.5,
+         0.088
+        ],
+        [
+         -3.4,
+         0.095
+        ],
+        [
+         -3.3,
+         0.102
+        ],
+        [
+         -3.2,
+         0.109
+        ],
+        [
+         -3.1,
+         0.117
+        ],
+        [
+         -3.0,
+         0.125
+        ],
+        [
+         -2.9,
+         0.134
+        ],
+        [
+         -2.8,
+         0.144
+        ],
+        [
+         -2.7,
+         0.154
+        ],
+        [
+         -2.6,
+         0.165
+        ],
+        [
+         -2.5,
+         0.177
+        ],
+        [
+         -2.4,
+         0.189
+        ],
+        [
+         -2.3,
+         0.203
+        ],
+        [
+         -2.2,
+         0.218
+        ],
+        [
+         -2.1,
+         0.233
+        ],
+        [
+         -2.0,
+         0.25
+        ],
+        [
+         -1.9,
+         0.268
+        ],
+        [
+         -1.8,
+         0.287
+        ],
+        [
+         -1.7,
+         0.308
+        ],
+        [
+         -1.6,
+         0.33
+        ],
+        [
+         -1.5,
+         0.354
+        ],
+        [
+         -1.4,
+         0.379
+        ],
+        [
+         -1.3,
+         0.406
+        ],
+        [
+         -1.2,
+         0.435
+        ],
+        [
+         -1.1,
+         0.467
+        ],
+        [
+         -1.0,
+         0.5
+        ],
+        [
+         -0.9,
+         0.536
+        ],
+        [
+         -0.8,
+         0.574
+        ],
+        [
+         -0.7,
+         0.616
+        ],
+        [
+         -0.6,
+         0.66
+        ],
+        [
+         -0.5,
+         0.707
+        ],
+        [
+         -0.4,
+         0.758
+        ],
+        [
+         -0.3,
+         0.812
+        ],
+        [
+         -0.2,
+         0.871
+        ],
+        [
+         -0.1,
+         0.933
+        ],
+        [
+         0.0,
+         1.0
+        ],
+        [
+         0.1,
+         1.072
+        ],
+        [
+         0.2,
+         1.149
+        ],
+        [
+         0.3,
+         1.231
+        ],
+        [
+         0.4,
+         1.32
+        ],
+        [
+         0.5,
+         1.414
+        ],
+        [
+         0.6,
+         1.516
+        ],
+        [
+         0.7,
+         1.625
+        ],
+        [
+         0.8,
+         1.741
+        ],
+        [
+         0.9,
+         1.866
+        ],
+        [
+         1.0,
+         2.0
+        ],
+        [
+         1.1,
+         2.144
+        ],
+        [
+         1.2,
+         2.297
+        ],
+        [
+         1.3,
+         2.462
+        ],
+        [
+         1.4,
+         2.639
+        ],
+        [
+         1.5,
+         2.828
+        ],
+        [
+         1.6,
+         3.031
+        ],
+        [
+         1.7,
+         3.249
+        ],
+        [
+         1.8,
+         3.482
+        ],
+        [
+         1.9,
+         3.732
+        ],
+        [
+         2.0,
+         4.0
+        ],
+        [
+         2.1,
+         4.287
+        ],
+        [
+         2.2,
+         4.595
+        ],
+        [
+         2.3,
+         4.925
+        ],
+        [
+         2.4,
+         5.278
+        ],
+        [
+         2.5,
+         5.657
+        ]
+       ]
+      },
+      {
+       "x": "$y=\\left(\\frac{1}{2}\\right)^x$",
+       "pts": [
+        [
+         -2.5,
+         5.657
+        ],
+        [
+         -2.4,
+         5.278
+        ],
+        [
+         -2.3,
+         4.925
+        ],
+        [
+         -2.2,
+         4.595
+        ],
+        [
+         -2.1,
+         4.287
+        ],
+        [
+         -2.0,
+         4.0
+        ],
+        [
+         -1.9,
+         3.732
+        ],
+        [
+         -1.8,
+         3.482
+        ],
+        [
+         -1.7,
+         3.249
+        ],
+        [
+         -1.6,
+         3.031
+        ],
+        [
+         -1.5,
+         2.828
+        ],
+        [
+         -1.4,
+         2.639
+        ],
+        [
+         -1.3,
+         2.462
+        ],
+        [
+         -1.2,
+         2.297
+        ],
+        [
+         -1.1,
+         2.144
+        ],
+        [
+         -1.0,
+         2.0
+        ],
+        [
+         -0.9,
+         1.866
+        ],
+        [
+         -0.8,
+         1.741
+        ],
+        [
+         -0.7,
+         1.625
+        ],
+        [
+         -0.6,
+         1.516
+        ],
+        [
+         -0.5,
+         1.414
+        ],
+        [
+         -0.4,
+         1.32
+        ],
+        [
+         -0.3,
+         1.231
+        ],
+        [
+         -0.2,
+         1.149
+        ],
+        [
+         -0.1,
+         1.072
+        ],
+        [
+         0.0,
+         1.0
+        ],
+        [
+         0.1,
+         0.933
+        ],
+        [
+         0.2,
+         0.871
+        ],
+        [
+         0.3,
+         0.812
+        ],
+        [
+         0.4,
+         0.758
+        ],
+        [
+         0.5,
+         0.707
+        ],
+        [
+         0.6,
+         0.66
+        ],
+        [
+         0.7,
+         0.616
+        ],
+        [
+         0.8,
+         0.574
+        ],
+        [
+         0.9,
+         0.536
+        ],
+        [
+         1.0,
+         0.5
+        ],
+        [
+         1.1,
+         0.467
+        ],
+        [
+         1.2,
+         0.435
+        ],
+        [
+         1.3,
+         0.406
+        ],
+        [
+         1.4,
+         0.379
+        ],
+        [
+         1.5,
+         0.354
+        ],
+        [
+         1.6,
+         0.33
+        ],
+        [
+         1.7,
+         0.308
+        ],
+        [
+         1.8,
+         0.287
+        ],
+        [
+         1.9,
+         0.268
+        ],
+        [
+         2.0,
+         0.25
+        ],
+        [
+         2.1,
+         0.233
+        ],
+        [
+         2.2,
+         0.218
+        ],
+        [
+         2.3,
+         0.203
+        ],
+        [
+         2.4,
+         0.189
+        ],
+        [
+         2.5,
+         0.177
+        ],
+        [
+         2.6,
+         0.165
+        ],
+        [
+         2.7,
+         0.154
+        ],
+        [
+         2.8,
+         0.144
+        ],
+        [
+         2.9,
+         0.134
+        ],
+        [
+         3.0,
+         0.125
+        ],
+        [
+         3.1,
+         0.117
+        ],
+        [
+         3.2,
+         0.109
+        ],
+        [
+         3.3,
+         0.102
+        ],
+        [
+         3.4,
+         0.095
+        ],
+        [
+         3.5,
+         0.088
+        ],
+        [
+         3.6,
+         0.082
+        ],
+        [
+         3.7,
+         0.077
+        ],
+        [
+         3.8,
+         0.072
+        ],
+        [
+         3.9,
+         0.067
+        ],
+        [
+         4.0,
+         0.062
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       2.0
+      ],
+      [
+       2.0,
+       4.0
+      ],
+      [
+       -1.0,
+       2.0
+      ],
+      [
+       -2.0,
+       4.0
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Xossalari"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Xossa",
+      "$a>1$",
+      "$0<a<1$"
+     ],
+     "rows": [
+      [
+       "Aniqlanish sohasi",
+       "hamma sonlar",
+       "hamma sonlar"
+      ],
+      [
+       "Qiymatlar to'plami",
+       "$(0;+\\infty)$",
+       "$(0;+\\infty)$"
+      ],
+      [
+       "O'zgarishi",
+       "o'sadi",
+       "kamayadi"
+      ],
+      [
+       "Umumiy nuqta",
+       "$(0;1)$",
+       "$(0;1)$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Grafik $Ox$ o'qiga cheksiz yaqinlashadi, lekin uni kesmaydi: $a^x>0$ doim."
+    },
+    {
+     "t": "p",
+     "x": "$\\left(\\frac{1}{a}\\right)^x=a^{-x}$, shuning uchun $y=2^x$ va $y=\\left(\\frac{1}{2}\\right)^x$ grafiklari $Oy$ o'qiga nisbatan simmetrik."
+    },
+    {
+     "t": "h",
+     "x": "Taqqoslash"
+    },
+    {
+     "t": "l",
+     "items": [
+      "$a>1$: ko'rsatkichi katta bo'lgan daraja **katta**.",
+      "$0<a<1$: ko'rsatkichi katta bo'lgan daraja **kichik**."
+     ]
+    },
+    {
+     "t": "w",
+     "x": "$x^2$ va $2^x$ — boshqa-boshqa funksiyalar. Birinchisi darajali, ikkinchisi ko'rsatkichli."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Taqqoslang: $0{,}7^{1{,}5}$ va $0{,}7^2$",
+     "steps": [
+      "Asos $0{,}7<1$ — funksiya kamayadi.",
+      "$1{,}5<2$, demak $0{,}7^{1{,}5}>0{,}7^2$."
+     ],
+     "answer": "Birinchisi katta"
+    },
+    {
+     "prompt": "$y=3^x-4$ funksiyaning qiymatlar to'plamini toping.",
+     "steps": [
+      "$3^x>0$.",
+      "Ikkala tomondan $4$ ni ayiramiz: $3^x-4>-4$."
+     ],
+     "answer": "$(-4;+\\infty)$"
+    },
+    {
+     "prompt": "$y=a^x$ grafigi $(2;25)$ nuqtadan o'tadi. $a$ ni toping.",
+     "steps": [
+      "$a^2=25$, $a>0$, demak $a=5$."
+     ],
+     "answer": "$5$"
+    },
+    {
+     "prompt": "$y=2^x$ funksiyaning $[-1;3]$ kesmadagi eng katta va eng kichik qiymatini toping.",
+     "steps": [
+      "Funksiya o'sadi, qiymatlar kesma uchlarida: $2^{-1}=0{,}5$ va $2^3=8$."
+     ],
+     "answer": "$8$ va $0{,}5$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Qaysi funksiya o'suvchi?",
+     "options": [
+      "$y=0{,}4^x$",
+      "$y=\\left(\\frac{1}{2}\\right)^x$",
+      "$y=3^{-x}$",
+      "$y=\\left(\\frac{5}{3}\\right)^x$"
+     ],
+     "answer": 3,
+     "explain": "$\\frac{5}{3}>1$. Qolganlarida asos $1$ dan kichik ($3^{-x}=\\left(\\frac{1}{3}\\right)^x$)."
+    },
+    {
+     "prompt": "$y=4^x$ funksiyaning $x=1{,}5$ dagi qiymatini toping.",
+     "options": [
+      "$6$",
+      "$16$",
+      "$32$",
+      "$8$"
+     ],
+     "answer": 3,
+     "explain": "$4^{1{,}5}=(\\sqrt{4})^3=8$."
+    },
+    {
+     "prompt": "$y=2^x+3$ funksiyaning qiymatlar to'plamini toping.",
+     "options": [
+      "$[3;+\\infty)$",
+      "$(0;+\\infty)$",
+      "$[4;+\\infty)$",
+      "$(3;+\\infty)$"
+     ],
+     "answer": 3,
+     "explain": "$2^x>0$, demak $2^x+3>3$. $3$ ning o'zi qiymat bo'lmaydi."
+    },
+    {
+     "prompt": "$y=a^x$ grafigi $(-2;9)$ nuqtadan o'tadi. $a$ ni toping.",
+     "options": [
+      "$-3$",
+      "$\\frac{1}{3}$",
+      "$3$",
+      "$\\frac{1}{9}$"
+     ],
+     "answer": 1,
+     "explain": "$a^{-2}=9$, $a^2=\\frac{1}{9}$, $a=\\frac{1}{3}$."
+    },
+    {
+     "prompt": "Eng katta sonni toping.",
+     "options": [
+      "$2^{-1}$",
+      "$2^{0{,}5}$",
+      "$2^0$",
+      "$2^{\\frac{1}{3}}$"
+     ],
+     "answer": 1,
+     "explain": "Asos $2>1$, ko'rsatkichi eng kattasi katta: $\\frac{1}{3}<0{,}5$."
+    },
+    {
+     "prompt": "$y=\\left(\\frac{1}{3}\\right)^x$ funksiyaning $[-2;1]$ kesmadagi eng katta qiymatini toping.",
+     "options": [
+      "$9$",
+      "$\\frac{1}{3}$",
+      "$1$",
+      "$3$"
+     ],
+     "answer": 0,
+     "explain": "Funksiya kamayadi, eng katta qiymat chap uchida: $\\left(\\frac{1}{3}\\right)^{-2}=9$."
+    },
+    {
+     "prompt": "$y=5^{x+1}-2$ grafigi $Oy$ o'qini qaysi nuqtada kesadi?",
+     "options": [
+      "$(0;-1)$",
+      "$(0;5)$",
+      "$(0;3)$",
+      "$(3;0)$"
+     ],
+     "answer": 2,
+     "explain": "$x=0$ da $5^1-2=3$."
+    },
+    {
+     "prompt": "$a^{0{,}6}>a^{0{,}8}$ bo'lsa, $a$ haqida nima deyish mumkin?",
+     "options": [
+      "$a>1$",
+      "$0<a<1$",
+      "$a=1$",
+      "$a<0$"
+     ],
+     "answer": 1,
+     "explain": "Kichik ko'rsatkichli daraja katta — funksiya kamayuvchi, demak asos $0$ va $1$ orasida."
+    },
+    {
+     "prompt": "$y=2^{4x-x^2}$ funksiyaning eng katta qiymatini toping.",
+     "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$32$"
+     ],
+     "answer": 2,
+     "explain": "$4x-x^2$ ning eng katta qiymati $x=2$ da: $8-4=4$. Asos $1$ dan katta, demak $2^4=16$."
+    },
+    {
+     "prompt": "$x$ qiymati $3$ ga ortsa, $y=2^x$ funksiya qiymati necha marta ortadi?",
+     "options": [
+      "$8$",
+      "$3$",
+      "$6$",
+      "$9$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{2^{x+3}}{2^x}=2^3=8$."
+    }
+   ]
+  },
+  {
+   "id": "math-59",
+   "n": 59,
+   "title": "Ko'rsatkichli tenglamalar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "1-usul. Bir xil asosga keltirish"
+    },
+    {
+     "t": "p",
+     "x": "$a>0$, $a\\ne 1$ bo'lsa, $a^{f(x)}=a^{g(x)}$ dan $f(x)=g(x)$ kelib chiqadi."
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Son",
+      "Daraja ko'rinishi"
+     ],
+     "rows": [
+      [
+       "$4$, $8$, $16$, $32$",
+       "$2^2$, $2^3$, $2^4$, $2^5$"
+      ],
+      [
+       "$9$, $27$, $81$",
+       "$3^2$, $3^3$, $3^4$"
+      ],
+      [
+       "$0{,}5$ va $0{,}125$",
+       "$2^{-1}$ va $2^{-3}$"
+      ],
+      [
+       "$\\sqrt{a}$",
+       "$a^{\\frac{1}{2}}$"
+      ],
+      [
+       "$1$",
+       "$a^0$"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "2-usul. Qavsdan chiqarish"
+    },
+    {
+     "t": "p",
+     "x": "$3^{x+2}-3^x$ kabi ifodada kichik darajani qavsdan chiqaramiz: $3^{x+2}-3^x=3^x(3^2-1)=8\\cdot 3^x$."
+    },
+    {
+     "t": "h",
+     "x": "3-usul. Yangi o'zgaruvchi"
+    },
+    {
+     "t": "p",
+     "x": "$4^x=(2^x)^2$ bo'lgani uchun $4^x-6\\cdot 2^x+8=0$ da $t=2^x$ desak, kvadrat tenglama chiqadi. Bunda $t>0$."
+    },
+    {
+     "t": "w",
+     "x": "$t$ manfiy yoki nol chiqsa, u ildiz bermaydi: $2^x=-3$ tenglamaning yechimi yo'q."
+    },
+    {
+     "t": "h",
+     "x": "4-usul. Bo'lish"
+    },
+    {
+     "t": "p",
+     "x": "$a^{f(x)}=b^{f(x)}$ ($a\\ne b$) da ikkala tomonni $b^{f(x)}$ ga bo'lsak, $\\left(\\frac{a}{b}\\right)^{f(x)}=1$ qoladi, demak $f(x)=0$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Tenglamani yeching: $2^{3x-1}=32$",
+     "steps": [
+      "$32=2^5$, demak $3x-1=5$.",
+      "$x=2$."
+     ],
+     "answer": "$2$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $3^{x+2}-3^x=72$",
+     "steps": [
+      "$3^x(9-1)=72$, $3^x=9$.",
+      "$x=2$."
+     ],
+     "answer": "$2$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $4^x-6\\cdot 2^x+8=0$",
+     "steps": [
+      "$t=2^x$: $t^2-6t+8=0$, $t=2$ yoki $t=4$.",
+      "$2^x=2$ dan $x=1$; $2^x=4$ dan $x=2$."
+     ],
+     "answer": "$1$ va $2$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $3^{x+1}=2^{x+1}$",
+     "steps": [
+      "$\\left(\\frac{3}{2}\\right)^{x+1}=1$.",
+      "$x+1=0$, $x=-1$."
+     ],
+     "answer": "$-1$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Tenglamani yeching: $5^{2x-1}=125$",
+     "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$13$"
+     ],
+     "answer": 1,
+     "explain": "$2x-1=3$, $x=2$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\left(\\frac{1}{3}\\right)^x=81$",
+     "options": [
+      "$-4$",
+      "$-3$",
+      "$4$",
+      "$27$"
+     ],
+     "answer": 0,
+     "explain": "$3^{-x}=3^4$, $x=-4$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $2^{x^2-3x}=16$",
+     "options": [
+      "$-4$ va $1$",
+      "$0$ va $3$",
+      "$-1$ va $4$",
+      "Faqat $4$"
+     ],
+     "answer": 2,
+     "explain": "$x^2-3x=4$, $x^2-3x-4=0$: $x=4$ yoki $x=-1$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $2^{x+3}+2^x=36$",
+     "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explain": "$2^x(8+1)=36$, $2^x=4$, $x=2$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $9^x-4\\cdot 3^x+3=0$",
+     "options": [
+      "$1$ va $3$",
+      "Faqat $1$",
+      "$0$ va $1$",
+      "$-1$ va $0$"
+     ],
+     "answer": 2,
+     "explain": "$t=3^x$: $t^2-4t+3=0$, $t=1$ yoki $t=3$. Demak $x=0$ yoki $x=1$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $4^{x+1}=8^{x-1}$",
+     "options": [
+      "$1$",
+      "$2$",
+      "$5$",
+      "$3$"
+     ],
+     "answer": 2,
+     "explain": "$2(x+1)=3(x-1)$, $2x+2=3x-3$, $x=5$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $7^{x-2}=3^{x-2}$",
+     "options": [
+      "$0$",
+      "$1$",
+      "Ildizi yo'q",
+      "$2$"
+     ],
+     "answer": 3,
+     "explain": "Asoslar har xil, darajalar teng — ko'rsatkich nol: $x-2=0$, $x=2$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $25^x-4\\cdot 5^x-5=0$",
+     "options": [
+      "$0$ va $1$",
+      "$-1$ va $5$",
+      "$5$",
+      "$1$"
+     ],
+     "answer": 3,
+     "explain": "$t=5^x$: $t^2-4t-5=0$, $t=5$ yoki $t=-1$. Manfiysi mos emas, $5^x=5$, $x=1$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\sqrt{2^x}=8$",
+     "options": [
+      "$6$",
+      "$3$",
+      "$4$",
+      "$1{,}5$"
+     ],
+     "answer": 0,
+     "explain": "$2^{\\frac{x}{2}}=2^3$, $\\frac{x}{2}=3$, $x=6$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\left(\\frac{2}{3}\\right)^x\\cdot\\left(\\frac{9}{8}\\right)^x=\\frac{27}{64}$",
+     "options": [
+      "$3$",
+      "$-3$",
+      "$2$",
+      "$4$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{2}{3}\\cdot\\frac{9}{8}=\\frac{3}{4}$, demak $\\left(\\frac{3}{4}\\right)^x=\\left(\\frac{3}{4}\\right)^3$, $x=3$."
+    }
+   ]
+  },
+  {
+   "id": "math-60",
+   "n": 60,
+   "title": "Ko'rsatkichli tengsizliklar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Asosiy qoida"
+    },
+    {
+     "t": "p",
+     "x": "Ikkala tomonni bir xil asosga keltiramiz va $a^{f(x)}>a^{g(x)}$ dan ko'rsatkichlar tengsizligiga o'tamiz:"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Asos",
+      "Natija"
+     ],
+     "rows": [
+      [
+       "$a>1$",
+       "$f(x)>g(x)$ (belgi saqlanadi)"
+      ],
+      [
+       "$0<a<1$",
+       "$f(x)<g(x)$ (belgi almashadi)"
+      ]
+     ]
+    },
+    {
+     "t": "w",
+     "x": "Asos $1$ dan kichik bo'lsa, belgini almashtirishni unutmang — bu mavzudagi eng ko'p xato."
+    },
+    {
+     "t": "p",
+     "x": "Xavotir bo'lmasin desangiz, asosni $1$ dan katta qilib oling: $\\left(\\frac{1}{3}\\right)^{2x-1}=3^{1-2x}$."
+    },
+    {
+     "t": "h",
+     "x": "O'ng tomon manfiy yoki nol bo'lsa"
+    },
+    {
+     "t": "l",
+     "items": [
+      "$a^x>-3$ — istalgan son, chunki daraja doim musbat.",
+      "$a^x<0$ — yechimi yo'q."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Kvadrat tengsizlikka keltirish"
+    },
+    {
+     "t": "p",
+     "x": "$t=a^x$ deb belgilab, $t$ ga nisbatan kvadrat tengsizlikni yechamiz. $t$ ning oralig'idan $x$ ga **qaytamiz**: $1<2^x<4$ bo'lsa, $1=2^0$ va $4=2^2$, demak $0<x<2$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Tengsizlikni yeching: $2^x>16$",
+     "steps": [
+      "$16=2^4$, asos $1$ dan katta.",
+      "$x>4$."
+     ],
+     "answer": "$(4;+\\infty)$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\left(\\frac{1}{3}\\right)^{2x-1}\\ge\\frac{1}{27}$",
+     "steps": [
+      "$\\frac{1}{27}=\\left(\\frac{1}{3}\\right)^3$, asos $1$ dan kichik — belgi almashadi.",
+      "$2x-1\\le 3$, $x\\le 2$."
+     ],
+     "answer": "$(-\\infty;2]$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $4^x-5\\cdot 2^x+4<0$",
+     "steps": [
+      "$t=2^x$: $t^2-5t+4<0$, demak $1<t<4$.",
+      "$1<2^x<4$, ya'ni $0<x<2$."
+     ],
+     "answer": "$(0;2)$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $0{,}5^{x^2-2x}>0{,}125$",
+     "steps": [
+      "$0{,}125=0{,}5^3$, belgi almashadi: $x^2-2x<3$.",
+      "$x^2-2x-3<0$, ildizlar $-1$ va $3$: $-1<x<3$."
+     ],
+     "answer": "$(-1;3)$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Tengsizlikni yeching: $3^x<27$",
+     "options": [
+      "$(0;3)$",
+      "$(3;+\\infty)$",
+      "$(-\\infty;3)$",
+      "$(-\\infty;9)$"
+     ],
+     "answer": 2,
+     "explain": "$27=3^3$, asos $1$ dan katta: $x<3$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\left(\\frac{1}{2}\\right)^x\\le 8$",
+     "options": [
+      "$(-\\infty;-3]$",
+      "$[-3;+\\infty)$",
+      "$(-\\infty;3]$",
+      "$[3;+\\infty)$"
+     ],
+     "answer": 1,
+     "explain": "$2^{-x}\\le 2^3$, $-x\\le 3$, $x\\ge -3$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $5^{2x-3}>5$",
+     "options": [
+      "$(2;+\\infty)$",
+      "$(-\\infty;2)$",
+      "$(1;+\\infty)$",
+      "$(4;+\\infty)$"
+     ],
+     "answer": 0,
+     "explain": "$2x-3>1$, $2x>4$, $x>2$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $0{,}2^{x+1}<0{,}04$",
+     "options": [
+      "$(-\\infty;1)$",
+      "$(2;+\\infty)$",
+      "$(-\\infty;2)$",
+      "$(1;+\\infty)$"
+     ],
+     "answer": 3,
+     "explain": "$0{,}04=0{,}2^2$, asos $1$ dan kichik: $x+1>2$, $x>1$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $2^x>-3$",
+     "options": [
+      "Yechimi yo'q",
+      "$(-3;+\\infty)$",
+      "$(0;+\\infty)$",
+      "Istalgan son"
+     ],
+     "answer": 3,
+     "explain": "Daraja doim musbat, har qanday manfiy sondan katta."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $7^x<0$",
+     "options": [
+      "Istalgan son",
+      "Yechimi yo'q",
+      "$(-\\infty;0)$",
+      "$(-\\infty;1)$"
+     ],
+     "answer": 1,
+     "explain": "Musbat sonning darajasi manfiy ham, nol ham bo'lmaydi."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $2^{x^2-1}<8$",
+     "options": [
+      "$(-\\infty;2)$",
+      "$(-2;2)$",
+      "$(-3;3)$",
+      "$(-\\infty;-2)\\cup(2;+\\infty)$"
+     ],
+     "answer": 1,
+     "explain": "$x^2-1<3$, $x^2<4$, $-2<x<2$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $9^x-10\\cdot 3^x+9\\le 0$",
+     "options": [
+      "$[0;2]$",
+      "$[1;9]$",
+      "$[0;9]$",
+      "$(-\\infty;0]\\cup[2;+\\infty)$"
+     ],
+     "answer": 0,
+     "explain": "$t=3^x$: $t^2-10t+9\\le 0$, $1\\le t\\le 9$. $1\\le 3^x\\le 9$, demak $0\\le x\\le 2$."
+    },
+    {
+     "prompt": "$\\frac{1}{4}\\le 2^x<32$ tengsizlikning nechta butun yechimi bor?",
+     "options": [
+      "$7$",
+      "$5$",
+      "$6$",
+      "$8$"
+     ],
+     "answer": 0,
+     "explain": "$-2\\le x<5$: $-2$, $-1$, $0$, $1$, $2$, $3$, $4$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $3^{x+1}+3^x\\ge 36$",
+     "options": [
+      "$(-\\infty;2]$",
+      "$[3;+\\infty)$",
+      "$[2;+\\infty)$",
+      "$[1;+\\infty)$"
+     ],
+     "answer": 2,
+     "explain": "$3^x(3+1)\\ge 36$, $3^x\\ge 9$, $x\\ge 2$."
+    }
+   ]
+  },
+  {
+   "id": "math-61",
+   "n": 61,
+   "title": "Ko'rsatkichli tenglama va tengsizliklarni grafik usulda yechish",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Usulning mohiyati"
+    },
+    {
+     "t": "p",
+     "x": "$2^x=3-x$ kabi tenglamani bir asosga keltirib bo'lmaydi. Ikkala tomonni alohida funksiya deb, grafiklarini bitta chizmada chizamiz. **Kesishish nuqtalarining abssissalari** — tenglama ildizlari."
+    },
+    {
+     "t": "g",
+     "xr": [
+      -3,
+      5
+     ],
+     "yr": [
+      -2,
+      6
+     ],
+     "lines": [
+      {
+       "x": "$y=2^x$",
+       "pts": [
+        [
+         -3.0,
+         0.125
+        ],
+        [
+         -2.9,
+         0.134
+        ],
+        [
+         -2.8,
+         0.144
+        ],
+        [
+         -2.7,
+         0.154
+        ],
+        [
+         -2.6,
+         0.165
+        ],
+        [
+         -2.5,
+         0.177
+        ],
+        [
+         -2.4,
+         0.189
+        ],
+        [
+         -2.3,
+         0.203
+        ],
+        [
+         -2.2,
+         0.218
+        ],
+        [
+         -2.1,
+         0.233
+        ],
+        [
+         -2.0,
+         0.25
+        ],
+        [
+         -1.9,
+         0.268
+        ],
+        [
+         -1.8,
+         0.287
+        ],
+        [
+         -1.7,
+         0.308
+        ],
+        [
+         -1.6,
+         0.33
+        ],
+        [
+         -1.5,
+         0.354
+        ],
+        [
+         -1.4,
+         0.379
+        ],
+        [
+         -1.3,
+         0.406
+        ],
+        [
+         -1.2,
+         0.435
+        ],
+        [
+         -1.1,
+         0.467
+        ],
+        [
+         -1.0,
+         0.5
+        ],
+        [
+         -0.9,
+         0.536
+        ],
+        [
+         -0.8,
+         0.574
+        ],
+        [
+         -0.7,
+         0.616
+        ],
+        [
+         -0.6,
+         0.66
+        ],
+        [
+         -0.5,
+         0.707
+        ],
+        [
+         -0.4,
+         0.758
+        ],
+        [
+         -0.3,
+         0.812
+        ],
+        [
+         -0.2,
+         0.871
+        ],
+        [
+         -0.1,
+         0.933
+        ],
+        [
+         0.0,
+         1.0
+        ],
+        [
+         0.1,
+         1.072
+        ],
+        [
+         0.2,
+         1.149
+        ],
+        [
+         0.3,
+         1.231
+        ],
+        [
+         0.4,
+         1.32
+        ],
+        [
+         0.5,
+         1.414
+        ],
+        [
+         0.6,
+         1.516
+        ],
+        [
+         0.7,
+         1.625
+        ],
+        [
+         0.8,
+         1.741
+        ],
+        [
+         0.9,
+         1.866
+        ],
+        [
+         1.0,
+         2.0
+        ],
+        [
+         1.1,
+         2.144
+        ],
+        [
+         1.2,
+         2.297
+        ],
+        [
+         1.3,
+         2.462
+        ],
+        [
+         1.4,
+         2.639
+        ],
+        [
+         1.5,
+         2.828
+        ],
+        [
+         1.6,
+         3.031
+        ],
+        [
+         1.7,
+         3.249
+        ],
+        [
+         1.8,
+         3.482
+        ],
+        [
+         1.9,
+         3.732
+        ],
+        [
+         2.0,
+         4.0
+        ],
+        [
+         2.1,
+         4.287
+        ],
+        [
+         2.2,
+         4.595
+        ],
+        [
+         2.3,
+         4.925
+        ],
+        [
+         2.4,
+         5.278
+        ],
+        [
+         2.5,
+         5.657
+        ]
+       ]
+      },
+      {
+       "x": "$y=3-x$",
+       "pts": [
+        [
+         -3.0,
+         6.0
+        ],
+        [
+         -2.9,
+         5.9
+        ],
+        [
+         -2.8,
+         5.8
+        ],
+        [
+         -2.7,
+         5.7
+        ],
+        [
+         -2.6,
+         5.6
+        ],
+        [
+         -2.5,
+         5.5
+        ],
+        [
+         -2.4,
+         5.4
+        ],
+        [
+         -2.3,
+         5.3
+        ],
+        [
+         -2.2,
+         5.2
+        ],
+        [
+         -2.1,
+         5.1
+        ],
+        [
+         -2.0,
+         5.0
+        ],
+        [
+         -1.9,
+         4.9
+        ],
+        [
+         -1.8,
+         4.8
+        ],
+        [
+         -1.7,
+         4.7
+        ],
+        [
+         -1.6,
+         4.6
+        ],
+        [
+         -1.5,
+         4.5
+        ],
+        [
+         -1.4,
+         4.4
+        ],
+        [
+         -1.3,
+         4.3
+        ],
+        [
+         -1.2,
+         4.2
+        ],
+        [
+         -1.1,
+         4.1
+        ],
+        [
+         -1.0,
+         4.0
+        ],
+        [
+         -0.9,
+         3.9
+        ],
+        [
+         -0.8,
+         3.8
+        ],
+        [
+         -0.7,
+         3.7
+        ],
+        [
+         -0.6,
+         3.6
+        ],
+        [
+         -0.5,
+         3.5
+        ],
+        [
+         -0.4,
+         3.4
+        ],
+        [
+         -0.3,
+         3.3
+        ],
+        [
+         -0.2,
+         3.2
+        ],
+        [
+         -0.1,
+         3.1
+        ],
+        [
+         0.0,
+         3.0
+        ],
+        [
+         0.1,
+         2.9
+        ],
+        [
+         0.2,
+         2.8
+        ],
+        [
+         0.3,
+         2.7
+        ],
+        [
+         0.4,
+         2.6
+        ],
+        [
+         0.5,
+         2.5
+        ],
+        [
+         0.6,
+         2.4
+        ],
+        [
+         0.7,
+         2.3
+        ],
+        [
+         0.8,
+         2.2
+        ],
+        [
+         0.9,
+         2.1
+        ],
+        [
+         1.0,
+         2.0
+        ],
+        [
+         1.1,
+         1.9
+        ],
+        [
+         1.2,
+         1.8
+        ],
+        [
+         1.3,
+         1.7
+        ],
+        [
+         1.4,
+         1.6
+        ],
+        [
+         1.5,
+         1.5
+        ],
+        [
+         1.6,
+         1.4
+        ],
+        [
+         1.7,
+         1.3
+        ],
+        [
+         1.8,
+         1.2
+        ],
+        [
+         1.9,
+         1.1
+        ],
+        [
+         2.0,
+         1.0
+        ],
+        [
+         2.1,
+         0.9
+        ],
+        [
+         2.2,
+         0.8
+        ],
+        [
+         2.3,
+         0.7
+        ],
+        [
+         2.4,
+         0.6
+        ],
+        [
+         2.5,
+         0.5
+        ],
+        [
+         2.6,
+         0.4
+        ],
+        [
+         2.7,
+         0.3
+        ],
+        [
+         2.8,
+         0.2
+        ],
+        [
+         2.9,
+         0.1
+        ],
+        [
+         3.0,
+         0.0
+        ],
+        [
+         3.1,
+         -0.1
+        ],
+        [
+         3.2,
+         -0.2
+        ],
+        [
+         3.3,
+         -0.3
+        ],
+        [
+         3.4,
+         -0.4
+        ],
+        [
+         3.5,
+         -0.5
+        ],
+        [
+         3.6,
+         -0.6
+        ],
+        [
+         3.7,
+         -0.7
+        ],
+        [
+         3.8,
+         -0.8
+        ],
+        [
+         3.9,
+         -0.9
+        ],
+        [
+         4.0,
+         -1.0
+        ],
+        [
+         4.1,
+         -1.1
+        ],
+        [
+         4.2,
+         -1.2
+        ],
+        [
+         4.3,
+         -1.3
+        ],
+        [
+         4.4,
+         -1.4
+        ],
+        [
+         4.5,
+         -1.5
+        ],
+        [
+         4.6,
+         -1.6
+        ],
+        [
+         4.7,
+         -1.7
+        ],
+        [
+         4.8,
+         -1.8
+        ],
+        [
+         4.9,
+         -1.9
+        ],
+        [
+         5.0,
+         -2.0
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       1.0,
+       2.0
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Grafiklar $(1;2)$ nuqtada kesishadi, demak $2^x=3-x$ tenglamaning ildizi $x=1$."
+    },
+    {
+     "t": "h",
+     "x": "Ildiz yagona ekanini isbotlash"
+    },
+    {
+     "t": "p",
+     "x": "Bir tomon **o'suvchi**, ikkinchisi **kamayuvchi** (yoki o'zgarmas) bo'lsa, ildiz ko'pi bilan bitta. Uni tanlab topsangiz, yechish tugadi — boshqasi yo'q."
+    },
+    {
+     "t": "h",
+     "x": "Tengsizliklar"
+    },
+    {
+     "t": "p",
+     "x": "$2^x>3-x$ uchun birinchi grafik ikkinchisidan **yuqorida** yotgan joyni olamiz: $x>1$."
+    },
+    {
+     "t": "h",
+     "x": "Ildizlar bir nechta bo'lishi mumkin"
+    },
+    {
+     "t": "g",
+     "xr": [
+      -3,
+      4
+     ],
+     "yr": [
+      -2,
+      6
+     ],
+     "lines": [
+      {
+       "x": "$y=2^x$",
+       "pts": [
+        [
+         -3.0,
+         0.125
+        ],
+        [
+         -2.9,
+         0.134
+        ],
+        [
+         -2.8,
+         0.144
+        ],
+        [
+         -2.7,
+         0.154
+        ],
+        [
+         -2.6,
+         0.165
+        ],
+        [
+         -2.5,
+         0.177
+        ],
+        [
+         -2.4,
+         0.189
+        ],
+        [
+         -2.3,
+         0.203
+        ],
+        [
+         -2.2,
+         0.218
+        ],
+        [
+         -2.1,
+         0.233
+        ],
+        [
+         -2.0,
+         0.25
+        ],
+        [
+         -1.9,
+         0.268
+        ],
+        [
+         -1.8,
+         0.287
+        ],
+        [
+         -1.7,
+         0.308
+        ],
+        [
+         -1.6,
+         0.33
+        ],
+        [
+         -1.5,
+         0.354
+        ],
+        [
+         -1.4,
+         0.379
+        ],
+        [
+         -1.3,
+         0.406
+        ],
+        [
+         -1.2,
+         0.435
+        ],
+        [
+         -1.1,
+         0.467
+        ],
+        [
+         -1.0,
+         0.5
+        ],
+        [
+         -0.9,
+         0.536
+        ],
+        [
+         -0.8,
+         0.574
+        ],
+        [
+         -0.7,
+         0.616
+        ],
+        [
+         -0.6,
+         0.66
+        ],
+        [
+         -0.5,
+         0.707
+        ],
+        [
+         -0.4,
+         0.758
+        ],
+        [
+         -0.3,
+         0.812
+        ],
+        [
+         -0.2,
+         0.871
+        ],
+        [
+         -0.1,
+         0.933
+        ],
+        [
+         0.0,
+         1.0
+        ],
+        [
+         0.1,
+         1.072
+        ],
+        [
+         0.2,
+         1.149
+        ],
+        [
+         0.3,
+         1.231
+        ],
+        [
+         0.4,
+         1.32
+        ],
+        [
+         0.5,
+         1.414
+        ],
+        [
+         0.6,
+         1.516
+        ],
+        [
+         0.7,
+         1.625
+        ],
+        [
+         0.8,
+         1.741
+        ],
+        [
+         0.9,
+         1.866
+        ],
+        [
+         1.0,
+         2.0
+        ],
+        [
+         1.1,
+         2.144
+        ],
+        [
+         1.2,
+         2.297
+        ],
+        [
+         1.3,
+         2.462
+        ],
+        [
+         1.4,
+         2.639
+        ],
+        [
+         1.5,
+         2.828
+        ],
+        [
+         1.6,
+         3.031
+        ],
+        [
+         1.7,
+         3.249
+        ],
+        [
+         1.8,
+         3.482
+        ],
+        [
+         1.9,
+         3.732
+        ],
+        [
+         2.0,
+         4.0
+        ],
+        [
+         2.1,
+         4.287
+        ],
+        [
+         2.2,
+         4.595
+        ],
+        [
+         2.3,
+         4.925
+        ],
+        [
+         2.4,
+         5.278
+        ],
+        [
+         2.5,
+         5.657
+        ]
+       ]
+      },
+      {
+       "x": "$y=x+1$",
+       "pts": [
+        [
+         -3.0,
+         -2.0
+        ],
+        [
+         -2.9,
+         -1.9
+        ],
+        [
+         -2.8,
+         -1.8
+        ],
+        [
+         -2.7,
+         -1.7
+        ],
+        [
+         -2.6,
+         -1.6
+        ],
+        [
+         -2.5,
+         -1.5
+        ],
+        [
+         -2.4,
+         -1.4
+        ],
+        [
+         -2.3,
+         -1.3
+        ],
+        [
+         -2.2,
+         -1.2
+        ],
+        [
+         -2.1,
+         -1.1
+        ],
+        [
+         -2.0,
+         -1.0
+        ],
+        [
+         -1.9,
+         -0.9
+        ],
+        [
+         -1.8,
+         -0.8
+        ],
+        [
+         -1.7,
+         -0.7
+        ],
+        [
+         -1.6,
+         -0.6
+        ],
+        [
+         -1.5,
+         -0.5
+        ],
+        [
+         -1.4,
+         -0.4
+        ],
+        [
+         -1.3,
+         -0.3
+        ],
+        [
+         -1.2,
+         -0.2
+        ],
+        [
+         -1.1,
+         -0.1
+        ],
+        [
+         -1.0,
+         0.0
+        ],
+        [
+         -0.9,
+         0.1
+        ],
+        [
+         -0.8,
+         0.2
+        ],
+        [
+         -0.7,
+         0.3
+        ],
+        [
+         -0.6,
+         0.4
+        ],
+        [
+         -0.5,
+         0.5
+        ],
+        [
+         -0.4,
+         0.6
+        ],
+        [
+         -0.3,
+         0.7
+        ],
+        [
+         -0.2,
+         0.8
+        ],
+        [
+         -0.1,
+         0.9
+        ],
+        [
+         0.0,
+         1.0
+        ],
+        [
+         0.1,
+         1.1
+        ],
+        [
+         0.2,
+         1.2
+        ],
+        [
+         0.3,
+         1.3
+        ],
+        [
+         0.4,
+         1.4
+        ],
+        [
+         0.5,
+         1.5
+        ],
+        [
+         0.6,
+         1.6
+        ],
+        [
+         0.7,
+         1.7
+        ],
+        [
+         0.8,
+         1.8
+        ],
+        [
+         0.9,
+         1.9
+        ],
+        [
+         1.0,
+         2.0
+        ],
+        [
+         1.1,
+         2.1
+        ],
+        [
+         1.2,
+         2.2
+        ],
+        [
+         1.3,
+         2.3
+        ],
+        [
+         1.4,
+         2.4
+        ],
+        [
+         1.5,
+         2.5
+        ],
+        [
+         1.6,
+         2.6
+        ],
+        [
+         1.7,
+         2.7
+        ],
+        [
+         1.8,
+         2.8
+        ],
+        [
+         1.9,
+         2.9
+        ],
+        [
+         2.0,
+         3.0
+        ],
+        [
+         2.1,
+         3.1
+        ],
+        [
+         2.2,
+         3.2
+        ],
+        [
+         2.3,
+         3.3
+        ],
+        [
+         2.4,
+         3.4
+        ],
+        [
+         2.5,
+         3.5
+        ],
+        [
+         2.6,
+         3.6
+        ],
+        [
+         2.7,
+         3.7
+        ],
+        [
+         2.8,
+         3.8
+        ],
+        [
+         2.9,
+         3.9
+        ],
+        [
+         3.0,
+         4.0
+        ],
+        [
+         3.1,
+         4.1
+        ],
+        [
+         3.2,
+         4.2
+        ],
+        [
+         3.3,
+         4.3
+        ],
+        [
+         3.4,
+         4.4
+        ],
+        [
+         3.5,
+         4.5
+        ],
+        [
+         3.6,
+         4.6
+        ],
+        [
+         3.7,
+         4.7
+        ],
+        [
+         3.8,
+         4.8
+        ],
+        [
+         3.9,
+         4.9
+        ],
+        [
+         4.0,
+         5.0
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       2.0
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ikkala tomon ham o'suvchi bo'lsa, ildiz bitta deb bo'lmaydi: $2^x=x+1$ ning ikkita ildizi bor — $0$ va $1$."
+    },
+    {
+     "t": "w",
+     "x": "Chizma faqat **taxminiy** qiymat beradi. Topilgan butun ildizni tenglamaga qo'yib tekshiring."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Tenglamani yeching: $\\left(\\frac{1}{2}\\right)^x=x+3$",
+     "steps": [
+      "Chap tomon kamayadi, o'ng tomon o'sadi — ildiz ko'pi bilan bitta.",
+      "$x=-1$ da: $\\left(\\frac{1}{2}\\right)^{-1}=2$ va $-1+3=2$."
+     ],
+     "answer": "$-1$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $3^x>4-x$",
+     "steps": [
+      "Tanlaymiz: $x$ ning $1$ qiymatida ikkala tomon ham $3$ ga teng.",
+      "$3^x$ o'sadi, $4-x$ kamayadi: $1$ dan o'ngda chap tomon katta, ya'ni $x>1$."
+     ],
+     "answer": "$(1;+\\infty)$"
+    },
+    {
+     "prompt": "$2^x=x^2$ tenglamaning nechta ildizi bor?",
+     "steps": [
+      "$x=2$ va $x=4$ mos: $2^2=2^2$ va $2^4=4^2$.",
+      "$x<0$ da $x^2$ kamayib $0$ ga tushadi, $2^x$ esa $1$ ga ko'tariladi — yana bitta ildiz ($-1$ va $0$ orasida)."
+     ],
+     "answer": "$3$ ta"
+    },
+    {
+     "prompt": "Tenglamani yeching: $3^x+4^x=5^x$",
+     "steps": [
+      "$5^x$ ga bo'lamiz: $\\left(\\frac{3}{5}\\right)^x+\\left(\\frac{4}{5}\\right)^x=1$.",
+      "Chap tomon kamayuvchi, demak ildiz bitta. $x=2$ mos: $9+16=25$."
+     ],
+     "answer": "$2$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Tenglamani yeching: $2^x=6-x$",
+     "options": [
+      "$1$",
+      "$3$",
+      "$4$",
+      "$2$"
+     ],
+     "answer": 3,
+     "explain": "Chap tomon o'sadi, o'ng tomon kamayadi. $x=2$ mos: $2^2=6-2$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $3^x=5-2x$",
+     "options": [
+      "$1$",
+      "$0$",
+      "$2$",
+      "Ildizi yo'q"
+     ],
+     "answer": 0,
+     "explain": "$x=1$ da ikkala tomon ham $3$ ga teng. Chap tomon o'sadi, o'ng tomon kamayadi — boshqa ildiz yo'q."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\left(\\frac{1}{3}\\right)^x=x+4$",
+     "options": [
+      "$-3$",
+      "$0$",
+      "$-1$",
+      "$1$"
+     ],
+     "answer": 2,
+     "explain": "$x=-1$ da: $\\left(\\frac{1}{3}\\right)^{-1}=3$ va $-1+4=3$."
+    },
+    {
+     "prompt": "$2^x=1-x^2$ tenglamaning nechta ildizi bor?",
+     "options": [
+      "$0$",
+      "$1$",
+      "$3$",
+      "$2$"
+     ],
+     "answer": 3,
+     "explain": "$x=0$ mos. $x=-1$ da chap tomon $0{,}5$, o'ng tomon $0$; $x=-0{,}5$ da esa parabola yuqoriroq ($0{,}75$) — orada yana bitta ildiz bor. Musbat $x$ da ildiz yo'q."
+    },
+    {
+     "prompt": "$3^x=-2-x^2$ tenglamaning nechta ildizi bor?",
+     "options": [
+      "$1$",
+      "$2$",
+      "$0$",
+      "$3$"
+     ],
+     "answer": 2,
+     "explain": "Chap tomon doim musbat, o'ng tomon doim manfiy — grafiklar kesishmaydi."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $2^x<3-x$",
+     "options": [
+      "$(1;+\\infty)$",
+      "$(0;1)$",
+      "$(-\\infty;1)$",
+      "$(-\\infty;2)$"
+     ],
+     "answer": 2,
+     "explain": "Grafiklar $x=1$ da kesishadi. Undan chapda o'suvchi chap tomon pastda: $x<1$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\left(\\frac{1}{2}\\right)^x\\ge x+3$",
+     "options": [
+      "$(-\\infty;-1]$",
+      "$[-1;+\\infty)$",
+      "$(-\\infty;1]$",
+      "$[-3;-1]$"
+     ],
+     "answer": 0,
+     "explain": "Tenglik $x=-1$ da. Chap tomon kamayuvchi, demak undan chapda u katta: $x\\le -1$."
+    },
+    {
+     "prompt": "$2^x=x+1$ tenglamaning ildizlarini toping.",
+     "options": [
+      "Faqat $0$",
+      "$0$ va $1$",
+      "Faqat $1$",
+      "$1$ va $2$"
+     ],
+     "answer": 1,
+     "explain": "$x=0$: $2^0=0+1$. $x=1$: $2^1=1+1$. To'g'ri chiziq ko'rsatkichli egri chiziqni ko'pi bilan ikki nuqtada kesadi."
+    },
+    {
+     "prompt": "$\\left(\\frac{1}{2}\\right)^x=x^2$ tenglamaning nechta ildizi bor?",
+     "options": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explain": "$2^x=x^2$ ning ildizlari ($2$, $4$ va bitta manfiy) ishorasi almashadi: $-2$, $-4$ va bitta musbat ildiz."
+    },
+    {
+     "prompt": "Tenglamani yeching: $5^x+12^x=13^x$",
+     "options": [
+      "$1$",
+      "$3$",
+      "Ildizi yo'q",
+      "$2$"
+     ],
+     "answer": 3,
+     "explain": "$13^x$ ga bo'lsak, chap tomon kamayuvchi — ildiz bitta. $x=2$ mos: $25+144=169$."
+    }
+   ]
+  },
+  {
+   "id": "math-62",
+   "n": 62,
+   "title": "Logarifm va uning xossalari",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ta'rif"
+    },
+    {
+     "t": "p",
+     "x": "$\\log_a b$ — $b$ ni hosil qilish uchun $a$ ni ko'tarish kerak bo'lgan **ko'rsatkich**. $\\log_2 8=3$, chunki $2^3=8$. Shartlar: $a>0$, $a\\ne 1$, $b>0$."
+    },
+    {
+     "t": "f",
+     "x": "a^{\\log_a b}=b, \\qquad \\log_a a=1, \\qquad \\log_a 1=0"
+    },
+    {
+     "t": "p",
+     "x": "Asosi $10$ bo'lsa, **o'nli logarifm**: $\\lg 1000=3$. Asosi $e\\approx 2{,}718$ bo'lsa, natural logarifm $\\ln b$."
+    },
+    {
+     "t": "h",
+     "x": "Xossalari"
+    },
+    {
+     "t": "f",
+     "x": "\\log_a(xy)=\\log_a x+\\log_a y"
+    },
+    {
+     "t": "f",
+     "x": "\\log_a\\frac{x}{y}=\\log_a x-\\log_a y"
+    },
+    {
+     "t": "f",
+     "x": "\\log_a x^k=k\\log_a x"
+    },
+    {
+     "t": "h",
+     "x": "Boshqa asosga o'tish"
+    },
+    {
+     "t": "f",
+     "x": "\\log_a b=\\frac{\\log_c b}{\\log_c a}, \\qquad \\log_a b=\\frac{1}{\\log_b a}"
+    },
+    {
+     "t": "f",
+     "x": "\\log_{a^k}b=\\frac{1}{k}\\log_a b"
+    },
+    {
+     "t": "w",
+     "x": "$\\log_a(x+y)$ ni ajratib bo'lmaydi. Yig'indi logarifmi — logarifmlar yig'indisi **emas**: $\\log_2(4+4)=3$, $\\log_2 4+\\log_2 4=4$."
+    },
+    {
+     "t": "p",
+     "x": "Asoslari **bir xil** logarifmlarnigina qo'shib-ayirish mumkin. Har xil bo'lsa, avval bir asosga keltiring."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Hisoblang: $\\log_2 32+\\log_3\\frac{1}{9}$",
+     "steps": [
+      "$\\log_2 32=5$, chunki $2^5=32$.",
+      "$\\log_3\\frac{1}{9}=-2$, chunki $3^{-2}=\\frac{1}{9}$.",
+      "$5-2=3$."
+     ],
+     "answer": "$3$"
+    },
+    {
+     "prompt": "Hisoblang: $\\log_6 4+\\log_6 9$",
+     "steps": [
+      "$\\log_6(4\\cdot 9)=\\log_6 36$.",
+      "$\\log_6 36=2$."
+     ],
+     "answer": "$2$"
+    },
+    {
+     "prompt": "Hisoblang: $\\log_4 8$",
+     "steps": [
+      "$2$ asosiga o'tamiz: $\\log_4 8=\\frac{\\log_2 8}{\\log_2 4}$.",
+      "$\\frac{\\log_2 8}{\\log_2 4}=\\frac{3}{2}$."
+     ],
+     "answer": "$1{,}5$"
+    },
+    {
+     "prompt": "Hisoblang: $5^{2\\log_5 3}$",
+     "steps": [
+      "$2\\log_5 3=\\log_5 9$.",
+      "$5^{\\log_5 9}=9$."
+     ],
+     "answer": "$9$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hisoblang: $\\log_5 125$",
+     "options": [
+      "$2$",
+      "$5$",
+      "$25$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explain": "$5^3=125$."
+    },
+    {
+     "prompt": "Hisoblang: $\\log_{\\frac{1}{2}}16$",
+     "options": [
+      "$-8$",
+      "$4$",
+      "$\\frac{1}{4}$",
+      "$-4$"
+     ],
+     "answer": 3,
+     "explain": "$\\left(\\frac{1}{2}\\right)^{-4}=16$."
+    },
+    {
+     "prompt": "Hisoblang: $\\lg 0{,}001$",
+     "options": [
+      "$-2$",
+      "$-3$",
+      "$0{,}01$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explain": "$10^{-3}=0{,}001$."
+    },
+    {
+     "prompt": "Hisoblang: $3^{\\log_3 7}$",
+     "options": [
+      "$3$",
+      "$7$",
+      "$21$",
+      "$\\log_3 7$"
+     ],
+     "answer": 1,
+     "explain": "Asosiy ayniyat: $a^{\\log_a b}=b$."
+    },
+    {
+     "prompt": "Hisoblang: $\\log_2 12-\\log_2 3$",
+     "options": [
+      "$2$",
+      "$4$",
+      "$9$",
+      "$\\log_2 9$"
+     ],
+     "answer": 0,
+     "explain": "$\\log_2\\frac{12}{3}=\\log_2 4=2$."
+    },
+    {
+     "prompt": "Hisoblang: $\\log_{12}2+\\log_{12}72$",
+     "options": [
+      "$1$",
+      "$12$",
+      "$\\log_{12}74$",
+      "$2$"
+     ],
+     "answer": 3,
+     "explain": "$\\log_{12}(2\\cdot 72)=\\log_{12}144=2$."
+    },
+    {
+     "prompt": "Hisoblang: $\\log_9 27$",
+     "options": [
+      "$\\frac{2}{3}$",
+      "$2$",
+      "$1{,}5$",
+      "$3$"
+     ],
+     "answer": 2,
+     "explain": "$\\frac{\\log_3 27}{\\log_3 9}=\\frac{3}{2}=1{,}5$."
+    },
+    {
+     "prompt": "Hisoblang: $\\log_2 3\\cdot\\log_3 8$",
+     "options": [
+      "$3$",
+      "$2$",
+      "$8$",
+      "$\\log_2 11$"
+     ],
+     "answer": 0,
+     "explain": "$\\log_2 3\\cdot\\frac{\\log_2 8}{\\log_2 3}=\\log_2 8=3$."
+    },
+    {
+     "prompt": "$\\log_x 49=2$ bo'lsa, $x$ ni toping.",
+     "options": [
+      "$-7$",
+      "$7$",
+      "$24{,}5$",
+      "$\\sqrt{7}$"
+     ],
+     "answer": 1,
+     "explain": "$x^2=49$, asos musbat: $x=7$."
+    },
+    {
+     "prompt": "Hisoblang: $4^{\\log_2 5}$",
+     "options": [
+      "$5$",
+      "$10$",
+      "$25$",
+      "$20$"
+     ],
+     "answer": 2,
+     "explain": "$4^{\\log_2 5}=(2^{\\log_2 5})^2=5^2=25$."
+    }
+   ]
+  },
+  {
+   "id": "math-63",
+   "n": 63,
+   "title": "Logarifmik ifodalarni shakl almashtirish",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Kerakli formulalar"
+    },
+    {
+     "t": "f",
+     "x": "\\log_a b\\cdot\\log_b c=\\log_a c"
+    },
+    {
+     "t": "f",
+     "x": "\\log_{a^k}b^m=\\frac{m}{k}\\log_a b"
+    },
+    {
+     "t": "f",
+     "x": "a^{\\log_c b}=b^{\\log_c a}"
+    },
+    {
+     "t": "p",
+     "x": "Oxirgisi asos va ostidagi son o'rnini almashtirishga imkon beradi: $4^{\\log_2 3}=3^{\\log_2 4}=9$."
+    },
+    {
+     "t": "h",
+     "x": "Ko'paytuvchini logarifm ostiga kiritish"
+    },
+    {
+     "t": "f",
+     "x": "k\\log_a b=\\log_a b^k, \\qquad k=\\log_a a^k"
+    },
+    {
+     "t": "p",
+     "x": "Masalan, $2+\\log_3 5=\\log_3 9+\\log_3 5=\\log_3 45$."
+    },
+    {
+     "t": "h",
+     "x": "Bir logarifmni boshqasi orqali ifodalash"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Berilgan va so'ralgan sonlarni **tub ko'paytuvchilarga** ajrating.",
+      "Hamma logarifmni bir xil asosga keltiring.",
+      "Xossalar bilan yoyib, berilgan belgilashlarni qo'ying."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "O'nli logarifmda foydali bog'lanish: $\\lg 2+\\lg 5=1$, demak $\\lg 5=1-\\lg 2$."
+    },
+    {
+     "t": "w",
+     "x": "$\\log_a^2 b$ va $\\log_a b^2$ ni adashtirmang: birinchisi logarifmning kvadrati, ikkinchisi $2\\log_a b$. $\\log_2^2 8=9$, $\\log_2 8^2=6$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$\\log_2 5=a$ bo'lsa, $\\log_2 20$ ni $a$ orqali ifodalang.",
+     "steps": [
+      "$20=2^2\\cdot 5$.",
+      "$\\log_2 20=2+\\log_2 5$, demak $\\log_2 20=a+2$."
+     ],
+     "answer": "$a+2$"
+    },
+    {
+     "prompt": "$\\lg 2=a$, $\\lg 3=b$ bo'lsa, $\\lg 72$ ni toping.",
+     "steps": [
+      "$72=2^3\\cdot 3^2$.",
+      "$\\lg 72=3\\lg 2+2\\lg 3$, demak $\\lg 72=3a+2b$."
+     ],
+     "answer": "$3a+2b$"
+    },
+    {
+     "prompt": "Hisoblang: $\\log_{\\sqrt{2}}8$",
+     "steps": [
+      "$\\sqrt{2}=2^{\\frac{1}{2}}$, ko'rsatkich teskarisi bilan chiqadi.",
+      "$\\log_{\\sqrt{2}}8=2\\log_2 8=6$."
+     ],
+     "answer": "$6$"
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{\\log_3 8+\\log_3 2}{\\log_3 4}$",
+     "steps": [
+      "Surat: $\\log_3 8+\\log_3 2=\\log_3 16$.",
+      "$\\frac{\\log_3 16}{\\log_3 4}=\\log_4 16=2$."
+     ],
+     "answer": "$2$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$\\lg 2=a$, $\\lg 3=b$ bo'lsa, $\\lg 12$ ni toping.",
+     "options": [
+      "$a+2b$",
+      "$2ab$",
+      "$a^2+b$",
+      "$2a+b$"
+     ],
+     "answer": 3,
+     "explain": "$12=2^2\\cdot 3$, $\\lg 12=2\\lg 2+\\lg 3$."
+    },
+    {
+     "prompt": "$\\log_2 3=a$ bo'lsa, $\\log_2 18$ ni toping.",
+     "options": [
+      "$a+2$",
+      "$2a+2$",
+      "$2a+1$",
+      "$a^2+1$"
+     ],
+     "answer": 2,
+     "explain": "$18=2\\cdot 3^2$, $\\log_2 18=1+2\\log_2 3$."
+    },
+    {
+     "prompt": "$\\log_3 2=a$ bo'lsa, $\\log_8 9$ ni toping.",
+     "options": [
+      "$\\frac{3a}{2}$",
+      "$\\frac{2a}{3}$",
+      "$\\frac{2}{3a}$",
+      "$\\frac{3}{2a}$"
+     ],
+     "answer": 2,
+     "explain": "$\\log_8 9=\\frac{\\log_3 9}{\\log_3 8}=\\frac{2}{3\\log_3 2}$."
+    },
+    {
+     "prompt": "Hisoblang: $\\log_{16}8$",
+     "options": [
+      "$0{,}75$",
+      "$0{,}5$",
+      "$1\\frac{1}{3}$",
+      "$2$"
+     ],
+     "answer": 0,
+     "explain": "$\\log_{2^4}2^3=\\frac{3}{4}=0{,}75$."
+    },
+    {
+     "prompt": "$\\log_a b=3$ bo'lsa, $\\log_{a^2}b^4$ ni toping.",
+     "options": [
+      "$1{,}5$",
+      "$12$",
+      "$6$",
+      "$24$"
+     ],
+     "answer": 2,
+     "explain": "$\\log_{a^2}b^4=\\frac{4}{2}\\log_a b$, ya'ni $2\\cdot 3=6$."
+    },
+    {
+     "prompt": "Hisoblang: $\\log_5 2\\cdot\\log_4 25$",
+     "options": [
+      "$2$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$\\log_5 4$"
+     ],
+     "answer": 1,
+     "explain": "$\\log_4 25=\\log_2 5$, demak $\\log_5 2\\cdot\\log_2 5=1$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{\\lg 8+\\lg 18}{2\\lg 2+\\lg 3}$",
+     "options": [
+      "$1$",
+      "$2$",
+      "$12$",
+      "$\\lg 12$"
+     ],
+     "answer": 1,
+     "explain": "$\\lg 8+\\lg 18=\\lg 144$, $2\\lg 2+\\lg 3=\\lg 12$; $\\frac{\\lg 144}{\\lg 12}=2$."
+    },
+    {
+     "prompt": "Hisoblang: $2^{3+\\log_2 5}$",
+     "options": [
+      "$40$",
+      "$11$",
+      "$13$",
+      "$30$"
+     ],
+     "answer": 0,
+     "explain": "$2^3\\cdot 2^{\\log_2 5}=8\\cdot 5=40$."
+    },
+    {
+     "prompt": "Hisoblang: $\\log_2(\\log_3 81)$",
+     "options": [
+      "$3$",
+      "$4$",
+      "$\\log_2 27$",
+      "$2$"
+     ],
+     "answer": 3,
+     "explain": "$\\log_3 81=4$, $\\log_2 4=2$."
+    },
+    {
+     "prompt": "$\\lg 5=a$ bo'lsa, $\\lg 40$ ni toping.",
+     "options": [
+      "$3-2a$",
+      "$3a-2$",
+      "$3+a$",
+      "$8a$"
+     ],
+     "answer": 0,
+     "explain": "$\\lg 2=1-\\lg 5$, $\\lg 40=3\\lg 2+\\lg 5$. Demak $3(1-a)+a=3-2a$."
+    }
+   ]
+  },
+  {
+   "id": "math-64",
+   "n": 64,
+   "title": "Logarifmik funksiya va uning grafigi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ta'rif"
+    },
+    {
+     "t": "p",
+     "x": "$y=\\log_a x$ ($a>0$, $a\\ne 1$) — **logarifmik funksiya**. U $y=a^x$ ga teskari funksiya, grafiklari $y=x$ to'g'ri chiziqqa nisbatan simmetrik."
+    },
+    {
+     "t": "g",
+     "xr": [
+      -1,
+      8
+     ],
+     "yr": [
+      -3,
+      4
+     ],
+     "lines": [
+      {
+       "x": "$y=\\log_2 x$",
+       "pts": [
+        [
+         0.2,
+         -2.322
+        ],
+        [
+         0.3,
+         -1.737
+        ],
+        [
+         0.4,
+         -1.322
+        ],
+        [
+         0.5,
+         -1.0
+        ],
+        [
+         0.6,
+         -0.737
+        ],
+        [
+         0.7,
+         -0.515
+        ],
+        [
+         0.8,
+         -0.322
+        ],
+        [
+         0.9,
+         -0.152
+        ],
+        [
+         1.0,
+         0.0
+        ],
+        [
+         1.1,
+         0.138
+        ],
+        [
+         1.2,
+         0.263
+        ],
+        [
+         1.3,
+         0.379
+        ],
+        [
+         1.4,
+         0.485
+        ],
+        [
+         1.5,
+         0.585
+        ],
+        [
+         1.6,
+         0.678
+        ],
+        [
+         1.7,
+         0.766
+        ],
+        [
+         1.8,
+         0.848
+        ],
+        [
+         1.9,
+         0.926
+        ],
+        [
+         2.0,
+         1.0
+        ],
+        [
+         2.1,
+         1.07
+        ],
+        [
+         2.2,
+         1.138
+        ],
+        [
+         2.3,
+         1.202
+        ],
+        [
+         2.4,
+         1.263
+        ],
+        [
+         2.5,
+         1.322
+        ],
+        [
+         2.6,
+         1.379
+        ],
+        [
+         2.7,
+         1.433
+        ],
+        [
+         2.8,
+         1.485
+        ],
+        [
+         2.9,
+         1.536
+        ],
+        [
+         3.0,
+         1.585
+        ],
+        [
+         3.1,
+         1.632
+        ],
+        [
+         3.2,
+         1.678
+        ],
+        [
+         3.3,
+         1.722
+        ],
+        [
+         3.4,
+         1.766
+        ],
+        [
+         3.5,
+         1.807
+        ],
+        [
+         3.6,
+         1.848
+        ],
+        [
+         3.7,
+         1.888
+        ],
+        [
+         3.8,
+         1.926
+        ],
+        [
+         3.9,
+         1.963
+        ],
+        [
+         4.0,
+         2.0
+        ],
+        [
+         4.1,
+         2.036
+        ],
+        [
+         4.2,
+         2.07
+        ],
+        [
+         4.3,
+         2.104
+        ],
+        [
+         4.4,
+         2.138
+        ],
+        [
+         4.5,
+         2.17
+        ],
+        [
+         4.6,
+         2.202
+        ],
+        [
+         4.7,
+         2.233
+        ],
+        [
+         4.8,
+         2.263
+        ],
+        [
+         4.9,
+         2.293
+        ],
+        [
+         5.0,
+         2.322
+        ],
+        [
+         5.1,
+         2.35
+        ],
+        [
+         5.2,
+         2.379
+        ],
+        [
+         5.3,
+         2.406
+        ],
+        [
+         5.4,
+         2.433
+        ],
+        [
+         5.5,
+         2.459
+        ],
+        [
+         5.6,
+         2.485
+        ],
+        [
+         5.7,
+         2.511
+        ],
+        [
+         5.8,
+         2.536
+        ],
+        [
+         5.9,
+         2.561
+        ],
+        [
+         6.0,
+         2.585
+        ],
+        [
+         6.1,
+         2.609
+        ],
+        [
+         6.2,
+         2.632
+        ],
+        [
+         6.3,
+         2.655
+        ],
+        [
+         6.4,
+         2.678
+        ],
+        [
+         6.5,
+         2.7
+        ],
+        [
+         6.6,
+         2.722
+        ],
+        [
+         6.7,
+         2.744
+        ],
+        [
+         6.8,
+         2.766
+        ],
+        [
+         6.9,
+         2.787
+        ],
+        [
+         7.0,
+         2.807
+        ],
+        [
+         7.1,
+         2.828
+        ],
+        [
+         7.2,
+         2.848
+        ],
+        [
+         7.3,
+         2.868
+        ],
+        [
+         7.4,
+         2.888
+        ],
+        [
+         7.5,
+         2.907
+        ],
+        [
+         7.6,
+         2.926
+        ],
+        [
+         7.7,
+         2.945
+        ],
+        [
+         7.8,
+         2.963
+        ],
+        [
+         7.9,
+         2.982
+        ],
+        [
+         8.0,
+         3.0
+        ]
+       ]
+      },
+      {
+       "x": "$y=\\log_{\\frac{1}{2}}x$",
+       "pts": [
+        [
+         0.1,
+         3.322
+        ],
+        [
+         0.2,
+         2.322
+        ],
+        [
+         0.3,
+         1.737
+        ],
+        [
+         0.4,
+         1.322
+        ],
+        [
+         0.5,
+         1.0
+        ],
+        [
+         0.6,
+         0.737
+        ],
+        [
+         0.7,
+         0.515
+        ],
+        [
+         0.8,
+         0.322
+        ],
+        [
+         0.9,
+         0.152
+        ],
+        [
+         1.0,
+         0.0
+        ],
+        [
+         1.1,
+         -0.138
+        ],
+        [
+         1.2,
+         -0.263
+        ],
+        [
+         1.3,
+         -0.379
+        ],
+        [
+         1.4,
+         -0.485
+        ],
+        [
+         1.5,
+         -0.585
+        ],
+        [
+         1.6,
+         -0.678
+        ],
+        [
+         1.7,
+         -0.766
+        ],
+        [
+         1.8,
+         -0.848
+        ],
+        [
+         1.9,
+         -0.926
+        ],
+        [
+         2.0,
+         -1.0
+        ],
+        [
+         2.1,
+         -1.07
+        ],
+        [
+         2.2,
+         -1.138
+        ],
+        [
+         2.3,
+         -1.202
+        ],
+        [
+         2.4,
+         -1.263
+        ],
+        [
+         2.5,
+         -1.322
+        ],
+        [
+         2.6,
+         -1.379
+        ],
+        [
+         2.7,
+         -1.433
+        ],
+        [
+         2.8,
+         -1.485
+        ],
+        [
+         2.9,
+         -1.536
+        ],
+        [
+         3.0,
+         -1.585
+        ],
+        [
+         3.1,
+         -1.632
+        ],
+        [
+         3.2,
+         -1.678
+        ],
+        [
+         3.3,
+         -1.722
+        ],
+        [
+         3.4,
+         -1.766
+        ],
+        [
+         3.5,
+         -1.807
+        ],
+        [
+         3.6,
+         -1.848
+        ],
+        [
+         3.7,
+         -1.888
+        ],
+        [
+         3.8,
+         -1.926
+        ],
+        [
+         3.9,
+         -1.963
+        ],
+        [
+         4.0,
+         -2.0
+        ],
+        [
+         4.1,
+         -2.036
+        ],
+        [
+         4.2,
+         -2.07
+        ],
+        [
+         4.3,
+         -2.104
+        ],
+        [
+         4.4,
+         -2.138
+        ],
+        [
+         4.5,
+         -2.17
+        ],
+        [
+         4.6,
+         -2.202
+        ],
+        [
+         4.7,
+         -2.233
+        ],
+        [
+         4.8,
+         -2.263
+        ],
+        [
+         4.9,
+         -2.293
+        ],
+        [
+         5.0,
+         -2.322
+        ],
+        [
+         5.1,
+         -2.35
+        ],
+        [
+         5.2,
+         -2.379
+        ],
+        [
+         5.3,
+         -2.406
+        ],
+        [
+         5.4,
+         -2.433
+        ],
+        [
+         5.5,
+         -2.459
+        ],
+        [
+         5.6,
+         -2.485
+        ],
+        [
+         5.7,
+         -2.511
+        ],
+        [
+         5.8,
+         -2.536
+        ],
+        [
+         5.9,
+         -2.561
+        ],
+        [
+         6.0,
+         -2.585
+        ],
+        [
+         6.1,
+         -2.609
+        ],
+        [
+         6.2,
+         -2.632
+        ],
+        [
+         6.3,
+         -2.655
+        ],
+        [
+         6.4,
+         -2.678
+        ],
+        [
+         6.5,
+         -2.7
+        ],
+        [
+         6.6,
+         -2.722
+        ],
+        [
+         6.7,
+         -2.744
+        ],
+        [
+         6.8,
+         -2.766
+        ],
+        [
+         6.9,
+         -2.787
+        ],
+        [
+         7.0,
+         -2.807
+        ],
+        [
+         7.1,
+         -2.828
+        ],
+        [
+         7.2,
+         -2.848
+        ],
+        [
+         7.3,
+         -2.868
+        ],
+        [
+         7.4,
+         -2.888
+        ],
+        [
+         7.5,
+         -2.907
+        ],
+        [
+         7.6,
+         -2.926
+        ],
+        [
+         7.7,
+         -2.945
+        ],
+        [
+         7.8,
+         -2.963
+        ],
+        [
+         7.9,
+         -2.982
+        ],
+        [
+         8.0,
+         -3.0
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       4.0,
+       2.0
+      ],
+      [
+       4.0,
+       -2.0
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Xossalari"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Xossa",
+      "$a>1$",
+      "$0<a<1$"
+     ],
+     "rows": [
+      [
+       "Aniqlanish sohasi",
+       "$(0;+\\infty)$",
+       "$(0;+\\infty)$"
+      ],
+      [
+       "Qiymatlar to'plami",
+       "hamma sonlar",
+       "hamma sonlar"
+      ],
+      [
+       "O'zgarishi",
+       "o'sadi",
+       "kamayadi"
+      ],
+      [
+       "Umumiy nuqta",
+       "$(1;0)$",
+       "$(1;0)$"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Aniqlanish sohasini topish"
+    },
+    {
+     "t": "p",
+     "x": "$y=\\log_a f(x)$ uchun $f(x)>0$ tengsizlikni yechamiz. Noma'lum **asosda** bo'lsa, asos musbat va $1$ dan farqli ekani ham talab qilinadi."
+    },
+    {
+     "t": "h",
+     "x": "Logarifm ishorasi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Asos va son $1$ ning **bir tomonida** bo'lsa, logarifm musbat: $\\log_2 5>0$, $\\log_{0{,}3}0{,}1>0$.",
+      "Ular $1$ ning **har xil tomonida** bo'lsa, manfiy: $\\log_{0{,}5}3<0$, $\\log_2 0{,}7<0$."
+     ]
+    },
+    {
+     "t": "w",
+     "x": "Logarifm ostida $0$ ham bo'la olmaydi — shart qat'iy: $f(x)>0$, $f(x)\\ge 0$ emas."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$y=\\log_3(2x-8)$ ning aniqlanish sohasini toping.",
+     "steps": [
+      "$2x-8>0$.",
+      "$x>4$."
+     ],
+     "answer": "$(4;+\\infty)$"
+    },
+    {
+     "prompt": "$y=\\lg(9-x^2)$ ning aniqlanish sohasini toping.",
+     "steps": [
+      "$9-x^2>0$, ya'ni $x^2<9$.",
+      "$-3<x<3$."
+     ],
+     "answer": "$(-3;3)$"
+    },
+    {
+     "prompt": "Taqqoslang: $\\log_{0{,}5}3$ va $\\log_{0{,}5}5$",
+     "steps": [
+      "Asos $1$ dan kichik — funksiya kamayadi.",
+      "$3<5$, demak $\\log_{0{,}5}3>\\log_{0{,}5}5$."
+     ],
+     "answer": "Birinchisi katta"
+    },
+    {
+     "prompt": "$y=\\log_a x$ grafigi $(9;2)$ nuqtadan o'tadi. $a$ ni toping.",
+     "steps": [
+      "$\\log_a 9=2$, ya'ni $a^2=9$.",
+      "Asos musbat: $a=3$."
+     ],
+     "answer": "$3$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$y=\\log_5(x+7)$ ning aniqlanish sohasini toping.",
+     "options": [
+      "$[-7;+\\infty)$",
+      "$(-7;+\\infty)$",
+      "$(7;+\\infty)$",
+      "$(0;+\\infty)$"
+     ],
+     "answer": 1,
+     "explain": "$x+7>0$, $x>-7$."
+    },
+    {
+     "prompt": "$y=\\log_2(x^2-4x)$ ning aniqlanish sohasini toping.",
+     "options": [
+      "$(0;4)$",
+      "$(4;+\\infty)$",
+      "$(-\\infty;0)\\cup(4;+\\infty)$",
+      "$(-\\infty;0]\\cup[4;+\\infty)$"
+     ],
+     "answer": 2,
+     "explain": "$x^2-4x>0$, ildizlar $0$ va $4$ — yechim tashqarisida."
+    },
+    {
+     "prompt": "$y=\\log_a x$ grafigi $(8;3)$ nuqtadan o'tadi. $a$ ni toping.",
+     "options": [
+      "$3$",
+      "$4$",
+      "$2$",
+      "$\\frac{8}{3}$"
+     ],
+     "answer": 2,
+     "explain": "$a^3=8$, $a=2$."
+    },
+    {
+     "prompt": "Qaysi funksiya kamayuvchi?",
+     "options": [
+      "$y=\\log_2 x$",
+      "$y=\\lg x$",
+      "$y=\\log_{\\frac{5}{4}}x$",
+      "$y=\\log_{\\frac{1}{3}}x$"
+     ],
+     "answer": 3,
+     "explain": "Faqat birinchisida asos $1$ dan kichik: $\\frac{1}{3}<1$."
+    },
+    {
+     "prompt": "$y=\\frac{1}{\\lg(x-2)}$ ning aniqlanish sohasini toping.",
+     "options": [
+      "$(2;+\\infty)$",
+      "$(2;3)\\cup(3;+\\infty)$",
+      "$(3;+\\infty)$",
+      "$[2;3)\\cup(3;+\\infty)$"
+     ],
+     "answer": 1,
+     "explain": "Ikki shart: $x-2>0$ va $\\lg(x-2)\\ne 0$, ya'ni $x-2\\ne 1$, $x\\ne 3$."
+    },
+    {
+     "prompt": "Eng katta sonni toping.",
+     "options": [
+      "$2$",
+      "$\\log_3 8$",
+      "$\\log_2 5$",
+      "$\\log_4 15$"
+     ],
+     "answer": 2,
+     "explain": "$\\log_2 5>\\log_2 4$, ya'ni $2$ dan katta. $\\log_3 8<\\log_3 9$ va $\\log_4 15<\\log_4 16$, ya'ni $2$ dan kichik."
+    },
+    {
+     "prompt": "$y=\\log_3(x-2)$ grafigi $Ox$ o'qini qaysi nuqtada kesadi?",
+     "options": [
+      "$(0;3)$",
+      "$(3;0)$",
+      "$(1;0)$",
+      "$(2;0)$"
+     ],
+     "answer": 1,
+     "explain": "$\\log_3(x-2)=0$, $x-2=1$, $x=3$."
+    },
+    {
+     "prompt": "$y=\\log_2 x$ funksiyaning $[0{,}5;8]$ kesmadagi eng katta qiymatini toping.",
+     "options": [
+      "$-1$",
+      "$4$",
+      "$8$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explain": "Funksiya o'sadi, eng katta qiymat o'ng uchida: $\\log_2 8=3$."
+    },
+    {
+     "prompt": "Qaysi son manfiy?",
+     "options": [
+      "$\\log_{0{,}5}3$",
+      "$\\log_2 3$",
+      "$\\log_{0{,}3}0{,}1$",
+      "$\\lg 5$"
+     ],
+     "answer": 0,
+     "explain": "$0{,}5$ va $3$ soni $1$ ning har xil tomonida — logarifm manfiy."
+    },
+    {
+     "prompt": "$y=\\log_2(5-x)+\\log_3(x+1)$ ning aniqlanish sohasini toping.",
+     "options": [
+      "$(-1;5)$",
+      "$[-1;5]$",
+      "$(-\\infty;5)$",
+      "$(-5;1)$"
+     ],
+     "answer": 0,
+     "explain": "$5-x>0$ dan $x<5$; $x+1>0$ dan $x>-1$."
+    }
+   ]
+  },
+  {
+   "id": "math-65",
+   "n": 65,
+   "title": "Logarifmik tenglamalar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Eng sodda tenglama"
+    },
+    {
+     "t": "p",
+     "x": "$\\log_a f(x)=c$ dan $f(x)=a^c$. Bu holda $f(x)$ o'z-o'zidan musbat chiqadi, chunki $a^c>0$."
+    },
+    {
+     "t": "h",
+     "x": "Bir xil asosli logarifmlar"
+    },
+    {
+     "t": "p",
+     "x": "$\\log_a f(x)=\\log_a g(x)$ dan $f(x)=g(x)$, bunda $f(x)>0$ va $g(x)>0$ bo'lishi shart."
+    },
+    {
+     "t": "w",
+     "x": "Logarifmlarni qo'shib bitta qilganda **chet ildiz** paydo bo'lishi mumkin. Topilgan har bir $x$ ni **dastlabki** tenglamaga qo'yib, logarifm ostidagi ifodalar musbatligini tekshiring."
+    },
+    {
+     "t": "h",
+     "x": "Yangi o'zgaruvchi"
+    },
+    {
+     "t": "p",
+     "x": "$\\log_2^2 x-5\\log_2 x+6=0$ da $t=\\log_2 x$. Bu yerda $t$ istalgan son bo'lishi mumkin — manfiy $t$ ni tashlamang!"
+    },
+    {
+     "t": "h",
+     "x": "Boshqa usullar"
+    },
+    {
+     "t": "l",
+     "items": [
+      "**Har xil asoslar:** bir asosga o'ting: $\\log_4 x=\\frac{1}{2}\\log_2 x$.",
+      "**Noma'lum asosda:** $\\log_x b=c$ dan $x^c=b$, $x>0$, $x\\ne 1$.",
+      "**Noma'lum ham asosda, ham ko'rsatkichda** ($x^{\\log_a x}=b$): ikkala tomonni logarifmlang.",
+      "$a^x=b$ ning yechimi: $x=\\log_a b$."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Tenglamani yeching: $\\log_2(x-3)=4$",
+     "steps": [
+      "$x-3=2^4$.",
+      "$x=19$."
+     ],
+     "answer": "$19$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\log_3 x+\\log_3(x-6)=3$",
+     "steps": [
+      "$x(x-6)=27$, $x^2-6x-27=0$.",
+      "Ildizlari $9$ va $-3$. Manfiysida $\\log_3 x$ ma'noga ega emas."
+     ],
+     "answer": "$9$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\log_2^2 x-5\\log_2 x+6=0$",
+     "steps": [
+      "$t=\\log_2 x$: $t^2-5t+6=0$, $t=2$ yoki $t=3$.",
+      "$x=2^2$ yoki $x=2^3$."
+     ],
+     "answer": "$4$ va $8$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $x^{\\log_2 x}=16$",
+     "steps": [
+      "Ikkala tomonni $2$ asosga ko'ra logarifmlaymiz: $\\log_2 x\\cdot\\log_2 x=4$.",
+      "$\\log_2 x=2$ dan $x=4$; $\\log_2 x=-2$ dan $x=\\frac{1}{4}$."
+     ],
+     "answer": "$\\frac{1}{4}$ va $4$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Tenglamani yeching: $\\log_5(2x+1)=2$",
+     "options": [
+      "$4{,}5$",
+      "$13$",
+      "$12$",
+      "$15{,}5$"
+     ],
+     "answer": 2,
+     "explain": "$2x+1=25$, $x=12$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\log_{\\frac{1}{3}}x=-2$",
+     "options": [
+      "$-9$",
+      "$9$",
+      "$\\frac{1}{9}$",
+      "$6$"
+     ],
+     "answer": 1,
+     "explain": "$x=\\left(\\frac{1}{3}\\right)^{-2}$, ya'ni $9$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\lg(x+3)=\\lg(2x-5)$",
+     "options": [
+      "$-2$",
+      "$2$",
+      "Ildizi yo'q",
+      "$8$"
+     ],
+     "answer": 3,
+     "explain": "$x+3=2x-5$, $x=8$. Logarifm ostida $11$ — musbat."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\log_2 x+\\log_2(x+2)=3$",
+     "options": [
+      "$-4$",
+      "$2$",
+      "$-4$ va $2$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explain": "$x(x+2)=8$, $x^2+2x-8=0$. Ildizlari $2$ va $-4$, manfiysi mos emas."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\log_3^2 x-\\log_3 x-2=0$",
+     "options": [
+      "$\\frac{1}{3}$ va $9$",
+      "$-1$ va $2$",
+      "Faqat $9$",
+      "$3$ va $9$"
+     ],
+     "answer": 0,
+     "explain": "$t=\\log_3 x$: $t^2-t-2=0$, $t=2$ yoki $t=-1$. $x=9$ yoki $x=\\frac{1}{3}$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\log_x(x+6)=2$",
+     "options": [
+      "$-2$",
+      "$-2$ va $3$",
+      "$3$",
+      "$6$"
+     ],
+     "answer": 2,
+     "explain": "$x^2=x+6$, ildizlari $3$ va $-2$. Asos musbat bo'lishi kerak: $x=3$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\log_2(x^2-1)=3$",
+     "options": [
+      "Faqat $3$",
+      "$-3$ va $3$",
+      "$-2$ va $2$",
+      "$-9$ va $9$"
+     ],
+     "answer": 1,
+     "explain": "$x^2-1=8$, $x^2=9$. Ikkala ildizda ham logarifm ostida $8$ — musbat."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\log_4 x+\\log_2 x=6$",
+     "options": [
+      "$4$",
+      "$8$",
+      "$64$",
+      "$16$"
+     ],
+     "answer": 3,
+     "explain": "$\\frac{1}{2}\\log_2 x+\\log_2 x=6$, $\\log_2 x=4$, $x=16$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\log_3(\\log_2 x)=1$",
+     "options": [
+      "$6$",
+      "$9$",
+      "$5$",
+      "$8$"
+     ],
+     "answer": 3,
+     "explain": "$\\log_2 x=3$, $x=8$."
+    },
+    {
+     "prompt": "$2^x=7$ tenglamaning yechimini toping.",
+     "options": [
+      "$\\log_2 7$",
+      "$\\log_7 2$",
+      "$3{,}5$",
+      "$\\sqrt{7}$"
+     ],
+     "answer": 0,
+     "explain": "Logarifm ta'rifiga ko'ra $x=\\log_2 7$."
+    }
+   ]
+  },
+  {
+   "id": "math-66",
+   "n": 66,
+   "title": "Logarifmik tengsizliklar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Asosiy qoida"
+    },
+    {
+     "t": "p",
+     "x": "Ikkala tomonni bir xil asosli logarifm qilib yozamiz va logarifm belgisini tashlaymiz:"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Asos",
+      "$\\log_a f(x)>\\log_a g(x)$ dan"
+     ],
+     "rows": [
+      [
+       "$a>1$",
+       "$f(x)>g(x)$ va $g(x)>0$"
+      ],
+      [
+       "$0<a<1$",
+       "$f(x)<g(x)$ va $f(x)>0$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sonni ham logarifm qilib yozish mumkin: $3=\\log_2 8$, $-2=\\log_{0{,}5}4$."
+    },
+    {
+     "t": "w",
+     "x": "Logarifm ostidagi ifodaning **musbatligi** shartini qo'shishni unutmang. $\\log_2 x<3$ ning yechimi $x<8$ emas, $0<x<8$."
+    },
+    {
+     "t": "h",
+     "x": "Ish tartibi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Aniqlanish sohasini yozing.",
+      "Bir xil asosga keltirib, logarifmni tashlang (asos $1$ dan kichik bo'lsa, belgi almashadi).",
+      "Natijani aniqlanish sohasi bilan **kesishtiring**."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Kvadrat tengsizlikka keltirish"
+    },
+    {
+     "t": "p",
+     "x": "$t=\\log_a x$ deymiz, $t$ ning oralig'ini topamiz va $x$ ga qaytamiz: $1\\le\\log_2 x\\le 2$ dan $2\\le x\\le 4$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Tengsizlikni yeching: $\\log_2(x-1)<3$",
+     "steps": [
+      "Aniqlanish sohasi: $x-1$ musbat bo'lishi kerak.",
+      "$0<x-1<8$, demak $1<x<9$."
+     ],
+     "answer": "$(1;9)$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\log_{0{,}5}(x+2)\\ge -2$",
+     "steps": [
+      "$-2=\\log_{0{,}5}4$. Asos $1$ dan kichik — belgi almashadi.",
+      "$0<x+2\\le 4$, demak $-2<x\\le 2$."
+     ],
+     "answer": "$(-2;2]$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\log_3 x+\\log_3(x-2)<1$",
+     "steps": [
+      "Aniqlanish sohasi: $x>2$.",
+      "$x(x-2)<3$, ya'ni $x^2-2x-3<0$: $-1<x<3$.",
+      "Kesishma: $2<x<3$."
+     ],
+     "answer": "$(2;3)$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\log_2^2 x-3\\log_2 x+2\\le 0$",
+     "steps": [
+      "$t=\\log_2 x$: $t^2-3t+2\\le 0$, $1\\le t\\le 2$.",
+      "$2\\le x\\le 4$."
+     ],
+     "answer": "$[2;4]$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Tengsizlikni yeching: $\\log_3 x>2$",
+     "options": [
+      "$(6;+\\infty)$",
+      "$(9;+\\infty)$",
+      "$(0;9)$",
+      "$(8;+\\infty)$"
+     ],
+     "answer": 1,
+     "explain": "$2=\\log_3 9$, asos $1$ dan katta: $x>9$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\log_2 x<3$",
+     "options": [
+      "$(-\\infty;8)$",
+      "$(0;6)$",
+      "$(0;8)$",
+      "$(8;+\\infty)$"
+     ],
+     "answer": 2,
+     "explain": "$3=\\log_2 8$ va $x$ musbat: $0<x<8$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\log_{\\frac{1}{3}}x>-1$",
+     "options": [
+      "$(0;3)$",
+      "$(3;+\\infty)$",
+      "$(-\\infty;3)$",
+      "$(0;\\frac{1}{3})$"
+     ],
+     "answer": 0,
+     "explain": "$-1=\\log_{\\frac{1}{3}}3$, belgi almashadi: $0<x<3$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\log_5(x-4)\\le 1$",
+     "options": [
+      "$(-\\infty;9]$",
+      "$[4;9]$",
+      "$(4;5]$",
+      "$(4;9]$"
+     ],
+     "answer": 3,
+     "explain": "$0<x-4\\le 5$, demak $4<x\\le 9$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\lg(2x-1)>\\lg(x+3)$",
+     "options": [
+      "$(0{,}5;+\\infty)$",
+      "$(4;+\\infty)$",
+      "$(0{,}5;4)$",
+      "$(-3;+\\infty)$"
+     ],
+     "answer": 1,
+     "explain": "$2x-1>x+3$, $x>4$. Bunda ikkala ifoda ham musbat."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\log_{0{,}5}(x-1)>\\log_{0{,}5}(5-x)$",
+     "options": [
+      "$(3;5)$",
+      "$(-\\infty;3)$",
+      "$(1;3)$",
+      "$(1;5)$"
+     ],
+     "answer": 2,
+     "explain": "Belgi almashadi: $x-1<5-x$, $x<3$. Aniqlanish sohasi $1<x<5$ bilan kesishma: $1<x<3$."
+    },
+    {
+     "prompt": "$\\log_2(x+1)\\le 3$ tengsizlikning nechta butun yechimi bor?",
+     "options": [
+      "$7$",
+      "$9$",
+      "Cheksiz ko'p",
+      "$8$"
+     ],
+     "answer": 3,
+     "explain": "$0<x+1\\le 8$, $-1<x\\le 7$: $0$ dan $7$ gacha $8$ ta."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\log_2^2 x<4$",
+     "options": [
+      "$(0{,}25;4)$",
+      "$(0;4)$",
+      "$(-2;2)$",
+      "$(4;+\\infty)$"
+     ],
+     "answer": 0,
+     "explain": "$-2<\\log_2 x<2$, demak $\\frac{1}{4}<x<4$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\log_2(x^2-2x)\\ge 3$",
+     "options": [
+      "$[4;+\\infty)$",
+      "$[-2;4]$",
+      "$(-\\infty;0)\\cup(2;+\\infty)$",
+      "$(-\\infty;-2]\\cup[4;+\\infty)$"
+     ],
+     "answer": 3,
+     "explain": "$x^2-2x\\ge 8$, $x^2-2x-8\\ge 0$, ildizlar $-2$ va $4$ — yechim tashqarisida."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\lg(x-3)<0$",
+     "options": [
+      "$(-\\infty;4)$",
+      "$(-\\infty;3)$",
+      "$(3;4)$",
+      "$(4;+\\infty)$"
+     ],
+     "answer": 2,
+     "explain": "$0=\\lg 1$: $0<x-3<1$, demak $3<x<4$."
+    }
+   ]
+  },
+  {
+   "id": "math-67",
+   "n": 67,
+   "title": "Teskari funksiya",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ta'rif"
+    },
+    {
+     "t": "p",
+     "x": "$y=f(x)$ har bir $y$ ni **faqat bitta** $x$ da qabul qilsa, $x$ ni $y$ orqali ifodalash mumkin — bu **teskari funksiya**, $f^{-1}$. U asl funksiyaning ishini «orqaga qaytaradi»."
+    },
+    {
+     "t": "h",
+     "x": "Topish tartibi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "$y=f(x)$ tenglamadan $x$ ni $y$ orqali ifodalang.",
+      "$x$ va $y$ harflarini almashtiring.",
+      "Aniqlanish sohasini yozing: u asl funksiyaning qiymatlar to'plamiga teng."
+     ]
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Funksiya",
+      "Teskarisi"
+     ],
+     "rows": [
+      [
+       "$y=kx+b$",
+       "$y=\\frac{x-b}{k}$"
+      ],
+      [
+       "$y=a^x$",
+       "$y=\\log_a x$"
+      ],
+      [
+       "$y=x^3$",
+       "$y=\\sqrt[3]{x}$"
+      ],
+      [
+       "$y=x^2$, $x\\ge 0$",
+       "$y=\\sqrt{x}$"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Xossalari"
+    },
+    {
+     "t": "l",
+     "items": [
+      "$f$ ning aniqlanish sohasi — $f^{-1}$ ning qiymatlar to'plami va aksincha.",
+      "$(a;b)$ nuqta $f$ grafigida bo'lsa, $(b;a)$ nuqta $f^{-1}$ grafigida yotadi.",
+      "Grafiklar $y=x$ to'g'ri chiziqqa nisbatan simmetrik."
+     ]
+    },
+    {
+     "t": "g",
+     "xr": [
+      -3,
+      6
+     ],
+     "yr": [
+      -3,
+      6
+     ],
+     "lines": [
+      {
+       "x": "$y=2^x$",
+       "pts": [
+        [
+         -3.0,
+         0.125
+        ],
+        [
+         -2.9,
+         0.134
+        ],
+        [
+         -2.8,
+         0.144
+        ],
+        [
+         -2.7,
+         0.154
+        ],
+        [
+         -2.6,
+         0.165
+        ],
+        [
+         -2.5,
+         0.177
+        ],
+        [
+         -2.4,
+         0.189
+        ],
+        [
+         -2.3,
+         0.203
+        ],
+        [
+         -2.2,
+         0.218
+        ],
+        [
+         -2.1,
+         0.233
+        ],
+        [
+         -2.0,
+         0.25
+        ],
+        [
+         -1.9,
+         0.268
+        ],
+        [
+         -1.8,
+         0.287
+        ],
+        [
+         -1.7,
+         0.308
+        ],
+        [
+         -1.6,
+         0.33
+        ],
+        [
+         -1.5,
+         0.354
+        ],
+        [
+         -1.4,
+         0.379
+        ],
+        [
+         -1.3,
+         0.406
+        ],
+        [
+         -1.2,
+         0.435
+        ],
+        [
+         -1.1,
+         0.467
+        ],
+        [
+         -1.0,
+         0.5
+        ],
+        [
+         -0.9,
+         0.536
+        ],
+        [
+         -0.8,
+         0.574
+        ],
+        [
+         -0.7,
+         0.616
+        ],
+        [
+         -0.6,
+         0.66
+        ],
+        [
+         -0.5,
+         0.707
+        ],
+        [
+         -0.4,
+         0.758
+        ],
+        [
+         -0.3,
+         0.812
+        ],
+        [
+         -0.2,
+         0.871
+        ],
+        [
+         -0.1,
+         0.933
+        ],
+        [
+         0.0,
+         1.0
+        ],
+        [
+         0.1,
+         1.072
+        ],
+        [
+         0.2,
+         1.149
+        ],
+        [
+         0.3,
+         1.231
+        ],
+        [
+         0.4,
+         1.32
+        ],
+        [
+         0.5,
+         1.414
+        ],
+        [
+         0.6,
+         1.516
+        ],
+        [
+         0.7,
+         1.625
+        ],
+        [
+         0.8,
+         1.741
+        ],
+        [
+         0.9,
+         1.866
+        ],
+        [
+         1.0,
+         2.0
+        ],
+        [
+         1.1,
+         2.144
+        ],
+        [
+         1.2,
+         2.297
+        ],
+        [
+         1.3,
+         2.462
+        ],
+        [
+         1.4,
+         2.639
+        ],
+        [
+         1.5,
+         2.828
+        ],
+        [
+         1.6,
+         3.031
+        ],
+        [
+         1.7,
+         3.249
+        ],
+        [
+         1.8,
+         3.482
+        ],
+        [
+         1.9,
+         3.732
+        ],
+        [
+         2.0,
+         4.0
+        ],
+        [
+         2.1,
+         4.287
+        ],
+        [
+         2.2,
+         4.595
+        ],
+        [
+         2.3,
+         4.925
+        ],
+        [
+         2.4,
+         5.278
+        ],
+        [
+         2.5,
+         5.657
+        ]
+       ]
+      },
+      {
+       "x": "$y=\\log_2 x$",
+       "pts": [
+        [
+         0.2,
+         -2.322
+        ],
+        [
+         0.3,
+         -1.737
+        ],
+        [
+         0.4,
+         -1.322
+        ],
+        [
+         0.5,
+         -1.0
+        ],
+        [
+         0.6,
+         -0.737
+        ],
+        [
+         0.7,
+         -0.515
+        ],
+        [
+         0.8,
+         -0.322
+        ],
+        [
+         0.9,
+         -0.152
+        ],
+        [
+         1.0,
+         0.0
+        ],
+        [
+         1.1,
+         0.138
+        ],
+        [
+         1.2,
+         0.263
+        ],
+        [
+         1.3,
+         0.379
+        ],
+        [
+         1.4,
+         0.485
+        ],
+        [
+         1.5,
+         0.585
+        ],
+        [
+         1.6,
+         0.678
+        ],
+        [
+         1.7,
+         0.766
+        ],
+        [
+         1.8,
+         0.848
+        ],
+        [
+         1.9,
+         0.926
+        ],
+        [
+         2.0,
+         1.0
+        ],
+        [
+         2.1,
+         1.07
+        ],
+        [
+         2.2,
+         1.138
+        ],
+        [
+         2.3,
+         1.202
+        ],
+        [
+         2.4,
+         1.263
+        ],
+        [
+         2.5,
+         1.322
+        ],
+        [
+         2.6,
+         1.379
+        ],
+        [
+         2.7,
+         1.433
+        ],
+        [
+         2.8,
+         1.485
+        ],
+        [
+         2.9,
+         1.536
+        ],
+        [
+         3.0,
+         1.585
+        ],
+        [
+         3.1,
+         1.632
+        ],
+        [
+         3.2,
+         1.678
+        ],
+        [
+         3.3,
+         1.722
+        ],
+        [
+         3.4,
+         1.766
+        ],
+        [
+         3.5,
+         1.807
+        ],
+        [
+         3.6,
+         1.848
+        ],
+        [
+         3.7,
+         1.888
+        ],
+        [
+         3.8,
+         1.926
+        ],
+        [
+         3.9,
+         1.963
+        ],
+        [
+         4.0,
+         2.0
+        ],
+        [
+         4.1,
+         2.036
+        ],
+        [
+         4.2,
+         2.07
+        ],
+        [
+         4.3,
+         2.104
+        ],
+        [
+         4.4,
+         2.138
+        ],
+        [
+         4.5,
+         2.17
+        ],
+        [
+         4.6,
+         2.202
+        ],
+        [
+         4.7,
+         2.233
+        ],
+        [
+         4.8,
+         2.263
+        ],
+        [
+         4.9,
+         2.293
+        ],
+        [
+         5.0,
+         2.322
+        ],
+        [
+         5.1,
+         2.35
+        ],
+        [
+         5.2,
+         2.379
+        ],
+        [
+         5.3,
+         2.406
+        ],
+        [
+         5.4,
+         2.433
+        ],
+        [
+         5.5,
+         2.459
+        ],
+        [
+         5.6,
+         2.485
+        ],
+        [
+         5.7,
+         2.511
+        ],
+        [
+         5.8,
+         2.536
+        ],
+        [
+         5.9,
+         2.561
+        ],
+        [
+         6.0,
+         2.585
+        ]
+       ]
+      },
+      {
+       "x": "$y=x$",
+       "pts": [
+        [
+         -3.0,
+         -3.0
+        ],
+        [
+         -2.9,
+         -2.9
+        ],
+        [
+         -2.8,
+         -2.8
+        ],
+        [
+         -2.7,
+         -2.7
+        ],
+        [
+         -2.6,
+         -2.6
+        ],
+        [
+         -2.5,
+         -2.5
+        ],
+        [
+         -2.4,
+         -2.4
+        ],
+        [
+         -2.3,
+         -2.3
+        ],
+        [
+         -2.2,
+         -2.2
+        ],
+        [
+         -2.1,
+         -2.1
+        ],
+        [
+         -2.0,
+         -2.0
+        ],
+        [
+         -1.9,
+         -1.9
+        ],
+        [
+         -1.8,
+         -1.8
+        ],
+        [
+         -1.7,
+         -1.7
+        ],
+        [
+         -1.6,
+         -1.6
+        ],
+        [
+         -1.5,
+         -1.5
+        ],
+        [
+         -1.4,
+         -1.4
+        ],
+        [
+         -1.3,
+         -1.3
+        ],
+        [
+         -1.2,
+         -1.2
+        ],
+        [
+         -1.1,
+         -1.1
+        ],
+        [
+         -1.0,
+         -1.0
+        ],
+        [
+         -0.9,
+         -0.9
+        ],
+        [
+         -0.8,
+         -0.8
+        ],
+        [
+         -0.7,
+         -0.7
+        ],
+        [
+         -0.6,
+         -0.6
+        ],
+        [
+         -0.5,
+         -0.5
+        ],
+        [
+         -0.4,
+         -0.4
+        ],
+        [
+         -0.3,
+         -0.3
+        ],
+        [
+         -0.2,
+         -0.2
+        ],
+        [
+         -0.1,
+         -0.1
+        ],
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.1,
+         0.1
+        ],
+        [
+         0.2,
+         0.2
+        ],
+        [
+         0.3,
+         0.3
+        ],
+        [
+         0.4,
+         0.4
+        ],
+        [
+         0.5,
+         0.5
+        ],
+        [
+         0.6,
+         0.6
+        ],
+        [
+         0.7,
+         0.7
+        ],
+        [
+         0.8,
+         0.8
+        ],
+        [
+         0.9,
+         0.9
+        ],
+        [
+         1.0,
+         1.0
+        ],
+        [
+         1.1,
+         1.1
+        ],
+        [
+         1.2,
+         1.2
+        ],
+        [
+         1.3,
+         1.3
+        ],
+        [
+         1.4,
+         1.4
+        ],
+        [
+         1.5,
+         1.5
+        ],
+        [
+         1.6,
+         1.6
+        ],
+        [
+         1.7,
+         1.7
+        ],
+        [
+         1.8,
+         1.8
+        ],
+        [
+         1.9,
+         1.9
+        ],
+        [
+         2.0,
+         2.0
+        ],
+        [
+         2.1,
+         2.1
+        ],
+        [
+         2.2,
+         2.2
+        ],
+        [
+         2.3,
+         2.3
+        ],
+        [
+         2.4,
+         2.4
+        ],
+        [
+         2.5,
+         2.5
+        ],
+        [
+         2.6,
+         2.6
+        ],
+        [
+         2.7,
+         2.7
+        ],
+        [
+         2.8,
+         2.8
+        ],
+        [
+         2.9,
+         2.9
+        ],
+        [
+         3.0,
+         3.0
+        ],
+        [
+         3.1,
+         3.1
+        ],
+        [
+         3.2,
+         3.2
+        ],
+        [
+         3.3,
+         3.3
+        ],
+        [
+         3.4,
+         3.4
+        ],
+        [
+         3.5,
+         3.5
+        ],
+        [
+         3.6,
+         3.6
+        ],
+        [
+         3.7,
+         3.7
+        ],
+        [
+         3.8,
+         3.8
+        ],
+        [
+         3.9,
+         3.9
+        ],
+        [
+         4.0,
+         4.0
+        ],
+        [
+         4.1,
+         4.1
+        ],
+        [
+         4.2,
+         4.2
+        ],
+        [
+         4.3,
+         4.3
+        ],
+        [
+         4.4,
+         4.4
+        ],
+        [
+         4.5,
+         4.5
+        ],
+        [
+         4.6,
+         4.6
+        ],
+        [
+         4.7,
+         4.7
+        ],
+        [
+         4.8,
+         4.8
+        ],
+        [
+         4.9,
+         4.9
+        ],
+        [
+         5.0,
+         5.0
+        ],
+        [
+         5.1,
+         5.1
+        ],
+        [
+         5.2,
+         5.2
+        ],
+        [
+         5.3,
+         5.3
+        ],
+        [
+         5.4,
+         5.4
+        ],
+        [
+         5.5,
+         5.5
+        ],
+        [
+         5.6,
+         5.6
+        ],
+        [
+         5.7,
+         5.7
+        ],
+        [
+         5.8,
+         5.8
+        ],
+        [
+         5.9,
+         5.9
+        ],
+        [
+         6.0,
+         6.0
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       1.0,
+       2.0
+      ],
+      [
+       2.0,
+       1.0
+      ],
+      [
+       2.0,
+       4.0
+      ],
+      [
+       4.0,
+       2.0
+      ]
+     ]
+    },
+    {
+     "t": "w",
+     "x": "$f^{-1}(x)$ — bu $\\frac{1}{f(x)}$ **emas**. $f(x)=2x$ uchun teskari funksiya $\\frac{x}{2}$, $\\frac{1}{2x}$ esa boshqa ifoda."
+    },
+    {
+     "t": "p",
+     "x": "$f^{-1}(5)$ so'ralsa, teskari funksiyani topish shart emas: $f(x)=5$ tenglamani yechish kifoya."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$y=3x-6$ ga teskari funksiyani toping.",
+     "steps": [
+      "$3x=y+6$, $x=\\frac{y}{3}+2$.",
+      "Harflarni almashtiramiz."
+     ],
+     "answer": "$y=\\frac{x}{3}+2$"
+    },
+    {
+     "prompt": "$y=\\frac{2}{x-1}$ ga teskari funksiyani toping.",
+     "steps": [
+      "$x-1=\\frac{2}{y}$, $x=\\frac{2}{y}+1$.",
+      "Harflarni almashtiramiz."
+     ],
+     "answer": "$y=\\frac{2}{x}+1$"
+    },
+    {
+     "prompt": "$f(x)=2x+5$ bo'lsa, $f^{-1}(11)$ ni toping.",
+     "steps": [
+      "$2x+5=11$.",
+      "$x=3$."
+     ],
+     "answer": "$3$"
+    },
+    {
+     "prompt": "$y=2^x+1$ ga teskari funksiyani toping.",
+     "steps": [
+      "$2^x=y-1$, $x=\\log_2(y-1)$.",
+      "Harflarni almashtiramiz, bunda $x>1$."
+     ],
+     "answer": "$y=\\log_2(x-1)$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$y=2x+8$ ga teskari funksiyani toping.",
+     "options": [
+      "$y=\\frac{1}{2}x+4$",
+      "$y=-2x-8$",
+      "$y=\\frac{1}{2}x-8$",
+      "$y=\\frac{1}{2}x-4$"
+     ],
+     "answer": 3,
+     "explain": "$x=\\frac{y-8}{2}$, ya'ni $\\frac{y}{2}-4$. Harflarni almashtiramiz."
+    },
+    {
+     "prompt": "$y=\\frac{x-3}{5}$ ga teskari funksiyani toping.",
+     "options": [
+      "$y=5x-3$",
+      "$y=5x+15$",
+      "$y=5x+3$",
+      "$y=\\frac{5}{x-3}$"
+     ],
+     "answer": 2,
+     "explain": "$x-3=5y$, $x=5y+3$."
+    },
+    {
+     "prompt": "$f(x)=4x-7$ bo'lsa, $f^{-1}(5)$ ni toping.",
+     "options": [
+      "$-0{,}5$",
+      "$13$",
+      "$3$",
+      "$\\frac{1}{13}$"
+     ],
+     "answer": 2,
+     "explain": "$4x-7=5$, $x=3$."
+    },
+    {
+     "prompt": "$y=\\frac{3}{x+2}$ ga teskari funksiyani toping.",
+     "options": [
+      "$y=\\frac{3}{x}+2$",
+      "$y=\\frac{3}{x}-2$",
+      "$y=\\frac{x+2}{3}$",
+      "$y=\\frac{3}{x-2}$"
+     ],
+     "answer": 1,
+     "explain": "$x+2=\\frac{3}{y}$, $x=\\frac{3}{y}-2$."
+    },
+    {
+     "prompt": "$y=5^x$ ga teskari funksiyani toping.",
+     "options": [
+      "$y=\\log_5 x$",
+      "$y=x^5$",
+      "$y=\\sqrt[5]{x}$",
+      "$y=5^{-x}$"
+     ],
+     "answer": 0,
+     "explain": "$5^x=y$ dan $x=\\log_5 y$."
+    },
+    {
+     "prompt": "$y=\\log_3(x-1)$ ga teskari funksiyani toping.",
+     "options": [
+      "$y=3^{x+1}$",
+      "$y=3^x+1$",
+      "$y=3^x-1$",
+      "$y=(x-1)^3$"
+     ],
+     "answer": 1,
+     "explain": "$x-1=3^y$, $x=3^y+1$."
+    },
+    {
+     "prompt": "$y=\\sqrt{x-4}$ ga teskari funksiyani toping ($x\\ge 0$).",
+     "options": [
+      "$y=x^2-4$",
+      "$y=(x+4)^2$",
+      "$y=(x-4)^2$",
+      "$y=x^2+4$"
+     ],
+     "answer": 3,
+     "explain": "$x-4=y^2$, $x=y^2+4$. Teskari funksiya $x\\ge 0$ da aniqlangan."
+    },
+    {
+     "prompt": "$f(x)=ax+5$ ga teskari funksiya grafigi $(3;-1)$ nuqtadan o'tadi. $a$ ni toping.",
+     "options": [
+      "$-2$",
+      "$-\\frac{4}{3}$",
+      "$2$",
+      "$8$"
+     ],
+     "answer": 2,
+     "explain": "Asl funksiya grafigi $(-1;3)$ nuqtadan o'tadi: $-a+5=3$, $a=2$."
+    },
+    {
+     "prompt": "$y=\\sqrt{x}+2$ ga teskari funksiyaning aniqlanish sohasini toping.",
+     "options": [
+      "$[2;+\\infty)$",
+      "$[0;+\\infty)$",
+      "$(2;+\\infty)$",
+      "$[-2;+\\infty)$"
+     ],
+     "answer": 0,
+     "explain": "U asl funksiyaning qiymatlar to'plamiga teng: eng kichik qiymat $0+2=2$."
+    },
+    {
+     "prompt": "$y=\\frac{2x+1}{x-3}$ ga teskari funksiyani toping.",
+     "options": [
+      "$y=\\frac{3x+1}{x-2}$",
+      "$y=\\frac{x-3}{2x+1}$",
+      "$y=\\frac{3x-1}{x+2}$",
+      "$y=\\frac{2x-1}{x+3}$"
+     ],
+     "answer": 0,
+     "explain": "$y(x-3)=2x+1$, $x(y-2)=3y+1$, $x=\\frac{3y+1}{y-2}$."
+    }
+   ]
+  },
+  {
+   "id": "math-68",
+   "n": 68,
+   "title": "Murakkab tenglama, tengsizlik va sistemalar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ko'paytma nolga teng"
+    },
+    {
+     "t": "p",
+     "x": "$A\\cdot B=0$ bo'lsa, $A=0$ yoki $B=0$ — lekin ikkinchi ko'paytuvchi shu nuqtada **ma'noga ega** bo'lishi kerak."
+    },
+    {
+     "t": "p",
+     "x": "$(x^2-4)\\sqrt{x-1}=0$ da $x=-2$ ildiz emas: u yerda $\\sqrt{x-1}$ mavjud emas."
+    },
+    {
+     "t": "h",
+     "x": "Aralash tengsizliklar — intervallar usuli"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Aniqlanish sohasini toping.",
+      "Har bir ko'paytuvchining nollarini son o'qiga qo'ying.",
+      "Har oraliqda ishorani sinov nuqtasi bilan aniqlang."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Funksiya xossalaridan foydalanish"
+    },
+    {
+     "t": "l",
+     "items": [
+      "**Baholash:** chap tomon $c$ dan katta emas, o'ng tomon $c$ dan kichik emas bo'lsa, ikkalasi ham $c$ ga teng bo'ladi.",
+      "**Manfiy bo'lmagan sonlar yig'indisi** nol bo'lsa, har biri nol: $A^2+B^2=0$ dan $A=0$ va $B=0$.",
+      "**Aniqlanish sohasi** bitta nuqtadan iborat bo'lsa, shu nuqtani tekshirish yetadi."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Ko'rsatkichli va logarifmik sistemalar"
+    },
+    {
+     "t": "p",
+     "x": "Har bir tenglamani soddalashtirib, odatdagi algebraik sistemaga keltiramiz: $2^x\\cdot 2^y=32$ dan $x+y=5$, $\\log_2 x+\\log_2 y=5$ dan $xy=32$ ($x$ va $y$ musbat)."
+    },
+    {
+     "t": "w",
+     "x": "Sistemada topilgan har bir juftlikni **dastlabki** tenglamalarga qo'yib ko'ring: logarifm va ildiz shartlari buzilmasin."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Tenglamani yeching: $(x^2-4)\\sqrt{x-1}=0$",
+     "steps": [
+      "$\\sqrt{x-1}=0$ dan $x=1$.",
+      "$x^2-4=0$ ning ildizlari $2$ va $-2$, lekin $-2$ da ildiz osti manfiy."
+     ],
+     "answer": "$1$ va $2$"
+    },
+    {
+     "prompt": "Sistemani yeching: $x+y=5$, $2^x+2^y=12$",
+     "steps": [
+      "$2^x\\cdot 2^y=32$, $2^x+2^y=12$ — bu sonlar $4$ va $8$.",
+      "$x=2$, $y=3$ yoki $x=3$, $y=2$."
+     ],
+     "answer": "$(2;3)$ va $(3;2)$"
+    },
+    {
+     "prompt": "Sistemani yeching: $x+y=12$, $\\log_2 x+\\log_2 y=5$",
+     "steps": [
+      "$xy=32$, $x+y=12$.",
+      "$t^2-12t+32=0$: $t=4$ yoki $t=8$."
+     ],
+     "answer": "$(4;8)$ va $(8;4)$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\frac{2^x-8}{x+1}\\le 0$",
+     "steps": [
+      "Surat $3$ da nol, maxraj $-1$ da nol (kirmaydi).",
+      "$x$ ning $0$ qiymatida kasr $-7$ — manfiy, demak yechim shu ikki nuqta orasida: $-1<x\\le 3$."
+     ],
+     "answer": "$(-1;3]$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Tenglamani yeching: $(x^2-9)\\sqrt{x-2}=0$",
+     "options": [
+      "$-3$ va $3$",
+      "$-3$, $2$ va $3$",
+      "Faqat $3$",
+      "$2$ va $3$"
+     ],
+     "answer": 3,
+     "explain": "$x=2$ yoki $x^2=9$. $-3$ da ildiz osti manfiy, u mos emas."
+    },
+    {
+     "prompt": "$3^x\\cdot 3^y=27$, $2^{x-y}=2$ bo'lsa, $xy$ ni toping.",
+     "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explain": "$x+y=3$, $x-y=1$: $x=2$, $y=1$."
+    },
+    {
+     "prompt": "$\\lg x+\\lg y=2$, $x+y=25$ bo'lsa, $|x-y|$ ni toping.",
+     "options": [
+      "$5$",
+      "$10$",
+      "$15$",
+      "$20$"
+     ],
+     "answer": 2,
+     "explain": "$xy=100$, $x+y=25$: sonlar $5$ va $20$, ayirmasi $15$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $(x-4)\\sqrt{x-1}\\le 0$",
+     "options": [
+      "$[1;4]$",
+      "$(-\\infty;4]$",
+      "$(1;4)$",
+      "$[4;+\\infty)$"
+     ],
+     "answer": 0,
+     "explain": "Ildiz manfiy emas, demak $x-4$ musbat bo'lmasligi kerak: $x\\le 4$. Ildiz mavjud bo'lishi uchun $x\\ge 1$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $(2^x-4)(x-5)<0$",
+     "options": [
+      "$(-\\infty;2)$",
+      "$(4;5)$",
+      "$(2;5)$",
+      "$(-\\infty;2)\\cup(5;+\\infty)$"
+     ],
+     "answer": 2,
+     "explain": "Nollari $2$ va $5$. Orasida birinchi qavs musbat, ikkinchisi manfiy: $2<x<5$."
+    },
+    {
+     "prompt": "$|x^2-5x|=6$ tenglamaning nechta ildizi bor?",
+     "options": [
+      "$1$",
+      "$4$",
+      "$2$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explain": "$x^2-5x=6$ dan $6$ va $-1$; $x^2-5x=-6$ dan $2$ va $3$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\sqrt{x-3}+\\sqrt{3-x}=x-3$",
+     "options": [
+      "$0$",
+      "$3$",
+      "$-3$ va $3$",
+      "Ildizi yo'q"
+     ],
+     "answer": 1,
+     "explain": "Aniqlanish sohasi: $x\\ge 3$ va $x\\le 3$, ya'ni faqat $x=3$. Bu nuqtada ikkala tomon ham nol."
+    },
+    {
+     "prompt": "$x^2+y^2-2x+4y+5=0$ bo'lsa, $x+y$ ni toping.",
+     "options": [
+      "$-1$",
+      "$-3$",
+      "$1$",
+      "$3$"
+     ],
+     "answer": 0,
+     "explain": "$(x-1)^2+(y+2)^2=0$ — ikkala kvadrat ham nol: $x=1$, $y=-2$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $2^{\\sqrt{x}}=8$",
+     "options": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$64$"
+     ],
+     "answer": 2,
+     "explain": "$\\sqrt{x}=3$, $x=9$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\frac{\\log_2 x-1}{x-5}<0$",
+     "options": [
+      "$(0;5)$",
+      "$(0;2)\\cup(5;+\\infty)$",
+      "$(1;5)$",
+      "$(2;5)$"
+     ],
+     "answer": 3,
+     "explain": "Surat $2$ da, maxraj $5$ da nol. Bu nuqtalar orasida surat musbat, maxraj manfiy: $2<x<5$."
+    }
+   ]
+  }
+ ]
+}

@@ -3,11 +3,6 @@ from mathlib import *
 
 def R(*xs): return [{'x': F(x)} for x in xs]
 
-def rts(eq):
-    """Irratsional/darajali tenglamaning GRID dagi ildizlari (aniqlanish sohasi hisobga olinadi)."""
-    l, r = eq.split('==')
-    return [x for x in GRID if at(l, {'x': x}) is not None and at(l, {'x': x}) == at(r, {'x': x})]
-
 def parity(e):
     ps = [(at(e, {'x': x}), at(e, {'x': -x})) for x in GRID if x > 0]
     ps = [p for p in ps if None not in p]

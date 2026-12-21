@@ -6,6 +6,7 @@
 import section1 from './math/1.json'
 import section2 from './math/2.json'
 import section3 from './math/3.json'
+import section4 from './math/4.json'
 
 export type MathBlock =
   | { t: 'h' | 'p' | 'w' | 'f'; x: string }
@@ -38,6 +39,6 @@ export interface MathTopic {
 /** Butun kurs rejasidagi mavzular soni. */
 export const MATH_PLANNED = 107
 
-export const MATH_SECTIONS = [section1, section2, section3] as unknown as { section: number; topics: MathTopic[] }[]
+export const MATH_SECTIONS = [section1, section2, section3, section4] as unknown as { section: number; topics: MathTopic[] }[]
 export const MATH_TOPICS = MATH_SECTIONS.flatMap(s => s.topics)
 export const mathTopic = (n: number) => MATH_TOPICS.find(tp => tp.n === n)
