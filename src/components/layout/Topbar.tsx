@@ -1,3 +1,4 @@
+import { InlineIcon } from '../ui/InlineIcon'
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -44,7 +45,7 @@ export function Topbar({
           {bannerEmoji ? (
             <div className="w-11 h-11 lg:w-14 lg:h-14 rounded-xl grid place-items-center text-2xl lg:text-3xl shrink-0 border border-white/12"
                  style={{ background: bannerTint ?? 'linear-gradient(135deg, rgba(126,247,211,0.18), rgba(90,169,255,0.10))' }}>
-              {bannerEmoji}
+              <InlineIcon>{bannerEmoji}</InlineIcon>
             </div>
           ) : bannerImage ? (
             <img className="w-11 h-11 lg:w-14 lg:h-14 rounded-xl object-cover shrink-0"
@@ -108,7 +109,7 @@ function AppsButton() {
               {SHORTCUTS.map(s => (
                 <Link key={s.to} to={s.to} onClick={() => setOpen(false)}
                       className="flex flex-col items-center gap-1 p-2.5 rounded-xl hover:bg-white/[0.06] transition group">
-                  <span className="text-xl group-hover:scale-110 transition">{s.icon}</span>
+                  <span className="text-xl group-hover:scale-110 transition"><InlineIcon>{s.icon}</InlineIcon></span>
                   <span className="text-[10px] text-slate-300 group-hover:text-white">{t(s.labelKey)}</span>
                 </Link>
               ))}
@@ -153,13 +154,13 @@ function NotificationsButton() {
         {open && (
           <Popover wide>
             <div className="flex items-center justify-between mb-2">
-              <p className="text-sm font-bold text-white">{t('topbar.notifications')}</p>
+              <p className="text-sm font-bold text-white"><InlineIcon>{t('topbar.notifications')}</InlineIcon></p>
               <span className="text-[10px] text-slate-400">{recent.length} {t('topbar.recent')}</span>
             </div>
 
             {recent.length === 0 ? (
               <div className="text-center py-6 text-xs text-slate-400">
-                <p className="text-2xl mb-2">🌙</p>
+                <p className="text-2xl mb-2"><InlineIcon>🌙</InlineIcon></p>
                 {t('topbar.nothing')}
               </div>
             ) : (
@@ -180,7 +181,7 @@ function NotificationRow({ e }: { e: ActivityEvent }) {
   const ago = timeAgo(e.ts, t);
   return (
     <div className="flex items-start gap-3 px-2.5 py-2 rounded-lg hover:bg-white/[0.04]">
-      <span className="text-base mt-0.5">{icon}</span>
+      <span className="text-base mt-0.5"><InlineIcon>{icon}</InlineIcon></span>
       <div className="flex-1 min-w-0">
         <p className="text-[13px] text-white truncate">{title}</p>
         {sub && <p className="text-[11px] text-slate-400 truncate">{sub}</p>}
@@ -261,7 +262,7 @@ function AvatarMenu({ user }: { user: User | null }) {
 
             <button onClick={async () => { setOpen(false); await signOut(); navigate('/login'); }}
                     className="w-full flex items-center gap-3 px-3 py-2 rounded-lg text-sm text-rose-300 hover:bg-rose-500/10 transition">
-              <span>🚪</span> {t('common.signOut')}
+              <span><InlineIcon>🚪</InlineIcon></span> {t('common.signOut')}
             </button>
           </Popover>
         )}
@@ -274,7 +275,7 @@ function MenuLink({ to, icon, label, onClick }: { to: string; icon: string; labe
   return (
     <Link to={to} onClick={onClick}
           className="flex items-center gap-3 px-3 py-2 rounded-lg text-sm text-slate-200 hover:bg-white/[0.05] hover:text-white transition">
-      <span>{icon}</span> {label}
+      <span><InlineIcon>{icon}</InlineIcon></span> {label}
     </Link>
   );
 }

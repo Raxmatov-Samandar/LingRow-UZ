@@ -1,3 +1,4 @@
+import { CreditCard, Check } from 'lucide-react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
@@ -52,7 +53,7 @@ export function Billing() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={t('parent.billing.title')} bannerSubtitle={t('parent.billing.subtitle')} />
+        <Topbar variant="banner" bannerEmoji={<CreditCard size="1em" className="text-cosmic-mint" aria-hidden />} bannerTitle={t('parent.billing.title')} bannerSubtitle={t('parent.billing.subtitle')} />
 
         <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5">
           <div className="glass-panel p-5">
@@ -113,7 +114,7 @@ export function Billing() {
                       {formatUzs(PLAN_PRICE_UZS[p.id])}<span className="text-xs font-normal text-slate-400">{t('ui.par.perMonth')}</span>
                     </p>
                     <ul className="text-xs text-slate-300 flex flex-col gap-1.5 mt-1">
-                      {[0, 1, 2].map(f => <li key={f}>✓ {t(`ui.par.f_${p.id}${f}`)}</li>)}
+                      {[0, 1, 2].map(f => <li key={f}><Check size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t(`ui.par.f_${p.id}${f}`)}</li>)}
                     </ul>
                     <button
                       className={isCurrent ? 'btn-ghost mt-auto py-2 text-xs opacity-50 cursor-default' : 'btn-mint mt-auto py-2 text-xs'}

@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Article reader — paper-style page with annotated text, glossary panel,
 // comprehension quiz at the end. Saves "article_read" activity on mount.
@@ -48,7 +49,7 @@ export function ArticleDetail() {
           <Topbar variant="search" />
           <div className="grid place-items-center flex-1 text-slate-300 text-center">
             <div>
-              <p className="text-3xl mb-2">📭</p>
+              <p className="text-3xl mb-2"><InlineIcon>📭</InlineIcon></p>
               {t('article.notFound')}
               <button onClick={() => navigate('/library')}
                       className="block mt-4 btn-mint mx-auto">← {t('article.backToLibrary')}</button>
@@ -91,7 +92,7 @@ export function ArticleDetail() {
                 <Link to={`/library/edit/${article.id}`}
                       className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-semibold
                                  text-white bg-blue-600 hover:bg-blue-700 transition shadow-sm">
-                  ✎ {t('common.edit')}
+                  <InlineIcon>✎</InlineIcon> {t('common.edit')}
                 </Link>
               )}
             </div>
@@ -175,7 +176,7 @@ export function ArticleDetail() {
             </div>
 
             <p className="mt-2 text-[11px] text-slate-400 italic">
-              💡 {t('article.annotateHint').replace(/^\S+\s/, '')}
+              <InlineIcon>💡</InlineIcon> {t('article.annotateHint').replace(/^\S+\s/, '')}
             </p>
           </aside>
         </section>
@@ -227,7 +228,7 @@ function ComprehensionQuiz({
               })}
             </div>
             {submitted && q.explanation && (
-              <p className="mt-2 text-[11px] text-slate-600 italic">💡 {q.explanation}</p>
+              <p className="mt-2 text-[11px] text-slate-600 italic"><InlineIcon>💡</InlineIcon> {q.explanation}</p>
             )}
           </div>
         ))}
@@ -239,7 +240,7 @@ function ComprehensionQuiz({
           {submitted ? `${t('article.score')}: ${correct}/${article.questions.length}` : t('article.checkAnswers')}
         </button>
         {submitted && correct === article.questions.length && (
-          <span className="text-emerald-700 font-bold text-sm">{t('ui.art.perfect')} 🎉</span>
+          <span className="text-emerald-700 font-bold text-sm">{t('ui.art.perfect')} <InlineIcon>🎉</InlineIcon></span>
         )}
       </div>
     </section>

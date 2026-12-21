@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Library — categorised content hub.
 // Categories shown depend on the learner's "track":
@@ -66,7 +67,7 @@ export function Library() {
                 title={t('ui.lib.trackHint')}
                 className="flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-bold
                            bg-cosmic-mint/15 border border-cosmic-mint/45 text-cosmic-mint hover:bg-cosmic-mint/25 transition">
-            <span>{TRACK_LABELS[track].emoji}</span>
+            <span><InlineIcon>{TRACK_LABELS[track].emoji}</InlineIcon></span>
             <span>{t(`ui.libCat.track_${track}`)}</span>
           </Link>
           <span className="text-slate-600 mx-1">·</span>
@@ -79,7 +80,7 @@ export function Library() {
                                   ${active
                                     ? 'bg-white/10 text-white border border-white/15'
                                     : 'text-slate-400 hover:text-white hover:bg-white/[0.04]'}`}>
-                <span>{c.emoji}</span>
+                <span><InlineIcon>{c.emoji}</InlineIcon></span>
                 <span className="font-semibold">{t(`ui.libCat.${catKey(c.id)}`)}</span>
               </button>
             );
@@ -104,7 +105,7 @@ function CategorySection({ cat, track }: { cat: CategoryKind; track: LearnerTrac
     <div className="flex flex-col gap-4">
       <header className="px-1">
         <p className="text-[10px] tracking-[0.25em] text-slate-400">{t(`ui.libCat.track_${track}`).toUpperCase()}</p>
-        <h2 className="text-2xl font-extrabold text-white tracking-tight mt-0.5">{meta.emoji} {t(`ui.libCat.${catKey(cat)}`)}</h2>
+        <h2 className="text-2xl font-extrabold text-white tracking-tight mt-0.5"><InlineIcon>{meta.emoji}</InlineIcon> {t(`ui.libCat.${catKey(cat)}`)}</h2>
         <p className="text-sm text-slate-300 mt-1">{t(`ui.libCat.${catKey(cat)}_d`)}</p>
       </header>
 
@@ -201,7 +202,7 @@ function ArticlesList() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pb-4">
         {filtered.length === 0
           ? <div className="col-span-full glass-panel p-8 text-center text-slate-300">
-              <p className="text-3xl mb-2">📭</p>
+              <p className="text-3xl mb-2"><InlineIcon>📭</InlineIcon></p>
               <p>{t('library.noMatches')}</p>
             </div>
           : filtered.map(a => <ArchiveCard key={a.id} a={a} />)}
@@ -221,7 +222,7 @@ function FeaturedCard({ article }: { article: Article }) {
             <img src={article.cover} alt="" className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
             <span className="absolute top-3 left-3 px-2 py-1 rounded-full bg-cosmic-mint text-slate-900 text-[10px] font-bold tracking-wider uppercase">
-              {t('library.todaysRead')}
+              <InlineIcon>{t('library.todaysRead')}</InlineIcon>
             </span>
           </div>
         )}
@@ -326,7 +327,7 @@ function LinkGrid({ items }: { items: { to: string; emoji: string; title: string
               className={`glass-panel p-5 group flex flex-col gap-2 transition
                           ${it.to === '#' ? 'opacity-60 cursor-not-allowed pointer-events-none' : 'hover:-translate-y-0.5'}`}>
           <div className="flex items-center justify-between">
-            <span className="text-3xl">{it.emoji}</span>
+            <span className="text-3xl"><InlineIcon>{it.emoji}</InlineIcon></span>
             {it.badge && (
               <span className={`px-2 py-0.5 rounded-full text-[9px] font-bold border
                                ${it.badge === 'live' ? 'bg-cosmic-mint/15 border-cosmic-mint/45 text-cosmic-mint'
@@ -357,7 +358,7 @@ function PlaceholderGrid({ items }: { items: PlaceholderItem[] }) {
         <div key={it.id}
              className="glass-panel p-5 opacity-80 flex flex-col gap-2">
           <div className="flex items-center justify-between">
-            <span className="text-3xl">{it.emoji}</span>
+            <span className="text-3xl"><InlineIcon>{it.emoji}</InlineIcon></span>
             <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white/[0.04] border border-white/10 text-slate-400">{t('ui.lib.soon')}</span>
           </div>
           <h3 lang={it.title ? 'en' : undefined} className="text-base font-bold text-white leading-snug">{it.title ?? t(`ui.libPh.${it.id}_t`)}</h3>

@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Reading test page — driven by real Cambridge IELTS 18 GT Test 1 content by
 // default, or a Cambridge-style PDF the dev has uploaded + parsed in
@@ -272,7 +273,7 @@ export function Reading() {
 
           <div className="ml-auto flex items-center gap-2">
             <span className={`text-xs font-mono tabular-nums ${timeLeft < 300 ? 'text-rose-300' : 'text-slate-300'}`}>
-              ⏱ {fmt(timeLeft)}
+              <InlineIcon>⏱</InlineIcon> {fmt(timeLeft)}
             </span>
 
             <button
@@ -454,7 +455,7 @@ function NotesSummary() {
   return (
     <details className="mt-6 border-t border-slate-300 pt-4">
       <summary lang={getLang()} className="text-[11px] uppercase tracking-wider text-slate-500 cursor-pointer hover:text-slate-700">
-        📒 {t('ui.tst.savedWords', { n: list.length })}
+        <InlineIcon>📒</InlineIcon> {t('ui.tst.savedWords', { n: list.length })}
       </summary>
       <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2">
         {list.map(n => (

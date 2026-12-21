@@ -1,3 +1,4 @@
+import { InlineIcon } from './InlineIcon'
 // =============================================================================
 // AnnotatedText — turns any text into a stream of clickable words.
 // Click any word → popover lets the learner add a translation + note.
@@ -169,7 +170,7 @@ function NotePopover({
 
         <label className="block">
           <span className="text-[10px] uppercase tracking-wide text-slate-500 font-semibold">
-            {t('ui.note.label')}
+            <InlineIcon>{t('ui.note.label')}</InlineIcon>
           </span>
           <textarea
             value={note}

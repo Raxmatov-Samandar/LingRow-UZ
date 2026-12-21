@@ -1,3 +1,4 @@
+import { InlineIcon } from '../ui/InlineIcon'
 // =============================================================================
 // DnaSummary — the Error DNA readout, on the stats page.
 //
@@ -52,7 +53,7 @@ export function DnaSummary() {
           to="/dna/diagnostic"
           className="inline-block mt-3 px-4 py-2 rounded-full text-sm font-bold bg-cosmic-mint/15 border border-cosmic-mint/40 text-cosmic-mint"
         >
-          {t('ui.dna.start')}
+          <InlineIcon>{t('ui.dna.start')}</InlineIcon>
         </Link>
       </section>
     )

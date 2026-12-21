@@ -1,3 +1,4 @@
+import { Settings2, AlarmClock, Lock, Bell } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
@@ -41,7 +42,7 @@ export function ParentSettings() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={t('parent.settings.title')} bannerSubtitle={t('parent.settings.subtitle')} />
+        <Topbar variant="banner" bannerEmoji={<Settings2 size="1em" className="text-cosmic-mint" aria-hidden />} bannerTitle={t('parent.settings.title')} bannerSubtitle={t('parent.settings.subtitle')} />
 
         <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5">
           <div className="flex gap-2">
@@ -60,7 +61,7 @@ export function ParentSettings() {
           {controls && (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div className="glass-panel p-5">
-                <h3 className="text-lg font-bold text-white mb-4">⏰ {t('parent.settings.timeControls').replace(/^\S+\s/, '')}</h3>
+                <h3 className="text-lg font-bold text-white mb-4"><AlarmClock size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t('parent.settings.timeControls').replace(/^\S+\s/, '')}</h3>
                 <Field label={t('parent.settings.dailyLimit')}>
                   <input type="number" min={15} max={240} step={15}
                          className="input-glass" value={controls.dailyLimitMins}
@@ -77,7 +78,7 @@ export function ParentSettings() {
               </div>
 
               <div className="glass-panel p-5">
-                <h3 className="text-lg font-bold text-white mb-4">🔒 {t('parent.settings.contentSafety').replace(/^\S+\s/, '')}</h3>
+                <h3 className="text-lg font-bold text-white mb-4"><Lock size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t('parent.settings.contentSafety').replace(/^\S+\s/, '')}</h3>
                 <Toggle label={t('parent.settings.aiChat')}
                         checked={controls.aiChatEnabled}
                         onChange={v => setField('aiChatEnabled', v)} />
@@ -90,7 +91,7 @@ export function ParentSettings() {
               </div>
 
               <div className="glass-panel p-5 col-span-2">
-                <h3 className="text-lg font-bold text-white mb-4">🔔 {t('ui.par.notifSms')}</h3>
+                <h3 className="text-lg font-bold text-white mb-4"><Bell size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t('ui.par.notifSms')}</h3>
                 <div className="grid grid-cols-2 gap-3 text-sm">
                   <Toggle label={t('parent.settings.dailySummary')}
                           checked={controls.notifyDailySummary}

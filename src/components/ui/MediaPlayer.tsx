@@ -1,3 +1,4 @@
+import { InlineIcon } from './InlineIcon'
 // =============================================================================
 // MediaPlayer — universal renderer for any media URL.
 // Picks the right element based on detectMedia():
@@ -109,7 +110,7 @@ function UnknownFallback({ info, className }: { info: MediaInfo; className?: str
   const { t } = useTranslation()
   return (
     <div className={cn('w-full p-3 rounded-xl border border-amber-400/30 bg-amber-400/5 text-amber-200 text-xs', className)}>
-      ⚠ {t('ui.layout.unknownFormat')} <a href={info.original} target="_blank" rel="noopener noreferrer" className="underline">{t('ui.layout.openNewTab')}</a>
+      <InlineIcon>⚠</InlineIcon> {t('ui.layout.unknownFormat')} <a href={info.original} target="_blank" rel="noopener noreferrer" className="underline">{t('ui.layout.openNewTab')}</a>
     </div>
   )
 }

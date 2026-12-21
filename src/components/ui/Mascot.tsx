@@ -1,3 +1,4 @@
+import { InlineIcon } from './InlineIcon'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { BookCharacter } from './BookCharacter';
 import { useEffect, useState } from 'react';
@@ -132,7 +133,7 @@ export function Mascot({ onClick, active }: Props) {
             className="absolute -top-3 left-1/2 -translate-x-1/2 text-2xl pointer-events-none drop-shadow-md"
             style={{ zIndex: 2 }}
           >
-            {emoji}
+            <InlineIcon>{emoji}</InlineIcon>
           </motion.span>
         )}
       </AnimatePresence>

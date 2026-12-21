@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 import { useState } from 'react';
 import { Navigate, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -179,7 +180,7 @@ function Choice({ active, onClick, emoji, text }: { active: boolean; onClick(): 
     <button onClick={onClick}
             className={`crystal-card w-full text-left px-4 py-3 transition
                         ${active ? 'ring-2 ring-cosmic-mint/50 bg-white/[0.03]' : 'hover:bg-white/5'}`}>
-      <span className="text-xl mr-3">{emoji}</span>
+      <span className="text-xl mr-3"><InlineIcon>{emoji}</InlineIcon></span>
       <span className="text-sm text-white font-medium">{text}</span>
     </button>
   );

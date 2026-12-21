@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Vocabulary page — Cambridge Dictionary-style premium UX.
 // Layout: search list (left) + rich entry detail (right).
@@ -134,7 +135,7 @@ export function Vocabulary() {
           <ReviewButton />
           <Link to="/vocabulary/idioms"
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold border border-white/12 text-slate-200 hover:bg-white/[0.06] hover:-translate-y-0.5 transition">
-            <span className="text-base">💬</span>
+            <span className="text-base"><InlineIcon>💬</InlineIcon></span>
             <span>{t('idioms.title')}</span>
           </Link>
           <span className="text-slate-600 mx-1">·</span>
@@ -430,7 +431,7 @@ function ReviewButton() {
           className="group relative inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold
                      border border-white/12 text-slate-200
                      hover:bg-white/[0.06] hover:-translate-y-0.5 transition">
-      <span className="text-base">📇</span>
+      <span className="text-base"><InlineIcon>📇</InlineIcon></span>
       <span>{t('ui.voc.dailyReview')}</span>
       {!!due && (
         <span className="px-1.5 py-0.5 rounded-full bg-cosmic-sky text-slate-900 text-[9px] tabular-nums">
@@ -452,11 +453,11 @@ function MemoryLabButton() {
                      border border-cosmic-mint/50 text-white
                      hover:from-cosmic-mint/40 hover:to-cosmic-sky/40 hover:-translate-y-0.5 transition
                      shadow-[0_0_16px_rgba(126,247,211,0.25)]">
-      <span className="text-base">🧠</span>
+      <span className="text-base"><InlineIcon>🧠</InlineIcon></span>
       <span>Memory Lab</span>
       {mastered > 0 && (
         <span className="px-1.5 py-0.5 rounded-full bg-cosmic-mint text-slate-900 text-[9px] tabular-nums">
-          🌟 {mastered}
+          <InlineIcon>🌟</InlineIcon> {mastered}
         </span>
       )}
       <span className="absolute -inset-px rounded-full pointer-events-none opacity-0 group-hover:opacity-100 transition

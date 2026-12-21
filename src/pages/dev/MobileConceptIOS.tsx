@@ -1,3 +1,4 @@
+import { InlineIcon } from '../../components/ui/InlineIcon'
 /**
  * MobileConceptIOS — LingRow iOS design concept.
  *
@@ -1585,7 +1586,7 @@ function HomeScreen({
         </button>
       </div>
       <p className="pb-4 text-[13px]" style={{ color: secondaryText }}>
-        Salom, Aziz 👋
+        Salom, Aziz <InlineIcon>👋</InlineIcon>
       </p>
 
       {/* Quick lookup without leaving home; the Lug'at tab is the full one. */}
@@ -3203,7 +3204,7 @@ function ProfileScreen({
             <div className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full" style={{ background: '#22C55E20' }}>
               <LogOut className="h-7 w-7" style={{ color: '#22C55E' }} />
             </div>
-            <div className="text-[18px] font-semibold" style={{ color: primaryText }}>Xayr! 👋</div>
+            <div className="text-[18px] font-semibold" style={{ color: primaryText }}>Xayr! <InlineIcon>👋</InlineIcon></div>
             <div className="mt-1 text-[13px]" style={{ color: secondaryText }}>Tizimdan muvaffaqiyatli chiqdingiz</div>
           </div>
         </div>

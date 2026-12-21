@@ -1,3 +1,4 @@
+import { InlineIcon } from '../../components/ui/InlineIcon'
 import { BookOpen, ChartColumn, Clapperboard, Compass, Flower2, GraduationCap, HardDrive, Headphones, KeyRound, Leaf, Library, MessageSquareQuote, Newspaper, RefreshCw, Repeat, Snowflake, Sun, Target, TreePine, TrendingUp, Smartphone, TriangleAlert, UserRound, Users, Wrench, type LucideIcon } from 'lucide-react'
 // =============================================================================
 // Dev Panel — single-account content admin.
@@ -710,18 +711,18 @@ function BookCard({ book, onRemove, onReparse, onChanged, busy, ocrProgress, sho
       <div className="mt-3 flex flex-wrap gap-2 text-[11px]">
         <button onClick={() => setOpen(o => !o)}
                 className="px-2.5 py-1 rounded-md border border-white/15 text-slate-200 hover:bg-white/[0.05]">
-          {open ? '▼' : '▶'} {t('dev.books.preview')}
+          <InlineIcon>{open ? '▼' : '▶'}</InlineIcon> {t('dev.books.preview')}
         </button>
         {showAudio && (
           <button onClick={() => setOpenListening(o => !o)}
                   className="px-2.5 py-1 rounded-md border border-white/15 text-slate-200 hover:bg-white/[0.05]">
-            {openListening ? '▼' : '▶'} <Headphones aria-hidden className="inline-block align-middle" size="1em" /> {t('dev.cambridge.listeningQuestions')} ({book.listeningParts.reduce((s, p) => s + p.questions.length, 0)})
+            <InlineIcon>{openListening ? '▼' : '▶'}</InlineIcon> <Headphones aria-hidden className="inline-block align-middle" size="1em" /> {t('dev.cambridge.listeningQuestions')} ({book.listeningParts.reduce((s, p) => s + p.questions.length, 0)})
           </button>
         )}
         {showAudio && (
           <button onClick={() => setOpenKey(o => !o)}
                   className="px-2.5 py-1 rounded-md border border-white/15 text-slate-200 hover:bg-white/[0.05]">
-            {openKey ? '▼' : '▶'} <KeyRound aria-hidden className="inline-block align-middle" size="1em" /> {t('dev.cambridge.answerKey')} (R {keyed(book.parts)}/{totalQ} · L {keyed(book.listeningParts)}/{book.listeningParts.reduce((s, p) => s + p.questions.length, 0)})
+            <InlineIcon>{openKey ? '▼' : '▶'}</InlineIcon> <KeyRound aria-hidden className="inline-block align-middle" size="1em" /> {t('dev.cambridge.answerKey')} (R {keyed(book.parts)}/{totalQ} · L {keyed(book.listeningParts)}/{book.listeningParts.reduce((s, p) => s + p.questions.length, 0)})
           </button>
         )}
         <button onClick={onReparse} disabled={busy}
@@ -732,7 +733,7 @@ function BookCard({ book, onRemove, onReparse, onChanged, busy, ocrProgress, sho
         </button>
         <a href={book.pdfUrl} target="_blank" rel="noopener noreferrer"
            className="px-2.5 py-1 rounded-md border border-white/15 text-slate-200 hover:bg-white/[0.05]">
-          PDF ↗
+          PDF <InlineIcon>↗</InlineIcon>
         </a>
         {book.rawText && (
           <button onClick={() => downloadText(book.rawText, `${book.title}${book.testNumber != null ? `-test${book.testNumber}` : ''}-ocr.txt`)}
@@ -1135,7 +1136,7 @@ function DtmDocCard({ doc, onRemove }: { doc: DtmDocument; onRemove: () => void 
       <div className="mt-2 flex items-center justify-between text-[11px]">
         <a href={doc.pdfDataUrl} target="_blank" rel="noopener noreferrer"
            className="px-2.5 py-1 rounded-md border border-white/15 text-slate-200 hover:bg-white/[0.05]">
-          PDF ↗
+          PDF <InlineIcon>↗</InlineIcon>
         </a>
         <button onClick={onRemove} className="text-rose-300 hover:text-rose-400 px-2 py-1">
           {t('dev.books.remove')}

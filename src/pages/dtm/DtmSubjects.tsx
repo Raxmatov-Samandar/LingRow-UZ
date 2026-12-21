@@ -1,3 +1,4 @@
+import { InlineIcon } from '../../components/ui/InlineIcon'
 // =============================================================================
 // DTM subject pages — three core subjects per Uzbekistan university entrance
 // exam: Mathematics, English, Native language (Ona tili va Adabiyot), History (Tarix).
@@ -48,7 +49,7 @@ function Shell({ titleKey, subtitleKey, accent, emoji, image, topics = [], ctaTo
             {image ? (
               <img src={image} alt="" className="w-24 h-24 rounded-2xl object-cover border border-white/12 shrink-0" />
             ) : (
-              <div className="text-6xl">{emoji}</div>
+              <div className="text-6xl"><InlineIcon>{emoji}</InlineIcon></div>
             )}
             <div className="flex-1">
               <h2 className="text-2xl font-extrabold text-white">{t(titleKey)}</h2>
@@ -100,7 +101,7 @@ export function DtmMath() {
       titleKey="dtm.math.title"
       subtitleKey="dtm.math.subtitle"
       emoji="🔢"
-      image="/icons/dtm/math.avif"
+      image="/icons/dtm/math-pi.webp"
       accent="rgba(90,169,255,0.10)"
       ctaTo={`/dtm/math/${start.n}`}
       ctaKey="dtm.math.startLesson"
@@ -177,7 +178,7 @@ export function DtmNative() {
       titleKey="dtm.native.title"
       subtitleKey="dtm.native.subtitle"
       emoji="✍️"
-      image="/icons/dtm/native.jpg"
+      image="/icons/dtm/native-book.webp"
       accent="rgba(167,139,250,0.10)"
       ctaTo="/dtm/native"
       ctaKey="dtm.native.startDrill"
@@ -201,7 +202,7 @@ export function DtmHistory() {
       titleKey="dtm.history.title"
       subtitleKey="dtm.history.subtitle"
       emoji="🏛️"
-      image="/icons/dtm/history.svg"
+      image="/icons/dtm/history-scroll.webp"
       accent="rgba(246,196,83,0.10)"
       ctaTo="/dtm/history/test"
       ctaKey="dtm.history.startDrill"

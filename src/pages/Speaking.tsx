@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Speaking test page — full IELTS format with three parts.
 // Tests: Cambridge IELTS 10–19 (4 each, from the books) + the LingRow mock.
@@ -164,7 +165,7 @@ function SpeakingTestView({ test: SPEAKING_TEST, picker }: { test: SpeakingTest;
             {feedback[part] ? <FeedbackCard fb={feedback[part]!} /> : <Placeholder />}
 
             <div className="glass-soft rounded-2xl p-3 text-[11px] text-slate-400 mt-auto">
-              {t('ui.tst.micNote')}
+              <InlineIcon>{t('ui.tst.micNote')}</InlineIcon>
             </div>
           </aside>
         </section>
@@ -290,7 +291,7 @@ function Part2({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
         )}
         {phase === 'done' && (
           <>
-            <p className="text-3xl mb-2">🎤</p>
+            <p className="text-3xl mb-2"><InlineIcon>🎤</InlineIcon></p>
             <p className="text-white font-bold">{loading ? t('ui.tst.recSent') : t('ui.tst.recDone')}</p>
             {feedback && <p className="mt-2 text-sm text-slate-300">"{feedback.tip}"</p>}
             <button className="btn-ghost mt-4" onClick={() => { setPhase('idle'); setSeconds(p2.prepSec); }}>{t('ui.tst.tryAgain')}</button>
@@ -414,7 +415,7 @@ function Placeholder() {
   const { t } = useTranslation();
   return (
     <div className="rounded-2xl p-6 text-center text-slate-300/70 border border-white/8 bg-white/[0.03]">
-      <p className="text-3xl mb-2">🎤</p>
+      <p className="text-3xl mb-2"><InlineIcon>🎤</InlineIcon></p>
       <p className="text-sm">{t('ui.tst.tapHold')}</p>
       <p className="text-xs text-slate-400 mt-2">{t('ui.tst.perAxis')}</p>
     </div>

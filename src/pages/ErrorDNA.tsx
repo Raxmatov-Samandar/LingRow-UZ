@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Uzbek Error DNA — profile dashboard.
 // Shows the per-category mastery score (0-100, higher = stronger), the
@@ -171,7 +172,7 @@ export function ErrorDNA() {
 
             {!hasScores ? (
               <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 text-center">
-                <p className="text-4xl mb-3">🧬</p>
+                <p className="text-4xl mb-3"><InlineIcon>🧬</InlineIcon></p>
                 <p className="text-slate-200 font-semibold mb-1">{t('ui.dna.noDiag')}</p>
                 <p className="text-sm text-slate-400">{t('ui.dna.noDiagHint')}</p>
               </div>
@@ -204,7 +205,7 @@ export function ErrorDNA() {
           <aside className="flex flex-col gap-4">
             {weakest && (
               <div className="glass-panel p-5 border border-orange-300/25">
-                <p className="text-[10px] uppercase tracking-widest text-orange-300 mb-1">{t('ui.dna.focusLabel')}</p>
+                <p className="text-[10px] uppercase tracking-widest text-orange-300 mb-1"><InlineIcon>{t('ui.dna.focusLabel')}</InlineIcon></p>
                 <p className="text-lg font-bold text-white">{t(`ui.dna.cat_${weakest}`)}</p>
                 <p className="text-xs text-slate-400 mt-1">{t('ui.dna.focusHint')}</p>
               </div>
@@ -239,7 +240,7 @@ export function ErrorDNA() {
               fontFamily: 'system-ui, -apple-system, sans-serif',
             }}>
               <div style={{ textAlign: 'center', marginBottom: 24 }}>
-                <div style={{ fontSize: 40, lineHeight: 1 }}>🧬</div>
+                <div style={{ fontSize: 40, lineHeight: 1 }}><InlineIcon>🧬</InlineIcon></div>
                 <div style={{ fontSize: 20, fontWeight: 800, marginTop: 8, letterSpacing: 1 }}>{t('ui.dna.cardTitle')}</div>
               </div>
 
@@ -262,13 +263,13 @@ export function ErrorDNA() {
 
               {weakest && (
                 <div style={{ marginTop: 16, textAlign: 'center' }}>
-                  <div style={{ fontSize: 12.5, opacity: 0.7 }}>{t('ui.dna.focusLabel')}</div>
+                  <div style={{ fontSize: 12.5, opacity: 0.7 }}><InlineIcon>{t('ui.dna.focusLabel')}</InlineIcon></div>
                   <div style={{ fontSize: 17, fontWeight: 700 }}>{t(`ui.dna.cat_${weakest}`)}</div>
                 </div>
               )}
 
               <div style={{ marginTop: 18, textAlign: 'center', fontSize: 13.5, lineHeight: 1.5, opacity: 0.9 }}>
-                "{t('ui.dna.cardAsk1')}<br/>{t('ui.dna.cardAsk2')} 👇"
+                "{t('ui.dna.cardAsk1')}<br/>{t('ui.dna.cardAsk2')} <InlineIcon>👇</InlineIcon>"
               </div>
 
               <div style={{ marginTop: 22, textAlign: 'center' }}>

@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { getLang } from '@/i18n';
@@ -175,7 +176,7 @@ export function Stats() {
                            background: 'linear-gradient(135deg, rgba(212,175,55,0.30), rgba(120,90,30,0.20))',
                            border: '1px solid rgba(255,215,120,0.45)',
                            boxShadow: 'inset 0 2px 0 rgba(255,255,255,0.3), 0 8px 22px rgba(0,0,0,0.35)',
-                         }}>{b.icon}</div>
+                         }}><InlineIcon>{b.icon}</InlineIcon></div>
                     <p className="text-xs font-bold text-white">{t(`ui.badge.${b.id}`, { defaultValue: b.name })}</p>
                     <p className="text-[10px] text-slate-400">{t(`ui.badge.${b.id}_d`, { defaultValue: b.description })}</p>
                   </div>

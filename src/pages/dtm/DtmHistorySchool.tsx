@@ -17,7 +17,7 @@ import {
   topicNo, passedOf,
 } from '@/data/dtm/school'
 
-const BANNER = '/icons/dtm/history.svg'
+const BANNER = '/icons/dtm/history-scroll.webp'
 const EMPTY_NOTES: TextNote[] = []
 
 const COLOR_STYLE: Record<NoteColor, { bg: string; line: string }> = {

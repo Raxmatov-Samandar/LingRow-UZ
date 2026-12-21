@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Memory Lab — neuroscience-backed 6-stage word mastery journey.
 //
@@ -119,7 +120,7 @@ export function MemoryLab() {
           <span className="text-slate-600 text-xs">·</span>
           <StageDots current={stage} />
           <span className="ml-auto text-xs text-slate-400">
-            🌟 {t('memoryLab.masteredOverall')} <b className="text-cosmic-mint">{Object.values(masteryMap).filter(m => m.masteredAt).length}</b>
+            <InlineIcon>🌟</InlineIcon> {t('memoryLab.masteredOverall')} <b className="text-cosmic-mint">{Object.values(masteryMap).filter(m => m.masteredAt).length}</b>
           </span>
         </div>
 
@@ -197,7 +198,7 @@ function Stage2Image({ word, draft, setDraft, onNext, onBack }:
                               ${draft.imageEmoji === e
                                 ? 'bg-cosmic-mint/20 border-2 border-cosmic-mint scale-110'
                                 : 'bg-white/[0.04] border border-white/10 hover:bg-white/[0.08]'}`}>
-            {e}
+            <InlineIcon>{e}</InlineIcon>
           </button>
         ))}
       </div>
@@ -265,7 +266,7 @@ function Stage4Emotion({ word, draft, setDraft, onNext, onBack }:
                               ${draft.emotion === e
                                 ? 'bg-cosmic-mint/20 border-2 border-cosmic-mint scale-110'
                                 : 'bg-white/[0.04] border border-white/10 hover:bg-white/[0.08]'}`}>
-            {e}
+            <InlineIcon>{e}</InlineIcon>
           </button>
         ))}
       </div>
@@ -315,7 +316,7 @@ function Stage6Master({ word, draft, onNext, onBack }:
       <StageHeader stage={6} />
       <motion.div initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
                   transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-                  className="mt-6 text-7xl">{draft.imageEmoji ?? '🌟'}</motion.div>
+                  className="mt-6 text-7xl"><InlineIcon>{draft.imageEmoji ?? '🌟'}</InlineIcon></motion.div>
       <h2 lang="en" className="mt-3 text-3xl font-extrabold text-white">{word.headword}</h2>
       <p lang="uz" className="text-sm text-cosmic-mint">{word.uz}</p>
 
@@ -330,7 +331,7 @@ function Stage6Master({ word, draft, onNext, onBack }:
 
       <div className="flex justify-center gap-2 mt-6">
         <button onClick={onBack} className="btn-ghost px-5">{t('ui.lab.back')}</button>
-        <button onClick={onNext} className="btn-mint px-7 py-3 text-base">🌟 {t('memoryLab.masterButton').replace(/^\S+\s/, '')}</button>
+        <button onClick={onNext} className="btn-mint px-7 py-3 text-base"><InlineIcon>🌟</InlineIcon> {t('memoryLab.masterButton').replace(/^\S+\s/, '')}</button>
       </div>
     </div>
   );
@@ -343,7 +344,7 @@ function StageHeader({ stage }: { stage: Stage }) {
   return (
     <div className="flex items-center gap-3">
       <div className="w-12 h-12 rounded-2xl grid place-items-center text-2xl bg-cosmic-mint/15 border border-cosmic-mint/40">
-        {STAGE_EMOJI[stage]}
+        <InlineIcon>{STAGE_EMOJI[stage]}</InlineIcon>
       </div>
       <div>
         <p className="text-[10px] tracking-[0.25em] text-slate-400">{t('memoryLab.stage')} {stage}/6</p>
@@ -400,7 +401,7 @@ function SessionComplete({ count, navigate }: { count: number; navigate: ReturnT
   return (
     <div className="flex-1 grid place-items-center">
       <div className="text-center max-w-md">
-        <div className="text-7xl mb-3">🌟</div>
+        <div className="text-7xl mb-3"><InlineIcon>🌟</InlineIcon></div>
         <h2 className="text-3xl font-extrabold text-white">{t('memoryLab.sessionDoneTitle')}</h2>
         <p className="mt-2 text-slate-300"><Trans i18nKey="ui.lab.doneText" values={{ n: count }} components={{ b: <b className="text-cosmic-mint" /> }} /></p>
         <p className="mt-4 text-xs text-slate-500 max-w-xs mx-auto">

@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
@@ -55,7 +56,7 @@ export function Profile() {
             {/* Help & legal links */}
             <div className="mt-5 pt-4 border-t border-white/8 flex flex-col gap-2 text-[12px]">
               <a href={mailto(EMAIL_SUPPORT, 'Support request from LingRow profile')}
-                 className="text-slate-300 hover:text-white">📨 {t('profile.help')}</a>
+                 className="text-slate-300 hover:text-white"><InlineIcon>📨</InlineIcon> {t('profile.help')}</a>
               <Link to="/legal/privacy" className="text-slate-400 hover:text-white">{t('footer.privacy')}</Link>
               <Link to="/legal/terms"   className="text-slate-400 hover:text-white">{t('footer.terms')}</Link>
               {/* Points at the page rather than straight at a mail client: the

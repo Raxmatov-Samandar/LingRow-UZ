@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Listening test page — Cambridge books uploaded + parsed in the Dev Panel
 // (cambridge_books.listening_parts), pick a book then one of its tests.
@@ -240,7 +241,7 @@ export function Listening() {
 
           <div className="ml-auto flex items-center gap-2">
             <span className={`text-xs font-mono tabular-nums ${timeLeft < 300 ? 'text-rose-300' : 'text-slate-300'}`}>
-              ⏱ {fmt(timeLeft)}
+              <InlineIcon>⏱</InlineIcon> {fmt(timeLeft)}
             </span>
 
             <button
@@ -401,7 +402,7 @@ function AudioPlayer({ src, label }: { src?: string; label: string }) {
         </div>
       </div>
       {!loaded && err && (
-        <p className="mt-2 text-[11px] text-rose-700">⚠ {err}</p>
+        <p className="mt-2 text-[11px] text-rose-700"><InlineIcon>⚠</InlineIcon> {err}</p>
       )}
     </div>
   );

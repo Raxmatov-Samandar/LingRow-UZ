@@ -1,3 +1,4 @@
+import { InlineIcon } from '../ui/InlineIcon'
 // =============================================================================
 // SeasonalLoginScene — dusk-lit composition for the login page.
 //
@@ -187,7 +188,7 @@ export function SeasonalLoginScene({ children, initialSeason, backgroundOnly = f
                     className={season === s ? 'active' : undefined}
                     title={s}
                     aria-label={s}>
-              {SEASON_EMOJI[s]}
+              <InlineIcon>{SEASON_EMOJI[s]}</InlineIcon>
             </button>
           ))}
         </div>}

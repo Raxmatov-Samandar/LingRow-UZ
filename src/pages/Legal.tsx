@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Privacy Policy + Terms of Service + account deletion pages.
 // Public, no auth required — Play requires the deletion page to be reachable
@@ -47,7 +48,7 @@ export function Privacy() {
           service and a grading model. Play's Data Safety form has to declare
           that, and the declaration has to match what this page says. */}
       <h3 className="text-white font-bold mt-4">{t('legal.privacy.shareTitle')}</h3>
-      <p>{t('legal.privacy.share')}</p>
+      <p><InlineIcon>{t('legal.privacy.share')}</InlineIcon></p>
       <h3 className="text-white font-bold mt-4">{t('legal.privacy.retentionTitle')}</h3>
       <p>{t('legal.privacy.retention')}</p>
       <h3 className="text-white font-bold mt-4">{t('legal.privacy.waitlistTitle')}</h3>

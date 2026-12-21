@@ -1,3 +1,4 @@
+import { ChartColumn } from 'lucide-react';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
@@ -14,7 +15,7 @@ export function Reports() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={t('parent.reports.title')} bannerSubtitle={t('parent.reports.subtitle')} />
+        <Topbar variant="banner" bannerEmoji={<ChartColumn size="1em" className="text-cosmic-mint" aria-hidden />} bannerTitle={t('parent.reports.title')} bannerSubtitle={t('parent.reports.subtitle')} />
 
         <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5">
           {children?.map(c => <ChildReport key={c.childId} childId={c.childId} name={c.name} />)}

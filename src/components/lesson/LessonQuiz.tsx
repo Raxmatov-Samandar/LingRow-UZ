@@ -1,3 +1,4 @@
+import { InlineIcon } from '../ui/InlineIcon'
 // =============================================================================
 // LessonQuiz — Kahoot-style vocabulary quiz overlay.
 //
@@ -266,7 +267,7 @@ function IntroScreen({ title, count, onStart }: { title: string; count: number; 
       transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
       className="text-center max-w-md"
     >
-      <div className="text-7xl mb-4">🎮</div>
+      <div className="text-7xl mb-4"><InlineIcon>🎮</InlineIcon></div>
       <h1 className="text-4xl font-extrabold text-white tracking-tight"
           style={{ textShadow: '0 0 30px rgba(120,180,255,0.5)' }}>
         {title}
@@ -280,7 +281,7 @@ function IntroScreen({ title, count, onStart }: { title: string; count: number; 
                 background: 'linear-gradient(135deg, #7ef7d3, #4fd6a6)',
                 boxShadow: '0 12px 40px rgba(126,247,211,0.45)',
               }}>
-        ▶ {t('ui.quiz.start')}
+        <InlineIcon>▶</InlineIcon> {t('ui.quiz.start')}
       </button>
     </motion.div>
   )
@@ -314,7 +315,7 @@ function PlayingScreen({
           <span className="px-3 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-200"
                 key={streak}
                 style={{ animation: 'pop 0.4s ease-out' }}>
-            🔥 {t('ui.quiz.streakX', { n: streak })}
+            <InlineIcon>🔥</InlineIcon> {t('ui.quiz.streakX', { n: streak })}
           </span>
         )}
         <span className="px-3 py-1.5 rounded-full bg-white/10 backdrop-blur border border-white/15 font-mono">
@@ -407,7 +408,7 @@ function PlayingScreen({
           animate={{ y: 0, opacity: 1 }}
           className={`text-center font-extrabold text-2xl ${picked === q.answer ? 'text-cosmic-mint' : 'text-rose-300'}`}
         >
-          {picked === -1 ? `⌛ ${t('ui.quiz.timeUp')}` : picked === q.answer ? `🎉 ${t('ui.quiz.correct')}` : `😞 ${t('ui.quiz.wrong')}`}
+          <InlineIcon>{picked === -1 ? `⌛ ${t('ui.quiz.timeUp')}` : picked === q.answer ? `🎉 ${t('ui.quiz.correct')}` : `😞 ${t('ui.quiz.wrong')}`}</InlineIcon>
         </motion.div>
       )}
     </div>
@@ -446,7 +447,7 @@ function SummaryScreen({ score, correct, total, maxStreak, onClose, onRetry }: {
       transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
       className="text-center max-w-md w-full"
     >
-      <div className="text-7xl mb-3">{emoji}</div>
+      <div className="text-7xl mb-3"><InlineIcon>{emoji}</InlineIcon></div>
       <h2 className="text-3xl font-extrabold text-white">{t('ui.quiz.complete')}</h2>
       <p className="mt-2 text-slate-300 text-sm">{t('ui.quiz.earned', { n: score.toLocaleString() })}</p>
 

@@ -1,3 +1,4 @@
+import { UserRound, ArrowLeft, Flame, CircleMinus } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
@@ -18,10 +19,10 @@ export function ChildProfile() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={child?.name ?? t('ui.par.childName')} bannerSubtitle={t('ui.par.ageLinked', { age: child?.age ?? '—', date: child ? new Date(child.linkedAt).toLocaleDateString() : '—' })} />
+        <Topbar variant="banner" bannerEmoji={<UserRound size="1em" className="text-cosmic-mint" aria-hidden />} bannerTitle={child?.name ?? t('ui.par.childName')} bannerSubtitle={t('ui.par.ageLinked', { age: child?.age ?? '—', date: child ? new Date(child.linkedAt).toLocaleDateString() : '—' })} />
 
         <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5">
-          <Link to="/parent" className="text-xs text-slate-400 hover:text-white">← {t('ui.par.back')}</Link>
+          <Link to="/parent" className="text-xs text-slate-400 hover:text-white"><ArrowLeft size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t('ui.par.back')}</Link>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-5">
             <Stat label={t('parent.child.todayMin')} value={t('ui.par.minN', { n: reports?.[reports.length - 1]?.minutesSpent ?? 0 })} />
@@ -52,7 +53,7 @@ export function ChildProfile() {
                     <span className="text-slate-300">{r.date}</span>
                     <span className="text-white font-semibold">{t('ui.par.session', { m: r.minutesSpent, l: r.lessonsDone, x: r.xpEarned })}</span>
                     <span className={r.streakMaintained ? 'text-cosmic-mint' : 'text-rose-300'}>
-                      {r.streakMaintained ? `🔥 ${t('ui.par.streak')}` : `— ${t('ui.par.missed')}`}
+                      {r.streakMaintained ? <><Flame size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t('ui.par.streak')}</> : <><CircleMinus size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t('ui.par.missed')}</>}
                     </span>
                   </li>
                 ))}

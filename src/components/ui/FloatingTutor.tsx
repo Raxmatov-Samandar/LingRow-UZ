@@ -1,3 +1,4 @@
+import { InlineIcon } from './InlineIcon'
 import { useMemo, useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -67,7 +68,7 @@ export function FloatingTutor() {
           >
             <div className="flex items-center gap-2.5 mb-3">
               <div className="w-9 h-9 rounded-xl grid place-items-center text-base
-                              bg-gradient-to-br from-cosmic-mint to-cosmic-sky border border-white/20">🎓</div>
+                              bg-gradient-to-br from-cosmic-mint to-cosmic-sky border border-white/20"><InlineIcon>🎓</InlineIcon></div>
               <div>
                 <p className="font-bold text-white text-sm leading-tight">{t('floatingTutor.profName')}</p>
                 <p className="text-[10px] text-slate-400">{t('floatingTutor.profSub')}</p>

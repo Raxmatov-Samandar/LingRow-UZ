@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // SM-2 daily review — flashcard flow over words that are actually due.
 // Was previously dead code: getVocab()/reviewVocab() existed but no page
@@ -65,7 +66,7 @@ export function VocabReview() {
         <section className="glass-panel p-8 max-w-xl mx-auto w-full flex-1 min-h-0 flex flex-col overflow-auto">
           {queue.length === 0 ? (
             <div className="grid place-items-center flex-1 text-center gap-2">
-              <p className="text-4xl mb-2">{reviewed > 0 ? '🌟' : '📭'}</p>
+              <p className="text-4xl mb-2"><InlineIcon>{reviewed > 0 ? '🌟' : '📭'}</InlineIcon></p>
               <p className="text-xl font-bold text-white">
                 {reviewed > 0 ? t('ui.review.doneN', { n: reviewed }) : t('ui.review.nothing')}
               </p>

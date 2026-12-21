@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Article editor — manually create or edit a Daily Read article.
 // Saves to localStorage via useUserArticles. Categories/topics free-form
@@ -210,7 +211,7 @@ export function ArticleEditor() {
                      className="paper-input" />
             </Field>
 
-            {error && <p className="mt-3 text-sm text-rose-700 font-bold">⚠ {error}</p>}
+            {error && <p className="mt-3 text-sm text-rose-700 font-bold"><InlineIcon>⚠</InlineIcon> {error}</p>}
 
             <div className="flex justify-end gap-2 mt-6">
               <button onClick={() => navigate('/library')}

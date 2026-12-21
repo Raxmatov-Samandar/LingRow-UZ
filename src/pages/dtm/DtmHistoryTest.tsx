@@ -64,7 +64,7 @@ export default function DtmHistoryTest() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerImage="/icons/dtm/history.svg"
+        <Topbar variant="banner" bannerImage="/icons/dtm/history-scroll.webp"
                 bannerTitle={t('dtm.history.test.title')} bannerSubtitle={title} />
         <section className="flex-1 min-h-0 overflow-auto flex flex-col items-center gap-5 pb-6">
           <div className="w-full max-w-2xl">

@@ -1,3 +1,4 @@
+import { UsersRound, AlarmClock, Flame, Star, UserPlus, Bell } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
@@ -55,8 +56,8 @@ export function ParentDashboard() {
 
   const notifications = (children ?? []).flatMap(c => {
     const todayReport = allReports.find(r => r.childId === c.childId && r.date === today);
-    if (!todayReport) return [`⏰ ${t('ui.par.notStarted', { name: c.name })}`];
-    if (todayReport.streakMaintained) return [`🔥 ${t('ui.par.keptStreak', { name: c.name })}`];
+    if (!todayReport) return [{ Icon: AlarmClock, text: t('ui.par.notStarted', { name: c.name }) }];
+    if (todayReport.streakMaintained) return [{ Icon: Flame, text: t('ui.par.keptStreak', { name: c.name }) }];
     return [];
   });
 
@@ -64,7 +65,7 @@ export function ParentDashboard() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={t('parent.dashboard.title')} bannerSubtitle={t('parent.dashboard.subtitle')} />
+        <Topbar variant="banner" bannerEmoji={<UsersRound size="1em" className="text-cosmic-mint" aria-hidden />} bannerTitle={t('parent.dashboard.title')} bannerSubtitle={t('parent.dashboard.subtitle')} />
 
         <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
@@ -76,7 +77,7 @@ export function ParentDashboard() {
           <div className="glass-panel p-5">
             <div className="flex items-center justify-between mb-4">
               <h3 className="text-lg font-bold text-white">{t('parent.dashboard.myChildren')}</h3>
-              <Link to="/onboarding" className="btn-mint text-xs px-4 py-2">+ {t('ui.par.linkChild')}</Link>
+              <Link to="/onboarding" className="btn-mint text-xs px-4 py-2"><UserPlus size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t('ui.par.linkChild')}</Link>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -90,8 +91,8 @@ export function ParentDashboard() {
                       <p className="font-bold text-white">{c.name}</p>
                       <p className="text-xs text-slate-400">{t('ui.par.ageLinked', { age: c.age, date: new Date(c.linkedAt).toLocaleDateString() })}</p>
                       <div className="mt-2 flex gap-2 text-[10px]">
-                        <span className="px-2 py-0.5 rounded-full bg-cosmic-mint/15 border border-cosmic-mint/40 text-cosmic-mint">🔥 {t('ui.par.dayStreak', { n: streak })}</span>
-                        <span className="px-2 py-0.5 rounded-full bg-cosmic-sky/15 border border-cosmic-sky/40 text-cosmic-sky">⭐ {totalXp} XP</span>
+                        <span className="px-2 py-0.5 rounded-full bg-cosmic-mint/15 border border-cosmic-mint/40 text-cosmic-mint"><Flame size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t('ui.par.dayStreak', { n: streak })}</span>
+                        <span className="px-2 py-0.5 rounded-full bg-cosmic-sky/15 border border-cosmic-sky/40 text-cosmic-sky"><Star size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {totalXp} XP</span>
                       </div>
                     </div>
                     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2">
@@ -119,12 +120,17 @@ export function ParentDashboard() {
             </div>
 
             <div className="glass-panel p-5">
-              <h3 className="text-lg font-bold text-white mb-3">{t('parent.dashboard.recent')}</h3>
+              <h3 className="text-lg font-bold text-white mb-3"><Bell size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t('parent.dashboard.recent')}</h3>
               {notifications.length === 0 ? (
                 <p className="text-xs text-slate-400">{t('ui.par.noUpdates')}</p>
               ) : (
                 <ul className="flex flex-col gap-2.5 text-xs">
-                  {notifications.map((n, i) => <li key={i} className="flex gap-3"><span>{n}</span></li>)}
+                  {notifications.map(({ Icon, text }, i) => (
+                    <li key={i} className="flex gap-3">
+                      <Icon size={18} className="mt-0.5 shrink-0 text-cosmic-mint" aria-hidden />
+                      <span>{text}</span>
+                    </li>
+                  ))}
                 </ul>
               )}
             </div>

@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Uzbek Error DNA — 20-question diagnostic test.
 // 4 questions per category, freshly resampled from an 8-per-category bank
@@ -93,7 +94,7 @@ export function ErrorDiagnostic() {
 
           {submitting ? (
             <div className="grid place-items-center flex-1 text-slate-200">
-              <div className="text-4xl mb-3">🧬</div>
+              <div className="text-4xl mb-3"><InlineIcon>🧬</InlineIcon></div>
               <p>{t('ui.dna.calculating')}</p>
             </div>
           ) : (
@@ -116,8 +117,8 @@ export function ErrorDiagnostic() {
                                           : 'border-white/10 bg-white/[0.03] text-slate-100 hover:bg-cosmic-mint/10 hover:border-cosmic-mint/40 hover:-translate-y-0.5 active:scale-[0.98]'}
                                         ${check ? 'cursor-default' : ''}`}>
                       {opt}
-                      {isRight && <span className="float-right">✅</span>}
-                      {isWrongPick && <span className="float-right">❌</span>}
+                      {isRight && <span className="float-right"><InlineIcon>✅</InlineIcon></span>}
+                      {isWrongPick && <span className="float-right"><InlineIcon>❌</InlineIcon></span>}
                     </button>
                   );
                 })}
@@ -128,9 +129,9 @@ export function ErrorDiagnostic() {
               {check && (
                 <div className={`mt-5 rounded-2xl p-4 border ${check.correct ? 'border-cosmic-mint/30 bg-cosmic-mint/[0.05]' : 'border-amber-300/30 bg-amber-300/[0.05]'}`}>
                   <p lang="uz" className="text-sm font-bold mb-1.5">
-                    {check.correct ? `✅ ${t('ui.dna.right')}` : `❌ ${t('ui.dna.wrong')}`}
+                    <InlineIcon>{check.correct ? `✅ ${t('ui.dna.right')}` : `❌ ${t('ui.dna.wrong')}`}</InlineIcon>
                   </p>
-                  <p lang="uz" className="text-sm text-slate-200 leading-relaxed">💡 {check.explanation}</p>
+                  <p lang="uz" className="text-sm text-slate-200 leading-relaxed"><InlineIcon>💡</InlineIcon> {check.explanation}</p>
                   <button onClick={next}
                           className="mt-4 btn-mint text-sm px-5 py-2">
                     {isLast ? t('ui.dna.seeResults') : t('ui.dna.nextQuestion')}

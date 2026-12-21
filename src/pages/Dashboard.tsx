@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 import { Link } from 'react-router-dom';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -34,8 +35,8 @@ export function Dashboard() {
                 {t('dashboard.chooseLevelSub')}
               </p>
               <div className="mt-3 flex gap-3 text-xs">
-                <span className="px-3 py-1.5 rounded-full bg-cosmic-mint/15 border border-cosmic-mint/40 text-cosmic-mint">🔥 {t('dashboard.streak')}: {streak} {t('dashboard.daysSuffix')}</span>
-                <span className="px-3 py-1.5 rounded-full bg-cosmic-sky/15 border border-cosmic-sky/40 text-cosmic-sky">⭐ {t('dashboard.xp')}: {xp.toLocaleString()}</span>
+                <span className="px-3 py-1.5 rounded-full bg-cosmic-mint/15 border border-cosmic-mint/40 text-cosmic-mint"><InlineIcon>🔥</InlineIcon> {t('dashboard.streak')}: {streak} {t('dashboard.daysSuffix')}</span>
+                <span className="px-3 py-1.5 rounded-full bg-cosmic-sky/15 border border-cosmic-sky/40 text-cosmic-sky"><InlineIcon>⭐</InlineIcon> {t('dashboard.xp')}: {xp.toLocaleString()}</span>
               </div>
             </div>
 
@@ -115,7 +116,7 @@ function DailyArticleStrip() {
       {a.cover && (
         <img src={a.cover} alt="" className="w-10 h-10 rounded-lg object-cover shrink-0 border border-white/10" />
       )}
-      <span className="px-1.5 py-0.5 rounded-full bg-cosmic-mint text-slate-900 text-[8px] font-bold tracking-widest uppercase whitespace-nowrap">📰 {t('dashboard.todayBadge')}</span>
+      <span className="px-1.5 py-0.5 rounded-full bg-cosmic-mint text-slate-900 text-[8px] font-bold tracking-widest uppercase whitespace-nowrap"><InlineIcon>📰</InlineIcon> <InlineIcon>{t('dashboard.todayBadge')}</InlineIcon></span>
       <span className="px-1 py-0.5 rounded text-[9px] font-bold border bg-blue-500/15 text-blue-200 border-blue-500/40">{a.cefr}</span>
       <span className="text-[10px] text-slate-400 whitespace-nowrap">{a.readingMin} {t('dashboard.minRead')}</span>
       <h3 lang="en" className="text-sm font-bold text-white truncate flex-1 min-w-0 group-hover:text-cosmic-mint transition">{a.title}</h3>
@@ -297,7 +298,7 @@ function UpcomingLessonPreview() {
           <Link key={u.num} to="/lesson"
                 className="group flex items-center gap-3 rounded-xl p-2.5 border border-white/8 bg-white/[0.03] hover:bg-white/[0.07] hover:border-cosmic-mint/30 transition">
             <div className="w-9 h-9 rounded-lg grid place-items-center bg-white/[0.08] text-lg shrink-0">
-              {u.emoji}
+              <InlineIcon>{u.emoji}</InlineIcon>
             </div>
             <div className="flex-1 min-w-0 text-left">
               <p className="text-[11px] text-slate-400 leading-none">
@@ -309,7 +310,7 @@ function UpcomingLessonPreview() {
             </div>
             <span className="text-[10px] text-slate-500 shrink-0">{u.mins} {t('dashboard.minShort')}</span>
             <span className="text-cosmic-mint opacity-0 group-hover:opacity-100 transition shrink-0">
-              {i === 0 ? '▶' : '→'}
+              <InlineIcon>{i === 0 ? '▶' : '→'}</InlineIcon>
             </span>
           </Link>
         ))}

@@ -1,3 +1,4 @@
+import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Idioms — 20 topics x 10 idioms with Uzbek / Russian meanings, an example
 // sentence and a 10-question practice per topic (or mixed).
@@ -157,7 +158,7 @@ function IdiomCard({ idiom }: { idiom: Idiom }) {
         {(['en-US', 'en-GB'] as const).map(l => (
           <button key={l} type="button" onClick={() => speak(idiom.idiom, l)} aria-label={t('idioms.listen')}
                   className="px-2 py-0.5 rounded-full text-[10px] font-bold border border-white/12 text-slate-300 hover:bg-white/[0.06] transition">
-            🔊 {l === 'en-US' ? 'US' : 'UK'}
+            <InlineIcon>🔊</InlineIcon> {l === 'en-US' ? 'US' : 'UK'}
           </button>
         ))}
       </div>
@@ -169,7 +170,7 @@ function IdiomCard({ idiom }: { idiom: Idiom }) {
           {pre}<span className="text-cosmic-mint font-semibold not-italic">{form}</span>{post}
         </p>
         <button type="button" onClick={() => speak(exampleText(idiom))} aria-label={t('idioms.listen')}
-                className="text-sky-300 hover:text-white transition text-sm">🔊</button>
+                className="text-sky-300 hover:text-white transition text-sm"><InlineIcon>🔊</InlineIcon></button>
       </div>
     </article>
   );
