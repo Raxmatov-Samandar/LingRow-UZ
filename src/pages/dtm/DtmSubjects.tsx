@@ -2,15 +2,13 @@ import { InlineIcon } from '../../components/ui/InlineIcon'
 // =============================================================================
 // DTM subject pages — three core subjects per Uzbekistan university entrance
 // exam: Mathematics, English, Native language (Ona tili va Adabiyot), History (Tarix).
-// Plus Past Papers. Mock tests and Stats live in DtmMock.tsx and DtmStats.tsx.
+// Mock tests, Stats and Past Papers live in DtmMock.tsx, DtmStats.tsx and DtmPast.tsx.
 //
-// Each subject page follows the same shell. Real exercises will be wired in
-// once content (PDFs, structured questions) is uploaded via Dev Panel.
+// Each subject page follows the same shell.
 // =============================================================================
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { LineChart } from 'lucide-react'
-import { BookOpen } from 'lucide-react'
+import { BookOpen, LineChart } from 'lucide-react'
 import { Cosmos } from '@/components/layout/Cosmos'
 import { AppShell } from '@/components/layout/AppShell'
 import { Topbar } from '@/components/layout/Topbar'
@@ -22,19 +20,16 @@ import { topicQuestions, type LessonTopic } from '@/data/dtm/lesson'
 import { MATH_PLANNED, MATH_SECTIONS, MATH_TOPICS } from '@/data/dtm/math'
 import { READY_BOOKS, bookTopics, passedOf } from '@/data/dtm/school'
 
-interface Topic { titleKey: string; descKey: string; count: number; to?: string }
-
-function Shell({ titleKey, subtitleKey, accent, emoji, image, topics = [], ctaTo, ctaKey, children }: {
+function Shell({ titleKey, subtitleKey, accent, emoji, image, ctaTo, ctaKey, children }: {
   titleKey:    string
   subtitleKey: string
   accent:      string
   emoji:       string
   image?:      string
-  topics?:     Topic[]
   ctaTo:       string
   ctaKey:      string
-  /** Mavzular to'ri o'rniga chiqadigan blok (Tarix: darsliklar). */
-  children?:   React.ReactNode
+  /** Sahifaning asosiy qismi: mavzular yoki darsliklar. */
+  children:    React.ReactNode
 }) {
   const { t } = useTranslation()
   return (
@@ -62,34 +57,7 @@ function Shell({ titleKey, subtitleKey, accent, emoji, image, topics = [], ctaTo
             <Link to={ctaTo} className="btn-mint shrink-0">{t(ctaKey)}</Link>
           </div>
 
-          {children ?? (
-            <div>
-              <h3 className="text-base font-bold text-white mb-3">{t('dtm.shell.topics')}</h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
-                {topics.map((tp, i) => (
-                  <Link key={i} to={tp.to ?? '#'} onClick={e => { if (!tp.to) e.preventDefault() }}
-                        className="glass-panel p-4 hover:bg-white/[0.05] transition group cursor-pointer block">
-                    <div className="flex items-center justify-between">
-                      <p className="text-sm font-bold text-white">{t(tp.titleKey)}</p>
-                      <span className="text-[10px] px-2 py-0.5 rounded-full bg-cosmic-mint/15 text-cosmic-mint font-bold border border-cosmic-mint/30">
-                        {tp.count}
-                      </span>
-                    </div>
-                    <p className="mt-1.5 text-[11.5px] text-slate-400 leading-relaxed">{t(tp.descKey)}</p>
-                    <div className="mt-3 h-1 rounded-full bg-white/8 overflow-hidden">
-                      <div className="h-full w-0 bg-gradient-to-r from-cosmic-mint to-cosmic-sky group-hover:w-1/4 transition-all duration-500" />
-                    </div>
-                  </Link>
-                ))}
-              </div>
-            </div>
-          )}
-
-          {!children && !topics.some(tp => tp.to) && (
-            <p className="text-[11px] text-slate-500 italic text-center mt-2">
-              {t('dtm.shell.comingSoon')}
-            </p>
-          )}
+          {children}
         </section>
       </AppShell>
     </>
@@ -282,26 +250,5 @@ function HistoryBooks() {
         ))}
       </div>
     </div>
-  )
-}
-
-// ───────────────────── Past Papers ─────────────────────
-export function DtmPastPapers() {
-  return (
-    <Shell
-      titleKey="dtm.past.title"
-      subtitleKey="dtm.past.subtitle"
-      emoji="🗂️"
-      image="/icons/dtm/archive.jpg"
-      accent="rgba(148,163,184,0.10)"
-      ctaTo="/dtm/past-papers"
-      ctaKey="dtm.past.startDrill"
-      topics={[
-        { titleKey: 'dtm.past.t.y2025', descKey: 'dtm.past.t.yDesc', count: 0 },
-        { titleKey: 'dtm.past.t.y2024', descKey: 'dtm.past.t.yDesc', count: 0 },
-        { titleKey: 'dtm.past.t.y2023', descKey: 'dtm.past.t.yDesc', count: 0 },
-        { titleKey: 'dtm.past.t.y2022', descKey: 'dtm.past.t.yDesc', count: 0 },
-      ]}
-    />
   )
 }

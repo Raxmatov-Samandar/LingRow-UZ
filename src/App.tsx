@@ -79,7 +79,8 @@ const DtmHistorySchool = named(() => import('@/pages/dtm/DtmHistorySchool'), 'Dt
 const DtmHistorySchoolTopic = named(() => import('@/pages/dtm/DtmHistorySchool'), 'DtmHistorySchoolTopic');
 const DtmMock       = named(() => import('@/pages/dtm/DtmMock'), 'DtmMock');
 const DtmMockExam   = named(() => import('@/pages/dtm/DtmMockExam'), 'DtmMockExam');
-const DtmPastPapers = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmPastPapers');
+const DtmPastPapers = named(() => import('@/pages/dtm/DtmPast'), 'DtmPastPapers');
+const DtmPastPaper  = named(() => import('@/pages/dtm/DtmPast'), 'DtmPastPaper');
 const DtmStats      = named(() => import('@/pages/dtm/DtmStats'), 'DtmStats');
 
 const GlassSignInDemo = lazy(() => import('@/pages/GlassSignInDemo'));
@@ -162,6 +163,7 @@ export default function App() {
           <Route path="/dtm/mock"        element={<DtmMock />} />
           <Route path="/dtm/mock/exam"   element={<DtmMockExam />} />
           <Route path="/dtm/past-papers" element={<DtmPastPapers />} />
+          <Route path="/dtm/past-papers/:id" element={<DtmPastPaper />} />
           <Route path="/dtm/stats"       element={<DtmStats />} />
         </Route>
 
