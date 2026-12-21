@@ -768,6 +768,3517 @@
      "explain": "Kitobdan keyin $\\frac{2}{3}$ qismi qoladi, daftardan keyin uning $\\frac{3}{4}$ qismi: $\\frac{2}{3}\\cdot\\frac{3}{4}=\\frac{1}{2}$. Demak $45\\,000:\\frac{1}{2}=90\\,000$."
     }
    ]
+  },
+  {
+   "id": "math-4",
+   "n": 4,
+   "title": "O'nli kasrlar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "O'nli kasr nima"
+    },
+    {
+     "t": "p",
+     "x": "Maxraji $10, 100, 1000, \\ldots$ bo'lgan kasrni vergul bilan yozish mumkin: $\\frac{7}{10}=0{,}7$, $2\\frac{35}{100}=2{,}35$, $\\frac{4}{1000}=0{,}004$. Verguldan keyingi raqamlar soni maxrajdagi nollar soniga teng."
+    },
+    {
+     "t": "p",
+     "x": "Kasr qismining oxiriga nol qo'shish yoki undan nolni olib tashlash qiymatni o'zgartirmaydi: $0{,}5=0{,}50=0{,}500$."
+    },
+    {
+     "t": "h",
+     "x": "Taqqoslash"
+    },
+    {
+     "t": "p",
+     "x": "Avval butun qismlar, keyin o'ndan birlar, yuzdan birlar va hokazo taqqoslanadi. Raqamlar sonini nol bilan tenglashtirib olish qulay: $0{,}4>0{,}38$, chunki $0{,}40>0{,}38$."
+    },
+    {
+     "t": "w",
+     "x": "Raqami ko'p kasr katta degani emas: $0{,}4>0{,}3999$."
+    },
+    {
+     "t": "h",
+     "x": "Qo'shish va ayirish"
+    },
+    {
+     "t": "p",
+     "x": "Sonlar **vergul vergul ostida** turadigan qilib yoziladi, bo'sh xonalar nol bilan to'ldiriladi: $5-1{,}37=5{,}00-1{,}37=3{,}63$."
+    },
+    {
+     "t": "h",
+     "x": "Ko'paytirish"
+    },
+    {
+     "t": "p",
+     "x": "Vergulga qaramay natural sonlardek ko'paytiramiz, so'ng o'ngdan **ikkala ko'paytuvchidagi kasr xonalari yig'indisicha** raqamni vergul bilan ajratamiz: $1{,}2\\cdot 0{,}03=0{,}036$."
+    },
+    {
+     "t": "l",
+     "items": [
+      "$10, 100, 1000$ ga ko'paytirishda vergul o'ngga $1, 2, 3$ xona suriladi: $3{,}47\\cdot 100=347$.",
+      "$10, 100, 1000$ ga bo'lishda vergul chapga suriladi: $52{,}8:100=0{,}528$."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Bo'lish"
+    },
+    {
+     "t": "p",
+     "x": "Bo'luvchini **natural songa** aylantiramiz: ikkala sonda vergulni bir xil xona o'ngga suramiz va bo'lamiz: $1{,}44:0{,}6=14{,}4:6=2{,}4$."
+    },
+    {
+     "t": "h",
+     "x": "Yaxlitlash"
+    },
+    {
+     "t": "p",
+     "x": "Tashlab yuboriladigan birinchi raqam $5$ yoki undan katta bo'lsa, qoldiriladigan oxirgi raqam bittaga oshadi; kichik bo'lsa, o'zgarmaydi. $3{,}276$ ni o'ndan birgacha yaxlitlasak $3{,}3$, yuzdan birgacha — $3{,}28$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Hisoblang: $12{,}4+3{,}75-0{,}8$",
+     "steps": [
+      "$12{,}40+3{,}75=16{,}15$.",
+      "$16{,}15-0{,}80=15{,}35$."
+     ],
+     "answer": "$15{,}35$"
+    },
+    {
+     "prompt": "Hisoblang: $2{,}4\\cdot 0{,}35$",
+     "steps": [
+      "Vergulsiz: $24\\cdot 35=840$.",
+      "Kasr xonalari: $1+2=3$ ta. $2{,}4\\cdot 0{,}35=0{,}840=0{,}84$."
+     ],
+     "answer": "$0{,}84$"
+    },
+    {
+     "prompt": "Hisoblang: $7{,}56:0{,}12$",
+     "steps": [
+      "Vergulni ikkala sonda $2$ xona o'ngga suramiz: $7{,}56:0{,}12=756:12$.",
+      "$756:12=63$."
+     ],
+     "answer": "$63$"
+    },
+    {
+     "prompt": "Hisoblang: $(3{,}2\\cdot 0{,}5+1{,}4):0{,}06$",
+     "steps": [
+      "$3{,}2\\cdot 0{,}5=1{,}6$.",
+      "$1{,}6+1{,}4=3$.",
+      "$3:0{,}06=300:6=50$."
+     ],
+     "answer": "$50$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Quyidagi sonlarning eng kattasini toping.",
+     "options": [
+      "$0{,}499$",
+      "$0{,}5069$",
+      "$0{,}507$",
+      "$0{,}57$"
+     ],
+     "answer": 3,
+     "explain": "Xonalarni tenglashtiramiz: $0{,}5700$; $0{,}4990$; $0{,}5069$; $0{,}5070$. Eng kattasi $0{,}57$."
+    },
+    {
+     "prompt": "Hisoblang: $8{,}3-2{,}756$",
+     "options": [
+      "$5{,}544$",
+      "$5{,}456$",
+      "$5{,}654$",
+      "$6{,}544$"
+     ],
+     "answer": 0,
+     "explain": "$8{,}300-2{,}756=5{,}544$."
+    },
+    {
+     "prompt": "Hisoblang: $0{,}25\\cdot 3{,}6\\cdot 4$",
+     "options": [
+      "$0{,}36$",
+      "$3{,}2$",
+      "$3{,}6$",
+      "$36$"
+     ],
+     "answer": 2,
+     "explain": "$0{,}25\\cdot 4=1$, demak ko'paytma $1\\cdot 3{,}6=3{,}6$."
+    },
+    {
+     "prompt": "Hisoblang: $4{,}5:0{,}15$",
+     "options": [
+      "$30$",
+      "$0{,}3$",
+      "$3$",
+      "$300$"
+     ],
+     "answer": 0,
+     "explain": "$4{,}5:0{,}15=450:15=30$."
+    },
+    {
+     "prompt": "Hisoblang: $3{,}14\\cdot 100-31{,}4\\cdot 9$",
+     "options": [
+      "$3{,}14$",
+      "$282{,}6$",
+      "$31{,}4$",
+      "$314$"
+     ],
+     "answer": 2,
+     "explain": "$3{,}14\\cdot 100=31{,}4\\cdot 10$, demak $31{,}4\\cdot(10-9)=31{,}4$."
+    },
+    {
+     "prompt": "$0{,}375$ ni qisqarmas oddiy kasr ko'rinishida yozing.",
+     "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{37}{100}$"
+     ],
+     "answer": 2,
+     "explain": "$0{,}375=\\frac{375}{1000}=\\frac{3}{8}$ (EKUB $125$)."
+    },
+    {
+     "prompt": "$7{,}3846$ ni yuzdan birgacha yaxlitlang.",
+     "options": [
+      "$7{,}385$",
+      "$7{,}39$",
+      "$7{,}4$",
+      "$7{,}38$"
+     ],
+     "answer": 3,
+     "explain": "Tashlanadigan birinchi raqam $4$, u $5$ dan kichik — oldingi raqam o'zgarmaydi: $7{,}38$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $0{,}6\\cdot x=2{,}1$",
+     "options": [
+      "$0{,}35$",
+      "$1{,}26$",
+      "$1{,}5$",
+      "$3{,}5$"
+     ],
+     "answer": 3,
+     "explain": "$x=2{,}1:0{,}6$, $21:6=3{,}5$."
+    },
+    {
+     "prompt": "$1$ kg olma $12\\,500$ so'm turadi. $2{,}4$ kg olma uchun necha so'm to'lanadi?",
+     "options": [
+      "$25\\,000$",
+      "$30\\,000$",
+      "$28\\,000$",
+      "$32\\,500$"
+     ],
+     "answer": 1,
+     "explain": "$12\\,500\\cdot 2{,}4=30\\,000$."
+    },
+    {
+     "prompt": "Hisoblang: $(1{,}2\\cdot 0{,}5-0{,}15):0{,}09$",
+     "options": [
+      "$0{,}5$",
+      "$5$",
+      "$4{,}5$",
+      "$50$"
+     ],
+     "answer": 1,
+     "explain": "$1{,}2\\cdot 0{,}5=0{,}6$; $0{,}6-0{,}15=0{,}45$; $0{,}45:0{,}09=45:9=5$."
+    }
+   ]
+  },
+  {
+   "id": "math-5",
+   "n": 5,
+   "title": "Oddiy va o'nli kasrlar birgalikda",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Qaysi ko'rinishda hisoblash kerak"
+    },
+    {
+     "t": "p",
+     "x": "Ifodada oddiy va o'nli kasrlar aralash kelsa, hammasini **bitta ko'rinishga** o'tkazamiz:"
+    },
+    {
+     "t": "l",
+     "items": [
+      "oddiy kasr chekli o'nli kasrga aylansa — o'nli kasrda: $\\frac{3}{4}+0{,}6=0{,}75+0{,}6=1{,}35$;",
+      "aylanmasa ($\\frac{1}{3}$, $\\frac{5}{6}$, $\\frac{2}{7}$ kabi) — hammasini oddiy kasrda: $\\frac{2}{3}+0{,}5=\\frac{2}{3}+\\frac{1}{2}=1\\frac{1}{6}$."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Qachon chekli o'nli kasr chiqadi"
+    },
+    {
+     "t": "p",
+     "x": "**Qisqartirilgan** kasr maxrajining tub ko'paytuvchilari faqat $2$ va $5$ bo'lsa, u chekli o'nli kasrga aylanadi. $\\frac{7}{40}$ aylanadi ($40=2^3\\cdot 5$), $\\frac{5}{12}$ aylanmaydi ($12=2^2\\cdot 3$)."
+    },
+    {
+     "t": "w",
+     "x": "Avval qisqartiring: $\\frac{9}{12}=\\frac{3}{4}=0{,}75$ — maxrajda $3$ bor edi, lekin qisqarib ketdi."
+    },
+    {
+     "t": "h",
+     "x": "Yod olinadigan tengliklar"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{1}{2}=0{,}5, \\qquad \\frac{1}{4}=0{,}25, \\qquad \\frac{3}{4}=0{,}75, \\qquad \\frac{1}{5}=0{,}2"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{1}{8}=0{,}125, \\qquad \\frac{3}{8}=0{,}375, \\qquad \\frac{5}{8}=0{,}625, \\qquad \\frac{7}{8}=0{,}875"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{1}{20}=0{,}05, \\qquad \\frac{1}{25}=0{,}04, \\qquad \\frac{1}{50}=0{,}02"
+    },
+    {
+     "t": "h",
+     "x": "Ko'p qavatli kasr"
+    },
+    {
+     "t": "p",
+     "x": "Kasr chizig'i bo'lish belgisi va qavs vazifasini bajaradi: avval **surat**, keyin **maxraj** alohida hisoblanadi, oxirida bo'linadi."
+    },
+    {
+     "t": "f",
+     "x": "\\frac{1{,}5+\\frac{1}{2}}{0{,}8}=\\frac{2}{0{,}8}=2{,}5"
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Hisoblang: $\\frac{3}{4}+0{,}6$",
+     "steps": [
+      "$\\frac{3}{4}=0{,}75$.",
+      "$0{,}75+0{,}6=1{,}35$."
+     ],
+     "answer": "$1{,}35$"
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{2}{3}+0{,}5$",
+     "steps": [
+      "$\\frac{2}{3}$ chekli o'nli kasr bo'lmaydi, shuning uchun $0{,}5=\\frac{1}{2}$.",
+      "$\\frac{2}{3}+\\frac{1}{2}=\\frac{4}{6}+\\frac{3}{6}=\\frac{7}{6}=1\\frac{1}{6}$."
+     ],
+     "answer": "$1\\frac{1}{6}$"
+    },
+    {
+     "prompt": "Hisoblang: $\\left(1\\frac{1}{4}-0{,}5\\right)\\cdot 1\\frac{1}{3}$",
+     "steps": [
+      "$1\\frac{1}{4}-0{,}5=1{,}25-0{,}5=0{,}75=\\frac{3}{4}$.",
+      "$\\frac{3}{4}\\cdot 1\\frac{1}{3}=\\frac{3}{4}\\cdot\\frac{4}{3}=1$."
+     ],
+     "answer": "$1$"
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{2{,}4\\cdot\\frac{5}{6}+1}{0{,}75}$",
+     "steps": [
+      "Surat: $2{,}4\\cdot\\frac{5}{6}=\\frac{12}{5}\\cdot\\frac{5}{6}=2$, so'ng $2+1=3$.",
+      "Bo'lamiz: $3:0{,}75=300:75=4$."
+     ],
+     "answer": "$4$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hisoblang: $\\frac{1}{4}+0{,}35$",
+     "options": [
+      "$0{,}5$",
+      "$0{,}65$",
+      "$0{,}75$",
+      "$0{,}6$"
+     ],
+     "answer": 3,
+     "explain": "$0{,}25+0{,}35=0{,}6$."
+    },
+    {
+     "prompt": "Hisoblang: $0{,}8-\\frac{1}{3}$",
+     "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{7}{15}$",
+      "$\\frac{8}{15}$"
+     ],
+     "answer": 2,
+     "explain": "$\\frac{4}{5}-\\frac{1}{3}=\\frac{12}{15}-\\frac{5}{15}=\\frac{7}{15}$."
+    },
+    {
+     "prompt": "Hisoblang: $2{,}5\\cdot\\frac{3}{5}$",
+     "options": [
+      "$\\frac{3}{4}$",
+      "$1\\frac{1}{5}$",
+      "$2\\frac{1}{2}$",
+      "$1\\frac{1}{2}$"
+     ],
+     "answer": 3,
+     "explain": "$2{,}5\\cdot 0{,}6=1{,}5=1\\frac{1}{2}$."
+    },
+    {
+     "prompt": "Hisoblang: $0{,}45:\\frac{3}{20}$",
+     "options": [
+      "$0{,}3$",
+      "$3$",
+      "$\\frac{1}{3}$",
+      "$30$"
+     ],
+     "answer": 1,
+     "explain": "$\\frac{3}{20}=0{,}15$, $0{,}45:0{,}15=3$."
+    },
+    {
+     "prompt": "Qaysi kasr chekli o'nli kasrga aylanadi?",
+     "options": [
+      "$\\frac{7}{40}$",
+      "$\\frac{3}{14}$",
+      "$\\frac{4}{15}$",
+      "$\\frac{5}{12}$"
+     ],
+     "answer": 0,
+     "explain": "$40=2^3\\cdot 5$ — faqat $2$ va $5$ bor. Qolganlarining maxrajida $7$ yoki $3$ bor. $\\frac{7}{40}=0{,}175$."
+    },
+    {
+     "prompt": "Hisoblang: $\\left(3{,}5-1\\frac{3}{4}\\right):0{,}7$",
+     "options": [
+      "$0{,}25$",
+      "$2{,}5$",
+      "$1\\frac{1}{4}$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explain": "$3{,}5-1{,}75=1{,}75$; $1{,}75:0{,}7=17{,}5:7=2{,}5$."
+    },
+    {
+     "prompt": "Hisoblang: $1{,}6\\cdot\\left(\\frac{5}{8}-0{,}5\\right)$",
+     "options": [
+      "$0{,}2$",
+      "$0{,}02$",
+      "$0{,}5$",
+      "$2$"
+     ],
+     "answer": 0,
+     "explain": "$0{,}625-0{,}5=0{,}125=\\frac{1}{8}$; $1{,}6\\cdot\\frac{1}{8}=0{,}2$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $x+1\\frac{2}{5}=3{,}15$",
+     "options": [
+      "$1{,}65$",
+      "$2{,}75$",
+      "$1{,}75$",
+      "$4{,}55$"
+     ],
+     "answer": 2,
+     "explain": "$1\\frac{2}{5}=1{,}4$. Noma'lum qo'shiluvchi: $3{,}15-1{,}4=1{,}75$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{0{,}6+\\frac{2}{5}}{1\\frac{1}{4}-0{,}75}$",
+     "options": [
+      "$0{,}5$",
+      "$2$",
+      "$1$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explain": "Surat: $0{,}6+0{,}4=1$. Maxraj: $1{,}25-0{,}75=0{,}5$. $1:0{,}5=2$."
+    },
+    {
+     "prompt": "Uzunligi $7{,}5$ m bo'lgan arqonning $\\frac{2}{5}$ qismi kesib olindi. Necha metr arqon qoldi?",
+     "options": [
+      "$3$",
+      "$5$",
+      "$4{,}5$",
+      "$7{,}1$"
+     ],
+     "answer": 2,
+     "explain": "$1-\\frac{2}{5}=\\frac{3}{5}$ qismi qoldi: $7{,}5\\cdot\\frac{3}{5}=7{,}5\\cdot 0{,}6=4{,}5$."
+    }
+   ]
+  },
+  {
+   "id": "math-6",
+   "n": 6,
+   "title": "Cheksiz o'nli davriy kasrlar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Davriy kasr nima"
+    },
+    {
+     "t": "p",
+     "x": "$1$ ni $3$ ga bo'lsak, bo'lish tugamaydi: $0{,}333\\ldots$ Takrorlanadigan raqamlar guruhi **davr** deyiladi va qavsda yoziladi: $\\frac{1}{3}=0{,}(3)$, $\\frac{5}{11}=0{,}(45)$, $\\frac{1}{6}=0{,}1(6)$."
+    },
+    {
+     "t": "l",
+     "items": [
+      "Davr verguldan keyin **darhol** boshlansa — **sof davriy** kasr: $0{,}(45)$.",
+      "Vergul bilan davr orasida boshqa raqam bo'lsa — **aralash davriy** kasr: $0{,}1(6)$."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Qisqartirilgan kasrning maxrajida $2$ va $5$ dan boshqa tub ko'paytuvchi bo'lsa, u cheksiz davriy kasrga aylanadi."
+    },
+    {
+     "t": "h",
+     "x": "Sof davriy kasrni oddiy kasrga aylantirish"
+    },
+    {
+     "t": "p",
+     "x": "Suratga davr yoziladi, maxrajga esa davrda nechta raqam bo'lsa, shuncha $9$:"
+    },
+    {
+     "t": "f",
+     "x": "0{,}(7)=\\frac{7}{9}, \\qquad 0{,}(45)=\\frac{45}{99}=\\frac{5}{11}"
+    },
+    {
+     "t": "p",
+     "x": "Nega shunday? $x=0{,}(7)$ desak, $10x=7{,}(7)$. Ayiramiz: $9x=7$, demak $x=\\frac{7}{9}$."
+    },
+    {
+     "t": "h",
+     "x": "Aralash davriy kasrni oddiy kasrga aylantirish"
+    },
+    {
+     "t": "p",
+     "x": "Suratda: verguldan keyingi hamma raqamdan (davr bilan birga) davrgacha bo'lgan raqamlar ayiriladi. Maxrajda: davrda nechta raqam bo'lsa, shuncha $9$, undan keyin davrgacha nechta raqam bo'lsa, shuncha $0$:"
+    },
+    {
+     "t": "f",
+     "x": "0{,}1(6)=\\frac{16-1}{90}=\\frac{1}{6}, \\qquad 0{,}12(3)=\\frac{123-12}{900}=\\frac{37}{300}"
+    },
+    {
+     "t": "p",
+     "x": "Butun qism alohida qoladi: $2{,}(6)=2\\frac{6}{9}=2\\frac{2}{3}$."
+    },
+    {
+     "t": "w",
+     "x": "$0{,}(3)$ va $0{,}3$ — turli sonlar: $0{,}(3)=\\frac{1}{3}$, $0{,}3=\\frac{3}{10}$. Hisoblashdan oldin davriy kasrni albatta oddiy kasrga aylantiring. Yana bir qiziq holat: $0{,}(9)=1$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$0{,}(45)$ ni oddiy kasrga aylantiring.",
+     "steps": [
+      "Davrda $2$ ta raqam — maxrajda $99$: $0{,}(45)=\\frac{45}{99}$.",
+      "$9$ ga qisqartiramiz: $\\frac{45}{99}=\\frac{5}{11}$."
+     ],
+     "answer": "$\\frac{5}{11}$"
+    },
+    {
+     "prompt": "$0{,}2(3)$ ni oddiy kasrga aylantiring.",
+     "steps": [
+      "Suratda $23-2=21$.",
+      "Davrda $1$ ta raqam, davrgacha $1$ ta raqam — maxraj $90$.",
+      "$0{,}2(3)=\\frac{21}{90}=\\frac{7}{30}$."
+     ],
+     "answer": "$\\frac{7}{30}$"
+    },
+    {
+     "prompt": "Hisoblang: $0{,}(3)+0{,}(6)$",
+     "steps": [
+      "$0{,}(3)=\\frac{1}{3}$ va $0{,}(6)=\\frac{2}{3}$.",
+      "$\\frac{1}{3}+\\frac{2}{3}=1$."
+     ],
+     "answer": "$1$"
+    },
+    {
+     "prompt": "Hisoblang: $1{,}(2):0{,}(5)$",
+     "steps": [
+      "$1{,}(2)=1\\frac{2}{9}=\\frac{11}{9}$ va $0{,}(5)=\\frac{5}{9}$.",
+      "$\\frac{11}{9}:\\frac{5}{9}=\\frac{11}{5}=2{,}2$."
+     ],
+     "answer": "$2{,}2$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$0{,}(7)$ ni oddiy kasrga aylantiring.",
+     "options": [
+      "$\\frac{7}{10}$",
+      "$\\frac{7}{90}$",
+      "$\\frac{7}{9}$",
+      "$\\frac{7}{99}$"
+     ],
+     "answer": 2,
+     "explain": "Davrda bitta raqam — maxraj $9$: $0{,}(7)=\\frac{7}{9}$."
+    },
+    {
+     "prompt": "$0{,}(36)$ ni qisqarmas oddiy kasr ko'rinishida yozing.",
+     "options": [
+      "$\\frac{2}{5}$",
+      "$\\frac{4}{11}$",
+      "$\\frac{3}{11}$",
+      "$\\frac{9}{25}$"
+     ],
+     "answer": 1,
+     "explain": "$0{,}(36)=\\frac{36}{99}=\\frac{4}{11}$."
+    },
+    {
+     "prompt": "$\\frac{5}{6}$ ni o'nli kasr ko'rinishida yozing.",
+     "options": [
+      "$0{,}8(3)$",
+      "$0{,}(8)$",
+      "$0{,}83$",
+      "$0{,}(83)$"
+     ],
+     "answer": 0,
+     "explain": "$5:6$ da avval $8$, keyin cheksiz $3$ chiqadi: $\\frac{5}{6}=0{,}8(3)$."
+    },
+    {
+     "prompt": "$0{,}1(8)$ ni oddiy kasrga aylantiring.",
+     "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{2}{11}$",
+      "$\\frac{19}{90}$",
+      "$\\frac{17}{90}$"
+     ],
+     "answer": 3,
+     "explain": "$0{,}1(8)=\\frac{18-1}{90}=\\frac{17}{90}$."
+    },
+    {
+     "prompt": "Hisoblang: $0{,}(4)+0{,}(5)$",
+     "options": [
+      "$1$",
+      "$0{,}9$",
+      "$0{,}99$",
+      "$1{,}1$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{4}{9}+\\frac{5}{9}=1$."
+    },
+    {
+     "prompt": "Hisoblang: $2{,}(3)\\cdot 3$",
+     "options": [
+      "$6{,}9$",
+      "$6{,}99$",
+      "$7$",
+      "$7{,}3$"
+     ],
+     "answer": 2,
+     "explain": "$2{,}(3)=2\\frac{1}{3}=\\frac{7}{3}$; $\\frac{7}{3}\\cdot 3=7$."
+    },
+    {
+     "prompt": "Hisoblang: $0{,}(6):0{,}(2)$",
+     "options": [
+      "$0{,}3$",
+      "$\\frac{1}{3}$",
+      "$4$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explain": "$\\frac{6}{9}:\\frac{2}{9}=3$."
+    },
+    {
+     "prompt": "Qaysi kasr cheksiz davriy o'nli kasrga aylanadi?",
+     "options": [
+      "$\\frac{3}{8}$",
+      "$\\frac{7}{20}$",
+      "$\\frac{5}{18}$",
+      "$\\frac{9}{40}$"
+     ],
+     "answer": 2,
+     "explain": "$18=2\\cdot 3^2$ — maxrajda $3$ bor: $\\frac{5}{18}=0{,}2(7)$. Qolgan maxrajlarda faqat $2$ va $5$."
+    },
+    {
+     "prompt": "Hisoblang: $0{,}(27)\\cdot 3\\frac{2}{3}$",
+     "options": [
+      "$\\frac{1}{3}$",
+      "$1$",
+      "$1\\frac{1}{11}$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explain": "$0{,}(27)=\\frac{27}{99}=\\frac{3}{11}$; $\\frac{3}{11}\\cdot\\frac{11}{3}=1$."
+    },
+    {
+     "prompt": "$\\frac{1}{7}=0{,}(142857)$. Verguldan keyingi $100$-raqamni toping.",
+     "options": [
+      "$8$",
+      "$1$",
+      "$2$",
+      "$5$"
+     ],
+     "answer": 0,
+     "explain": "Davrda $6$ ta raqam: $100=6\\cdot 16+4$. Demak davrning $4$-raqami — $8$."
+    }
+   ]
+  },
+  {
+   "id": "math-7",
+   "n": 7,
+   "title": "Musbat va manfiy sonlar ustida amallar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Son o'qi va taqqoslash"
+    },
+    {
+     "t": "p",
+     "x": "Noldan katta sonlar — **musbat**, noldan kichiklari — **manfiy**. $0$ musbat ham, manfiy ham emas. Son o'qida o'ngda turgan son har doim katta: $-7<-3<0<2$."
+    },
+    {
+     "t": "p",
+     "x": "$a$ va $-a$ — **qarama-qarshi** sonlar, ularning yig'indisi $0$."
+    },
+    {
+     "t": "h",
+     "x": "Sonning moduli"
+    },
+    {
+     "t": "p",
+     "x": "**Modul** — sondan nolgacha bo'lgan masofa, u hech qachon manfiy bo'lmaydi: $|5|=5$, $|-5|=5$, $|0|=0$. Ikki manfiy sondan **moduli kichigi** katta."
+    },
+    {
+     "t": "h",
+     "x": "Qo'shish va ayirish"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Ishoralari bir xil: modullar qo'shiladi, umumiy ishora qoladi: $-4+(-9)=-13$.",
+      "Ishoralari har xil: katta moduldan kichigi ayriladi, **moduli katta** sonning ishorasi qo'yiladi: $-9+4=-5$.",
+      "Ayirish — qarama-qarshi sonni qo'shish: $3-(-8)=3+8=11$."
+     ]
+    },
+    {
+     "t": "f",
+     "x": "a-b=a+(-b), \\qquad a-(-b)=a+b"
+    },
+    {
+     "t": "h",
+     "x": "Ko'paytirish va bo'lish"
+    },
+    {
+     "t": "p",
+     "x": "Bir xil ishorali ikki son ko'paytmasi (bo'linmasi) musbat, har xil ishoralisi — manfiy."
+    },
+    {
+     "t": "f",
+     "x": "(-a)\\cdot(-b)=ab, \\qquad (-a)\\cdot b=-ab"
+    },
+    {
+     "t": "p",
+     "x": "Bir nechta ko'paytuvchi bo'lsa, manfiylarini sanaymiz: **juft** bo'lsa natija musbat, **toq** bo'lsa manfiy."
+    },
+    {
+     "t": "h",
+     "x": "Manfiy sonning darajasi"
+    },
+    {
+     "t": "p",
+     "x": "Juft daraja musbat, toq daraja manfiy: $(-2)^4=16$, $(-2)^3=-8$, $(-1)^{100}=1$."
+    },
+    {
+     "t": "w",
+     "x": "$(-3)^2=9$, lekin $-3^2=-9$: qavs bo'lmasa, daraja faqat $3$ ga tegishli."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Hisoblang: $-12+7-(-5)$",
+     "steps": [
+      "Ayirishni qo'shishga almashtiramiz: $-12+7-(-5)=-12+7+5$.",
+      "$-12+12=0$."
+     ],
+     "answer": "$0$"
+    },
+    {
+     "prompt": "Hisoblang: $(-6)\\cdot(-4):(-3)$",
+     "steps": [
+      "$(-6)\\cdot(-4)=24$.",
+      "$24:(-3)=-8$."
+     ],
+     "answer": "$-8$"
+    },
+    {
+     "prompt": "Hisoblang: $|3-11|-|-5|$",
+     "steps": [
+      "$|3-11|=|-8|=8$ va $|-5|=5$.",
+      "$8-5=3$."
+     ],
+     "answer": "$3$"
+    },
+    {
+     "prompt": "Hisoblang: $-2^2\\cdot(-3)+(-2)^3$",
+     "steps": [
+      "$-2^2=-4$, $(-2)^3=-8$.",
+      "$-4\\cdot(-3)=12$.",
+      "$12+(-8)=4$."
+     ],
+     "answer": "$4$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hisoblang: $-17+9$",
+     "options": [
+      "$-8$",
+      "$-26$",
+      "$8$",
+      "$26$"
+     ],
+     "answer": 0,
+     "explain": "Modullar ayirmasi $17-9=8$, moduli katta son manfiy: $-8$."
+    },
+    {
+     "prompt": "Hisoblang: $-5-(-14)$",
+     "options": [
+      "$-19$",
+      "$-9$",
+      "$19$",
+      "$9$"
+     ],
+     "answer": 3,
+     "explain": "$-5+14=9$."
+    },
+    {
+     "prompt": "Hisoblang: $(-3)\\cdot 8:(-6)$",
+     "options": [
+      "$-16$",
+      "$4$",
+      "$-4$",
+      "$16$"
+     ],
+     "answer": 1,
+     "explain": "$-24:(-6)=4$."
+    },
+    {
+     "prompt": "Hisoblang: $|-7|-|4-13|$",
+     "options": [
+      "$-16$",
+      "$2$",
+      "$16$",
+      "$-2$"
+     ],
+     "answer": 3,
+     "explain": "$7-|-9|=7-9=-2$."
+    },
+    {
+     "prompt": "Hisoblang: $(-1)^{15}+(-1)^{20}$",
+     "options": [
+      "$-2$",
+      "$0$",
+      "$-1$",
+      "$2$"
+     ],
+     "answer": 1,
+     "explain": "Toq daraja $-1$, juft daraja $1$: $-1+1=0$."
+    },
+    {
+     "prompt": "Hisoblang: $-4^2+(-2)^3\\cdot(-3)$",
+     "options": [
+      "$-40$",
+      "$-8$",
+      "$8$",
+      "$40$"
+     ],
+     "answer": 2,
+     "explain": "$-4^2=-16$; $(-2)^3\\cdot(-3)=24$; $-16+24=8$."
+    },
+    {
+     "prompt": "Quyidagi sonlarning eng kichigini toping.",
+     "options": [
+      "$-2\\frac{3}{4}$",
+      "$-2{,}7$",
+      "$-2{,}07$",
+      "$-2$"
+     ],
+     "answer": 0,
+     "explain": "$-2\\frac{3}{4}=-2{,}75$. Uning moduli eng katta, demak o'zi eng kichik."
+    },
+    {
+     "prompt": "Hisoblang: $-1{,}5\\cdot(0{,}8-2{,}4)$",
+     "options": [
+      "$-4{,}8$",
+      "$-2{,}4$",
+      "$2{,}4$",
+      "$0{,}24$"
+     ],
+     "answer": 2,
+     "explain": "$0{,}8-2{,}4=-1{,}6$; $-1{,}5\\cdot(-1{,}6)=2{,}4$."
+    },
+    {
+     "prompt": "$-5$ dan katta va $3$ dan kichik nechta butun son bor?",
+     "options": [
+      "$6$",
+      "$8$",
+      "$9$",
+      "$7$"
+     ],
+     "answer": 3,
+     "explain": "$-4, -3, -2, -1, 0, 1, 2$ — jami $7$ ta."
+    },
+    {
+     "prompt": "Ertalab havo harorati $-6$ daraja edi. Tushgacha $11$ daraja ko'tarildi, kechqurun $8$ daraja pasaydi. Kechqurun harorat necha daraja bo'ldi?",
+     "options": [
+      "$-13$",
+      "$-3$",
+      "$-5$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explain": "$-6+11-8=5-8=-3$."
+    }
+   ]
+  },
+  {
+   "id": "math-8",
+   "n": 8,
+   "title": "Ifodalarni shakl almashtirish",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Harfiy ifoda va uning qiymati"
+    },
+    {
+     "t": "p",
+     "x": "Harf qatnashgan ifoda — **harfiy ifoda**. Harf o'rniga son qo'yib hisoblasak, ifodaning **qiymati** chiqadi. Masalan, $a=-2$ da $3a+1$ ning qiymati: $3\\cdot(-2)+1=-5$."
+    },
+    {
+     "t": "w",
+     "x": "Manfiy sonni harf o'rniga qo'yganda uni albatta qavsga oling."
+    },
+    {
+     "t": "h",
+     "x": "O'xshash hadlarni ixchamlash"
+    },
+    {
+     "t": "p",
+     "x": "Harfiy qismi bir xil hadlar — **o'xshash hadlar**. Ularning koeffitsiyentlari qo'shiladi, harfiy qism o'zgarmaydi: $7a-3b-2a+5b=5a+2b$. $x$ ning koeffitsiyenti $1$ ga, $-x$ niki $-1$ ga teng."
+    },
+    {
+     "t": "h",
+     "x": "Qavslarni ochish"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Qavs oldida $+$ bo'lsa, ishoralar **o'zgarmaydi**: $a+(b-c)=a+b-c$.",
+      "Qavs oldida $-$ bo'lsa, qavs ichidagi **hamma** ishoralar almashadi: $a-(b-c)=a-b+c$.",
+      "Qavs oldida ko'paytuvchi bo'lsa, u har bir hadga ko'paytiriladi: $a(b-c)=ab-ac$."
+     ]
+    },
+    {
+     "t": "w",
+     "x": "Eng ko'p uchraydigan xato: $5-(x-2)$ ni $5-x-2$ deb ochish. To'g'risi: $5-(x-2)=5-x+2=7-x$."
+    },
+    {
+     "t": "h",
+     "x": "Ish tartibi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Qavslarni oching (ichkisidan boshlab).",
+      "O'xshash hadlarni toping va ixchamlang.",
+      "Qiymat so'ralgan bo'lsa, faqat **soddalashtirgandan keyin** sonni qo'ying — hisob ancha kamayadi."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Ixchamlang: $7a-3b-2a+5b$",
+     "steps": [
+      "$a$ li hadlar: $7a-2a=5a$.",
+      "$b$ li hadlar: $-3b+5b=2b$."
+     ],
+     "answer": "$5a+2b$"
+    },
+    {
+     "prompt": "Soddalashtiring: $4x-(3x-5)+2$",
+     "steps": [
+      "Qavsni ochamiz: $4x-(3x-5)+2=4x-3x+5+2$.",
+      "Ixchamlaymiz: $4x-3x+5+2=x+7$."
+     ],
+     "answer": "$x+7$"
+    },
+    {
+     "prompt": "Soddalashtiring: $3(2a-1)-2(a-4)$",
+     "steps": [
+      "$3(2a-1)=6a-3$ va $-2(a-4)=-2a+8$.",
+      "$6a-3-2a+8=4a+5$."
+     ],
+     "answer": "$4a+5$"
+    },
+    {
+     "prompt": "$x=4$, $y=-1$ bo'lganda $5(x-2y)-3(x-3y)$ ning qiymatini toping.",
+     "steps": [
+      "Avval soddalashtiramiz: $5x-10y-3x+9y=2x-y$.",
+      "Qiymatlarni qo'yamiz: $2\\cdot 4-(-1)=9$."
+     ],
+     "answer": "$9$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Ixchamlang: $9x-4y-5x+7y$",
+     "options": [
+      "$4x-3y$",
+      "$4x+11y$",
+      "$14x+3y$",
+      "$4x+3y$"
+     ],
+     "answer": 3,
+     "explain": "$9x-5x=4x$ va $-4y+7y=3y$."
+    },
+    {
+     "prompt": "Soddalashtiring: $8-(3a-5)$",
+     "options": [
+      "$3-3a$",
+      "$3a-13$",
+      "$13-3a$",
+      "$13+3a$"
+     ],
+     "answer": 2,
+     "explain": "$8-3a+5=13-3a$."
+    },
+    {
+     "prompt": "Soddalashtiring: $4(2x-3)-3(x-5)$",
+     "options": [
+      "$5x-27$",
+      "$5x-17$",
+      "$5x+3$",
+      "$11x+3$"
+     ],
+     "answer": 2,
+     "explain": "$8x-12-3x+15=5x+3$."
+    },
+    {
+     "prompt": "Soddalashtiring: $-(a-b)+(a+b)$",
+     "options": [
+      "$-2b$",
+      "$2b$",
+      "$0$",
+      "$2a$"
+     ],
+     "answer": 1,
+     "explain": "$-a+b+a+b=2b$."
+    },
+    {
+     "prompt": "Soddalashtiring: $0{,}5(4x-6)+3$",
+     "options": [
+      "$2x-6$",
+      "$2x-3$",
+      "$2x+6$",
+      "$2x$"
+     ],
+     "answer": 3,
+     "explain": "$2x-3+3=2x$."
+    },
+    {
+     "prompt": "$a=-5$ bo'lganda $7a-2(3a-4)$ ning qiymatini toping.",
+     "options": [
+      "$-13$",
+      "$3$",
+      "$-3$",
+      "$13$"
+     ],
+     "answer": 1,
+     "explain": "$7a-6a+8=a+8$. $-5+8=3$."
+    },
+    {
+     "prompt": "Soddalashtiring: $2x-[3x-(x-1)]$",
+     "options": [
+      "$-2x+1$",
+      "$-1$",
+      "$1$",
+      "$4x-1$"
+     ],
+     "answer": 1,
+     "explain": "Ichki qavs: $3x-x+1=2x+1$. $2x-(2x+1)=-1$."
+    },
+    {
+     "prompt": "$a-b=3$ bo'lsa, $5a-5b-4$ ning qiymatini toping.",
+     "options": [
+      "$11$",
+      "$8$",
+      "$15$",
+      "$19$"
+     ],
+     "answer": 0,
+     "explain": "$5a-5b-4=5(a-b)-4$, demak $5\\cdot 3-4=11$."
+    },
+    {
+     "prompt": "Soddalashtiring: $\\frac{2}{3}(9x-6)-\\frac{1}{2}(4x-8)$",
+     "options": [
+      "$4x$",
+      "$4x-8$",
+      "$4x+8$",
+      "$8x$"
+     ],
+     "answer": 0,
+     "explain": "$6x-4-2x+4=4x$."
+    },
+    {
+     "prompt": "Daftar $x$ so'm turadi, ruchka undan $500$ so'm qimmat. $3$ ta daftar va $2$ ta ruchka necha so'm turadi?",
+     "options": [
+      "$5x+500$",
+      "$5x+1500$",
+      "$5x+1000$",
+      "$6x+500$"
+     ],
+     "answer": 2,
+     "explain": "$3x+2(x+500)=3x+2x+1000=5x+1000$."
+    }
+   ]
+  },
+  {
+   "id": "math-9",
+   "n": 9,
+   "title": "Bir o'zgaruvchili chiziqli tenglama",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Tenglama va uning ildizi"
+    },
+    {
+     "t": "p",
+     "x": "Noma'lum son qatnashgan tenglik — **tenglama**. Noma'lumning tenglikni to'g'ri qiladigan qiymati — tenglamaning **ildizi**. Tenglamani yechish — barcha ildizlarini topish yoki ildizi yo'qligini ko'rsatish."
+    },
+    {
+     "t": "h",
+     "x": "Ikki asosiy qoida"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Hadni tenglamaning bir tomonidan ikkinchisiga **ishorasini almashtirib** o'tkazish mumkin.",
+      "Tenglamaning ikkala tomonini noldan farqli **bir xil songa** ko'paytirish yoki bo'lish mumkin."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Yechish tartibi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Kasr bo'lsa, ikkala tomonni umumiy maxrajga ko'paytiring.",
+      "Qavslarni oching.",
+      "Noma'lumli hadlarni chapga, sonlarni o'ngga yig'ing.",
+      "Ixchamlab, $ax=b$ ko'rinishiga keltiring va $a$ ga bo'ling.",
+      "Ildizni boshlang'ich tenglamaga qo'yib tekshiring."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Nechta ildiz bo'lishi mumkin"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Holat",
+      "Ildizlar"
+     ],
+     "rows": [
+      [
+       "$a\\ne 0$",
+       "bitta: $x=\\frac{b}{a}$"
+      ],
+      [
+       "$a=0$, $b\\ne 0$",
+       "ildizi yo'q"
+      ],
+      [
+       "$a=0$, $b=0$",
+       "cheksiz ko'p (istalgan son)"
+      ]
+     ]
+    },
+    {
+     "t": "w",
+     "x": "$\\frac{x-1}{3}$ ni $6$ ga ko'paytirganda **butun surat** ko'payadi: $2(x-1)$, $2x-1$ emas."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Tenglamani yeching: $5x-7=2x+8$",
+     "steps": [
+      "Hadlarni ko'chiramiz: $5x-2x=8+7$.",
+      "$3x=15$, demak $x=5$."
+     ],
+     "answer": "$x=5$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $3(x-2)-2(x+1)=4$",
+     "steps": [
+      "Qavslarni ochamiz: $3x-6-2x-2=4$.",
+      "$x-8=4$, demak $x=12$."
+     ],
+     "answer": "$x=12$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\frac{x}{2}+\\frac{x-1}{3}=3$",
+     "steps": [
+      "Ikkala tomonni $6$ ga ko'paytiramiz: $3x+2(x-1)=18$.",
+      "$5x-2=18$, $5x=20$.",
+      "$x=4$."
+     ],
+     "answer": "$x=4$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $2(x+3)=2x+5$",
+     "steps": [
+      "Qavsni ochamiz: $2x+6=2x+5$.",
+      "Hadlarni ko'chiramiz: $0\\cdot x=-1$.",
+      "Nolga ko'paytirib $-1$ chiqmaydi."
+     ],
+     "answer": "Ildizi yo'q"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Tenglamani yeching: $7x-9=3x+11$",
+     "options": [
+      "$0{,}5$",
+      "$5$",
+      "$2$",
+      "$-5$"
+     ],
+     "answer": 1,
+     "explain": "$4x=20$, $x=5$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $4(x-3)=2x+6$",
+     "options": [
+      "$-9$",
+      "$3$",
+      "$4{,}5$",
+      "$9$"
+     ],
+     "answer": 3,
+     "explain": "$4x-12=2x+6$, $2x=18$, $x=9$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $5-(2x-1)=3x-4$",
+     "options": [
+      "$-2$",
+      "$1$",
+      "$2$",
+      "$10$"
+     ],
+     "answer": 2,
+     "explain": "$6-2x=3x-4$, $5x=10$, $x=2$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\frac{x}{3}-\\frac{x}{5}=4$",
+     "options": [
+      "$30$",
+      "$8$",
+      "$15$",
+      "$60$"
+     ],
+     "answer": 0,
+     "explain": "$15$ ga ko'paytiramiz: $5x-3x=60$, $x=30$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\frac{2x-1}{5}=\\frac{x+4}{4}$",
+     "options": [
+      "$4$",
+      "$8$",
+      "$6$",
+      "$24$"
+     ],
+     "answer": 1,
+     "explain": "$20$ ga ko'paytiramiz: $4(2x-1)=5(x+4)$, $8x-4=5x+20$, $3x=24$, $x=8$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $0{,}3x+1{,}5=0{,}8x-2$",
+     "options": [
+      "$7$",
+      "$-7$",
+      "$0{,}7$",
+      "$3{,}5$"
+     ],
+     "answer": 0,
+     "explain": "$10$ ga ko'paytiramiz: $3x+15=8x-20$, $5x=35$, $x=7$."
+    },
+    {
+     "prompt": "Qaysi tenglamaning ildizi yo'q?",
+     "options": [
+      "$3x+2=2$",
+      "$3(x+1)=3x+3$",
+      "$5x=0$",
+      "$3x+2=3x-5$"
+     ],
+     "answer": 3,
+     "explain": "$3x+2=3x-5$ da $x$ lar qisqarib, $2$ va $-5$ teng bo'lib qoladi — bu noto'g'ri. $3(x+1)=3x+3$ da ildiz cheksiz ko'p, qolganlarida ildiz $0$."
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatida $ax-6=2x+4$ tenglamaning ildizi $5$ ga teng bo'ladi?",
+     "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+     ],
+     "answer": 2,
+     "explain": "$x$ o'rniga $5$ qo'yamiz: $5a-6=14$, $5a=20$, $a=4$."
+    },
+    {
+     "prompt": "$2(3x-1)-5(x-2)=x+8$ tenglamaning nechta ildizi bor?",
+     "options": [
+      "Cheksiz ko'p",
+      "Ildizi yo'q",
+      "Bitta: $0$",
+      "Bitta: $8$"
+     ],
+     "answer": 0,
+     "explain": "Chap tomon: $6x-2-5x+10=x+8$. Ikkala tomon aynan teng — istalgan son ildiz."
+    },
+    {
+     "prompt": "Ota $38$ yoshda, o'g'li $8$ yoshda. Necha yildan keyin ota o'g'lidan $3$ marta katta bo'ladi?",
+     "options": [
+      "$5$",
+      "$10$",
+      "$7$",
+      "$15$"
+     ],
+     "answer": 2,
+     "explain": "$38+x=3(8+x)$, $38+x=24+3x$, $2x=14$, $x=7$. Tekshiruv: $45=3\\cdot 15$."
+    }
+   ]
+  },
+  {
+   "id": "math-10",
+   "n": 10,
+   "title": "Daraja va uning xossalari",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Natural ko'rsatkichli daraja"
+    },
+    {
+     "t": "p",
+     "x": "$a^n$ — $n$ ta bir xil $a$ ning ko'paytmasi: $a$ — **asos**, $n$ — **ko'rsatkich**. Masalan, $2^5=2\\cdot 2\\cdot 2\\cdot 2\\cdot 2=32$."
+    },
+    {
+     "t": "h",
+     "x": "Xossalar"
+    },
+    {
+     "t": "f",
+     "x": "a^m\\cdot a^n=a^{m+n}, \\qquad a^m:a^n=a^{m-n}"
+    },
+    {
+     "t": "f",
+     "x": "(a^m)^n=a^{mn}, \\qquad (ab)^n=a^nb^n"
+    },
+    {
+     "t": "f",
+     "x": "\\left(\\frac{a}{b}\\right)^n=\\frac{a^n}{b^n}"
+    },
+    {
+     "t": "h",
+     "x": "Nol va manfiy ko'rsatkich"
+    },
+    {
+     "t": "f",
+     "x": "a^0=1, \\qquad a^{-n}=\\frac{1}{a^n}, \\qquad \\left(\\frac{a}{b}\\right)^{-n}=\\left(\\frac{b}{a}\\right)^n"
+    },
+    {
+     "t": "p",
+     "x": "Bu yerda $a\\ne 0$, $b\\ne 0$. Masalan, $5^{-2}=\\frac{1}{25}$, $\\left(\\frac{2}{3}\\right)^{-2}=\\frac{9}{4}$."
+    },
+    {
+     "t": "w",
+     "x": "Qo'shish uchun bunday qoida yo'q: $2^3+2^4=8+16=24$, $2^7$ emas. $(a+b)^2$ ham $a^2+b^2$ ga teng emas."
+    },
+    {
+     "t": "h",
+     "x": "Foydali usullar"
+    },
+    {
+     "t": "l",
+     "items": [
+      "**Bir xil asosga keltirish:** $4=2^2$, $8=2^3$, $9=3^2$, $27=3^3$, $25=5^2$, $125=5^3$.",
+      "**Darajalarni taqqoslash:** ko'rsatkichlarni tenglashtiring: $2^{30}=8^{10}$, $3^{20}=9^{10}$.",
+      "**Oxirgi raqam:** $2, 3, 7, 8$ bilan tugagan sonlar darajasining oxirgi raqami har $4$ qadamda takrorlanadi. $3$ uchun: $3, 9, 7, 1$."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Hisoblang: $2^5\\cdot 2^3:2^6$",
+     "steps": [
+      "$2^5\\cdot 2^3:2^6=2^{5+3-6}=2^2$.",
+      "$2^2=4$."
+     ],
+     "answer": "$4$"
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{3^7\\cdot 9^2}{27^3}$",
+     "steps": [
+      "Asosni $3$ ga keltiramiz: $9^2=3^4$, $27^3=3^9$.",
+      "$\\frac{3^7\\cdot 3^4}{3^9}=3^{7+4-9}=3^2=9$."
+     ],
+     "answer": "$9$"
+    },
+    {
+     "prompt": "Hisoblang: $2^{-3}+\\left(\\frac{2}{3}\\right)^{-2}$",
+     "steps": [
+      "$2^{-3}=\\frac{1}{8}$ va $\\left(\\frac{2}{3}\\right)^{-2}=\\left(\\frac{3}{2}\\right)^2=\\frac{9}{4}$.",
+      "$\\frac{1}{8}+\\frac{9}{4}=\\frac{1}{8}+\\frac{18}{8}=\\frac{19}{8}=2\\frac{3}{8}$."
+     ],
+     "answer": "$2\\frac{3}{8}$"
+    },
+    {
+     "prompt": "Qaysi biri katta: $2^{30}$ mi yoki $3^{20}$ mi?",
+     "steps": [
+      "$2^{30}=(2^3)^{10}=8^{10}$.",
+      "$3^{20}=(3^2)^{10}=9^{10}$.",
+      "Ko'rsatkichlar teng, asoslarni taqqoslaymiz: $8^{10}<9^{10}$."
+     ],
+     "answer": "$3^{20}$ katta"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hisoblang: $5^9:5^7$",
+     "options": [
+      "$5$",
+      "$10$",
+      "$125$",
+      "$25$"
+     ],
+     "answer": 3,
+     "explain": "$5^{9-7}=5^2=25$."
+    },
+    {
+     "prompt": "Hisoblang: $(2^3)^2\\cdot 2^{-4}$",
+     "options": [
+      "$\\frac{1}{4}$",
+      "$2$",
+      "$4$",
+      "$8$"
+     ],
+     "answer": 2,
+     "explain": "$2^{6-4}=2^2=4$."
+    },
+    {
+     "prompt": "Soddalashtiring: $a^7\\cdot a^{-3}:a^2$",
+     "options": [
+      "$a^2$",
+      "$a^3$",
+      "$a^6$",
+      "$a^{12}$"
+     ],
+     "answer": 0,
+     "explain": "$a^{7-3-2}=a^2$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{8^3\\cdot 4^2}{2^{11}}$",
+     "options": [
+      "$2$",
+      "$4$",
+      "$8$",
+      "$16$"
+     ],
+     "answer": 1,
+     "explain": "$8^3=2^9$, $4^2=2^4$: $2^{9+4-11}=2^2=4$."
+    },
+    {
+     "prompt": "Hisoblang: $\\left(\\frac{1}{3}\\right)^{-2}-3^0$",
+     "options": [
+      "$-8$",
+      "$8$",
+      "$9$",
+      "$10$"
+     ],
+     "answer": 1,
+     "explain": "$3^2-1=8$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{6^5}{2^4\\cdot 3^3}$",
+     "options": [
+      "$6$",
+      "$12$",
+      "$36$",
+      "$18$"
+     ],
+     "answer": 3,
+     "explain": "$6^5=2^5\\cdot 3^5$: $2^{5-4}\\cdot 3^{5-3}=2\\cdot 9=18$."
+    },
+    {
+     "prompt": "Hisoblang: $0{,}2^3\\cdot 5^4$",
+     "options": [
+      "$0{,}2$",
+      "$1$",
+      "$5$",
+      "$25$"
+     ],
+     "answer": 2,
+     "explain": "$0{,}2^3\\cdot 5^3=(0{,}2\\cdot 5)^3=1$, yana bitta $5$ qoladi: $1\\cdot 5=5$."
+    },
+    {
+     "prompt": "Quyidagi sonlarning eng kattasini toping.",
+     "options": [
+      "$2^{40}$",
+      "$5^{20}$",
+      "$7^{10}$",
+      "$3^{30}$"
+     ],
+     "answer": 3,
+     "explain": "Ko'rsatkichni $10$ ga keltiramiz: $3^{30}=27^{10}$, $2^{40}=16^{10}$, $5^{20}=25^{10}$, $7^{10}$. Eng katta asos $27$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $2^x\\cdot 8=128$",
+     "options": [
+      "$4$",
+      "$3$",
+      "$5$",
+      "$16$"
+     ],
+     "answer": 0,
+     "explain": "$2^x=128:8$, $2^x=16$, $16=2^4$, demak $x=4$."
+    },
+    {
+     "prompt": "$3^{50}$ sonining oxirgi raqamini toping.",
+     "options": [
+      "$1$",
+      "$3$",
+      "$9$",
+      "$7$"
+     ],
+     "answer": 2,
+     "explain": "Oxirgi raqamlar $3, 9, 7, 1$ tartibida takrorlanadi. $50=4\\cdot 12+2$, demak ikkinchisi — $9$."
+    }
+   ]
+  },
+  {
+   "id": "math-11",
+   "n": 11,
+   "title": "Birhadlar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Birhad va uning standart shakli"
+    },
+    {
+     "t": "p",
+     "x": "Sonlar, harflar va ularning darajalari **ko'paytmasidan** iborat ifoda — **birhad**: $5a^2b$, $-x^3$, $7$. $a+b$ birhad emas."
+    },
+    {
+     "t": "p",
+     "x": "**Standart shakl**: birinchi o'rinda bitta son — **koeffitsiyent**, keyin har harf bir martadan. $3a\\cdot 2a^2b=6a^3b$, koeffitsiyenti $6$."
+    },
+    {
+     "t": "p",
+     "x": "**Birhadning darajasi** — barcha harflar ko'rsatkichlari yig'indisi. $5x^2y^3$ ning darajasi $2+3=5$. Ko'rsatkichi yozilmagan harfniki $1$ ga teng."
+    },
+    {
+     "t": "h",
+     "x": "Amallar"
+    },
+    {
+     "t": "l",
+     "items": [
+      "**Ko'paytirish:** koeffitsiyentlar ko'paytiriladi, bir xil harflar ko'rsatkichlari qo'shiladi: $2a^2b\\cdot 5ab^3=10a^3b^4$.",
+      "**Darajaga ko'tarish:** har bir ko'paytuvchi darajaga ko'tariladi: $(2a^2b)^3=8a^6b^3$.",
+      "**Bo'lish:** koeffitsiyentlar bo'linadi, ko'rsatkichlar ayriladi: $(12a^5b^2):(3a^2b)=4a^3b$.",
+      "**Qo'shish va ayirish** faqat **o'xshash** (harfiy qismi bir xil) birhadlar uchun: $5a^2b-2a^2b=3a^2b$."
+     ]
+    },
+    {
+     "t": "w",
+     "x": "$(3a^2)^2=9a^4$: koeffitsiyent ham darajaga ko'tariladi. $3a^2$ va $2a^3$ ni qo'shib bo'lmaydi — ular o'xshash emas."
+    },
+    {
+     "t": "p",
+     "x": "Ishora: manfiy birhadning juft darajasi musbat, toq darajasi manfiy: $(-2x)^2=4x^2$, $(-2x)^3=-8x^3$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Ko'paytiring: $3a^2b\\cdot(-4ab^3)$",
+     "steps": [
+      "Koeffitsiyentlar: $3\\cdot(-4)=-12$.",
+      "Harflar: $a^2\\cdot a=a^3$, $b\\cdot b^3=b^4$.",
+      "$3a^2b\\cdot(-4ab^3)=-12a^3b^4$."
+     ],
+     "answer": "$-12a^3b^4$"
+    },
+    {
+     "prompt": "Darajaga ko'taring: $(-2x^2y)^3$",
+     "steps": [
+      "$(-2)^3=-8$, $(x^2)^3=x^6$.",
+      "$(-2x^2y)^3=-8x^6y^3$."
+     ],
+     "answer": "$-8x^6y^3$"
+    },
+    {
+     "prompt": "Bo'ling: $(24a^5b^3):(6a^2b)$",
+     "steps": [
+      "$24:6=4$, $a^5:a^2=a^3$, $b^3:b=b^2$.",
+      "$(24a^5b^3):(6a^2b)=4a^3b^2$."
+     ],
+     "answer": "$4a^3b^2$"
+    },
+    {
+     "prompt": "Soddalashtiring: $(3a^2b)^2\\cdot(-ab)^3$",
+     "steps": [
+      "$(3a^2b)^2=9a^4b^2$ va $(-ab)^3=-a^3b^3$.",
+      "$9a^4b^2\\cdot(-a^3b^3)=-9a^7b^5$."
+     ],
+     "answer": "$-9a^7b^5$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Standart shaklga keltiring: $2x^2\\cdot 5xy^3\\cdot(-y)$",
+     "options": [
+      "$-10x^2y^4$",
+      "$-10x^3y^4$",
+      "$-10x^3y^3$",
+      "$10x^3y^4$"
+     ],
+     "answer": 1,
+     "explain": "$2\\cdot 5\\cdot(-1)=-10$; $x^2\\cdot x=x^3$; $y^3\\cdot y=y^4$."
+    },
+    {
+     "prompt": "Darajaga ko'taring: $(-3a^3b)^2$",
+     "options": [
+      "$-9a^6b^2$",
+      "$6a^6b^2$",
+      "$9a^6b^2$",
+      "$9a^5b^2$"
+     ],
+     "answer": 2,
+     "explain": "$(-3)^2=9$, $(a^3)^2=a^6$."
+    },
+    {
+     "prompt": "$7a^3b^2c$ birhadning darajasini toping.",
+     "options": [
+      "$5$",
+      "$7$",
+      "$12$",
+      "$6$"
+     ],
+     "answer": 3,
+     "explain": "$3+2+1=6$. Koeffitsiyent darajaga ta'sir qilmaydi."
+    },
+    {
+     "prompt": "Bo'ling: $(18x^6y^4):(3x^2y)$",
+     "options": [
+      "$6x^3y^4$",
+      "$6x^4y^3$",
+      "$6x^8y^5$",
+      "$15x^4y^3$"
+     ],
+     "answer": 1,
+     "explain": "$18:3=6$, $x^{6-2}=x^4$, $y^{4-1}=y^3$."
+    },
+    {
+     "prompt": "Ixchamlang: $5a^2b-8a^2b+a^2b$",
+     "options": [
+      "$-3a^2b$",
+      "$-2a^6b^3$",
+      "$-2a^2b$",
+      "$2a^2b$"
+     ],
+     "answer": 2,
+     "explain": "$5-8+1=-2$, harfiy qism o'zgarmaydi."
+    },
+    {
+     "prompt": "Soddalashtiring: $(-a^2)^3\\cdot(-a)^4$",
+     "options": [
+      "$-a^{10}$",
+      "$-a^9$",
+      "$a^9$",
+      "$a^{10}$"
+     ],
+     "answer": 0,
+     "explain": "$(-a^2)^3=-a^6$, $(-a)^4=a^4$; ko'paytma $-a^{10}$."
+    },
+    {
+     "prompt": "Soddalashtiring: $\\frac{(2ab^2)^3}{4a^2b^4}$",
+     "options": [
+      "$\\frac{3}{2}ab^2$",
+      "$2ab$",
+      "$2a^2b$",
+      "$2ab^2$"
+     ],
+     "answer": 3,
+     "explain": "$\\frac{8a^3b^6}{4a^2b^4}=2ab^2$."
+    },
+    {
+     "prompt": "$x=-4$, $y=3$ bo'lganda $0{,}5x^2y$ ning qiymatini toping.",
+     "options": [
+      "$-24$",
+      "$12$",
+      "$24$",
+      "$48$"
+     ],
+     "answer": 2,
+     "explain": "$0{,}5\\cdot(-4)^2\\cdot 3=0{,}5\\cdot 16\\cdot 3=24$."
+    },
+    {
+     "prompt": "$M\\cdot(-4x^2y)=20x^5y^3$ bo'lsa, $M$ birhadni toping.",
+     "options": [
+      "$-5x^3y^2$",
+      "$-16x^3y^2$",
+      "$-5x^7y^4$",
+      "$5x^3y^2$"
+     ],
+     "answer": 0,
+     "explain": "$(20x^5y^3):(-4x^2y)=-5x^3y^2$."
+    },
+    {
+     "prompt": "Kvadratning tomoni $3a^2b$ ga teng. Uning yuzini toping.",
+     "options": [
+      "$6a^2b$",
+      "$9a^4b^2$",
+      "$9a^2b^2$",
+      "$12a^2b$"
+     ],
+     "answer": 1,
+     "explain": "Yuz — tomonning kvadrati: $(3a^2b)^2=9a^4b^2$. ($12a^2b$ — perimetr.)"
+    }
+   ]
+  },
+  {
+   "id": "math-12",
+   "n": 12,
+   "title": "Ko'phadlarning yig'indisi va ayirmasi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ko'phad"
+    },
+    {
+     "t": "p",
+     "x": "Birhadlar yig'indisi — **ko'phad**, birhadlarning har biri — uning **hadi**. $3x^2-5x+1$ ning hadlari: $3x^2$, $-5x$ va $1$ (ishorasi bilan birga)."
+    },
+    {
+     "t": "p",
+     "x": "**Standart shakl**: har bir had standart shaklda va o'xshash hadlar ixchamlangan. **Ko'phadning darajasi** — hadlari darajalarining eng kattasi: $x^3y-2x^2+5$ ning darajasi $4$."
+    },
+    {
+     "t": "p",
+     "x": "Hadlarni ko'rsatkich kamayish tartibida yozish qulay: $4x^3-x^2+7$."
+    },
+    {
+     "t": "h",
+     "x": "Qo'shish"
+    },
+    {
+     "t": "p",
+     "x": "Qavslar ochiladi, ishoralar o'zgarmaydi, o'xshash hadlar ixchamlanadi."
+    },
+    {
+     "t": "f",
+     "x": "(2x^2-3x)+(x^2+5x-1)=3x^2+2x-1"
+    },
+    {
+     "t": "h",
+     "x": "Ayirish"
+    },
+    {
+     "t": "p",
+     "x": "Ayiriluvchi ko'phadning **har bir** hadi ishorasi almashtiriladi, keyin ixchamlanadi."
+    },
+    {
+     "t": "f",
+     "x": "(2x^2-3x)-(x^2+5x-1)=2x^2-3x-x^2-5x+1=x^2-8x+1"
+    },
+    {
+     "t": "w",
+     "x": "Eng ko'p xato: ayirishda faqat birinchi had ishorasini almashtirish. Qavs ichidagi hamma ishora almashadi."
+    },
+    {
+     "t": "p",
+     "x": "Noma'lum ko'phadni topish sonlardagidek: $M+B=C$ bo'lsa, $M=C-B$; $M-B=C$ bo'lsa, $M=C+B$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Yig'indini toping: $(3x^2-5x+1)+(x^2+2x-4)$",
+     "steps": [
+      "$3x^2-5x+1+x^2+2x-4$.",
+      "$3x^2+x^2=4x^2$, $-5x+2x=-3x$, $1-4=-3$."
+     ],
+     "answer": "$4x^2-3x-3$"
+    },
+    {
+     "prompt": "Ayirmani toping: $(2a^2-ab+b^2)-(a^2+3ab-b^2)$",
+     "steps": [
+      "$2a^2-ab+b^2-a^2-3ab+b^2$.",
+      "$2a^2-ab+b^2-a^2-3ab+b^2=a^2-4ab+2b^2$."
+     ],
+     "answer": "$a^2-4ab+2b^2$"
+    },
+    {
+     "prompt": "Soddalashtiring: $(5x^3-2x)-(x^3-4x^2)+(3x-7)$",
+     "steps": [
+      "$5x^3-2x-x^3+4x^2+3x-7$.",
+      "$5x^3-2x-x^3+4x^2+3x-7=4x^3+4x^2+x-7$."
+     ],
+     "answer": "$4x^3+4x^2+x-7$"
+    },
+    {
+     "prompt": "$M-(2x^2-3x)=x^2+x+1$ bo'lsa, $M$ ko'phadni toping.",
+     "steps": [
+      "$M=x^2+x+1+(2x^2-3x)$.",
+      "$x^2+x+1+2x^2-3x=3x^2-2x+1$."
+     ],
+     "answer": "$3x^2-2x+1$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Yig'indini toping: $(4x^2-3x)+(x^2+7x-2)$",
+     "options": [
+      "$4x^2+4x-2$",
+      "$5x^2-4x-2$",
+      "$5x^2+10x-2$",
+      "$5x^2+4x-2$"
+     ],
+     "answer": 3,
+     "explain": "$4x^2+x^2=5x^2$, $-3x+7x=4x$."
+    },
+    {
+     "prompt": "Ayirmani toping: $(6a-5b)-(2a-8b)$",
+     "options": [
+      "$4a-13b$",
+      "$4a-3b$",
+      "$8a+3b$",
+      "$4a+3b$"
+     ],
+     "answer": 3,
+     "explain": "$6a-5b-2a+8b=4a+3b$."
+    },
+    {
+     "prompt": "Ayirmani toping: $(x^3-2x^2+5)-(x^3+x^2-5)$",
+     "options": [
+      "$-3x^2$",
+      "$-x^2$",
+      "$-x^2+10$",
+      "$-3x^2+10$"
+     ],
+     "answer": 3,
+     "explain": "$x^3-2x^2+5-x^3-x^2+5=-3x^2+10$."
+    },
+    {
+     "prompt": "$3x^4y-2x^3y^3+7y^5$ ko'phadning darajasini toping.",
+     "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$16$"
+     ],
+     "answer": 2,
+     "explain": "Hadlar darajalari: $4+1=5$, $3+3=6$ va $5$. Eng kattasi $6$."
+    },
+    {
+     "prompt": "Standart shaklga keltiring: $3a\\cdot 2a-5a^2+4a-a$",
+     "options": [
+      "$a^2-3a$",
+      "$a^2+5a$",
+      "$a^2+3a$",
+      "$11a^2+3a$"
+     ],
+     "answer": 2,
+     "explain": "$6a^2-5a^2+4a-a=a^2+3a$."
+    },
+    {
+     "prompt": "$P=2x^2-x$ va $Q=x^2+3x-1$ bo'lsa, $P-2Q$ ni toping.",
+     "options": [
+      "$-7x+2$",
+      "$-7x-2$",
+      "$-4x+1$",
+      "$5x+2$"
+     ],
+     "answer": 0,
+     "explain": "$2x^2-x-2(x^2+3x-1)=2x^2-x-2x^2-6x+2=-7x+2$."
+    },
+    {
+     "prompt": "$A+(3x-2y)=5x+y$ bo'lsa, $A$ ko'phadni toping.",
+     "options": [
+      "$2x+3y$",
+      "$2x-3y$",
+      "$2x-y$",
+      "$8x-y$"
+     ],
+     "answer": 0,
+     "explain": "$5x+y-(3x-2y)=5x+y-3x+2y=2x+3y$."
+    },
+    {
+     "prompt": "$x=-3$ bo'lganda $(7x^2-4x+1)-(5x^2-4x-3)$ ning qiymatini toping.",
+     "options": [
+      "$-14$",
+      "$22$",
+      "$14$",
+      "$18$"
+     ],
+     "answer": 1,
+     "explain": "$7x^2-4x+1-5x^2+4x+3=2x^2+4$. $2\\cdot(-3)^2+4=22$."
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatida $(x^2+ax-3)+(2x^2-5x+1)$ yig'indida $x$ li (birinchi darajali) had qatnashmaydi?",
+     "options": [
+      "$-5$",
+      "$5$",
+      "$0$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explain": "$x$ ning koeffitsiyenti $a-5$. U nolga teng bo'lishi kerak: $a-5=0$, $a=5$."
+    },
+    {
+     "prompt": "Uchburchakning tomonlari $x+2$, $2x-1$ va $3x-4$ ga teng. Uning perimetrini toping.",
+     "options": [
+      "$5x-3$",
+      "$6x-7$",
+      "$6x-3$",
+      "$6x+3$"
+     ],
+     "answer": 2,
+     "explain": "$x+2+2x-1+3x-4=6x-3$."
+    }
+   ]
+  },
+  {
+   "id": "math-13",
+   "n": 13,
+   "title": "Ko'phad bilan birhadning ko'paytmasi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Asosiy qoida"
+    },
+    {
+     "t": "p",
+     "x": "Birhadni ko'phadga ko'paytirish uchun uni ko'phadning **har bir hadiga** ko'paytirib, natijalar qo'shiladi:"
+    },
+    {
+     "t": "f",
+     "x": "a(b+c-d)=ab+ac-ad"
+    },
+    {
+     "t": "p",
+     "x": "Har bir ko'paytmada: koeffitsiyentlar ko'paytiriladi, bir xil harflarning ko'rsatkichlari qo'shiladi: $2x^2(3x-5)=6x^3-10x^2$."
+    },
+    {
+     "t": "w",
+     "x": "Oldida minus turgan birhad hamma ishorani almashtiradi: $-3x(x-2)=-3x^2+6x$."
+    },
+    {
+     "t": "h",
+     "x": "Ko'phadni birhadga bo'lish"
+    },
+    {
+     "t": "p",
+     "x": "Ko'phadning har bir hadi shu birhadga bo'linadi:"
+    },
+    {
+     "t": "f",
+     "x": "(6a^3-9a^2):(3a)=2a^2-3a"
+    },
+    {
+     "t": "h",
+     "x": "Tenglamalarda qo'llash"
+    },
+    {
+     "t": "p",
+     "x": "Qavslar ochilgach, $x^2$ li hadlar ko'pincha qisqarib ketadi va chiziqli tenglama qoladi. Masalan, $x(x+3)-x^2=12$ tenglama $3x=12$ ga keladi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Ko'paytiring: $3a(2a-5b)$",
+     "steps": [
+      "$3a\\cdot 2a=6a^2$ va $3a\\cdot(-5b)=-15ab$."
+     ],
+     "answer": "$6a^2-15ab$"
+    },
+    {
+     "prompt": "Ko'paytiring: $-2x^2(x^2-3x+4)$",
+     "steps": [
+      "$-2x^2\\cdot x^2=-2x^4$.",
+      "$-2x^2\\cdot(-3x)=6x^3$.",
+      "$-2x^2\\cdot 4=-8x^2$."
+     ],
+     "answer": "$-2x^4+6x^3-8x^2$"
+    },
+    {
+     "prompt": "Bo'ling: $(12a^3b-8a^2b^2):(4a^2b)$",
+     "steps": [
+      "$(12a^3b):(4a^2b)=3a$.",
+      "$(8a^2b^2):(4a^2b)=2b$.",
+      "$(12a^3b-8a^2b^2):(4a^2b)=3a-2b$."
+     ],
+     "answer": "$3a-2b$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $2x(3x-1)-6x(x-2)=20$",
+     "steps": [
+      "Qavslarni ochamiz: $6x^2-2x-6x^2+12x=20$.",
+      "$10x=20$, demak $x=2$."
+     ],
+     "answer": "$x=2$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Ko'paytiring: $4x(3x-2)$",
+     "options": [
+      "$7x^2-8x$",
+      "$12x^2-2$",
+      "$12x^2-8x$",
+      "$12x^2+8x$"
+     ],
+     "answer": 2,
+     "explain": "$4x\\cdot 3x=12x^2$, $4x\\cdot(-2)=-8x$."
+    },
+    {
+     "prompt": "Ko'paytiring: $-5a(a-2b)$",
+     "options": [
+      "$-5a^2-10ab$",
+      "$-5a^2-2b$",
+      "$5a^2+10ab$",
+      "$-5a^2+10ab$"
+     ],
+     "answer": 3,
+     "explain": "$-5a\\cdot a=-5a^2$, $-5a\\cdot(-2b)=10ab$."
+    },
+    {
+     "prompt": "Ko'paytiring: $\\frac{1}{2}x(4x^2-6x+8)$",
+     "options": [
+      "$2x^2-3x+4$",
+      "$2x^3-3x+4$",
+      "$2x^3-3x^2+4x$",
+      "$2x^3-6x^2+4x$"
+     ],
+     "answer": 2,
+     "explain": "Har bir had $\\frac{1}{2}x$ ga ko'paytiriladi: $2x^3$, $-3x^2$ va $4x$."
+    },
+    {
+     "prompt": "Bo'ling: $(15x^4-10x^3):(5x^2)$",
+     "options": [
+      "$3x^2-2x$",
+      "$3x^2-2$",
+      "$3x^2-10x^3$",
+      "$3x^6-2x^5$"
+     ],
+     "answer": 0,
+     "explain": "$(15x^4):(5x^2)=3x^2$, $(10x^3):(5x^2)=2x$."
+    },
+    {
+     "prompt": "Soddalashtiring: $2a(a-3)-a(2a+5)$",
+     "options": [
+      "$-a$",
+      "$-11a$",
+      "$4a^2-11a$",
+      "$11a$"
+     ],
+     "answer": 1,
+     "explain": "$2a^2-6a-2a^2-5a=-11a$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $x(x-4)-x(x+2)=18$",
+     "options": [
+      "$-9$",
+      "$3$",
+      "$9$",
+      "$-3$"
+     ],
+     "answer": 3,
+     "explain": "$x^2-4x-x^2-2x=18$, $-6x=18$, $x=-3$."
+    },
+    {
+     "prompt": "$x=2$, $y=-\\frac{1}{3}$ bo'lganda $3x(x-2y)-3x(x-y)$ ning qiymatini toping.",
+     "options": [
+      "$-6$",
+      "$2$",
+      "$-2$",
+      "$6$"
+     ],
+     "answer": 1,
+     "explain": "$3x^2-6xy-3x^2+3xy=-3xy$. $-3\\cdot 2\\cdot\\left(-\\frac{1}{3}\\right)=2$."
+    },
+    {
+     "prompt": "Soddalashtiring: $x^2(x-1)-x(x^2-3x)$",
+     "options": [
+      "$-4x^2$",
+      "$2x^2$",
+      "$2x^3+2x^2$",
+      "$4x^2$"
+     ],
+     "answer": 1,
+     "explain": "$x^3-x^2-x^3+3x^2=2x^2$."
+    },
+    {
+     "prompt": "To'g'ri to'rtburchakning tomonlari $2a$ va $3a+b$ ga teng. Uning yuzini toping.",
+     "options": [
+      "$6a^2+2ab$",
+      "$5a^2+2ab$",
+      "$6a^2+b$",
+      "$10a+2b$"
+     ],
+     "answer": 0,
+     "explain": "$2a(3a+b)=6a^2+2ab$. ($10a+2b$ — perimetr.)"
+    },
+    {
+     "prompt": "$3x(x+k)=3x^2-12x$ tenglik $x$ ning istalgan qiymatida bajarilsa, $k$ ni toping.",
+     "options": [
+      "$-4$",
+      "$-36$",
+      "$-12$",
+      "$4$"
+     ],
+     "answer": 0,
+     "explain": "$3x^2+3kx$ da $3k=-12$, demak $k=-4$."
+    }
+   ]
+  },
+  {
+   "id": "math-14",
+   "n": 14,
+   "title": "Ko'phadni ko'paytuvchilarga ajratish",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Bu nima uchun kerak"
+    },
+    {
+     "t": "p",
+     "x": "**Ko'paytuvchilarga ajratish** — ko'phadni ko'paytma ko'rinishida yozish: $x^2-7x=x(x-7)$. Kasrlarni qisqartirish, tenglama yechish va tez hisoblash shunga tayanadi."
+    },
+    {
+     "t": "h",
+     "x": "1-usul. Umumiy ko'paytuvchini qavsdan chiqarish"
+    },
+    {
+     "t": "p",
+     "x": "Koeffitsiyentlarning EKUB ini va hamma hadda bor harflarni **eng kichik** ko'rsatkichi bilan qavsdan chiqaramiz. $12a^3b-18a^2b^2$ da bu $6a^2b$:"
+    },
+    {
+     "t": "f",
+     "x": "12a^3b-18a^2b^2=6a^2b(2a-3b)"
+    },
+    {
+     "t": "w",
+     "x": "Had to'liq chiqib ketsa, uning o'rnida $1$ qoladi: $5x^2+5x=5x(x+1)$, $5x\\cdot x$ emas."
+    },
+    {
+     "t": "p",
+     "x": "Umumiy ko'paytuvchi qavs ham bo'lishi mumkin: $a(x-y)+b(x-y)=(x-y)(a+b)$. Qavslar faqat ishorasi bilan farq qilsa: $b-a=-(a-b)$."
+    },
+    {
+     "t": "h",
+     "x": "2-usul. Guruhlash"
+    },
+    {
+     "t": "p",
+     "x": "Hadlarni shunday juftlaymizki, har juftdan ko'paytuvchi chiqarilgach, qavslarda bir xil ifoda qolsin:"
+    },
+    {
+     "t": "f",
+     "x": "ax+ay+3x+3y=a(x+y)+3(x+y)=(x+y)(a+3)"
+    },
+    {
+     "t": "h",
+     "x": "Ko'paytma nolga teng bo'lsa"
+    },
+    {
+     "t": "p",
+     "x": "Ko'paytuvchilardan **kamida bittasi** nolga teng. Shuning uchun $x(x-7)=0$ tenglamadan $x=0$ yoki $x=7$ kelib chiqadi."
+    },
+    {
+     "t": "w",
+     "x": "Tenglamani $x$ ga bo'lib yubormang: $x^2=7x$ da $x$ ga bo'lsangiz, $0$ ildizi yo'qoladi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $12a^3b-18a^2b^2$",
+     "steps": [
+      "Umumiy ko'paytuvchi: $6a^2b$.",
+      "$(12a^3b):(6a^2b)=2a$ va $(18a^2b^2):(6a^2b)=3b$."
+     ],
+     "answer": "$6a^2b(2a-3b)$"
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $x(a-b)+3(b-a)$",
+     "steps": [
+      "$b-a=-(a-b)$, shuning uchun $x(a-b)+3(b-a)=x(a-b)-3(a-b)$.",
+      "Umumiy qavsni chiqaramiz: $x(a-b)-3(a-b)=(a-b)(x-3)$."
+     ],
+     "answer": "$(a-b)(x-3)$"
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $xy-5x+2y-10$",
+     "steps": [
+      "Guruhlaymiz: $(xy-5x)+(2y-10)=x(y-5)+2(y-5)$.",
+      "$x(y-5)+2(y-5)=(y-5)(x+2)$."
+     ],
+     "answer": "$(y-5)(x+2)$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $x^2-7x=0$",
+     "steps": [
+      "$x(x-7)=0$.",
+      "$x=0$ yoki $x-7=0$, ya'ni $x=7$."
+     ],
+     "answer": "$x=0$ va $x=7$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $15x^2-10x$",
+     "options": [
+      "$5(3x^2-2)$",
+      "$5x(3x-10)$",
+      "$5x(3x+2)$",
+      "$5x(3x-2)$"
+     ],
+     "answer": 3,
+     "explain": "$5x\\cdot 3x=15x^2$, $5x\\cdot 2=10x$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $8a^2b-12ab^2$",
+     "options": [
+      "$4a(2ab-3b)$",
+      "$4ab(2a-3b)$",
+      "$4ab(2a+3b)$",
+      "$4ab(4a-3b)$"
+     ],
+     "answer": 1,
+     "explain": "Umumiy ko'paytuvchi $4ab$: $4ab\\cdot 2a=8a^2b$, $4ab\\cdot 3b=12ab^2$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $a(m-n)-b(m-n)$",
+     "options": [
+      "$(m-n)(a+b)$",
+      "$(m-n)(a-b)$",
+      "$(m-n)(b-a)$",
+      "$(m+n)(a-b)$"
+     ],
+     "answer": 1,
+     "explain": "Umumiy qavs $m-n$ chiqariladi, qoladi: $a-b$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $5(x-y)-a(y-x)$",
+     "options": [
+      "$(x-y)(5-a)$",
+      "$(x+y)(5-a)$",
+      "$(x-y)(5+a)$",
+      "$(y-x)(5+a)$"
+     ],
+     "answer": 2,
+     "explain": "$-a(y-x)=a(x-y)$, demak $5(x-y)+a(x-y)=(x-y)(5+a)$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $ab-2a+3b-6$",
+     "options": [
+      "$(b-2)(a+3)$",
+      "$(b-2)(a-3)$",
+      "$(b+2)(a-3)$",
+      "$(b-3)(a+2)$"
+     ],
+     "answer": 0,
+     "explain": "$a(b-2)+3(b-2)=(b-2)(a+3)$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $x^3-x^2+4x-4$",
+     "options": [
+      "$(x-1)(x^2-4)$",
+      "$(x-1)(x^2+4)$",
+      "$(x+1)(x^2-4)$",
+      "$(x+1)(x^2+4)$"
+     ],
+     "answer": 1,
+     "explain": "$x^2(x-1)+4(x-1)=(x-1)(x^2+4)$."
+    },
+    {
+     "prompt": "$x^2=9x$ tenglamaning ildizlarini toping.",
+     "options": [
+      "$0$ va $9$",
+      "$-3$ va $3$",
+      "$0$ va $-9$",
+      "Faqat $9$"
+     ],
+     "answer": 0,
+     "explain": "$x^2-9x=0$, $x(x-9)=0$: $x=0$ yoki $x=9$."
+    },
+    {
+     "prompt": "$3^{12}+3^{10}$ soni quyidagilardan qaysi biriga qoldiqsiz bo'linadi?",
+     "options": [
+      "$4$",
+      "$7$",
+      "$11$",
+      "$10$"
+     ],
+     "answer": 3,
+     "explain": "$3^{12}+3^{10}=3^{10}\\cdot(3^2+1)=3^{10}\\cdot 10$ — son $10$ ga bo'linadi."
+    },
+    {
+     "prompt": "$x-y=4$ va $a+b=5$ bo'lsa, $ax-ay+bx-by$ ning qiymatini toping.",
+     "options": [
+      "$1$",
+      "$9$",
+      "$10$",
+      "$20$"
+     ],
+     "answer": 3,
+     "explain": "$ax-ay+bx-by=(x-y)(a+b)$, demak $4\\cdot 5=20$."
+    },
+    {
+     "prompt": "$2x(x-3)+5(x-3)=0$ tenglamaning ildizlarini toping.",
+     "options": [
+      "$-3$ va $2{,}5$",
+      "$3$ va $2{,}5$",
+      "$3$ va $-2{,}5$",
+      "Faqat $3$"
+     ],
+     "answer": 2,
+     "explain": "$(x-3)(2x+5)=0$: $x=3$ yoki $2x=-5$, ya'ni $x=-2{,}5$."
+    }
+   ]
+  },
+  {
+   "id": "math-15",
+   "n": 15,
+   "title": "Ko'phadlarning ko'paytmasi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Asosiy qoida"
+    },
+    {
+     "t": "p",
+     "x": "Birinchi ko'phadning **har bir** hadi ikkinchi ko'phadning **har bir** hadiga ko'paytiriladi va natijalar qo'shiladi:"
+    },
+    {
+     "t": "f",
+     "x": "(a+b)(c+d)=ac+ad+bc+bd"
+    },
+    {
+     "t": "p",
+     "x": "Ixchamlashdan oldin hadlar soni ko'phadlar hadlari sonining ko'paytmasiga teng: ikkihad va uchhadda — $6$ ta. Had tushib qolmaganini shu bilan tekshiring."
+    },
+    {
+     "t": "h",
+     "x": "Tez usul"
+    },
+    {
+     "t": "p",
+     "x": "$(x+a)(x+b)$ ko'rinishidagi ko'paytmani og'zaki topish mumkin: $x$ oldida sonlarning **yig'indisi**, oxirida **ko'paytmasi** turadi:"
+    },
+    {
+     "t": "f",
+     "x": "(x+a)(x+b)=x^2+(a+b)x+ab"
+    },
+    {
+     "t": "p",
+     "x": "Masalan, $(x+3)(x-5)=x^2-2x-15$: $3+(-5)=-2$ va $3\\cdot(-5)=-15$."
+    },
+    {
+     "t": "h",
+     "x": "Koeffitsiyentlar yig'indisi va ozod had"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Ko'phadning barcha koeffitsiyentlari yig'indisini topish uchun $x$ o'rniga $1$ qo'yiladi.",
+      "Ozod hadni ($x$ siz hadni) topish uchun $x$ o'rniga $0$ qo'yiladi."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "DTM testlarida bu usul qavslarni ochmasdan javob topishga yordam beradi."
+    },
+    {
+     "t": "w",
+     "x": "Ko'paytma oldida minus bo'lsa, natijani **qavsda** yozing: $5-(x+1)(x+2)=5-(x^2+3x+2)$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Ko'paytiring: $(x+3)(x-5)$",
+     "steps": [
+      "$x\\cdot x-5x+3x-15$.",
+      "$x^2-5x+3x-15=x^2-2x-15$."
+     ],
+     "answer": "$x^2-2x-15$"
+    },
+    {
+     "prompt": "Ko'paytiring: $(2a-b)(3a+4b)$",
+     "steps": [
+      "$6a^2+8ab-3ab-4b^2$.",
+      "$6a^2+8ab-3ab-4b^2=6a^2+5ab-4b^2$."
+     ],
+     "answer": "$6a^2+5ab-4b^2$"
+    },
+    {
+     "prompt": "Ko'paytiring: $(x-2)(x^2+2x+4)$",
+     "steps": [
+      "$x^3+2x^2+4x-2x^2-4x-8$ — $6$ ta had.",
+      "$x^3+2x^2+4x-2x^2-4x-8=x^3-8$."
+     ],
+     "answer": "$x^3-8$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $(x+1)(x+4)-(x-2)(x+3)=14$",
+     "steps": [
+      "$(x+1)(x+4)=x^2+5x+4$ va $(x-2)(x+3)=x^2+x-6$.",
+      "$x^2+5x+4-(x^2+x-6)=14$.",
+      "$4x+10=14$, demak $x=1$."
+     ],
+     "answer": "$x=1$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Ko'paytiring: $(x-4)(x+7)$",
+     "options": [
+      "$x^2-3x-28$",
+      "$x^2+3x+28$",
+      "$x^2+3x-28$",
+      "$x^2+11x-28$"
+     ],
+     "answer": 2,
+     "explain": "$-4+7=3$ va $-4\\cdot 7=-28$."
+    },
+    {
+     "prompt": "Ko'paytiring: $(3a-2)(2a+5)$",
+     "options": [
+      "$5a^2+11a-10$",
+      "$6a^2-11a-10$",
+      "$6a^2+11a-10$",
+      "$6a^2+19a-10$"
+     ],
+     "answer": 2,
+     "explain": "$6a^2+15a-4a-10=6a^2+11a-10$."
+    },
+    {
+     "prompt": "Ko'paytiring: $(x-3y)(x-2y)$",
+     "options": [
+      "$x^2-5xy-6y^2$",
+      "$x^2-5xy+6y^2$",
+      "$x^2-xy+6y^2$",
+      "$x^2+6y^2$"
+     ],
+     "answer": 1,
+     "explain": "$x^2-2xy-3xy+6y^2=x^2-5xy+6y^2$."
+    },
+    {
+     "prompt": "Ko'paytiring: $(x+1)(x^2-x+1)$",
+     "options": [
+      "$x^3-1$",
+      "$x^3-2x^2+1$",
+      "$x^3+2x+1$",
+      "$x^3+1$"
+     ],
+     "answer": 3,
+     "explain": "$x^3-x^2+x+x^2-x+1=x^3+1$."
+    },
+    {
+     "prompt": "Soddalashtiring: $(x+5)(x-2)-x^2$",
+     "options": [
+      "$3x-10$",
+      "$-3x-10$",
+      "$3x+10$",
+      "$7x-10$"
+     ],
+     "answer": 0,
+     "explain": "$x^2+3x-10-x^2=3x-10$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $(x-1)(x+6)=(x+2)(x+1)$",
+     "options": [
+      "$-4$",
+      "$4$",
+      "$1$",
+      "$2$"
+     ],
+     "answer": 1,
+     "explain": "$x^2+5x-6=x^2+3x+2$, $2x=8$, $x=4$."
+    },
+    {
+     "prompt": "$(x^2-2x+3)(x+4)$ ko'paytmada $x^2$ ning koeffitsiyentini toping.",
+     "options": [
+      "$2$",
+      "$-2$",
+      "$4$",
+      "$6$"
+     ],
+     "answer": 0,
+     "explain": "$x^2$ ikki joyda chiqadi: $x^2\\cdot 4=4x^2$ va $-2x\\cdot x=-2x^2$. Yig'indi: $4-2=2$."
+    },
+    {
+     "prompt": "$(3x-2)^4(x+1)$ ko'phadning barcha koeffitsiyentlari yig'indisini toping.",
+     "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$5$"
+     ],
+     "answer": 0,
+     "explain": "$x$ o'rniga $1$ qo'yamiz: $(3-2)^4\\cdot(1+1)=2$."
+    },
+    {
+     "prompt": "$(x+a)(x-3)=x^2+2x-15$ tenglik $x$ ning istalgan qiymatida bajarilsa, $a$ ni toping.",
+     "options": [
+      "$-5$",
+      "$3$",
+      "$15$",
+      "$5$"
+     ],
+     "answer": 3,
+     "explain": "Ozod hadlar: $-3a=-15$, $a=5$. Tekshiruv: $5-3=2$."
+    },
+    {
+     "prompt": "To'g'ri to'rtburchakning bo'yi $x+6$, eni $x-2$ ga teng. Uning yuzini toping.",
+     "options": [
+      "$x^2-12$",
+      "$x^2-4x-12$",
+      "$x^2+4x+12$",
+      "$x^2+4x-12$"
+     ],
+     "answer": 3,
+     "explain": "$(x+6)(x-2)=x^2+4x-12$."
+    }
+   ]
+  },
+  {
+   "id": "math-16",
+   "n": 16,
+   "title": "Yig'indi va ayirmaning kvadrati",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Formulalar"
+    },
+    {
+     "t": "f",
+     "x": "(a+b)^2=a^2+2ab+b^2"
+    },
+    {
+     "t": "f",
+     "x": "(a-b)^2=a^2-2ab+b^2"
+    },
+    {
+     "t": "p",
+     "x": "So'z bilan: birinchi son kvadrati, qo'shuv (ayiruv) **ikkilangan ko'paytma**, qo'shuv ikkinchi son kvadrati."
+    },
+    {
+     "t": "w",
+     "x": "$(a+b)^2$ ni $a^2+b^2$ deb yozmang: $(3+4)^2=49$, $3^2+4^2=25$. Ikkilangan ko'paytma $2ab$ tushib qolyapti."
+    },
+    {
+     "t": "p",
+     "x": "$(a-b)^2=(b-a)^2$ va $(-a-b)^2=(a+b)^2$ — kvadratda umumiy ishora ahamiyatsiz."
+    },
+    {
+     "t": "h",
+     "x": "Teskari o'qish: to'la kvadrat"
+    },
+    {
+     "t": "p",
+     "x": "$a^2\\pm 2ab+b^2$ ko'rinishini tanib, uni kvadratga yig'amiz: $x^2-10x+25=(x-5)^2$. Tekshirish: $2\\cdot x\\cdot 5=10x$."
+    },
+    {
+     "t": "h",
+     "x": "Formuladan kelib chiqadigan tengliklar"
+    },
+    {
+     "t": "f",
+     "x": "a^2+b^2=(a+b)^2-2ab, \\qquad a^2+b^2=(a-b)^2+2ab"
+    },
+    {
+     "t": "f",
+     "x": "(a+b)^2-(a-b)^2=4ab"
+    },
+    {
+     "t": "f",
+     "x": "x^2+\\frac{1}{x^2}=\\left(x+\\frac{1}{x}\\right)^2-2"
+    },
+    {
+     "t": "h",
+     "x": "Tez hisoblash"
+    },
+    {
+     "t": "p",
+     "x": "$51^2=(50+1)^2=2500+100+1=2601$, $99^2=(100-1)^2=10\\,000-200+1=9801$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Kvadratga ko'taring: $(3x+4)^2$",
+     "steps": [
+      "$(3x)^2=9x^2$, $2\\cdot 3x\\cdot 4=24x$, $4^2=16$.",
+      "$(3x+4)^2=9x^2+24x+16$."
+     ],
+     "answer": "$9x^2+24x+16$"
+    },
+    {
+     "prompt": "Kvadratga ko'taring: $(2a-5b)^2$",
+     "steps": [
+      "$(2a)^2=4a^2$, $2\\cdot 2a\\cdot 5b=20ab$, $(5b)^2=25b^2$.",
+      "$(2a-5b)^2=4a^2-20ab+25b^2$."
+     ],
+     "answer": "$4a^2-20ab+25b^2$"
+    },
+    {
+     "prompt": "Hisoblang: $98^2$",
+     "steps": [
+      "$98^2=(100-2)^2$.",
+      "$100^2-2\\cdot 100\\cdot 2+2^2=10\\,000-400+4=9604$."
+     ],
+     "answer": "$9604$"
+    },
+    {
+     "prompt": "$a+b=7$, $ab=10$ bo'lsa, $a^2+b^2$ ni toping.",
+     "steps": [
+      "$a^2+b^2=(a+b)^2-2ab$.",
+      "$7^2-2\\cdot 10=49-20=29$."
+     ],
+     "answer": "$29$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Kvadratga ko'taring: $(x+6)^2$",
+     "options": [
+      "$x^2+12x+36$",
+      "$x^2+36$",
+      "$x^2+6x+36$",
+      "$x^2+12x+12$"
+     ],
+     "answer": 0,
+     "explain": "Ikkilangan ko'paytma: $2\\cdot x\\cdot 6=12x$."
+    },
+    {
+     "prompt": "Kvadratga ko'taring: $(3a-2b)^2$",
+     "options": [
+      "$9a^2-4b^2$",
+      "$9a^2-6ab+4b^2$",
+      "$9a^2-12ab-4b^2$",
+      "$9a^2-12ab+4b^2$"
+     ],
+     "answer": 3,
+     "explain": "$2\\cdot 3a\\cdot 2b=12ab$, oxirgi kvadrat har doim musbat."
+    },
+    {
+     "prompt": "To'la kvadratga keltiring: $16x^2-40x+25$",
+     "options": [
+      "$(4x-5)^2$",
+      "$(4x-25)^2$",
+      "$(4x+5)^2$",
+      "$(8x-5)^2$"
+     ],
+     "answer": 0,
+     "explain": "$16x^2=(4x)^2$, $25=5^2$, $2\\cdot 4x\\cdot 5=40x$."
+    },
+    {
+     "prompt": "Hisoblang: $103^2$",
+     "options": [
+      "$10\\,009$",
+      "$10\\,309$",
+      "$10\\,609$",
+      "$10\\,906$"
+     ],
+     "answer": 2,
+     "explain": "$(100+3)^2=10\\,000+600+9=10\\,609$."
+    },
+    {
+     "prompt": "Soddalashtiring: $(x+3)^2-(x-3)^2$",
+     "options": [
+      "$0$",
+      "$6x$",
+      "$12x$",
+      "$12x+18$"
+     ],
+     "answer": 2,
+     "explain": "$x^2+6x+9-(x^2-6x+9)=12x$."
+    },
+    {
+     "prompt": "$a-b=4$, $ab=5$ bo'lsa, $a^2+b^2$ ni toping.",
+     "options": [
+      "$6$",
+      "$26$",
+      "$16$",
+      "$21$"
+     ],
+     "answer": 1,
+     "explain": "$a^2+b^2=(a-b)^2+2ab$, demak $16+10=26$."
+    },
+    {
+     "prompt": "$x+\\frac{1}{x}=5$ bo'lsa, $x^2+\\frac{1}{x^2}$ ni toping.",
+     "options": [
+      "$23$",
+      "$10$",
+      "$25$",
+      "$27$"
+     ],
+     "answer": 0,
+     "explain": "Ikkala tomonni kvadratga ko'taramiz: $x^2+2+\\frac{1}{x^2}=25$. Demak $25-2=23$."
+    },
+    {
+     "prompt": "Hisoblang: $37^2+2\\cdot 37\\cdot 63+63^2$",
+     "options": [
+      "$1000$",
+      "$10\\,000$",
+      "$5338$",
+      "$9000$"
+     ],
+     "answer": 1,
+     "explain": "$(37+63)^2=100^2=10\\,000$."
+    },
+    {
+     "prompt": "$c$ ning qanday qiymatida $x^2-14x+c$ to'la kvadrat bo'ladi?",
+     "options": [
+      "$7$",
+      "$14$",
+      "$196$",
+      "$49$"
+     ],
+     "answer": 3,
+     "explain": "$14x=2\\cdot x\\cdot 7$, demak $c=7^2$, $c=49$: $x^2-14x+49=(x-7)^2$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $(x-2)^2=x^2-20$",
+     "options": [
+      "$-6$",
+      "$4$",
+      "$6$",
+      "$5$"
+     ],
+     "answer": 2,
+     "explain": "$x^2-4x+4=x^2-20$, $-4x=-24$, $x=6$."
+    }
+   ]
+  },
+  {
+   "id": "math-17",
+   "n": 17,
+   "title": "Yig'indi va ayirmaning kubi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Formulalar"
+    },
+    {
+     "t": "f",
+     "x": "(a+b)^3=a^3+3a^2b+3ab^2+b^3"
+    },
+    {
+     "t": "f",
+     "x": "(a-b)^3=a^3-3a^2b+3ab^2-b^3"
+    },
+    {
+     "t": "p",
+     "x": "Koeffitsiyentlar: $1, 3, 3, 1$. $a$ ning ko'rsatkichi $3$ dan $0$ gacha kamayadi, $b$ niki $0$ dan $3$ gacha oshadi. Ayirmada ishoralar navbatma-navbat almashadi: $+$, $-$, $+$, $-$."
+    },
+    {
+     "t": "w",
+     "x": "$(a+b)^3$ ni $a^3+b^3$ deb yozmang: $(1+2)^3=27$, $1^3+2^3=9$."
+    },
+    {
+     "t": "h",
+     "x": "Qulay ko'rinish"
+    },
+    {
+     "t": "p",
+     "x": "Yig'indi va ko'paytma ma'lum bo'lganda quyidagi shakl qo'l keladi:"
+    },
+    {
+     "t": "f",
+     "x": "a^3+b^3=(a+b)^3-3ab(a+b)"
+    },
+    {
+     "t": "f",
+     "x": "a^3-b^3=(a-b)^3+3ab(a-b)"
+    },
+    {
+     "t": "f",
+     "x": "x^3+\\frac{1}{x^3}=\\left(x+\\frac{1}{x}\\right)^3-3\\left(x+\\frac{1}{x}\\right)"
+    },
+    {
+     "t": "h",
+     "x": "Teskari o'qish"
+    },
+    {
+     "t": "p",
+     "x": "To'rthadda birinchi va oxirgi hadlar kub bo'lsa, o'rta hadlarni tekshiring: $x^3-6x^2+12x-8=(x-2)^3$, chunki $3\\cdot x^2\\cdot 2=6x^2$ va $3\\cdot x\\cdot 4=12x$."
+    },
+    {
+     "t": "h",
+     "x": "Yodda tuting"
+    },
+    {
+     "t": "p",
+     "x": "$2^3=8$, $3^3=27$, $4^3=64$, $5^3=125$, $6^3=216$, $7^3=343$, $8^3=512$, $9^3=729$, $10^3=1000$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Kubga ko'taring: $(x+2)^3$",
+     "steps": [
+      "$3\\cdot x^2\\cdot 2=6x^2$, $3\\cdot x\\cdot 4=12x$, $2^3=8$.",
+      "$(x+2)^3=x^3+6x^2+12x+8$."
+     ],
+     "answer": "$x^3+6x^2+12x+8$"
+    },
+    {
+     "prompt": "Kubga ko'taring: $(2a-b)^3$",
+     "steps": [
+      "$(2a)^3=8a^3$, $3\\cdot(2a)^2\\cdot b=12a^2b$, $3\\cdot 2a\\cdot b^2=6ab^2$.",
+      "$(2a-b)^3=8a^3-12a^2b+6ab^2-b^3$."
+     ],
+     "answer": "$8a^3-12a^2b+6ab^2-b^3$"
+    },
+    {
+     "prompt": "$a+b=5$, $ab=6$ bo'lsa, $a^3+b^3$ ni toping.",
+     "steps": [
+      "$a^3+b^3=(a+b)^3-3ab(a+b)$.",
+      "$5^3-3\\cdot 6\\cdot 5=125-90=35$."
+     ],
+     "answer": "$35$"
+    },
+    {
+     "prompt": "Hisoblang: $11^3$",
+     "steps": [
+      "$11^3=(10+1)^3=1000+3\\cdot 100+3\\cdot 10+1$.",
+      "$1000+300+30+1=1331$."
+     ],
+     "answer": "$1331$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Kubga ko'taring: $(x-1)^3$",
+     "options": [
+      "$x^3-3x^2+3x-1$",
+      "$x^3-1$",
+      "$x^3-3x^2-3x-1$",
+      "$x^3+3x^2-3x-1$"
+     ],
+     "answer": 0,
+     "explain": "Ishoralar navbat bilan almashadi: $+$, $-$, $+$, $-$."
+    },
+    {
+     "prompt": "Kubga ko'taring: $(a+3)^3$",
+     "options": [
+      "$a^3+27$",
+      "$a^3+3a^2+9a+27$",
+      "$a^3+9a^2+27a+27$",
+      "$a^3+9a^2+9a+27$"
+     ],
+     "answer": 2,
+     "explain": "$3\\cdot a^2\\cdot 3=9a^2$, $3\\cdot a\\cdot 9=27a$, $3^3=27$."
+    },
+    {
+     "prompt": "$(3x-2)^3$ yoyilmasida $x^2$ ning koeffitsiyentini toping.",
+     "options": [
+      "$-54$",
+      "$-27$",
+      "$-18$",
+      "$54$"
+     ],
+     "answer": 0,
+     "explain": "$-3\\cdot(3x)^2\\cdot 2=-54x^2$."
+    },
+    {
+     "prompt": "To'la kubga keltiring: $8x^3+12x^2+6x+1$",
+     "options": [
+      "$(2x-1)^3$",
+      "$(4x+1)^3$",
+      "$(2x+1)^3$",
+      "$(8x+1)^3$"
+     ],
+     "answer": 2,
+     "explain": "$8x^3=(2x)^3$, $3\\cdot(2x)^2\\cdot 1=12x^2$, $3\\cdot 2x\\cdot 1=6x$."
+    },
+    {
+     "prompt": "Hisoblang: $19^3$",
+     "options": [
+      "$6589$",
+      "$6959$",
+      "$7859$",
+      "$6859$"
+     ],
+     "answer": 3,
+     "explain": "$(20-1)^3=8000-1200+60-1=6859$."
+    },
+    {
+     "prompt": "$a-b=2$, $ab=3$ bo'lsa, $a^3-b^3$ ni toping.",
+     "options": [
+      "$-10$",
+      "$8$",
+      "$14$",
+      "$26$"
+     ],
+     "answer": 3,
+     "explain": "$a^3-b^3=(a-b)^3+3ab(a-b)$, demak $8+3\\cdot 3\\cdot 2=26$."
+    },
+    {
+     "prompt": "Soddalashtiring: $(x+1)^3-(x-1)^3$",
+     "options": [
+      "$2$",
+      "$6x^2+2$",
+      "$6x^2$",
+      "$6x^2+6x+2$"
+     ],
+     "answer": 1,
+     "explain": "$x^3+3x^2+3x+1-(x^3-3x^2+3x-1)=6x^2+2$."
+    },
+    {
+     "prompt": "$x+\\frac{1}{x}=3$ bo'lsa, $x^3+\\frac{1}{x^3}$ ni toping.",
+     "options": [
+      "$9$",
+      "$24$",
+      "$27$",
+      "$18$"
+     ],
+     "answer": 3,
+     "explain": "$3^3-3\\cdot 3=27-9=18$."
+    },
+    {
+     "prompt": "$x=9$ bo'lganda $x^3+3x^2+3x+1$ ning qiymatini toping.",
+     "options": [
+      "$729$",
+      "$1000$",
+      "$900$",
+      "$1001$"
+     ],
+     "answer": 1,
+     "explain": "$x^3+3x^2+3x+1=(x+1)^3$, demak $10^3=1000$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $(x+2)^3=x^3+6x^2+32$",
+     "options": [
+      "$-2$",
+      "$3$",
+      "$2$",
+      "$4$"
+     ],
+     "answer": 2,
+     "explain": "$x^3+6x^2+12x+8=x^3+6x^2+32$, $12x=24$, $x=2$."
+    }
+   ]
+  },
+  {
+   "id": "math-18",
+   "n": 18,
+   "title": "Kvadratlar ayirmasi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Formula"
+    },
+    {
+     "t": "f",
+     "x": "a^2-b^2=(a-b)(a+b)"
+    },
+    {
+     "t": "p",
+     "x": "Isboti oddiy: $(a-b)(a+b)=a^2+ab-ab-b^2=a^2-b^2$ — o'rta hadlar qisqaradi."
+    },
+    {
+     "t": "p",
+     "x": "Formulani ikki tomonga ham qo'llaymiz: chapdan o'ngga — ko'paytuvchilarga ajratish, o'ngdan chapga — tez ko'paytirish."
+    },
+    {
+     "t": "l",
+     "items": [
+      "$x^2-49=(x-7)(x+7)$",
+      "$9a^2-4b^2=(3a)^2-(2b)^2=(3a-2b)(3a+2b)$",
+      "$x^4-1=(x^2-1)(x^2+1)=(x-1)(x+1)(x^2+1)$"
+     ]
+    },
+    {
+     "t": "w",
+     "x": "$a^2+b^2$ — kvadratlar **yig'indisi** — bunday ajralmaydi. $(a-b)^2$ bilan $a^2-b^2$ ni ham adashtirmang: $(5-3)^2=4$, $5^2-3^2=16$."
+    },
+    {
+     "t": "h",
+     "x": "Tez hisoblash"
+    },
+    {
+     "t": "l",
+     "items": [
+      "$87^2-13^2=(87-13)\\cdot(87+13)=74\\cdot 100=7400$",
+      "$52\\cdot 48=(50+2)\\cdot(50-2)=50^2-2^2=2496$"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Tenglamada"
+    },
+    {
+     "t": "p",
+     "x": "$x^2=a^2$ tenglama $(x-a)(x+a)=0$ ga teng kuchli, shuning uchun ikkita ildizi bor: $x=a$ va $x=-a$. Manfiy ildizni unutmang!"
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $25x^2-9y^2$",
+     "steps": [
+      "$25x^2-9y^2=(5x)^2-(3y)^2$.",
+      "$(5x)^2-(3y)^2=(5x-3y)(5x+3y)$."
+     ],
+     "answer": "$(5x-3y)(5x+3y)$"
+    },
+    {
+     "prompt": "Hisoblang: $64^2-36^2$",
+     "steps": [
+      "$64^2-36^2=(64-36)\\cdot(64+36)$.",
+      "$28\\cdot 100=2800$."
+     ],
+     "answer": "$2800$"
+    },
+    {
+     "prompt": "Hisoblang: $71\\cdot 69$",
+     "steps": [
+      "$71\\cdot 69=(70+1)\\cdot(70-1)$.",
+      "$70^2-1^2=4900-1=4899$."
+     ],
+     "answer": "$4899$"
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $(x+4)^2-9$",
+     "steps": [
+      "$9=3^2$, demak $(x+4)^2-3^2=(x+4-3)(x+4+3)$.",
+      "$(x+4-3)(x+4+3)=(x+1)(x+7)$."
+     ],
+     "answer": "$(x+1)(x+7)$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $x^2-64$",
+     "options": [
+      "$(x-4)(x+16)$",
+      "$(x-8)(x+8)$",
+      "$(x-8)^2$",
+      "$(x-32)(x+32)$"
+     ],
+     "answer": 1,
+     "explain": "$64=8^2$: $x^2-8^2=(x-8)(x+8)$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $49a^2-16b^2$",
+     "options": [
+      "$(7a-4b)^2$",
+      "$(7a-8b)(7a+8b)$",
+      "$(49a-16b)(a+b)$",
+      "$(7a-4b)(7a+4b)$"
+     ],
+     "answer": 3,
+     "explain": "$(7a)^2-(4b)^2=(7a-4b)(7a+4b)$."
+    },
+    {
+     "prompt": "Hisoblang: $76^2-24^2$",
+     "options": [
+      "$2704$",
+      "$5000$",
+      "$5200$",
+      "$5776$"
+     ],
+     "answer": 2,
+     "explain": "$(76-24)\\cdot(76+24)=52\\cdot 100=5200$."
+    },
+    {
+     "prompt": "Hisoblang: $103\\cdot 97$",
+     "options": [
+      "$9981$",
+      "$9991$",
+      "$9999$",
+      "$10\\,009$"
+     ],
+     "answer": 1,
+     "explain": "$(100+3)\\cdot(100-3)=10\\,000-9=9991$."
+    },
+    {
+     "prompt": "Ko'paytiring: $(3x-5)(3x+5)$",
+     "options": [
+      "$3x^2-25$",
+      "$9x^2-30x+25$",
+      "$9x^2-25$",
+      "$9x^2+25$"
+     ],
+     "answer": 2,
+     "explain": "$(3x)^2-5^2=9x^2-25$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{58^2-42^2}{200}$",
+     "options": [
+      "$8$",
+      "$4$",
+      "$16$",
+      "$80$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{(58-42)\\cdot(58+42)}{200}=\\frac{16\\cdot 100}{200}=8$."
+    },
+    {
+     "prompt": "$x^2=81$ tenglamaning ildizlarini toping.",
+     "options": [
+      "$0$ va $9$",
+      "$-81$ va $81$",
+      "Faqat $9$",
+      "$-9$ va $9$"
+     ],
+     "answer": 3,
+     "explain": "$(x-9)(x+9)=0$: $x=9$ yoki $x=-9$."
+    },
+    {
+     "prompt": "$a^2-b^2=45$, $a+b=9$ bo'lsa, $a-b$ ni toping.",
+     "options": [
+      "$4$",
+      "$6$",
+      "$5$",
+      "$36$"
+     ],
+     "answer": 2,
+     "explain": "$(a-b)\\cdot 9=45$, demak $45:9=5$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $x^4-16$",
+     "options": [
+      "$(x-2)^2(x+2)^2$",
+      "$(x-4)(x+4)(x^2+1)$",
+      "$(x^2-8)(x^2+8)$",
+      "$(x-2)(x+2)(x^2+4)$"
+     ],
+     "answer": 3,
+     "explain": "$(x^2-4)(x^2+4)=(x-2)(x+2)(x^2+4)$."
+    },
+    {
+     "prompt": "Soddalashtiring: $(x-3)^2-(x+3)(x-3)$",
+     "options": [
+      "$-6x+18$",
+      "$-6x$",
+      "$-6x-18$",
+      "$6x+18$"
+     ],
+     "answer": 0,
+     "explain": "$x^2-6x+9-(x^2-9)=-6x+18$."
+    }
+   ]
+  },
+  {
+   "id": "math-19",
+   "n": 19,
+   "title": "Kublarning yig'indisi va ayirmasi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Formulalar"
+    },
+    {
+     "t": "f",
+     "x": "a^3+b^3=(a+b)(a^2-ab+b^2)"
+    },
+    {
+     "t": "f",
+     "x": "a^3-b^3=(a-b)(a^2+ab+b^2)"
+    },
+    {
+     "t": "p",
+     "x": "Ikkinchi qavsdagi $a^2-ab+b^2$ va $a^2+ab+b^2$ ifodalar **chala kvadrat** deyiladi: ularda $2ab$ emas, $ab$ turadi."
+    },
+    {
+     "t": "h",
+     "x": "Ishoralarni eslab qolish"
+    },
+    {
+     "t": "p",
+     "x": "Birinchi qavsdagi ishora **kublar orasidagi** ishora bilan bir xil, ikkinchi qavsdagi o'rta had ishorasi esa **teskari**, oxirgisi doim musbat."
+    },
+    {
+     "t": "w",
+     "x": "$a^3-b^3$ va $(a-b)^3$ — turli ifodalar: $3^3-1^3=26$, $(3-1)^3=8$. Ikkinchi qavsga $2ab$ yozish ham ko'p uchraydigan xato."
+    },
+    {
+     "t": "h",
+     "x": "Qo'llanishi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Ko'paytuvchilarga ajratish: $x^3-64=(x-4)(x^2+4x+16)$.",
+      "Tez ko'paytirish: $(x+2)(x^2-2x+4)=x^3+8$.",
+      "Kasrni qisqartirish: $\\frac{x^3-1}{x-1}=x^2+x+1$.",
+      "Bo'linish: $a^3+b^3$ soni $a+b$ ga, $a^3-b^3$ esa $a-b$ ga bo'linadi."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $x^3+27$",
+     "steps": [
+      "$27=3^3$.",
+      "$x^3+3^3=(x+3)(x^2-3x+9)$."
+     ],
+     "answer": "$(x+3)(x^2-3x+9)$"
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $8a^3-125$",
+     "steps": [
+      "$8a^3-125=(2a)^3-5^3$.",
+      "$(2a)^3-5^3=(2a-5)(4a^2+10a+25)$."
+     ],
+     "answer": "$(2a-5)(4a^2+10a+25)$"
+    },
+    {
+     "prompt": "Ko'paytiring: $(x-4)(x^2+4x+16)$",
+     "steps": [
+      "Ikkinchi qavs — $x$ va $4$ ning chala kvadrati: $x^2+x\\cdot 4+4^2$.",
+      "$(x-4)(x^2+4x+16)=x^3-64$."
+     ],
+     "answer": "$x^3-64$"
+    },
+    {
+     "prompt": "Soddalashtiring: $\\frac{a^3-b^3}{a-b}-ab$",
+     "steps": [
+      "$\\frac{a^3-b^3}{a-b}=a^2+ab+b^2$.",
+      "$a^2+ab+b^2-ab=a^2+b^2$."
+     ],
+     "answer": "$a^2+b^2$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $a^3-8$",
+     "options": [
+      "$(a-2)(a^2-2a+4)$",
+      "$(a-2)(a^2+4a+4)$",
+      "$(a-2)^3$",
+      "$(a-2)(a^2+2a+4)$"
+     ],
+     "answer": 3,
+     "explain": "$8=2^3$: $a^3-2^3=(a-2)(a^2+2a+4)$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $64x^3+1$",
+     "options": [
+      "$(4x-1)(16x^2+4x+1)$",
+      "$(4x+1)(16x^2-4x+1)$",
+      "$(4x+1)(16x^2+4x+1)$",
+      "$(4x+1)^3$"
+     ],
+     "answer": 1,
+     "explain": "$(4x)^3+1^3=(4x+1)(16x^2-4x+1)$."
+    },
+    {
+     "prompt": "Ko'paytiring: $(y+5)(y^2-5y+25)$",
+     "options": [
+      "$y^3+125$",
+      "$y^3-125$",
+      "$y^3+25$",
+      "$y^3+15y^2+125$"
+     ],
+     "answer": 0,
+     "explain": "Kublar yig'indisi: $y^3+5^3=y^3+125$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{15^3+5^3}{20}-75$",
+     "options": [
+      "$50$",
+      "$100$",
+      "$175$",
+      "$200$"
+     ],
+     "answer": 1,
+     "explain": "$15+5=20$, demak kasr $15^2-15\\cdot 5+5^2=175$ ga teng. $175-75=100$."
+    },
+    {
+     "prompt": "$a-b=3$, $a^2+ab+b^2=39$ bo'lsa, $a^3-b^3$ ni toping.",
+     "options": [
+      "$13$",
+      "$36$",
+      "$42$",
+      "$117$"
+     ],
+     "answer": 3,
+     "explain": "$a^3-b^3=(a-b)(a^2+ab+b^2)$, demak $3\\cdot 39=117$."
+    },
+    {
+     "prompt": "Soddalashtiring: $(x-1)(x^2+x+1)-x^3$",
+     "options": [
+      "$0$",
+      "$1$",
+      "$x-1$",
+      "$-1$"
+     ],
+     "answer": 3,
+     "explain": "$x^3-1-x^3=-1$."
+    },
+    {
+     "prompt": "Tenglamani yeching: $(x+2)(x^2-2x+4)=x^3+4x$",
+     "options": [
+      "$2$",
+      "$-2$",
+      "$4$",
+      "$8$"
+     ],
+     "answer": 0,
+     "explain": "$x^3+8=x^3+4x$, $4x=8$, $x=2$."
+    },
+    {
+     "prompt": "Kasrni qisqartiring: $\\frac{x^3+8}{x+2}$",
+     "options": [
+      "$x^2+4$",
+      "$x^2-4x+4$",
+      "$x^2-2x+4$",
+      "$x^2+2x+4$"
+     ],
+     "answer": 2,
+     "explain": "$x^3+8=(x+2)(x^2-2x+4)$, $x+2$ qisqaradi."
+    },
+    {
+     "prompt": "$13^3+7^3$ soni quyidagilardan qaysi biriga qoldiqsiz bo'linadi?",
+     "options": [
+      "$20$",
+      "$6$",
+      "$7$",
+      "$13$"
+     ],
+     "answer": 0,
+     "explain": "$13^3+7^3$ soni $13+7=20$ ga bo'linadi."
+    },
+    {
+     "prompt": "$x-y=2$, $xy=15$ bo'lsa, $x^3-y^3$ ni toping.",
+     "options": [
+      "$8$",
+      "$38$",
+      "$98$",
+      "$62$"
+     ],
+     "answer": 2,
+     "explain": "$x^2+xy+y^2=(x-y)^2+3xy$, demak $4+45=49$. $2\\cdot 49=98$."
+    }
+   ]
+  },
+  {
+   "id": "math-20",
+   "n": 20,
+   "title": "Butun ifodalarni shakl almashtirish",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Qisqa ko'paytirish formulalari — hammasi birga"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Nomi",
+      "Formula"
+     ],
+     "rows": [
+      [
+       "Yig'indi kvadrati",
+       "$(a+b)^2=a^2+2ab+b^2$"
+      ],
+      [
+       "Ayirma kvadrati",
+       "$(a-b)^2=a^2-2ab+b^2$"
+      ],
+      [
+       "Kvadratlar ayirmasi",
+       "$a^2-b^2=(a-b)(a+b)$"
+      ],
+      [
+       "Yig'indi kubi",
+       "$(a+b)^3=a^3+3a^2b+3ab^2+b^3$"
+      ],
+      [
+       "Ayirma kubi",
+       "$(a-b)^3=a^3-3a^2b+3ab^2-b^3$"
+      ],
+      [
+       "Kublar yig'indisi",
+       "$a^3+b^3=(a+b)(a^2-ab+b^2)$"
+      ],
+      [
+       "Kublar ayirmasi",
+       "$a^3-b^3=(a-b)(a^2+ab+b^2)$"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Ko'paytuvchilarga ajratish tartibi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "**Avval** umumiy ko'paytuvchini qavsdan chiqaring.",
+      "Qolgan ifoda formulaga tushadimi, tekshiring ($2$ ta had — ayirma yoki kublar, $3$ ta had — to'la kvadrat).",
+      "$4$ va undan ko'p had bo'lsa, guruhlang.",
+      "Har bir qavsni yana ajratib bo'lmasligiga ishonch hosil qiling."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "To'la kvadrat ajratish"
+    },
+    {
+     "t": "p",
+     "x": "$x^2+px$ ga $\\left(\\frac{p}{2}\\right)^2$ ni qo'shib ayiramiz: $x^2+6x+5=x^2+6x+9-4=(x+3)^2-4$."
+    },
+    {
+     "t": "p",
+     "x": "Bu usul ifodaning **eng kichik qiymatini** ham beradi: kvadrat manfiy bo'lmaydi, shuning uchun $(x+3)^2-4$ ning eng kichik qiymati $-4$ (bunda $x=-3$)."
+    },
+    {
+     "t": "h",
+     "x": "Kvadratlar yig'indisi nolga teng bo'lsa"
+    },
+    {
+     "t": "p",
+     "x": "$A^2+B^2=0$ faqat $A=0$ va $B=0$ bo'lgandagina bajariladi — DTMda tez-tez uchraydigan usul."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $3x^3-12x$",
+     "steps": [
+      "Umumiy ko'paytuvchi: $3x^3-12x=3x(x^2-4)$.",
+      "Kvadratlar ayirmasi: $3x(x^2-4)=3x(x-2)(x+2)$."
+     ],
+     "answer": "$3x(x-2)(x+2)$"
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $x^2-2xy+y^2-9$",
+     "steps": [
+      "Birinchi uchta had — to'la kvadrat: $(x-y)^2-9$.",
+      "$(x-y)^2-3^2=(x-y-3)(x-y+3)$."
+     ],
+     "answer": "$(x-y-3)(x-y+3)$"
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $x^2+6x+5$",
+     "steps": [
+      "To'la kvadrat ajratamiz: $x^2+6x+5=(x+3)^2-4$.",
+      "$(x+3)^2-2^2=(x+3-2)(x+3+2)=(x+1)(x+5)$."
+     ],
+     "answer": "$(x+1)(x+5)$"
+    },
+    {
+     "prompt": "$x^2-8x+21$ ifodaning eng kichik qiymatini toping.",
+     "steps": [
+      "$x^2-8x+21=x^2-8x+16+5=(x-4)^2+5$.",
+      "Kvadratning eng kichik qiymati $0$ ($x=4$ da), demak ifodaniki $5$."
+     ],
+     "answer": "$5$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $5a^2-45$",
+     "options": [
+      "$5(a-3)^2$",
+      "$5(a-9)(a+9)$",
+      "$5(a-3)(a+3)$",
+      "$(5a-9)(a+5)$"
+     ],
+     "answer": 2,
+     "explain": "$5(a^2-9)=5(a-3)(a+3)$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $2x^2+12x+18$",
+     "options": [
+      "$2(x-3)^2$",
+      "$2(x+9)^2$",
+      "$(2x+3)^2$",
+      "$2(x+3)^2$"
+     ],
+     "answer": 3,
+     "explain": "$2(x^2+6x+9)=2(x+3)^2$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $a^2-b^2+2a+2b$",
+     "options": [
+      "$(a-b)(a+b+2)$",
+      "$(a+b)(a-b-2)$",
+      "$(a+b)(a+b+2)$",
+      "$(a+b)(a-b+2)$"
+     ],
+     "answer": 3,
+     "explain": "$(a-b)(a+b)+2(a+b)=(a+b)(a-b+2)$."
+    },
+    {
+     "prompt": "Soddalashtiring: $(x+2)^2-(x-1)(x+1)$",
+     "options": [
+      "$4x+5$",
+      "$2x+5$",
+      "$4x+3$",
+      "$5$"
+     ],
+     "answer": 0,
+     "explain": "$x^2+4x+4-(x^2-1)=4x+5$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $x^2-10x+16$",
+     "options": [
+      "$(x-1)(x-16)$",
+      "$(x-4)^2$",
+      "$(x+2)(x+8)$",
+      "$(x-2)(x-8)$"
+     ],
+     "answer": 3,
+     "explain": "$(x-5)^2-9=(x-5-3)(x-5+3)=(x-8)(x-2)$."
+    },
+    {
+     "prompt": "$x^2+4x+9$ ifodaning eng kichik qiymatini toping.",
+     "options": [
+      "$-2$",
+      "$5$",
+      "$9$",
+      "$13$"
+     ],
+     "answer": 1,
+     "explain": "$x^2+4x+9=(x+2)^2+5$. Kvadrat $0$ bo'lganda qiymat $5$."
+    },
+    {
+     "prompt": "Ko'paytuvchilarga ajrating: $x^3-x^2-9x+9$",
+     "options": [
+      "$(x-1)(x-3)^2$",
+      "$(x-1)(x+1)(x-9)$",
+      "$(x-1)(x-3)(x+3)$",
+      "$(x+1)(x-3)(x+3)$"
+     ],
+     "answer": 2,
+     "explain": "$x^2(x-1)-9(x-1)=(x-1)(x^2-9)=(x-1)(x-3)(x+3)$."
+    },
+    {
+     "prompt": "$a+b=7$, $ab=12$ bo'lsa, $(a-b)^2$ ni toping.",
+     "options": [
+      "$7$",
+      "$25$",
+      "$1$",
+      "$37$"
+     ],
+     "answer": 2,
+     "explain": "$(a-b)^2=(a+b)^2-4ab$, demak $49-48=1$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{6{,}5^2-3{,}5^2}{2\\cdot 1{,}5}$",
+     "options": [
+      "$1$",
+      "$10$",
+      "$3$",
+      "$30$"
+     ],
+     "answer": 1,
+     "explain": "Surat: $(6{,}5-3{,}5)\\cdot(6{,}5+3{,}5)=3\\cdot 10=30$. Maxraj: $2\\cdot 1{,}5=3$. $30:3=10$."
+    },
+    {
+     "prompt": "$x^2+y^2-6x+4y+13=0$ bo'lsa, $x+y$ ni toping.",
+     "options": [
+      "$1$",
+      "$-5$",
+      "$-1$",
+      "$5$"
+     ],
+     "answer": 0,
+     "explain": "$(x-3)^2+(y+2)^2=0$, demak $x=3$, $y=-2$. $3+(-2)=1$."
+    }
+   ]
   }
  ]
 }

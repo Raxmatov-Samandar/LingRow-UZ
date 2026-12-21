@@ -14,7 +14,7 @@ import { AppShell } from '@/components/layout/AppShell'
 import { Topbar } from '@/components/layout/Topbar'
 import { useHistorySchool } from '@/store/historySchool'
 import { useMathLessons } from '@/store/mathLessons'
-import { MATH_PLANNED, MATH_SECTION_1, MATH_TOPICS, mathTopic } from '@/data/dtm/math'
+import { MATH_PLANNED, MATH_TOPICS } from '@/data/dtm/math'
 import { READY_BOOKS, bookTopics, passedOf } from '@/data/dtm/school'
 
 interface Topic { titleKey: string; descKey: string; count: number; to?: string }
@@ -110,7 +110,7 @@ export function DtmMath() {
   )
 }
 
-/** Mavzular ro'yxati: tayyor darslar ochiladi, qolganlari "tez orada". */
+/** Tayyor mavzular ro'yxati va har birining eng yaxshi natijasi. */
 function MathTopics() {
   const { t } = useTranslation()
   const results = useMathLessons(s => s.results)
@@ -123,25 +123,17 @@ function MathTopics() {
         </span>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5">
-        {MATH_SECTION_1.map((title, i) => {
-          const topic = mathTopic(i + 1)
-          const best = topic && results[topic.id]
-          const body = (
-            <>
-              <span className="grid place-items-center w-8 h-8 shrink-0 rounded-lg bg-white/[0.06] text-[13px] font-bold text-cosmic-mint">{i + 1}</span>
-              <span className="flex-1 text-[13px] leading-snug text-slate-100">{title}</span>
+        {MATH_TOPICS.map(topic => {
+          const best = results[topic.id]
+          return (
+            <Link key={topic.id} to={`/dtm/math/${topic.n}`}
+                  className="glass-panel flex items-center gap-3 p-3 hover:bg-white/[0.08] active:scale-[0.99] transition">
+              <span className="grid place-items-center w-8 h-8 shrink-0 rounded-lg bg-white/[0.06] text-[13px] font-bold text-cosmic-mint">{topic.n}</span>
+              <span className="flex-1 text-[13px] leading-snug text-slate-100">{topic.title}</span>
               <span className={`shrink-0 text-[11px] font-semibold ${passedOf(best) ? 'text-cosmic-mint' : 'text-slate-400'}`}>
-                {!topic ? t('dtm.history.school.soon')
-                  : best ? `${best.correct}/${best.total}`
-                  : t('dtm.history.school.questionsN', { n: topic.questions.length })}
+                {best ? `${best.correct}/${best.total}` : t('dtm.history.school.questionsN', { n: topic.questions.length })}
               </span>
-            </>
-          )
-          return topic ? (
-            <Link key={i} to={`/dtm/math/${topic.n}`}
-                  className="glass-panel flex items-center gap-3 p-3 hover:bg-white/[0.08] active:scale-[0.99] transition">{body}</Link>
-          ) : (
-            <div key={i} className="glass-panel flex items-center gap-3 p-3 opacity-50">{body}</div>
+            </Link>
           )
         })}
       </div>

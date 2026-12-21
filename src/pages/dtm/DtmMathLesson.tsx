@@ -151,7 +151,7 @@ function Block({ b }: { b: MathBlock }) {
     )
     case 'tb': return (
       <div className="my-3 overflow-x-auto rounded-xl border border-slate-300 bg-white/60">
-        <table className="w-full text-left text-[14px] leading-6 [&_.katex]:whitespace-nowrap">
+        <table className="w-full text-left text-[14px] leading-6 [&_td:not(:last-child)_.katex]:whitespace-nowrap">
           <thead>
             <tr className="border-b border-slate-300 text-[12px] text-slate-600">
               {b.head.map(h => <th key={h} className="px-3 py-2 font-semibold">{h}</th>)}
@@ -191,13 +191,15 @@ function QuestionCard({ num, q, value, submitted, onChange }: {
   const { t } = useTranslation()
   const right = submitted && value === q.answer
   const wrong = submitted && !right
+  // Uzun ifodali variantlar tor ustunda ikki qatorli to'rga sig'maydi.
+  const long = q.options.some(x => x.replace(/\\[a-z]+|[${}\\]/g, '').length > 8)
   return (
     <div className={`rounded-xl p-3.5 border transition
                      ${right ? 'border-emerald-500/60 bg-emerald-500/10' : wrong ? 'border-rose-500/60 bg-rose-500/10' : 'border-slate-300 bg-white/60'}`}>
       <div className="mb-2.5 text-[15px] leading-8 text-slate-800">
         <b className="text-slate-900 mr-2">{num}.</b><MathText>{q.prompt}</MathText>
       </div>
-      <div className="grid grid-cols-2 gap-1.5">
+      <div className={`grid gap-1.5 ${long ? 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 min-[1440px]:grid-cols-2' : 'grid-cols-2'}`}>
         {q.options.map((o, i) => (
           <button key={i} type="button" disabled={submitted} onClick={() => onChange(i)} aria-pressed={value === i}
                   className={`flex items-center gap-2 text-left rounded-lg px-3 py-2 text-[14.5px] border transition disabled:cursor-default

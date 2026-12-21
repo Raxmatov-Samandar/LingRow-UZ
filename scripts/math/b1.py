@@ -1,5 +1,5 @@
 # 1-bo'lim. Mavzular tartibi "Usmonov matematika" mundarijasidan; matn, misol va testlar LingRow uchun yozilgan.
-# Formulalar $...$ ichida (LaTeX): bo'lish — ":", aralash son — 2\frac{1}{3}, minglik — 45\,000, o'nli vergul — 2{,}5.
+# Formulalar $...$ ichida ("=" va "==" farqi — mathlib.py da) (LaTeX): bo'lish — ":", aralash son — 2\frac{1}{3}, minglik — 45\,000, o'nli vergul — 2{,}5.
 # Test: Q(savol, to'g'ri javob, [3 ta noto'g'ri], yechim, tekshiruv). Tekshiruv — javobni mustaqil hisoblaydigan funksiya.
 from fractions import Fraction as F
 from math import gcd, lcm
@@ -13,10 +13,10 @@ T1 = topic(1, "Natural sonlar ustida arifmetik amallar", [
   P("Sanashda ishlatiladigan $1, 2, 3, 4, \\ldots$ sonlari **natural sonlar** deyiladi. Eng kichik natural son — $1$, eng kattasi esa yo'q. **Nol natural son emas.**"),
   H("Amallarning tarkibiy qismlari"),
   TB(["Amal", "Yozuvi", "Noma'lumni topish"], [
-    ["Qo'shish", "$a+b=c$", "Qo'shiluvchi = yig'indi − ikkinchi qo'shiluvchi"],
-    ["Ayirish", "$a-b=c$", "Kamayuvchi: $a=c+b$. Ayiriluvchi: $b=a-c$"],
-    ["Ko'paytirish", "$a\\cdot b=c$", "Ko'paytuvchi = ko'paytma : ikkinchi ko'paytuvchi"],
-    ["Bo'lish", "$a:b=c$", "Bo'linuvchi: $a=c\\cdot b$. Bo'luvchi: $b=a:c$"],
+    ["Qo'shish", "$a+b==c$", "Qo'shiluvchi = yig'indi − ikkinchi qo'shiluvchi"],
+    ["Ayirish", "$a-b==c$", "Kamayuvchi: $a==c+b$. Ayiriluvchi: $b==a-c$"],
+    ["Ko'paytirish", "$a\\cdot b==c$", "Ko'paytuvchi = ko'paytma : ikkinchi ko'paytuvchi"],
+    ["Bo'lish", "$a:b==c$", "Bo'linuvchi: $a==c\\cdot b$. Bo'luvchi: $b==a:c$"],
   ]),
   H("Amallar tartibi"),
   L(["Avval **qavs ichidagi** amallar (ichki qavsdan tashqarisiga qarab).",
@@ -32,7 +32,7 @@ T1 = topic(1, "Natural sonlar ustida arifmetik amallar", [
   P("$a+0=a$, $a\\cdot 1=a$, $a\\cdot 0=0$, $0:a=0$ (bunda $a\\ne 0$). **Nolga bo'lish mumkin emas.**"),
   H("Qoldiqli bo'lish"),
   P("$a$ sonini $b$ ga bo'lganda bo'linma $q$, qoldiq $r$ bo'lsa:"),
-  FM("a=b\\cdot q+r, \\qquad 0\\le r<b"),
+  FM("a==b\\cdot q+r, \\qquad 0\\le r<b"),
   P("Qoldiq har doim bo'luvchidan **kichik**. Masalan, $7$ ga bo'lganda qoldiq ko'pi bilan $6$ bo'ladi."),
 ], [
   EX("Hisoblang: $48:6\\cdot 2+(35-17):9$", [
@@ -46,7 +46,7 @@ T1 = topic(1, "Natural sonlar ustida arifmetik amallar", [
      "Umumiy ko'paytuvchini qavsdan chiqaramiz: $68\\cdot 47+68\\cdot 53=68\\cdot(47+53)$.",
      "$68\\cdot 100=6800$."], "$6800$"),
   EX("Natural son $13$ ga bo'linganda bo'linma $24$, qoldiq $7$ chiqdi. Shu sonni toping.", [
-     "$a=b\\cdot q+r$ formulasiga qo'yamiz: $13\\cdot 24+7$.",
+     "$a==b\\cdot q+r$ formulasiga qo'yamiz: $13\\cdot 24+7$.",
      "$13\\cdot 24+7=312+7=319$."], "$319$"),
 ], [
   Q("Hisoblang: $36:4\\cdot 3-5$", "$22$", ["$-2$", "$4$", "$32$"],
@@ -59,7 +59,7 @@ T1 = topic(1, "Natural sonlar ustida arifmetik amallar", [
     "Qavs ichida avval bo'lish: $180:6=30$, $420-30=390$. So'ng $390:13=30$.", lambda: F(420-180//6, 13)),
   Q("Natural son $17$ ga bo'linganda bo'linma $15$, qoldiq $9$ chiqdi. Shu sonni toping.", "$264$", ["$152$", "$246$", "$255$"],
     "$17\\cdot 15+9=255+9=264$.", lambda: only(n for n in range(1, 2000) if n//17 == 15 and n % 17 == 9)),
-  Q("Tenglamani yeching: $650-x=287$", "$363$", ["$373$", "$463$", "$937$"],
+  Q("Tenglamani yeching: $650-x==287$", "$363$", ["$373$", "$463$", "$937$"],
     "Noma'lum ayiriluvchi: $650-287=363$.", lambda: only(x for x in range(2000) if 650-x == 287)),
   Q("$7$ ga bo'linganda bo'linmasi $12$ ga teng bo'ladigan eng katta natural sonni toping.", "$90$", ["$84$", "$89$", "$91$"],
     "Qoldiq eng katta bo'lishi kerak: $7$ ga bo'lganda u $6$ ga teng. $7\\cdot 12+6=90$.", lambda: max(n for n in range(1, 999) if n//7 == 12)),
@@ -93,13 +93,13 @@ T2 = topic(2, "Bo'linish alomatlari. Tub ko'paytuvchilar. EKUB va EKUK", [
   P("Faqat ikkita bo'luvchisi ($1$ va o'zi) bor son — **tub son**. Bo'luvchisi ikkitadan ko'p bo'lsa — **murakkab son**. $1$ tub ham, murakkab ham emas. $2$ — yagona juft tub son."),
   P("$50$ gacha tub sonlar: $2$, $3$, $5$, $7$, $11$, $13$, $17$, $19$, $23$, $29$, $31$, $37$, $41$, $43$, $47$."),
   H("Tub ko'paytuvchilarga ajratish va bo'luvchilar soni"),
-  P("Har bir murakkab son tub sonlar ko'paytmasi shaklida yoziladi: $360=2^3\\cdot 3^2\\cdot 5$. Agar $n=p^a\\cdot q^b\\cdot r^c$ bo'lsa ($p, q, r$ — turli tub sonlar), uning natural bo'luvchilari soni:"),
+  P("Har bir murakkab son tub sonlar ko'paytmasi shaklida yoziladi: $360=2^3\\cdot 3^2\\cdot 5$. Agar $n==p^a\\cdot q^b\\cdot r^c$ bo'lsa ($p, q, r$ — turli tub sonlar), uning natural bo'luvchilari soni:"),
   FM("(a+1)(b+1)(c+1)"),
   H("EKUB va EKUK"),
   L(["**EKUB** (eng katta umumiy bo'luvchi) — umumiy tub ko'paytuvchilarni **kichik** darajasi bilan olib ko'paytiramiz.",
      "**EKUK** (eng kichik umumiy karrali) — uchragan barcha tub ko'paytuvchilarni **katta** darajasi bilan olib ko'paytiramiz."]),
   FM("\\text{EKUB}(a,b)\\cdot \\text{EKUK}(a,b)=a\\cdot b"),
-  P("$\\text{EKUB}(a,b)=1$ bo'lsa, $a$ va $b$ **o'zaro tub** sonlar deyiladi. Masalan, $8$ va $15$ — ikkalasi ham murakkab, lekin o'zaro tub."),
+  P("$\\text{EKUB}(a,b)==1$ bo'lsa, $a$ va $b$ **o'zaro tub** sonlar deyiladi. Masalan, $8$ va $15$ — ikkalasi ham murakkab, lekin o'zaro tub."),
 ], [
   EX("$3{*}58$ soni $9$ ga bo'linishi uchun yulduzcha o'rniga qaysi raqam qo'yiladi?", [
      "Ma'lum raqamlar yig'indisi: $3+5+8=16$.",
