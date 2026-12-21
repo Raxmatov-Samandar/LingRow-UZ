@@ -32,17 +32,25 @@ const passedOf = (r?: { correct: number; total: number }) => !!r && r.correct >=
 
 // ───────────────────────── Kitoblar drawer'i ─────────────────────────
 
-function BooksDrawer({ open, onClose, bookId, topicN }: {
+function BooksDrawer({ open, onClose, bookId, topicN, onSelectBook }: {
   open: boolean
   onClose: () => void
   bookId?: string
   topicN?: number
+  /** Kitoblar sahifasida: bosilgan kitob orqadagi sahifada ham ochiladi. */
+  onSelectBook?: (id: string) => void
 }) {
   const { t } = useTranslation()
   const results = useHistorySchool(s => s.results)
   const [expanded, setExpanded] = useState<string | undefined>(bookId ?? READY_BOOKS[0]?.id)
 
+  const listRef = useRef<HTMLDivElement>(null)
+
   useEffect(() => { if (open) setExpanded(bookId ?? READY_BOOKS[0]?.id) }, [open, bookId])
+  // Ochilganda ro'yxat tanlangan kitobga suriladi (kitoblar ko'p).
+  useEffect(() => {
+    if (open) listRef.current?.querySelector('[data-current="true"]')?.scrollIntoView({ block: 'start' })
+  }, [open])
   useEffect(() => {
     if (!open) return
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose() }
@@ -72,7 +80,7 @@ function BooksDrawer({ open, onClose, bookId, topicN }: {
           </button>
         </div>
 
-        <div className="flex-1 overflow-y-auto px-3 py-3 flex flex-col gap-4">
+        <div ref={listRef} className="flex-1 overflow-y-auto px-3 py-3 flex flex-col gap-4">
           {grades.map(g => (
             <div key={g}>
               <p className="px-2 mb-1.5 text-[10px] font-bold tracking-[0.2em] text-slate-500">
@@ -81,8 +89,12 @@ function BooksDrawer({ open, onClose, bookId, topicN }: {
               <div className="flex flex-col gap-1.5">
                 {SCHOOL_BOOKS.filter(b => b.grade === g).map(b => (
                   <DrawerBook key={b.id} book={b} open={expanded === b.id} results={results}
-                              current={b.id === bookId ? topicN : undefined}
-                              onToggle={() => setExpanded(x => (x === b.id ? undefined : b.id))} onPick={onClose} />
+                              selected={b.id === bookId} current={b.id === bookId ? topicN : undefined}
+                              onToggle={() => {
+                                setExpanded(x => (x === b.id ? undefined : b.id))
+                                if (b.id !== bookId) onSelectBook?.(b.id)
+                              }}
+                              onPick={onClose} />
                 ))}
               </div>
             </div>
@@ -93,9 +105,10 @@ function BooksDrawer({ open, onClose, bookId, topicN }: {
   )
 }
 
-function DrawerBook({ book, open, current, results, onToggle, onPick }: {
+function DrawerBook({ book, open, selected, current, results, onToggle, onPick }: {
   book: SchoolBook
   open: boolean
+  selected: boolean
   current?: number
   results: Record<string, { correct: number; total: number }>
   onToggle: () => void
@@ -114,10 +127,10 @@ function DrawerBook({ book, open, current, results, onToggle, onPick }: {
   const all = bookTopics(d)
   const done = all.filter(tp => passedOf(results[tp.id])).length
   return (
-    <div className={`rounded-xl border ${open ? 'border-cosmic-mint/40 bg-white/[0.04]' : 'border-white/10'}`}>
-      <button type="button" onClick={onToggle}
+    <div data-current={selected} className={`rounded-xl border scroll-mt-9 ${open ? 'border-cosmic-mint/40 bg-white/[0.04]' : 'border-white/10'}`}>
+      <button type="button" onClick={onToggle} aria-expanded={open}
               className="w-full flex items-center gap-2 px-3 py-2.5 text-left hover:bg-white/[0.04] rounded-xl">
-        <span className="flex-1 text-sm font-semibold text-white">{book.subject}</span>
+        <span className={`flex-1 text-sm font-semibold ${selected ? 'text-cosmic-mint' : 'text-white'}`}>{book.subject}</span>
         <span className="text-[11px] text-slate-400">{t('dtm.history.school.drawerCount', { done, n: all.length, planned: book.planned })}</span>
         <ChevronDown className={`w-4 h-4 text-slate-400 transition-transform ${open ? 'rotate-180' : ''}`} />
       </button>
@@ -183,18 +196,6 @@ export function DtmHistorySchool() {
             <DrawerButton onClick={() => setDrawer(true)} />
           </div>
 
-          <div className="flex gap-2 flex-wrap">
-            {SCHOOL_BOOKS.map(b => (
-              <button key={b.id} type="button" disabled={!b.data} onClick={() => setParams({ book: b.id })}
-                      className={`rounded-xl px-3 py-1.5 text-[12px] font-semibold border transition active:scale-[0.97]
-                        ${b.id === book.id ? 'bg-cosmic-mint/20 border-cosmic-mint/60 text-cosmic-mint'
-                          : 'border-white/12 text-slate-200 hover:bg-white/[0.06]'}
-                        disabled:opacity-40 disabled:cursor-not-allowed`}>
-                {t('dtm.textbooks.grade', { n: b.grade })} · {b.subject}
-              </button>
-            ))}
-          </div>
-
           <div className="glass-panel p-5">
             <div className="flex items-start justify-between gap-3 flex-wrap">
               <div>
@@ -229,7 +230,8 @@ export function DtmHistorySchool() {
             </div>
           ))}
         </section>
-        <BooksDrawer open={drawer} onClose={() => setDrawer(false)} bookId={book.id} />
+        <BooksDrawer open={drawer} onClose={() => setDrawer(false)} bookId={book.id}
+                     onSelectBook={id => setParams({ book: id })} />
       </AppShell>
     </>
   )

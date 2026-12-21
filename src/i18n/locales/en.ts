@@ -954,7 +954,7 @@ export const en = {
     },
     textbooks: {
       title: "School textbooks",
-      sub: "Pick subject and grade, upload a PDF or paste an https link to the official source. Visible to all users on the subject page (migration 0038).",
+      sub: "Pick subject and grade, upload a PDF or paste an https link to the official source. The list is shown only here, not to users.",
       grade: "Grade {{n}}",
       titlePh: "Textbook title (e.g. History of Uzbekistan, grade 7)",
       urlPh: "or link: https://...",

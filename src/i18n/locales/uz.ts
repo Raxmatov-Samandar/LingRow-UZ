@@ -934,7 +934,7 @@ export const uz: Translation = {
     },
     textbooks: {
       title: "Maktab darsliklari",
-      sub: "Fan va sinfni tanlang, PDF yuklang yoki rasmiy manbaga https havola qo'ying. Hamma foydalanuvchilarga fan sahifasida ko'rinadi (migratsiya 0038).",
+      sub: "Fan va sinfni tanlang, PDF yuklang yoki rasmiy manbaga https havola qo'ying. Ro'yxat faqat shu yerda ko'rinadi, foydalanuvchilarga chiqarilmaydi.",
       grade: "{{n}}-sinf",
       titlePh: "Darslik nomi (masalan: O'zbekiston tarixi, 7-sinf)",
       urlPh: "yoki havola: https://...",
