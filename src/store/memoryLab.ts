@@ -6,13 +6,14 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
 export type Stage = 1 | 2 | 3 | 4 | 5 | 6;
-export const STAGE_LABELS: Record<Stage, { name: string; emoji: string; sub: string }> = {
-  1: { name: 'Exposure',    emoji: '👁',  sub: 'Meet the word' },
-  2: { name: 'Image Anchor', emoji: '🎨', sub: 'Picture it vividly' },
-  3: { name: 'Story Forge',  emoji: '✍',  sub: 'Write your own line' },
-  4: { name: 'Emotion Tag',  emoji: '😊', sub: 'How did it feel?' },
-  5: { name: 'Use Quest',    emoji: '🗣',  sub: 'Say or type it' },
-  6: { name: 'Master',       emoji: '🌟', sub: 'Lock it in' },
+/** Names and subtitles: ui.lab.s<stage>n / ui.lab.s<stage>s */
+export const STAGE_EMOJI: Record<Stage, string> = {
+  1: '👁',
+  2: '🎨',
+  3: '✍',
+  4: '😊',
+  5: '🗣',
+  6: '🌟',
 };
 
 export interface WordMastery {

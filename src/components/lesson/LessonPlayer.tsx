@@ -11,6 +11,7 @@
 // transcript just won't follow. `syncable` tells the caller which case it's in.
 // =============================================================================
 import { useEffect, useImperativeHandle, useRef, useState, forwardRef } from 'react'
+import i18n from '@/i18n'
 import { detectMedia } from '@/lib/media'
 
 export interface LessonPlayerHandle {
@@ -199,7 +200,7 @@ export const LessonPlayer = forwardRef<LessonPlayerHandle, Props>(function Lesso
         className="h-full w-full"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
         allowFullScreen
-        title="Lesson media"
+        title={i18n.t('ui.quiz.media')}
       />
     </div>
   )

@@ -199,7 +199,7 @@ function Part1({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
 
       <div className="glass-soft rounded-2xl p-6 flex-1 flex flex-col items-center justify-center text-center">
         <SpeakingOrb stream={mic.stream} />
-        <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">QUESTION {qIdx + 1} / {topic.questions.length}</p>
+        <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">{t('ui.tst.question')} {qIdx + 1} / {topic.questions.length}</p>
         <p lang="en" className="text-2xl text-white font-bold leading-snug max-w-xl">{question}</p>
 
         <div className="flex max-w-full flex-wrap justify-center gap-2 mt-6">
@@ -273,27 +273,27 @@ function Part2({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
         )}
         {phase === 'prep' && (
           <>
-            <p className="text-[10px] tracking-[0.25em] text-cosmic-sky mb-1">PREPARATION</p>
+            <p className="text-[10px] tracking-[0.25em] text-cosmic-sky mb-1">{t('ui.tst.preparation')}</p>
             <p className="text-6xl font-extrabold text-white tabular-nums">{seconds}</p>
-            <p className="text-sm text-slate-400 mt-2">Take notes, plan the structure. Stay calm.</p>
+            <p className="text-sm text-slate-400 mt-2">{t('ui.tst.prepHint')}</p>
           </>
         )}
         {phase === 'speak' && (
           <>
             <SpeakingOrb stream={stream} />
             {micError && <p className="text-xs text-rose-300">{micError}</p>}
-            <p className="text-[10px] tracking-[0.25em] text-cosmic-mint mb-1">SPEAK NOW</p>
+            <p className="text-[10px] tracking-[0.25em] text-cosmic-mint mb-1">{t('ui.tst.speakNow')}</p>
             <p className="text-6xl font-extrabold text-cosmic-mint tabular-nums">{seconds}</p>
-            <p className="text-sm text-slate-400 mt-2">Talk continuously, cover every bullet.</p>
-            <button className="btn-ghost mt-4" onClick={() => { setPhase('done'); finish(); }}>Finish early</button>
+            <p className="text-sm text-slate-400 mt-2">{t('ui.tst.speakHint')}</p>
+            <button className="btn-ghost mt-4" onClick={() => { setPhase('done'); finish(); }}>{t('ui.tst.finishEarly')}</button>
           </>
         )}
         {phase === 'done' && (
           <>
             <p className="text-3xl mb-2">🎤</p>
-            <p className="text-white font-bold">Recording {loading ? 'sent for analysis…' : 'analysed.'}</p>
+            <p className="text-white font-bold">{loading ? t('ui.tst.recSent') : t('ui.tst.recDone')}</p>
             {feedback && <p className="mt-2 text-sm text-slate-300">"{feedback.tip}"</p>}
-            <button className="btn-ghost mt-4" onClick={() => { setPhase('idle'); setSeconds(p2.prepSec); }}>Try again</button>
+            <button className="btn-ghost mt-4" onClick={() => { setPhase('idle'); setSeconds(p2.prepSec); }}>{t('ui.tst.tryAgain')}</button>
           </>
         )}
       </div>
@@ -312,10 +312,10 @@ function Part3({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
   const { theme, q } = qs[qIdx];
   return (
     <div className="flex flex-col gap-4 h-full">
-      <p lang="en" className="text-[10px] tracking-[0.25em] text-slate-400">DISCUSSION · {theme}</p>
+      <p className="text-[10px] tracking-[0.25em] text-slate-400">{t('ui.tst.discussion')} · <span lang="en">{theme}</span></p>
       <div className="glass-soft rounded-2xl p-6 flex-1 flex flex-col items-center justify-center text-center">
         <SpeakingOrb stream={mic.stream} />
-        <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">QUESTION {qIdx + 1} / {qs.length}</p>
+        <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">{t('ui.tst.question')} {qIdx + 1} / {qs.length}</p>
         <p lang="en" className="text-xl text-white font-semibold leading-snug max-w-xl">{q}</p>
 
         <div className="flex gap-2 mt-6 flex-wrap justify-center">

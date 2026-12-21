@@ -14,7 +14,7 @@ import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { dna } from '@/lib/api';
-import { ERROR_CATEGORY_LABELS, ERROR_CATEGORIES } from '@/data/errorDna';
+import { ERROR_CATEGORIES } from '@/data/errorDna';
 import type { DnaScores, Lesson, ErrorCategory } from '@/types';
 
 // Score is 0-100 MASTERY (higher = stronger) — never render the weak end in
@@ -183,7 +183,7 @@ export function ErrorDNA() {
                   return (
                     <div key={cat}>
                       <div className="flex items-center justify-between mb-1.5">
-                        <span className="text-sm font-semibold text-slate-100">{ERROR_CATEGORY_LABELS[cat]}</span>
+                        <span className="text-sm font-semibold text-slate-100">{t(`ui.dna.cat_${cat}`)}</span>
                         <span className="flex items-center gap-2">
                           <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${badge.cls}`}>{badge.text}</span>
                           <span className="text-xs tabular-nums text-slate-400">{score}%</span>
@@ -205,7 +205,7 @@ export function ErrorDNA() {
             {weakest && (
               <div className="glass-panel p-5 border border-orange-300/25">
                 <p className="text-[10px] uppercase tracking-widest text-orange-300 mb-1">{t('ui.dna.focusLabel')}</p>
-                <p className="text-lg font-bold text-white">{ERROR_CATEGORY_LABELS[weakest]}</p>
+                <p className="text-lg font-bold text-white">{t(`ui.dna.cat_${weakest}`)}</p>
                 <p className="text-xs text-slate-400 mt-1">{t('ui.dna.focusHint')}</p>
               </div>
             )}
@@ -220,7 +220,7 @@ export function ErrorDNA() {
                     <Link key={l.id} to={`/lesson/${l.id}`}
                           className="px-3.5 py-3 rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] transition">
                       <p className="text-sm font-semibold text-white truncate">{l.title}</p>
-                      <p className="text-[11px] text-slate-400 capitalize">{l.level} · {l.type}</p>
+                      <p className="text-[11px] text-slate-400">{t(`onboarding.level.${l.level}`)} · {t(`ui.dna.ty_${l.type}`)}</p>
                     </Link>
                   ))}
                 </div>
@@ -249,7 +249,7 @@ export function ErrorDNA() {
                   return (
                     <div key={cat}>
                       <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12.5, marginBottom: 4 }}>
-                        <span style={{ opacity: 0.85 }}>{ERROR_CATEGORY_LABELS[cat]}</span>
+                        <span style={{ opacity: 0.85 }}>{t(`ui.dna.cat_${cat}`)}</span>
                         <span style={{ fontWeight: 700 }}>{score}%</span>
                       </div>
                       <div style={{ height: 10, borderRadius: 6, background: 'rgba(255,255,255,0.12)' }}>
@@ -263,12 +263,12 @@ export function ErrorDNA() {
               {weakest && (
                 <div style={{ marginTop: 16, textAlign: 'center' }}>
                   <div style={{ fontSize: 12.5, opacity: 0.7 }}>{t('ui.dna.focusLabel')}</div>
-                  <div style={{ fontSize: 17, fontWeight: 700 }}>{ERROR_CATEGORY_LABELS[weakest]}</div>
+                  <div style={{ fontSize: 17, fontWeight: 700 }}>{t(`ui.dna.cat_${weakest}`)}</div>
                 </div>
               )}
 
               <div style={{ marginTop: 18, textAlign: 'center', fontSize: 13.5, lineHeight: 1.5, opacity: 0.9 }}>
-                "Sen qayerda xato qilasan?<br/>Tekshir 👇"
+                "{t('ui.dna.cardAsk1')}<br/>{t('ui.dna.cardAsk2')} 👇"
               </div>
 
               <div style={{ marginTop: 22, textAlign: 'center' }}>

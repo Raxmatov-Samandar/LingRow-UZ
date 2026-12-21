@@ -13,7 +13,6 @@ import { useTranslation } from 'react-i18next'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { dna } from '@/lib/api'
-import { ERROR_CATEGORY_LABELS } from '@/data/errorDna'
 import type { DnaScores, ErrorCategory } from '@/types'
 
 /** Mastery runs 0–100 and higher is stronger, so the weakest category is the
@@ -85,7 +84,7 @@ export function DnaSummary() {
           full breakdown rather than after it. */}
       <p className="text-sm text-slate-300 mt-2">
         {t('ui.dna.weakest')} <span className="text-white font-semibold">
-          {ERROR_CATEGORY_LABELS[weakest[0]]}
+          {t(`ui.dna.cat_${weakest[0]}`)}
         </span> — {weakest[1]}/100
       </p>
 
@@ -93,7 +92,7 @@ export function DnaSummary() {
         {sorted.map(([cat, score]) => (
           <div key={cat}>
             <div className="flex justify-between text-xs mb-1">
-              <span className="text-slate-300">{ERROR_CATEGORY_LABELS[cat]}</span>
+              <span className="text-slate-300">{t(`ui.dna.cat_${cat}`)}</span>
               <span className="text-slate-400 tabular-nums">{score}</span>
             </div>
             <div className="h-1.5 rounded-full overflow-hidden bg-white/10">

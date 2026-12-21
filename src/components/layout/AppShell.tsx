@@ -8,6 +8,7 @@
 // =============================================================================
 import { useEffect, type ReactNode } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Sidebar } from './Sidebar'
 import { BottomTabBar } from './BottomTabBar'
 import { FloatingTutor } from '@/components/ui/FloatingTutor'
@@ -17,6 +18,7 @@ import { useAuth } from '@/store/auth'
 interface Props { children: ReactNode }
 
 export function AppShell({ children }: Props) {
+  const { t } = useTranslation()
   const collapsed     = useUi(s => s.sidebarCollapsed)
   const mobileNavOpen = useUi(s => s.mobileNavOpen)
   const setMobileNav  = useUi(s => s.setMobileNav)
@@ -101,7 +103,7 @@ export function AppShell({ children }: Props) {
         <button
           onClick={() => setMobileNav(true)}
           className="lg:hidden absolute top-2 left-2 z-30 w-10 h-10 grid place-items-center rounded-xl bg-white/8 backdrop-blur-md border border-white/15 text-white active:scale-95 transition-transform"
-          aria-label="Open menu"
+          aria-label={t('ui.layout.openMenu')}
         >
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
             <path d="M3 6h18M3 12h18M3 18h18" />

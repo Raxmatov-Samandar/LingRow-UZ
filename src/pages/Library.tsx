@@ -194,7 +194,7 @@ function ArticlesList() {
         </div>
 
         <span className="ml-auto text-xs text-slate-400">
-          {filtered.length} article{filtered.length === 1 ? '' : 's'}
+          {t('ui.art.count', { n: filtered.length })}
         </span>
       </div>
 
@@ -346,21 +346,22 @@ function LinkGrid({ items }: { items: { to: string; emoji: string; title: string
 
 // ───────────────────────── Placeholder grid (coming-soon items) ─────────────────────────
 
-interface PlaceholderItem { emoji: string; title: string; desc: string; }
+/** id → ui.libPh.<id> (description) and, without a `title`, ui.libPh.<id>_t. */
+interface PlaceholderItem { emoji: string; id: string; title?: string; }
 
 function PlaceholderGrid({ items }: { items: PlaceholderItem[] }) {
   const { t } = useTranslation();
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pb-4">
-      {items.map((it, i) => (
-        <div key={i}
+      {items.map(it => (
+        <div key={it.id}
              className="glass-panel p-5 opacity-80 flex flex-col gap-2">
           <div className="flex items-center justify-between">
             <span className="text-3xl">{it.emoji}</span>
             <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white/[0.04] border border-white/10 text-slate-400">{t('ui.lib.soon')}</span>
           </div>
-          <h3 className="text-base font-bold text-white leading-snug">{it.title}</h3>
-          <p className="text-xs text-slate-400">{it.desc}</p>
+          <h3 lang={it.title ? 'en' : undefined} className="text-base font-bold text-white leading-snug">{it.title ?? t(`ui.libPh.${it.id}_t`)}</h3>
+          <p className="text-xs text-slate-400">{t(`ui.libPh.${it.id}`)}</p>
         </div>
       ))}
       <div className="glass-panel p-5 border-dashed border-2 border-white/10 grid place-items-center text-center text-slate-400 min-h-[140px]">
@@ -376,62 +377,62 @@ function PlaceholderGrid({ items }: { items: PlaceholderItem[] }) {
 // ─── Static placeholder lists per category ──────────────────────────────────────
 
 const STORIES_PLACEHOLDER: PlaceholderItem[] = [
-  { emoji: '🐰', title: 'The Tortoise and the Hare', desc: 'A1 · classic moral story · 5 min' },
-  { emoji: '🦁', title: 'The Lion and the Mouse',     desc: 'A1 · about kindness · 4 min' },
-  { emoji: '🐺', title: 'The Boy Who Cried Wolf',     desc: 'A2 · honesty · 6 min' },
-  { emoji: '🌳', title: 'The Giving Tree',            desc: 'A2 · friendship · 7 min' },
-  { emoji: '🧚', title: 'Cinderella',                  desc: 'A2 · fairy tale · 10 min' },
+  { emoji: '🐰', id: 'st0', title: 'The Tortoise and the Hare' },
+  { emoji: '🦁', id: 'st1', title: 'The Lion and the Mouse' },
+  { emoji: '🐺', id: 'st2', title: 'The Boy Who Cried Wolf' },
+  { emoji: '🌳', id: 'st3', title: 'The Giving Tree' },
+  { emoji: '🧚', id: 'st4', title: 'Cinderella' },
 ];
 const SONGS_PLACEHOLDER: PlaceholderItem[] = [
-  { emoji: '🎵', title: 'Old MacDonald Had a Farm', desc: 'A1 · animals · 2 min' },
-  { emoji: '🎵', title: 'If You\'re Happy and You Know It', desc: 'A1 · feelings · 2 min' },
-  { emoji: '🎵', title: 'Twinkle Twinkle Little Star', desc: 'A1 · classic · 2 min' },
-  { emoji: '🎵', title: 'Head, Shoulders, Knees and Toes', desc: 'A1 · body parts · 2 min' },
+  { emoji: '🎵', id: 'so0', title: 'Old MacDonald Had a Farm' },
+  { emoji: '🎵', id: 'so1', title: 'If You\'re Happy and You Know It' },
+  { emoji: '🎵', id: 'so2', title: 'Twinkle Twinkle Little Star' },
+  { emoji: '🎵', id: 'so3', title: 'Head, Shoulders, Knees and Toes' },
 ];
 const CARTOONS_PLACEHOLDER: PlaceholderItem[] = [
-  { emoji: '🎬', title: 'Peppa Pig — Muddy Puddles', desc: 'A1 · everyday English · 5 min' },
-  { emoji: '🎬', title: 'Bluey — Magic Xylophone',   desc: 'A2 · imagination · 7 min' },
-  { emoji: '🎬', title: 'Adventure Time — clip pack', desc: 'B1 · humour · 4 min' },
+  { emoji: '🎬', id: 'ca0', title: 'Peppa Pig — Muddy Puddles' },
+  { emoji: '🎬', id: 'ca1', title: 'Bluey — Magic Xylophone' },
+  { emoji: '🎬', id: 'ca2', title: 'Adventure Time — clip pack' },
 ];
 const PHONICS_PLACEHOLDER: PlaceholderItem[] = [
-  { emoji: '🅰️', title: 'Short vowel sounds — a, e, i, o, u', desc: 'A1 · 10 min drill' },
-  { emoji: '🔤', title: 'Tricky pairs: /θ/ vs /s/',           desc: 'A2 · L1 issue for Uzbek learners' },
-  { emoji: '🗣', title: 'Final consonant clusters',           desc: 'B1 · "asks", "lists", "didn\'t"' },
+  { emoji: '🅰️', id: 'ph0' },
+  { emoji: '🔤', id: 'ph1' },
+  { emoji: '🗣', id: 'ph2' },
 ];
 const VOCAB_GAMES_PLACEHOLDER: PlaceholderItem[] = [
-  { emoji: '🎮', title: 'Word match — animals',     desc: 'A1 · 30 cards' },
-  { emoji: '🧩', title: 'Memory — colours & shapes', desc: 'A1 · 24 cards' },
-  { emoji: '🎯', title: 'Spelling Bee',              desc: 'A2 · timed challenge' },
+  { emoji: '🎮', id: 'vg0' },
+  { emoji: '🧩', id: 'vg1' },
+  { emoji: '🎯', id: 'vg2', title: 'Spelling Bee' },
 ];
 const WRITING_SAMPLES_PLACEHOLDER: PlaceholderItem[] = [
-  { emoji: '✍️', title: 'Task 1 — Letter to a friend (Band 8)', desc: 'GT · model answer' },
-  { emoji: '✍️', title: 'Task 1 — Complaint letter (Band 7)',    desc: 'GT · model answer' },
-  { emoji: '✍️', title: 'Task 2 — Education essay (Band 9)',     desc: 'Both · model answer' },
-  { emoji: '✍️', title: 'Task 2 — Technology essay (Band 8)',    desc: 'Both · model answer' },
+  { emoji: '✍️', id: 'ws0' },
+  { emoji: '✍️', id: 'ws1' },
+  { emoji: '✍️', id: 'ws2' },
+  { emoji: '✍️', id: 'ws3' },
 ];
 const SPEAKING_BANK_PLACEHOLDER: PlaceholderItem[] = [
-  { emoji: '🎤', title: 'Cue card bank — 50 topics', desc: 'Part 2 · 2025 update' },
-  { emoji: '🎤', title: 'Part 1 — Hometown',          desc: '15 questions' },
-  { emoji: '🎤', title: 'Part 3 — Travel & Culture',  desc: '12 discussion questions' },
+  { emoji: '🎤', id: 'sb0' },
+  { emoji: '🎤', id: 'sb1' },
+  { emoji: '🎤', id: 'sb2' },
 ];
 const DTM_SAMPLES_PLACEHOLDER: PlaceholderItem[] = [
-  { emoji: '📄', title: 'DTM 2024 — Ingliz tili variant 1', desc: 'To\'liq variant · javoblar bilan' },
-  { emoji: '📄', title: 'DTM 2024 — Ingliz tili variant 2', desc: 'To\'liq variant · javoblar bilan' },
-  { emoji: '📄', title: 'DTM 2023 — Tahliliy savollar',     desc: 'Eng qiyin savollar tahlili' },
+  { emoji: '📄', id: 'ds0' },
+  { emoji: '📄', id: 'ds1' },
+  { emoji: '📄', id: 'ds2' },
 ];
 const DTM_GRAMMAR_PLACEHOLDER: PlaceholderItem[] = [
-  { emoji: '📐', title: 'Tenses — Present / Past / Future', desc: '20 ta DTM uslubidagi test' },
-  { emoji: '📐', title: 'Modal verbs — must / should / can', desc: '15 ta savol' },
-  { emoji: '📐', title: 'Conditionals — 0/1/2/3',            desc: '20 ta savol' },
-  { emoji: '📐', title: 'Articles — a / an / the',           desc: 'Eng tipik xatolar' },
+  { emoji: '📐', id: 'dg0' },
+  { emoji: '📐', id: 'dg1' },
+  { emoji: '📐', id: 'dg2' },
+  { emoji: '📐', id: 'dg3' },
 ];
 const DTM_VOCAB_PLACEHOLDER: PlaceholderItem[] = [
-  { emoji: '🗂', title: 'DTM 1000 — eng tez-tez uchraydigan so\'zlar', desc: 'Bilingual flashcards' },
-  { emoji: '🗂', title: 'Phrasal verbs — DTM uchun',                  desc: 'Top 100' },
-  { emoji: '🗂', title: 'Synonim juftliklari',                         desc: 'Test javoblari uchun' },
+  { emoji: '🗂', id: 'dv0' },
+  { emoji: '🗂', id: 'dv1' },
+  { emoji: '🗂', id: 'dv2' },
 ];
 const NEWS_PLACEHOLDER: PlaceholderItem[] = [
-  { emoji: '📰', title: 'BBC Learning English — 6 Minute',  desc: 'B2 · weekly · with transcript' },
-  { emoji: '📰', title: 'Voice of America — Special English', desc: 'B1 · slower delivery' },
-  { emoji: '📰', title: 'Breaking News English — daily',     desc: 'B1–C1 · short reads' },
+  { emoji: '📰', id: 'nw0', title: 'BBC Learning English — 6 Minute' },
+  { emoji: '📰', id: 'nw1', title: 'Voice of America — Special English' },
+  { emoji: '📰', id: 'nw2', title: 'Breaking News English — daily' },
 ];

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
+import type { TFunction } from 'i18next';
 import { useAuth } from '@/store/auth';
 import { useActivity, type ActivityEvent } from '@/store/activity';
 import { LanguageSwitcher } from '@/components/ui/LanguageSwitcher';
@@ -36,7 +37,7 @@ export function Topbar({
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" className="shrink-0">
             <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>
           </svg>
-          <input aria-label="Search lessons and words" value={searchValue} onChange={e => onSearchChange?.(e.target.value)} className="bg-transparent border-0 outline-none text-white w-full min-w-0 text-sm placeholder:text-slate-400" placeholder={searchPlaceholder ?? t('topbar.searchPlaceholder')} />
+          <input aria-label={t('ui.layout.search')} value={searchValue} onChange={e => onSearchChange?.(e.target.value)} className="bg-transparent border-0 outline-none text-white w-full min-w-0 text-sm placeholder:text-slate-400" placeholder={searchPlaceholder ?? t('topbar.searchPlaceholder')} />
         </div>
       ) : (
         <div className="glass-soft flex-1 min-w-0 max-w-[720px] flex items-center gap-2.5 lg:gap-3.5 px-3 lg:px-4 py-2 rounded-2xl">
@@ -174,8 +175,9 @@ function NotificationsButton() {
 }
 
 function NotificationRow({ e }: { e: ActivityEvent }) {
-  const { icon, title, sub } = describe(e);
-  const ago = timeAgo(e.ts);
+  const { t } = useTranslation();
+  const { icon, title, sub } = describe(e, t);
+  const ago = timeAgo(e.ts, t);
   return (
     <div className="flex items-start gap-3 px-2.5 py-2 rounded-lg hover:bg-white/[0.04]">
       <span className="text-base mt-0.5">{icon}</span>
@@ -188,26 +190,26 @@ function NotificationRow({ e }: { e: ActivityEvent }) {
   );
 }
 
-function describe(e: ActivityEvent): { icon: string; title: string; sub?: string } {
+function describe(e: ActivityEvent, t: TFunction): { icon: string; title: string; sub?: string } {
   switch (e.kind) {
-    case 'lesson_started':     return { icon: '▶️', title: 'Lesson started',     sub: String(e.meta?.lesson ?? '') };
-    case 'lesson_completed':   return { icon: '✅', title: 'Lesson completed',   sub: String(e.meta?.lesson ?? '') };
-    case 'vocab_reviewed':     return { icon: '🗂', title: `Reviewed "${e.meta?.word}"`, sub: `Difficulty: ${e.meta?.quality}` };
-    case 'reading_completed':  return { icon: '📖', title: 'Reading finished',   sub: String(e.meta?.passage ?? '') };
-    case 'quiz_submitted':     return { icon: '📝', title: 'Quiz submitted',     sub: `Score: ${e.meta?.score}% (${e.meta?.correct}/${e.meta?.total})` };
-    case 'writing_submitted':  return { icon: '✍️', title: 'Writing graded',    sub: `Band: ${e.meta?.band} · ${e.meta?.score}%` };
-    case 'speaking_practiced': return { icon: '🎤', title: 'Speaking practised', sub: `Band: ${e.meta?.band}` };
-    case 'tutor_message':      return { icon: '🎓', title: 'Asked Tilmo' };
-    default:                   return { icon: '✨', title: 'Activity' };
+    case 'lesson_started':     return { icon: '▶️', title: t('ui.layout.lessonStarted'),     sub: String(e.meta?.lesson ?? '') };
+    case 'lesson_completed':   return { icon: '✅', title: t('ui.layout.lessonDone'),   sub: String(e.meta?.lesson ?? '') };
+    case 'vocab_reviewed':     return { icon: '🗂', title: t('ui.layout.reviewed', { w: e.meta?.word }), sub: t('ui.layout.difficulty', { n: e.meta?.quality }) };
+    case 'reading_completed':  return { icon: '📖', title: t('ui.layout.readingDone'),   sub: String(e.meta?.passage ?? '') };
+    case 'quiz_submitted':     return { icon: '📝', title: t('ui.layout.quizDone'),     sub: t('ui.layout.scoreLine', { p: e.meta?.score, c: e.meta?.correct, t: e.meta?.total }) };
+    case 'writing_submitted':  return { icon: '✍️', title: t('ui.layout.writingDone'),    sub: t('ui.layout.bandScore', { b: e.meta?.band, p: e.meta?.score }) };
+    case 'speaking_practiced': return { icon: '🎤', title: t('ui.layout.speakingDone'), sub: t('ui.layout.bandOnly', { b: e.meta?.band }) };
+    case 'tutor_message':      return { icon: '🎓', title: t('ui.layout.askedTilmo') };
+    default:                   return { icon: '✨', title: t('ui.layout.activity') };
   }
 }
 
-function timeAgo(ts: number): string {
+function timeAgo(ts: number, t: TFunction): string {
   const diff = Date.now() - ts;
-  if (diff < 60_000)        return 'now';
-  if (diff < 3_600_000)     return `${Math.floor(diff / 60_000)}m ago`;
-  if (diff < 86_400_000)    return `${Math.floor(diff / 3_600_000)}h ago`;
-  return `${Math.floor(diff / 86_400_000)}d ago`;
+  if (diff < 60_000)        return t('ui.layout.now');
+  if (diff < 3_600_000)     return t('ui.layout.minAgo', { n: Math.floor(diff / 60_000) });
+  if (diff < 86_400_000)    return t('ui.layout.hourAgo', { n: Math.floor(diff / 3_600_000) });
+  return t('ui.layout.dayAgo', { n: Math.floor(diff / 86_400_000) });
 }
 
 // ──────────────────────────────── Avatar menu ────────────────────────────
@@ -223,7 +225,7 @@ function AvatarMenu({ user }: { user: User | null }) {
   return (
     <div ref={wrapRef} className="relative">
       <button onClick={() => setOpen(o => !o)}
-              aria-label="Account menu"
+              aria-label={t('ui.layout.account')}
               className="relative w-11 h-11 rounded-full overflow-hidden border border-white/15 grid place-items-center bg-gradient-to-br from-blue-400 to-violet-400 cursor-pointer">
         {user?.avatarUrl
           ? <img src={user.avatarUrl} className="w-full h-full object-cover" alt="" />
@@ -243,10 +245,10 @@ function AvatarMenu({ user }: { user: User | null }) {
                   : <span className="text-white font-bold text-lg">{user?.name?.[0]?.toUpperCase() ?? 'U'}</span>}
               </div>
               <div className="flex-1 min-w-0">
-                <p className="font-bold text-white text-sm truncate">{user?.name ?? 'Guest'}</p>
+                <p className="font-bold text-white text-sm truncate">{user?.name ?? t('ui.layout.guest')}</p>
                 <p className="text-[11px] text-slate-400 truncate">{user?.email ?? '—'}</p>
                 <p className="text-[10px] text-cosmic-mint mt-0.5 capitalize">
-                  {user?.role} · {user?.plan ?? 'free'}
+                  {user?.role ? t(`role.${user.role}`) : ''} · {t(`ui.par.plan_${user?.plan ?? 'free'}`)}
                 </p>
               </div>
             </div>

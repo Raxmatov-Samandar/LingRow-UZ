@@ -1,6 +1,7 @@
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { BookCharacter } from './BookCharacter';
 import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 interface Props {
   onClick: () => void;
@@ -8,17 +9,8 @@ interface Props {
   active?: boolean;
 }
 
-const TIPS = [
-  '5 min vocab review?',
-  'Streak heating up 🔥',
-  'Try a Speaking drill!',
-  'Read 1 passage today.',
-  "Don't skip Listening!",
-  'Practice = magic.',
-  'You got this. ✨',
-  'Band 7 starts here.',
-  "Open me up — let's chat!",
-];
+/** ui.layout.tip0 … tip8 */
+const TIP_COUNT = 9;
 
 type Mood = 'idle' | 'excited' | 'thinking' | 'celebrate' | 'sleepy';
 
@@ -45,6 +37,7 @@ const BODY_DUR: Record<Mood, number> = {
 };
 
 export function Mascot({ onClick, active }: Props) {
+  const { t } = useTranslation();
   const reduced = useReducedMotion();
   const [tip, setTip]       = useState<string | null>(null);
   const [mood, setMood]     = useState<Mood>('idle');
@@ -90,8 +83,7 @@ export function Mascot({ onClick, active }: Props) {
     if (reduced || !isDesktop) return;
     let timer: number;
     const loop = () => {
-      const t = TIPS[Math.floor(Math.random() * TIPS.length)];
-      setTip(t);
+      setTip(`ui.layout.tip${Math.floor(Math.random() * TIP_COUNT)}`);
       window.setTimeout(() => setTip(null), 5000);
       timer = window.setTimeout(loop, 28_000 + Math.random() * 18_000);
     };
@@ -121,7 +113,7 @@ export function Mascot({ onClick, active }: Props) {
             className="absolute right-[92px] top-2 whitespace-nowrap"
           >
             <div className="relative bg-white text-slate-900 text-xs font-semibold px-3 py-2 rounded-2xl shadow-[0_8px_22px_rgba(0,0,0,0.35)]">
-              {tip}
+              {t(tip)}
               <span className="absolute -right-1.5 top-1/2 -translate-y-1/2 w-3 h-3 bg-white rotate-45" />
             </div>
           </motion.div>
@@ -173,7 +165,7 @@ export function Mascot({ onClick, active }: Props) {
       {/* The mascot character with full-body animations */}
       <motion.button
         onClick={() => { pulseMood('celebrate', 1100); onClick(); }}
-        aria-label="Ask Tilmo"
+        aria-label={t('ui.layout.askTilmo')}
         className="pointer-events-auto cursor-pointer outline-none focus-visible:ring-2 focus-visible:ring-cosmic-mint rounded-full block"
         animate={reduced ? undefined : anim}
         transition={{ duration: dur, repeat: Infinity, ease: 'easeInOut' }}

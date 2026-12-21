@@ -9,14 +9,6 @@ import type { ErrorCatalogEntry, ErrorCategory, DiagnosticQuestion } from '@/typ
 
 export const ERROR_CATEGORIES: ErrorCategory[] = ['articles', 'prepositions', 'tense', 'word_order', 'vocabulary'];
 
-export const ERROR_CATEGORY_LABELS: Record<ErrorCategory, string> = {
-  articles:     'Articles (a/an/the)',
-  prepositions: 'Prepositions (in/on/at)',
-  tense:        'Tense usage',
-  word_order:   'Word order',
-  vocabulary:   'Vocabulary',
-};
-
 export const ERROR_CATALOG: ErrorCatalogEntry[] = [
   { id: 'e1',  category: 'articles',     wrongExample: 'I saw beautiful girl.',                       correctExample: 'I saw a beautiful girl.',                    uzbekRootCause: "O'zbek tilida artikl tushunchasi umuman yo'q — ot oldiga hech narsa qo'shilmaydi." },
   { id: 'e2',  category: 'articles',     wrongExample: 'She is best student in class.',               correctExample: 'She is the best student in the class.',      uzbekRootCause: 'Superlativ va yagona narsalar bilan "the" ishlatilishi zarurligi unutiladi.' },

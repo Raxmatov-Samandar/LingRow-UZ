@@ -13,6 +13,7 @@ import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { useActivity } from '@/store/activity';
 import { learning } from '@/lib/api';
+import { getLang } from '@/i18n';
 import { bookAudioSlot, bookLabel, boxLetters, sortBooks, splitOptions } from '@/lib/cambridgeBooks';
 import type { CambridgeBook, CambridgeBookQuestion } from '@/types';
 import { LIST_TEST, type ListeningQuestion, type ListeningPart, type ListeningKind } from '@/data/listening/cambridge18-test1';
@@ -194,7 +195,7 @@ export function Listening() {
         {/* Test selector — pick a book, then one of its tests */}
         {entries.length > 1 && (
           <div className="glass-panel px-4 py-2.5 flex items-center gap-2 flex-wrap">
-            <span className="text-[10px] tracking-[0.2em] text-slate-400">BOOK</span>
+            <span className="text-[10px] tracking-[0.2em] text-slate-400">{t('ui.layout.book')}</span>
             <select
               value={activeEntry.book}
               onChange={e => {
@@ -294,7 +295,7 @@ export function Listening() {
 
             {part.paper && (
               <div lang="en" className="rounded-xl px-4 py-3 bg-white/70 border border-slate-300">
-                <p className="text-[10px] tracking-[0.2em] text-slate-500 mb-2">QUESTION PAPER</p>
+                <p lang={getLang()} className="text-[10px] tracking-[0.2em] text-slate-500 mb-2">{t('ui.tst.paper')}</p>
                 <p className="text-[12.5px] text-slate-800 leading-relaxed whitespace-pre-wrap">{part.paper}</p>
               </div>
             )}
@@ -307,8 +308,8 @@ export function Listening() {
 
           <aside lang="en" className="paper-panel overflow-auto flex flex-col gap-3">
             {part.questions.length > 0 && (
-              <p className="text-[10px] tracking-[0.25em] text-slate-500">
-                QUESTIONS {part.questions[0].num}–{part.questions[part.questions.length - 1].num}
+              <p lang={getLang()} className="text-[10px] tracking-[0.25em] text-slate-500">
+                {t('test.questions')} {part.questions[0].num}–{part.questions[part.questions.length - 1].num}
               </p>
             )}
             {part.questions.map(q => (
@@ -411,6 +412,7 @@ function AudioPlayer({ src, label }: { src?: string; label: string }) {
 function QItem({
   q, value, onChange, submitted, correct,
 }: { q: ListeningQuestion; value: string; onChange(v: string): void; submitted: boolean; correct: boolean }) {
+  const { t } = useTranslation();
   const wrong = submitted && value && !correct;
   const right = submitted && correct;
   return (
@@ -424,7 +426,7 @@ function QItem({
 
       {q.kind === 'fill_in' && (
         <input value={value} onChange={e => onChange(e.target.value)} disabled={submitted}
-               placeholder={q.wordLimit ? `≤ ${q.wordLimit} word${q.wordLimit > 1 ? 's' : ''}` : 'answer'}
+               placeholder={q.wordLimit ? t('ui.tst.wordLimit', { n: q.wordLimit }) : t('test.answerLabel')}
                className="paper-input" />
       )}
 
@@ -452,7 +454,7 @@ function QItem({
       )}
 
       {submitted && !correct && q.answers.length > 0 && (
-        <p className="text-[11px] text-rose-700 mt-2">Correct: <b>{q.answers.join(' / ')}</b></p>
+        <p className="text-[11px] text-rose-700 mt-2"><span lang={getLang()}>{t('test.correctIs')}</span> <b>{q.answers.join(' / ')}</b></p>
       )}
     </div>
   );
@@ -489,12 +491,13 @@ function PickTwo({ options, value, onChange, disabled }: { options: string[]; va
 // ───────────────────────── Score box ─────────────────────────
 
 function ScoreBox({ part, correct, total, band, answers }: { part: ListeningPart; correct: number; total: number; band: number; answers: Record<number, string> }) {
+  const { t } = useTranslation();
   const partRight = part.questions.filter(q => isCorrect(q, answers[q.num] ?? '')).length;
   return (
-    <div className="rounded-2xl p-4 border-2 border-emerald-500/50 bg-emerald-500/10 mt-1">
-      <p className="text-sm font-bold text-emerald-700 mb-1">Test complete</p>
-      <p className="text-[13px] text-slate-800">Overall: <b className="text-slate-900">{correct}/{total}</b> · band <b className="text-slate-900">{band.toFixed(1)}</b></p>
-      <p className="text-[11px] text-slate-600 mt-1">This part: {partRight}/{part.questions.length}</p>
+    <div lang={getLang()} className="rounded-2xl p-4 border-2 border-emerald-500/50 bg-emerald-500/10 mt-1">
+      <p className="text-sm font-bold text-emerald-700 mb-1">{t('test.testComplete')}</p>
+      <p className="text-[13px] text-slate-800">{t('test.overall')} <b className="text-slate-900">{correct}/{total}</b> · {t('test.estimatedBand')} <b className="text-slate-900">{band.toFixed(1)}</b></p>
+      <p className="text-[11px] text-slate-600 mt-1">{t('test.thisPart')} {partRight}/{part.questions.length}</p>
     </div>
   );
 }

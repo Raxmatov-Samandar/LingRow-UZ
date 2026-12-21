@@ -230,10 +230,10 @@ export function Lesson() {
     </header>
     {loadError && <p role="status" className="lesson-load-notice">{t('ui.lesson.loadError')}</p>}
     <main className="lesson-workspace">
-      <section className="lesson-main-card lesson-glass" aria-label="Lesson player and vocabulary practice">
+      <section className="lesson-main-card lesson-glass" aria-label={t('ui.quiz.playerLabel')}>
         <div className={`lesson-video ${activeLesson.mediaUrl ? 'lesson-video-real' : ''}`}>
           {activeLesson.mediaUrl ? <LessonPlayer ref={playerRef} url={activeLesson.mediaUrl} onTime={setCurrentTime} onSyncableChange={setSyncable} onPlayingChange={setPlaying} />
-            : <img className="lesson-video-poster" src="/images/lesson/reading-poster.png" alt="English lesson presenter" />}
+            : <img className="lesson-video-poster" src="/images/lesson/reading-poster.png" alt={t('ui.quiz.posterAlt')} />}
           <div className="lesson-video-heading"><span>{t('ui.lsn.video')}</span><h1>{title}</h1></div>
           {isEmpty && <p className="lesson-empty-hint">{t('lessonPage.emptyHint')}</p>}
           {!activeLesson.mediaUrl && !isEmpty && <>
@@ -258,12 +258,12 @@ export function Lesson() {
           {filteredLessons.map((lesson, index) => <Link key={lesson.id} to={`/lesson/${lesson.id}`}
             className={`lesson-switch ${activeLesson.id === lesson.id ? 'is-active' : ''}`} aria-current={activeLesson.id === lesson.id ? 'page' : undefined}>
             <span className={`lesson-source-icon lesson-source-icon--${index === 0 ? 'brain' : lesson.kind === 'writing' ? 'arm' : 'book'}`} aria-hidden="true" />
-            <span><strong>{lesson.title}</strong><small>{lesson.level}</small></span>
+            <span><strong>{lesson.title}</strong><small>{t(`onboarding.level.${lesson.level}`)}</small></span>
           </Link>)}
           {!filteredLessons.length && <p className="lesson-empty">{t('lessonPage.empty')}</p>}
         </nav>
         {activeLesson.cues?.length ? <div className="lesson-transcript"><SyncedTranscript cues={activeLesson.cues} currentTime={currentTime} syncable={syncable} onSeek={seconds => playerRef.current?.seekTo(seconds)} /></div>
-          : <section className="lesson-word-practice" aria-label="Pronunciation practice">
+          : <section className="lesson-word-practice" aria-label={t('ui.quiz.pronLabel')}>
             <span className="lesson-word-count">{String(activeIdx + 1).padStart(2, '0')} / {String(SUBTITLE_CARDS.length).padStart(2, '0')}</span>
             <button className="lesson-featured-word" onClick={() => speak(card.en)} aria-label={t('ui.lsn.hear', { w: card.en })}><strong lang="en">{card.en}</strong><em>{card.ipa}</em></button>
             <div className="lesson-word-choices">{SUBTITLE_CARDS.map((item, index) => <button key={item.num} onClick={() => choose(index)} className={index === activeIdx ? 'is-active' : ''} aria-pressed={index === activeIdx}>

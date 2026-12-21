@@ -9,17 +9,22 @@
 // =============================================================================
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import { Trans, useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { CAMBRIDGE_BANK, type DictEntry } from '@/data/vocabulary/cambridge-bank';
-import { useMemoryLab, STAGE_LABELS, EMOTION_SET, ANCHOR_EMOJIS, type Stage, type WordMastery } from '@/store/memoryLab';
+import { useMemoryLab, STAGE_EMOJI, EMOTION_SET, ANCHOR_EMOJIS, type Stage, type WordMastery } from '@/store/memoryLab';
 import { useActivity } from '@/store/activity';
 
 const SESSION_SIZE = 5;
 
+/** <b> in the lab strings is the English word (or a number), <c> is plain emphasis. */
+const MARK = { b: <b lang="en" className="text-cosmic-mint" />, c: <b className="text-cosmic-mint" /> };
+
 export function MemoryLab() {
+  const { t } = useTranslation();
   const navigate = useNavigate();
   const log = useActivity(s => s.log);
   const masteryMap = useMemoryLab(s => s.mastery);
@@ -90,7 +95,7 @@ export function MemoryLab() {
       <>
         <Cosmos />
         <AppShell>
-          <Topbar variant="banner" bannerTitle="Memory Lab" bannerSubtitle="Session complete" />
+          <Topbar variant="banner" bannerTitle="Memory Lab" bannerSubtitle={t('memoryLab.sessionComplete')} />
           <SessionComplete count={session.length} navigate={navigate} />
         </AppShell>
       </>
@@ -102,24 +107,24 @@ export function MemoryLab() {
       <Cosmos />
       <AppShell>
         <Topbar variant="banner" bannerTitle="Memory Lab"
-                bannerSubtitle="Reprogram your memory — 6 stages to master each word." />
+                bannerSubtitle={t('memoryLab.subtitle')} />
 
         {/* Top toolbar — progress + close */}
         <div className="glass-panel px-4 py-3 flex items-center gap-4 flex-wrap">
           <Link to="/vocabulary"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs text-slate-300 hover:bg-white/[0.05] border border-white/10">
-            ← Exit lab
+            {t('memoryLab.exitLab')}
           </Link>
-          <span className="text-xs text-slate-400">Word <b className="text-white">{wordIdx + 1}</b> / {session.length}</span>
+          <span className="text-xs text-slate-400"><Trans i18nKey="ui.lab.wordOf" values={{ n: wordIdx + 1, t: session.length }} components={{ b: <b className="text-white" /> }} /></span>
           <span className="text-slate-600 text-xs">·</span>
           <StageDots current={stage} />
           <span className="ml-auto text-xs text-slate-400">
-            🌟 Mastered overall: <b className="text-cosmic-mint">{Object.values(masteryMap).filter(m => m.masteredAt).length}</b>
+            🌟 {t('memoryLab.masteredOverall')} <b className="text-cosmic-mint">{Object.values(masteryMap).filter(m => m.masteredAt).length}</b>
           </span>
         </div>
 
         {/* Stage card */}
-        <section lang="en" className="flex-1 grid place-items-center min-h-0 overflow-auto pb-6">
+        <section className="flex-1 grid justify-items-center [align-items:safe_center] min-h-0 overflow-auto pb-6">
           <AnimatePresence mode="wait">
             <motion.div
               key={`${word.id}-${stage}`}
@@ -146,43 +151,45 @@ export function MemoryLab() {
 // ───────────────────────── Stages ─────────────────────────
 
 function Stage1Exposure({ word, onNext }: { word: DictEntry; onNext(): void }) {
+  const { t } = useTranslation();
   return (
     <div className="text-center">
       <StageHeader stage={1} />
-      <h1 className="mt-6 text-6xl font-extrabold text-white tracking-tight">{word.headword}</h1>
+      <h1 lang="en" className="mt-6 text-6xl font-extrabold text-white tracking-tight">{word.headword}</h1>
       <p className="mt-2 text-lg text-slate-300 italic">{word.pron.uk}</p>
       <p lang="uz" className="mt-4 text-2xl text-cosmic-mint font-semibold">{word.uz}</p>
 
       <div className="mt-6 rounded-2xl p-5 bg-white/[0.04] border border-white/10 text-left">
-        <p className="text-sm text-slate-200 leading-relaxed">{word.senses[0].defEn}</p>
+        <p lang="en" className="text-sm text-slate-200 leading-relaxed">{word.senses[0].defEn}</p>
         <p lang="uz" className="mt-2 text-sm text-slate-300 leading-relaxed">
           <span className="text-slate-500 font-mono text-[10px] mr-2">UZ</span>{word.senses[0].defUz}
         </p>
         {word.senses[0].examples[0] && (
-          <p className="mt-3 text-[13px] text-slate-300 italic border-l-2 border-cosmic-sky/40 pl-3">
+          <p lang="en" className="mt-3 text-[13px] text-slate-300 italic border-l-2 border-cosmic-sky/40 pl-3">
             "{word.senses[0].examples[0].en}"
           </p>
         )}
       </div>
 
-      <button onClick={onNext} className="btn-mint mt-7 px-7 py-3">Got it — continue →</button>
-      <p className="mt-3 text-[11px] text-slate-500">Read it twice. Say it once aloud. Then continue.</p>
+      <button onClick={onNext} className="btn-mint mt-7 px-7 py-3">{t('ui.lab.gotIt')}</button>
+      <p className="mt-3 text-[11px] text-slate-500">{t('ui.lab.readTwice')}</p>
     </div>
   );
 }
 
 function Stage2Image({ word, draft, setDraft, onNext, onBack }:
   { word: DictEntry; draft: Partial<WordMastery>; setDraft: (p: Partial<WordMastery>) => void; onNext(): void; onBack(): void }) {
+  const { t } = useTranslation();
   const ok = !!(draft.imageAnchor && draft.imageEmoji);
   return (
     <div>
       <StageHeader stage={2} />
       <p className="mt-3 text-lg text-slate-200 leading-relaxed">
-        Close your eyes for 3 seconds. Picture <b className="text-cosmic-mint">{word.headword}</b> as a vivid, weird, even silly image.
+        <Trans i18nKey="ui.lab.picture" values={{ w: word.headword }} components={MARK} />
       </p>
-      <p className="mt-1 text-sm text-slate-400">The weirder, the stickier. (Method of Loci — Yates, 1966.)</p>
+      <p className="mt-1 text-sm text-slate-400">{t('ui.lab.weirder')}</p>
 
-      <label className="block mt-5 text-xs uppercase tracking-wide text-slate-300 font-semibold">Pick an emoji anchor</label>
+      <label className="block mt-5 text-xs uppercase tracking-wide text-slate-300 font-semibold">{t('ui.lab.pickEmoji')}</label>
       <div className="mt-2 flex flex-wrap gap-1.5">
         {ANCHOR_EMOJIS.map(e => (
           <button key={e} onClick={() => setDraft({ ...draft, imageEmoji: e })}
@@ -195,58 +202,60 @@ function Stage2Image({ word, draft, setDraft, onNext, onBack }:
         ))}
       </div>
 
-      <label className="block mt-5 text-xs uppercase tracking-wide text-slate-300 font-semibold">Describe your mental image (1–2 sentences)</label>
+      <label className="block mt-5 text-xs uppercase tracking-wide text-slate-300 font-semibold">{t('ui.lab.describe')}</label>
       <textarea value={draft.imageAnchor ?? ''}
                 onChange={e => setDraft({ ...draft, imageAnchor: e.target.value })}
                 rows={3}
-                placeholder={`e.g. "A giant clock made of bees that 'mitigates' a forest fire by buzzing softly."`}
+                placeholder={t('ui.lab.describePh')}
                 className="input-glass mt-2 resize-none" />
 
-      <NavRow onBack={onBack} onNext={onNext} disabled={!ok} hint="Need both an emoji and a short description." />
+      <NavRow onBack={onBack} onNext={onNext} disabled={!ok} hint={t('ui.lab.needBoth')} />
     </div>
   );
 }
 
 function Stage3Story({ word, draft, setDraft, onNext, onBack }:
   { word: DictEntry; draft: Partial<WordMastery>; setDraft: (p: Partial<WordMastery>) => void; onNext(): void; onBack(): void }) {
+  const { t } = useTranslation();
   const wc = (draft.story ?? '').trim().split(/\s+/).filter(Boolean).length;
   const ok = (draft.story ?? '').toLowerCase().includes(word.headword.toLowerCase()) && wc >= 6;
   return (
     <div>
       <StageHeader stage={3} />
       <p className="mt-3 text-lg text-slate-200 leading-relaxed">
-        Write a <b className="text-cosmic-mint">personal</b> example sentence using <b className="text-cosmic-mint">{word.headword}</b>.
+        <Trans i18nKey="ui.lab.personal" values={{ w: word.headword }} components={MARK} />
       </p>
       <p className="mt-1 text-sm text-slate-400">
-        Tie it to your own life — your school, your sister, last Tuesday. Words you generate stick 40% better. (Slamecka & Graf, 1978.)
+        {t('ui.lab.tie')}
       </p>
 
       <textarea value={draft.story ?? ''}
                 onChange={e => setDraft({ ...draft, story: e.target.value })}
                 rows={5}
-                placeholder={`Write a real moment from your life that uses "${word.headword}". Min 6 words.`}
+                placeholder={t('ui.lab.storyPh', { w: word.headword })}
                 className="input-glass mt-4 resize-none text-base" />
 
       <p className="mt-2 text-xs text-slate-500">
-        {wc} words · {ok ? '✓ looks good' : `Use the word "${word.headword}" and write at least 6 words.`}
+        {t('ui.lab.wc', { n: wc })} · {ok ? `✓ ${t('ui.lab.good')}` : t('ui.lab.storyNeed', { w: word.headword })}
       </p>
 
-      <NavRow onBack={onBack} onNext={onNext} disabled={!ok} hint={ok ? '' : "The sentence must contain the word and be at least 6 words."} />
+      <NavRow onBack={onBack} onNext={onNext} disabled={!ok} hint={ok ? '' : t('ui.lab.storyHint')} />
     </div>
   );
 }
 
 function Stage4Emotion({ word, draft, setDraft, onNext, onBack }:
   { word: DictEntry; draft: Partial<WordMastery>; setDraft: (p: Partial<WordMastery>) => void; onNext(): void; onBack(): void }) {
+  const { t } = useTranslation();
   const ok = !!draft.emotion;
   return (
     <div className="text-center">
       <StageHeader stage={4} />
       <p className="mt-4 text-lg text-slate-200 leading-relaxed">
-        How did <b className="text-cosmic-mint">{word.headword}</b> make you feel?
+        <Trans i18nKey="ui.lab.feel" values={{ w: word.headword }} components={MARK} />
       </p>
       <p className="mt-1 text-sm text-slate-400">
-        Words tagged with emotion are stored deeper. (Cahill & McGaugh, amygdala-hippocampus binding.)
+        {t('ui.lab.feelWhy')}
       </p>
 
       <div className="mt-6 flex flex-wrap gap-3 justify-center">
@@ -261,65 +270,67 @@ function Stage4Emotion({ word, draft, setDraft, onNext, onBack }:
         ))}
       </div>
 
-      <NavRow onBack={onBack} onNext={onNext} disabled={!ok} hint="Pick one emotion." />
+      <NavRow onBack={onBack} onNext={onNext} disabled={!ok} hint={t('ui.lab.pickOne')} />
     </div>
   );
 }
 
 function Stage5Use({ word, draft, setDraft, onNext, onBack }:
   { word: DictEntry; draft: Partial<WordMastery>; setDraft: (p: Partial<WordMastery>) => void; onNext(): void; onBack(): void }) {
+  const { t } = useTranslation();
   const ok = (draft.used ?? '').trim().split(/\s+/).filter(Boolean).length >= 4;
   return (
     <div>
       <StageHeader stage={5} />
       <p className="mt-3 text-lg text-slate-200 leading-relaxed">
-        Now <b className="text-cosmic-mint">use</b> the word in a <em>different</em> sentence — speak it aloud first, then type it here.
+        <Trans i18nKey="ui.lab.useIt" components={{ b: <b className="text-cosmic-mint" />, c: <em /> }} />
       </p>
       <p className="mt-1 text-sm text-slate-400">
-        Hearing your own voice produce the word activates motor + auditory cortex together. Active retrieval beats re-reading 5x.
+        {t('ui.lab.useWhy')}
       </p>
 
       <div className="mt-5 rounded-2xl p-4 bg-cosmic-sky/10 border border-cosmic-sky/30">
-        <p className="text-xs uppercase tracking-wide text-cosmic-sky mb-1.5 font-semibold">Speak it 3 times</p>
+        <p className="text-xs uppercase tracking-wide text-cosmic-sky mb-1.5 font-semibold">{t('ui.lab.say3')}</p>
         <p className="text-sm text-slate-200 leading-relaxed">
-          Say <b className="text-cosmic-mint text-lg">{word.headword}</b> aloud — pause — say a sentence with it — pause — say it once more.
+          <Trans i18nKey="ui.lab.sayHow" values={{ w: word.headword }} components={{ b: <b lang="en" className="text-cosmic-mint text-lg" /> }} />
         </p>
       </div>
 
       <textarea value={draft.used ?? ''}
                 onChange={e => setDraft({ ...draft, used: e.target.value })}
                 rows={3}
-                placeholder={`Type a NEW sentence (different from Stage 3) using "${word.headword}".`}
+                placeholder={t('ui.lab.usePh', { w: word.headword })}
                 className="input-glass mt-4 resize-none" />
 
-      <NavRow onBack={onBack} onNext={onNext} disabled={!ok} hint={ok ? '' : 'At least 4 words.'} />
+      <NavRow onBack={onBack} onNext={onNext} disabled={!ok} hint={ok ? '' : t('ui.lab.min4')} />
     </div>
   );
 }
 
 function Stage6Master({ word, draft, onNext, onBack }:
   { word: DictEntry; draft: Partial<WordMastery>; onNext(): void; onBack(): void }) {
+  const { t } = useTranslation();
   return (
     <div className="text-center">
       <StageHeader stage={6} />
       <motion.div initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
                   transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
                   className="mt-6 text-7xl">{draft.imageEmoji ?? '🌟'}</motion.div>
-      <h2 className="mt-3 text-3xl font-extrabold text-white">{word.headword}</h2>
+      <h2 lang="en" className="mt-3 text-3xl font-extrabold text-white">{word.headword}</h2>
       <p lang="uz" className="text-sm text-cosmic-mint">{word.uz}</p>
 
       <div className="mt-6 grid gap-2 text-left text-[13px]">
-        <SummaryRow label="Image"   value={draft.imageAnchor ?? ''} />
-        <SummaryRow label="Story"   value={draft.story ?? ''} />
-        <SummaryRow label="Emotion" value={draft.emotion ?? ''} />
-        <SummaryRow label="Use"     value={draft.used ?? ''} />
+        <SummaryRow label={t('ui.lab.image')} value={draft.imageAnchor ?? ''} />
+        <SummaryRow label={t('ui.lab.story')} value={draft.story ?? ''} />
+        <SummaryRow label={t('ui.lab.emotion')} value={draft.emotion ?? ''} />
+        <SummaryRow label={t('ui.lab.use')} value={draft.used ?? ''} />
       </div>
 
-      <p className="mt-5 text-sm text-slate-300">Five neural pathways. One word. Locked.</p>
+      <p className="mt-5 text-sm text-slate-300">{t('ui.lab.locked')}</p>
 
       <div className="flex justify-center gap-2 mt-6">
-        <button onClick={onBack} className="btn-ghost px-5">← Back</button>
-        <button onClick={onNext} className="btn-mint px-7 py-3 text-base">🌟 Master this word</button>
+        <button onClick={onBack} className="btn-ghost px-5">{t('ui.lab.back')}</button>
+        <button onClick={onNext} className="btn-mint px-7 py-3 text-base">🌟 {t('memoryLab.masterButton').replace(/^\S+\s/, '')}</button>
       </div>
     </div>
   );
@@ -328,16 +339,16 @@ function Stage6Master({ word, draft, onNext, onBack }:
 // ───────────────────────── Helpers ─────────────────────────
 
 function StageHeader({ stage }: { stage: Stage }) {
-  const s = STAGE_LABELS[stage];
+  const { t } = useTranslation();
   return (
     <div className="flex items-center gap-3">
       <div className="w-12 h-12 rounded-2xl grid place-items-center text-2xl bg-cosmic-mint/15 border border-cosmic-mint/40">
-        {s.emoji}
+        {STAGE_EMOJI[stage]}
       </div>
       <div>
-        <p className="text-[10px] tracking-[0.25em] text-slate-400">STAGE {stage}/6</p>
-        <p className="text-xl font-bold text-white">{s.name}</p>
-        <p className="text-xs text-slate-400">{s.sub}</p>
+        <p className="text-[10px] tracking-[0.25em] text-slate-400">{t('memoryLab.stage')} {stage}/6</p>
+        <p className="text-xl font-bold text-white">{t(`ui.lab.s${stage}n`)}</p>
+        <p className="text-xs text-slate-400">{t(`ui.lab.s${stage}s`)}</p>
       </div>
     </div>
   );
@@ -359,13 +370,14 @@ function StageDots({ current }: { current: Stage }) {
 
 function NavRow({ onBack, onNext, disabled, hint }:
   { onBack(): void; onNext(): void; disabled: boolean; hint?: string }) {
+  const { t } = useTranslation();
   return (
     <>
       <div className="flex justify-between gap-2 mt-6">
-        <button onClick={onBack} className="btn-ghost px-5">← Back</button>
+        <button onClick={onBack} className="btn-ghost px-5">{t('ui.lab.back')}</button>
         <button onClick={onNext} disabled={disabled}
                 className="btn-mint px-7 py-3 disabled:opacity-40 disabled:cursor-not-allowed">
-          Next →
+          {t('ui.lab.next')}
         </button>
       </div>
       {hint && disabled && <p className="text-[11px] text-slate-500 text-right mt-1.5">{hint}</p>}
@@ -374,27 +386,29 @@ function NavRow({ onBack, onNext, disabled, hint }:
 }
 
 function SummaryRow({ label, value }: { label: string; value: string }) {
+  const { t } = useTranslation();
   return (
     <div className="rounded-lg px-3 py-2 bg-white/[0.03] border border-white/8 flex items-baseline gap-2">
       <span className="text-[10px] uppercase tracking-wider text-slate-400 w-16 shrink-0">{label}</span>
-      <span className="text-slate-200 flex-1">{value || <em className="text-slate-500">— skipped</em>}</span>
+      <span className="text-slate-200 flex-1">{value || <em className="text-slate-500">{t('ui.lab.skipped')}</em>}</span>
     </div>
   );
 }
 
 function SessionComplete({ count, navigate }: { count: number; navigate: ReturnType<typeof useNavigate> }) {
+  const { t } = useTranslation();
   return (
     <div className="flex-1 grid place-items-center">
       <div className="text-center max-w-md">
         <div className="text-7xl mb-3">🌟</div>
-        <h2 className="text-3xl font-extrabold text-white">Session complete</h2>
-        <p className="mt-2 text-slate-300">You just locked <b className="text-cosmic-mint">{count} new words</b> through 5 neural pathways.</p>
+        <h2 className="text-3xl font-extrabold text-white">{t('memoryLab.sessionDoneTitle')}</h2>
+        <p className="mt-2 text-slate-300"><Trans i18nKey="ui.lab.doneText" values={{ n: count }} components={{ b: <b className="text-cosmic-mint" /> }} /></p>
         <p className="mt-4 text-xs text-slate-500 max-w-xs mx-auto">
-          Tip: Review them tonight just before sleep — REM consolidation will move them to long-term memory.
+          {t('memoryLab.tip')}
         </p>
         <div className="mt-6 flex gap-2 justify-center">
-          <button onClick={() => navigate('/vocabulary')} className="btn-ghost px-5">Back to dictionary</button>
-          <button onClick={() => location.reload()} className="btn-mint px-5">Run another session</button>
+          <button onClick={() => navigate('/vocabulary')} className="btn-ghost px-5">{t('memoryLab.backToDict')}</button>
+          <button onClick={() => location.reload()} className="btn-mint px-5">{t('memoryLab.runAnother')}</button>
         </div>
       </div>
     </div>
@@ -402,5 +416,6 @@ function SessionComplete({ count, navigate }: { count: number; navigate: ReturnT
 }
 
 function Loading() {
-  return <div className="flex-1 grid place-items-center text-slate-300">Loading your session…</div>;
+  const { t } = useTranslation();
+  return <div className="flex-1 grid place-items-center text-slate-300">{t('ui.lab.loading')}</div>;
 }

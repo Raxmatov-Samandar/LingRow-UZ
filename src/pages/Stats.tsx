@@ -203,7 +203,7 @@ export function Stats() {
                     </span>
                     <span className="text-base">{e.countryFlag}</span>
                     <span className="flex items-center gap-1.5">
-                      <i className="not-italic text-[10px] px-2 py-0.5 rounded-full bg-cosmic-sky/15 text-blue-200 border border-cosmic-sky/30">Streak</i>
+                      <i className="not-italic text-[10px] px-2 py-0.5 rounded-full bg-cosmic-sky/15 text-blue-200 border border-cosmic-sky/30">{t('stats.streak')}</i>
                       {e.streak}
                     </span>
                     <span className="text-white font-semibold">{e.level}</span>

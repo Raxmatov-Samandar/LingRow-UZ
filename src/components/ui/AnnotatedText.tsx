@@ -59,6 +59,7 @@ export function AnnotatedText({ children }: Props) {
 function WordSpan({
   text, onSelect, isActive,
 }: { text: string; onSelect: (rect: DOMRect) => void; isActive: boolean }) {
+  const { t } = useTranslation();
   const note = useWordNotes(s => s.notes[text.toLowerCase()]);
   const has = !!note;
 
@@ -69,7 +70,7 @@ function WordSpan({
   return (
     <span
       onClick={click}
-      title={has ? `${note.translation}${note.note ? ' — ' + note.note : ''}` : 'Click to add a note'}
+      title={has ? `${note.translation}${note.note ? ' — ' + note.note : ''}` : t('ui.note.click')}
       className={`cursor-pointer transition rounded-sm
                   ${has
                     ? 'bg-yellow-200/70 underline decoration-amber-500 decoration-2 underline-offset-2 hover:bg-yellow-300'
@@ -145,7 +146,7 @@ function NotePopover({
         <h3 lang="en" className="text-lg font-bold text-slate-900 lowercase">{word}</h3>
         {existing && (
           <span className="text-[10px] uppercase tracking-wider px-1.5 py-0.5 rounded bg-amber-200 text-amber-800 font-semibold">
-            saved
+            {t('ui.note.saved')}
           </span>
         )}
         <button onClick={onClose} className="ml-auto text-slate-500 hover:text-slate-900 text-lg leading-none">×</button>
@@ -154,14 +155,14 @@ function NotePopover({
       <div className="p-3 flex flex-col gap-3">
         <label className="block">
           <span className="text-[10px] uppercase tracking-wide text-slate-500 font-semibold">
-            🇺🇿 Translation
+            🇺🇿 {t('ui.note.translation')}
           </span>
           <input
             autoFocus
             value={translation}
             onChange={e => setTranslation(e.target.value)}
             onKeyDown={e => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) save(); }}
-            placeholder="Sizning tarjimangiz…"
+            placeholder={t('ui.note.transPlaceholder')}
             className="mt-1 w-full px-3 py-2 rounded-lg border border-slate-300 text-sm text-slate-900 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200"
           />
         </label>
@@ -184,21 +185,21 @@ function NotePopover({
           {existing ? (
             <button onClick={deleteNote}
                     className="text-xs text-rose-600 hover:underline">
-              Delete
+              {t('common.delete')}
             </button>
           ) : <span />}
           <div className="flex gap-2">
             <button onClick={onClose}
                     className="px-3 py-1.5 rounded-lg text-xs text-slate-600 hover:bg-slate-100">
-              Cancel
+              {t('common.cancel')}
             </button>
             <button onClick={save}
                     className="px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-600 text-white hover:bg-blue-700">
-              Save
+              {t('common.save')}
             </button>
           </div>
         </div>
-        <p className="text-[10px] text-slate-400 text-center">⌘/Ctrl + Enter to save quickly</p>
+        <p className="text-[10px] text-slate-400 text-center">{t('ui.note.hotkey')}</p>
       </div>
     </motion.div>
   );

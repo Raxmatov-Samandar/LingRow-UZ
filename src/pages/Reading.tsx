@@ -14,6 +14,7 @@ import { Topbar } from '@/components/layout/Topbar';
 import { useActivity } from '@/store/activity';
 import { useWordNotes } from '@/store/wordNotes';
 import { learning } from '@/lib/api';
+import { getLang } from '@/i18n';
 import { bookLabel, sortBooks, splitOptions } from '@/lib/cambridgeBooks';
 import type { CambridgeBook } from '@/types';
 import { AnnotatedText } from '@/components/ui/AnnotatedText';
@@ -206,7 +207,7 @@ export function Reading() {
         {/* Test selector — pick a book, then one of its tests */}
         {availableTests.length > 1 && (
           <div className="glass-panel px-4 py-2.5 flex items-center gap-2 flex-wrap">
-            <span className="text-[10px] tracking-[0.2em] text-slate-400">BOOK</span>
+            <span className="text-[10px] tracking-[0.2em] text-slate-400">{t('ui.layout.book')}</span>
             <select
               value={activeBook}
               onChange={e => {
@@ -328,8 +329,8 @@ export function Reading() {
           <aside lang="en" className="paper-panel overflow-auto flex flex-col gap-4">
             {hasQuestions ? (
               <>
-                <p className="text-[10px] tracking-[0.25em] text-slate-500">
-                  QUESTIONS {part.questions[0].num}–{part.questions[part.questions.length - 1].num}
+                <p lang={getLang()} className="text-[10px] tracking-[0.25em] text-slate-500">
+                  {t('test.questions')} {part.questions[0].num}–{part.questions[part.questions.length - 1].num}
                 </p>
                 {part.intro && (
                   <div className="rounded-xl border border-slate-300 bg-white/70 p-3.5 text-[13px] leading-6 text-slate-800 whitespace-pre-line">
@@ -345,7 +346,7 @@ export function Reading() {
                 ))}
               </>
             ) : (
-              <p className="text-sm text-slate-600 italic">No questions were parsed for this part — check the raw text in the Dev Panel and re-upload if needed.</p>
+              <p lang={getLang()} className="text-sm text-slate-600 italic">{t('ui.tst.noQuestions')}</p>
             )}
 
             {submitted && <ScoreSummary correct={correct} total={total} band={band} />}
@@ -368,6 +369,7 @@ function QuestionItem({
   /** true = correct, false = incorrect, null = no answer key to grade against */
   gradeState: boolean | null;
 }) {
+  const { t } = useTranslation();
   const ungraded = submitted && gradeState === null;
   const wrong = submitted && gradeState === false && value;
   const right = submitted && gradeState === true;
@@ -422,17 +424,17 @@ function QuestionItem({
           value={value}
           onChange={e => onChange(e.target.value)}
           disabled={submitted}
-          placeholder={`Type answer (${q.wordLimit ? `≤ ${q.wordLimit} word${q.wordLimit > 1 ? 's' : ''}` : ''})`}
+          placeholder={q.wordLimit ? t('ui.tst.typeLimit', { n: q.wordLimit }) : t('test.typeAnswer')}
           className="paper-input"
         />
       )}
 
       {ungraded && (
-        <p className="text-[11px] text-slate-500 mt-2 italic">Not auto-graded — no answer key was extracted for this question.</p>
+        <p lang={getLang()} className="text-[11px] text-slate-500 mt-2 italic">{t('ui.tst.ungraded')}</p>
       )}
       {wrong && (
         <p className="text-[11px] text-rose-700 mt-2">
-          Correct: <b>{q.answers.join(' / ')}</b>
+          <span lang={getLang()}>{t('test.correctIs')}</span> <b>{q.answers.join(' / ')}</b>
         </p>
       )}
     </div>
@@ -443,6 +445,7 @@ function QuestionItem({
 // ───────────────────────── Saved word notes summary ─────────────────────────
 
 function NotesSummary() {
+  const { t } = useTranslation();
   const notes = useWordNotes(s => s.notes);
   const remove = useWordNotes(s => s.remove);
   const list = Object.values(notes);
@@ -450,8 +453,8 @@ function NotesSummary() {
 
   return (
     <details className="mt-6 border-t border-slate-300 pt-4">
-      <summary className="text-[11px] uppercase tracking-wider text-slate-500 cursor-pointer hover:text-slate-700">
-        📒 Your saved words ({list.length})
+      <summary lang={getLang()} className="text-[11px] uppercase tracking-wider text-slate-500 cursor-pointer hover:text-slate-700">
+        📒 {t('ui.tst.savedWords', { n: list.length })}
       </summary>
       <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2">
         {list.map(n => (
@@ -464,7 +467,7 @@ function NotesSummary() {
             </div>
             <button onClick={() => remove(n.word)}
                     className="text-slate-400 hover:text-rose-600 leading-none text-base"
-                    title="Delete">×</button>
+                    title={t('common.delete')}>×</button>
           </div>
         ))}
       </div>
@@ -489,15 +492,16 @@ function Choice({
 }
 
 function ScoreSummary({ correct, total, band }: { correct: number; total: number; band: number }) {
+  const { t } = useTranslation();
   return (
-    <div className="rounded-2xl p-4 border-2 border-emerald-500/50 bg-emerald-500/10 mt-2">
-      <p className="text-sm font-bold text-emerald-700 mb-1">Test complete</p>
+    <div lang={getLang()} className="rounded-2xl p-4 border-2 border-emerald-500/50 bg-emerald-500/10 mt-2">
+      <p className="text-sm font-bold text-emerald-700 mb-1">{t('test.testComplete')}</p>
       {total > 0 ? (
         <p className="text-[13px] text-slate-800">
-          Overall: <b className="text-slate-900">{correct}/{total}</b> · estimated band <b className="text-slate-900">{band.toFixed(1)}</b>
+          {t('test.overall')} <b className="text-slate-900">{correct}/{total}</b> · {t('test.estimatedBand')} <b className="text-slate-900">{band.toFixed(1)}</b>
         </p>
       ) : (
-        <p className="text-[13px] text-slate-800">No auto-gradable questions in this test — answer key wasn't available.</p>
+        <p className="text-[13px] text-slate-800">{t('ui.tst.noKey')}</p>
       )}
     </div>
   );

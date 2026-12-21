@@ -5,6 +5,7 @@
 // =============================================================================
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
@@ -15,6 +16,7 @@ import { ALL_CEFR, type CEFR } from '@/data/vocabulary/cambridge-bank';
 const SUGGESTED_UZ_TOPICS = ["ta'lim", 'texnologiya', 'fan', 'tibbiyot', 'biznes', 'tabiat', 'sport', 'madaniyat', 'tarix', 'falsafa'];
 
 export function ArticleEditor() {
+  const { t } = useTranslation();
   const { id } = useParams<{ id?: string }>();
   const navigate = useNavigate();
   const list   = useUserArticles(s => s.list);
@@ -76,9 +78,9 @@ export function ArticleEditor() {
 
   function save() {
     setError(null);
-    if (!title.trim())     return setError('Title is required.');
-    if (body.trim().length < 100) return setError('Article body should be at least 100 characters.');
-    if (topics.length === 0) return setError('Add at least one topic / category.');
+    if (!title.trim())     return setError(t('editor.errors.titleRequired'));
+    if (body.trim().length < 100) return setError(t('editor.errors.bodyShort'));
+    if (topics.length === 0) return setError(t('editor.errors.topicRequired'));
 
     const cleanGlossary = glossary.filter(g => g.word.trim());
     const cleanQuestions = questions.filter(q => q.prompt.trim() && q.options.every(o => o.trim()));
@@ -107,7 +109,7 @@ export function ArticleEditor() {
 
   function deleteArticle() {
     if (!editing) return;
-    if (!confirm(`Delete "${editing.title}"? This cannot be undone.`)) return;
+    if (!confirm(t('ui.art.confirmDelete', { title: editing.title }))) return;
     remove(editing.id);
     navigate('/library');
   }
@@ -118,44 +120,44 @@ export function ArticleEditor() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={editing ? 'Edit article' : 'New article'}
-                bannerSubtitle="Upload your own daily reading material — saved locally on this device." />
+        <Topbar variant="banner" bannerTitle={editing ? t('editor.edit') : t('editor.new')}
+                bannerSubtitle={t('editor.sub')} />
 
         <section className="grid lg:grid-cols-[1fr_360px] grid-cols-1 gap-3 lg:gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
           <article className="paper-panel overflow-auto">
             <div className="flex items-center justify-between mb-4">
               <button onClick={() => navigate('/library')} className="text-xs text-slate-500 hover:text-slate-800">
-                ← Back to library
+                ← {t('article.backToLibrary')}
               </button>
               {editing && (
-                <button onClick={deleteArticle} className="text-xs text-rose-600 hover:underline">Delete article</button>
+                <button onClick={deleteArticle} className="text-xs text-rose-600 hover:underline">{t('editor.deleteArticle')}</button>
               )}
             </div>
 
-            <Field label="Title" required>
+            <Field label={t('editor.title')} required>
               <input value={title} onChange={e => setTitle(e.target.value)}
-                     placeholder="e.g. The science of sleep"
+                     placeholder={t('editor.titlePlaceholder')}
                      className="paper-input text-lg font-bold" />
             </Field>
 
-            <Field label="Subtitle (optional)">
+            <Field label={t('editor.subtitle')}>
               <input value={subtitle} onChange={e => setSubtitle(e.target.value)}
-                     placeholder="One short summary line shown under the title"
+                     placeholder={t('editor.subtitlePlaceholder')}
                      className="paper-input" />
             </Field>
 
             <div className="grid grid-cols-3 gap-3 mt-3">
-              <Field label="CEFR level">
+              <Field label={t('editor.cefr')}>
                 <select value={cefr} onChange={e => setCefr(e.target.value as CEFR)} className="paper-input">
                   {ALL_CEFR.map(l => <option key={l}>{l}</option>)}
                 </select>
               </Field>
-              <Field label="Reading time (min)">
+              <Field label={t('editor.readingTime')}>
                 <input type="number" min={1} max={60} value={readingMin}
                        onChange={e => setReadingMin(Number(e.target.value) || 1)}
                        className="paper-input" />
               </Field>
-              <Field label="Cover image URL (optional)">
+              <Field label={t('editor.cover')}>
                 <input value={cover} onChange={e => setCover(e.target.value)}
                        placeholder="https://…"
                        className="paper-input" />
@@ -163,7 +165,7 @@ export function ArticleEditor() {
             </div>
 
             {/* Topics / categories */}
-            <Field label="Topics / Categories" required>
+            <Field label={t('editor.topics')} required>
               <div className="flex flex-wrap gap-1.5 mb-2">
                 {topics.map(t => (
                   <span key={t} className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-blue-100 text-blue-900 border border-blue-300 text-[12px]">
@@ -176,13 +178,13 @@ export function ArticleEditor() {
                 <input value={topicInput}
                        onChange={e => setTopicInput(e.target.value)}
                        onKeyDown={e => { if (e.key === 'Enter' || e.key === ',') { e.preventDefault(); addTopic(topicInput); } }}
-                       placeholder="Type and press Enter — e.g. ta'lim"
+                       placeholder={t('editor.topicsPlaceholder')}
                        className="paper-input flex-1" />
                 <button onClick={() => addTopic(topicInput)}
                         className="px-4 py-2 rounded-md text-sm font-bold bg-blue-600 text-white hover:bg-blue-700">+</button>
               </div>
               <div className="mt-2">
-                <p className="text-[10px] uppercase tracking-wide text-slate-500 mb-1">Suggestions:</p>
+                <p className="text-[10px] uppercase tracking-wide text-slate-500 mb-1">{t('editor.suggestions')}</p>
                 <div className="flex flex-wrap gap-1.5">
                   {[...SUGGESTED_UZ_TOPICS, ...TOPIC_SUGGESTIONS].map(t => (
                     <button key={t} onClick={() => addTopic(t)}
@@ -195,16 +197,16 @@ export function ArticleEditor() {
               </div>
             </Field>
 
-            <Field label={`Body (paragraphs separated by blank lines) · ${wordCount} word${wordCount === 1 ? '' : 's'}`} required>
+            <Field label={`${t('editor.body')} · ${t('ui.lab.wc', { n: wordCount })}`} required>
               <textarea value={body} onChange={e => setBody(e.target.value)}
                         rows={12}
-                        placeholder={`Paragraph one…\n\nParagraph two…\n\nUse two newlines between paragraphs.`}
+                        placeholder={t('editor.bodyPlaceholder')}
                         className="paper-input font-serif leading-7 resize-y min-h-[260px]" />
             </Field>
 
-            <Field label="Source / attribution (optional)">
+            <Field label={t('editor.source')}>
               <input value={source} onChange={e => setSource(e.target.value)}
-                     placeholder="e.g. The Economist · BBC News · Original"
+                     placeholder={t('editor.sourcePlaceholder')}
                      className="paper-input" />
             </Field>
 
@@ -212,10 +214,10 @@ export function ArticleEditor() {
 
             <div className="flex justify-end gap-2 mt-6">
               <button onClick={() => navigate('/library')}
-                      className="px-5 py-2.5 rounded-full text-sm text-slate-600 hover:bg-slate-100">Cancel</button>
+                      className="px-5 py-2.5 rounded-full text-sm text-slate-600 hover:bg-slate-100">{t('common.cancel')}</button>
               <button onClick={save}
                       className="px-7 py-2.5 rounded-full text-sm font-bold bg-blue-600 text-white hover:bg-blue-700">
-                {editing ? 'Save changes' : 'Publish article'}
+                {editing ? t('editor.saveChanges') : t('editor.publish')}
               </button>
             </div>
           </article>
@@ -225,25 +227,25 @@ export function ArticleEditor() {
             {/* Glossary editor */}
             <div>
               <div className="flex items-center justify-between mb-2">
-                <p className="text-[11px] tracking-[0.2em] text-slate-400">GLOSSARY</p>
+                <p className="text-[11px] tracking-[0.2em] text-slate-400">{t('editor.glossarySection')}</p>
                 <button onClick={addGlossary}
                         className="text-[11px] px-2 py-1 rounded-full bg-cosmic-mint/15 text-cosmic-mint border border-cosmic-mint/40 hover:bg-cosmic-mint/25">
-                  + Add word
+                  {t('editor.addWord')}
                 </button>
               </div>
-              {glossary.length === 0 && <p className="text-[11px] text-slate-500 italic">No glossary words yet. Add hard words for the learner.</p>}
+              {glossary.length === 0 && <p className="text-[11px] text-slate-500 italic">{t('editor.glossaryEmpty')}</p>}
               <div className="flex flex-col gap-2">
                 {glossary.map((g, i) => (
                   <div key={i} className="rounded-lg p-2.5 bg-white/[0.03] border border-white/8 flex flex-col gap-1.5">
                     <div className="flex gap-1.5">
                       <input value={g.word} onChange={e => setGlossaryAt(i, { word: e.target.value })}
-                             placeholder="word" className="input-glass flex-1 text-xs" />
-                      <button onClick={() => removeGlossary(i)} className="px-2 text-rose-300 hover:text-rose-500" title="Remove">×</button>
+                             placeholder={t('ui.art.wordPh')} className="input-glass flex-1 text-xs" />
+                      <button onClick={() => removeGlossary(i)} className="px-2 text-rose-300 hover:text-rose-500" title={t('ui.art.remove')}>×</button>
                     </div>
                     <input value={g.defEn} onChange={e => setGlossaryAt(i, { defEn: e.target.value })}
-                           placeholder="EN definition" className="input-glass text-xs" />
+                           placeholder={t('ui.art.defEn')} className="input-glass text-xs" />
                     <input value={g.defUz} onChange={e => setGlossaryAt(i, { defUz: e.target.value })}
-                           placeholder="UZ tarjima" className="input-glass text-xs" />
+                           placeholder={t('ui.art.defUz')} className="input-glass text-xs" />
                   </div>
                 ))}
               </div>
@@ -252,25 +254,25 @@ export function ArticleEditor() {
             {/* Quiz editor */}
             <div>
               <div className="flex items-center justify-between mb-2">
-                <p className="text-[11px] tracking-[0.2em] text-slate-400">QUICK QUESTIONS</p>
+                <p className="text-[11px] tracking-[0.2em] text-slate-400">{t('editor.quickQuestions')}</p>
                 <button onClick={addQuestion}
                         className="text-[11px] px-2 py-1 rounded-full bg-cosmic-sky/15 text-cosmic-sky border border-cosmic-sky/40 hover:bg-cosmic-sky/25">
-                  + Add question
+                  {t('editor.addQuestion')}
                 </button>
               </div>
-              {questions.length === 0 && <p className="text-[11px] text-slate-500 italic">Optional — 2-4 quick comprehension questions.</p>}
+              {questions.length === 0 && <p className="text-[11px] text-slate-500 italic">{t('editor.questionsEmpty')}</p>}
               <div className="flex flex-col gap-2">
                 {questions.map((q, i) => (
                   <div key={i} className="rounded-lg p-2.5 bg-white/[0.03] border border-white/8 flex flex-col gap-1.5">
                     <div className="flex gap-1.5">
                       <input value={q.prompt} onChange={e => setQuestionAt(i, { prompt: e.target.value })}
-                             placeholder={`Q${i + 1} prompt`} className="input-glass flex-1 text-xs" />
-                      <button onClick={() => removeQuestion(i)} className="px-2 text-rose-300 hover:text-rose-500" title="Remove">×</button>
+                             placeholder={t('ui.art.qPrompt', { n: i + 1 })} className="input-glass flex-1 text-xs" />
+                      <button onClick={() => removeQuestion(i)} className="px-2 text-rose-300 hover:text-rose-500" title={t('ui.art.remove')}>×</button>
                     </div>
                     {q.options.map((opt, optIdx) => (
                       <div key={optIdx} className="flex items-center gap-1.5">
                         <button onClick={() => setQuestionAt(i, { correct: optIdx })}
-                                title="Mark as correct"
+                                title={t('ui.art.markBtn')}
                                 className={`w-6 h-6 rounded-full text-[10px] font-bold transition
                                             ${q.correct === optIdx
                                               ? 'bg-emerald-500 text-white'
@@ -278,11 +280,11 @@ export function ArticleEditor() {
                           {String.fromCharCode(65 + optIdx)}
                         </button>
                         <input value={opt} onChange={e => setOption(i, optIdx, e.target.value)}
-                               placeholder={`Option ${String.fromCharCode(65 + optIdx)}`}
+                               placeholder={t('ui.art.option', { l: String.fromCharCode(65 + optIdx) })}
                                className="input-glass flex-1 text-xs" />
                       </div>
                     ))}
-                    <p className="text-[10px] text-slate-500">Click the green letter to mark the correct answer.</p>
+                    <p className="text-[10px] text-slate-500">{t('editor.markCorrect')}</p>
                   </div>
                 ))}
               </div>

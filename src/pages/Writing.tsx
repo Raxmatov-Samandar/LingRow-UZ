@@ -1,4 +1,4 @@
-import { useTranslation } from 'react-i18next';
+import { Trans, useTranslation } from 'react-i18next';
 import { ClipboardList, PenLine, Timer } from 'lucide-react';
 // =============================================================================
 // Writing test page — Cambridge IELTS 10–19 Academic (4 tests each) + C18 GT Test 1.
@@ -89,13 +89,13 @@ function WritingTestView({ test: WRITING_TEST, picker }: { test: WritingTest; pi
         {/* Task tabs + master timer */}
         <div className="glass-panel px-4 py-3 flex items-center gap-3 flex-wrap">
           <div className="flex gap-1.5">
-            {WRITING_TEST.tasks.map((t, i) => (
-              <button key={t.taskNum} onClick={() => setTaskIdx(i as 0 | 1)}
+            {WRITING_TEST.tasks.map((tk, i) => (
+              <button key={tk.taskNum} onClick={() => setTaskIdx(i as 0 | 1)}
                       className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition
                                   ${i === taskIdx
                                     ? 'bg-cosmic-mint/15 border border-cosmic-mint/45 text-cosmic-mint'
                                     : 'border border-white/10 text-slate-300 hover:bg-white/[0.05]'}`}>
-                Task {t.taskNum} · {t.durationMin}m · ≥{t.minWords}w
+                Task {tk.taskNum} · {tk.durationMin} {t('ui.lib.minShort')}<span className="hidden sm:inline"> · ≥{tk.minWords} {t('ui.tst.wShort')}</span>
               </button>
             ))}
           </div>
@@ -192,20 +192,20 @@ function WritingTestView({ test: WRITING_TEST, picker }: { test: WritingTest; pi
               <>
                 <div className="glass-panel p-4 flex items-center justify-between gap-4">
                   <div>
-                    <p className="text-xs text-slate-400">Overall Score</p>
+                    <p className="text-xs text-slate-400">{t('test.overallScore')}</p>
                     <p className="text-4xl font-extrabold text-white">{state.result.score}%</p>
                     <p className="text-[11px] text-cosmic-mint mt-0.5">≈ Band {(4.5 + state.result.score / 100 * 4.5).toFixed(1)}</p>
                   </div>
                   <div className="flex gap-2">
-                    <MetricRing value={state.result.accuracy} label="Accuracy" color="blue" />
-                    <MetricRing value={state.result.fluency} label="Fluency" color="green" />
-                    <MetricRing value={state.result.pronunciation} label="Style" color="green" />
+                    <MetricRing value={state.result.accuracy} label={t('test.accuracy')} color="blue" />
+                    <MetricRing value={state.result.fluency} label={t('test.fluency')} color="green" />
+                    <MetricRing value={state.result.pronunciation} label={t('test.style')} color="green" />
                   </div>
                 </div>
 
                 {state.result.feedback.map((line, i) => (
                   <div key={i} className="glass-panel p-3.5">
-                    <h5 className="text-xs font-bold text-cosmic-mint mb-1">AI Feedback #{i + 1}</h5>
+                    <h5 className="text-xs font-bold text-cosmic-mint mb-1">{t('test.aiFeedback')} #{i + 1}</h5>
                     <p className="text-[12.5px] text-slate-200 leading-relaxed">{line}</p>
                   </div>
                 ))}
@@ -226,7 +226,7 @@ function WritingTestView({ test: WRITING_TEST, picker }: { test: WritingTest; pi
                   <li>• {t('ui.tst.ck2')}</li>
                   <li>• {t('ui.tst.ck3')}</li>
                   <li>• {t('ui.tst.ck4')}</li>
-                  <li>• Aim for at least <b>{task.minWords}</b> words</li>
+                  <li>• <Trans i18nKey="ui.tst.aimWords" values={{ n: task.minWords }} components={{ b: <b /> }} /></li>
                 </ul>
               </div>
             )}

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
@@ -8,6 +9,7 @@ import { useAuth } from '@/store/auth';
 import type { ParentalControls } from '@/types';
 
 export function ParentSettings() {
+  const { t } = useTranslation();
   const qc = useQueryClient();
   const user = useAuth(s => s.user);
   const { data: children } = useQuery({
@@ -39,7 +41,7 @@ export function ParentSettings() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle="Parental Controls" bannerSubtitle="Time limits, content filters, AI safety" />
+        <Topbar variant="banner" bannerTitle={t('parent.settings.title')} bannerSubtitle={t('parent.settings.subtitle')} />
 
         <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5">
           <div className="flex gap-2">
@@ -58,46 +60,45 @@ export function ParentSettings() {
           {controls && (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div className="glass-panel p-5">
-                <h3 className="text-lg font-bold text-white mb-4">⏰ Time controls</h3>
-                <Field label="Daily limit (minutes)">
+                <h3 className="text-lg font-bold text-white mb-4">⏰ {t('parent.settings.timeControls').replace(/^\S+\s/, '')}</h3>
+                <Field label={t('parent.settings.dailyLimit')}>
                   <input type="number" min={15} max={240} step={15}
                          className="input-glass" value={controls.dailyLimitMins}
                          onChange={e => setField('dailyLimitMins', Number(e.target.value))} />
                 </Field>
-                <Field label="Allowed from">
+                <Field label={t('parent.settings.allowedFrom')}>
                   <input type="time" className="input-glass" value={controls.allowedFrom}
                          onChange={e => setField('allowedFrom', e.target.value)} />
                 </Field>
-                <Field label="Allowed until">
+                <Field label={t('parent.settings.allowedTo')}>
                   <input type="time" className="input-glass" value={controls.allowedTo}
                          onChange={e => setField('allowedTo', e.target.value)} />
                 </Field>
               </div>
 
               <div className="glass-panel p-5">
-                <h3 className="text-lg font-bold text-white mb-4">🔒 Content & safety</h3>
-                <Toggle label="Allow AI chat (tutor)"
+                <h3 className="text-lg font-bold text-white mb-4">🔒 {t('parent.settings.contentSafety').replace(/^\S+\s/, '')}</h3>
+                <Toggle label={t('parent.settings.aiChat')}
                         checked={controls.aiChatEnabled}
                         onChange={v => setField('aiChatEnabled', v)} />
-                <Toggle label="Show community leaderboard"
+                <Toggle label={t('parent.settings.leaderboard')}
                         checked={controls.leaderboardVisible}
                         onChange={v => setField('leaderboardVisible', v)} />
                 <p className="text-xs text-slate-400 mt-4">
-                  When AI chat is disabled, the child can still complete lessons but cannot have free-form
-                  conversations with the AI tutor — useful for younger learners.
+                  {t('parent.settings.aiNote')}
                 </p>
               </div>
 
               <div className="glass-panel p-5 col-span-2">
-                <h3 className="text-lg font-bold text-white mb-4">🔔 Notifications (SMS)</h3>
+                <h3 className="text-lg font-bold text-white mb-4">🔔 {t('ui.par.notifSms')}</h3>
                 <div className="grid grid-cols-2 gap-3 text-sm">
-                  <Toggle label="Daily summary at 8:00 PM"
+                  <Toggle label={t('parent.settings.dailySummary')}
                           checked={controls.notifyDailySummary}
                           onChange={v => setField('notifyDailySummary', v)} />
-                  <Toggle label="When session is missed"
+                  <Toggle label={t('parent.settings.missedSession')}
                           checked={controls.notifyMissedSession}
                           onChange={v => setField('notifyMissedSession', v)} />
-                  <Toggle label="When new badge earned"
+                  <Toggle label={t('parent.settings.newBadge')}
                           checked={controls.notifyNewBadge}
                           onChange={v => setField('notifyNewBadge', v)} />
                 </div>
@@ -125,7 +126,7 @@ function Toggle({ label, checked, onChange }: { label: string; checked: boolean;
       <span className="text-sm text-slate-200">{label}</span>
       <button type="button"
               onClick={() => onChange(!checked)}
-              className={`relative w-11 h-6 rounded-full transition ${checked ? 'bg-cosmic-mint' : 'bg-white/15'}`}>
+              className={`relative w-11 h-6 shrink-0 rounded-full transition ${checked ? 'bg-cosmic-mint' : 'bg-white/15'}`}>
         <span className={`absolute top-0.5 ${checked ? 'left-5' : 'left-0.5'} w-5 h-5 rounded-full bg-white transition-all`} />
       </button>
     </label>

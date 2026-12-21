@@ -118,8 +118,8 @@ export function Sidebar({ forceExpanded }: Props = {}) {
       {!forceExpanded && (
         <button
           onClick={toggle}
-          aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
-          title={collapsed ? 'Expand sidebar' : 'Collapse sidebar (focus mode)'}
+          aria-label={collapsed ? t('ui.layout.expand') : t('ui.layout.collapse')}
+          title={collapsed ? t('ui.layout.expand') : t('ui.layout.collapseHint')}
           className="absolute top-3 right-2 w-7 h-7 rounded-lg grid place-items-center text-slate-400 hover:bg-white/10 hover:text-white transition z-10"
         >
           <motion.svg

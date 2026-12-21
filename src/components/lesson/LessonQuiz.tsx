@@ -18,6 +18,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useActivity } from '@/store/activity'
 import { useProgress } from '@/store/progress'
+import { useTranslation } from 'react-i18next'
 import { getLang } from '@/i18n'
 
 // ─────────────────────────── Types ───────────────────────────
@@ -64,6 +65,7 @@ const KAHOOT_TILES: { bg: string; shape: 'triangle' | 'diamond' | 'circle' | 'sq
 // ─────────────────────────── Component ───────────────────────────
 
 export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabulary Quiz' }: Props) {
+  const { t } = useTranslation()
   const log = useActivity(s => s.log)
   const addXp = useProgress(s => s.addXp)
 
@@ -213,7 +215,7 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
         {/* Close button */}
         <button onClick={close}
                 className="absolute top-5 right-5 w-10 h-10 rounded-full grid place-items-center text-white bg-white/10 hover:bg-white/20 border border-white/15 backdrop-blur-md z-10 transition-transform active:scale-95"
-                aria-label="Close">
+                aria-label={t('common.close')}>
           ✕
         </button>
 
@@ -256,6 +258,7 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
 // ─────────────────────────── Intro ───────────────────────────
 
 function IntroScreen({ title, count, onStart }: { title: string; count: number; onStart: () => void }) {
+  const { t } = useTranslation()
   return (
     <motion.div
       initial={{ scale: 0.92, opacity: 0 }}
@@ -269,7 +272,7 @@ function IntroScreen({ title, count, onStart }: { title: string; count: number; 
         {title}
       </h1>
       <p className="mt-3 text-slate-300 text-sm leading-relaxed">
-        {count} questions · Faster = more points · Stay sharp
+        {t('ui.quiz.info', { n: count })}
       </p>
       <button onClick={onStart}
               className="mt-8 px-10 py-4 rounded-2xl text-lg font-bold tracking-wide text-slate-900 transition-transform active:scale-95"
@@ -277,7 +280,7 @@ function IntroScreen({ title, count, onStart }: { title: string; count: number; 
                 background: 'linear-gradient(135deg, #7ef7d3, #4fd6a6)',
                 boxShadow: '0 12px 40px rgba(126,247,211,0.45)',
               }}>
-        ▶ START
+        ▶ {t('ui.quiz.start')}
       </button>
     </motion.div>
   )
@@ -297,6 +300,7 @@ function PlayingScreen({
   streak: number
   onAnswer: (i: number) => void
 }) {
+  const { t } = useTranslation()
   const timerPct = (msLeft / QUESTION_MS) * 100
 
   return (
@@ -304,17 +308,17 @@ function PlayingScreen({
       {/* HUD */}
       <div className="flex items-center justify-between text-white text-sm font-bold">
         <span className="px-3 py-1.5 rounded-full bg-white/10 backdrop-blur border border-white/15">
-          Q {qIdx + 1} / {total}
+          {t('ui.quiz.q', { n: qIdx + 1, t: total })}
         </span>
         {streak >= 2 && (
           <span className="px-3 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-200"
                 key={streak}
                 style={{ animation: 'pop 0.4s ease-out' }}>
-            🔥 {streak}x streak
+            🔥 {t('ui.quiz.streakX', { n: streak })}
           </span>
         )}
         <span className="px-3 py-1.5 rounded-full bg-white/10 backdrop-blur border border-white/15 font-mono">
-          {score.toLocaleString()} pts
+          {t('ui.quiz.pts', { n: score.toLocaleString() })}
         </span>
       </div>
 
@@ -343,7 +347,7 @@ function PlayingScreen({
         className="text-center px-4 py-6 rounded-3xl bg-white/[0.05] backdrop-blur-md border border-white/10"
       >
         <p className="text-xs uppercase tracking-[0.2em] text-slate-400 font-bold mb-2">
-          What does this mean?
+          {t('ui.quiz.ask')}
         </p>
         <h2 lang="en" className="text-5xl font-extrabold text-white tracking-tight"
             style={{ textShadow: '0 4px 30px rgba(120,180,255,0.5)' }}>
@@ -403,7 +407,7 @@ function PlayingScreen({
           animate={{ y: 0, opacity: 1 }}
           className={`text-center font-extrabold text-2xl ${picked === q.answer ? 'text-cosmic-mint' : 'text-rose-300'}`}
         >
-          {picked === -1 ? '⌛ Time\'s up!' : picked === q.answer ? '🎉 Correct!' : '😞 Not quite'}
+          {picked === -1 ? `⌛ ${t('ui.quiz.timeUp')}` : picked === q.answer ? `🎉 ${t('ui.quiz.correct')}` : `😞 ${t('ui.quiz.wrong')}`}
         </motion.div>
       )}
     </div>
@@ -427,6 +431,7 @@ function SummaryScreen({ score, correct, total, maxStreak, onClose, onRetry }: {
   onClose: () => void
   onRetry: () => void
 }) {
+  const { t } = useTranslation()
   const accuracy = total ? Math.round((correct / total) * 100) : 0
   const emoji =
     accuracy >= 90 ? '🏆' :
@@ -442,24 +447,24 @@ function SummaryScreen({ score, correct, total, maxStreak, onClose, onRetry }: {
       className="text-center max-w-md w-full"
     >
       <div className="text-7xl mb-3">{emoji}</div>
-      <h2 className="text-3xl font-extrabold text-white">Quiz complete!</h2>
-      <p className="mt-2 text-slate-300 text-sm">You earned {score.toLocaleString()} XP</p>
+      <h2 className="text-3xl font-extrabold text-white">{t('ui.quiz.complete')}</h2>
+      <p className="mt-2 text-slate-300 text-sm">{t('ui.quiz.earned', { n: score.toLocaleString() })}</p>
 
       <div className="mt-6 grid grid-cols-3 gap-3">
-        <Stat label="Score"    value={score.toLocaleString()} mint />
-        <Stat label="Accuracy" value={`${accuracy}%`} />
-        <Stat label="Streak"   value={`${maxStreak}x`} />
+        <Stat label={t('ui.quiz.score')} value={score.toLocaleString()} mint />
+        <Stat label={t('ui.quiz.accuracy')} value={`${accuracy}%`} />
+        <Stat label={t('ui.quiz.streak')} value={`${maxStreak}x`} />
       </div>
 
       <div className="mt-7 flex items-center justify-center gap-3">
         <button onClick={onRetry}
                 className="px-6 py-3 rounded-2xl font-bold text-white bg-white/10 border border-white/20 hover:bg-white/15 transition active:scale-95">
-          Retry
+          {t('ui.quiz.retry')}
         </button>
         <button onClick={onClose}
                 className="px-6 py-3 rounded-2xl font-bold text-slate-900 transition active:scale-95"
                 style={{ background: 'linear-gradient(135deg, #7ef7d3, #4fd6a6)', boxShadow: '0 10px 30px rgba(126,247,211,0.4)' }}>
-          Done
+          {t('common.done')}
         </button>
       </div>
     </motion.div>

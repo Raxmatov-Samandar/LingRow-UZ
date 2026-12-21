@@ -83,11 +83,11 @@ export function FloatingTutor() {
 
             <p className="text-[11px] text-slate-400 mb-2">{t('floatingTutor.quickAsk')}</p>
             <div className="flex flex-col gap-1.5">
-              <Quick onClick={() => { setOpen(false); go('/tutor', `Looking at my last week: lessons ${stats.lessonsDone}, vocab ${stats.vocabReviewed}, quizzes ${stats.quizzesTaken}. Where am I weakest right now?`); }}
+              <Quick onClick={() => { setOpen(false); go('/tutor', t('ui.ask.weakest', { lessons: stats.lessonsDone, vocab: stats.vocabReviewed, quizzes: stats.quizzesTaken })); }}
                      text={t('floatingTutor.diagnose')} />
-              <Quick onClick={() => { setOpen(false); go('/tutor', 'Build me a 7-day study plan based on my recent activity.'); }}
+              <Quick onClick={() => { setOpen(false); go('/tutor', t('ui.ask.plan7')); }}
                      text={t('floatingTutor.plan7')} />
-              <Quick onClick={() => { setOpen(false); go('/tutor', 'Predict my IELTS band based on what I\'ve done so far.'); }}
+              <Quick onClick={() => { setOpen(false); go('/tutor', t('ui.ask.band')); }}
                      text={t('floatingTutor.predictBand')} />
               <Quick onClick={() => { setOpen(false); go('/tutor'); }}
                      text={t('floatingTutor.openChat')} highlight />

@@ -6,6 +6,7 @@
 //   • mp3 / wav / m4a  → <audio controls>
 // Wrapped in a 16:9 container for video-shaped media so the layout doesn't jump.
 // =============================================================================
+import { useTranslation } from 'react-i18next'
 import { detectMedia, isIframeMedia, type MediaInfo } from '@/lib/media'
 import { cn } from '@/lib/cn'
 
@@ -21,10 +22,11 @@ interface Props {
 }
 
 export function MediaPlayer({ url, className, bare, poster, title }: Props) {
+  const { t } = useTranslation()
   const info = detectMedia(url ?? '')
   if (!info.embedUrl) {
     return (
-      <Empty className={className}>No media URL.</Empty>
+      <Empty className={className}>{t('ui.layout.noMedia')}</Empty>
     )
   }
 
@@ -104,9 +106,10 @@ function Empty({ children, className }: { children: React.ReactNode; className?:
 }
 
 function UnknownFallback({ info, className }: { info: MediaInfo; className?: string }) {
+  const { t } = useTranslation()
   return (
     <div className={cn('w-full p-3 rounded-xl border border-amber-400/30 bg-amber-400/5 text-amber-200 text-xs', className)}>
-      ⚠ Format aniqlanmadi. <a href={info.original} target="_blank" rel="noopener noreferrer" className="underline">Linkni yangi tabda ochish</a>
+      ⚠ {t('ui.layout.unknownFormat')} <a href={info.original} target="_blank" rel="noopener noreferrer" className="underline">{t('ui.layout.openNewTab')}</a>
     </div>
   )
 }

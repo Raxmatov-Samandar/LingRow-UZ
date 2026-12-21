@@ -387,6 +387,7 @@ function Chips({ label, items, color }: { label: string; items: string[]; color:
 }
 
 function PronGroup({ label, ipa, audio }: { label: string; ipa: string; audio?: string }) {
+  const { t } = useTranslation();
   function play() {
     if (!audio) return;
     new Audio(`/${audio}`).play().catch(() => { /* ignore */ });
@@ -396,7 +397,7 @@ function PronGroup({ label, ipa, audio }: { label: string; ipa: string; audio?: 
       <span className="text-[10px] tracking-widest text-slate-400">{label}</span>
       <span className="text-base text-slate-100 italic font-mono">{ipa}</span>
       <button onClick={play}
-              title={audio ? 'Play pronunciation' : 'Audio not available'}
+              title={audio ? t('ui.review.play') : t('ui.review.noAudio')}
               className={`ml-1 w-7 h-7 rounded-full grid place-items-center transition
                           ${audio ? 'bg-cosmic-mint/20 text-cosmic-mint hover:bg-cosmic-mint/30' : 'bg-white/[0.04] text-slate-500 cursor-not-allowed'}`}>
         <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">

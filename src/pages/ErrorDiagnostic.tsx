@@ -128,7 +128,7 @@ export function ErrorDiagnostic() {
               {check && (
                 <div className={`mt-5 rounded-2xl p-4 border ${check.correct ? 'border-cosmic-mint/30 bg-cosmic-mint/[0.05]' : 'border-amber-300/30 bg-amber-300/[0.05]'}`}>
                   <p lang="uz" className="text-sm font-bold mb-1.5">
-                    {check.correct ? '✅ To\'g\'ri!' : '❌ Noto\'g\'ri'}
+                    {check.correct ? `✅ ${t('ui.dna.right')}` : `❌ ${t('ui.dna.wrong')}`}
                   </p>
                   <p lang="uz" className="text-sm text-slate-200 leading-relaxed">💡 {check.explanation}</p>
                   <button onClick={next}

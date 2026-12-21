@@ -262,7 +262,7 @@ function ProgressMiniChart() {
                         : 'rgba(255,255,255,0.07)',
                     boxShadow: isToday ? '0 4px 14px rgba(80,220,170,0.35)' : undefined,
                   }}
-                  title={`${d.count} lessons`}
+                  title={t('ui.par.lessons', { n: d.count })}
                 />
               </div>
               <span className={`text-[9px] font-mono uppercase tracking-wide ${isToday ? 'text-cosmic-mint font-bold' : 'text-slate-500'}`}>

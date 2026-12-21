@@ -16,13 +16,8 @@ const SECTIONS: { id: TutorSection; Icon: LucideIcon }[] = [
   { id: 'speaking',  Icon: Mic },
 ];
 
-const QUICK_PROMPTS: Record<TutorSection, string[]> = {
-  general:   ['What\'s my realistic Band target in 3 months?', 'Build me a weekly study plan', 'Why am I stuck at Band 5.5?'],
-  listening: ['Help me with Section 4 paraphrase traps', 'How do I stop missing the first answer?', 'Map labelling tips'],
-  reading:   ['True / False / Not Given strategy', 'How to skim 2,800 words in 60 minutes', 'Matching headings drill'],
-  writing:   ['Grade my Task 2 essay', 'Improve my introduction paragraph', 'Show me a Band 9 model intro'],
-  speaking:  ['Give me a Part 2 cue card', 'Examiner mode — Part 1 about hometown', 'Why is my fluency 6 not 7?'],
-};
+/** Quick prompts per section: ui.ask.<section>0 … 2 */
+const PROMPT_IDX = [0, 1, 2];
 
 export function AiTutor() {
   const { t } = useTranslation();
@@ -121,7 +116,7 @@ export function AiTutor() {
 
             <p className="hidden lg:block text-[11px] tracking-[0.2em] text-slate-400 px-1 mt-2">{t('tutor.quickPrompts')}</p>
             <div className="flex lg:flex-col gap-1.5 overflow-x-auto lg:overflow-visible -mx-1 px-1 lg:mx-0 lg:px-0">
-              {QUICK_PROMPTS[section].map(q => (
+              {PROMPT_IDX.map(i => t(`ui.ask.${section}${i}`)).map(q => (
                 <button key={q} onClick={() => send(q)}
                         className="shrink-0 max-w-[75vw] lg:max-w-none truncate lg:whitespace-normal text-left text-xs text-slate-300 px-3 py-2 rounded-xl bg-white/[0.03] border border-white/8 hover:bg-white/[0.06] hover:text-white transition">
                   {q}

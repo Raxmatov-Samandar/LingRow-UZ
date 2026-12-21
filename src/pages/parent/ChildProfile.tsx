@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
@@ -7,6 +8,7 @@ import { parentApi } from '@/lib/api';
 import { BarChart, Bar, XAxis, YAxis, ResponsiveContainer } from 'recharts';
 
 export function ChildProfile() {
+  const { t } = useTranslation();
   const { id = 'c1' } = useParams();
   const { data: children } = useQuery({ queryKey: ['parent.children'], queryFn: () => parentApi.getChildren('p1') });
   const { data: reports }  = useQuery({ queryKey: ['parent.reports', id], queryFn: () => parentApi.getReports(id) });
@@ -16,21 +18,21 @@ export function ChildProfile() {
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerTitle={child?.name ?? 'Child'} bannerSubtitle={`Age ${child?.age ?? '—'} · Linked ${child ? new Date(child.linkedAt).toLocaleDateString() : '—'}`} />
+        <Topbar variant="banner" bannerTitle={child?.name ?? t('ui.par.childName')} bannerSubtitle={t('ui.par.ageLinked', { age: child?.age ?? '—', date: child ? new Date(child.linkedAt).toLocaleDateString() : '—' })} />
 
         <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5">
-          <Link to="/parent" className="text-xs text-slate-400 hover:text-white">← Back to dashboard</Link>
+          <Link to="/parent" className="text-xs text-slate-400 hover:text-white">← {t('ui.par.back')}</Link>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-5">
-            <Stat label="Today"     value={`${reports?.[reports.length - 1]?.minutesSpent ?? 0} min`} />
-            <Stat label="Lessons"   value={String(reports?.[reports.length - 1]?.lessonsDone ?? 0)} />
-            <Stat label="XP earned" value={String(reports?.reduce((a, r) => a + r.xpEarned, 0) ?? 0)} />
-            <Stat label="Streak"    value="7 days" />
+            <Stat label={t('parent.child.todayMin')} value={t('ui.par.minN', { n: reports?.[reports.length - 1]?.minutesSpent ?? 0 })} />
+            <Stat label={t('parent.child.lessons')} value={String(reports?.[reports.length - 1]?.lessonsDone ?? 0)} />
+            <Stat label={t('parent.child.xpEarned')} value={String(reports?.reduce((a, r) => a + r.xpEarned, 0) ?? 0)} />
+            <Stat label={t('parent.child.streakLabel')} value={t('ui.par.days', { n: 7 })} />
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             <div className="glass-panel p-5">
-              <h3 className="text-lg font-bold text-white mb-3">Daily activity</h3>
+              <h3 className="text-lg font-bold text-white mb-3">{t('parent.child.dailyActivity')}</h3>
               <div className="h-[220px]">
                 <ResponsiveContainer>
                   <BarChart data={reports ?? []}>
@@ -43,14 +45,14 @@ export function ChildProfile() {
             </div>
 
             <div className="glass-panel p-5">
-              <h3 className="text-lg font-bold text-white mb-3">Last 5 sessions</h3>
+              <h3 className="text-lg font-bold text-white mb-3">{t('parent.child.lastSessions')}</h3>
               <ul className="flex flex-col gap-2 text-sm">
                 {reports?.slice().reverse().slice(0, 5).map(r => (
                   <li key={r.id} className="flex items-center justify-between px-3 py-2 rounded-lg bg-white/[0.04] border border-white/10">
                     <span className="text-slate-300">{r.date}</span>
-                    <span className="text-white font-semibold">{r.minutesSpent} min · {r.lessonsDone} lessons · {r.xpEarned} XP</span>
+                    <span className="text-white font-semibold">{t('ui.par.session', { m: r.minutesSpent, l: r.lessonsDone, x: r.xpEarned })}</span>
                     <span className={r.streakMaintained ? 'text-cosmic-mint' : 'text-rose-300'}>
-                      {r.streakMaintained ? '🔥 streak' : '— missed'}
+                      {r.streakMaintained ? `🔥 ${t('ui.par.streak')}` : `— ${t('ui.par.missed')}`}
                     </span>
                   </li>
                 ))}
