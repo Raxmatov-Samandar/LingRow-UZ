@@ -1580,15 +1580,16 @@ export const uz: Translation = {
       failed: "Qoida va misollarni yana bir bor ko'rib, qayta urinib ko'ring.",
     },
     english: {
+      why: "Izoh:",
       title: 'Ingliz tili',
       subtitle: "DTM ingliz tili imtihoni mavzulari — grammatika, lug'at va qisqa o'qish matnlari.",
       startDrill: 'Drill boshlash',
       t: {
-        grammar:    'Grammatika',     grammarDesc:    "Zamonlar, artikllar, modal fe'llar, conditional.",
+        grammar:    'Grammatika',     grammarDesc:    "Artikllar, modal fe'llar, shart gaplar, majhul nisbat.",
         vocabulary: "Lug'at",         vocabularyDesc: "Yuqori chastotali so'zlar va sinonimlar.",
         reading:    "O'qish",         readingDesc:    'Qisqa matnlar va savollar.',
         cloze:      'Cloze',          clozeDesc:      "Bo'sh joyni to'g'ri so'z bilan to'ldirish.",
-        tenses:     'Zamonlar',       tensesDesc:     'Zamonlarni aniqlash drillari.',
+        tenses:     'Zamonlar',       tensesDesc:     "Payt belgilari va zamon tanlash.",
         phrasal:    'Phrasal verblar', phrasalDesc:   'DTMda uchraydigan phrasal verblar.',
       },
     },

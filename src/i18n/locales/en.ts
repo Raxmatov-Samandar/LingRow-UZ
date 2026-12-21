@@ -1600,15 +1600,16 @@ export const en = {
       failed: "Review the rules and examples, then try again.",
     },
     english: {
+      why: "Why:",
       title: 'English',
       subtitle: 'DTM English exam topics — grammar, vocabulary and short reading passages.',
       startDrill: 'Start drill',
       t: {
-        grammar:    'Grammar',          grammarDesc:    'Tenses, articles, modals, conditionals.',
+        grammar:    'Grammar',          grammarDesc:    'Articles, modals, conditionals, passive voice.',
         vocabulary: 'Vocabulary',       vocabularyDesc: 'High-frequency words and synonyms.',
         reading:    'Reading',          readingDesc:    'Short passages with comprehension questions.',
         cloze:      'Cloze',            clozeDesc:      'Fill the gap with the correct word.',
-        tenses:     'Tenses focus',     tensesDesc:     'Tense identification drills.',
+        tenses:     'Tenses focus',     tensesDesc:     'Time markers and choosing the right tense.',
         phrasal:    'Phrasal verbs',    phrasalDesc:    'Common DTM phrasal verbs.',
       },
     },

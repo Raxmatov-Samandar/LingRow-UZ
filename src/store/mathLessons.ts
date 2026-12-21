@@ -1,15 +1,15 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 
-/** Matematika darslari testlarining eng yaxshi natijalari. */
+/** Fan darslari testlarining eng yaxshi natijalari. */
 interface Result { correct: number; total: number; at: string }
 
-interface MathLessonsState {
+interface LessonsState {
   results: Record<string, Result>
   save: (id: string, correct: number, total: number) => void
 }
 
-export const useMathLessons = create<MathLessonsState>()(
+const lessonStore = (name: string) => create<LessonsState>()(
   persist(
     (set, get) => ({
       results: {},
@@ -19,6 +19,9 @@ export const useMathLessons = create<MathLessonsState>()(
         set({ results: { ...get().results, [id]: { correct, total, at: new Date().toISOString() } } })
       },
     }),
-    { name: 'lr-math-lessons' },
+    { name },
   ),
 )
+
+export const useMathLessons = lessonStore('lr-math-lessons')
+export const useEnglishLessons = lessonStore('lr-english-lessons')

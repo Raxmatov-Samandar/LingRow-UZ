@@ -14,7 +14,8 @@ import { Cosmos } from '@/components/layout/Cosmos'
 import { AppShell } from '@/components/layout/AppShell'
 import { Topbar } from '@/components/layout/Topbar'
 import { useHistorySchool } from '@/store/historySchool'
-import { useMathLessons } from '@/store/mathLessons'
+import { useEnglishLessons, useMathLessons } from '@/store/mathLessons'
+import { ENGLISH_TOPICS, topicQuestions } from '@/data/dtm/englishLessons'
 import { MATH_PLANNED, MATH_SECTIONS, MATH_TOPICS } from '@/data/dtm/math'
 import { READY_BOOKS, bookTopics, passedOf } from '@/data/dtm/school'
 
@@ -150,6 +151,9 @@ function MathTopics() {
 
 // ───────────────────── English ─────────────────────
 export function DtmEnglish() {
+  const { t } = useTranslation()
+  const results = useEnglishLessons(s => s.results)
+  const start = ENGLISH_TOPICS.find(tp => !passedOf(results[tp.id])) ?? ENGLISH_TOPICS[0]
   return (
     <Shell
       titleKey="dtm.english.title"
@@ -157,17 +161,31 @@ export function DtmEnglish() {
       emoji="📖"
       image="/icons/dtm/english.webp"
       accent="rgba(126,247,211,0.10)"
-      ctaTo="/dtm/english"
-      ctaKey="dtm.english.startDrill"
-      topics={[
-        { titleKey: 'dtm.english.t.grammar',     descKey: 'dtm.english.t.grammarDesc',     count: 0 },
-        { titleKey: 'dtm.english.t.vocabulary',  descKey: 'dtm.english.t.vocabularyDesc',  count: 0 },
-        { titleKey: 'dtm.english.t.reading',     descKey: 'dtm.english.t.readingDesc',     count: 0 },
-        { titleKey: 'dtm.english.t.cloze',       descKey: 'dtm.english.t.clozeDesc',       count: 0 },
-        { titleKey: 'dtm.english.t.tenses',      descKey: 'dtm.english.t.tensesDesc',      count: 0 },
-        { titleKey: 'dtm.english.t.phrasal',     descKey: 'dtm.english.t.phrasalDesc',     count: 0 },
-      ]}
-    />
+      ctaTo={`/dtm/english/${start.id}`}
+      ctaKey="dtm.math.startLesson"
+    >
+      <div>
+        <h3 className="text-base font-bold text-white mb-3">{t('dtm.shell.topics')}</h3>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+          {ENGLISH_TOPICS.map((tp, i) => {
+            const best = results[tp.id]
+            return (
+              <Link key={tp.id} to={`/dtm/english/${tp.id}`}
+                    className="glass-panel flex items-start gap-3 p-4 hover:bg-white/[0.08] active:scale-[0.99] transition">
+                <span className="grid place-items-center w-8 h-8 shrink-0 rounded-lg bg-white/[0.06] text-[13px] font-bold text-cosmic-mint">{i + 1}</span>
+                <span className="flex-1 min-w-0">
+                  <span className="block text-sm font-bold text-white">{t(`dtm.english.t.${tp.id}`)}</span>
+                  <span className="mt-1 block text-[11.5px] text-slate-400 leading-relaxed">{t(`dtm.english.t.${tp.id}Desc`)}</span>
+                </span>
+                <span className={`shrink-0 text-[11px] font-semibold ${passedOf(best) ? 'text-cosmic-mint' : 'text-slate-400'}`}>
+                  {best ? `${best.correct}/${best.total}` : t('dtm.history.school.questionsN', { n: topicQuestions(tp).length })}
+                </span>
+              </Link>
+            )
+          })}
+        </div>
+      </div>
+    </Shell>
   )
 }
 

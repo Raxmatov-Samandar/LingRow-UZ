@@ -5,6 +5,7 @@
 // =============================================================================
 import type { QuizItem } from '@/components/dtm/QuizRunner'
 import { ENGLISH_QUESTIONS } from './english'
+import { ENGLISH_TOPICS } from './englishLessons'
 import { HISTORY_QUESTIONS, shuffle } from './history'
 import { MATH_TOPICS } from './math'
 import { NATIVE_QUESTIONS } from './native'
@@ -20,7 +21,13 @@ const BANKS: { per: number; items: Raw[] }[] = [
     id: `${tp.id}-${i}`, subject: 'math', math: true, q: q.prompt, options: q.options, answer: q.answer, note: q.explain,
     link: `/dtm/math/${tp.n}`,
   }))) },
-  { per: 3, items: ENGLISH_QUESTIONS.map((q): Raw => ({ ...q, subject: 'english', lang: 'en', answer: 0 })) },
+  { per: 3, items: [
+    ...ENGLISH_QUESTIONS.map((q): Raw => ({ ...q, subject: 'english', lang: 'en', answer: 0 })),
+    // Matnli mavzular (o'qish, cloze) savollari matnsiz tushunarsiz, shuning uchun olinmaydi.
+    ...ENGLISH_TOPICS.filter(tp => !tp.groups[0].passage).flatMap(tp => tp.groups[0].questions.map((q): Raw => ({
+      ...q, note: q.note.replaceAll('**', ''), subject: 'english', lang: 'en', answer: 0, link: `/dtm/english/${tp.id}`,
+    }))),
+  ] },
   { per: 2, items: NATIVE_QUESTIONS.map((q): Raw => ({ ...q, subject: 'native', answer: 0 })) },
   { per: 2, items: HISTORY_QUESTIONS.map((q): Raw => ({ id: q.id, subject: 'history', q: q.q, options: q.options, answer: q.answer, note: q.note })) },
 ]
