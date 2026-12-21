@@ -14,7 +14,7 @@ import { AppShell } from '@/components/layout/AppShell'
 import { Topbar } from '@/components/layout/Topbar'
 import { useHistorySchool } from '@/store/historySchool'
 import { useMathLessons } from '@/store/mathLessons'
-import { MATH_PLANNED, MATH_TOPICS } from '@/data/dtm/math'
+import { MATH_PLANNED, MATH_SECTIONS, MATH_TOPICS } from '@/data/dtm/math'
 import { READY_BOOKS, bookTopics, passedOf } from '@/data/dtm/school'
 
 interface Topic { titleKey: string; descKey: string; count: number; to?: string }
@@ -115,28 +115,34 @@ function MathTopics() {
   const { t } = useTranslation()
   const results = useMathLessons(s => s.results)
   return (
-    <div>
-      <div className="flex items-center gap-3 flex-wrap mb-3">
-        <h3 className="text-base font-bold text-white">{t('dtm.math.section', { n: 1 })}</h3>
-        <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-cosmic-mint/15 text-cosmic-mint font-bold border border-cosmic-mint/30">
-          {t('dtm.math.ready', { n: MATH_TOPICS.length, total: MATH_PLANNED })}
-        </span>
-      </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5">
-        {MATH_TOPICS.map(topic => {
-          const best = results[topic.id]
-          return (
-            <Link key={topic.id} to={`/dtm/math/${topic.n}`}
-                  className="glass-panel flex items-center gap-3 p-3 hover:bg-white/[0.08] active:scale-[0.99] transition">
-              <span className="grid place-items-center w-8 h-8 shrink-0 rounded-lg bg-white/[0.06] text-[13px] font-bold text-cosmic-mint">{topic.n}</span>
-              <span className="flex-1 text-[13px] leading-snug text-slate-100">{topic.title}</span>
-              <span className={`shrink-0 text-[11px] font-semibold ${passedOf(best) ? 'text-cosmic-mint' : 'text-slate-400'}`}>
-                {best ? `${best.correct}/${best.total}` : t('dtm.history.school.questionsN', { n: topic.questions.length })}
+    <div className="space-y-6">
+      {MATH_SECTIONS.map(({ section, topics }, i) => (
+        <div key={section}>
+          <div className="flex items-center gap-3 flex-wrap mb-3">
+            <h3 className="text-base font-bold text-white">{t('dtm.math.section', { n: section })}</h3>
+            {i === 0 && (
+              <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-cosmic-mint/15 text-cosmic-mint font-bold border border-cosmic-mint/30">
+                {t('dtm.math.ready', { n: MATH_TOPICS.length, total: MATH_PLANNED })}
               </span>
-            </Link>
-          )
-        })}
-      </div>
+            )}
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5">
+            {topics.map(topic => {
+              const best = results[topic.id]
+              return (
+                <Link key={topic.id} to={`/dtm/math/${topic.n}`}
+                      className="glass-panel flex items-center gap-3 p-3 hover:bg-white/[0.08] active:scale-[0.99] transition">
+                  <span className="grid place-items-center w-8 h-8 shrink-0 rounded-lg bg-white/[0.06] text-[13px] font-bold text-cosmic-mint">{topic.n}</span>
+                  <span className="flex-1 text-[13px] leading-snug text-slate-100">{topic.title}</span>
+                  <span className={`shrink-0 text-[11px] font-semibold ${passedOf(best) ? 'text-cosmic-mint' : 'text-slate-400'}`}>
+                    {best ? `${best.correct}/${best.total}` : t('dtm.history.school.questionsN', { n: topic.questions.length })}
+                  </span>
+                </Link>
+              )
+            })}
+          </div>
+        </div>
+      ))}
     </div>
   )
 }

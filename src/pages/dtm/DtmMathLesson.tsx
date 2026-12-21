@@ -8,6 +8,7 @@ import { AlertTriangle, ArrowLeft } from 'lucide-react'
 import { Cosmos } from '@/components/layout/Cosmos'
 import { AppShell } from '@/components/layout/AppShell'
 import { MathFormula, MathText } from '@/components/ui/MathText'
+import { MathGraph } from '@/components/ui/MathGraph'
 import { MATH_TOPICS, mathTopic, type MathBlock, type MathExample, type MathQuestion, type MathTopic } from '@/data/dtm/math'
 import { passedOf } from '@/data/dtm/school'
 import { useMathLessons } from '@/store/mathLessons'
@@ -144,6 +145,7 @@ function Block({ b }: { b: MathBlock }) {
         <div className="min-w-0"><MathText>{b.x}</MathText></div>
       </div>
     )
+    case 'g': return <MathGraph g={b} />
     case 'l': return (
       <ul className="mb-3 list-disc pl-5 space-y-1">
         {b.items.map((x, i) => <li key={i}><MathText>{x}</MathText></li>)}
@@ -154,7 +156,7 @@ function Block({ b }: { b: MathBlock }) {
         <table className="w-full text-left text-[14px] leading-6 [&_td:not(:last-child)_.katex]:whitespace-nowrap">
           <thead>
             <tr className="border-b border-slate-300 text-[12px] text-slate-600">
-              {b.head.map(h => <th key={h} className="px-3 py-2 font-semibold">{h}</th>)}
+              {b.head.map((h, i) => <th key={i} className="px-3 py-2 font-semibold">{h}</th>)}
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-200">
@@ -192,7 +194,7 @@ function QuestionCard({ num, q, value, submitted, onChange }: {
   const right = submitted && value === q.answer
   const wrong = submitted && !right
   // Uzun ifodali variantlar tor ustunda ikki qatorli to'rga sig'maydi.
-  const long = q.options.some(x => x.replace(/\\[a-z]+|[${}\\]/g, '').length > 8)
+  const long = q.options.some(x => x.replace(/\\infty/g, 'oo').replace(/\\[a-z]+|[${}\\]/g, '').length > 8)
   return (
     <div className={`rounded-xl p-3.5 border transition
                      ${right ? 'border-emerald-500/60 bg-emerald-500/10' : wrong ? 'border-rose-500/60 bg-rose-500/10' : 'border-slate-300 bg-white/60'}`}>

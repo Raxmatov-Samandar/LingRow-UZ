@@ -3,8 +3,10 @@
 "="  — ayniyat: sonlarda ham, harflarning ixtiyoriy qiymatlarida ham to'g'ri bo'lishi shart.
 "==" — shartli tenglik (tenglama, belgilash); saytda oddiy "=" bo'lib chiqadi. EX/Q ga root berilsa,
        har "==" ildiz(lar)dan kamida bittasida bajarilishi tekshiriladi.
+Tengsizliklar: EX/Q ga sol=[...] berilsa, matndagi har bir x li tengsizlik va oraliq shu to'plamlardan
+       biriga aynan teng ekani son o'qidagi nuqtalarda tekshiriladi (IQ buni o'zi qiladi).
 """
-import random, re
+import math, random, re
 from fractions import Fraction as F
 
 def H(t): return {'t': 'h', 'x': t}
@@ -13,9 +15,24 @@ def W(t): return {'t': 'w', 'x': t}
 def FM(t): return {'t': 'f', 'x': t}
 def L(items): return {'t': 'l', 'items': items}
 def TB(head, rows): return {'t': 'tb', 'head': head, 'rows': rows}
-def EX(p, steps, a, root=None): return {'prompt': p, 'steps': steps, 'answer': a, 'root': root}
-def Q(p, right, wrong, explain, check, root=None):
-    return {'prompt': p, 'right': right, 'wrong': wrong, 'explain': explain, 'check': check, 'root': root}
+def EX(p, steps, a, root=None, sol=None, sys=False):
+    """sys=True: savoldagi tengsizliklar — sistema, sol[0] ularning umumiy yechimi ekani ham tekshiriladi."""
+    return {'prompt': p, 'steps': steps, 'answer': a, 'root': root, 'sol': sol, 'sys': sys}
+def Q(p, right, wrong, explain, check, root=None, sol=None):
+    return {'prompt': p, 'right': right, 'wrong': wrong, 'explain': explain, 'check': check, 'root': root, 'sol': sol}
+def IQ(p, right, wrong, explain, ineqs, sol=()):
+    """Tengsizlik (ro'yxat bo'lsa — sistema): to'g'ri variant yechimlar to'plami bo'yicha topiladi."""
+    ineqs = [ineqs] if isinstance(ineqs, str) else ineqs
+    want = lambda: tuple(all(holds(i, {'x': x}) for i in ineqs) for x in GRID)
+    return Q(p, right, wrong, explain, lambda: only(o for o in [right, *wrong] if xset(o) == want()), sol=[right, *ineqs, *sol])
+def G(exprs, xr, yr, dots=()):
+    """Grafik: exprs — x ning LaTeX ifodalari, dots — [x, y] nuqtalar (birinchi grafikda yotishi tekshiriladi)."""
+    for x, y in dots: assert any(value(e, {'x': F(x)}) == F(y) for e in exprs), f'nuqta grafikda emas: {x}, {y}'
+    lines = []
+    for e in exprs:
+        pts = [(F(k, 10), value(e, {'x': F(k, 10)})) for k in range(xr[0] * 10, xr[1] * 10 + 1)]
+        lines.append({'x': f'$y={e}$', 'pts': [[float(x), round(float(y), 3)] for x, y in pts if yr[0] <= y <= yr[1]]})
+    return {'t': 'g', 'xr': list(xr), 'yr': list(yr), 'lines': lines, 'dots': [[float(x), float(y)] for x, y in dots]}
 def topic(n, title, theory, examples, questions):
     return {'id': f'math-{n}', 'n': n, 'title': title, 'theory': theory, 'examples': examples, 'questions': questions}
 
@@ -25,7 +42,17 @@ def only(it):
     assert len(xs) == 1, f'yagona yechim emas: {xs[:5]}'
     return xs[0]
 
+def tx(v):
+    """Sonning LaTeX yozuvi: butun, chekli o'nli yoki oddiy kasr."""
+    v = F(v)
+    if v.denominator == 1: return str(v.numerator)
+    if 1000 % v.denominator == 0: return f'{float(v):g}'.replace('.', '{,}')
+    return ('-' if v < 0 else '') + r'\frac{%d}{%d}' % (abs(v.numerator), v.denominator)
+def va(xs): return ' va '.join(f'${tx(x)}$' for x in xs)
+def pt(x, y): return f'$({tx(x)};{tx(y)})$'
+
 class NotNumeric(Exception): pass
+class Undefined(NotNumeric): pass   # shu nuqtada ma'nosi yo'q (manfiy son ildizi)
 
 # Harflarga beriladigan tasodifiy (o'zgarmas urug'li) aniq qiymatlar; m, n, k — ko'rsatkich bo'lgani uchun butun.
 def _point(seed):
@@ -33,13 +60,14 @@ def _point(seed):
     pool = [F(p, q) for p in range(-13, 14) for q in (1, 2, 3, 5) if p and F(p, q).denominator == q]
     env = dict(zip('abcdefghijlopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ', r.sample(pool, 49)))
     env.update(zip('mnk', r.sample(range(2, 8), 3)))
-    return env
-POINTS = [_point(s) for s in (1, 2, 3, 4)]
+    env.update(zip(('x_1', 'x_2', 'y_1', 'y_2'), r.sample(pool, 4)))
+    return {k: abs(v) for k, v in env.items()} if seed > 4 else env
+POINTS = [_point(s) for s in (1, 2, 3, 4, 5, 6)]   # oxirgi ikkitasi musbat — ildizli ayniyatlar uchun
 
 def _tokens(s):
     s = s.replace('\\,', '').replace('{,}', '.').replace('\\left', '').replace('\\right', '').replace('\\cdot', '*')
     s = re.sub(r'\s+', '', s)
-    out = re.findall(r'\d+\.\d*\(\d+\)|\d+\.\d+|\d+|\\frac|[a-zA-Z]|[-+*:^(){}\[\]|]', s)
+    out = re.findall(r'\d+\.\d*\(\d+\)|\d+\.\d+|\d+|\\frac|\\sqrt|\\%|[a-zA-Z]_\d|[a-zA-Z]|[-+*:^(){}\[\]|]', s)
     if ''.join(out) != s: raise NotNumeric(s)
     return out
 
@@ -66,7 +94,7 @@ def value(s, env=None):
         v = sign * term()
         while peek() in ('+', '-'): v = v + term() if eat() == '+' else v - term()
         return v
-    def implicit(): return peek() is not None and (peek() in ('(', '[', '\\frac') or peek().isalpha())
+    def implicit(): return peek() is not None and (peek() in ('(', '[', '\\frac', '\\sqrt') or peek()[0].isalpha())
     def term():
         v = power(); div = False
         while peek() in ('*', ':') or implicit():
@@ -84,30 +112,82 @@ def value(s, env=None):
             else:
                 c = eat(); e = letter(c) if c.isalpha() else F(c)
             if F(e).denominator != 1: raise NotNumeric(s)
-            v = F(v) ** int(e)
+            v = (v if isinstance(v, float) else F(v)) ** int(e)
         return v
     def letter(c):
         if c not in env: raise NotNumeric(s)
-        return env[c]
+        return F(env[c]) if isinstance(env[c], int) else env[c]
     def atom():
         c = eat()
         if c in '([': v = expr(); eat(')' if c == '(' else ']'); return v
         if c == '|': v = abs(expr()); eat('|'); return v
         if c == '\\frac': return frac()
-        if c.isalpha(): return letter(c)
+        if c == '\\sqrt': eat('{'); v = expr(); eat('}'); return root2(v)
+        if c[0].isalpha(): return letter(c)
         if not c[0].isdigit(): raise NotNumeric(s)
         v = _num(c)
         if peek() == '\\frac': eat(); v += frac()   # aralash son
+        if peek() == '\\%': eat(); v /= 100
         return v
     def frac():
-        eat('{'); a = expr(); eat('}'); eat('{'); b = expr(); eat('}'); return F(a) / b
+        eat('{'); a = expr(); eat('}'); eat('{'); b = expr(); eat('}'); return a / b if isinstance(a, float) else F(a) / b
     v = expr()
     if i != len(tk): raise NotNumeric(s)
-    return F(v)
+    return v if isinstance(v, float) else F(v)
+
+def root2(v):
+    """Kvadrat ildiz: aniq chiqsa Fraction, bo'lmasa float."""
+    if v < 0: raise Undefined(v)
+    if isinstance(v, float): return math.sqrt(v)
+    p, q = math.isqrt(F(v).numerator), math.isqrt(F(v).denominator)
+    return F(p, q) if F(p, q) ** 2 == v else math.sqrt(v)
+
+def norm(v):
+    if not isinstance(v, float): return v
+    f = F(v).limit_denominator(1000)
+    return f if abs(float(f) - v) < 1e-10 * max(1, abs(v)) else round(v, 8)
+
+def at(s, env):
+    """Qiymat yoki None (shu nuqtada ifoda ma'noga ega emas)."""
+    try: return norm(value(s, env))
+    except (Undefined, ZeroDivisionError): return None
+
+def same(xs):
+    return all(abs(a - b) <= 1e-9 * max(1, abs(a)) if isinstance(a, float) or isinstance(b, float) else a == b for a, b in zip(xs, xs[1:]))
+
+# --- Tengsizliklar ---
+GRID = [F(k, 6) for k in range(-150, 151)]
+OPS = {'<': lambda a, b: a < b, '>': lambda a, b: a > b, '\\le': lambda a, b: a <= b, '\\ge': lambda a, b: a >= b}
+_OP = re.compile(r'(\\le(?!ft)|\\ge|<|>)')
+def holds(chain, env):
+    p = _OP.split(chain.strip('$'))
+    vs = [at(x, env) for x in p[::2]]
+    return None not in vs and all(OPS[o.strip()](a, b) for a, o, b in zip(vs, p[1::2], vs[1:]))
+
+def _inside(iv, x):
+    a, b = iv.strip()[1:-1].split(';')
+    lo = '\\infty' in a or (x > value(a) or iv.strip()[0] == '[' and x == value(a))
+    hi = '\\infty' in b or (x < value(b) or iv.strip()[-1] == ']' and x == value(b))
+    return lo and hi
+
+_SETS = {}
+def xset(o):
+    """Variant yoki tengsizlikning GRID dagi to'plami: "$x<3$", "$x<1$ yoki $x>5$", "$[2;5)\\cup(7;+\\infty)$"."""
+    if o not in _SETS:
+        def one(p, x):
+            p = p.strip('$ ')
+            if ';' in p: return any(_inside(i, x) for i in p.split('\\cup'))
+            if '==' in p: l, r_ = p.split('=='); return at(l, {'x': x}) == at(r_, {'x': x}) is not None
+            return holds(p, {'x': x})
+        if o == "Yechimi yo'q": _SETS[o] = (False,) * len(GRID)
+        elif o == "Istalgan son": _SETS[o] = (True,) * len(GRID)
+        else: _SETS[o] = tuple(any(one(p, x) for p in o.split(' yoki ')) for x in GRID)
+    return _SETS[o]
 
 def E(s):
     """Ifodaning "izi": sonli bo'lsa — qiymati, harfli bo'lsa — bir nechta nuqtadagi qiymatlari."""
-    vs = tuple(value(s, p) for p in POINTS)
+    vs = tuple(at(s, p) for p in POINTS)
+    assert sum(v is not None for v in vs) >= 2, s
     return vs[0] if len(set(vs)) == 1 else vs
 
 def lin(eq):
@@ -126,30 +206,64 @@ def roots(eq, lo=-30, hi=30):
     l, r = eq.split('==')
     return [F(k, 2) for k in range(2 * lo, 2 * hi + 1) if value(l, {'x': F(k, 2)}) == value(r, {'x': F(k, 2)})]
 
-def check_text(s, where, stats, root=None):
+def quad(eq):
+    """Kvadrat tenglamaning haqiqiy ildizlari (o'sish tartibida)."""
+    l, r = eq.strip('$').split('==')
+    f = lambda x: value(l, {'x': F(x)}) - value(r, {'x': F(x)})
+    c = f(0); a = (f(1) + f(-1)) / 2 - c; b = f(1) - a - c
+    assert a and all(f(k) == a*k*k + b*k + c for k in (2, 5, -7)), f'kvadrat tenglama emas: {eq}'
+    d = b*b - 4*a*c
+    return [] if d < 0 else sorted({(-b + s * root2(d)) / (2*a) for s in (1, -1)})
+
+def sys2(e1, e2):
+    """Ikki noma'lumli chiziqli sistema: (x, y)."""
+    rows = []
+    for e in (e1, e2):
+        l, r = e.split('==')
+        f = lambda x, y: value(l, {'x': F(x), 'y': F(y)}) - value(r, {'x': F(x), 'y': F(y)})
+        c = f(0, 0); a, b = f(1, 0) - c, f(0, 1) - c
+        assert f(3, -5) == 3*a - 5*b + c, f'chiziqli emas: {e}'
+        rows.append((a, b, -c))
+    (a, b, c), (d, e, g) = rows
+    D = a*e - b*d
+    return (c*e - b*g) / D, (a*g - c*d) / D
+
+def check_text(s, where, stats, root=None, sol=None):
     """Matndagi har bir $...$ ichidagi tengliklarni tekshiradi."""
     assert s.count('$') % 2 == 0, f'{where}: $ juft emas: {s}'
     assert '==' not in re.sub(r'\$[^$]*\$', '', s), f'{where}: == formuladan tashqarida: {s}'
-    for m in re.findall(r'\$([^$]*)\$', s): check_chain(m, where, stats, root)
+    for m in re.findall(r'\$([^$]*)\$', s): check_chain(m, where, stats, root, sol)
 
-def check_chain(m, where, stats, root=None):
+def check_chain(m, where, stats, root=None, sol=None):
     for part in re.split(r'\\qquad', m):
         part = part.strip().rstrip(',')
+        if part in OPS: continue   # belgining o'zi
         if '==' in part:
             sides = part.split('==')
             if root is None: stats['skip'].append(f'{where}: {part}'); continue
             envs = root if isinstance(root, list) else [root]
-            def holds(r):
-                return all(len({value(x, {**p, **r}) for x in sides}) == 1 for p in POINTS)
-            try: ok = any(holds(r) for r in envs)
+            def fits(r):
+                rows = [[at(x, {**p, **r}) for x in sides] for p in POINTS]
+                return all(None not in v and same(v) for v in rows)
+            try: ok = any(fits(r) for r in envs)
             except NotNumeric: stats['skip'].append(f'{where}: {part}'); continue
             assert ok, f'{where}: ildizda bajarilmaydi: {part}'
             stats['ok'] += 1; continue
-        op = next((o for o in '=><' if o in part), None)
-        if not op: continue
-        try: rows = [[value(x, p) for x in part.split(op)] for p in POINTS]
-        except NotNumeric: stats['skip'].append(f'{where}: {part}'); continue
-        cmp = {'=': lambda a, b: a == b, '>': lambda a, b: a > b, '<': lambda a, b: a < b}[op]
-        for vals in rows:
-            assert all(cmp(a, b) for a, b in zip(vals, vals[1:])), f'{where}: XATO {part} -> {[str(v) for v in vals]}'
-        stats['ok'] += 1
+        if sol and (_OP.search(part) and 'x' in part or re.match(r'[(\[][^;]*;[^;]*[)\]]', part)):
+            try: got = xset(part)
+            except NotNumeric: stats['skip'].append(f'{where}: {part}'); continue
+            assert any(got == xset(o) for o in sol), f'{where}: yechim boshqa: {part}'
+            stats['ok'] += 1; continue
+        if '=' in part:
+            try: rows = [[at(x, p) for x in part.split('=')] for p in POINTS]
+            except NotNumeric: stats['skip'].append(f'{where}: {part}'); continue
+            rows = [v for v in rows if None not in v]
+            assert len(rows) >= 2, f'{where}: tekshirib bo\'lmadi: {part}'
+            for v in rows: assert same(v), f'{where}: XATO {part} -> {[str(x) for x in v]}'
+            stats['ok'] += 1
+        elif _OP.search(part):
+            try: ok = [holds(part, p) for p in POINTS]
+            except NotNumeric: ok = [False, True]
+            if all(ok): stats['ok'] += 1; continue
+            assert any(c.isalpha() for c in re.sub(r'\\[a-z]+', '', part)), f'{where}: XATO {part}'
+            stats['skip'].append(f'{where}: {part}')

@@ -4,14 +4,16 @@ xato bo'lsa to'xtaydi. -v: dastur tekshira olmagan formulalar ro'yxati (qo'lda k
 import json, random, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from mathlib import E, NotNumeric, check_text, check_chain
-import b1, b1_2, b1_3
+from mathlib import E, NotNumeric, check_text, check_chain, norm, holds, xset, GRID
+import re
+import b1, b1_2, b1_3, b2_1, b2_2, b2_3, b2_4
 
 OUT = Path(__file__).resolve().parents[2] / 'src/data/dtm/math'
-SECTIONS = {1: b1.TOPICS + b1_2.TOPICS + b1_3.TOPICS}
+SECTIONS = {1: b1.TOPICS + b1_2.TOPICS + b1_3.TOPICS,
+            2: b2_1.TOPICS + b2_2.TOPICS + b2_3.TOPICS + b2_4.TOPICS}
 
 def opt_value(s):
-    if s.count('$') != 2 or s[0] != '$' or s[-1] != '$' or '=' in s: return s
+    if s.count('$') != 2 or s[0] != '$' or s[-1] != '$' or '=' in s or ';' in s or ',' in s.replace('{,}', '').replace('\\,', ''): return s
     try: return E(s.strip('$'))
     except NotNumeric: return s
 
@@ -19,17 +21,21 @@ def show(x):
     """Shartli tenglik belgisi "==" saytda "=" bo'lib chiqadi."""
     if isinstance(x, str): return x.replace('==', '=')
     if isinstance(x, list): return [show(v) for v in x]
-    if isinstance(x, dict): return {k: show(v) for k, v in x.items() if k != 'root'}
+    if isinstance(x, dict): return {k: show(v) for k, v in x.items() if k not in ('root', 'sol', 'sys')}
     return x
 
 def build(tp, stats):
     w = tp['id']
     for b in tp['theory']:
         if b['t'] == 'f': check_chain(b['x'], w, stats); continue
+        if b['t'] == 'g': continue
         for s in [b.get('x', '')] + b.get('items', []) + [c for r in b.get('rows', []) for c in r]: check_text(s, w, stats)
     assert len(tp['examples']) == 4, w
     for i, e in enumerate(tp['examples'], 1):
-        for s in [e['prompt'], *e['steps'], e['answer']]: check_text(s, f'{w} misol {i}', stats, e['root'])
+        for s in [e['prompt'], *e['steps'], e['answer']]: check_text(s, f'{w} misol {i}', stats, e['root'], e['sol'])
+        if e['sys']:
+            parts = re.findall(r'\$([^$]*)\$', e['prompt'])
+            assert xset(e['sol'][0]) == tuple(all(holds(p, {'x': x}) for p in parts) for x in GRID), f'{w} misol {i}: sistema'
     assert len(tp['questions']) == 10, w
     assert len({q['prompt'] for q in tp['questions']}) == 10, f'{w}: takror savol'
     # To'g'ri javob o'rni: har mavzuda A–D teng taqsimlanadi, urug' o'zgarmas — qayta generatsiyada tartib saqlanadi.
@@ -37,9 +43,9 @@ def build(tp, stats):
     qs = []
     for i, (q, slot) in enumerate(zip(tp['questions'], slots), 1):
         at = f'{w} savol {i}'
-        check_text(q['prompt'], at, stats, q['root']); check_text(q['explain'], at, stats, q['root'])
+        check_text(q['prompt'], at, stats, q['root'], q['sol']); check_text(q['explain'], at, stats, q['root'], q['sol'])
         right, wrong = opt_value(q['right']), [opt_value(x) for x in q['wrong']]
-        got = q['check']()
+        got = norm(q['check']())
         assert got == right, f"{at}: hisob {got} != javob {q['right']}"
         assert len(wrong) == 3 and len({right, *wrong}) == 4, f'{at}: variantlar takror'
         opts = list(q['wrong']); opts.insert(slot, q['right'])
