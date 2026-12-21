@@ -30,7 +30,7 @@ export function MathText({ children }: { children: string }) {
         if (p.startsWith('$')) {
           return <span key={i} dangerouslySetInnerHTML={{ __html: tex(p.slice(1, -1)) }} />
         }
-        if (p.startsWith('**')) return <b key={i}>{p.slice(2, -2)}</b>
+        if (p.startsWith('**')) return <b key={i}><MathText>{p.slice(2, -2)}</MathText></b>
         return <span key={i}>{p}</span>
       })}
     </>

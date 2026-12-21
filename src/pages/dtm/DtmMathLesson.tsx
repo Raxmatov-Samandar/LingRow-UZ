@@ -156,7 +156,7 @@ function Block({ b }: { b: MathBlock }) {
         <table className="w-full text-left text-[14px] leading-6 [&_td:not(:last-child)_.katex]:whitespace-nowrap">
           <thead>
             <tr className="border-b border-slate-300 text-[12px] text-slate-600">
-              {b.head.map((h, i) => <th key={i} className="px-3 py-2 font-semibold">{h}</th>)}
+              {b.head.map((h, i) => <th key={i} className="px-3 py-2 font-semibold"><MathText>{h}</MathText></th>)}
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-200">

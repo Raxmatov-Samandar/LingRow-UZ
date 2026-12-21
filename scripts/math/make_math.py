@@ -4,13 +4,14 @@ xato bo'lsa to'xtaydi. -v: dastur tekshira olmagan formulalar ro'yxati (qo'lda k
 import json, random, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from mathlib import E, NotNumeric, check_text, check_chain, norm, holds, xset, GRID
+from mathlib import E, agree, NotNumeric, check_text, check_chain, norm, holds, xset, GRID
 import re
-import b1, b1_2, b1_3, b2_1, b2_2, b2_3, b2_4
+import b1, b1_2, b1_3, b2_1, b2_2, b2_3, b2_4, b3_1, b3_2, b3_3
 
 OUT = Path(__file__).resolve().parents[2] / 'src/data/dtm/math'
 SECTIONS = {1: b1.TOPICS + b1_2.TOPICS + b1_3.TOPICS,
-            2: b2_1.TOPICS + b2_2.TOPICS + b2_3.TOPICS + b2_4.TOPICS}
+            2: b2_1.TOPICS + b2_2.TOPICS + b2_3.TOPICS + b2_4.TOPICS,
+            3: b3_1.TOPICS + b3_2.TOPICS + b3_3.TOPICS}
 
 def opt_value(s):
     if s.count('$') != 2 or s[0] != '$' or s[-1] != '$' or '=' in s or ';' in s or ',' in s.replace('{,}', '').replace('\\,', ''): return s
@@ -46,8 +47,8 @@ def build(tp, stats):
         check_text(q['prompt'], at, stats, q['root'], q['sol']); check_text(q['explain'], at, stats, q['root'], q['sol'])
         right, wrong = opt_value(q['right']), [opt_value(x) for x in q['wrong']]
         got = norm(q['check']())
-        assert got == right, f"{at}: hisob {got} != javob {q['right']}"
-        assert len(wrong) == 3 and len({right, *wrong}) == 4, f'{at}: variantlar takror'
+        assert agree(got, right), f"{at}: hisob {got} != javob {q['right']}"
+        assert len(wrong) == 3 and len({right, *wrong}) == 4 and not any(agree(right, x) for x in wrong), f'{at}: variantlar takror'
         opts = list(q['wrong']); opts.insert(slot, q['right'])
         qs.append({'prompt': q['prompt'], 'options': opts, 'answer': slot, 'explain': q['explain']})
     return show({**tp, 'questions': qs})

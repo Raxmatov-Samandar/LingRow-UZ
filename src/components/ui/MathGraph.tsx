@@ -24,8 +24,9 @@ export function MathGraph({ g }: { g: MathGraphBlock }) {
           <text x={w - 6} y={Y(0) - 8} textAnchor="middle" fontStyle="italic">x</text>
           <text x={X(0) + 11} y={11} textAnchor="middle" fontStyle="italic">y</text>
         </g>
+        {g.asym?.map(x => <line key={x} x1={X(x)} x2={X(x)} y1={0} y2={h} stroke="#64748b" strokeWidth={1.4} strokeDasharray="5 4" />)}
         {g.lines.map((l, i) => (
-          <polyline key={l.x} points={l.pts.map(([x, y]) => `${X(x)},${Y(y)}`).join(' ')} fill="none"
+          <path key={l.x} d={l.pts.map((p, k) => (p ? `${l.pts[k - 1] ? 'L' : 'M'}${X(p[0])} ${Y(p[1])}` : '')).join('')} fill="none"
                     stroke={COLORS[i]} strokeWidth={2.2} strokeLinejoin="round" strokeLinecap="round" />
         ))}
         {g.dots.map(([x, y]) => <circle key={`${x} ${y}`} cx={X(x)} cy={Y(y)} r={3.6} fill="#0f172a" />)}

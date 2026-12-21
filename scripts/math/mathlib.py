@@ -25,14 +25,23 @@ def IQ(p, right, wrong, explain, ineqs, sol=()):
     ineqs = [ineqs] if isinstance(ineqs, str) else ineqs
     want = lambda: tuple(all(holds(i, {'x': x}) for i in ineqs) for x in GRID)
     return Q(p, right, wrong, explain, lambda: only(o for o in [right, *wrong] if xset(o) == want()), sol=[right, *ineqs, *sol])
-def G(exprs, xr, yr, dots=()):
-    """Grafik: exprs — x ning LaTeX ifodalari, dots — [x, y] nuqtalar (birinchi grafikda yotishi tekshiriladi)."""
+def DQ(p, right, wrong, explain, expr, sol=()):
+    """Aniqlanish sohasi: to'g'ri variant ifoda ma'noga ega bo'lgan nuqtalar bo'yicha topiladi."""
+    want = lambda: tuple(at(expr, {'x': x}) is not None for x in GRID)
+    return Q(p, right, wrong, explain, lambda: only(o for o in [right, *wrong] if xset(o) == want()), sol=[right, *sol])
+def G(exprs, xr, yr, dots=(), asym=()):
+    """Grafik: exprs — x ning LaTeX ifodalari, dots — [x, y] nuqtalar (grafikda yotishi tekshiriladi), asym — vertikal asimptotalar."""
     for x, y in dots: assert any(value(e, {'x': F(x)}) == F(y) for e in exprs), f'nuqta grafikda emas: {x}, {y}'
     lines = []
     for e in exprs:
-        pts = [(F(k, 10), value(e, {'x': F(k, 10)})) for k in range(xr[0] * 10, xr[1] * 10 + 1)]
-        lines.append({'x': f'$y={e}$', 'pts': [[float(x), round(float(y), 3)] for x, y in pts if yr[0] <= y <= yr[1]]})
-    return {'t': 'g', 'xr': list(xr), 'yr': list(yr), 'lines': lines, 'dots': [[float(x), float(y)] for x, y in dots]}
+        pts = []   # None — uzilish (aniqlanmagan yoki chizmadan tashqaridagi qism)
+        for k in range(xr[0] * 10, xr[1] * 10 + 1):
+            y = at(e, {'x': F(k, 10)})
+            if y is not None and yr[0] <= y <= yr[1]: pts.append([k / 10, round(float(y), 3)])
+            elif pts and pts[-1]: pts.append(None)
+        lines.append({'x': f'$y={e}$', 'pts': pts if pts[-1] else pts[:-1]})
+    g = {'t': 'g', 'xr': list(xr), 'yr': list(yr), 'lines': lines, 'dots': [[float(x), float(y)] for x, y in dots]}
+    return {**g, 'asym': list(asym)} if asym else g
 def topic(n, title, theory, examples, questions):
     return {'id': f'math-{n}', 'n': n, 'title': title, 'theory': theory, 'examples': examples, 'questions': questions}
 
@@ -111,8 +120,11 @@ def value(s, env=None):
             if peek() == '{': eat(); e = expr(); eat('}')
             else:
                 c = eat(); e = letter(c) if c.isalpha() else F(c)
-            if F(e).denominator != 1: raise NotNumeric(s)
-            v = (v if isinstance(v, float) else F(v)) ** int(e)
+            e = F(norm(e))
+            if e.denominator != 1:   # kasr ko'rsatkich: faqat manfiy bo'lmagan asosda
+                if v < 0: raise Undefined(v)
+                v = rootn(v, e.denominator)
+            v = (v if isinstance(v, float) else F(v)) ** e.numerator
         return v
     def letter(c):
         if c not in env: raise NotNumeric(s)
@@ -122,7 +134,10 @@ def value(s, env=None):
         if c in '([': v = expr(); eat(')' if c == '(' else ']'); return v
         if c == '|': v = abs(expr()); eat('|'); return v
         if c == '\\frac': return frac()
-        if c == '\\sqrt': eat('{'); v = expr(); eat('}'); return root2(v)
+        if c == '\\sqrt':
+            n = 2
+            if peek() == '[': eat(); n = int(expr()); eat(']')
+            eat('{'); v = expr(); eat('}'); return rootn(v, n)
         if c[0].isalpha(): return letter(c)
         if not c[0].isdigit(): raise NotNumeric(s)
         v = _num(c)
@@ -141,6 +156,16 @@ def root2(v):
     if isinstance(v, float): return math.sqrt(v)
     p, q = math.isqrt(F(v).numerator), math.isqrt(F(v).denominator)
     return F(p, q) if F(p, q) ** 2 == v else math.sqrt(v)
+
+def rootn(v, n):
+    """n-darajali ildiz (toq n da manfiy son ham mumkin); aniq chiqsa Fraction."""
+    if n == 2: return root2(v)
+    if v < 0:
+        if n % 2 == 0: raise Undefined(v)
+        return -rootn(-v, n)
+    if isinstance(v, float): return v ** (1 / n)
+    p, q = (round(x ** (1 / n)) for x in (F(v).numerator, F(v).denominator))
+    return F(p, q) if F(p, q) ** n == v else float(v) ** (1 / n)
 
 def norm(v):
     if not isinstance(v, float): return v
@@ -183,6 +208,14 @@ def xset(o):
         elif o == "Istalgan son": _SETS[o] = (True,) * len(GRID)
         else: _SETS[o] = tuple(any(one(p, x) for p in o.split(' yoki ')) for x in GRID)
     return _SETS[o]
+
+def agree(a, b):
+    """Ikki "iz" bir xil ifodami: ikkalasi ham aniqlangan nuqtalarda solishtiriladi (kamida ikkita)."""
+    if isinstance(a, str) or isinstance(b, str): return a == b
+    a = a if isinstance(a, tuple) else (a,) * len(POINTS)
+    b = b if isinstance(b, tuple) else (b,) * len(POINTS)
+    ps = [p for p in zip(a, b) if None not in p]
+    return len(ps) >= 2 and all(same(p) for p in ps)
 
 def E(s):
     """Ifodaning "izi": sonli bo'lsa — qiymati, harfli bo'lsa — bir nechta nuqtadagi qiymatlari."""

@@ -1,0 +1,4213 @@
+{
+ "section": 3,
+ "topics": [
+  {
+   "id": "math-40",
+   "n": 40,
+   "title": "Kvadrat tengsizliklar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Parabola yordamida yechish"
+    },
+    {
+     "t": "p",
+     "x": "$ax^2+bx+c>0$ yoki $ax^2+bx+c<0$ ko'rinishidagi tengsizlik — **kvadrat tengsizlik**. Uni yechish uchun parabolaning $Ox$ o'qidan yuqori yoki past turgan qismini topamiz."
+    },
+    {
+     "t": "l",
+     "items": [
+      "$a$ manfiy bo'lsa, tengsizlikni $-1$ ga ko'paytiring va belgini almashtiring.",
+      "$ax^2+bx+c=0$ tenglama ildizlarini toping.",
+      "Parabola tarmoqlari yuqoriga: ildizlar **orasida** ifoda manfiy, **tashqarisida** musbat."
+     ]
+    },
+    {
+     "t": "g",
+     "xr": [
+      -3,
+      5
+     ],
+     "yr": [
+      -5,
+      6
+     ],
+     "lines": [
+      {
+       "x": "$y=x^2-2x-3$",
+       "pts": [
+        [
+         -2.1,
+         5.61
+        ],
+        [
+         -2.0,
+         5.0
+        ],
+        [
+         -1.9,
+         4.41
+        ],
+        [
+         -1.8,
+         3.84
+        ],
+        [
+         -1.7,
+         3.29
+        ],
+        [
+         -1.6,
+         2.76
+        ],
+        [
+         -1.5,
+         2.25
+        ],
+        [
+         -1.4,
+         1.76
+        ],
+        [
+         -1.3,
+         1.29
+        ],
+        [
+         -1.2,
+         0.84
+        ],
+        [
+         -1.1,
+         0.41
+        ],
+        [
+         -1.0,
+         0.0
+        ],
+        [
+         -0.9,
+         -0.39
+        ],
+        [
+         -0.8,
+         -0.76
+        ],
+        [
+         -0.7,
+         -1.11
+        ],
+        [
+         -0.6,
+         -1.44
+        ],
+        [
+         -0.5,
+         -1.75
+        ],
+        [
+         -0.4,
+         -2.04
+        ],
+        [
+         -0.3,
+         -2.31
+        ],
+        [
+         -0.2,
+         -2.56
+        ],
+        [
+         -0.1,
+         -2.79
+        ],
+        [
+         0.0,
+         -3.0
+        ],
+        [
+         0.1,
+         -3.19
+        ],
+        [
+         0.2,
+         -3.36
+        ],
+        [
+         0.3,
+         -3.51
+        ],
+        [
+         0.4,
+         -3.64
+        ],
+        [
+         0.5,
+         -3.75
+        ],
+        [
+         0.6,
+         -3.84
+        ],
+        [
+         0.7,
+         -3.91
+        ],
+        [
+         0.8,
+         -3.96
+        ],
+        [
+         0.9,
+         -3.99
+        ],
+        [
+         1.0,
+         -4.0
+        ],
+        [
+         1.1,
+         -3.99
+        ],
+        [
+         1.2,
+         -3.96
+        ],
+        [
+         1.3,
+         -3.91
+        ],
+        [
+         1.4,
+         -3.84
+        ],
+        [
+         1.5,
+         -3.75
+        ],
+        [
+         1.6,
+         -3.64
+        ],
+        [
+         1.7,
+         -3.51
+        ],
+        [
+         1.8,
+         -3.36
+        ],
+        [
+         1.9,
+         -3.19
+        ],
+        [
+         2.0,
+         -3.0
+        ],
+        [
+         2.1,
+         -2.79
+        ],
+        [
+         2.2,
+         -2.56
+        ],
+        [
+         2.3,
+         -2.31
+        ],
+        [
+         2.4,
+         -2.04
+        ],
+        [
+         2.5,
+         -1.75
+        ],
+        [
+         2.6,
+         -1.44
+        ],
+        [
+         2.7,
+         -1.11
+        ],
+        [
+         2.8,
+         -0.76
+        ],
+        [
+         2.9,
+         -0.39
+        ],
+        [
+         3.0,
+         0.0
+        ],
+        [
+         3.1,
+         0.41
+        ],
+        [
+         3.2,
+         0.84
+        ],
+        [
+         3.3,
+         1.29
+        ],
+        [
+         3.4,
+         1.76
+        ],
+        [
+         3.5,
+         2.25
+        ],
+        [
+         3.6,
+         2.76
+        ],
+        [
+         3.7,
+         3.29
+        ],
+        [
+         3.8,
+         3.84
+        ],
+        [
+         3.9,
+         4.41
+        ],
+        [
+         4.0,
+         5.0
+        ],
+        [
+         4.1,
+         5.61
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       -1.0,
+       0.0
+      ],
+      [
+       3.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Grafikdan: $x^2-2x-3<0$ ning yechimi $(-1;3)$, $x^2-2x-3>0$ ning yechimi $(-\\infty;-1)\\cup(3;+\\infty)$."
+    },
+    {
+     "t": "h",
+     "x": "$a>0$ uchun barcha holatlar"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Diskriminant",
+      "Ifoda $>0$",
+      "Ifoda $<0$"
+     ],
+     "rows": [
+      [
+       "$D>0$",
+       "ildizlar tashqarisi",
+       "ildizlar orasi"
+      ],
+      [
+       "$D=0$",
+       "$x_1$ dan boshqa hamma son",
+       "yechimi yo'q"
+      ],
+      [
+       "$D<0$",
+       "istalgan son",
+       "yechimi yo'q"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Intervallar usuli"
+    },
+    {
+     "t": "p",
+     "x": "$(x-1)(x-4)$ kabi ko'paytma yoki kasrda ko'paytuvchilar nolga aylanadigan nuqtalarni son o'qiga qo'yamiz va har oraliqda ishorani aniqlaymiz. Ildiz takrorlanmasa, qo'shni oraliqlarda ishora almashadi."
+    },
+    {
+     "t": "w",
+     "x": "$x^2<25$ dan $x<5$ deb xulosa qilish xato: $x=-10$ ham $5$ dan kichik, lekin uning kvadrati $100$. To'g'risi: $-5<x<5$."
+    },
+    {
+     "t": "w",
+     "x": "Kasrda **maxraj** nolga aylanadigan nuqta hech qachon yechimga kirmaydi, belgi noqat'iy bo'lsa ham."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Tengsizlikni yeching: $x^2-5x+6<0$",
+     "steps": [
+      "$x^2-5x+6=0$ ning ildizlari $2$ va $3$.",
+      "Tarmoqlar yuqoriga, manfiy qism — ildizlar orasida: $2<x<3$."
+     ],
+     "answer": "$(2;3)$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $-x^2+4x+5\\le 0$",
+     "steps": [
+      "$-1$ ga ko'paytiramiz: $x^2-4x-5\\ge 0$.",
+      "$x^2-4x-5=0$ ning ildizlari $-1$ va $5$.",
+      "Musbat qism — ildizlar tashqarisida."
+     ],
+     "answer": "$(-\\infty;-1]\\cup[5;+\\infty)$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $x^2-6x+9>0$",
+     "steps": [
+      "$x^2-6x+9=(x-3)^2$.",
+      "Kvadrat faqat $x=3$ da nolga teng, qolgan hamma joyda musbat."
+     ],
+     "answer": "$(-\\infty;3)\\cup(3;+\\infty)$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\frac{x-4}{x+1}\\le 0$",
+     "steps": [
+      "Muhim nuqtalar: $4$ (surat nol) va $-1$ (maxraj nol, kirmaydi).",
+      "Orasida kasr manfiy: masalan, $x=0$ da qiymat $-4$."
+     ],
+     "answer": "$(-1;4]$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Tengsizlikni yeching: $x^2-9>0$",
+     "options": [
+      "$(-3;3)$",
+      "$(3;+\\infty)$",
+      "$(9;+\\infty)$",
+      "$(-\\infty;-3)\\cup(3;+\\infty)$"
+     ],
+     "answer": 3,
+     "explain": "Ildizlar $-3$ va $3$. Musbat qism — ildizlar tashqarisida."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $x^2-3x-10\\le 0$",
+     "options": [
+      "$(-2;5)$",
+      "$[-5;2]$",
+      "$(-\\infty;-2]\\cup[5;+\\infty)$",
+      "$[-2;5]$"
+     ],
+     "answer": 3,
+     "explain": "Ildizlar $-2$ va $5$. Manfiy qism — orasida, belgi noqat'iy, shuning uchun chegaralar kiradi."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $x^2<49$",
+     "options": [
+      "$(-7;7)$",
+      "$(-\\infty;7)$",
+      "$(-\\infty;-7)$",
+      "$(-\\infty;-7)\\cup(7;+\\infty)$"
+     ],
+     "answer": 0,
+     "explain": "$x^2-49<0$, ildizlar $-7$ va $7$, yechim ular orasida."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $2x^2-5x+2>0$",
+     "options": [
+      "$(0{,}5;2)$",
+      "$(-\\infty;1)\\cup(4;+\\infty)$",
+      "$(-\\infty;0{,}5)\\cup(2;+\\infty)$",
+      "$(2;+\\infty)$"
+     ],
+     "answer": 2,
+     "explain": "Diskriminant $25-16=9$, ildizlar $\\frac{5-3}{4}=0{,}5$ va $\\frac{5+3}{4}=2$. Musbat qism — tashqarisida."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $x^2+2x+5>0$",
+     "options": [
+      "Yechimi yo'q",
+      "Istalgan son",
+      "$(-1;+\\infty)$",
+      "$(-5;1)$"
+     ],
+     "answer": 1,
+     "explain": "$x^2+2x+5=(x+1)^2+4$ — doim musbat."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $x^2-4x+4\\le 0$",
+     "options": [
+      "Yechimi yo'q",
+      "$x=2$",
+      "Istalgan son",
+      "$(-\\infty;2]$"
+     ],
+     "answer": 1,
+     "explain": "$x^2-4x+4=(x-2)^2$. Kvadrat manfiy bo'lmaydi, faqat $x=2$ da nolga teng."
+    },
+    {
+     "prompt": "$x^2-2x-8<0$ tengsizlikning nechta butun yechimi bor?",
+     "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$"
+     ],
+     "answer": 1,
+     "explain": "Ildizlar $-2$ va $4$, demak $-2<x<4$. Butunlari: $-1$, $0$, $1$, $2$, $3$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\frac{x-1}{x+3}>0$",
+     "options": [
+      "$(-3;1)$",
+      "$(1;+\\infty)$",
+      "$(-\\infty;-3)\\cup(1;+\\infty)$",
+      "$(-\\infty;-1)\\cup(3;+\\infty)$"
+     ],
+     "answer": 2,
+     "explain": "Muhim nuqtalar $-3$ va $1$. Surat va maxraj bir xil ishorali bo'lgan joylar — tashqarisi."
+    },
+    {
+     "prompt": "$x^2+x-12<0$ tengsizlikning eng katta butun yechimini toping.",
+     "options": [
+      "$2$",
+      "$-3$",
+      "$3$",
+      "$4$"
+     ],
+     "answer": 0,
+     "explain": "Ildizlar $-4$ va $3$, demak $-4<x<3$. Eng katta butun son $2$."
+    },
+    {
+     "prompt": "$k$ ning qanday qiymatlarida $x^2+kx+9>0$ tengsizlik istalgan $x$ da to'g'ri bo'ladi?",
+     "options": [
+      "$k<6$",
+      "$k>-6$",
+      "$-6<k<6$",
+      "$-3<k<3$"
+     ],
+     "answer": 2,
+     "explain": "Diskriminant manfiy bo'lishi kerak: $k^2-36<0$, bundan $-6<k<6$."
+    }
+   ]
+  },
+  {
+   "id": "math-41",
+   "n": 41,
+   "title": "Natural sonlar ustida amallar (2-qism)",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Bo'luvchilar soni"
+    },
+    {
+     "t": "p",
+     "x": "Sonni tub ko'paytuvchilarga ajratamiz. Har bir ko'rsatkichga $1$ qo'shib, ko'paytirsak, **bo'luvchilar soni** chiqadi. $72=2^3\\cdot 3^2$ uchun: $(3+1)\\cdot(2+1)=12$ ta."
+    },
+    {
+     "t": "h",
+     "x": "Darajaning oxirgi raqami"
+    },
+    {
+     "t": "p",
+     "x": "Oxirgi raqamlar davriy takrorlanadi:"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Oxirgi raqam",
+      "Darajalarning oxirgi raqamlari",
+      "Davri"
+     ],
+     "rows": [
+      [
+       "$2$",
+       "$2$, $4$, $8$, $6$",
+       "$4$"
+      ],
+      [
+       "$3$",
+       "$3$, $9$, $7$, $1$",
+       "$4$"
+      ],
+      [
+       "$4$",
+       "$4$, $6$",
+       "$2$"
+      ],
+      [
+       "$7$",
+       "$7$, $9$, $3$, $1$",
+       "$4$"
+      ],
+      [
+       "$8$",
+       "$8$, $4$, $2$, $6$",
+       "$4$"
+      ],
+      [
+       "$9$",
+       "$9$, $1$",
+       "$2$"
+      ],
+      [
+       "$0$, $1$, $5$, $6$",
+       "o'zi",
+       "$1$"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ko'rsatkichni davrga bo'lib, **qoldiqqa** qaraymiz. Qoldiq $0$ bo'lsa, davrning oxirgi raqami olinadi."
+    },
+    {
+     "t": "h",
+     "x": "Foydali formulalar"
+    },
+    {
+     "t": "f",
+     "x": "1+2+3+\\dots+n=\\frac{n(n+1)}{2}"
+    },
+    {
+     "t": "p",
+     "x": "**EKUB va EKUK:** ikki sonning EKUB va EKUK i ko'paytmasi shu sonlar ko'paytmasiga teng."
+    },
+    {
+     "t": "h",
+     "x": "Faktorial oxiridagi nollar"
+    },
+    {
+     "t": "p",
+     "x": "$n!$ — $1$ dan $n$ gacha sonlar ko'paytmasi. Oxiridagi nollar sonini topish uchun $n$ ni $5$ ga, bo'linmani yana $5$ ga bo'lib boramiz va butun qismlarni qo'shamiz."
+    },
+    {
+     "t": "w",
+     "x": "$n!$ da $25$ kabi sonlar **ikkita** $5$ beradi, shuning uchun bir marta bo'lish yetmaydi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$360$ ning nechta natural bo'luvchisi bor?",
+     "steps": [
+      "$360=2^3\\cdot 3^2\\cdot 5$.",
+      "$(3+1)\\cdot(2+1)\\cdot(1+1)=24$."
+     ],
+     "answer": "$24$ ta"
+    },
+    {
+     "prompt": "$7^{2026}$ ning oxirgi raqamini toping.",
+     "steps": [
+      "Oxirgi raqamlar: $7$, $9$, $3$, $1$ — davri $4$.",
+      "$2026=4\\cdot 506+2$, qoldiq $2$ — davrning ikkinchi raqami."
+     ],
+     "answer": "$9$"
+    },
+    {
+     "prompt": "$30!$ nechta nol bilan tugaydi?",
+     "steps": [
+      "$30:5=6$, keyin $6$ ni $5$ ga bo'lsak, butun qismi $1$.",
+      "$6+1=7$."
+     ],
+     "answer": "$7$ ta"
+    },
+    {
+     "prompt": "$4$, $5$ va $6$ ga bo'lganda $3$ qoldiq qoladigan eng kichik ikki xonali sonni toping.",
+     "steps": [
+      "Sondan $3$ ayirilsa, u $4$, $5$, $6$ ga bo'linadi: EKUK $60$.",
+      "$60+3=63$."
+     ],
+     "answer": "$63$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$72$ ning nechta natural bo'luvchisi bor?",
+     "options": [
+      "$6$",
+      "$8$",
+      "$12$",
+      "$10$"
+     ],
+     "answer": 2,
+     "explain": "$72=2^3\\cdot 3^2$, $(3+1)\\cdot(2+1)=12$."
+    },
+    {
+     "prompt": "$3^{100}$ ning oxirgi raqamini toping.",
+     "options": [
+      "$3$",
+      "$1$",
+      "$7$",
+      "$9$"
+     ],
+     "answer": 1,
+     "explain": "Davri $4$: $3$, $9$, $7$, $1$. $100$ soni $4$ ga qoldiqsiz bo'linadi, demak davrning oxirgi raqami."
+    },
+    {
+     "prompt": "$50!$ nechta nol bilan tugaydi?",
+     "options": [
+      "$12$",
+      "$5$",
+      "$10$",
+      "$11$"
+     ],
+     "answer": 0,
+     "explain": "$50:5=10$, $10:5=2$; jami $10+2=12$."
+    },
+    {
+     "prompt": "$1$ dan $60$ gacha natural sonlar yig'indisini toping.",
+     "options": [
+      "$1770$",
+      "$1800$",
+      "$3660$",
+      "$1830$"
+     ],
+     "answer": 3,
+     "explain": "$\\frac{60\\cdot 61}{2}=1830$."
+    },
+    {
+     "prompt": "Ikki sonning EKUB i $6$, EKUK i $72$. Sonlardan biri $18$ bo'lsa, ikkinchisini toping.",
+     "options": [
+      "$12$",
+      "$36$",
+      "$24$",
+      "$54$"
+     ],
+     "answer": 2,
+     "explain": "$6\\cdot 72=432$, $432:18=24$."
+    },
+    {
+     "prompt": "$1$ dan $100$ gacha sonlarning nechtasi $3$ ga bo'linadi, lekin $5$ ga bo'linmaydi?",
+     "options": [
+      "$26$",
+      "$30$",
+      "$33$",
+      "$27$"
+     ],
+     "answer": 3,
+     "explain": "$3$ ga $33$ tasi bo'linadi, ulardan $15$ ga bo'linadigani $6$ ta: $33-6=27$."
+    },
+    {
+     "prompt": "$2^{50}$ ni $7$ ga bo'lgandagi qoldiqni toping.",
+     "options": [
+      "$1$",
+      "$4$",
+      "$2$",
+      "$6$"
+     ],
+     "answer": 1,
+     "explain": "$2^3=8$, qoldiq $1$. $50=3\\cdot 16+2$, demak qoldiq $2^2=4$ niki bilan bir xil."
+    },
+    {
+     "prompt": "$57*$ uch xonali son $9$ ga bo'linadi. Yulduzcha o'rniga qaysi raqam turibdi?",
+     "options": [
+      "$3$",
+      "$4$",
+      "$9$",
+      "$6$"
+     ],
+     "answer": 3,
+     "explain": "Raqamlar yig'indisi $9$ ga bo'linishi kerak: $5+7=12$, eng yaqini $18$, demak $18-12=6$."
+    },
+    {
+     "prompt": "$120$ betli kitobni raqamlash uchun nechta raqam kerak?",
+     "options": [
+      "$252$",
+      "$120$",
+      "$240$",
+      "$262$"
+     ],
+     "answer": 0,
+     "explain": "Bir xonali $9$ ta, ikki xonali $90$ ta, uch xonali $21$ ta bet: $9+90\\cdot 2+21\\cdot 3=252$."
+    },
+    {
+     "prompt": "$12$ ga ham, $18$ ga ham bo'linadigan eng kichik uch xonali sonni toping.",
+     "options": [
+      "$144$",
+      "$180$",
+      "$108$",
+      "$216$"
+     ],
+     "answer": 2,
+     "explain": "EKUK $36$. Uch xonali eng kichik karralisi: $36\\cdot 3=108$."
+    }
+   ]
+  },
+  {
+   "id": "math-42",
+   "n": 42,
+   "title": "Kasrlar ustida amallar (2-qism)",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Yig'indini ayirmalarga ajratish"
+    },
+    {
+     "t": "p",
+     "x": "Ba'zi yig'indilarda har bir kasrni ikki kasr **ayirmasi** qilib yozsak, o'rtadagi hadlar qisqarib ketadi:"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{1}{n(n+1)}=\\frac{1}{n}-\\frac{1}{n+1}"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{1}{n(n+k)}=\\frac{1}{k}\\cdot\\left(\\frac{1}{n}-\\frac{1}{n+k}\\right)"
+    },
+    {
+     "t": "p",
+     "x": "Masalan, $\\frac{1}{1\\cdot 2}+\\frac{1}{2\\cdot 3}+\\frac{1}{3\\cdot 4}=1-\\frac{1}{4}=\\frac{3}{4}$."
+    },
+    {
+     "t": "w",
+     "x": "Ko'paytuvchilar orasidagi farq $2$ bo'lsa, natijani $2$ ga bo'lishni unutmang: $\\frac{1}{3\\cdot 5}=\\frac{1}{2}\\cdot\\left(\\frac{1}{3}-\\frac{1}{5}\\right)$."
+    },
+    {
+     "t": "h",
+     "x": "Ko'p qavatli kasrlar"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{\\frac{a}{b}}{\\frac{c}{d}}=\\frac{ad}{bc}"
+    },
+    {
+     "t": "p",
+     "x": "Zanjirli kasrni **pastdan yuqoriga** hisoblaymiz: avval eng quyi maxraj, keyin undan yuqorisi."
+    },
+    {
+     "t": "h",
+     "x": "Taqqoslashning tez usullari"
+    },
+    {
+     "t": "l",
+     "items": [
+      "**Ko'paytirish:** $\\frac{a}{b}$ va $\\frac{c}{d}$ (hammasi musbat) o'rniga $ad$ va $bc$ ni taqqoslaymiz.",
+      "**Birgacha to'ldirish:** $\\frac{7}{8}$ ga $\\frac{1}{8}$, $\\frac{8}{9}$ ga $\\frac{1}{9}$ yetmaydi. Kamroq yetmagani katta."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Katta sonli misollarda darrov ko'paytirmang — avval **umumiy ko'paytuvchi** yoki o'xshash qismni qidiring."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Hisoblang: $\\frac{1}{2}+\\frac{1}{6}+\\frac{1}{12}+\\frac{1}{20}$",
+     "steps": [
+      "Maxrajlar: $1\\cdot 2$, $2\\cdot 3$, $3\\cdot 4$, $4\\cdot 5$.",
+      "Hadlar qisqaradi: $1-\\frac{1}{5}=\\frac{4}{5}$."
+     ],
+     "answer": "$\\frac{4}{5}$"
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{1+\\frac{1}{2}}{2-\\frac{1}{4}}$",
+     "steps": [
+      "Surat: $1+\\frac{1}{2}=\\frac{3}{2}$, maxraj: $2-\\frac{1}{4}=\\frac{7}{4}$.",
+      "$\\frac{3}{2}\\cdot\\frac{4}{7}=\\frac{6}{7}$."
+     ],
+     "answer": "$\\frac{6}{7}$"
+    },
+    {
+     "prompt": "Hisoblang: $\\left(1-\\frac{1}{2}\\right)\\cdot\\left(1-\\frac{1}{3}\\right)\\cdot\\left(1-\\frac{1}{4}\\right)\\cdot\\left(1-\\frac{1}{5}\\right)$",
+     "steps": [
+      "$\\frac{1}{2}\\cdot\\frac{2}{3}\\cdot\\frac{3}{4}\\cdot\\frac{4}{5}$ — qo'shni surat va maxrajlar qisqaradi.",
+      "$\\frac{1}{2}\\cdot\\frac{2}{3}\\cdot\\frac{3}{4}\\cdot\\frac{4}{5}=\\frac{1}{5}$."
+     ],
+     "answer": "$\\frac{1}{5}$"
+    },
+    {
+     "prompt": "Qaysi biri katta: $\\frac{2025}{2026}$ mi yoki $\\frac{2026}{2027}$ mi?",
+     "steps": [
+      "Birgacha $\\frac{1}{2026}$ va $\\frac{1}{2027}$ yetmaydi.",
+      "$\\frac{1}{2027}<\\frac{1}{2026}$, ikkinchisiga kamroq yetmaydi."
+     ],
+     "answer": "$\\frac{2026}{2027}$ katta"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hisoblang: $\\frac{1}{1\\cdot 2}+\\frac{1}{2\\cdot 3}+\\dots+\\frac{1}{9\\cdot 10}$",
+     "options": [
+      "$0{,}1$",
+      "$0{,}8$",
+      "$0{,}9$",
+      "$1{,}1$"
+     ],
+     "answer": 2,
+     "explain": "Hadlar qisqaradi, faqat boshi va oxiri qoladi: $1-\\frac{1}{10}=0{,}9$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{1}{1\\cdot 3}+\\frac{1}{3\\cdot 5}+\\frac{1}{5\\cdot 7}+\\frac{1}{7\\cdot 9}$",
+     "options": [
+      "$\\frac{8}{9}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{4}{7}$",
+      "$\\frac{4}{9}$"
+     ],
+     "answer": 3,
+     "explain": "$\\frac{1}{2}\\cdot\\left(1-\\frac{1}{9}\\right)=\\frac{4}{9}$."
+    },
+    {
+     "prompt": "Hisoblang: $2+\\frac{1}{2+\\frac{1}{2}}$",
+     "options": [
+      "$2{,}5$",
+      "$2{,}4$",
+      "$4{,}5$",
+      "$2{,}2$"
+     ],
+     "answer": 1,
+     "explain": "$2+\\frac{1}{2}=\\frac{5}{2}$, uning teskarisi $\\frac{2}{5}$: $2+\\frac{2}{5}=2{,}4$."
+    },
+    {
+     "prompt": "Hisoblang: $\\left(1+\\frac{1}{2}\\right)\\left(1+\\frac{1}{3}\\right)\\dots\\left(1+\\frac{1}{9}\\right)$",
+     "options": [
+      "$5$",
+      "$4{,}5$",
+      "$9$",
+      "$10$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{3}{2}\\cdot\\frac{4}{3}\\cdot\\dots\\cdot\\frac{10}{9}$ da faqat $\\frac{10}{2}=5$ qoladi."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{0{,}75+\\frac{1}{4}}{1\\frac{1}{2}-0{,}25}$",
+     "options": [
+      "$0{,}75$",
+      "$1{,}25$",
+      "$0{,}8$",
+      "$1$"
+     ],
+     "answer": 2,
+     "explain": "Surat $0{,}75+0{,}25=1$, maxraj $1{,}5-0{,}25=1{,}25$; $1:1{,}25=0{,}8$."
+    },
+    {
+     "prompt": "Eng katta kasrni toping.",
+     "options": [
+      "$\\frac{5}{6}$",
+      "$\\frac{7}{8}$",
+      "$\\frac{10}{11}$",
+      "$\\frac{8}{9}$"
+     ],
+     "answer": 2,
+     "explain": "Birgacha eng kam yetmaydigani: $\\frac{1}{11}$. Demak $\\frac{10}{11}$ eng katta."
+    },
+    {
+     "prompt": "Hisoblang: $0{,}(3)+0{,}1(6)$",
+     "options": [
+      "$0{,}(4)$",
+      "$0{,}(49)$",
+      "$0{,}46$",
+      "$0{,}5$"
+     ],
+     "answer": 3,
+     "explain": "$0{,}(3)=\\frac{1}{3}$, $0{,}1(6)=\\frac{1}{6}$; $\\frac{1}{3}+\\frac{1}{6}=0{,}5$."
+    },
+    {
+     "prompt": "$\\frac{2}{3}<\\frac{n}{12}<\\frac{11}{12}$ shartni qanoatlantiradigan nechta natural $n$ bor?",
+     "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explain": "$\\frac{2}{3}=\\frac{8}{12}$, demak $n$ soni $8$ va $11$ orasida: $9$ va $10$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{2026}{2025}-\\frac{1}{2025}$",
+     "options": [
+      "$1$",
+      "$\\frac{1}{2025}$",
+      "$\\frac{2024}{2025}$",
+      "$2025$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{2026-1}{2025}=1$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{37\\cdot 54-17}{37\\cdot 53+20}$",
+     "options": [
+      "$\\frac{54}{53}$",
+      "$1$",
+      "$\\frac{17}{20}$",
+      "$2$"
+     ],
+     "answer": 1,
+     "explain": "$37\\cdot 54=37\\cdot 53+37$, shuning uchun surat: $37\\cdot 53+37-17=37\\cdot 53+20$ — maxrajga teng."
+    }
+   ]
+  },
+  {
+   "id": "math-43",
+   "n": 43,
+   "title": "Ratsional ko'rsatkichli daraja",
+   "theory": [
+    {
+     "t": "h",
+     "x": "n-darajali ildiz"
+    },
+    {
+     "t": "p",
+     "x": "$\\sqrt[n]{a}$ — $n$-darajasi $a$ ga teng bo'lgan son. $\\sqrt[3]{8}=2$, $\\sqrt[4]{81}=3$."
+    },
+    {
+     "t": "l",
+     "items": [
+      "$n$ **juft** bo'lsa, $a$ manfiy bo'lmasligi kerak va ildiz ham manfiy emas.",
+      "$n$ **toq** bo'lsa, istalgan son mumkin: $\\sqrt[3]{-8}=-2$."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Kasr ko'rsatkichli daraja"
+    },
+    {
+     "t": "p",
+     "x": "$a>0$ bo'lsin. Kasr ko'rsatkichning maxraji — ildiz darajasi:"
+    },
+    {
+     "t": "f",
+     "x": "a^{\\frac{m}{n}}=\\sqrt[n]{a^m}, \\qquad a^{-\\frac{m}{n}}=\\frac{1}{\\sqrt[n]{a^m}}"
+    },
+    {
+     "t": "p",
+     "x": "Hisoblashda **avval ildiz, keyin daraja** qulay: $27^{\\frac{2}{3}}=(\\sqrt[3]{27})^2=9$."
+    },
+    {
+     "t": "h",
+     "x": "Xossalari butun ko'rsatkichdagidek"
+    },
+    {
+     "t": "f",
+     "x": "a^m\\cdot a^n=a^{m+n}, \\qquad \\frac{a^m}{a^n}=a^{m-n}, \\qquad (a^m)^n=a^{mn}"
+    },
+    {
+     "t": "f",
+     "x": "(ab)^n=a^n\\cdot b^n, \\qquad \\left(\\frac{a}{b}\\right)^{-n}=\\left(\\frac{b}{a}\\right)^n"
+    },
+    {
+     "t": "h",
+     "x": "Ildizlarning xossalari"
+    },
+    {
+     "t": "f",
+     "x": "\\sqrt[n]{a}\\cdot\\sqrt[n]{b}=\\sqrt[n]{ab}, \\qquad \\sqrt[n]{\\sqrt[k]{a}}=\\sqrt[nk]{a}"
+    },
+    {
+     "t": "p",
+     "x": "Har xil darajali ildizlarni taqqoslash uchun ularni **bir xil** darajaga keltiramiz: $\\sqrt{2}=\\sqrt[6]{8}$, $\\sqrt[3]{3}=\\sqrt[6]{9}$."
+    },
+    {
+     "t": "w",
+     "x": "$a^{\\frac{1}{2}}+b^{\\frac{1}{2}}$ va $(a+b)^{\\frac{1}{2}}$ — boshqa-boshqa ifodalar. Yig'indidan ildiz hadlab chiqmaydi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Hisoblang: $8^{\\frac{2}{3}}+16^{\\frac{1}{4}}$",
+     "steps": [
+      "$8^{\\frac{2}{3}}=(\\sqrt[3]{8})^2=4$, $16^{\\frac{1}{4}}=2$.",
+      "$4+2=6$."
+     ],
+     "answer": "$6$"
+    },
+    {
+     "prompt": "Hisoblang: $\\left(\\frac{27}{8}\\right)^{-\\frac{2}{3}}$",
+     "steps": [
+      "Manfiy ko'rsatkich kasrni ag'daradi: $\\left(\\frac{8}{27}\\right)^{\\frac{2}{3}}$.",
+      "$\\left(\\frac{8}{27}\\right)^{\\frac{2}{3}}=\\left(\\frac{2}{3}\\right)^2=\\frac{4}{9}$."
+     ],
+     "answer": "$\\frac{4}{9}$"
+    },
+    {
+     "prompt": "$a>0$ bo'lsa, soddalashtiring: $\\frac{a^{\\frac{3}{4}}\\cdot a^{\\frac{1}{2}}}{a^{\\frac{1}{4}}}$",
+     "steps": [
+      "Ko'rsatkichlar: $\\frac{3}{4}+\\frac{1}{2}-\\frac{1}{4}=1$.",
+      "$a^1=a$."
+     ],
+     "answer": "$a$"
+    },
+    {
+     "prompt": "Qaysi biri katta: $\\sqrt[3]{3}$ mi yoki $\\sqrt{2}$ mi?",
+     "steps": [
+      "$6$-darajali ildizga keltiramiz: $\\sqrt[3]{3}=\\sqrt[6]{9}$, $\\sqrt{2}=\\sqrt[6]{8}$.",
+      "$\\sqrt[6]{9}>\\sqrt[6]{8}$."
+     ],
+     "answer": "$\\sqrt[3]{3}$ katta"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Hisoblang: $81^{\\frac{3}{4}}$",
+     "options": [
+      "$9$",
+      "$27$",
+      "$36$",
+      "$243$"
+     ],
+     "answer": 1,
+     "explain": "$81^{\\frac{3}{4}}=(\\sqrt[4]{81})^3=3^3=27$."
+    },
+    {
+     "prompt": "Hisoblang: $32^{-\\frac{2}{5}}$",
+     "options": [
+      "$-4$",
+      "$4$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{8}$"
+     ],
+     "answer": 2,
+     "explain": "$32^{\\frac{1}{5}}=2$, demak $2^{-2}=\\frac{1}{4}$."
+    },
+    {
+     "prompt": "$a>0$ bo'lsa, soddalashtiring: $a^{\\frac{2}{3}}\\cdot a^{\\frac{1}{6}}$",
+     "options": [
+      "$a^{\\frac{5}{6}}$",
+      "$a^{\\frac{1}{9}}$",
+      "$a^{\\frac{1}{3}}$",
+      "$a^{\\frac{1}{2}}$"
+     ],
+     "answer": 0,
+     "explain": "Ko'rsatkichlar qo'shiladi: $\\frac{2}{3}+\\frac{1}{6}=\\frac{5}{6}$."
+    },
+    {
+     "prompt": "$a>0$ bo'lsa, soddalashtiring: $\\left(a^{\\frac{3}{4}}\\right)^{\\frac{8}{9}}$",
+     "options": [
+      "$a^{\\frac{3}{2}}$",
+      "$a^{\\frac{1}{3}}$",
+      "$a^{\\frac{4}{3}}$",
+      "$a^{\\frac{2}{3}}$"
+     ],
+     "answer": 3,
+     "explain": "Ko'rsatkichlar ko'payadi: $\\frac{3}{4}\\cdot\\frac{8}{9}=\\frac{2}{3}$."
+    },
+    {
+     "prompt": "Hisoblang: $\\sqrt[3]{-64}+\\sqrt[4]{81}$",
+     "options": [
+      "$-1$",
+      "$-7$",
+      "$1$",
+      "$7$"
+     ],
+     "answer": 0,
+     "explain": "$\\sqrt[3]{-64}=-4$, $\\sqrt[4]{81}=3$; $-4+3=-1$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{\\sqrt[3]{54}}{\\sqrt[3]{2}}$",
+     "options": [
+      "$\\sqrt[3]{52}$",
+      "$9$",
+      "$3$",
+      "$27$"
+     ],
+     "answer": 2,
+     "explain": "$\\sqrt[3]{54:2}=\\sqrt[3]{27}=3$."
+    },
+    {
+     "prompt": "$a>0$ bo'lsa, $\\sqrt{a\\cdot\\sqrt[3]{a}}$ ni daraja ko'rinishida yozing.",
+     "options": [
+      "$a^{\\frac{1}{6}}$",
+      "$a^{\\frac{2}{3}}$",
+      "$a^{\\frac{5}{6}}$",
+      "$a^{\\frac{4}{3}}$"
+     ],
+     "answer": 1,
+     "explain": "Ildiz ostida $a\\cdot a^{\\frac{1}{3}}=a^{\\frac{4}{3}}$. Kvadrat ildiz ko'rsatkichni $2$ ga bo'ladi: $\\frac{4}{3}:2=\\frac{2}{3}$."
+    },
+    {
+     "prompt": "$a>0$, $b>0$ bo'lsa, soddalashtiring: $\\frac{a-b}{a^{\\frac{1}{2}}-b^{\\frac{1}{2}}}-b^{\\frac{1}{2}}$",
+     "options": [
+      "$b^{\\frac{1}{2}}$",
+      "$a^{\\frac{1}{2}}$",
+      "$a^{\\frac{1}{2}}-b^{\\frac{1}{2}}$",
+      "$a-b$"
+     ],
+     "answer": 1,
+     "explain": "$a-b=(a^{\\frac{1}{2}}-b^{\\frac{1}{2}})(a^{\\frac{1}{2}}+b^{\\frac{1}{2}})$. Qisqartirsak, $a^{\\frac{1}{2}}+b^{\\frac{1}{2}}-b^{\\frac{1}{2}}=a^{\\frac{1}{2}}$."
+    },
+    {
+     "prompt": "Hisoblang: $\\left(\\frac{1}{16}\\right)^{-0{,}75}+25^{0{,}5}$",
+     "options": [
+      "$9$",
+      "$17$",
+      "$13$",
+      "$33$"
+     ],
+     "answer": 2,
+     "explain": "$16^{\\frac{3}{4}}=8$, $25^{\\frac{1}{2}}=5$; $8+5=13$."
+    },
+    {
+     "prompt": "Eng katta sonni toping.",
+     "options": [
+      "$\\sqrt{2}$",
+      "$\\sqrt{3}$",
+      "$\\sqrt[3]{5}$",
+      "$\\sqrt[6]{28}$"
+     ],
+     "answer": 3,
+     "explain": "$6$-darajali ildizga keltiramiz: $\\sqrt{2}=\\sqrt[6]{8}$, $\\sqrt{3}=\\sqrt[6]{27}$, $\\sqrt[3]{5}=\\sqrt[6]{25}$. Eng kattasi $\\sqrt[6]{28}$."
+    }
+   ]
+  },
+  {
+   "id": "math-44",
+   "n": 44,
+   "title": "Sonning standart shakli",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Ta'rif"
+    },
+    {
+     "t": "p",
+     "x": "Musbat sonning **standart shakli** — $a\\cdot 10^n$ ko'rinishi, bunda $1\\le a<10$ va $n$ — butun son. $n$ — sonning **tartibi**, $a$ — mantissasi."
+    },
+    {
+     "t": "p",
+     "x": "Juda katta va juda kichik sonlarni yozish va taqqoslash shu shaklda oson."
+    },
+    {
+     "t": "h",
+     "x": "Standart shaklga keltirish"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Vergulni birinchi noldan farqli raqamdan keyin qo'yamiz.",
+      "Vergul **chapga** $k$ xona surilsa, $n=k$: $370\\,000=3{,}7\\cdot 10^5$.",
+      "Vergul **o'ngga** $k$ xona surilsa, $n=-k$: $0{,}0052=5{,}2\\cdot 10^{-3}$."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Amallar"
+    },
+    {
+     "t": "l",
+     "items": [
+      "**Ko'paytirish va bo'lish:** mantissalar alohida, o'nning darajalari alohida hisoblanadi.",
+      "**Qo'shish va ayirish:** avval bir xil tartibga keltiriladi."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "$(2\\cdot 10^3)\\cdot(4\\cdot 10^5)=8\\cdot 10^8$; $3\\cdot 10^4+5\\cdot 10^3=3{,}5\\cdot 10^4$."
+    },
+    {
+     "t": "w",
+     "x": "Natijaning mantissasi $10$ dan kichik ekanini tekshiring: $24\\cdot 10^5$ standart shakl emas, to'g'risi $2{,}4\\cdot 10^6$."
+    },
+    {
+     "t": "h",
+     "x": "Taqqoslash"
+    },
+    {
+     "t": "p",
+     "x": "Avval **tartiblar** taqqoslanadi: tartibi kattasi katta. Tartiblar teng bo'lsa, mantissalar taqqoslanadi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$0{,}000608$ ni standart shaklda yozing.",
+     "steps": [
+      "Vergul o'ngga $4$ xona suriladi: $6{,}08$.",
+      "$0{,}000608=6{,}08\\cdot 10^{-4}$."
+     ],
+     "answer": "$6{,}08\\cdot 10^{-4}$"
+    },
+    {
+     "prompt": "Hisoblang: $(6\\cdot 10^4)\\cdot(5\\cdot 10^{-7})$",
+     "steps": [
+      "$6\\cdot 5=30$, $10^4\\cdot 10^{-7}=10^{-3}$.",
+      "$30\\cdot 10^{-3}=3\\cdot 10^{-2}$."
+     ],
+     "answer": "$3\\cdot 10^{-2}$"
+    },
+    {
+     "prompt": "Hisoblang: $4{,}2\\cdot 10^6-8\\cdot 10^5$",
+     "steps": [
+      "Bir xil tartibga keltiramiz: $8\\cdot 10^5=0{,}8\\cdot 10^6$.",
+      "$(4{,}2-0{,}8)\\cdot 10^6=3{,}4\\cdot 10^6$."
+     ],
+     "answer": "$3{,}4\\cdot 10^6$"
+    },
+    {
+     "prompt": "Qaysi biri katta: $2{,}1\\cdot 10^{-4}$ mi yoki $9{,}8\\cdot 10^{-5}$ mi?",
+     "steps": [
+      "Tartiblar: $-4>-5$.",
+      "Tartibi katta son katta: $2{,}1\\cdot 10^{-4}>9{,}8\\cdot 10^{-5}$."
+     ],
+     "answer": "$2{,}1\\cdot 10^{-4}$ katta"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$5\\,380\\,000$ ni standart shaklda yozing.",
+     "options": [
+      "$5{,}038\\cdot 10^6$",
+      "$5{,}38\\cdot 10^6$",
+      "$5{,}38\\cdot 10^5$",
+      "$5{,}38\\cdot 10^7$"
+     ],
+     "answer": 1,
+     "explain": "Vergul chapga $6$ xona suriladi: $5\\,380\\,000=5{,}38\\cdot 10^6$."
+    },
+    {
+     "prompt": "$0{,}00047$ ni standart shaklda yozing.",
+     "options": [
+      "$4{,}7\\cdot 10^{-3}$",
+      "$4{,}7\\cdot 10^{-5}$",
+      "$4{,}7\\cdot 10^{-4}$",
+      "$4{,}7\\cdot 10^4$"
+     ],
+     "answer": 2,
+     "explain": "Vergul o'ngga $4$ xona suriladi: $0{,}00047=4{,}7\\cdot 10^{-4}$."
+    },
+    {
+     "prompt": "Hisoblang: $(3\\cdot 10^5)\\cdot(4\\cdot 10^{-2})$",
+     "options": [
+      "$1{,}2\\cdot 10^3$",
+      "$1{,}2\\cdot 10^8$",
+      "$7\\cdot 10^3$",
+      "$1{,}2\\cdot 10^4$"
+     ],
+     "answer": 3,
+     "explain": "$12\\cdot 10^3=1{,}2\\cdot 10^4$."
+    },
+    {
+     "prompt": "Hisoblang: $\\frac{6\\cdot 10^8}{1{,}5\\cdot 10^3}$",
+     "options": [
+      "$4\\cdot 10^{11}$",
+      "$4\\cdot 10^5$",
+      "$4{,}5\\cdot 10^5$",
+      "$9\\cdot 10^5$"
+     ],
+     "answer": 1,
+     "explain": "$6:1{,}5=4$ va $10^{8-3}=10^5$."
+    },
+    {
+     "prompt": "Hisoblang: $2{,}5\\cdot 10^4+3\\cdot 10^3$",
+     "options": [
+      "$2{,}53\\cdot 10^4$",
+      "$5{,}5\\cdot 10^4$",
+      "$5{,}5\\cdot 10^7$",
+      "$2{,}8\\cdot 10^4$"
+     ],
+     "answer": 3,
+     "explain": "$3\\cdot 10^3=0{,}3\\cdot 10^4$; $(2{,}5+0{,}3)\\cdot 10^4=2{,}8\\cdot 10^4$."
+    },
+    {
+     "prompt": "$0{,}0000309$ sonining tartibini toping.",
+     "options": [
+      "$-6$",
+      "$-5$",
+      "$-4$",
+      "$5$"
+     ],
+     "answer": 1,
+     "explain": "$0{,}0000309=3{,}09\\cdot 10^{-5}$."
+    },
+    {
+     "prompt": "Hisoblang: $(2\\cdot 10^{-3})^3$",
+     "options": [
+      "$2\\cdot 10^{-9}$",
+      "$6\\cdot 10^{-9}$",
+      "$8\\cdot 10^{-6}$",
+      "$8\\cdot 10^{-9}$"
+     ],
+     "answer": 3,
+     "explain": "$2^3=8$, $(10^{-3})^3=10^{-9}$."
+    },
+    {
+     "prompt": "Eng katta sonni toping.",
+     "options": [
+      "$1{,}2\\cdot 10^6$",
+      "$9{,}1\\cdot 10^5$",
+      "$3\\cdot 10^5$",
+      "$8{,}7\\cdot 10^4$"
+     ],
+     "answer": 0,
+     "explain": "Tartibi eng katta bo'lgan son: $1{,}2\\cdot 10^6$."
+    },
+    {
+     "prompt": "Yorug'lik tezligi $3\\cdot 10^8$ m/s. U $1{,}5\\cdot 10^{11}$ m masofani necha sekundda bosib o'tadi?",
+     "options": [
+      "$2\\cdot 10^3$",
+      "$4{,}5\\cdot 10^{19}$",
+      "$5\\cdot 10^2$",
+      "$5\\cdot 10^3$"
+     ],
+     "answer": 2,
+     "explain": "$\\frac{1{,}5\\cdot 10^{11}}{3\\cdot 10^8}=0{,}5\\cdot 10^3=5\\cdot 10^2$."
+    },
+    {
+     "prompt": "Hisoblang: $\\sqrt{1{,}6\\cdot 10^5}$",
+     "options": [
+      "$4\\cdot 10^2$",
+      "$1{,}6\\cdot 10^2$",
+      "$4\\cdot 10^3$",
+      "$8\\cdot 10^2$"
+     ],
+     "answer": 0,
+     "explain": "$1{,}6\\cdot 10^5=16\\cdot 10^4$; $\\sqrt{16\\cdot 10^4}=4\\cdot 10^2$."
+    }
+   ]
+  },
+  {
+   "id": "math-45",
+   "n": 45,
+   "title": "Parametrli chiziqli tenglamalar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Parametr nima"
+    },
+    {
+     "t": "p",
+     "x": "$ax=b$ tenglamada $x$ — noma'lum, $a$ va $b$ — **parametrlar**: ular istalgan son bo'lishi mumkin, tenglama esa har bir qiymatda alohida yechiladi."
+    },
+    {
+     "t": "h",
+     "x": "$ax=b$ tenglamaning uch holati"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Shart",
+      "Yechim"
+     ],
+     "rows": [
+      [
+       "$a\\ne 0$",
+       "yagona ildiz $x=\\frac{b}{a}$"
+      ],
+      [
+       "$a=0$, $b\\ne 0$",
+       "ildizi yo'q"
+      ],
+      [
+       "$a=0$, $b=0$",
+       "istalgan son (cheksiz ko'p)"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Ish tartibi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "$x$ qatnashgan hadlarni chapga, qolganini o'ngga o'tkazing.",
+      "$x$ ni qavsdan chiqarib, $ax=b$ ko'rinishga keltiring.",
+      "$x$ ning koeffitsiyenti nol bo'ladigan qiymatni **alohida** tekshiring."
+     ]
+    },
+    {
+     "t": "w",
+     "x": "Koeffitsiyentga bo'lishdan oldin uning nolga teng emasligini yozing. $(a-2)x=5$ ni $a=2$ da bo'lib bo'lmaydi — u holda ildiz yo'q."
+    },
+    {
+     "t": "h",
+     "x": "Ildizga qo'yilgan shartlar"
+    },
+    {
+     "t": "p",
+     "x": "«Ildizi musbat», «ildizi butun» kabi shartlarda avval $x$ ni parametr orqali ifodalaymiz, keyin shartni **parametrga nisbatan** tengsizlik yoki tenglama qilib yechamiz."
+    },
+    {
+     "t": "p",
+     "x": "«$x=3$ ildiz bo'lsa» deyilsa, $x$ o'rniga $3$ ni qo'yish yetadi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Tenglamani yeching: $(a-2)x=a^2-4$",
+     "steps": [
+      "$a\\ne 2$ bo'lsa, ikkala tomonni $a-2$ ga bo'lamiz: $x=a+2$.",
+      "$a=2$ bo'lsa, $0\\cdot x=0$ — istalgan son yechim."
+     ],
+     "answer": "$a\\ne 2$ da $x=a+2$; $a=2$ da istalgan son"
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatida $ax+3=2x+a$ tenglamaning ildizi yo'q?",
+     "steps": [
+      "$(a-2)x=a-3$.",
+      "$a-2=0$ bo'lganda, ya'ni $a=2$ da $0\\cdot x=-1$ chiqadi — ildiz yo'q."
+     ],
+     "answer": "$2$"
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatida $a^2x-x=a+1$ tenglama cheksiz ko'p ildizga ega?",
+     "steps": [
+      "$(a^2-1)x=a+1$. Ikkala tomon ham nol bo'lishi kerak.",
+      "$a+1=0$ dan $a=-1$. Shunda $a^2-1$ ham nolga teng.",
+      "$a=1$ da esa $0\\cdot x=2$ — ildizi yo'q."
+     ],
+     "answer": "$-1$"
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatlarida $3x-a=x+6$ tenglamaning ildizi musbat?",
+     "steps": [
+      "$2x=a+6$, $x=\\frac{a+6}{2}$.",
+      "$a+6>0$, demak $a>-6$."
+     ],
+     "answer": "$a>-6$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$a$ ning qanday qiymatida $ax=3x+5$ tenglamaning ildizi yo'q?",
+     "options": [
+      "$-3$",
+      "$0$",
+      "$5$",
+      "$3$"
+     ],
+     "answer": 3,
+     "explain": "$(a-3)x=5$. $a=3$ da chap tomon nol, o'ng tomon $5$ — ildiz yo'q."
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatida $(a-4)x=a^2-16$ tenglama cheksiz ko'p ildizga ega?",
+     "options": [
+      "$-4$",
+      "$4$",
+      "$0$",
+      "$16$"
+     ],
+     "answer": 1,
+     "explain": "$a=4$ da ikkala tomon ham nolga teng."
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatida $a^2x-4x=a-2$ tenglamaning ildizi yo'q?",
+     "options": [
+      "$-2$",
+      "$0$",
+      "$2$",
+      "$4$"
+     ],
+     "answer": 0,
+     "explain": "$(a^2-4)x=a-2$. Koeffitsiyent $2$ va $-2$ da nol. $a=2$ da o'ng tomon ham nol (cheksiz ko'p), $a=-2$ da esa $-4$ — ildiz yo'q."
+    },
+    {
+     "prompt": "$ax-4=2x+a$ tenglamaning ildizi $3$ bo'lsa, $a$ ni toping.",
+     "options": [
+      "$1$",
+      "$5$",
+      "$2{,}5$",
+      "$10$"
+     ],
+     "answer": 1,
+     "explain": "$x=3$ ni qo'yamiz: $3a-4=6+a$, $2a=10$, $a=5$."
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatlarida $5x-a=2x+9$ tenglamaning ildizi musbat?",
+     "options": [
+      "$a<-9$",
+      "$a>9$",
+      "$a>-9$",
+      "$a<9$"
+     ],
+     "answer": 2,
+     "explain": "$3x=a+9$. Ildiz musbat bo'lishi uchun $a+9>0$, $a>-9$."
+    },
+    {
+     "prompt": "$a$ ning nechta butun qiymatida $ax=10$ tenglamaning ildizi butun son bo'ladi?",
+     "options": [
+      "$8$",
+      "$2$",
+      "$4$",
+      "$10$"
+     ],
+     "answer": 0,
+     "explain": "$a$ soni $10$ ning bo'luvchisi bo'lishi kerak: $1$, $2$, $5$, $10$ va ularning manfiylari — $8$ ta."
+    },
+    {
+     "prompt": "$ax-b=cx+d$ tenglamadan $x$ ni toping ($a\\ne c$).",
+     "options": [
+      "$\\frac{b+d}{a+c}$",
+      "$\\frac{d-b}{a-c}$",
+      "$\\frac{b+d}{a-c}$",
+      "$\\frac{b-d}{a-c}$"
+     ],
+     "answer": 2,
+     "explain": "$ax-cx=b+d$, $(a-c)x=b+d$, $a-c$ ga bo'lamiz."
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatlarida $2(x-a)=ax+6$ tenglama yagona ildizga ega?",
+     "options": [
+      "$a=2$",
+      "$a\\ne -3$",
+      "$a\\ne 0$",
+      "$a\\ne 2$"
+     ],
+     "answer": 3,
+     "explain": "$(2-a)x=2a+6$. Koeffitsiyent nolga teng bo'lmasligi kerak: $a\\ne 2$."
+    },
+    {
+     "prompt": "$4x+a=2$ va $2x-1=5$ tenglamalarning ildizi bir xil bo'lsa, $a$ ni toping.",
+     "options": [
+      "$-14$",
+      "$10$",
+      "$14$",
+      "$-10$"
+     ],
+     "answer": 3,
+     "explain": "Ikkinchisidan $x=3$. Birinchisiga qo'yamiz: $12+a=2$, $a=-10$."
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatida $\\frac{x-a}{x-3}=0$ tenglamaning ildizi yo'q?",
+     "options": [
+      "$3$",
+      "$-3$",
+      "$0$",
+      "$1$"
+     ],
+     "answer": 0,
+     "explain": "Suratdan $x=a$. U maxrajni nolga aylantirsa, ildiz bo'la olmaydi: $a=3$."
+    }
+   ]
+  },
+  {
+   "id": "math-46",
+   "n": 46,
+   "title": "Parametrli tenglamalar sistemasi",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Yechimlar soni"
+    },
+    {
+     "t": "p",
+     "x": "$a_1x+b_1y=c_1$, $a_2x+b_2y=c_2$ sistemada har tenglama — to'g'ri chiziq. Koeffitsiyentlar nisbati ularning joylashuvini ko'rsatadi:"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Shart",
+      "Chiziqlar",
+      "Yechim"
+     ],
+     "rows": [
+      [
+       "$\\frac{a_1}{a_2}\\ne\\frac{b_1}{b_2}$",
+       "kesishadi",
+       "yagona"
+      ],
+      [
+       "$\\frac{a_1}{a_2}=\\frac{b_1}{b_2}\\ne\\frac{c_1}{c_2}$",
+       "parallel",
+       "yo'q"
+      ],
+      [
+       "$\\frac{a_1}{a_2}=\\frac{b_1}{b_2}=\\frac{c_1}{c_2}$",
+       "ustma-ust",
+       "cheksiz ko'p"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Nol bilan bo'linish xavfi bo'lsa, birinchi shartni $a_1b_2-a_2b_1\\ne 0$ deb yozgan ma'qul."
+    },
+    {
+     "t": "w",
+     "x": "«Yechimi yo'q» shartida faqat $x$ va $y$ koeffitsiyentlarini tenglash yetmaydi: **ozod hadlar nisbati boshqa** ekanini ham tekshiring, aks holda yechim cheksiz ko'p bo'lishi mumkin."
+    },
+    {
+     "t": "h",
+     "x": "Boshqa turdagi savollar"
+    },
+    {
+     "t": "l",
+     "items": [
+      "**Juftlik yechim bo'lsa:** uni ikkala tenglamaga qo'yamiz va parametrni topamiz.",
+      "**$x$ va $y$ ga shart qo'yilsa** (musbat, teng, yig'indisi ma'lum): $x$ va $y$ ni parametr orqali ifodalab, shartni yozamiz.",
+      "**Uch to'g'ri chiziq bir nuqtada kesishsa:** ikkitasining kesishish nuqtasini topib, uchinchisiga qo'yamiz."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$a$ ning qanday qiymatida $ax+2y=5$, $3x+y=4$ sistemaning yechimi yo'q?",
+     "steps": [
+      "$\\frac{a}{3}=\\frac{2}{1}$, demak $a=6$.",
+      "Ozod hadlar nisbati $\\frac{5}{4}$, u $2$ ga teng emas — yechim yo'q."
+     ],
+     "answer": "$6$"
+    },
+    {
+     "prompt": "$a$ va $b$ ning qanday qiymatlarida $2x+by=6$, $ax+4y=12$ sistema cheksiz ko'p yechimga ega?",
+     "steps": [
+      "Ozod hadlar nisbati: $\\frac{12}{6}=2$.",
+      "$\\frac{a}{2}=2$ va $\\frac{4}{b}=2$, demak $a=4$, $b=2$."
+     ],
+     "answer": "$a=4$, $b=2$"
+    },
+    {
+     "prompt": "$(2;1)$ juftlik $ax+y=7$, $x+by=5$ sistemaning yechimi. $a$ va $b$ ni toping.",
+     "steps": [
+      "$2a+1=7$, $a=3$.",
+      "$2+b=5$, $b=3$."
+     ],
+     "answer": "$a=3$, $b=3$"
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatlarida $x+y=a$, $x-y=4$ sistemada $x$ ham, $y$ ham musbat?",
+     "steps": [
+      "Qo'shamiz va ayiramiz: $x=\\frac{a+4}{2}$, $y=\\frac{a-4}{2}$.",
+      "$a+4>0$ va $a-4>0$ bo'lishi kerak. Ikkalasi birga: $a>4$."
+     ],
+     "answer": "$a>4$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$a$ ning qanday qiymatida $ax+6y=4$, $x+2y=3$ sistemaning yechimi yo'q?",
+     "options": [
+      "$-3$",
+      "$3$",
+      "$2$",
+      "$\\frac{4}{3}$"
+     ],
+     "answer": 1,
+     "explain": "$\\frac{a}{1}=\\frac{6}{2}$, $a=3$. Ozod hadlar nisbati $\\frac{4}{3}$ — boshqa."
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatida $2x-3y=a$, $4x-6y=10$ sistema cheksiz ko'p yechimga ega?",
+     "options": [
+      "$2$",
+      "$10$",
+      "$5$",
+      "$20$"
+     ],
+     "answer": 2,
+     "explain": "Koeffitsiyentlar $2$ marta farq qiladi, ozod hadlar ham shunday bo'lishi kerak: $10:2=5$."
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatlarida $ax+2y=3$, $6x+4y=1$ sistema yagona yechimga ega?",
+     "options": [
+      "$a\\ne 3$",
+      "$a=3$",
+      "$a\\ne 6$",
+      "$a\\ne 12$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{a}{6}\\ne\\frac{2}{4}$, demak $a\\ne 3$."
+    },
+    {
+     "prompt": "$(3;-1)$ juftlik $2x+ay=4$ tenglamaning yechimi bo'lsa, $a$ ni toping.",
+     "options": [
+      "$2$",
+      "$-10$",
+      "$-2$",
+      "$10$"
+     ],
+     "answer": 0,
+     "explain": "$6-a=4$, $a=2$."
+    },
+    {
+     "prompt": "$x+2y=a$, $2x+y=9$ sistemada $x=y$ bo'lsa, $a$ ni toping.",
+     "options": [
+      "$3$",
+      "$6$",
+      "$18$",
+      "$9$"
+     ],
+     "answer": 3,
+     "explain": "$3x=9$, $x=3$, $y=3$. $a=3+2\\cdot 3$, ya'ni $9$."
+    },
+    {
+     "prompt": "$x+y=a$, $x-y=2$, $xy=15$ bo'lsa, $a$ ning musbat qiymatini toping.",
+     "options": [
+      "$6$",
+      "$16$",
+      "$8$",
+      "$17$"
+     ],
+     "answer": 2,
+     "explain": "$x=y+2$: $y(y+2)=15$, $y=3$ (musbat hol), $x=5$. Demak $a=8$."
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatida $ax+4y=2$, $x+ay=1$ sistemaning yechimi yo'q?",
+     "options": [
+      "$0$",
+      "$2$",
+      "$-2$",
+      "$4$"
+     ],
+     "answer": 2,
+     "explain": "$a^2=4$ dan $a=2$ yoki $a=-2$. $a=2$ da tenglamalar bir xil — cheksiz ko'p yechim. $a=-2$ da yechim yo'q."
+    },
+    {
+     "prompt": "$y=x+1$, $y=2x-1$ va $y=ax+7$ to'g'ri chiziqlar bir nuqtada kesishadi. $a$ ni toping.",
+     "options": [
+      "$-4$",
+      "$2$",
+      "$5$",
+      "$-2$"
+     ],
+     "answer": 3,
+     "explain": "$x+1=2x-1$ dan $x=2$, $y=3$. $3=2a+7$, $a=-2$."
+    },
+    {
+     "prompt": "$3x+2y=a+4$, $2x+3y=a$ sistemada $x+y=4$ bo'lsa, $a$ ni toping.",
+     "options": [
+      "$4$",
+      "$8$",
+      "$10$",
+      "$16$"
+     ],
+     "answer": 1,
+     "explain": "Qo'shamiz: $5(x+y)=2a+4$, $20=2a+4$, $a=8$."
+    },
+    {
+     "prompt": "$a$ ning qanday qiymatida $y=x^2$, $y=2x+a$ sistema yagona yechimga ega?",
+     "options": [
+      "$0$",
+      "$1$",
+      "$4$",
+      "$-1$"
+     ],
+     "answer": 3,
+     "explain": "$x^2-2x-a=0$ ning diskriminanti nol bo'lishi kerak: $4+4a=0$, $a=-1$."
+    }
+   ]
+  },
+  {
+   "id": "math-47",
+   "n": 47,
+   "title": "Harakatga doir matnli masalalar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Asosiy formula"
+    },
+    {
+     "t": "f",
+     "x": "S=v\\cdot t, \\qquad v=\\frac{S}{t}, \\qquad t=\\frac{S}{v}"
+    },
+    {
+     "t": "w",
+     "x": "Birliklarni bir xil qiling. $1$ m/s — $3{,}6$ km/soat: m/s ni km/soatga aylantirish uchun $3{,}6$ ga ko'paytiramiz, teskarisi uchun bo'lamiz."
+    },
+    {
+     "t": "h",
+     "x": "Ikki jism harakati"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Harakat",
+      "O'zaro tezlik"
+     ],
+     "rows": [
+      [
+       "Bir-biriga qarab yoki qarama-qarshi tomonga",
+       "$v_1+v_2$"
+      ],
+      [
+       "Biri ikkinchisining ortidan",
+       "$v_1-v_2$"
+      ],
+      [
+       "Oqim bo'ylab",
+       "o'z tezligi + oqim tezligi"
+      ],
+      [
+       "Oqimga qarshi",
+       "o'z tezligi − oqim tezligi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Aylana yo'lda bir tomonga yurganlar har uchrashganda tezroq yurgani **bitta aylanaga** ko'p yo'l bosgan bo'ladi."
+    },
+    {
+     "t": "h",
+     "x": "O'rtacha tezlik"
+    },
+    {
+     "t": "p",
+     "x": "O'rtacha tezlik — **butun yo'l** bo'linadi **butun vaqtga**. Yo'lning teng ikki yarmi $v_1$ va $v_2$ tezlikda o'tilsa:"
+    },
+    {
+     "t": "f",
+     "x": "v=\\frac{2v_1v_2}{v_1+v_2}"
+    },
+    {
+     "t": "w",
+     "x": "O'rtacha tezlikni tezliklarning o'rta arifmetigi deb hisoblamang — bu faqat **vaqtlar** teng bo'lganda to'g'ri."
+    },
+    {
+     "t": "h",
+     "x": "Poyezd va ko'prik"
+    },
+    {
+     "t": "p",
+     "x": "Poyezd ustun yonidan o'tishda **o'z uzunligiga**, ko'prikdan o'tishda **ko'prik + o'z uzunligiga** teng yo'l bosadi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Oralari $300$ km bo'lgan ikki shahardan bir vaqtda bir-biriga qarab $70$ va $80$ km/soat tezlikda ikki mashina chiqdi. Necha soatda uchrashadi?",
+     "steps": [
+      "O'zaro tezlik: $70+80=150$.",
+      "$300:150=2$."
+     ],
+     "answer": "$2$ soat"
+    },
+    {
+     "prompt": "Kemaning o'z tezligi $18$ km/soat, oqimniki $2$ km/soat. U oqim bo'ylab $40$ km va oqimga qarshi $32$ km ni necha soatda o'tadi?",
+     "steps": [
+      "Oqim bo'ylab: $40:(18+2)=2$.",
+      "Oqimga qarshi: $32:(18-2)=2$.",
+      "$2+2=4$."
+     ],
+     "answer": "$4$ soat"
+    },
+    {
+     "prompt": "Avtobus shaharga $60$ km/soat, qaytishda $40$ km/soat tezlik bilan yurdi. O'rtacha tezligini toping.",
+     "steps": [
+      "Yo'llar teng, formulani qo'llaymiz: $\\frac{2\\cdot 60\\cdot 40}{60+40}=48$."
+     ],
+     "answer": "$48$ km/soat"
+    },
+    {
+     "prompt": "Uzunligi $150$ m poyezd $72$ km/soat tezlik bilan $450$ m li ko'prikdan necha sekundda o'tadi?",
+     "steps": [
+      "$72:3{,}6=20$ m/s.",
+      "Yo'l: $450+150=600$ m.",
+      "$600:20=30$."
+     ],
+     "answer": "$30$ sekund"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$54$ km/soat necha m/s ga teng?",
+     "options": [
+      "$15$",
+      "$5{,}4$",
+      "$18$",
+      "$194{,}4$"
+     ],
+     "answer": 0,
+     "explain": "$54:3{,}6=15$."
+    },
+    {
+     "prompt": "Mashina $3$ soatda $240$ km yurdi. Shu tezlikda $5$ soatda necha km yuradi?",
+     "options": [
+      "$320$",
+      "$360$",
+      "$480$",
+      "$400$"
+     ],
+     "answer": 3,
+     "explain": "Tezligi $240:3=80$ km/soat; $80\\cdot 5=400$."
+    },
+    {
+     "prompt": "Piyoda $5$ km/soat tezlik bilan yo'lga chiqdi. $2$ soatdan keyin ortidan $15$ km/soat tezlik bilan velosipedchi chiqdi. U piyodani necha soatda quvib yetadi?",
+     "options": [
+      "$0{,}5$",
+      "$1{,}5$",
+      "$1$",
+      "$2$"
+     ],
+     "answer": 2,
+     "explain": "Piyoda $5\\cdot 2=10$ km ketib qolgan. O'zaro tezlik $15-5=10$; $10:10=1$."
+    },
+    {
+     "prompt": "Qayiq $24$ km ni oqim bo'ylab $2$ soatda, oqimga qarshi $3$ soatda o'tdi. Oqim tezligini toping (km/soat).",
+     "options": [
+      "$1$",
+      "$4$",
+      "$2$",
+      "$10$"
+     ],
+     "answer": 2,
+     "explain": "Tezliklar $24:2=12$ va $24:3=8$. Oqim: $\\frac{12-8}{2}=2$."
+    },
+    {
+     "prompt": "Mashina $2$ soat $70$ km/soat, keyin $3$ soat $60$ km/soat tezlik bilan yurdi. O'rtacha tezligini toping (km/soat).",
+     "options": [
+      "$64$",
+      "$62$",
+      "$65$",
+      "$66$"
+     ],
+     "answer": 0,
+     "explain": "Butun yo'l $2\\cdot 70+3\\cdot 60=320$ km, vaqt $5$ soat: $320:5=64$."
+    },
+    {
+     "prompt": "Bir joydan qarama-qarshi tomonga ikki mashina $60$ va $75$ km/soat tezlik bilan chiqdi. $3$ soatdan keyin ular orasidagi masofa necha km?",
+     "options": [
+      "$45$",
+      "$390$",
+      "$450$",
+      "$405$"
+     ],
+     "answer": 3,
+     "explain": "$(60+75)\\cdot 3=405$."
+    },
+    {
+     "prompt": "Poyezd $90$ km/soat tezlik bilan ustun yonidan $10$ sekundda o'tdi. Poyezd uzunligi necha metr?",
+     "options": [
+      "$150$",
+      "$250$",
+      "$225$",
+      "$900$"
+     ],
+     "answer": 1,
+     "explain": "$90:3{,}6=25$ m/s; $25\\cdot 10=250$."
+    },
+    {
+     "prompt": "Mashina $120$ km yo'lni tezligini $10$ km/soatga oshirsa, $1$ soat oldin bosib o'tadi. Uning tezligini toping (km/soat).",
+     "options": [
+      "$20$",
+      "$30$",
+      "$40$",
+      "$60$"
+     ],
+     "answer": 1,
+     "explain": "$\\frac{120}{x}-\\frac{120}{x+10}=1$, $x^2+10x-1200=0$, musbat ildizi $x=30$."
+    },
+    {
+     "prompt": "Kema oqim bo'ylab $60$ km va orqaga $60$ km ni jami $8$ soatda o'tdi. Oqim tezligi $4$ km/soat. Kemaning o'z tezligini toping (km/soat).",
+     "options": [
+      "$16$",
+      "$12$",
+      "$15$",
+      "$20$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{60}{x+4}+\\frac{60}{x-4}=8$, $x^2-15x-16=0$, musbat ildizi $x=16$."
+    },
+    {
+     "prompt": "$400$ m li aylana yo'lda ikki yuguruvchi bir joydan bir tomonga $5$ m/s va $3$ m/s tezlik bilan yugurdi. Tezrog'i ikkinchisini birinchi marta necha sekundda quvib yetadi?",
+     "options": [
+      "$50$",
+      "$80$",
+      "$400$",
+      "$200$"
+     ],
+     "answer": 3,
+     "explain": "O'zaro tezlik $5-3=2$ m/s; farq bitta aylana: $400:2=200$."
+    }
+   ]
+  },
+  {
+   "id": "math-48",
+   "n": 48,
+   "title": "Ishga oid masalalar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Unumdorlik"
+    },
+    {
+     "t": "p",
+     "x": "Butun ishni $1$ deb olamiz. Ishni $a$ kunda tugatadigan ishchi bir kunda ishning $\\frac{1}{a}$ qismini bajaradi — bu uning **unumdorligi**."
+    },
+    {
+     "t": "h",
+     "x": "Birgalikda ishlash"
+    },
+    {
+     "t": "p",
+     "x": "Birga ishlaganda **unumdorliklar qo'shiladi**, kunlar emas. $t$ — birgalikdagi vaqt bo'lsa:"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{1}{a}+\\frac{1}{b}=\\frac{1}{t}, \\qquad t=\\frac{ab}{a+b}"
+    },
+    {
+     "t": "p",
+     "x": "To'ldiruvchi va bo'shatuvchi quvurlar birga ochiq bo'lsa, unumdorliklar **ayriladi**: $\\frac{1}{a}-\\frac{1}{b}$."
+    },
+    {
+     "t": "w",
+     "x": "Tekshiruv: birgalikdagi vaqt har birining yakka vaqtidan **kichik** chiqishi kerak. $6$ va $3$ soat uchun javob $4{,}5$ soat bo'la olmaydi."
+    },
+    {
+     "t": "h",
+     "x": "Ishchi-kunlar"
+    },
+    {
+     "t": "p",
+     "x": "Ishchilar bir xil unumdorlikda bo'lsa, ish hajmini **ishchi-kun** bilan o'lchash qulay: $12$ ishchi $10$ kunda $12\\cdot 10=120$ ishchi-kun ish bajaradi. Ishchilar soni o'zgarsa, qolgan hajmni yangi songa bo'lamiz."
+    },
+    {
+     "t": "h",
+     "x": "Unumdorlik va vaqt"
+    },
+    {
+     "t": "p",
+     "x": "Unumdorlik $k$ marta oshsa, vaqt $k$ marta kamayadi. Unumdorlik $25\\%$ ga, ya'ni $1{,}25$ marta oshsa, vaqtning $1:1{,}25=80\\%$ i ketadi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Bir quvur hovuzni $6$ soatda, ikkinchisi $3$ soatda to'ldiradi. Birga necha soatda to'ldiradi?",
+     "steps": [
+      "Bir soatda: $\\frac{1}{6}+\\frac{1}{3}=\\frac{1}{2}$ qism.",
+      "Butun hovuz: $1:\\frac{1}{2}=2$."
+     ],
+     "answer": "$2$ soat"
+    },
+    {
+     "prompt": "Quvur hovuzni $4$ soatda to'ldiradi, boshqasi $6$ soatda bo'shatadi. Ikkalasi ochiq bo'lsa, bo'sh hovuz necha soatda to'ladi?",
+     "steps": [
+      "$\\frac{1}{4}-\\frac{1}{6}=\\frac{1}{12}$.",
+      "Bir soatda $\\frac{1}{12}$ qism to'ladi, demak $12$ soat kerak."
+     ],
+     "answer": "$12$ soat"
+    },
+    {
+     "prompt": "Ikki usta ishni birga $6$ kunda tugatadi. Birinchisi yolg'iz $10$ kunda tugatsa, ikkinchisi necha kunda tugatadi?",
+     "steps": [
+      "$\\frac{1}{6}-\\frac{1}{10}=\\frac{1}{15}$ — ikkinchi ustaning unumdorligi."
+     ],
+     "answer": "$15$ kun"
+    },
+    {
+     "prompt": "$12$ ishchi ishni $10$ kunda tugatishi kerak edi. $4$ kundan keyin $4$ ishchi ketdi. Qolgan ish necha kunda tugaydi?",
+     "steps": [
+      "Jami $12\\cdot 10=120$ ishchi-kun, bajarilgani $12\\cdot 4=48$.",
+      "Qolgani $120-48=72$, ishchilar $12-4=8$.",
+      "$72:8=9$."
+     ],
+     "answer": "$9$ kun"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Bir ishchi ishni $10$ kunda, ikkinchisi $15$ kunda bajaradi. Birga necha kunda bajaradi?",
+     "options": [
+      "$6$",
+      "$5$",
+      "$12{,}5$",
+      "$25$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{1}{10}+\\frac{1}{15}=\\frac{1}{6}$."
+    },
+    {
+     "prompt": "Quvur hovuzni $3$ soatda to'ldiradi, ikkinchisi $5$ soatda bo'shatadi. Ikkalasi ochiq bo'lsa, hovuz necha soatda to'ladi?",
+     "options": [
+      "$2$",
+      "$4$",
+      "$7{,}5$",
+      "$8$"
+     ],
+     "answer": 2,
+     "explain": "$\\frac{1}{3}-\\frac{1}{5}=\\frac{2}{15}$; $1:\\frac{2}{15}=7{,}5$."
+    },
+    {
+     "prompt": "Ikki traktor dalani birga $8$ soatda haydaydi. Birinchisi yolg'iz $12$ soatda haydasa, ikkinchisi necha soatda haydaydi?",
+     "options": [
+      "$4$",
+      "$24$",
+      "$16$",
+      "$20$"
+     ],
+     "answer": 1,
+     "explain": "$\\frac{1}{8}-\\frac{1}{12}=\\frac{1}{24}$."
+    },
+    {
+     "prompt": "Uch quvur hovuzni alohida $6$, $10$ va $15$ soatda to'ldiradi. Birga necha soatda to'ldiradi?",
+     "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$31$"
+     ],
+     "answer": 1,
+     "explain": "$\\frac{1}{6}+\\frac{1}{10}+\\frac{1}{15}=\\frac{1}{3}$."
+    },
+    {
+     "prompt": "$15$ ishchi ishni $8$ kunda tugatadi. $20$ ishchi necha kunda tugatadi?",
+     "options": [
+      "$5$",
+      "$7$",
+      "$6$",
+      "$10\\frac{2}{3}$"
+     ],
+     "answer": 2,
+     "explain": "$15\\cdot 8=120$ ishchi-kun; $120:20=6$."
+    },
+    {
+     "prompt": "Birinchi usta ishni $12$ kunda, ikkinchisi $18$ kunda bajaradi. Birinchi usta $2$ kun yolg'iz ishladi, so'ng ikkinchisi qo'shildi. Birga necha kun ishlashdi?",
+     "options": [
+      "$5$",
+      "$7{,}2$",
+      "$8$",
+      "$6$"
+     ],
+     "answer": 3,
+     "explain": "Qolgan ish: $1-\\frac{2}{12}=\\frac{5}{6}$. Birgalikda kuniga $\\frac{1}{12}+\\frac{1}{18}=\\frac{5}{36}$; $\\frac{5}{6}:\\frac{5}{36}=6$."
+    },
+    {
+     "prompt": "Ikki brigada ishni birga $6$ kunda tugatadi. Birinchisi yolg'iz ishlasa, ikkinchisidan $5$ kun tez tugatadi. Birinchi brigada yolg'iz necha kunda tugatadi?",
+     "options": [
+      "$8$",
+      "$12$",
+      "$15$",
+      "$10$"
+     ],
+     "answer": 3,
+     "explain": "$\\frac{1}{x}+\\frac{1}{x+5}=\\frac{1}{6}$, $x^2-7x-30=0$, musbat ildizi $x=10$."
+    },
+    {
+     "prompt": "$4$ ta traktor $3$ kunda $120$ ga yer haydaydi. $6$ ta traktor $5$ kunda necha ga haydaydi?",
+     "options": [
+      "$300$",
+      "$180$",
+      "$200$",
+      "$360$"
+     ],
+     "answer": 0,
+     "explain": "Bitta traktor kuniga $120:(4\\cdot 3)=10$ ga; $10\\cdot 6\\cdot 5=300$."
+    },
+    {
+     "prompt": "Ishchining unumdorligi $25\\%$ ga oshdi. Shu ishga ketadigan vaqt necha foizga kamayadi?",
+     "options": [
+      "$20\\%$",
+      "$15\\%$",
+      "$25\\%$",
+      "$75\\%$"
+     ],
+     "answer": 0,
+     "explain": "Vaqt $1:1{,}25=0{,}8$ qismiga teng bo'ladi, ya'ni $20\\%$ ga kamayadi."
+    },
+    {
+     "prompt": "Birinchi usta ishning uchdan birini $4$ kunda bajardi, qolganini ikkinchi usta $10$ kunda tugatdi. Birga ishlasa, butun ishni necha kunda bajarishadi?",
+     "options": [
+      "$5\\frac{1}{3}$",
+      "$7$",
+      "$6\\frac{2}{3}$",
+      "$13\\frac{1}{2}$"
+     ],
+     "answer": 2,
+     "explain": "Birinchi usta yolg'iz $4\\cdot 3=12$ kunda, ikkinchisi $10:\\frac{2}{3}=15$ kunda bajaradi. $\\frac{12\\cdot 15}{12+15}=6\\frac{2}{3}$."
+    }
+   ]
+  },
+  {
+   "id": "math-49",
+   "n": 49,
+   "title": "Aralashmaga oid masalalar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Konsentratsiya"
+    },
+    {
+     "t": "p",
+     "x": "Eritmaning **konsentratsiyasi** — undagi sof modda massasining butun eritma massasiga nisbati, odatda foizda beriladi. $200$ g eritmada $30$ g tuz bo'lsa: $\\frac{30}{200}=15\\%$."
+    },
+    {
+     "t": "f",
+     "x": "m=M\\cdot\\frac{p}{100}"
+    },
+    {
+     "t": "p",
+     "x": "Bunda $M$ — eritma, $m$ — sof modda massasi, $p$ — foiz."
+    },
+    {
+     "t": "w",
+     "x": "Butun massa — modda **va** erituvchi yig'indisi. $40$ g tuz $160$ g suvda eritilsa, eritma $200$ g, $160$ g emas."
+    },
+    {
+     "t": "h",
+     "x": "Aralashtirish"
+    },
+    {
+     "t": "p",
+     "x": "Ikki eritma aralashganda **massalar** ham, **sof moddalar** ham qo'shiladi. Foizlarni qo'shib yoki o'rtachasini olib bo'lmaydi."
+    },
+    {
+     "t": "h",
+     "x": "Nima o'zgarmaydi"
+    },
+    {
+     "t": "l",
+     "items": [
+      "**Suv qo'shilsa yoki bug'lansa** — sof modda massasi o'zgarmaydi.",
+      "**Sof modda qo'shilsa** — suv massasi o'zgarmaydi.",
+      "**Quritishda** (meva, qo'ziqorin) — quruq modda massasi o'zgarmaydi."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "«Krest» usuli"
+    },
+    {
+     "t": "p",
+     "x": "$p_1$ va $p_2$ foizli eritmalardan $p$ foizli eritma olish uchun ularni quyidagi nisbatda olamiz ($p_1<p<p_2$):"
+    },
+    {
+     "t": "f",
+     "x": "\\frac{m_1}{m_2}=\\frac{p_2-p}{p-p_1}"
+    },
+    {
+     "t": "p",
+     "x": "Masalan, $30\\%$ va $50\\%$ dan $35\\%$ olish uchun: $(50-35):(35-30)=3$, ya'ni birinchisidan $3$ marta ko'p."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$200$ g $10\\%$ li va $300$ g $20\\%$ li eritmalar aralashtirildi. Yangi eritma necha foizli?",
+     "steps": [
+      "Sof modda: $200\\cdot 10\\%+300\\cdot 20\\%=80$ g.",
+      "Massa: $200+300=500$ g.",
+      "$\\frac{80}{500}=16\\%$."
+     ],
+     "answer": "$16\\%$"
+    },
+    {
+     "prompt": "$400$ g $15\\%$ li eritmani $10\\%$ li qilish uchun necha gramm suv qo'shish kerak?",
+     "steps": [
+      "Tuz: $400\\cdot 0{,}15=60$ g, u o'zgarmaydi.",
+      "Yangi massa: $60:0{,}1=600$ g.",
+      "$600-400=200$."
+     ],
+     "answer": "$200$ g"
+    },
+    {
+     "prompt": "$30\\%$ va $50\\%$ li qotishmalardan $20$ kg $35\\%$ li qotishma tayyorlash uchun har biridan necha kg olish kerak?",
+     "steps": [
+      "Nisbat $15:5=3$: birinchisidan $3$ qism, ikkinchisidan $1$ qism.",
+      "Bir qism: $20:4=5$; $5\\cdot 3=15$."
+     ],
+     "answer": "$15$ kg va $5$ kg"
+    },
+    {
+     "prompt": "Uzumda $80\\%$, mayizda $20\\%$ suv bor. $100$ kg uzumdan necha kg mayiz chiqadi?",
+     "steps": [
+      "Quruq modda: $100\\cdot 0{,}2=20$ kg.",
+      "Mayizda quruq modda $80\\%$: $20:0{,}8=25$."
+     ],
+     "answer": "$25$ kg"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$40$ g tuz $160$ g suvda eritildi. Eritma necha foizli?",
+     "options": [
+      "$16\\%$",
+      "$20\\%$",
+      "$25\\%$",
+      "$40\\%$"
+     ],
+     "answer": 1,
+     "explain": "$\\frac{40}{40+160}=20\\%$."
+    },
+    {
+     "prompt": "$500$ g $12\\%$ li eritmada necha gramm tuz bor?",
+     "options": [
+      "$12$",
+      "$42$",
+      "$120$",
+      "$60$"
+     ],
+     "answer": 3,
+     "explain": "$500\\cdot 0{,}12=60$."
+    },
+    {
+     "prompt": "$300$ g $20\\%$ li va $200$ g $30\\%$ li eritmalar aralashtirildi. Yangi eritma necha foizli?",
+     "options": [
+      "$22\\%$",
+      "$25\\%$",
+      "$24\\%$",
+      "$26\\%$"
+     ],
+     "answer": 2,
+     "explain": "Sof modda $60+60=120$ g, massa $500$ g: $\\frac{120}{500}=24\\%$."
+    },
+    {
+     "prompt": "$600$ g $5\\%$ li eritma $8\\%$ li bo'lishi uchun necha gramm suv bug'lanishi kerak?",
+     "options": [
+      "$225$",
+      "$180$",
+      "$200$",
+      "$375$"
+     ],
+     "answer": 0,
+     "explain": "Tuz $600\\cdot 0{,}05=30$ g. Yangi massa $30:0{,}08=375$ g; $600-375=225$."
+    },
+    {
+     "prompt": "$180$ g $10\\%$ li eritmaga $20$ g tuz qo'shildi. Yangi eritma necha foizli?",
+     "options": [
+      "$11\\%$",
+      "$20\\%$",
+      "$19\\%$",
+      "$30\\%$"
+     ],
+     "answer": 2,
+     "explain": "Tuz $18+20=38$ g, massa $180+20=200$ g: $\\frac{38}{200}=19\\%$."
+    },
+    {
+     "prompt": "$10\\%$ li va $30\\%$ li eritmalardan $25\\%$ li eritma olish uchun ularni qanday nisbatda olish kerak?",
+     "options": [
+      "$1:2$",
+      "$2:3$",
+      "$3:1$",
+      "$1:3$"
+     ],
+     "answer": 3,
+     "explain": "$(30-25):(25-10)=\\frac{1}{3}$."
+    },
+    {
+     "prompt": "Yangi qo'ziqorinda $90\\%$, quritilganida $20\\%$ suv bor. $24$ kg yangi qo'ziqorindan necha kg quritilgani chiqadi?",
+     "options": [
+      "$2{,}4$",
+      "$3$",
+      "$4{,}8$",
+      "$12$"
+     ],
+     "answer": 1,
+     "explain": "Quruq modda $24\\cdot 0{,}1=2{,}4$ kg; $2{,}4:0{,}8=3$."
+    },
+    {
+     "prompt": "Qotishmada mis va rux $5:3$ nisbatda. $40$ kg qotishmada necha kg mis bor?",
+     "options": [
+      "$15$",
+      "$25$",
+      "$20$",
+      "$24$"
+     ],
+     "answer": 1,
+     "explain": "$40:8=5$ kg — bir qism; $5\\cdot 5=25$."
+    },
+    {
+     "prompt": "$10$ litr $40\\%$ li eritmadan $2{,}5$ litri to'kib tashlanib, o'rniga suv quyildi. Yangi eritma necha foizli?",
+     "options": [
+      "$30\\%$",
+      "$10\\%$",
+      "$32\\%$",
+      "$37{,}5\\%$"
+     ],
+     "answer": 0,
+     "explain": "Qolgan sof modda $7{,}5\\cdot 0{,}4=3$ litr, hajm yana $10$ litr: $\\frac{3}{10}=30\\%$."
+    },
+    {
+     "prompt": "Kilogrammi $30\\,000$ so'mlik konfetdan $2$ kg, $20\\,000$ so'mlikdan $3$ kg aralashtirildi. Aralashmaning $1$ kg i necha so'm?",
+     "options": [
+      "$23\\,000$",
+      "$25\\,000$",
+      "$26\\,000$",
+      "$24\\,000$"
+     ],
+     "answer": 3,
+     "explain": "$\\frac{2\\cdot 30\\,000+3\\cdot 20\\,000}{5}=24\\,000$."
+    }
+   ]
+  },
+  {
+   "id": "math-50",
+   "n": 50,
+   "title": "Funksiyaning aniqlanish sohasi. Juft va toq funksiyalar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Aniqlanish sohasi"
+    },
+    {
+     "t": "p",
+     "x": "**Aniqlanish sohasi** — funksiya formulasi ma'noga ega bo'ladigan hamma $x$ lar. Ikki narsani tekshiramiz:"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Formulada",
+      "Shart"
+     ],
+     "rows": [
+      [
+       "kasr $\\frac{A}{B}$",
+       "$B\\ne 0$"
+      ],
+      [
+       "juft darajali ildiz $\\sqrt{A}$",
+       "$A\\ge 0$"
+      ],
+      [
+       "ildiz maxrajda $\\frac{1}{\\sqrt{A}}$",
+       "$A>0$"
+      ],
+      [
+       "toq darajali ildiz $\\sqrt[3]{A}$",
+       "cheklov yo'q"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bir nechta shart bo'lsa, ular **birga** bajarilishi kerak — tengsizliklar sistemasi yechiladi."
+    },
+    {
+     "t": "h",
+     "x": "Qiymatlar to'plami"
+    },
+    {
+     "t": "p",
+     "x": "Funksiya qabul qiladigan hamma $y$ lar. $y=\\sqrt{x}$ uchun bu $[0;+\\infty)$, $y=x^2+3$ uchun $[3;+\\infty)$."
+    },
+    {
+     "t": "h",
+     "x": "Juft va toq funksiyalar"
+    },
+    {
+     "t": "l",
+     "items": [
+      "**Juft:** $f(-x)=f(x)$, grafigi $Oy$ o'qiga nisbatan simmetrik. Masalan, $x^2$, $x^4$, $|x|$.",
+      "**Toq:** $f(-x)=-f(x)$, grafigi koordinata boshiga nisbatan simmetrik. Masalan, $x$, $x^3$, $\\frac{1}{x}$."
+     ]
+    },
+    {
+     "t": "g",
+     "xr": [
+      -3,
+      3
+     ],
+     "yr": [
+      -3,
+      4
+     ],
+     "lines": [
+      {
+       "x": "$y=x^2-1$",
+       "pts": [
+        [
+         -2.2,
+         3.84
+        ],
+        [
+         -2.1,
+         3.41
+        ],
+        [
+         -2.0,
+         3.0
+        ],
+        [
+         -1.9,
+         2.61
+        ],
+        [
+         -1.8,
+         2.24
+        ],
+        [
+         -1.7,
+         1.89
+        ],
+        [
+         -1.6,
+         1.56
+        ],
+        [
+         -1.5,
+         1.25
+        ],
+        [
+         -1.4,
+         0.96
+        ],
+        [
+         -1.3,
+         0.69
+        ],
+        [
+         -1.2,
+         0.44
+        ],
+        [
+         -1.1,
+         0.21
+        ],
+        [
+         -1.0,
+         0.0
+        ],
+        [
+         -0.9,
+         -0.19
+        ],
+        [
+         -0.8,
+         -0.36
+        ],
+        [
+         -0.7,
+         -0.51
+        ],
+        [
+         -0.6,
+         -0.64
+        ],
+        [
+         -0.5,
+         -0.75
+        ],
+        [
+         -0.4,
+         -0.84
+        ],
+        [
+         -0.3,
+         -0.91
+        ],
+        [
+         -0.2,
+         -0.96
+        ],
+        [
+         -0.1,
+         -0.99
+        ],
+        [
+         0.0,
+         -1.0
+        ],
+        [
+         0.1,
+         -0.99
+        ],
+        [
+         0.2,
+         -0.96
+        ],
+        [
+         0.3,
+         -0.91
+        ],
+        [
+         0.4,
+         -0.84
+        ],
+        [
+         0.5,
+         -0.75
+        ],
+        [
+         0.6,
+         -0.64
+        ],
+        [
+         0.7,
+         -0.51
+        ],
+        [
+         0.8,
+         -0.36
+        ],
+        [
+         0.9,
+         -0.19
+        ],
+        [
+         1.0,
+         0.0
+        ],
+        [
+         1.1,
+         0.21
+        ],
+        [
+         1.2,
+         0.44
+        ],
+        [
+         1.3,
+         0.69
+        ],
+        [
+         1.4,
+         0.96
+        ],
+        [
+         1.5,
+         1.25
+        ],
+        [
+         1.6,
+         1.56
+        ],
+        [
+         1.7,
+         1.89
+        ],
+        [
+         1.8,
+         2.24
+        ],
+        [
+         1.9,
+         2.61
+        ],
+        [
+         2.0,
+         3.0
+        ],
+        [
+         2.1,
+         3.41
+        ],
+        [
+         2.2,
+         3.84
+        ]
+       ]
+      },
+      {
+       "x": "$y=\\frac{1}{4}x^3$",
+       "pts": [
+        [
+         -2.2,
+         -2.662
+        ],
+        [
+         -2.1,
+         -2.315
+        ],
+        [
+         -2.0,
+         -2.0
+        ],
+        [
+         -1.9,
+         -1.715
+        ],
+        [
+         -1.8,
+         -1.458
+        ],
+        [
+         -1.7,
+         -1.228
+        ],
+        [
+         -1.6,
+         -1.024
+        ],
+        [
+         -1.5,
+         -0.844
+        ],
+        [
+         -1.4,
+         -0.686
+        ],
+        [
+         -1.3,
+         -0.549
+        ],
+        [
+         -1.2,
+         -0.432
+        ],
+        [
+         -1.1,
+         -0.333
+        ],
+        [
+         -1.0,
+         -0.25
+        ],
+        [
+         -0.9,
+         -0.182
+        ],
+        [
+         -0.8,
+         -0.128
+        ],
+        [
+         -0.7,
+         -0.086
+        ],
+        [
+         -0.6,
+         -0.054
+        ],
+        [
+         -0.5,
+         -0.031
+        ],
+        [
+         -0.4,
+         -0.016
+        ],
+        [
+         -0.3,
+         -0.007
+        ],
+        [
+         -0.2,
+         -0.002
+        ],
+        [
+         -0.1,
+         -0.0
+        ],
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.1,
+         0.0
+        ],
+        [
+         0.2,
+         0.002
+        ],
+        [
+         0.3,
+         0.007
+        ],
+        [
+         0.4,
+         0.016
+        ],
+        [
+         0.5,
+         0.031
+        ],
+        [
+         0.6,
+         0.054
+        ],
+        [
+         0.7,
+         0.086
+        ],
+        [
+         0.8,
+         0.128
+        ],
+        [
+         0.9,
+         0.182
+        ],
+        [
+         1.0,
+         0.25
+        ],
+        [
+         1.1,
+         0.333
+        ],
+        [
+         1.2,
+         0.432
+        ],
+        [
+         1.3,
+         0.549
+        ],
+        [
+         1.4,
+         0.686
+        ],
+        [
+         1.5,
+         0.844
+        ],
+        [
+         1.6,
+         1.024
+        ],
+        [
+         1.7,
+         1.228
+        ],
+        [
+         1.8,
+         1.458
+        ],
+        [
+         1.9,
+         1.715
+        ],
+        [
+         2.0,
+         2.0
+        ],
+        [
+         2.1,
+         2.315
+        ],
+        [
+         2.2,
+         2.662
+        ],
+        [
+         2.3,
+         3.042
+        ],
+        [
+         2.4,
+         3.456
+        ],
+        [
+         2.5,
+         3.906
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       -1.0,
+       0.0
+      ],
+      [
+       2.0,
+       2.0
+      ],
+      [
+       -2.0,
+       -2.0
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ikki juft funksiya ko'paytmasi — juft, ikki toq funksiya ko'paytmasi ham juft, juft va toqniki — toq."
+    },
+    {
+     "t": "w",
+     "x": "Ko'p funksiyalar na juft, na toq: $y=x^2+x$. Shuningdek, aniqlanish sohasi $0$ ga nisbatan simmetrik bo'lmasa, funksiya juft ham, toq ham bo'la olmaydi."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$y=\\frac{x+1}{x^2-9}$ ning aniqlanish sohasini toping.",
+     "steps": [
+      "$x^2-9=0$ bo'lmasligi kerak, ya'ni $x\\ne 3$ va $x\\ne -3$."
+     ],
+     "answer": "$(-\\infty;-3)\\cup(-3;3)\\cup(3;+\\infty)$"
+    },
+    {
+     "prompt": "$y=\\sqrt{x-2}+\\sqrt{7-x}$ ning aniqlanish sohasini toping.",
+     "steps": [
+      "$x-2\\ge 0$ dan $x\\ge 2$.",
+      "$7-x\\ge 0$ dan $x\\le 7$."
+     ],
+     "answer": "$[2;7]$"
+    },
+    {
+     "prompt": "$y=\\frac{1}{\\sqrt{6-2x}}$ ning aniqlanish sohasini toping.",
+     "steps": [
+      "Ildiz maxrajda, demak $6-2x>0$.",
+      "$-2x>-6$, $x<3$."
+     ],
+     "answer": "$(-\\infty;3)$"
+    },
+    {
+     "prompt": "$f(x)=x^3-5x$ funksiya juftmi yoki toqmi?",
+     "steps": [
+      "$f(-x)=(-x)^3-5\\cdot(-x)$.",
+      "$(-x)^3-5\\cdot(-x)=-(x^3-5x)$, ya'ni $f(-x)=-f(x)$."
+     ],
+     "answer": "Toq"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$y=\\frac{5}{x-4}$ ning aniqlanish sohasini toping.",
+     "options": [
+      "$(4;+\\infty)$",
+      "$[4;+\\infty)$",
+      "$(-\\infty;4)\\cup(4;+\\infty)$",
+      "Istalgan son"
+     ],
+     "answer": 2,
+     "explain": "Maxraj nol bo'lmasligi kerak: $x\\ne 4$."
+    },
+    {
+     "prompt": "$y=\\sqrt{12-3x}$ ning aniqlanish sohasini toping.",
+     "options": [
+      "$(-\\infty;4]$",
+      "$[4;+\\infty)$",
+      "$(-\\infty;4)$",
+      "$(-\\infty;-4]$"
+     ],
+     "answer": 0,
+     "explain": "$12-3x\\ge 0$, $-3x\\ge -12$, $x\\le 4$."
+    },
+    {
+     "prompt": "$y=\\sqrt{x^2-16}$ ning aniqlanish sohasini toping.",
+     "options": [
+      "$(-\\infty;-4]\\cup[4;+\\infty)$",
+      "$[-4;4]$",
+      "$[4;+\\infty)$",
+      "$(-\\infty;-4)\\cup(4;+\\infty)$"
+     ],
+     "answer": 0,
+     "explain": "$x^2-16\\ge 0$ — yechim ildizlar tashqarisida, chegaralar kiradi."
+    },
+    {
+     "prompt": "$y=\\frac{\\sqrt{x+2}}{x-1}$ ning aniqlanish sohasini toping.",
+     "options": [
+      "$[-2;+\\infty)$",
+      "$[-2;1)\\cup(1;+\\infty)$",
+      "$(1;+\\infty)$",
+      "$(-2;1)\\cup(1;+\\infty)$"
+     ],
+     "answer": 1,
+     "explain": "Ikki shart: $x+2\\ge 0$ va $x\\ne 1$."
+    },
+    {
+     "prompt": "$y=\\frac{1}{\\sqrt{9-x^2}}$ ning aniqlanish sohasini toping.",
+     "options": [
+      "$[-3;3]$",
+      "$(-3;3)$",
+      "$(-\\infty;3)$",
+      "$(-\\infty;-3)\\cup(3;+\\infty)$"
+     ],
+     "answer": 1,
+     "explain": "$9-x^2>0$, ya'ni $x^2<9$, $-3<x<3$."
+    },
+    {
+     "prompt": "$y=\\sqrt{x+5}+\\sqrt{2-x}$ ning aniqlanish sohasida nechta butun son bor?",
+     "options": [
+      "$8$",
+      "$6$",
+      "$7$",
+      "$9$"
+     ],
+     "answer": 0,
+     "explain": "$x\\ge -5$ va $x\\le 2$. Soni: $2-(-5)+1=8$."
+    },
+    {
+     "prompt": "Qaysi funksiya juft?",
+     "options": [
+      "$y=x^3+1$",
+      "$y=x^2+x$",
+      "$y=\\frac{2}{x}$",
+      "$y=x^4-3x^2+1$"
+     ],
+     "answer": 3,
+     "explain": "Faqat juft darajalar va son qatnashgan: $x$ o'rniga $-x$ qo'yilsa, qiymat o'zgarmaydi."
+    },
+    {
+     "prompt": "Qaysi funksiya toq?",
+     "options": [
+      "$y=x^3+x^2$",
+      "$y=|x|+1$",
+      "$y=x^3-2$",
+      "$y=\\frac{x^3}{x^2+1}$"
+     ],
+     "answer": 3,
+     "explain": "Surat toq, maxraj juft: $\\frac{(-x)^3}{(-x)^2+1}=-\\frac{x^3}{x^2+1}$."
+    },
+    {
+     "prompt": "$f(x)$ toq funksiya va $f(3)=-7$. $f(-3)-2f(3)$ ni toping.",
+     "options": [
+      "$-21$",
+      "$-7$",
+      "$21$",
+      "$7$"
+     ],
+     "answer": 2,
+     "explain": "$f(-3)=7$, demak $7-2\\cdot(-7)=21$."
+    },
+    {
+     "prompt": "$y=\\sqrt{x-1}+4$ funksiyaning qiymatlar to'plamini toping.",
+     "options": [
+      "$[1;+\\infty)$",
+      "$[4;+\\infty)$",
+      "$[0;+\\infty)$",
+      "$(4;+\\infty)$"
+     ],
+     "answer": 1,
+     "explain": "Ildizning eng kichik qiymati $0$, unga $4$ qo'shiladi: $0+4=4$."
+    }
+   ]
+  },
+  {
+   "id": "math-51",
+   "n": 51,
+   "title": "Teskari proporsionallik. y = c/(kx + b) funksiya",
+   "theory": [
+    {
+     "t": "h",
+     "x": "Teskari proporsionallik"
+    },
+    {
+     "t": "p",
+     "x": "$y=\\frac{c}{x}$ ($c\\ne 0$) grafigi — **giperbola**. $c>0$ bo'lsa, tarmoqlari I va III choraklarda, $c<0$ bo'lsa, II va IV choraklarda yotadi. Funksiya toq."
+    },
+    {
+     "t": "h",
+     "x": "$y=\\frac{c}{kx+b}$ ning xossalari"
+    },
+    {
+     "t": "l",
+     "items": [
+      "Aniqlanish sohasi: $kx+b\\ne 0$, ya'ni $x\\ne -\\frac{b}{k}$.",
+      "Qiymatlar to'plami: $y\\ne 0$, chunki $c\\ne 0$ surat nol bo'lmaydi.",
+      "**Asimptotalar** — grafik cheksiz yaqinlashadigan chiziqlar: $x=-\\frac{b}{k}$ va $y=0$.",
+      "$Oy$ o'qini $\\left(0;\\frac{c}{b}\\right)$ nuqtada kesadi ($b\\ne 0$), $Ox$ o'qini kesmaydi."
+     ]
+    },
+    {
+     "t": "g",
+     "xr": [
+      -4,
+      6
+     ],
+     "yr": [
+      -5,
+      5
+     ],
+     "lines": [
+      {
+       "x": "$y=\\frac{4}{x}$",
+       "pts": [
+        [
+         -4.0,
+         -1.0
+        ],
+        [
+         -3.9,
+         -1.026
+        ],
+        [
+         -3.8,
+         -1.053
+        ],
+        [
+         -3.7,
+         -1.081
+        ],
+        [
+         -3.6,
+         -1.111
+        ],
+        [
+         -3.5,
+         -1.143
+        ],
+        [
+         -3.4,
+         -1.176
+        ],
+        [
+         -3.3,
+         -1.212
+        ],
+        [
+         -3.2,
+         -1.25
+        ],
+        [
+         -3.1,
+         -1.29
+        ],
+        [
+         -3.0,
+         -1.333
+        ],
+        [
+         -2.9,
+         -1.379
+        ],
+        [
+         -2.8,
+         -1.429
+        ],
+        [
+         -2.7,
+         -1.481
+        ],
+        [
+         -2.6,
+         -1.538
+        ],
+        [
+         -2.5,
+         -1.6
+        ],
+        [
+         -2.4,
+         -1.667
+        ],
+        [
+         -2.3,
+         -1.739
+        ],
+        [
+         -2.2,
+         -1.818
+        ],
+        [
+         -2.1,
+         -1.905
+        ],
+        [
+         -2.0,
+         -2.0
+        ],
+        [
+         -1.9,
+         -2.105
+        ],
+        [
+         -1.8,
+         -2.222
+        ],
+        [
+         -1.7,
+         -2.353
+        ],
+        [
+         -1.6,
+         -2.5
+        ],
+        [
+         -1.5,
+         -2.667
+        ],
+        [
+         -1.4,
+         -2.857
+        ],
+        [
+         -1.3,
+         -3.077
+        ],
+        [
+         -1.2,
+         -3.333
+        ],
+        [
+         -1.1,
+         -3.636
+        ],
+        [
+         -1.0,
+         -4.0
+        ],
+        [
+         -0.9,
+         -4.444
+        ],
+        [
+         -0.8,
+         -5.0
+        ],
+        null,
+        [
+         0.8,
+         5.0
+        ],
+        [
+         0.9,
+         4.444
+        ],
+        [
+         1.0,
+         4.0
+        ],
+        [
+         1.1,
+         3.636
+        ],
+        [
+         1.2,
+         3.333
+        ],
+        [
+         1.3,
+         3.077
+        ],
+        [
+         1.4,
+         2.857
+        ],
+        [
+         1.5,
+         2.667
+        ],
+        [
+         1.6,
+         2.5
+        ],
+        [
+         1.7,
+         2.353
+        ],
+        [
+         1.8,
+         2.222
+        ],
+        [
+         1.9,
+         2.105
+        ],
+        [
+         2.0,
+         2.0
+        ],
+        [
+         2.1,
+         1.905
+        ],
+        [
+         2.2,
+         1.818
+        ],
+        [
+         2.3,
+         1.739
+        ],
+        [
+         2.4,
+         1.667
+        ],
+        [
+         2.5,
+         1.6
+        ],
+        [
+         2.6,
+         1.538
+        ],
+        [
+         2.7,
+         1.481
+        ],
+        [
+         2.8,
+         1.429
+        ],
+        [
+         2.9,
+         1.379
+        ],
+        [
+         3.0,
+         1.333
+        ],
+        [
+         3.1,
+         1.29
+        ],
+        [
+         3.2,
+         1.25
+        ],
+        [
+         3.3,
+         1.212
+        ],
+        [
+         3.4,
+         1.176
+        ],
+        [
+         3.5,
+         1.143
+        ],
+        [
+         3.6,
+         1.111
+        ],
+        [
+         3.7,
+         1.081
+        ],
+        [
+         3.8,
+         1.053
+        ],
+        [
+         3.9,
+         1.026
+        ],
+        [
+         4.0,
+         1.0
+        ],
+        [
+         4.1,
+         0.976
+        ],
+        [
+         4.2,
+         0.952
+        ],
+        [
+         4.3,
+         0.93
+        ],
+        [
+         4.4,
+         0.909
+        ],
+        [
+         4.5,
+         0.889
+        ],
+        [
+         4.6,
+         0.87
+        ],
+        [
+         4.7,
+         0.851
+        ],
+        [
+         4.8,
+         0.833
+        ],
+        [
+         4.9,
+         0.816
+        ],
+        [
+         5.0,
+         0.8
+        ],
+        [
+         5.1,
+         0.784
+        ],
+        [
+         5.2,
+         0.769
+        ],
+        [
+         5.3,
+         0.755
+        ],
+        [
+         5.4,
+         0.741
+        ],
+        [
+         5.5,
+         0.727
+        ],
+        [
+         5.6,
+         0.714
+        ],
+        [
+         5.7,
+         0.702
+        ],
+        [
+         5.8,
+         0.69
+        ],
+        [
+         5.9,
+         0.678
+        ],
+        [
+         6.0,
+         0.667
+        ]
+       ]
+      },
+      {
+       "x": "$y=\\frac{4}{x-2}$",
+       "pts": [
+        [
+         -4.0,
+         -0.667
+        ],
+        [
+         -3.9,
+         -0.678
+        ],
+        [
+         -3.8,
+         -0.69
+        ],
+        [
+         -3.7,
+         -0.702
+        ],
+        [
+         -3.6,
+         -0.714
+        ],
+        [
+         -3.5,
+         -0.727
+        ],
+        [
+         -3.4,
+         -0.741
+        ],
+        [
+         -3.3,
+         -0.755
+        ],
+        [
+         -3.2,
+         -0.769
+        ],
+        [
+         -3.1,
+         -0.784
+        ],
+        [
+         -3.0,
+         -0.8
+        ],
+        [
+         -2.9,
+         -0.816
+        ],
+        [
+         -2.8,
+         -0.833
+        ],
+        [
+         -2.7,
+         -0.851
+        ],
+        [
+         -2.6,
+         -0.87
+        ],
+        [
+         -2.5,
+         -0.889
+        ],
+        [
+         -2.4,
+         -0.909
+        ],
+        [
+         -2.3,
+         -0.93
+        ],
+        [
+         -2.2,
+         -0.952
+        ],
+        [
+         -2.1,
+         -0.976
+        ],
+        [
+         -2.0,
+         -1.0
+        ],
+        [
+         -1.9,
+         -1.026
+        ],
+        [
+         -1.8,
+         -1.053
+        ],
+        [
+         -1.7,
+         -1.081
+        ],
+        [
+         -1.6,
+         -1.111
+        ],
+        [
+         -1.5,
+         -1.143
+        ],
+        [
+         -1.4,
+         -1.176
+        ],
+        [
+         -1.3,
+         -1.212
+        ],
+        [
+         -1.2,
+         -1.25
+        ],
+        [
+         -1.1,
+         -1.29
+        ],
+        [
+         -1.0,
+         -1.333
+        ],
+        [
+         -0.9,
+         -1.379
+        ],
+        [
+         -0.8,
+         -1.429
+        ],
+        [
+         -0.7,
+         -1.481
+        ],
+        [
+         -0.6,
+         -1.538
+        ],
+        [
+         -0.5,
+         -1.6
+        ],
+        [
+         -0.4,
+         -1.667
+        ],
+        [
+         -0.3,
+         -1.739
+        ],
+        [
+         -0.2,
+         -1.818
+        ],
+        [
+         -0.1,
+         -1.905
+        ],
+        [
+         0.0,
+         -2.0
+        ],
+        [
+         0.1,
+         -2.105
+        ],
+        [
+         0.2,
+         -2.222
+        ],
+        [
+         0.3,
+         -2.353
+        ],
+        [
+         0.4,
+         -2.5
+        ],
+        [
+         0.5,
+         -2.667
+        ],
+        [
+         0.6,
+         -2.857
+        ],
+        [
+         0.7,
+         -3.077
+        ],
+        [
+         0.8,
+         -3.333
+        ],
+        [
+         0.9,
+         -3.636
+        ],
+        [
+         1.0,
+         -4.0
+        ],
+        [
+         1.1,
+         -4.444
+        ],
+        [
+         1.2,
+         -5.0
+        ],
+        null,
+        [
+         2.8,
+         5.0
+        ],
+        [
+         2.9,
+         4.444
+        ],
+        [
+         3.0,
+         4.0
+        ],
+        [
+         3.1,
+         3.636
+        ],
+        [
+         3.2,
+         3.333
+        ],
+        [
+         3.3,
+         3.077
+        ],
+        [
+         3.4,
+         2.857
+        ],
+        [
+         3.5,
+         2.667
+        ],
+        [
+         3.6,
+         2.5
+        ],
+        [
+         3.7,
+         2.353
+        ],
+        [
+         3.8,
+         2.222
+        ],
+        [
+         3.9,
+         2.105
+        ],
+        [
+         4.0,
+         2.0
+        ],
+        [
+         4.1,
+         1.905
+        ],
+        [
+         4.2,
+         1.818
+        ],
+        [
+         4.3,
+         1.739
+        ],
+        [
+         4.4,
+         1.667
+        ],
+        [
+         4.5,
+         1.6
+        ],
+        [
+         4.6,
+         1.538
+        ],
+        [
+         4.7,
+         1.481
+        ],
+        [
+         4.8,
+         1.429
+        ],
+        [
+         4.9,
+         1.379
+        ],
+        [
+         5.0,
+         1.333
+        ],
+        [
+         5.1,
+         1.29
+        ],
+        [
+         5.2,
+         1.25
+        ],
+        [
+         5.3,
+         1.212
+        ],
+        [
+         5.4,
+         1.176
+        ],
+        [
+         5.5,
+         1.143
+        ],
+        [
+         5.6,
+         1.111
+        ],
+        [
+         5.7,
+         1.081
+        ],
+        [
+         5.8,
+         1.053
+        ],
+        [
+         5.9,
+         1.026
+        ],
+        [
+         6.0,
+         1.0
+        ]
+       ]
+      }
+     ],
+     "dots": [
+      [
+       1.0,
+       4.0
+      ],
+      [
+       4.0,
+       1.0
+      ],
+      [
+       4.0,
+       2.0
+      ]
+     ],
+     "asym": [
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "x": "$y=\\frac{4}{x-2}$ grafigi — $y=\\frac{4}{x}$ ning $2$ birlik o'ngga surilgani. Uzuq chiziq — uning vertikal asimptotasi."
+    },
+    {
+     "t": "h",
+     "x": "O'sish va kamayish"
+    },
+    {
+     "t": "p",
+     "x": "$c\\cdot k>0$ bo'lsa, funksiya aniqlanish sohasining **har bir oralig'ida** kamayadi, $c\\cdot k<0$ bo'lsa — o'sadi."
+    },
+    {
+     "t": "w",
+     "x": "Butun aniqlanish sohasida kamayadi deb bo'lmaydi: $y=\\frac{4}{x}$ da $x=-1$ da qiymat $-4$, $x=1$ da esa $4$."
+    },
+    {
+     "t": "h",
+     "x": "Kasr-chiziqli funksiya"
+    },
+    {
+     "t": "p",
+     "x": "Suratda ham $x$ bo'lsa, butun qismini ajratamiz: $\\frac{2x+1}{x-1}=2+\\frac{3}{x-1}$. Gorizontal asimptota endi $y=2$ — $x$ lar koeffitsiyentlarining nisbati."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "$y=\\frac{6}{2x-4}$ funksiyaning asimptotalarini toping.",
+     "steps": [
+      "Maxraj: $2x-4=0$, $x=2$ — vertikal asimptota.",
+      "Gorizontal asimptota: $y=0$."
+     ],
+     "answer": "$x=2$ va $y=0$"
+    },
+    {
+     "prompt": "$y=\\frac{c}{x+1}$ grafigi $(2;5)$ nuqtadan o'tadi. $c$ ni toping.",
+     "steps": [
+      "$5=\\frac{c}{2+1}$, demak $c=15$."
+     ],
+     "answer": "$15$"
+    },
+    {
+     "prompt": "$y=\\frac{10}{x+3}$ grafigi $Oy$ o'qini qaysi nuqtada kesadi?",
+     "steps": [
+      "$x=0$ da: $\\frac{10}{0+3}=3\\frac{1}{3}$."
+     ],
+     "answer": "$\\left(0;3\\frac{1}{3}\\right)$"
+    },
+    {
+     "prompt": "$y=\\frac{2x+1}{x-1}$ funksiyaning asimptotalarini toping.",
+     "steps": [
+      "$2x+1=2(x-1)+3$.",
+      "$\\frac{2x+1}{x-1}=2+\\frac{3}{x-1}$.",
+      "Vertikal: $x=1$. Gorizontal: $y=2$."
+     ],
+     "answer": "$x=1$ va $y=2$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$y=\\frac{3}{2x+6}$ ning aniqlanish sohasini toping.",
+     "options": [
+      "$(-3;+\\infty)$",
+      "$(-\\infty;3)\\cup(3;+\\infty)$",
+      "$(-\\infty;-3)\\cup(-3;+\\infty)$",
+      "$(-\\infty;0)\\cup(0;+\\infty)$"
+     ],
+     "answer": 2,
+     "explain": "$2x+6\\ne 0$, demak $x\\ne -3$."
+    },
+    {
+     "prompt": "$y=\\frac{7}{5-2x}$ funksiyaning vertikal asimptotasini toping.",
+     "options": [
+      "$x=-2{,}5$",
+      "$x=2{,}5$",
+      "$x=0{,}4$",
+      "$x=5$"
+     ],
+     "answer": 1,
+     "explain": "$5-2x=0$ dan $x=2{,}5$."
+    },
+    {
+     "prompt": "$y=\\frac{c}{x}$ grafigi $(-2;6)$ nuqtadan o'tadi. $c$ ni toping.",
+     "options": [
+      "$-3$",
+      "$-12$",
+      "$3$",
+      "$12$"
+     ],
+     "answer": 1,
+     "explain": "$c=xy$: $-2\\cdot 6=-12$."
+    },
+    {
+     "prompt": "$y=\\frac{8}{x+4}$ grafigi $Oy$ o'qini qaysi nuqtada kesadi?",
+     "options": [
+      "$(0;2)$",
+      "$(0;-4)$",
+      "$(0;8)$",
+      "$(2;0)$"
+     ],
+     "answer": 0,
+     "explain": "$x=0$ da $\\frac{8}{4}=2$."
+    },
+    {
+     "prompt": "Qaysi funksiya aniqlanish sohasining har bir oralig'ida kamayadi?",
+     "options": [
+      "$y=-\\frac{2}{x}$",
+      "$y=\\frac{5}{1-x}$",
+      "$y=-\\frac{1}{x+2}$",
+      "$y=\\frac{3}{x}$"
+     ],
+     "answer": 3,
+     "explain": "Surat va $x$ koeffitsiyentining ko'paytmasi musbat bo'lishi kerak: $3\\cdot 1=3$. Qolganlarida u manfiy."
+    },
+    {
+     "prompt": "$y=\\frac{6}{x}$ va $y=x+1$ grafiklar kesishgan nuqtalarni toping.",
+     "options": [
+      "$(-2;-3)$ va $(3;2)$",
+      "$(-6;-1)$ va $(1;6)$",
+      "$(-3;-2)$ va $(2;3)$",
+      "Faqat $(2;3)$"
+     ],
+     "answer": 2,
+     "explain": "$x^2+x-6=0$: $x=2$, $y=3$ yoki $x=-3$, $y=-2$."
+    },
+    {
+     "prompt": "$y=-\\frac{5}{x}$ funksiya grafigi qaysi choraklarda yotadi?",
+     "options": [
+      "I va II",
+      "I va III",
+      "III va IV",
+      "II va IV"
+     ],
+     "answer": 3,
+     "explain": "$x$ musbat bo'lsa $y$ manfiy (IV chorak), $x$ manfiy bo'lsa $y$ musbat (II chorak)."
+    },
+    {
+     "prompt": "$y=\\frac{12}{x}$ funksiyaning $[2;6]$ kesmadagi eng katta qiymatini toping.",
+     "options": [
+      "$2$",
+      "$4$",
+      "$12$",
+      "$6$"
+     ],
+     "answer": 3,
+     "explain": "Musbat oraliqda funksiya kamayadi, eng katta qiymat chap chegarada: $\\frac{12}{2}=6$."
+    },
+    {
+     "prompt": "$y=\\frac{3x+5}{x-2}$ funksiyaning gorizontal asimptotasini toping.",
+     "options": [
+      "$y=3$",
+      "$y=-2{,}5$",
+      "$y=0$",
+      "$y=2$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac{3x+5}{x-2}=3+\\frac{11}{x-2}$, demak $y=3$."
+    },
+    {
+     "prompt": "$y=\\frac{6}{x-1}$ funksiya grafigida koordinatalari butun bo'lgan nechta nuqta bor?",
+     "options": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$12$"
+     ],
+     "answer": 2,
+     "explain": "$x-1$ soni $6$ ning bo'luvchisi bo'lishi kerak: $1$, $2$, $3$, $6$ va manfiylari — $8$ ta."
+    }
+   ]
+  },
+  {
+   "id": "math-52",
+   "n": 52,
+   "title": "Daraja va ildiz qatnashgan tenglama va tengsizliklar",
+   "theory": [
+    {
+     "t": "h",
+     "x": "$x^n=a$ tenglama"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "$n$",
+      "$a>0$",
+      "$a=0$",
+      "$a<0$"
+     ],
+     "rows": [
+      [
+       "juft",
+       "ikki ildiz: $\\sqrt[n]{a}$ va $-\\sqrt[n]{a}$",
+       "$0$",
+       "ildizi yo'q"
+      ],
+      [
+       "toq",
+       "bitta: $\\sqrt[n]{a}$",
+       "$0$",
+       "bitta: $\\sqrt[n]{a}$"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Irratsional tenglamalar"
+    },
+    {
+     "t": "p",
+     "x": "$\\sqrt{A}=B$ tenglamaning ikkala tomonini kvadratga ko'taramiz: $A=B^2$. Kvadratga ko'tarish **chet ildiz** qo'shishi mumkin, shuning uchun $B\\ge 0$ shartini yoki dastlabki tenglamani tekshiramiz."
+    },
+    {
+     "t": "w",
+     "x": "$\\sqrt{x-3}=-2$ ni yechib o'tirmang: arifmetik ildiz manfiy bo'lmaydi, ildiz yo'q."
+    },
+    {
+     "t": "h",
+     "x": "Kasr ko'rsatkichli tenglama"
+    },
+    {
+     "t": "p",
+     "x": "$x^{\\frac{m}{n}}=a$ da ikkala tomonni $\\frac{n}{m}$ darajaga ko'taramiz ($x>0$, $a>0$): $x=a^{\\frac{n}{m}}$."
+    },
+    {
+     "t": "h",
+     "x": "Ildizli tengsizliklar"
+    },
+    {
+     "t": "tb",
+     "head": [
+      "Tengsizlik",
+      "Teng kuchli shartlar"
+     ],
+     "rows": [
+      [
+       "$\\sqrt{A}<c$, $c>0$",
+       "$0\\le A<c^2$"
+      ],
+      [
+       "$\\sqrt{A}>c$, $c\\ge 0$",
+       "$A>c^2$"
+      ],
+      [
+       "$\\sqrt{A}>c$, $c<0$",
+       "$A\\ge 0$"
+      ],
+      [
+       "$\\sqrt{A}<c$, $c\\le 0$",
+       "yechimi yo'q"
+      ]
+     ]
+    },
+    {
+     "t": "w",
+     "x": "$\\sqrt{A}<c$ da ildiz osti **manfiy bo'lmasligi** kerakligini unutmang — eng ko'p xato shu yerda."
+    },
+    {
+     "t": "p",
+     "x": "Toq darajada belgi saqlanadi: $x^3<8$ dan $x<2$. Juft darajada esa modul chiqadi: $x^4<16$ dan $|x|<2$."
+    }
+   ],
+   "examples": [
+    {
+     "prompt": "Tenglamani yeching: $2x^5+64=0$",
+     "steps": [
+      "$x^5=-32$.",
+      "Daraja toq, ildiz bitta: $\\sqrt[5]{-32}=-2$."
+     ],
+     "answer": "$-2$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $\\sqrt{x+7}=x-5$",
+     "steps": [
+      "Kvadratga ko'taramiz: $x+7=x^2-10x+25$.",
+      "$x^2-11x+18=0$, ildizlari $9$ va $2$.",
+      "$x=9$: $\\sqrt{16}=4$ va $9-5=4$ — mos.",
+      "$x=2$ da o'ng tomon $-3$ — chet ildiz."
+     ],
+     "answer": "$9$"
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\sqrt{2x-1}<3$",
+     "steps": [
+      "$0\\le 2x-1<9$.",
+      "$1\\le 2x<10$, demak $0{,}5\\le x<5$."
+     ],
+     "answer": "$[0{,}5;5)$"
+    },
+    {
+     "prompt": "Tenglamani yeching: $x^{\\frac{2}{3}}=4$ ($x>0$)",
+     "steps": [
+      "Ikkala tomonni $\\frac{3}{2}$ darajaga ko'taramiz: $x=4^{\\frac{3}{2}}$.",
+      "$4^{\\frac{3}{2}}=2^3=8$."
+     ],
+     "answer": "$8$"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "$x^3+8=0$ tenglamani yeching.",
+     "options": [
+      "$-2$",
+      "$-2$ va $2$",
+      "$2$",
+      "Ildizi yo'q"
+     ],
+     "answer": 0,
+     "explain": "$x^3=-8$, daraja toq: $x=-2$."
+    },
+    {
+     "prompt": "$x^4=81$ tenglamaning haqiqiy ildizlarini toping.",
+     "options": [
+      "$-9$ va $9$",
+      "$-3$ va $3$",
+      "Faqat $3$",
+      "Faqat $9$"
+     ],
+     "answer": 1,
+     "explain": "$\\sqrt[4]{81}=3$, daraja juft: $x=3$ yoki $x=-3$."
+    },
+    {
+     "prompt": "$\\sqrt{3x+1}=4$ tenglamani yeching.",
+     "options": [
+      "$1$",
+      "$2$",
+      "$5$",
+      "$15$"
+     ],
+     "answer": 2,
+     "explain": "$3x+1=16$, $x=5$."
+    },
+    {
+     "prompt": "$\\sqrt{x+2}=x$ tenglamani yeching.",
+     "options": [
+      "$-1$",
+      "$2$",
+      "$-1$ va $2$",
+      "Ildizi yo'q"
+     ],
+     "answer": 1,
+     "explain": "$x^2-x-2=0$: $x=2$ yoki $x=-1$. Manfiysi chet ildiz: ildizning qiymati $-1$ bo'la olmaydi."
+    },
+    {
+     "prompt": "$\\sqrt{x-3}=-2$ tenglamani yeching.",
+     "options": [
+      "Ildizi yo'q",
+      "$-1$",
+      "$1$",
+      "$7$"
+     ],
+     "answer": 0,
+     "explain": "Arifmetik kvadrat ildiz manfiy songa teng bo'lmaydi."
+    },
+    {
+     "prompt": "$\\sqrt[3]{x-1}=2$ tenglamani yeching.",
+     "options": [
+      "$3$",
+      "$5$",
+      "$7$",
+      "$9$"
+     ],
+     "answer": 3,
+     "explain": "Kubga ko'taramiz: $x-1=8$, $x=9$."
+    },
+    {
+     "prompt": "$x^{\\frac{3}{2}}=27$ tenglamani yeching.",
+     "options": [
+      "$9$",
+      "$3$",
+      "$18$",
+      "$81$"
+     ],
+     "answer": 0,
+     "explain": "$x=27^{\\frac{2}{3}}$, $27^{\\frac{2}{3}}=3^2=9$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\sqrt{x-1}>2$",
+     "options": [
+      "$(1;+\\infty)$",
+      "$(3;+\\infty)$",
+      "$[1;5)$",
+      "$(5;+\\infty)$"
+     ],
+     "answer": 3,
+     "explain": "$x-1>4$, demak $x>5$. Bunda ildiz osti o'z-o'zidan musbat."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $\\sqrt{x+3}\\le 2$",
+     "options": [
+      "$(-\\infty;1]$",
+      "$[-3;1]$",
+      "$[-3;+\\infty)$",
+      "$(-3;1)$"
+     ],
+     "answer": 1,
+     "explain": "Ikki shart: $x+3\\ge 0$ va $x+3\\le 4$. Demak $-3\\le x\\le 1$."
+    },
+    {
+     "prompt": "Tengsizlikni yeching: $(x-1)^4\\ge 16$",
+     "options": [
+      "$[-1;3]$",
+      "$[3;+\\infty)$",
+      "$(-\\infty;-1]\\cup[3;+\\infty)$",
+      "$[5;+\\infty)$"
+     ],
+     "answer": 2,
+     "explain": "$|x-1|\\ge 2$: $x-1\\ge 2$ dan $x\\ge 3$, $x-1\\le -2$ dan $x\\le -1$."
+    }
+   ]
+  }
+ ]
+}
