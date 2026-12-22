@@ -1,0 +1,414 @@
+# practice_a.txt davomi: B1, B2, C1
+@b1-01-1
+w: relationship, trust, support, argue, close, attitude, since, apologize
+I've been learning English for two years. = Men ikki yildan beri ingliz tilini o'rganyapman.
+She's been working all day. = U kun bo'yi ishlayapti.
+They've been dating since May. = Ular maydan beri uchrashib yuribdi.
+I've been living here for five years. = Men bu yerda besh yildan beri yashayapman.
+It's been raining all morning. = Ertalabdan beri yomg'ir yog'yapti.
+@b1-01-2
+w: wait, wet, recently, tired, practise, patient, continue, progress
+How long have you been living here? = Bu yerda qachondan beri yashaysiz?
+How long has she been waiting? = U qachondan beri kutyapti?
+I've been learning it for a year. = Men buni bir yildan beri o'rganyapman.
+How long have you been waiting? = Qachondan beri kutyapsiz?
+Have you been running? = Yugurdingizmi?
+@b1-02-1
+w: if, pass, fail, result, hurry, success, exam, revise
+If you study, you'll pass. = O'qisang, imtihondan o'tasan.
+If it rains, we'll stay home. = Yomg'ir yog'sa, uyda qolamiz.
+She'll be late if she doesn't hurry. = Shoshilmasa, kech qoladi.
+If I pass, I'll celebrate. = O'tsam, nishonlayman.
+If you work hard, you'll win. = Qattiq mehnat qilsang, yutasan.
+@b1-02-2
+w: unless, arrive, miss, deadline, prepare, improve, course, degree
+Unless you hurry, you'll miss the bus. = Shoshilmasang, avtobusdan qolasan.
+I'll call you as soon as I arrive. = Yetib borishim bilan qo'ng'iroq qilaman.
+We'll start when everyone is here. = Hamma kelganda boshlaymiz.
+I'll text you as soon as I get home. = Uyga borishim bilan yozaman.
+You won't pass unless you practise. = Mashq qilmasang, o'ta olmaysan.
+@b1-03-1
+w: must, permission, duty, law, employee, employer, office, require
+I must call my boss. = Boshlig'imga qo'ng'iroq qilishim kerak.
+We have to wear a uniform. = Biz forma kiyishimiz shart.
+She has to start at eight. = U sakkizda boshlashi shart.
+I must finish this today. = Buni bugun tugatishim kerak.
+Last week we had to work on Saturday. = O'tgan hafta shanba kuni ishlashga majbur bo'ldik.
+@b1-03-2
+w: ought, careful, interview, advise, update, avoid, nervous, confident
+You should update your CV. = Rezyumengizni yangilashingiz kerak.
+You ought to ask your manager. = Menejeringizdan so'raganingiz ma'qul.
+You'd better not be late. = Kech qolmaganingiz ma'qul.
+You had better hurry. = Shoshilganingiz ma'qul.
+You should prepare for the interview. = Suhbatga tayyorlanishingiz kerak.
+@b1-04-1
+w: while, suddenly, ring, light, shower, notice, story, dark
+I was walking home when it started to rain. = Uyga ketayotganimda yomg'ir yog'a boshladi.
+She was cooking when the phone rang. = U ovqat pishirayotganda telefon jiringladi.
+While we were sleeping, a cat came in. = Biz uxlayotganimizda mushuk kirib keldi.
+When you called, I was having a shower. = Qo'ng'iroq qilganingizda dush qabul qilayotgandim.
+What were you doing at eight? = Soat sakkizda nima qilayotgan eding?
+@b1-04-2
+w: already, realise, train, lose, before, leave, finally, yet
+The train had already left. = Poyezd allaqachon ketib bo'lgan edi.
+I realised I had lost my keys. = Kalitlarimni yo'qotganimni angladim.
+She had never seen snow before. = U ilgari hech qachon qor ko'rmagan edi.
+The film had already started. = Kino allaqachon boshlangan edi.
+By the time I woke up, she had left. = Uyg'ongunimcha u ketib bo'lgan edi.
+@b1-05-1
+w: create, produce, factory, design, build, app, bridge, technology
+English is spoken everywhere. = Ingliz tilida hamma joyda gapirishadi.
+The app was created in 2024. = Ilova 2024-yilda yaratilgan.
+The emails were sent yesterday. = Xatlar kecha yuborilgan.
+This app was made by students. = Bu ilovani talabalar yaratgan.
+The bridge was built in 1990. = Ko'prik 1990-yilda qurilgan.
+@b1-05-2
+w: invent, invention, device, machine, engine, include, discover, scientist
+When was the phone invented? = Telefon qachon ixtiro qilingan?
+Is English spoken here? = Bu yerda inglizcha gapirishadimi?
+It wasn't made in Uzbekistan. = U O'zbekistonda ishlab chiqarilmagan.
+Where was your phone made? = Telefoningiz qayerda ishlab chiqarilgan?
+Was the email sent yesterday? = Xat kecha yuborilganmi?
+@b1-06-1
+w: million, save, rich, spend, afford, borrow, lend, imagine
+If I had a million, I'd buy a house. = Millionim bo'lsa, uy olardim.
+If I were you, I'd save money. = O'rningda bo'lsam, pul yig'ardim.
+What would you do if you won? = Yutsangiz, nima qilardingiz?
+If I were rich, I would help people. = Boy bo'lsam, odamlarga yordam berardim.
+If I had a car, I'd drive to work. = Mashinam bo'lsa, ishga mashinada borardim.
+@b1-06-2
+w: possible, impossible, wing, island, sunny, lottery, real, chance
+If it's sunny, we'll go out. = Quyosh chiqsa, ko'chaga chiqamiz.
+If I were a bird, I'd fly. = Qush bo'lsam, uchardim.
+If I won, I'd buy an island. = Yutsam, orol sotib olardim.
+If I had wings, I would fly. = Qanotim bo'lsa, uchardim.
+If I find your keys, I'll call you. = Kalitlaringni topsam, qo'ng'iroq qilaman.
+@b1-07-1
+w: village, outside, childhood, past, change, field, nature, tree
+I used to live in a village. = Men ilgari qishloqda yashardim.
+There didn't use to be a park here. = Ilgari bu yerda park yo'q edi.
+Did you use to play outside? = Ilgari ko'chada o'ynarmidingiz?
+I used to play football. = Men ilgari futbol o'ynardim.
+There used to be a lake here. = Ilgari bu yerda ko'l bor edi.
+@b1-07-2
+w: pollution, air, environment, clean, dirty, forest, recycle, warm
+The air is too polluted. = Havo haddan tashqari ifloslangan.
+The river isn't clean enough. = Daryo yetarlicha toza emas.
+We don't have enough trees. = Bizda daraxt yetarli emas.
+The water isn't warm enough. = Suv yetarlicha iliq emas.
+It's too hot to go outside. = Ko'chaga chiqib bo'lmaydigan darajada issiq.
+@b1-07-3
+w: foreign, habit, adapt, climate, culture, comfortable, strange, difficult
+I'm used to living in a big city. = Men katta shaharda yashashga ko'nikkanman.
+She's getting used to the cold. = U sovuqqa ko'nikyapti.
+You'll get used to it. = Bunga ko'nikib ketasiz.
+I'm used to driving on the right. = Men o'ng tomonda haydashga ko'nikkanman.
+He isn't used to working so much. = U bunchalik ko'p ishlashga ko'nikmagan.
+@b1-08-1
+w: healthy, diet, exercise, avoid, plan, sugar, vegetable, quit
+I enjoy cooking healthy food. = Men foydali ovqat pishirishni yoqtiraman.
+She gave up eating sugar. = U shakar yeyishni tashladi.
+We decided to walk more. = Biz ko'proq yurishga qaror qildik.
+I want to give up drinking cola. = Men kola ichishni tashlamoqchiman.
+I hope to exercise more next year. = Kelasi yil ko'proq mashq qilishni umid qilaman.
+@b1-08-2
+w: stop, remember, forget, regret, lock, medicine, smoking, thirsty
+He stopped smoking. = U chekishni tashladi.
+We stopped to buy water. = Biz suv olish uchun to'xtadik.
+Remember to drink water! = Suv ichishni unutmang!
+Don't forget to lock the door. = Eshikni qulflashni unutmang.
+Please remember to take your medicine. = Iltimos, doringizni ichishni unutmang.
+@b2-09-1
+w: say, busy, report, journalist, newspaper, source, statement, admit
+She said she was busy. = U band ekanini aytdi.
+He said he would call. = U qo'ng'iroq qilishini aytdi.
+They said they couldn't come. = Ular kela olmasligini aytdi.
+Aziz said he would help us. = Aziz bizga yordam berishini aytdi.
+She said she could swim. = U suza olishini aytdi.
+@b2-09-2
+w: tell, truth, lie, explain, sorry, mention, claim, article
+She told me the news. = U menga yangilikni aytdi.
+He said he was hungry. = U qorni ochligini aytdi.
+What did she say to you? = U sizga nima dedi?
+My boss told me to wait. = Boshlig'im kutishimni aytdi.
+He told me he was sorry. = U menga uzr so'raganini aytdi.
+@b2-09-3
+w: ask, order, warn, worry, quiet, request, command, encourage
+The teacher told us to be quiet. = O'qituvchi bizga jim bo'lishni buyurdi.
+Mom asked me to buy bread. = Oyim mendan non olib kelishni so'radi.
+He told me not to worry. = U menga xavotir olmaslikni aytdi.
+He told me not to be late. = U menga kechikmaslikni aytdi.
+She told us to leave the room. = U bizga xonadan chiqishni aytdi.
+@b2-10-1
+w: miss, train, failure, mistake, opportunity, fate, consequence, check
+If I had known, I would have come. = Bilganimda, kelgan bo'lardim.
+If you had told me, I would have helped. = Aytganingda, yordam bergan bo'lardim.
+She would have won if she had trained. = Mashq qilganida, yutgan bo'lardi.
+I wouldn't have missed the bus. = Avtobusdan qolmagan bo'lardim.
+We wouldn't have got lost. = Biz adashib qolmagan bo'lardik.
+@b2-10-2
+w: wish, regret, disappointed, hope, noise, desire, chance, perfect
+I wish I lived near the sea. = Qani endi dengiz yaqinida yashasam.
+If only I had more time! = Qaniydi vaqtim ko'proq bo'lsa!
+I wish I hadn't said that. = Attang, shuni aytmasam bo'lardi.
+I wish I could speak Chinese. = Qani endi xitoycha gapira olsam.
+I wish you would stop! = Bas qilsang edi!
+@b2-11-1
+w: publish, announce, winner, repair, research, test, vaccine, laboratory
+A new metro is being built. = Yangi metro qurilyapti.
+The results have been published. = Natijalar e'lon qilindi.
+The winner will be announced tomorrow. = G'olib ertaga e'lon qilinadi.
+The vaccine has been tested. = Vaksina sinovdan o'tkazilgan.
+The road is being repaired. = Yo'l ta'mirlanyapti.
+@b2-11-2
+w: hair, cut, paint, garage, flat, eye, professional, service
+I had my hair cut. = Men sochimni oldirdim.
+We are having our flat painted. = Biz kvartiramizni bo'yatyapmiz.
+She got her phone repaired. = U telefonini tuzattirdi.
+I had my car repaired. = Men mashinamni tuzattirdim.
+I need to have my eyes tested. = Ko'zimni tekshirtirishim kerak.
+@b2-11-3
+w: believe, consider, genius, castle, expert, suppose, healthy, theory
+It is said that the city is very old. = Aytishlaricha, shahar juda qadimiy.
+He is believed to be in Paris. = U Parijda deb hisoblanadi.
+Green tea is thought to be healthy. = Ko'k choy foydali deb hisoblanadi.
+She is said to be a genius. = Aytishlaricha, u daho.
+It is believed to be true. = Bu rost deb hisoblanadi.
+@b2-12-1
+w: woman, singer, prize, novel, artist, author, painting, performance
+the woman who wrote this book = bu kitobni yozgan ayol
+the film which won the Oscar = Oskar olgan film
+the phone that I bought = men sotib olgan telefon
+The book which I read was great. = Men o'qigan kitob ajoyib edi.
+the boy whose dad is a pilot = dadasi uchuvchi bo'lgan bola
+@b2-12-2
+w: capital, huge, beautiful, historic, monument, poet, gallery, audience
+My mother, who lives in Bukhara, is a teacher. = Buxoroda yashaydigan onam — o'qituvchi.
+Tashkent, which is the capital, is huge. = Poytaxt bo'lgan Toshkent juda katta.
+Samarkand, which is very old, is beautiful. = Juda qadimiy bo'lgan Samarqand go'zal.
+Aziz, who is my cousin, lives in Seoul. = Amakivachcham Aziz Seulda yashaydi.
+The man who called you is here. = Sizga qo'ng'iroq qilgan odam shu yerda.
+@b2-13-1
+w: tomorrow, noon, schedule, rocket, space, passenger, journey, available
+This time tomorrow I'll be flying. = Ertaga shu paytda uchayotgan bo'laman.
+At eight we'll be watching the match. = Soat sakkizda o'yinni ko'rayotgan bo'lamiz.
+I'll be sleeping at nine. = Soat to'qqizda uxlayotgan bo'laman.
+Don't call me at ten, I'll be working. = Soat o'nda qo'ng'iroq qilmang, ishlayotgan bo'laman.
+Will you be using the car tonight? = Bugun kechqurun mashina sizga kerakmi?
+@b2-13-2
+w: graduate, complete, project, deadline, achieve, goal, eventually, decade
+By 2030, I'll have graduated. = 2030-yilgacha o'qishni bitirgan bo'laman.
+By the time you arrive, we'll have eaten. = Siz kelguningizcha ovqatlanib bo'lgan bo'lamiz.
+She'll have finished the report by noon. = U hisobotni tushgacha tugatgan bo'ladi.
+I'll have finished by Friday. = Jumagacha tugatgan bo'laman.
+Will you have left by ten? = Soat o'ngacha ketgan bo'lasizmi?
+@b2-14-1
+w: might, certain, gym, evidence, clue, guess, obvious, maybe
+She must be tired. = U charchagan bo'lsa kerak.
+He might be at the gym. = U sport zalda bo'lishi mumkin.
+That can't be true! = Bu rost bo'lishi mumkin emas!
+That can't be Aziz. = Bu Aziz bo'lishi mumkin emas.
+They must be at home. = Ular uyda bo'lsa kerak.
+@b2-14-2
+w: ground, wet, steal, detective, crime, suspect, mystery, explanation
+He must have forgotten. = U unutgan bo'lsa kerak.
+She might have missed the bus. = U avtobusdan qolgan bo'lishi mumkin.
+They can't have seen us. = Ular bizni ko'rgan bo'lishi mumkin emas.
+It must have rained. = Yomg'ir yoqqan bo'lsa kerak.
+I might have left it on the bus. = Uni avtobusda qoldirgan bo'lishim mumkin.
+@b2-14-3
+w: regret, shout, blame, guilty, upset, listen, mistake, possibility
+I should have studied more. = Ko'proq o'qishim kerak edi.
+You shouldn't have shouted. = Baqirmasligingiz kerak edi.
+We could have won! = Yutishimiz mumkin edi!
+I should have gone to bed earlier. = Ertaroq yotishim kerak edi.
+You could have called me! = Menga qo'ng'iroq qilsang bo'lardi!
+@b2-15-1
+w: despite, although, however, traffic, rain, difficulty, obstacle, keep
+Despite the rain, we went out. = Yomg'irga qaramay, ko'chaga chiqdik.
+Although it was raining, we went out. = Yomg'ir yog'ayotgan bo'lsa ham, ko'chaga chiqdik.
+It was raining. However, we went out. = Yomg'ir yog'ayotgan edi. Shunga qaramay, chiqdik.
+Despite the traffic, I arrived on time. = Tirbandlikka qaramay, vaqtida yetib keldim.
+Despite being tired, she kept working. = Charchaganiga qaramay, ishlashda davom etdi.
+@b2-15-2
+w: because, delay, fog, cancel, inflation, cause, whereas, reason
+We stayed home because it was cold. = Sovuq bo'lgani uchun uyda qoldik.
+The flight was delayed because of the fog. = Tuman tufayli reys kechikdi.
+It was late, so we took a taxi. = Kech edi, shuning uchun taksiga chiqdik.
+The match was cancelled because of the rain. = Yomg'ir tufayli o'yin bekor qilindi.
+Prices rose because of inflation. = Inflyatsiya tufayli narxlar oshdi.
+@b2-16-1
+w: engineer, world, music, sun, moon, life, unique, article
+I'm a student. = Men talabaman.
+She's the best player. = U eng yaxshi o'yinchi.
+I love music. = Men musiqani yaxshi ko'raman.
+My brother is an engineer. = Akam muhandis.
+The sun rises in the east. = Quyosh sharqdan chiqadi.
+@b2-16-2
+w: homework, mistake, decision, favour, effort, damage, housework, difference
+I do my homework every day. = Men har kuni uy vazifamni qilaman.
+Everyone makes mistakes. = Hamma xato qiladi.
+We need to make a decision. = Biz qaror qabul qilishimiz kerak.
+I made a big mistake. = Men katta xato qildim.
+Can you do me a favour? = Menga bir yaxshilik qila olasizmi?
+@b2-16-3
+w: advice, information, news, furniture, luggage, equipment, knowledge, progress
+Can you give me some advice? = Menga maslahat bera olasizmi?
+I need more information. = Menga ko'proq ma'lumot kerak.
+The news is good. = Yangilik yaxshi.
+Thanks for the information. = Ma'lumot uchun rahmat.
+We bought some new furniture. = Biz yangi mebel sotib oldik.
+@c1-01-1
+w: rarely, achievement, hardly, talent, view, record, barely, complain
+Never have I seen such a view. = Bunday manzarani hech qachon ko'rmaganman.
+Rarely do we get snow here. = Bu yerda qor kamdan-kam yog'adi.
+Rarely have I seen such talent. = Bunday iste'dodni kamdan-kam ko'rganman.
+Not only does she sing, but she also dances. = U nafaqat kuylaydi, balki raqsga ham tushadi.
+Seldom does she complain. = U kamdan-kam shikoyat qiladi.
+@c1-01-2
+w: refuse, assistance, position, otherwise, inform, condition, request, circumstance
+Had I known, I would have called. = Bilganimda, qo'ng'iroq qilgan bo'lardim.
+Should you need help, call us. = Yordam kerak bo'lsa, bizga qo'ng'iroq qiling.
+Were I in your place, I would wait. = O'rningizda bo'lsam, kutardim.
+Had I known about it, I would have come. = Bundan xabarim bo'lganida, kelardim.
+Should you have any questions, please ask. = Savollaringiz bo'lsa, marhamat, so'rang.
+@c1-02-1
+w: widely, memory, drug, reduce, stress, temple, establish, assume
+It is widely believed that sleep improves memory. = Uyqu xotirani yaxshilaydi, degan fikr keng tarqalgan.
+The drug is thought to be safe. = Dori xavfsiz deb hisoblanadi.
+Exercise is known to reduce stress. = Mashq stressni kamaytirishi ma'lum.
+The temple is believed to have been built in 1400. = Ibodatxona 1400-yilda qurilgan deb hisoblanadi.
+He is known to have lived here. = Uning shu yerda yashagani ma'lum.
+@c1-02-2
+w: increase, decline, sharp, unemployment, effect, growth, rate, reduction
+a sharp increase in prices = narxlarning keskin oshishi
+the decision to close the factory = zavodni yopish haqidagi qaror
+a decline in birth rates = tug'ilish darajasining pasayishi
+There was a rise in unemployment. = Ishsizlik oshdi.
+It has a big effect on teenagers. = Bu o'smirlarga katta ta'sir qiladi.
+@c1-03-1
+w: emphasis, noise, quality, wake, blame, exactly, particular, responsible
+It was Aziz who broke the window. = Derazani aynan Aziz sindirdi.
+It was in 2020 that everything changed. = Aynan 2020-yilda hammasi o'zgardi.
+It's the price that worries me. = Meni aynan narx tashvishga soladi.
+It was my mom who helped me. = Menga aynan oyim yordam berdi.
+It was the noise that woke me up. = Meni aynan shovqin uyg'otib yubordi.
+@c1-03-2
+w: matter, peace, reaction, surprise, need, result, police, essential
+What I need is sleep. = Menga kerak narsa — uyqu.
+What matters is the result. = Muhimi — natija.
+What she did was call the police. = U qilgan ish — politsiyaga qo'ng'iroq.
+What I want is peace. = Men xohlagan narsa — tinchlik.
+What surprised me was his reaction. = Meni hayron qoldirgani — uning munosabati.
+@c1-04-1
+w: brave, accept, reject, flight, wealthy, career, choice, outcome
+If I had taken the job, I'd be rich now. = O'sha ishga kirganimda, hozir boy bo'lardim.
+If I had slept, I would be fine now. = Uxlaganimda, hozir o'zimni yaxshi his qilardim.
+If I were braver, I would have asked her. = Jasurroq bo'lganimda, undan so'ragan bo'lardim.
+If I had saved money, I would have a car now. = Pul yig'ganimda, hozir mashinam bo'lardi.
+If she hadn't missed the flight, she would be here. = Reysdan qolmaganida, shu yerda bo'lardi.
+@c1-04-2
+w: without, otherwise, internet, fail, rely, depend, crucial, alternative
+But for the rain, we would have won. = Yomg'ir bo'lmaganida, yutgan bo'lardik.
+Without AI, this would take weeks. = Sun'iy intellektsiz bunga haftalar ketardi.
+Hurry, otherwise we will be late. = Shoshiling, aks holda kechikamiz.
+Without your advice, I would have failed. = Maslahatingiz bo'lmaganida, uddalay olmasdim.
+Without the internet, life would be very different. = Internetsiz hayot butunlay boshqacha bo'lardi.
+@c1-05-1
+w: tend, appear, seem, suggest, link, addicted, perhaps, likely
+Young people tend to spend more time online. = Yoshlar onlaynda ko'proq vaqt o'tkazishga moyil.
+The results appear to support this. = Natijalar buni tasdiqlayotganga o'xshaydi.
+This may lead to stress. = Bu stressga olib kelishi mumkin.
+The data appears to suggest a link. = Ma'lumotlar bog'liqlik borligini ko'rsatayotganga o'xshaydi.
+It seems that prices are falling. = Narxlar tushayotganga o'xshaydi.
+@c1-05-2
+w: argue, argument, evidence, opinion, accept, prove, useless, debate
+It could be argued that exams are outdated. = Imtihonlar eskirgan, deyish mumkin.
+It is widely accepted that sleep matters. = Uyqu muhimligi keng tan olingan.
+There is evidence that music helps memory. = Musiqa xotiraga yordam berishiga dalil bor.
+It could be argued that homework is useless. = Uy vazifasi foydasiz, deyish mumkin.
+It is widely accepted that exercise is healthy. = Mashq foydali ekani keng tan olingan.
+@c1-06-1
+w: accident, bridge, notice, finish, strong, approach, leave, view
+Walking home, I saw an accident. = Uyga ketayotib, avariyani ko'rdim.
+Built in 1900, the bridge is still strong. = 1900-yilda qurilgan ko'prik hali ham mustahkam.
+Having finished the report, she left. = Hisobotni tugatib, u ketdi.
+Having passed the exam, he went to celebrate. = Imtihondan o'tib, u nishonlagani ketdi.
+Seen from above, the city looks beautiful. = Tepadan qaralganda shahar go'zal ko'rinadi.
+@c1-06-2
+w: product, earn, tax, factory, export, local, resident, worker
+People living in cities earn more. = Shaharda yashaydigan odamlar ko'proq topadi.
+Products made locally are cheaper. = Mahalliy mahsulotlar arzonroq.
+The woman sitting next to me was a doctor. = Yonimda o'tirgan ayol shifokor edi.
+Workers earning more pay more tax. = Ko'proq topadigan ishchilar ko'proq soliq to'laydi.
+The man standing by the door is my boss. = Eshik yonida turgan odam — boshlig'im.
+@c1-07-1
+w: necessary, unnecessary, flower, worry, bother, waste, obligation, effort
+You needn't have bought flowers! = Gul olib ovora bo'lmasangiz ham bo'lardi!
+We didn't need to wait. = Kutishimizga hojat bo'lmadi.
+I needn't have worried. = Bekorga xavotir olibman.
+I needn't have studied so much. = Bekorga shuncha ko'p o'qibman.
+You needn't have waited for me. = Meni kutmasangiz ham bo'lardi.
+@c1-07-2
+w: rather, prefer, preference, stay, truth, choose, option, instead
+I'd rather stay at home tonight. = Bugun kechqurun uyda qolganim ma'qul.
+I'd rather walk than drive. = Mashinadan ko'ra piyoda yurganim ma'qul.
+I'd rather you didn't smoke here. = Bu yerda chekmaganingiz ma'qul.
+I'd rather watch a film. = Men kino ko'rganim ma'qul.
+I'd rather you told me the truth. = Menga rostini aytganingiz ma'qul.
+@c1-08-1
+w: heavy, strong, attention, pose, threat, awareness, role, raise
+heavy rain = kuchli yomg'ir
+strong coffee = quyuq qahva
+Pay attention to the details. = Tafsilotlarga e'tibor bering.
+Smoking poses a serious threat. = Chekish jiddiy xavf tug'diradi.
+Teachers play a key role. = O'qituvchilar muhim rol o'ynaydi.
+@c1-09-1
+w: investigate, increase, discover, postpone, reduce, obtain, tolerate, significantly
+The government should reduce taxes. = Hukumat soliqlarni kamaytirishi kerak.
+Scientists investigated the problem. = Olimlar muammoni o'rganib chiqdi.
+Prices increased sharply. = Narxlar keskin oshdi.
+Prices increased significantly. = Narxlar sezilarli darajada oshdi.
+The police investigated the case. = Politsiya ishni tergov qildi.
+@c1-09-2
+w: furthermore, nevertheless, consequently, therefore, moreover, however, thus, disagree
+Furthermore, it saves time. = Bundan tashqari, bu vaqtni tejaydi.
+Nevertheless, the cost remains high. = Shunga qaramay, narxi yuqoriligicha qolmoqda.
+Consequently, many people moved. = Natijada ko'p odam ko'chib ketdi.
+However, many experts disagree. = Biroq ko'p mutaxassislar qo'shilmaydi.
+Moreover, it is free. = Ustiga ustak, bu bepul.
+@c1-10-1
+w: neither, so, agree, either, both, same, meat, opinion
+I love coffee. — So do I. = Men qahvani yaxshi ko'raman. — Men ham.
+I can't swim. — Neither can I. = Men suza olmayman. — Men ham.
+I've been there. — So have I. = Men u yerda bo'lganman. — Men ham.
+I don't eat meat. — Neither do I. = Men go'sht yemayman. — Men ham.
+I hope so. = Shunday deb umid qilaman.
+@c1-10-2
+w: prefer, join, able, avoid, repeat, understand, sentence, speech
+I'd love to. = Jonim bilan.
+I don't want to, but I have to. = Xohlamayman, lekin majburman.
+I prefer the blue one. = Menga ko'kisi ko'proq yoqadi.
+Sorry, I'm not able to. = Kechirasiz, qila olmayman.
+Yes, I'd love to. = Ha, jonim bilan.
+@c1-11-1
+w: former, latter, such, visual, respectively, refer, previous, trend
+The former are faster. = Birinchisi tezroq.
+The latter are cheaper. = Ikkinchisi arzonroq.
+Such changes take time. = Bunday o'zgarishlar vaqt talab qiladi.
+The latter has more caffeine. = Ikkinchisida kofein ko'proq.
+This problem is serious. = Bu muammo jiddiy.
+@c1-12-1
+w: percent, figure, rise, fall, amount, number, proportion, total
+Sales rose by 20 percent. = Savdo 20 foizga oshdi.
+Unemployment fell to 5 percent. = Ishsizlik 5 foizgacha tushdi.
+There was a rise of 10 percent. = 10 foizlik o'sish kuzatildi.
+Prices increased by 15 percent. = Narxlar 15 foizga oshdi.
+The figure fell from 30 to 20 percent. = Ko'rsatkich 30 foizdan 20 foizga tushdi.
+@c1-12-2
+w: population, expect, predict, double, steadily, sharply, tourist, forecast
+In 2010, sales rose sharply. = 2010-yilda savdo keskin oshdi.
+The figure is expected to double by 2030. = Ko'rsatkich 2030-yilgacha ikki baravar oshishi kutilmoqda.
+Since 2015, prices have increased. = 2015-yildan beri narxlar oshdi.
+In 2015 the number of tourists increased. = 2015-yilda sayyohlar soni oshdi.
+The population is predicted to reach 10 million. = Aholi 10 millionga yetishi bashorat qilinmoqda.

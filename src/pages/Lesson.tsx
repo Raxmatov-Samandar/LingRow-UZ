@@ -14,7 +14,7 @@ import type { IeltsSkill, LessonDetail, LessonTrack } from '@/types';
 import { LessonPlayer, type LessonPlayerHandle } from '@/components/lesson/LessonPlayer';
 import { SyncedTranscript } from '@/components/lesson/SyncedTranscript';
 import { LessonQuiz } from '@/components/lesson/LessonQuiz';
-import { findLessonQuiz } from '@/lib/lessonQuiz';
+import { findLessonQuiz, loadLessonPractice, type LessonPractice } from '@/lib/lessonQuiz';
 import './lesson.css';
 
 interface VocabRow {
@@ -137,7 +137,7 @@ export function Lesson() {
   const { id } = useParams<{ id: string }>();
   const { t, i18n } = useTranslation();
   const isRu = i18n.language?.startsWith('ru');
-  const vocabRows = useMemo(() => isRu
+  const demoRows = useMemo(() => isRu
     ? VOCAB_ROWS.map(r => VOCAB_RU[r.word] ? { ...r, uz: VOCAB_RU[r.word][0], defUz: VOCAB_RU[r.word][1] } : r)
     : VOCAB_ROWS, [isRu]);
   const navigate = useNavigate();
@@ -148,7 +148,7 @@ export function Lesson() {
   const [loadError, setLoadError] = useState('');
   const [query, setQuery] = useState('');
   const [activeIdx, setActiveIdx] = useState(0);
-  const [activeWord, setActiveWord] = useState('Hello');
+  const [activeWord, setActiveWord] = useState('');
   const [phase, setPhase] = useState(1);
   const [quizOpen, setQuizOpen] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
@@ -175,6 +175,20 @@ export function Lesson() {
   [routedLesson, sectionLessons, userLevel, t]);
   const isEmpty = activeLesson.id === EMPTY_ID;
   const lessonQuiz = useMemo(() => findLessonQuiz(activeLesson), [activeLesson]);
+  // The lesson's own words and phrases; lessons without them keep the greetings demo.
+  const quizId = lessonQuiz?.id;
+  const [practice, setPractice] = useState<{ id: string; data: LessonPractice | null } | null>(null);
+  useEffect(() => {
+    if (!quizId) return;
+    let cancelled = false;
+    loadLessonPractice(quizId).catch(() => null).then(data => { if (!cancelled) setPractice({ id: quizId, data }); });
+    return () => { cancelled = true; };
+  }, [quizId]);
+  const own = quizId && practice?.id === quizId ? practice.data : null;
+  const vocabRows = useMemo<VocabRow[]>(() => !quizId ? demoRows
+    : (own?.words ?? []).map(({ ru, ...w }) => ({ ...w, uz: isRu ? ru : w.uz, defUz: isRu ? '' : w.defUz })), [quizId, own, demoRows, isRu]);
+  const cards = useMemo<{ en: string; sub: string }[]>(() => !quizId ? SUBTITLE_CARDS.map(c => ({ en: c.en, sub: c.ipa }))
+    : (own?.phrases ?? []).map(p => ({ en: p.en, sub: p.uz })), [quizId, own]);
   const title = activeLesson.title;
   const filteredLessons = sectionLessons.filter(l => l.title.toLowerCase().includes(query.toLowerCase()));
 
@@ -190,11 +204,11 @@ export function Lesson() {
     if (id) navigate('/lesson');
   }
   const words = vocabRows.filter(v => `${v.word} ${v.uz} ${v.defEn}`.toLowerCase().includes(query.toLowerCase()));
-  const card = SUBTITLE_CARDS[activeIdx];
+  const card = cards[activeIdx];
 
   useEffect(() => {
     window.speechSynthesis?.cancel();
-    setActiveIdx(0); setActiveWord('Hello'); setCurrentTime(0); setPlaying(false); setDemoPosition(0); setPhase(1);
+    setActiveIdx(0); setActiveWord(''); setCurrentTime(0); setPlaying(false); setDemoPosition(0); setPhase(1);
     if (!isEmpty) log('lesson_started', { lesson: activeLesson.title });
   }, [activeLesson.id, log]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
@@ -206,16 +220,14 @@ export function Lesson() {
     if (!playing || activeLesson.mediaUrl) return;
     const index = Math.min(SUBTITLE_CARDS.length - 1, Math.floor(demoPosition * SUBTITLE_CARDS.length));
     setActiveIdx(index);
-    if (demoPosition >= 1) { setPlaying(false); setPhase(2); }
-  }, [demoPosition, playing, activeLesson.mediaUrl]);
+    if (demoPosition >= 1) { setPlaying(false); setPhase(2); log('lesson_completed', { lesson: title }); }
+  }, [demoPosition, playing, activeLesson.mediaUrl, title, log]);
   useEffect(() => () => { window.speechSynthesis?.cancel(); }, []);
-  useEffect(() => {
-    if (activeIdx === SUBTITLE_CARDS.length - 1) log('lesson_completed', { lesson: title });
-  }, [activeIdx, title, log]);
 
   function choose(index: number) {
-    setActiveIdx(index); setActiveWord(SUBTITLE_CARDS[index].en); setPhase(2);
-    speak(SUBTITLE_CARDS[index].en);
+    setActiveIdx(index); setActiveWord(cards[index].en); setPhase(2);
+    speak(cards[index].en);
+    if (index === cards.length - 1 && index !== activeIdx) log('lesson_completed', { lesson: title });
   }
   function toggleDemo() {
     if (playing) { setPlaying(false); window.speechSynthesis?.cancel(); return; }
@@ -271,11 +283,11 @@ export function Lesson() {
           {!filteredLessons.length && <p className="lesson-empty">{t('lessonPage.empty')}</p>}
         </nav>
         {activeLesson.cues?.length ? <div className="lesson-transcript"><SyncedTranscript cues={activeLesson.cues} currentTime={currentTime} syncable={syncable} onSeek={seconds => playerRef.current?.seekTo(seconds)} /></div>
-          : <section className="lesson-word-practice" aria-label={t('ui.quiz.pronLabel')}>
-            <span className="lesson-word-count">{String(activeIdx + 1).padStart(2, '0')} / {String(SUBTITLE_CARDS.length).padStart(2, '0')}</span>
-            <button className="lesson-featured-word" onClick={() => speak(card.en)} aria-label={t('ui.lsn.hear', { w: card.en })}><strong lang="en">{card.en}</strong><em>{card.ipa}</em></button>
-            <div className="lesson-word-choices">{SUBTITLE_CARDS.map((item, index) => <button key={item.num} onClick={() => choose(index)} className={index === activeIdx ? 'is-active' : ''} aria-pressed={index === activeIdx}>
-              <strong lang="en">{item.en}</strong><em>{item.ipa}</em>
+          : card && <section className={`lesson-word-practice ${quizId ? 'lesson-phrase-practice' : ''}`} aria-label={t('ui.quiz.pronLabel')}>
+            <span className="lesson-word-count">{String(activeIdx + 1).padStart(2, '0')} / {String(cards.length).padStart(2, '0')}</span>
+            <button className="lesson-featured-word" onClick={() => speak(card.en)} aria-label={t('ui.lsn.hear', { w: card.en })}><strong lang="en">{card.en}</strong><em lang={quizId ? 'uz' : undefined}>{card.sub}</em></button>
+            <div className="lesson-word-choices">{cards.map((item, index) => <button key={item.en} onClick={() => choose(index)} className={index === activeIdx ? 'is-active' : ''} aria-pressed={index === activeIdx}>
+              <strong lang="en">{item.en}</strong><em lang={quizId ? 'uz' : undefined}>{item.sub}</em>
             </button>)}</div>
           </section>}
       </section>
@@ -283,10 +295,10 @@ export function Lesson() {
         <section className="lesson-vocabulary lesson-glass" aria-labelledby="lesson-vocabulary-title">
           <div className="lesson-vocabulary-heading"><h2 id="lesson-vocabulary-title">{t('ui.lsn.vocabTitle')}</h2><span>{t('ui.lsn.wordsCount', { n: vocabRows.length })}</span></div>
           <div className="lesson-vocabulary-list" tabIndex={0} aria-label={t('ui.lsn.vocabTitle')}>
-            {words.map(word => <button key={word.word} className={`lesson-vocab-word ${word.word === activeWord ? 'is-active' : ''}`} onClick={() => { setActiveWord(word.word); setPhase(2); const index = SUBTITLE_CARDS.findIndex(item => item.en === word.word); if (index >= 0) setActiveIdx(index); speak(word.word); }}>
-              <span className="lesson-vocab-title"><i /><strong lang="en">{word.word}</strong><em>{word.ipa}</em><b lang={isRu && VOCAB_RU[word.word] ? 'ru' : 'uz'}>{word.uz}</b></span>
+            {words.map(word => <button key={word.word} className={`lesson-vocab-word ${word.word === activeWord ? 'is-active' : ''}`} onClick={() => { setActiveWord(word.word); setPhase(2); const index = cards.findIndex(item => item.en === word.word); if (index >= 0) setActiveIdx(index); speak(word.word); }}>
+              <span className="lesson-vocab-title"><i /><strong lang="en">{word.word}</strong><em>{word.ipa}</em><b lang={isRu && (quizId || VOCAB_RU[word.word]) ? 'ru' : 'uz'}>{word.uz}</b></span>
               <span className="lesson-definition"><small>EN</small><span lang="en">{word.defEn}</span></span>
-              <span className="lesson-definition"><small>{isRu ? 'RU' : 'UZ'}</small><span lang={isRu && VOCAB_RU[word.word] ? 'ru' : 'uz'}>{word.defUz}</span></span>
+              {word.defUz && <span className="lesson-definition"><small>{isRu ? 'RU' : 'UZ'}</small><span lang={isRu && VOCAB_RU[word.word] ? 'ru' : 'uz'}>{word.defUz}</span></span>}
             </button>)}
             {!words.length && <p className="lesson-empty">{t('ui.lsn.noWords')}</p>}
           </div>

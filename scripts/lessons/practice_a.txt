@@ -1,0 +1,428 @@
+# Video dars yonidagi lug'at (w: so'zlar, izohi dictionary.json dan) va talaffuz gaplari (inglizcha = o'zbekcha). A1, A2.
+@a1-01-1
+w: student, doctor, friend, sister, teacher, name, country, from
+I am a student. = Men talabaman.
+She is a doctor. = U shifokor.
+They are friends. = Ular do'st.
+She is my sister. = U mening opam.
+We are from Tashkent. = Biz Toshkentdanmiz.
+@a1-01-2
+w: home, cold, ready, school, tired, here, today, not
+He isn't at home. = U uyda emas.
+Are you a student? = Siz talabamisiz?
+Is it cold? = Sovuqmi?
+I'm not ready. = Men tayyor emasman.
+Is she your teacher? = U sizning o'qituvchingizmi?
+@a1-01-3
+w: what, where, who, old, man, city, live, question
+What is your name? = Ismingiz nima?
+Where are you from? = Siz qayerdansiz?
+How old are you? = Yoshingiz nechada?
+Who is he? = U kim?
+Where is your school? = Maktabingiz qayerda?
+@a1-02-1
+w: book, apple, hour, orange, egg, university, car, umbrella
+It's a book. = Bu kitob.
+It's an apple. = Bu olma.
+I have an orange. = Menda apelsin bor.
+I want an egg. = Men tuxum xohlayman.
+It takes an hour. = Bunga bir soat ketadi.
+@a1-02-2
+w: bus, box, cat, watch, pen, number, two, street
+two books = ikkita kitob
+three buses = uchta avtobus
+two boxes = ikkita quti
+I have three cats. = Mening uchta mushugim bor.
+She has two watches. = Uning ikkita soati bor.
+@a1-03-1
+w: my, your, her, their, bag, phone, house, red
+This is my phone. = Bu mening telefonim.
+Her bag is red. = Uning sumkasi qizil.
+Their house is big. = Ularning uyi katta.
+What is your name? = Ismingiz nima?
+This is our school. = Bu bizning maktabimiz.
+@a1-03-2
+w: mother, father, brother, son, daughter, wife, husband, room
+This is Aziz's phone. = Bu Azizning telefoni.
+It's my mom's car. = Bu oyimning mashinasi.
+This is Malika's cat. = Bu Malikaning mushugi.
+My sister's room is small. = Opamning xonasi kichkina.
+Whose book is this? = Bu kimning kitobi?
+@a1-03-3
+w: have, dog, family, child, cousin, uncle, aunt, small
+I've got two brothers. = Mening ikkita akam bor.
+She's got a cat. = Uning mushugi bor.
+We haven't got a car. = Bizning mashinamiz yo'q.
+My sister has got a dog. = Opamning iti bor.
+Have you got a brother? = Akangiz bormi?
+@a1-04-1
+w: bed, window, chair, table, lamp, kitchen, park, shop
+There is a bed. = Karavot bor.
+There are two windows. = Ikkita deraza bor.
+Is there a TV? = Televizor bormi?
+There are three chairs. = Uchta stul bor.
+There isn't a park near here. = Bu yaqinda park yo'q.
+@a1-04-2
+w: in, on, under, behind, floor, key, shoe, wall
+It's in the box. = U qutining ichida.
+My phone is on the table. = Telefonim stol ustida.
+The cat is under the bed. = Mushuk karavot tagida.
+The lamp is next to the bed. = Chiroq karavot yonida.
+The shoes are under the chair. = Oyoq kiyim stul tagida.
+@a1-05-1
+w: go, like, work, drink, cook, play, watch, every
+He goes to school. = U maktabga boradi.
+She likes music. = U musiqani yoqtiradi.
+It works. = U ishlaydi.
+My mom cooks plov. = Oyim osh pishiradi.
+She drinks tea. = U choy ichadi.
+@a1-05-2
+w: time, clock, half, quarter, minute, past, now, late
+It's seven o'clock. = Soat yetti.
+It's half past eight. = Soat sakkiz yarim.
+It's quarter past nine. = Soat to'qqizdan chorak o'tdi.
+What time is it? = Soat necha?
+It's ten o'clock. = Soat o'n.
+@a1-05-3
+w: morning, evening, night, Monday, Friday, birthday, month, week
+at seven o'clock = soat yettida
+on Monday = dushanba kuni
+in the morning = ertalab
+See you on Friday! = Juma kuni ko'rishamiz!
+My birthday is in March. = Tug'ilgan kunim mart oyida.
+@a1-06-1
+w: water, bread, milk, tea, rice, glass, cup, piece
+two apples = ikkita olma
+some water = biroz suv
+a piece of bread = bir bo'lak non
+a cup of tea = bir piyola choy
+Two glasses of water, please. = Ikki stakan suv, iltimos.
+@a1-06-2
+w: some, any, sugar, cheese, meat, fruit, banana, fridge
+I've got some apples. = Menda bir nechta olma bor.
+There isn't any bread. = Umuman non yo'q.
+Have you got any eggs? = Tuxumingiz bormi?
+We don't have any sugar. = Bizda shakar yo'q.
+Is there any milk? = Sut bormi?
+@a1-07-1
+w: this, that, these, those, shirt, jeans, jacket, hat
+I like this shirt. = Menga bu ko'ylak yoqadi.
+These shoes are new. = Bu oyoq kiyim yangi.
+Look at that jacket! = Anavi kurtkaga qara!
+Those jeans are nice. = Anavi jinsi chiroyli.
+I like these sneakers. = Menga bu krossovkalar yoqadi.
+@a1-07-2
+w: much, price, money, cheap, expensive, cap, sock, pay
+How much is this cap? = Bu kepka qancha turadi?
+How much are these shoes? = Bu oyoq kiyim qancha turadi?
+It's fifty thousand. = Ellik ming.
+How much are these socks? = Bu paypoq qancha turadi?
+Can I try it on? = Kiyib ko'rsam bo'ladimi?
+@a1-08-1
+w: turn, left, right, straight, cross, stop, road, corner
+Turn left. = Chapga buriling.
+Go straight on. = To'g'riga yuring.
+Don't cross here. = Bu yerdan o'tmang.
+Turn right at the bank. = Bank oldida o'ngga buriling.
+Go straight and turn left. = To'g'ri yurib, chapga buriling.
+@a1-08-2
+w: bank, station, opposite, near, hospital, museum, library, map
+Where is the bank? = Bank qayerda?
+It's next to the park. = U parkning yonida.
+It's opposite the school. = U maktabning qarshisida.
+Excuse me, where is the metro? = Kechirasiz, metro qayerda?
+Where is the station? = Vokzal qayerda?
+@a1-09-1
+w: do, football, chess, tennis, game, pizza, coffee, speak
+I don't like football. = Men futbolni yoqtirmayman.
+He doesn't play chess. = U shaxmat o'ynamaydi.
+Do you play tennis? = Siz tennis o'ynaysizmi?
+Does he like pizza? = U pitsani yoqtiradimi?
+She doesn't drink coffee. = U qahva ichmaydi.
+@a1-09-2
+w: always, usually, often, sometimes, never, early, read, eat
+I always get up early. = Men doim erta turaman.
+She often reads. = U tez-tez kitob o'qiydi.
+We never watch TV. = Biz hech qachon televizor ko'rmaymiz.
+I often play football. = Men tez-tez futbol o'ynayman.
+He never eats meat. = U hech qachon go'sht yemaydi.
+@a1-09-3
+w: love, hate, dance, music, film, song, hobby, favourite
+I love reading. = Men o'qishni juda yaxshi ko'raman.
+She likes dancing. = U raqsga tushishni yoqtiradi.
+He hates getting up early. = U erta turishni yomon ko'radi.
+I love playing games. = Men o'yin o'ynashni yaxshi ko'raman.
+We like watching films. = Biz kino ko'rishni yoqtiramiz.
+@a1-10-1
+w: can, swim, sing, drive, run, jump, draw, ride
+I can swim. = Men suza olaman.
+She can sing. = U qo'shiq ayta oladi.
+He can't drive. = U mashina hayday olmaydi.
+My brother can swim. = Akam suza oladi.
+She can speak French. = U fransuzcha gapira oladi.
+@a1-10-2
+w: help, open, close, guitar, piano, please, ask, answer
+Can you cook? = Siz ovqat pishira olasizmi?
+Yes, I can. = Ha, qila olaman.
+Can I open the window? = Derazani ochsam bo'ladimi?
+Can you help me? = Menga yordam bera olasizmi?
+Can you play the guitar? = Siz gitara chala olasizmi?
+@a1-10-3
+w: me, him, us, them, call, know, find, tell
+Can you help me? = Menga yordam bera olasizmi?
+I know her. = Men uni taniyman.
+Call him, please. = Unga qo'ng'iroq qiling, iltimos.
+I can't find them. = Men ularni topa olmayapman.
+Come with us! = Biz bilan yuring!
+@a1-11-1
+w: sleep, write, wait, talk, listen, sit, stand, look
+I am reading. = Men o'qiyapman.
+She is cooking. = U ovqat pishiryapti.
+They are playing. = Ular o'ynashyapti.
+I am eating plov now. = Men hozir osh yeyapman.
+Look! It is raining. = Qara! Yomg'ir yog'yapti.
+@a1-11-2
+w: day, Sunday, rain, wear, moment, visit, study, busy
+I play every Sunday. = Men har yakshanba o'ynayman.
+I am playing now. = Men hozir o'ynayapman.
+Look! She is dancing. = Qara! U raqsga tushyapti.
+I go to school every day. = Men har kuni maktabga boraman.
+Right now he is watching a film. = Hozir u kino ko'ryapti.
+@a1-12-1
+w: yesterday, sick, happy, hungry, party, holiday, hotel, weather
+I was at home. = Men uyda edim.
+They were at school. = Ular maktabda edi.
+Were you tired? = Charchagan edingizmi?
+We were in Samarkand. = Biz Samarqandda edik.
+She was sick yesterday. = U kecha kasal edi.
+@a1-12-2
+w: last, ago, clean, start, finish, walk, travel, enjoy
+I played football. = Men futbol o'ynadim.
+She watched a film. = U kino ko'rdi.
+We visited grandma. = Biz buvimni ko'rgani bordik.
+Yesterday I cleaned my room. = Kecha xonamni tozaladim.
+Last week we visited Bukhara. = O'tgan hafta Buxoroga bordik.
+@a2-01-1
+w: usually, moment, job, nurse, news, office, carry, umbrella
+She works in a bank. = U bankda ishlaydi.
+Look! It's raining. = Qara! Yomg'ir yog'yapti.
+He usually walks to school. = U odatda maktabga piyoda boradi.
+Shh! The baby is sleeping. = Jim! Chaqaloq uxlayapti.
+My dad drinks tea every morning. = Dadam har kuni ertalab choy ichadi.
+@a2-01-2
+w: know, want, need, believe, understand, remember, seem, think
+I know her. = Men uni taniyman.
+She wants a new phone. = U yangi telefon xohlaydi.
+Do you like it? = Sizga yoqadimi?
+I know the answer! = Men javobni bilaman!
+I'm thinking about it. = Men bu haqda o'ylayapman.
+@a2-02-1
+w: sea, camel, souvenir, summer, trip, beach, buy, give
+We went to the sea. = Biz dengizga bordik.
+I saw a camel. = Men tuya ko'rdim.
+She bought a souvenir. = U esdalik sovg'a sotib oldi.
+I ate pizza for lunch. = Tushlikka pitsa yedim.
+Last summer we went to Bukhara. = O'tgan yozda Buxoroga bordik.
+@a2-02-2
+w: see, take, message, arrive, lunch, forget, lose, bring
+I didn't see him. = Men uni ko'rmadim.
+Did you go to the beach? = Siz plyajga bordingizmi?
+We didn't eat there. = Biz u yerda ovqatlanmadik.
+Did you see the sea? = Dengizni ko'rdingizmi?
+She didn't take the bus. = U avtobusga chiqmadi.
+@a2-03-1
+w: when, why, grow, born, leave, begin, childhood, move
+When did you start school? = Maktabga qachon chiqqansiz?
+Where did you live? = Siz qayerda yashagansiz?
+What did you study? = Siz nimani o'qigansiz?
+Where did you grow up? = Siz qayerda ulg'aygansiz?
+Where were you born? = Siz qayerda tug'ilgansiz?
+@a2-03-2
+w: ago, year, meet, century, before, after, first, date
+I started school ten years ago. = Men maktabga o'n yil oldin chiqqanman.
+She called an hour ago. = U bir soat oldin qo'ng'iroq qildi.
+We met two days ago. = Biz ikki kun oldin uchrashdik.
+I saw him three days ago. = Men uni uch kun oldin ko'rdim.
+He left school five years ago. = U maktabni besh yil oldin tugatgan.
+@a2-03-3
+w: happen, win, match, break, invent, discover, famous, writer
+Who called you? = Sizga kim qo'ng'iroq qildi?
+What happened? = Nima bo'ldi?
+Who won the match? = O'yinda kim yutdi?
+Who wrote this book? = Bu kitobni kim yozgan?
+Who broke the window? = Derazani kim sindirdi?
+@a2-04-1
+w: flour, potato, onion, butter, many, bottle, carrot, buy
+How many eggs? = Nechta tuxum?
+How much flour? = Qancha un?
+We need a lot of rice. = Bizga ko'p guruch kerak.
+How many apples do you need? = Sizga nechta olma kerak?
+How much milk do we need? = Bizga qancha sut kerak?
+@a2-04-2
+w: few, little, tomato, salt, add, mix, salad, oil
+a few tomatoes = bir nechta pomidor
+a little salt = biroz tuz
+Wait a few minutes. = Bir necha daqiqa kuting.
+Add a few onions. = Bir nechta piyoz qo'shing.
+Add a little sugar. = Biroz shakar qo'shing.
+@a2-04-3
+w: too, enough, soup, people, traffic, sweet, plate, spoon
+There is too much sugar. = Shakar haddan ko'p.
+There are too many people. = Odam haddan ko'p.
+We haven't got enough rice. = Guruchimiz yetarli emas.
+This soup has too much salt. = Bu sho'rvaning tuzi ko'p.
+There are too many cars here. = Bu yerda mashina haddan ko'p.
+@a2-05-1
+w: than, village, big, good, bad, fast, slow, quiet
+The city is bigger than the village. = Shahar qishloqdan katta.
+The bus is cheaper. = Avtobus arzonroq.
+The city is more expensive. = Shahar qimmatroq.
+Bread is cheaper here. = Bu yerda non arzonroq.
+A bus is cheaper than a taxi. = Avtobus taksidan arzon.
+@a2-05-2
+w: tall, short, strong, winter, same, different, clever, compare
+She is as tall as her brother. = Uning bo'yi akasi bilan teng.
+My room is not as big as yours. = Xonam siznikidek katta emas.
+It is as cold as winter. = Xuddi qishdagidek sovuq.
+Samarkand is as old as Bukhara. = Samarqand Buxoro bilan tengdosh.
+Aziz is as fast as Sardor. = Aziz Sardordek tez.
+@a2-05-3
+w: bit, lot, elephant, gold, silver, noisy, crowded, modern
+It's much bigger. = U ancha katta.
+It's a bit cheaper. = U ozgina arzonroq.
+It's a lot more expensive. = U ancha qimmatroq.
+Tashkent is much bigger. = Toshkent ancha katta.
+The city is much busier. = Shahar ancha gavjum.
+@a2-06-1
+w: high, mountain, long, river, lake, desert, deep, world
+It's the highest mountain. = Bu eng baland tog'.
+It's the most famous city. = Bu eng mashhur shahar.
+It is the biggest lake. = Bu eng katta ko'l.
+The Nile is the longest river. = Nil — eng uzun daryo.
+She is the best student. = U eng yaxshi talaba.
+@a2-06-2
+w: building, class, animal, group, island, ocean, capital, planet
+the tallest building in the world = dunyodagi eng baland bino
+the best student in my class = sinfimdagi eng yaxshi o'quvchi
+the cheapest of the three = uchtasidan eng arzoni
+the fastest animal in the world = dunyodagi eng tez hayvon
+the biggest city in Uzbekistan = O'zbekistondagi eng katta shahar
+@a2-06-3
+w: player, team, singer, ancient, popular, place, tower, tourist
+one of the oldest cities = eng qadimiy shaharlardan biri
+one of the best players = eng yaxshi o'yinchilardan biri
+one of the tallest buildings = eng baland binolardan biri
+Messi is one of the best players. = Messi eng yaxshi o'yinchilardan biri.
+She's one of my best friends. = U eng yaqin do'stlarimdan biri.
+@a2-07-1
+w: plan, future, learn, cake, medicine, tomorrow, soon, celebrate
+I'm going to visit my grandma. = Men buvimnikiga bormoqchiman.
+She's going to learn French. = U fransuz tilini o'rganmoqchi.
+We're going to have a party. = Biz bazm qilmoqchimiz.
+He is going to buy a car. = U mashina olmoqchi.
+They are going to watch a film. = Ular kino ko'rmoqchi.
+@a2-07-2
+w: fly, tonight, weekend, ticket, flight, airport, invite, meeting
+I'm meeting Aziz at five. = Soat beshda Aziz bilan uchrashaman.
+We're flying to Istanbul on Monday. = Dushanba kuni Istanbulga uchamiz.
+What are you doing tonight? = Bugun kechqurun nima qilasiz?
+What are you doing this weekend? = Bu dam olish kunlari nima qilasiz?
+I'm meeting my friends at six. = Soat oltida do'stlarim bilan uchrashaman.
+@a2-08-1
+w: will, promise, door, anyone, secret, heavy, decide, ring
+I'll open the door. = Eshikni men ochaman.
+I'll call you tonight. = Bugun kechqurun qo'ng'iroq qilaman.
+I won't tell anyone. = Hech kimga aytmayman.
+I will help you. = Men sizga yordam beraman.
+It's cold. I'll close the window. = Sovuq ekan. Derazani yopaman.
+@a2-08-2
+w: robot, fall, cloud, probably, predict, easy, storm, crash
+I think robots will drive cars. = Menimcha, mashinalarni robotlar haydaydi.
+Look! It's going to rain. = Qara! Hozir yomg'ir yog'adi.
+I don't think it will be easy. = Menimcha, bu oson bo'lmaydi.
+Look out! You're going to fall! = Ehtiyot bo'l! Yiqilib tushasan!
+I think people will live on Mars. = Menimcha, odamlar Marsda yashaydi.
+@a2-08-3
+w: shall, offer, suggest, make, together, idea, bag, hot
+Shall I open the window? = Derazani ochaymi?
+Shall we go? = Ketdikmi?
+Will you help me? = Menga yordam berasizmi?
+Shall I carry your bag? = Sumkangizni ko'tarishaymi?
+Shall I make some tea? = Choy damlaymi?
+@a2-09-1
+w: should, advice, health, healthy, headache, rest, sick, fresh
+You should drink water. = Siz suv ichishingiz kerak.
+You shouldn't eat fast food. = Fastfud yemaganingiz ma'qul.
+Should I stay at home? = Uyda qolganim ma'qulmi?
+You should sleep more. = Ko'proq uxlashingiz kerak.
+You shouldn't go to bed late. = Kech yotmaganingiz ma'qul.
+@a2-09-2
+w: must, pill, hospital, patient, pain, temperature, hurt, stay
+I have to stay in bed. = Men yotishim kerak.
+He has to take pills. = U dori ichishi kerak.
+We had to wait. = Biz kutishga majbur bo'ldik.
+Do you have to work today? = Bugun ishlashingiz kerakmi?
+Yesterday I had to see a doctor. = Kecha shifokorga borishimga to'g'ri keldi.
+@a2-09-3
+w: smoke, exam, rule, allow, forbid, loud, touch, danger
+You mustn't smoke here. = Bu yerda chekish mumkin emas.
+You don't have to come. = Kelishingiz shart emas.
+You mustn't use your phone. = Telefondan foydalanish mumkin emas.
+I don't have to get up early. = Erta turishim shart emas.
+You mustn't be loud here. = Bu yerda shovqin qilish mumkin emas.
+@a2-10-1
+w: experience, already, foreign, delicious, try, once, twice, abroad
+I've seen the sea. = Men dengizni ko'rganman.
+She has visited London. = U Londonga borgan.
+We've eaten sushi. = Biz sushi yeb ko'rganmiz.
+I have been to Dubai. = Men Dubayda bo'lganman.
+She has read this book. = U bu kitobni o'qigan.
+@a2-10-2
+w: ever, never, snow, horse, prize, climb, dream, adventure
+Have you ever flown? = Hech samolyotda uchganmisiz?
+I've never seen snow. = Men hech qachon qor ko'rmaganman.
+Has she ever won? = U biror marta yutganmi?
+I've never been there. = Men u yerda hech qachon bo'lmaganman.
+Have you ever ridden a horse? = Hech ot minganmisiz?
+@a2-10-3
+w: market, back, return, visit, just, yet, country, travel
+I've been to Samarkand. = Men Samarqandda bo'lganman.
+Aziz has gone to the shop. = Aziz do'konga ketgan.
+She's been to Turkey twice. = U Turkiyada ikki marta bo'lgan.
+She's gone to the market. = U bozorga ketgan.
+Where have you been? = Qayerda eding?
+@a2-11-1
+w: company, manager, career, interview, salary, colleague, boss, experience
+I've worked in a bank. = Men bankda ishlaganman.
+I worked there in 2019. = Men u yerda 2019-yilda ishlaganman.
+She has found a new job. = U yangi ish topdi.
+I started this job last year. = Men bu ishni o'tgan yili boshladim.
+She got a new job last month. = U o'tgan oy yangi ishga kirdi.
+@a2-11-2
+w: pilot, teach, decide, become, hope, skill, engineer, dream
+I want to be a pilot. = Men uchuvchi bo'lishni xohlayman.
+She enjoys teaching. = U dars berishni yoqtiradi.
+He decided to study IT. = U IT o'qishga qaror qildi.
+I enjoy helping people. = Men odamlarga yordam berishni yoqtiraman.
+I want to become a doctor. = Men shifokor bo'lishni xohlayman.
+@a2-11-3
+w: for, since, during, until, period, language, still, long
+I've lived here for ten years. = Men bu yerda o'n yildan beri yashayman.
+She's worked here since 2021. = U bu yerda 2021-yildan beri ishlaydi.
+We've known him for a long time. = Biz uni anchadan beri taniymiz.
+I've studied English for two years. = Men ikki yildan beri ingliz tilini o'rganaman.
+He's been a teacher since 2018. = U 2018-yildan beri o'qituvchi.
+@a2-12-1
+w: would, order, menu, waiter, bill, restaurant, book, polite
+I'd like a coffee, please. = Menga qahva bering, iltimos.
+Would you like some tea? = Choy ichasizmi?
+I'd like to speak to the manager. = Men menejer bilan gaplashmoqchi edim.
+Would you like to drink something? = Biror narsa ichasizmi?
+I'd like to book a room. = Men xona band qilmoqchi edim.
+@a2-12-2
+w: send, letter, present, email, gift, speak, share, thank
+Please call me back. = Iltimos, menga qayta qo'ng'iroq qiling.
+Send it to him. = Buni unga yuboring.
+Come with us! = Biz bilan yuring!
+Please call me tomorrow. = Iltimos, ertaga menga qo'ng'iroq qiling.
+This present is for her. = Bu sovg'a unga.

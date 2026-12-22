@@ -1,0 +1,446 @@
+# Darslarda ishlatiladigan so'zlarning inglizcha izohi (dictionary.json dagisi xato, murakkab yoki boshqa ma'noda bo'lsa).
+# so'z | izoh
+doctor|a person whose job is to treat people who are ill
+name|the word that people use to call a person or thing
+country|a place with its own government, such as Uzbekistan
+from|used to say where someone or something starts or was born
+here|in this place
+today|this day
+what|used to ask about a thing or for information
+where|used to ask about a place
+who|used to ask about a person
+city|a large and important town
+live|to have your home in a place
+question|something you ask to get information
+orange|a round orange fruit with thick skin
+egg|an oval thing laid by a hen that people eat
+university|a place where people study for a degree after school
+car|a vehicle with four wheels and an engine
+bus|a large vehicle that carries many passengers
+box|a container with straight sides and often a lid
+cat|a small furry animal that people keep as a pet
+watch|to look at something for some time; a small clock you wear on your wrist
+her|belonging to a woman or girl
+their|belonging to them
+bag|a soft container you use to carry things
+phone|a device you use to call or message people
+mother|a woman who has a child
+father|a man who has a child
+wife|the woman someone is married to
+husband|the man someone is married to
+room|a part of a building with its own walls and door
+dog|an animal that people keep as a pet or to guard the house
+child|a boy or girl who is not an adult yet
+uncle|the brother of your mother or father
+aunt|the sister of your mother or father
+small|not big
+window|an opening in a wall with glass in it
+park|a green public place in a town where people walk and rest
+shop|a place where you buy things
+in|inside something
+on|touching the top of something
+under|below something
+behind|at the back of something
+floor|the part of a room that you walk on
+key|a small metal thing that opens a lock
+shoe|something you wear on your foot, over a sock
+wall|one of the sides of a room or building
+like|to enjoy something or think it is nice
+drink|to take water, tea or another liquid into your mouth
+cook|to make food ready to eat by heating it
+play|to do a game or sport; to make music
+every|each one of a group
+clock|a thing on the wall or table that shows the time
+half|one of two equal parts; 30 minutes
+quarter|one of four equal parts; 15 minutes
+past|after a particular hour; the time before now
+late|after the usual or right time
+evening|the end of the day, before night
+night|the time when it is dark and people sleep
+birthday|the day of the year when you were born
+month|one of the twelve parts of a year
+week|a period of seven days
+bread|a food made from flour, water and yeast and baked
+milk|the white liquid that comes from cows
+tea|a hot drink made with dried leaves
+rice|small white grains that people cook and eat
+glass|a cup without a handle, for cold drinks; the clear material in windows
+cup|a small container with a handle, for tea or coffee
+some|an amount or number that is not exact
+any|used in questions and negatives for an amount or number
+sugar|a sweet white or brown food you put in tea and cakes
+fruit|sweet food that grows on trees or bushes, such as apples
+fridge|a cold machine that keeps food fresh
+this|used for a thing or person that is near you
+that|used for a thing or person that is far from you
+these|used for things or people that are near you
+those|used for things or people that are far from you
+shirt|a piece of clothing with a collar and buttons
+hat|something you wear on your head
+much|a large amount of something
+cap|a soft hat with a hard part at the front
+pay|to give money for something
+turn|to change direction
+left|on the side of your body where your heart is
+right|on the side opposite to left; correct
+straight|without turning left or right
+cross|to go from one side of a street or river to the other
+stop|to not move any more
+road|a long hard surface that cars travel on
+corner|the place where two streets or walls meet
+bank|a place where people keep and borrow money
+opposite|on the other side, facing something
+hospital|a place where sick people are treated
+library|a place where you can read and borrow books
+map|a drawing that shows streets, rivers and towns
+do|to perform an action; also used in questions and negatives
+football|a game in which two teams kick a ball into a goal
+game|something you play for fun, with rules
+speak|to say words; to know a language
+often|many times
+sometimes|on some days or occasions, but not always
+early|before the usual time
+read|to look at words and understand them
+love|to like someone or something very much
+hate|to dislike someone or something very much
+film|a story that you watch at the cinema or on TV
+can|to be able to do something
+sing|to make music with your voice
+jump|to push yourself up into the air with your legs
+draw|to make a picture with a pen or pencil
+ride|to sit on a horse or bike and make it move
+help|to make something easier for someone
+close|to shut something
+guitar|a musical instrument with six strings
+piano|a large musical instrument with black and white keys
+please|used to ask for something politely
+ask|to put a question to someone
+answer|what you say or write when someone asks a question
+me|used for the person who is speaking
+him|used for a man or boy
+us|used for the speaker and other people
+them|used for other people or things
+call|to phone someone
+know|to have information about something; to have met someone
+find|to see or get something you were looking for
+sleep|to rest with your eyes closed, usually at night
+write|to put words on paper or on a screen
+wait|to stay in a place until something happens
+talk|to say things to someone
+stand|to be on your feet
+look|to turn your eyes to something
+day|a period of 24 hours
+wear|to have clothes on your body
+moment|a very short time
+visit|to go to see a person or place
+busy|having a lot to do
+sick|not well; ill
+party|an event where people meet, eat, dance and have fun
+holiday|a time when you do not work or go to school
+hotel|a building where travellers pay to stay
+weather|how hot, cold, sunny or rainy it is
+last|the one before this one; after all the others
+ago|before now
+finish|to come to the end of something
+job|the work that someone does to earn money
+nurse|a person whose job is to care for people in hospital
+office|a room or building where people work at desks
+want|to wish to have or do something
+need|to have to have something
+understand|to know what something means
+remember|to keep something in your mind
+summer|the warmest season of the year
+give|to let someone have something
+take|to get something in your hands and carry it; to travel by bus or taxi
+bring|to carry something to the place where someone is
+when|used to ask about time
+why|used to ask about a reason
+grow|to become bigger or older
+begin|to start
+move|to go to live in another place; to change position
+year|a period of twelve months
+meet|to see and talk to someone, sometimes for the first time
+before|earlier than something
+after|later than something
+first|coming before all the others
+match|a sports game between two people or teams
+break|to make something go into pieces
+many|a large number of
+bottle|a glass or plastic container with a narrow top
+little|a small amount
+oil|a liquid made from plants or fat that is used for cooking
+too|more than is needed or good; also
+spoon|a tool you use to eat soup or stir tea
+than|used to compare two things
+good|of high quality; nice
+bad|not good
+short|not tall; not long
+strong|having a lot of power
+winter|the coldest season of the year
+compare|to look at two things and say how they are different or similar
+bit|a small amount
+lot|a large number or amount
+high|tall; a long way from the ground
+long|measuring a great distance from one end to the other
+river|a long line of water that flows to the sea
+class|a group of students who learn together
+capital|the city where a country has its government
+team|a group of people who play or work together
+place|a point or area where something is
+tower|a tall narrow building
+plan|something you have decided to do
+learn|to get new knowledge or a new skill
+fly|to travel by plane; to move through the air
+tonight|this evening or night
+ticket|a piece of paper that lets you travel or see a show
+will|used to talk about the future
+promise|to say that you will certainly do something
+door|the thing you open to go into a room or building
+heavy|difficult to lift; large in amount
+ring|to make the sound of a phone or bell
+fall|to go down to the ground by accident
+cloud|a white or grey thing in the sky that rain comes from
+predict|to say what you think will happen in the future
+storm|very bad weather with strong wind and rain
+crash|an accident in which a car or plane hits something
+shall|used to make an offer or suggestion: "Shall we go?"
+offer|to say that you will give or do something
+suggest|to tell someone your idea about what to do
+together|with another person or other people
+should|used to give advice
+rest|a time when you relax and do not work
+fresh|new and clean; made or picked not long ago
+must|used to say that something is necessary
+patient|a person who gets treatment from a doctor
+smoke|to breathe in the smoke of a cigarette
+exam|a test of what you know or can do
+rule|something that says what you can or cannot do
+allow|to say that someone can do something
+ever|at any time in your life
+climb|to go up something
+dream|something you want very much; pictures in your mind while you sleep
+market|a place where people buy and sell food and other things
+back|to the place where you were before
+just|a very short time ago
+yet|until now; used in questions and negatives
+company|a business that makes or sells things
+salary|the money you get every month for your work
+colleague|a person who works with you
+teach|to give lessons; to help someone learn
+become|to begin to be something
+hope|to want something to happen and think it is possible
+engineer|a person who designs and builds machines, roads or bridges
+for|used to say how long something continues
+since|from a time in the past until now
+during|at some point in a period of time
+until|up to a particular time
+period|a length of time
+still|used to say that something has not stopped
+would|used in polite requests and to talk about imagined situations
+order|to ask for food or goods; to tell someone what they must do
+send|to make a letter or message go to someone
+letter|a message on paper that you send to someone
+present|something you give to someone, for example on a birthday
+share|to let someone else use or have a part of something
+relationship|the way two people feel about and behave with each other
+trust|to believe that someone is honest
+support|to help someone
+argue|to disagree in an angry way; to give reasons for an opinion
+attitude|the way you think or feel about something
+continue|to not stop
+progress|the process of getting better or moving forward
+if|used to talk about a condition
+pass|to be successful in an exam
+fail|to not be successful
+result|something that happens because of something else; an exam score
+success|getting what you wanted or worked for
+revise|to study something again before an exam
+unless|except if
+miss|to be too late for a bus or train
+course|a set of lessons on a subject
+degree|what you get when you finish university
+permission|when someone says that you are allowed to do something
+law|a rule made by the government
+employee|a person who works for a company or another person
+require|to need something or say that it is necessary
+ought|used with "to" to say what is the right thing to do
+careful|thinking about what you do, so that nothing bad happens
+advise|to tell someone what you think they should do
+update|to add the newest information to something
+nervous|worried or a little afraid
+confident|sure that you can do something well
+while|during the time that something is happening
+light|what comes from the sun or a lamp and lets you see
+shower|washing your body while standing under water
+story|a description of events, real or imagined
+dark|with little or no light
+finally|after a long time
+create|to make something new
+produce|to make or grow something in large amounts
+design|to plan how something will look and work
+technology|using science to make useful things such as computers
+device|a small machine or tool made for a particular job
+engine|the part of a car or plane that makes it move
+save|to keep money for later; to keep someone safe
+borrow|to take something and give it back later
+lend|to give something to someone who will give it back later
+imagine|to make a picture of something in your mind
+possible|that can happen or be done
+wing|the part of a bird or plane that helps it to fly
+real|true; not imagined
+chance|an opportunity; how possible something is
+outside|not in a building
+field|an open area of land, often where plants grow
+tree|a tall plant with a trunk and branches
+environment|the air, water and land around us
+warm|a little hot, in a pleasant way
+habit|something you do often, almost without thinking
+adapt|to change because you are in a new situation
+culture|the way of life, art and customs of a group of people
+comfortable|making you feel relaxed, without pain
+diet|the food that you usually eat
+smoking|the habit of using cigarettes
+thirsty|wanting to drink
+say|to speak words
+report|a description of something that happened, in the news or in writing
+journalist|a person who writes news stories
+newspaper|large sheets of paper with news, sold every day
+source|the person or place that information comes from
+lie|to say something that is not true
+sorry|used to apologise; feeling sad about something
+claim|to say that something is true, without proof
+worry|to keep thinking about bad things that could happen
+command|an order that you must follow
+fate|a power that some people believe decides what happens
+desire|a strong wish for something
+publish|to print a book or put information out for people to read
+announce|to tell people something officially
+research|careful study to find new information
+hair|the thin threads that grow on your head
+cut|to use a knife or scissors on something
+paint|to put colour on a wall or make a picture with colours
+flat|a set of rooms for living in, in a larger building
+professional|having the training that a job needs
+service|work done for customers
+consider|to think about something carefully; to have an opinion about it
+expert|a person who knows a lot about a subject
+suppose|to think that something is probably true
+theory|an idea that explains why something happens
+author|a person who writes a book or article
+performance|acting, singing or dancing for an audience
+noon|twelve o'clock in the day
+schedule|a plan that shows when things will happen
+space|the area outside the Earth, where the stars and planets are
+passenger|a person travelling in a car, bus, train or plane
+journey|travelling from one place to another
+available|that you can get, use or find
+graduate|to finish university and get a degree
+complete|to finish something
+project|a planned piece of work with a clear aim
+achieve|to succeed in doing something after hard work
+goal|something you hope to do or get in the future
+decade|a period of ten years
+might|used to say that something is possible
+certain|sure
+clue|something that helps you find an answer
+obvious|easy to see or understand
+guilty|having done something wrong
+upset|unhappy because something bad has happened
+despite|used to say that something happened although there was a problem
+although|used to connect two ideas that seem opposite
+difficulty|something that is hard to do; a problem
+keep|to continue doing something; to have and not give away
+because|used to give a reason
+inflation|a general rise in prices
+cause|to make something happen
+whereas|used to compare two facts that are different
+sun|the star that gives the Earth light and heat
+moon|the round object that shines in the sky at night
+life|the time when a person is alive; the way someone lives
+unique|different from everything else; the only one
+effort|the energy you use to do something
+difference|the way in which two things are not the same
+furniture|things such as tables, chairs and beds
+equipment|the tools and machines you need for an activity
+achievement|something good that you did after working hard
+hardly|almost not
+view|what you can see from a place; an opinion
+record|the best result that anyone has ever had
+complain|to say that you are not happy about something
+refuse|to say no to something
+position|a job in a company; the place where something is
+otherwise|if not
+condition|something that must happen first; the state of something
+circumstance|a fact or event that affects a situation
+widely|by many people or in many places
+drug|a medicine; also an illegal substance
+stress|a feeling of worry and pressure
+establish|to start a company or organisation; to show that something is true
+assume|to think that something is true without proof
+decline|a fall in the number or quality of something
+sharp|sudden and large; able to cut
+unemployment|the number of people who do not have a job
+effect|a change that something causes
+growth|an increase in size or number
+rate|how often or how fast something happens
+emphasis|special importance given to something
+wake|to stop sleeping; to make someone stop sleeping
+exactly|used to say that something is completely correct
+particular|this one and not another
+responsible|having the duty to do or look after something
+matter|to be important
+peace|a quiet time without war or noise
+accept|to say yes to something; to agree that something is true
+reject|to say no to an idea or offer
+choice|the act of choosing; something you can choose
+outcome|the final result of something
+rely|to need or trust someone or something
+crucial|extremely important
+alternative|another thing that you can choose
+tend|to usually do something
+appear|to seem
+link|a connection between two things
+likely|probably going to happen
+argument|a reason you give for your opinion; an angry discussion
+opinion|what you think about something
+prove|to show that something is true
+debate|a discussion in which people give different opinions
+approach|a way of doing something or dealing with a problem
+export|to sell goods to another country
+local|from the area near you
+worker|a person who does a job
+necessary|that you need or must do
+flower|the coloured part of a plant
+bother|to make an effort to do something; to annoy someone
+rather|used in "would rather" to say what you prefer
+option|one of the things you can choose
+attention|when you listen, look or think carefully
+pose|to cause a problem or danger
+awareness|knowing that something exists and is important
+role|the part that someone or something plays in a situation
+raise|to increase something; to lift something
+investigate|to try to find out the facts about something
+obtain|to get something
+furthermore|used to add another point
+nevertheless|in spite of that
+thus|for this reason; in this way
+so|used to agree or to show a result
+agree|to have the same opinion
+both|used for two people or things together
+join|to become a member of a group; to do something with others
+sentence|a group of words that begins with a capital letter and ends with a full stop
+speech|a formal talk to a group of people
+former|the first of two things you have just mentioned
+latter|the second of two things you have just mentioned
+such|like the one just mentioned
+visual|connected with seeing
+refer|to mention or be about something
+previous|happening before this one
+trend|the general way in which something is changing
+percent|one part in every hundred
+figure|a number, especially in official information
+rise|to go up
+proportion|a part of a whole amount
+total|the complete number or amount
+expect|to think that something will happen
+double|to become twice as big

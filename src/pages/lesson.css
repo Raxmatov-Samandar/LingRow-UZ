@@ -101,3 +101,14 @@
 .lesson-mini-test { display:flex; align-items:center; gap:14px; width:100%; padding:12px 18px; border:1px solid #54ffe266; border-radius:18px; background:linear-gradient(100deg,#1df4b426,#36d4ff1f); color:#fff; text-align:left; cursor:pointer; transition:background .2s,transform .15s; }
 .lesson-mini-test:hover { background:linear-gradient(100deg,#1df4b440,#36d4ff33); }.lesson-mini-test:active { transform:scale(.99); }
 .lesson-mini-test strong { display:block; font-size:16px; }.lesson-mini-test small { font-size:13px; color:#d6dbf5; }
+/* Whole sentences instead of single words: wrap, one per row. */
+.lesson-page .lesson-phrase-practice .lesson-featured-word { padding-inline:36px; text-align:center; }
+.lesson-page .lesson-phrase-practice .lesson-featured-word strong { font-size:26px; letter-spacing:-.4px; overflow-wrap:anywhere; }
+.lesson-page .lesson-phrase-practice .lesson-featured-word em { font-size:17px; font-style:normal; }
+.lesson-page .lesson-phrase-practice .lesson-word-choices { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; overflow:visible; }
+.lesson-page .lesson-phrase-practice .lesson-word-choices button { min-width:0; min-height:0; border-radius:16px; padding:10px 16px; align-items:flex-start; text-align:left; gap:2px; }
+.lesson-page .lesson-phrase-practice .lesson-word-choices strong { font-size:16px; white-space:normal; letter-spacing:-.2px; }
+.lesson-page .lesson-phrase-practice .lesson-word-choices em { font-size:14px; font-style:normal; white-space:normal; }
+/* Long translations drop to their own line instead of being cut off. */
+.lesson-page .lesson-vocab-title { flex-wrap:wrap; row-gap:4px; }
+.lesson-page .lesson-vocab-title b { white-space:normal; }
