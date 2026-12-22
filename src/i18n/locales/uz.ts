@@ -1742,6 +1742,7 @@ export const uz: Translation = {
       about: "Haqiqiy imtihon variantlari ochiq e'lon qilinmaydi. Bu yerda Bilim va malakalarni baholash agentligi tayyorlagan namunaviy variantlar bor. Savollarni rasmiy PDF'da o'qib, javoblarni shu yerda belgilaysiz.",
       source: "Manba: talimxabarlari.uz",
       coreTitle: "Majburiy fanlar, {{year}}-yil",
+      majorTitle: "Mutaxassislik fanlari, {{year}}-yil",
       openPdf: "Variantni ochish",
       sheet: "Javoblar varaqasi",
       hint: "Chapdagi variantni o'qib, javoblarni belgilang.",

@@ -35,10 +35,11 @@ export function DtmPastPapers() {
               {t('dtm.past.source')}<ExternalLink aria-hidden className="h-3.5 w-3.5" />
             </a>
           </div>
-          <div>
-            <h3 className="mb-3 text-base font-bold text-white">{t('dtm.past.coreTitle', { year: PAST_YEAR })}</h3>
+          {(['core', 'major'] as const).map(block => (
+          <div key={block}>
+            <h3 className="mb-3 text-base font-bold text-white">{t(`dtm.past.${block}Title`, { year: PAST_YEAR })}</h3>
             <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
-              {PAST_PAPERS.map(p => {
+              {PAST_PAPERS.filter(p => p.block === block).map(p => {
                 const done = sheets[p.id]?.answers.filter(a => a !== null).length ?? 0
                 const top = best[p.id]
                 return (
@@ -56,6 +57,7 @@ export function DtmPastPapers() {
               })}
             </div>
           </div>
+          ))}
         </section>
       </AppShell>
     </>

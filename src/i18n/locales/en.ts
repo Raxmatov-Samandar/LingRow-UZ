@@ -1762,6 +1762,7 @@ export const en = {
       about: "Real exam papers are not published. These are sample papers prepared by the state Agency for Assessment of Knowledge and Skills. You read the questions in the official PDF and mark your answers here. Papers and explanations are in Uzbek.",
       source: "Source: talimxabarlari.uz",
       coreTitle: "Core subjects, {{year}}",
+      majorTitle: "Specialty subjects, {{year}}",
       openPdf: "Open the paper",
       sheet: "Answer sheet",
       hint: "Read the paper on the left and mark your answers.",
