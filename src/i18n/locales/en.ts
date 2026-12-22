@@ -135,6 +135,13 @@ export const en = {
   },
 
   // ──────────────── Landing page ────────────────
+  pageError: {
+    title: "The page did not open",
+    text: "Check your internet connection and refresh the page.",
+    reload: "Refresh",
+    home: "Home page",
+  },
+
   appPage: {
     badge: "Android app · on Google Play",
     title: 'LingRow, now on your phone',

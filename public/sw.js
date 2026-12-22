@@ -4,7 +4,7 @@
 // worse than no cache. Only the shell itself gets a cache fallback, for
 // offline-launch and flaky-connection resilience.
 
-const CACHE_NAME = 'lingrow-shell-v1';
+const CACHE_NAME = 'lingrow-shell-v2';
 const SHELL_ASSETS = ['/', '/manifest.json', '/logo.png'];
 
 self.addEventListener('install', (event) => {
@@ -32,10 +32,19 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     fetch(event.request)
       .then((response) => {
-        const copy = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy)).catch(() => {});
+        if (response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy)).catch(() => {});
+        }
         return response;
       })
-      .catch(() => caches.match(event.request).then((cached) => cached || caches.match('/')))
+      .catch(async () => {
+        const cached = await caches.match(event.request);
+        if (cached) return cached;
+        // Only a page may fall back to the shell: HTML in place of a script or an
+        // image breaks it.
+        const shell = event.request.mode === 'navigate' && (await caches.match('/'));
+        return shell || Response.error();
+      })
   );
 });

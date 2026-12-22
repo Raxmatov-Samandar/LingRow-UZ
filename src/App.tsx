@@ -4,6 +4,8 @@ import { ProtectedRoute } from '@/components/layout/ProtectedRoute';
 import { canShowPayments } from '@/lib/platform';
 import { useAuth } from '@/store/auth';
 import { useOnlineHeartbeat } from '@/lib/presence';
+import { loadPage } from '@/lib/loadPage';
+import { PageErrorBoundary } from '@/components/layout/PageErrorBoundary';
 
 // Eager — these sit on the first-paint path. Anyone opening the app lands on one
 // of them, so splitting them would only add a round trip before anything shows.
@@ -23,7 +25,7 @@ import { NotFound }  from '@/pages/NotFound';
 const named = <K extends string, M extends Record<K, ComponentType>>(
   load: () => Promise<M>,
   key: K,
-) => lazy(() => load().then((m) => ({ default: m[key] })));
+) => lazy(() => loadPage(load).then((m) => ({ default: m[key] })));
 
 const Onboarding = named(() => import('@/pages/Onboarding'), 'Onboarding');
 const Dashboard  = named(() => import('@/pages/Dashboard'), 'Dashboard');
@@ -55,7 +57,7 @@ const Billing         = named(() => import('@/pages/parent/Billing'), 'Billing')
 // The Dev Panel drags in pdfjs-dist; keeping it out of the main chunk is the
 // single biggest win here.
 const DevPanel = named(() => import('@/pages/dev/DevPanel'), 'DevPanel');
-const MobileConceptIOS = lazy(() => import('@/pages/dev/MobileConceptIOS'));
+const MobileConceptIOS = lazy(() => loadPage(() => import('@/pages/dev/MobileConceptIOS')));
 
 const AppPage = named(() => import('@/pages/AppPage'), 'AppPage');
 const ReviewPage = named(() => import('@/pages/ReviewPage'), 'ReviewPage');
@@ -74,7 +76,7 @@ const DtmDaily = named(() => import('@/pages/dtm/DtmDaily'), 'DtmDaily');
 const DtmEnglish    = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmEnglish');
 const DtmNative     = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmNative');
 const DtmHistory    = named(() => import('@/pages/dtm/DtmSubjects'), 'DtmHistory');
-const DtmHistoryTest = lazy(() => import('@/pages/dtm/DtmHistoryTest'));
+const DtmHistoryTest = lazy(() => loadPage(() => import('@/pages/dtm/DtmHistoryTest')));
 const DtmHistorySchool = named(() => import('@/pages/dtm/DtmHistorySchool'), 'DtmHistorySchool');
 const DtmHistorySchoolTopic = named(() => import('@/pages/dtm/DtmHistorySchool'), 'DtmHistorySchoolTopic');
 const DtmMock       = named(() => import('@/pages/dtm/DtmMock'), 'DtmMock');
@@ -83,7 +85,7 @@ const DtmPastPapers = named(() => import('@/pages/dtm/DtmPast'), 'DtmPastPapers'
 const DtmPastPaper  = named(() => import('@/pages/dtm/DtmPast'), 'DtmPastPaper');
 const DtmStats      = named(() => import('@/pages/dtm/DtmStats'), 'DtmStats');
 
-const GlassSignInDemo = lazy(() => import('@/pages/GlassSignInDemo'));
+const GlassSignInDemo = lazy(() => loadPage(() => import('@/pages/GlassSignInDemo')));
 
 /**
  * Deliberately plain. A chunk usually arrives in well under a frame on a warm
@@ -98,6 +100,7 @@ export default function App() {
   // Dev Panel "onlayn" holati uchun: kirgan foydalanuvchi har daqiqada ping yuboradi.
   useOnlineHeartbeat(useAuth(s => s.user?.id));
   return (
+    <PageErrorBoundary>
     <Suspense fallback={<RouteFallback />}>
       <Routes>
         {/* Public */}
@@ -195,5 +198,6 @@ export default function App() {
         <Route path="*" element={<NotFound />} />
       </Routes>
     </Suspense>
+    </PageErrorBoundary>
   );
 }

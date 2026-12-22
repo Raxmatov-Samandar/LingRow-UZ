@@ -132,6 +132,13 @@ export const ru: Translation = {
     billing: 'Оплата',
   },
 
+  pageError: {
+    title: "Страница не открылась",
+    text: "Проверьте интернет и обновите страницу.",
+    reload: "Обновить",
+    home: "Главная",
+  },
+
   appPage: {
     badge: "Приложение для Android · в Google Play",
     title: 'LingRow теперь в вашем телефоне',

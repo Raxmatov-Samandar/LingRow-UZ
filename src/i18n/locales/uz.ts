@@ -133,6 +133,13 @@ export const uz: Translation = {
     billing: "To'lov",
   },
 
+  pageError: {
+    title: "Sahifa ochilmadi",
+    text: "Internet aloqasini tekshirib, sahifani yangilang.",
+    reload: "Yangilash",
+    home: "Bosh sahifa",
+  },
+
   appPage: {
     badge: "Android ilova · Google Play'da",
     title: "LingRow endi telefoningizda",
