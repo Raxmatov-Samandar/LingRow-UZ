@@ -14,6 +14,7 @@ import type { IeltsSkill, LessonDetail, LessonTrack } from '@/types';
 import { LessonPlayer, type LessonPlayerHandle } from '@/components/lesson/LessonPlayer';
 import { SyncedTranscript } from '@/components/lesson/SyncedTranscript';
 import { LessonQuiz } from '@/components/lesson/LessonQuiz';
+import { findLessonQuiz } from '@/lib/lessonQuiz';
 import './lesson.css';
 
 interface VocabRow {
@@ -91,7 +92,7 @@ const VOCAB_ROWS: VocabRow[] = [
 
 // Shown only in mock mode / when the backend has no lessons yet.
 const DEMO_LESSONS: LessonDetail[] = [
-  { id: 'demo-tobe', title: 'to be: am / is / are', level: 'beginner', kind: 'video', track: 'grammar', mediaUrl: 'https://youtu.be/KmWQJBGJRRc', body: '', orderIndex: 0, isPublished: true, createdAt: '' },
+  { id: 'demo-tobe', title: 'am / is / are', level: 'beginner', kind: 'video', track: 'grammar', blockId: 'beg-01', mediaUrl: 'https://youtu.be/KmWQJBGJRRc', body: '', orderIndex: 0, isPublished: true, createdAt: '' },
   { id: 'demo-greetings', title: 'Greetings in English', level: 'beginner', kind: 'video', track: 'grammar', body: '', orderIndex: 1, isPublished: true, createdAt: '' },
   { id: 'demo-story', title: 'Past tense storytelling', level: 'intermediate', kind: 'video', track: 'grammar', body: '', orderIndex: 2, isPublished: true, createdAt: '' },
   { id: 'demo-listening', title: 'Listening Part 1 — form completion', level: 'intermediate', kind: 'video', track: 'ielts', skill: 'listening', body: '', orderIndex: 3, isPublished: true, createdAt: '' },
@@ -173,6 +174,7 @@ export function Lesson() {
     ?? { id: EMPTY_ID, title: t('lessonPage.empty'), level: userLevel ?? 'beginner', kind: 'video', body: '', orderIndex: 0, isPublished: true, createdAt: '' },
   [routedLesson, sectionLessons, userLevel, t]);
   const isEmpty = activeLesson.id === EMPTY_ID;
+  const lessonQuiz = useMemo(() => findLessonQuiz(activeLesson), [activeLesson]);
   const title = activeLesson.title;
   const filteredLessons = sectionLessons.filter(l => l.title.toLowerCase().includes(query.toLowerCase()));
 
@@ -245,6 +247,10 @@ export function Lesson() {
         </div>
         {/* A real player shows its own picture edge to edge, so the title goes below it. */}
         {activeLesson.mediaUrl && <h1 className="lesson-video-title">{title}</h1>}
+        {lessonQuiz && <button className="lesson-mini-test" onClick={() => { setPhase(4); setQuizOpen(true); }}>
+          <span className="lesson-source-icon lesson-source-icon--gamepad" aria-hidden="true" />
+          <span><strong>{t('ui.lsn.miniTest')}</strong><small>{t('ui.lsn.miniTestHint', { n: lessonQuiz.questions.length })}</small></span>
+        </button>}
         <div className="lesson-filters">
           <div className="lesson-tabs" role="tablist" aria-label={t('lessonPage.sections')}>
             {LESSON_TRACKS.map(item => <button key={item} role="tab" aria-selected={track === item}
@@ -297,7 +303,8 @@ export function Lesson() {
         </section>
       </aside>
     </main>
-    <LessonQuiz open={quizOpen} onClose={() => { setQuizOpen(false); setPhase(3); }} vocab={vocabRows} count={8} title={t('ui.lsn.quizTitle')} />
+    <LessonQuiz open={quizOpen} onClose={() => { setQuizOpen(false); setPhase(3); }} vocab={vocabRows} count={8}
+      title={lessonQuiz ? title : t('ui.lsn.quizTitle')} questions={lessonQuiz?.questions} rule={lessonQuiz?.rule} />
     </div></AppShell>
   </>;
 }

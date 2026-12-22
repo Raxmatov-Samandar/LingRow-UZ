@@ -1,0 +1,369 @@
+# Video darslar mini-testi, A1 va A2. Har darsga 5 savol.
+# Format: savol | to'g'ri javob | xato | xato [| xato]   ("=" — "qaysi gap to'g'ri?")
+# To'g'ri javob doim birinchi; aralashtirish saytda bo'ladi.
+@a1-01-1
+My name ___ Aziz. | is | am | are
+I ___ from Samarkand. | am | is | are
+They ___ students. | are | is | am
+We ___ at school. | are | am | is
+= | She is a teacher. | She a teacher. | She are a teacher.
+@a1-01-2
+I ___ a doctor. I'm a student. | 'm not | isn't | aren't | amn't
+___ they at home? | Are | Is | Am
+Malika ___ at school today. | isn't | aren't | am not
+= | Are you tired? | You tired? | Is you tired?
+Is he your brother? — No, he ___. | isn't | aren't | am not
+@a1-01-3
+___ are you from? — I'm from Bukhara. | Where | What | Who
+___ is your name? — Madina. | What | Where | How old
+___ is that man? — He's my uncle. | Who | Where | How old
+How old ___ you? — I'm twelve. | are | is | have
+= | Where is your school? | Where your school is? | Where your school?
+@a1-02-1
+I have ___ orange. | an | a | two
+She is ___ teacher. | a | an | are
+It takes ___ hour. | an | a | two
+He is a student at ___ university. | a | an | two
+= | It's an old car. | It's a old car. | It's an car old.
+@a1-02-2
+I have three ___. | pens | pen | penes
+There are two ___ in the street. | buses | bus | buss
+We have four ___ in the kitchen. | boxes | boxs | box
+She has two ___. | watches | watchs | watch
+= | I have five books. | I have five book. | I have five bookes.
+@a1-03-1
+I have a phone. ___ phone is new. | My | Your | Her
+Malika is a student. ___ school is big. | Her | His | Their
+Aziz has a brother. ___ brother is ten. | His | Her | My
+We live here. This is ___ house. | our | their | his
+They have a dog. ___ dog is small. | Their | Our | Her
+@a1-03-2
+This is ___ bag. | Aziz's | Aziz | the Aziz
+My ___ name is Dilnoza. | mother's | mother | mothers is
+= | It's my father's car. | It's the car my father. | It's my father car.
+Whose phone is this? — It's ___. | Malika's | Malika | the Malika
+My ___ room is small. | sister's | sister | sister is
+@a1-03-3
+I ___ got two sisters. | have | has | am
+She ___ got a new phone. | has | have | is
+We ___ got a car. | haven't | hasn't | aren't
+___ he got a brother? | Has | Have | Is
+= | They have got a big house. | They has got a big house. | They got have a big house.
+@a1-04-1
+There ___ a table in the room. | is | are | have
+There ___ three chairs in the kitchen. | are | is | has
+___ there a park near here? | Is | Are | Has
+There ___ any shops in my street. | aren't | isn't | haven't
+= | There are two windows. | There is two windows. | Are two windows there is.
+@a1-04-2
+📦🐈 The cat is inside the box. It is ___ the box. | in | on | under
+The book is ___ the table. You can see it on top. | on | in | under
+⚽🛏️ The ball is on the floor, below the bed. It is ___ the bed. | under | on | next to
+The bank is beside the school. It is ___ the school. | next to | under | in
+= | The keys are in my bag. | The keys are in to my bag. | The keys in my bag.
+@a1-05-1
+He ___ football every day. | plays | play | playing
+My sister ___ in a bank. | works | work | working
+I ___ tea in the morning. | drink | drinks | drinking
+Aziz ___ to school by bus. | goes | go | gos
+= | She watches TV. | She watch TV. | She watchs TV.
+@a1-05-2
+🕒 3:00 | It's three o'clock. | It's half past three. | It's quarter past three.
+🕢 7:30 | It's half past seven. | It's half past eight. | It's seven o'clock.
+🕓 4:15 | It's quarter past four. | It's half past four. | It's quarter to four.
+What time ___ it? — It's ten o'clock. | is | are | has
+= | It's half past nine. | It's nine half. | It's half nine past.
+@a1-05-3
+I get up ___ seven o'clock. | at | on | in
+We have English ___ Monday. | on | in | at
+My birthday is ___ May. | in | on | at
+I read books ___ the evening. | in | at | on
+It is dark and quiet ___ night. | at | on | in
+@a1-06-1
+I want three ___. | apples | apple | some apple
+I drink ___ every morning. | milk | a milk | milks
+Can I have a glass of ___? | water | waters | a water
+She eats two pieces of ___. | bread | breads | a bread
+= | I have some rice. | I have two rices. | I have a rice.
+@a1-06-2
+I've got ___ bananas. | some | any | a
+Have you got ___ eggs? | any | a | an
+We haven't got ___ bread. | any | some | a
+There is ___ milk in the fridge. | some | any | a
+= | There aren't any apples. | There aren't some apples. | There aren't an apples.
+@a1-07-1
+👇 I like ___ shoes here. | these | this | that
+👉 Look at ___ car over there! | that | these | this
+👇 ___ shirt here is nice. | This | These | Those
+👉 ___ jeans over there are expensive. | Those | This | That
+= | These bags are new. | This bags are new. | These bag are new.
+@a1-07-2
+How much ___ this hat? | is | are | do
+How much ___ these jeans? | are | is | does
+How much are the shoes? — ___ 50 dollars. | They're | It's | This is
+How much is it? — ___ ten dollars. | It's | They're | These are
+= | How much is the jacket? | How much the jacket is? | How much are the jacket?
+@a1-08-1
+___ left at the bank. | Turn | Turns | Turning
+___ straight on. | Go | You goes | Going
+___ cross here! It's dangerous. | Don't | Not | Doesn't
+= | Open the door, please. | Opens the door, please. | You to open the door, please.
+Please ___ down. | sit | sits | sitting
+@a1-08-2
+Where ___ the station? | is | are | do
+Excuse me, where ___ the shops? | are | is | does
+= | Where is the park? | Where the park is? | Where park the is?
+The café is ___ the bank. They are side by side. | next to | opposite | under
+Where is the school? — It's ___ the park, across the street. | opposite | in | under
+@a1-09-1
+I ___ like coffee. | don't | doesn't | isn't
+She ___ play tennis. | doesn't | don't | isn't
+___ you speak English? | Do | Does | Are
+Does he ___ in Tashkent? | live | lives | living
+= | He doesn't work here. | He doesn't works here. | He don't work here.
+@a1-09-2
+= | I always drink tea. | I drink always tea. | Always I tea drink.
+I don't eat meat. I ___ eat meat. | never | always | often
+He is ___ late. He comes late every day. | always | never | not
+She ___ to school. | often walks | walks often | often walk
+= | We are never late. | We never are late. | We are late never.
+@a1-09-3
+I like ___ books. | reading | read | reads
+She loves ___. | dancing | dance | dances
+They hate ___ up early. | getting | get | gets
+😍 He ___ playing football. It's his favourite game! | loves | hates | doesn't like
+= | Do you like cooking? | Do you like cook? | Do you liking cook?
+@a1-10-1
+She ___ sing very well. | can | cans | is can
+He can ___ English. | speak | speaks | to speak
+I ___ swim. I need help! | can't | can | don't can
+= | My brother can drive. | My brother can drives. | My brother cans drive.
+We ___ play chess. Let's play! | can | can to | are can
+@a1-10-2
+___ you help me, please? | Can | Do can | Are
+= | Can she cook? | Does she can cook? | Can she cooks?
+Can I ___ the window? | open | to open | opens
+Can you swim? — Yes, I ___. | can | do | am
+Can he play the piano? — No, he ___. | can't | doesn't | isn't
+@a1-10-3
+This is Aziz. I know ___. | him | he | his
+Malika is my friend. I like ___. | her | she | him
+We are here! Can you see ___? | us | we | our
+My parents live in Bukhara. I call ___ every day. | them | they | their
+Can you help ___? I can't do this exercise. | me | I | my
+@a1-11-1
+I ___ reading a book now. | am | is | are
+She is ___ dinner. | cooking | cook | cooks
+They ___ playing football in the park. | are | is | am
+What ___ you doing? | are | do | is
+= | He isn't sleeping. | He not sleeping. | He doesn't sleeping.
+@a1-11-2
+I ___ to school every day. | go | am going | going
+Look! It ___. | is raining | rains | rain
+She ___ tennis on Sundays. | plays | is playing | playing
+Be quiet! The baby ___. | is sleeping | sleeps | sleep
+We ___ TV right now. | are watching | watch | watches
+@a1-12-1
+I ___ at home yesterday. | was | were | am
+They ___ at school last Monday. | were | was | are
+She ___ at work yesterday. She was ill. | wasn't | weren't | isn't
+___ you tired last night? | Were | Was | Are
+= | It was cold yesterday. | It were cold yesterday. | It is cold yesterday.
+@a1-12-2
+We ___ football yesterday. | played | play | playing
+She ___ a film last night. | watched | watches | watch
+I ___ my grandmother two days ago. | visited | visit | am visiting
+He ___ in a bank last year. | worked | works | is working
+= | They cleaned the house yesterday. | They clean the house yesterday. | They were clean the house yesterday.
+@a2-01-1
+My father usually ___ at seven. | gets up | is getting up | get up
+Shh! I ___ to the news. | am listening | listen | listens
+She ___ in a hospital. She's a nurse. | works | is work | working
+Take an umbrella. It ___ now. | is raining | rains | rain
+= | What are you doing at the moment? | What do you do at the moment? | What you are doing at the moment?
+@a2-01-2
+I ___ the answer. | know | am knowing | knows
+She ___ a new phone. | wants | is wanting | want
+We ___ some help right now. | need | are needing | needs
+= | Do you like this song? | Are you liking this song? | Does you like this song?
+Quiet, please. I ___ about the problem. | 'm thinking | think | thinks
+@a2-02-1
+We ___ to Khiva last summer. | went | goed | go
+I ___ your brother yesterday. | saw | seed | see
+She ___ pizza for lunch yesterday. | ate | eated | eat
+He ___ me a present on my last birthday. | gave | gived | give
+I ___ my phone on the table an hour ago. | put | putted | puts
+@a2-02-2
+I ___ see him yesterday. | didn't | don't | wasn't
+She didn't ___ to the party. | go | went | goes
+Did you ___ my message? | get | got | getting
+___ they come home late last night? | Did | Were | Do
+= | He didn't eat breakfast. | He didn't ate breakfast. | He not ate breakfast.
+@a2-03-1
+Where ___ you go last weekend? | did | were | do
+What did she ___ at university? | study | studied | studies
+Where ___ you born? | were | did | was
+= | When did they arrive? | When they arrived? | When did they arrived?
+Why ___ he leave early yesterday? | did | was | does
+@a2-03-2
+I met her three years ___. | ago | before | last
+= | He called ten minutes ago. | He called ago ten minutes. | He called before ten minutes.
+We moved here ___. | a year ago | ago a year | before a year
+When did you start school? — Ten years ___. | ago | since | for
+She ___ two days ago. | left | leaves | has left
+@a2-03-3
+Who ___ this window? | broke | did break | did broke
+What ___ last night? | happened | did happen | did happened
+Who ___ the match yesterday? | won | did win | did won
+= | Who told you? | Who did told you? | Who you told?
+Who ___ you call yesterday? — I called my mum. | did | do | were
+@a2-04-1
+How ___ apples do we need? | many | much | lot
+How ___ sugar do you want? | much | many | lots
+There are ___ people here. | a lot of | much | a lot
+We don't have ___ time. | much | many | a lot
+= | How much money have you got? | How many money have you got? | How much moneys have you got?
+@a2-04-2
+I have ___ friends in Tashkent. | a few | a little | a bit
+Add ___ salt. | a little | a few | many
+We need ___ tomatoes for the salad. | a few | a little | much
+Can you wait ___ minutes? | a few | a little | a few of
+= | There is a little milk. | There is a few milk. | There are a little milks.
+@a2-04-3
+There's ___ sugar in my tea. | too much | too many | enough of
+There are ___ cars in the city. | too many | too much | enough of
+We can buy it. We have ___. | enough money | money enough | too many money
+This room isn't ___ for ten people. | big enough | enough big | too much big
+= | I have too many books. | I have too much books. | I have enough of books.
+@a2-05-1
+Tashkent is ___ than Bukhara. | bigger | biger | more big
+This phone is ___ than that one. | more expensive | expensiver | expensive
+My English is ___ than last year. | better | gooder | more good
+A plane is faster ___ a train. | than | that | as
+= | Today is worse than yesterday. | Today is badder than yesterday. | Today is more bad than yesterday.
+@a2-05-2
+I'm as tall ___ my father. | as | than | like
+She is as ___ as her sister. | clever | cleverer | more clever
+Aziz is 170 cm, Bek is 180 cm. Aziz is ___ Bek. | not as tall as | as tall as | taller than
+= | It's as cold as winter. | It's as cold than winter. | It's so cold than winter.
+These two bags both cost $20. This one is ___ that one. | as cheap as | cheaper than | not as cheap as
+@a2-05-3
+An elephant is ___ bigger than a cat. | much | very | too
+$20 → $19. This one is ___ cheaper. | a bit | very | much
+Gold is ___ more expensive than silver. | much | very | too
+= | It's much colder today. | It's very colder today. | It's much cold today than yesterday.
+She feels a bit ___ today. | better | good | best
+@a2-06-1
+It's ___ mountain in the world. | the highest | the higher | highest
+This is the ___ film of the year. | most interesting | interestingest | more interesting
+He is the ___ student in our class. | best | goodest | better
+It was the ___ day of my life! | worst | baddest | worse
+= | She is the youngest in her family. | She is the most young in her family. | She is youngest in her family.
+@a2-06-2
+It's the longest river ___ the world. | in | of | from
+He is the tallest ___ the three brothers. | of | in | from
+She is the best student ___ our class. | in | of | at
+This bag is the cheapest ___ all. | of | in | than
+What is the oldest city ___ Uzbekistan? | in | of | at
+@a2-06-3
+Samarkand is one of the ___ cities in the world. | oldest | older | old
+He is one of the best ___ in our team. | players | player | playing
+= | It's one of the biggest parks. | It's one of the biggest park. | It's one of biggest parks.
+She is one ___ the most famous singers. | of | from | in
+One of my friends ___ in London. | lives | live | living
+@a2-07-1
+I ___ going to visit my grandma. | am | is | will
+She's going to ___ a cake. | make | makes | making
+___ you going to buy that car? | Are | Do | Will
+We ___ going to travel this year. | aren't | don't | won't
+= | He's going to study medicine. | He's going study medicine. | He going to study medicine.
+@a2-07-2
+I ___ Aziz at five tomorrow. We agreed yesterday. | 'm meeting | meets | met
+We ___ to Istanbul on Monday. We have tickets. | 're flying | flying | flew
+What ___ you doing on Saturday evening? | are | do | will
+= | She's having dinner with us tonight. | She having dinner with us tonight. | She's have dinner with us tonight.
+He ___ tomorrow. It's his day off. | isn't working | not working | isn't work
+@a2-08-1
+The phone is ringing. — I ___ it. | 'll answer | answered | 'll to answer
+I promise I ___ tell anyone. | won't | don't | not will
+This bag is heavy. — I'll ___ you. | help | to help | helping
+= | Don't worry, I'll be there. | Don't worry, I'll am there. | Don't worry, I'll to be there.
+I'll ___ you later. Bye! | call | calling | calls
+@a2-08-2
+Look at those black clouds! It ___ rain. | 's going to | will to | going to
+I think people ___ live on Mars one day. | will | are | going to
+He's driving too fast! He ___ crash! | 's going to | will to | goes to
+= | I think she will win. | I think she wills win. | I think she will wins.
+In the future, robots ___ probably do this work. | will | are | going to
+@a2-08-3
+It's hot. ___ I open the window? | Shall | Do | Am
+We're all hungry. ___ we go to a café? | Shall | Are | Did
+Shall I ___ you a tea? | make | to make | making
+= | What shall we do tonight? | What we shall do tonight? | What shall we to do tonight?
+___ carry your bag? — Oh, thank you! | Shall I | Shall you | Do I
+@a2-09-1
+You look tired. You ___ go to bed. | should | shouldn't | should to
+You ___ eat so much fast food. It's bad for you. | shouldn't | should | don't should
+She should ___ a doctor. | see | to see | sees
+= | What should I do? | What I should do? | What do I should do?
+He ___ drink more water. | should | shoulds | should to
+@a2-09-2
+I ___ get up early tomorrow. | have to | has to | had to
+She ___ wear a uniform at school. | has to | have to | having to
+Yesterday I ___ stay at home. | had to | have to | must
+Do you ___ work on Saturdays? | have to | has to | had to
+= | He doesn't have to come. | He doesn't has to come. | He hasn't to come.
+@a2-09-3
+🚭 You ___ smoke here. It's not allowed. | mustn't | don't have to | have to
+Tomorrow is Sunday. I ___ get up early. | don't have to | mustn't | have to
+You ___ use your phone in the exam. It's forbidden. | mustn't | don't have to | should
+It's free. You ___ pay. | don't have to | mustn't | have to
+The food is hot! You ___ touch it. | mustn't | don't have to | must
+@a2-10-1
+I ___ seen this film before. | have | has | am
+She has ___ to London three times. | been | be | was
+We ___ never tried sushi. | have | has | did
+He has ___ five books. | written | wrote | write
+= | They have visited Khiva. | They has visited Khiva. | They have visit Khiva.
+@a2-10-2
+Have you ___ ridden a horse? | ever | never | ago
+I've ___ seen snow. I live in a hot country. | never | ever | yet
+= | She has never flown. | She hasn't never flown. | She never has flew.
+Has he ever ___ a prize? | won | win | wins
+It's the best film I've ___ seen. | ever | never | already
+@a2-10-3
+Where is Aziz? — He's ___ to the shop. He'll be back soon. | gone | been | went
+I've ___ to Khiva twice. It was beautiful. | been | gone | went
+You look brown! Have you ___ to the sea? | been | gone | went
+Malika isn't here. She's ___ home. | gone | been | go
+Hi, I'm back! I've ___ to the market. | been | gone | go
+@a2-11-1
+I ___ to Paris in 2020. | went | have gone | have been
+I ___ to Paris twice in my life. | have been | was | am
+She ___ her keys yesterday. | lost | has lost | loses
+___ you ever eaten sushi? | Have | Did | Do
+= | We met two years ago. | We have met two years ago. | We have meet two years ago.
+@a2-11-2
+I want ___ a pilot. | to be | being | be
+She enjoys ___ with children. | working | to work | work
+We decided ___ at home. | to stay | staying | stay
+He finished ___ the book. | reading | to read | read
+= | They enjoy playing chess. | They enjoy to play chess. | They enjoy play chess.
+@a2-11-3
+I've lived here ___ 2015. | since | for | from
+She has worked here ___ five years. | for | since | ago
+We've been friends ___ we were children. | since | for | during
+He has been ill ___ three days. | for | since | from
+I haven't seen her ___ Monday. | since | for | ago
+@a2-12-1
+I'd like ___ coffee, please. | a | to | having
+I'd like ___ a table, please. | to book | book | booking
+___ you like some tea? | Would | Do | Are
+= | She'd like to see the menu. | She'd like see the menu. | She'd likes to see the menu.
+We ___ like to pay, please. | 'd | 're | 've
+@a2-12-2
+Give the book to ___. | her | she | hers
+Come with ___! | us | we | our
+I wrote ___ a letter. | him | he | his
+= | She called me yesterday. | She called I yesterday. | Her called me yesterday.
+Where are the keys? I can't find ___. | them | they | it

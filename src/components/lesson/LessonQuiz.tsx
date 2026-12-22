@@ -1,6 +1,7 @@
 import { InlineIcon } from '../ui/InlineIcon'
 // =============================================================================
-// LessonQuiz — Kahoot-style vocabulary quiz overlay.
+// LessonQuiz — Kahoot-style quiz overlay: the video lesson's own questions when
+// `questions` is given, otherwise a vocabulary quiz built from `vocab`.
 //
 // Flow:
 //   1. Intro screen (Get ready) → "Start" button
@@ -16,6 +17,7 @@ import { InlineIcon } from '../ui/InlineIcon'
 // page; the host page just toggles `open`.
 // =============================================================================
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useActivity } from '@/store/activity'
 import { useProgress } from '@/store/progress'
@@ -41,18 +43,33 @@ interface Props {
   count?:   number
   /** Title shown on the intro screen. */
   title?:   string
+  /** The lesson's own questions; replaces the vocabulary quiz. */
+  questions?: LessonQuestion[]
+  /** The lesson's rule (Uzbek), shown after a wrong answer. */
+  rule?:    string
+}
+
+export interface LessonQuestion {
+  /** Sentence with a `___` gap; missing = "which sentence is correct?". */
+  q?: string
+  /** Options, the correct one first (shuffled here). */
+  o:  string[]
 }
 
 interface Question {
-  word:    string
+  /** Vocabulary quiz: the English word. */
+  word?:   string
+  /** Lesson quiz: the sentence, or '' for "which sentence is correct?". */
+  text?:   string
   ipa?:    string
-  options: string[]   // 4 options
+  options: string[]   // 3–4 options
   answer:  number     // index of correct option
 }
 
 // ─────────────────────────── Constants ───────────────────────────
 
 const QUESTION_MS  = 18_000          // 18s per question
+const LESSON_QUESTION_MS = 40_000    // sentences take longer to read than single words
 const FEEDBACK_MS  = 1_400           // pause to show right/wrong
 const MAX_POINTS   = 1_000
 
@@ -65,7 +82,8 @@ const KAHOOT_TILES: { bg: string; shape: 'triangle' | 'diamond' | 'circle' | 'sq
 
 // ─────────────────────────── Component ───────────────────────────
 
-export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabulary Quiz' }: Props) {
+export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabulary Quiz', questions: lessonQuestions, rule }: Props) {
+  const questionMs = lessonQuestions ? LESSON_QUESTION_MS : QUESTION_MS
   const { t } = useTranslation()
   const log = useActivity(s => s.log)
   const addXp = useProgress(s => s.addXp)
@@ -85,6 +103,10 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
   // Build questions once per open
   const questions = useMemo<Question[]>(() => {
     if (!open) return []
+    if (lessonQuestions) return lessonQuestions.map(({ q, o }) => {
+      const opts = shuffle([...o])
+      return { text: q ?? '', options: opts, answer: opts.indexOf(o[0]) }
+    })
     const pool = [...vocab]
     shuffle(pool)
     const picked = pool.slice(0, Math.min(count, pool.length))
@@ -101,7 +123,7 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
         answer:  opts.indexOf(v.uz),
       }
     })
-  }, [open, vocab, count])
+  }, [open, vocab, count, lessonQuestions])
 
   // Reset all state when overlay opens / closes
   useEffect(() => {
@@ -121,13 +143,13 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
     startTimeRef.current = performance.now()
     const tick = (now: number) => {
       const elapsed = now - startTimeRef.current
-      const remaining = Math.max(0, QUESTION_MS - elapsed)
+      const remaining = Math.max(0, questionMs - elapsed)
       setMsLeft(remaining)
       if (remaining <= 0) {
         // Timeout — count as wrong
         setPicked(-1) // -1 = timed out
         setStreak(0)
-        advanceRef.current = window.setTimeout(advance, FEEDBACK_MS)
+        if (!rule) advanceRef.current = window.setTimeout(advance, FEEDBACK_MS)
         return
       }
       tickRef.current = requestAnimationFrame(tick)
@@ -147,7 +169,7 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
     const isCorrect = i === q.answer
     if (isCorrect) {
       // Points scale linearly with time remaining
-      const pts = Math.round(MAX_POINTS * 0.5 + MAX_POINTS * 0.5 * (msLeft / QUESTION_MS))
+      const pts = Math.round(MAX_POINTS * 0.5 + MAX_POINTS * 0.5 * (msLeft / questionMs))
       setScore(s => s + pts)
       setCorrectCount(c => c + 1)
       setStreak(s => {
@@ -159,12 +181,13 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
       setStreak(0)
     }
     setPicked(i)
-    advanceRef.current = window.setTimeout(advance, FEEDBACK_MS)
+    // With a rule to read, a wrong answer waits for the "next" button.
+    if (isCorrect || !rule) advanceRef.current = window.setTimeout(advance, FEEDBACK_MS)
   }
 
   function advance() {
     if (qIdx + 1 >= questions.length) {
-      finish()
+      setStage('summary')
     } else {
       setQIdx(i => i + 1)
       setPicked(null)
@@ -172,11 +195,14 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
     }
   }
 
-  function finish() {
-    setStage('summary')
-    log('quiz_submitted', { score, total: questions.length, correct: correctCount })
+  // Logged from an effect: `advance` runs from a timer that still holds the
+  // score from before the last answer.
+  useEffect(() => {
+    if (stage !== 'summary') return
+    const total = questions.length
+    log('quiz_submitted', { lesson: title, score: total ? Math.round((correctCount / total) * 100) : 0, total, correct: correctCount })
     addXp(score)
-  }
+  }, [stage]) // eslint-disable-line react-hooks/exhaustive-deps
 
   function close() {
     onClose()
@@ -184,7 +210,8 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
 
   if (!open) return null
 
-  return (
+  // On <body>: inside the page the bottom tab bar would cover the overlay.
+  return createPortal(
     <AnimatePresence>
       <motion.div
         key="quiz-overlay"
@@ -221,7 +248,7 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
         </button>
 
         {/* Stage */}
-        <div className="absolute inset-0 grid place-items-center px-4">
+        <div className="absolute inset-0 grid grid-cols-1 place-items-center px-4 pt-20 pb-6 overflow-y-auto">
           {stage === 'intro'   && <IntroScreen title={title} count={questions.length} onStart={start} />}
           {stage === 'playing' && questions[qIdx] && (
             <PlayingScreen
@@ -229,10 +256,12 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
               qIdx={qIdx}
               total={questions.length}
               picked={picked}
-              msLeft={msLeft}
+              timerPct={(msLeft / questionMs) * 100}
               score={score}
               streak={streak}
+              rule={rule}
               onAnswer={answer}
+              onNext={advance}
             />
           )}
           {stage === 'summary' && (
@@ -252,7 +281,8 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
           )}
         </div>
       </motion.div>
-    </AnimatePresence>
+    </AnimatePresence>,
+    document.body,
   )
 }
 
@@ -290,19 +320,24 @@ function IntroScreen({ title, count, onStart }: { title: string; count: number; 
 // ─────────────────────────── Playing ───────────────────────────
 
 function PlayingScreen({
-  q, qIdx, total, picked, msLeft, score, streak, onAnswer,
+  q, qIdx, total, picked, timerPct, score, streak, rule, onAnswer, onNext,
 }: {
   q: Question
   qIdx: number
   total: number
   picked: number | null
-  msLeft: number
+  timerPct: number
   score: number
   streak: number
+  rule?: string
   onAnswer: (i: number) => void
+  onNext: () => void
 }) {
   const { t } = useTranslation()
-  const timerPct = (msLeft / QUESTION_MS) * 100
+  const isLesson = q.text !== undefined
+  // After answering, the gap shows the right word ("I ___" + "'m" -> "I'm").
+  const right = q.options[q.answer]
+  const sentence = picked === null || !q.text ? q.text : q.text.replace(/^['—]/.test(right) ? / ?___/ : '___', right === '—' ? '' : right)
 
   return (
     <div className="w-full max-w-3xl flex flex-col gap-6">
@@ -348,17 +383,17 @@ function PlayingScreen({
         className="text-center px-4 py-6 rounded-3xl bg-white/[0.05] backdrop-blur-md border border-white/10"
       >
         <p className="text-xs uppercase tracking-[0.2em] text-slate-400 font-bold mb-2">
-          {t('ui.quiz.ask')}
+          {t(!isLesson ? 'ui.quiz.ask' : q.text?.includes('___') ? 'ui.quiz.askGap' : q.text ? 'ui.quiz.askPick' : 'ui.quiz.askCorrect')}
         </p>
-        <h2 lang="en" className="text-5xl font-extrabold text-white tracking-tight"
+        {(q.word || q.text) && <h2 lang="en" className={`${isLesson ? 'text-2xl sm:text-3xl leading-snug' : 'text-5xl'} font-extrabold text-white tracking-tight`}
             style={{ textShadow: '0 4px 30px rgba(120,180,255,0.5)' }}>
-          {q.word}
-        </h2>
+          {q.word ?? sentence}
+        </h2>}
         {q.ipa && <p className="mt-2 text-cosmic-mint text-sm italic">{q.ipa}</p>}
       </motion.div>
 
       {/* Answer tiles */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+      <div className={`grid grid-cols-1 gap-3 ${isLesson && !q.text ? '' : q.options.length === 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
         {q.options.map((opt, i) => {
           const tile = KAHOOT_TILES[i]
           const isPicked = picked === i
@@ -389,7 +424,7 @@ function PlayingScreen({
                 <span className="w-9 h-9 grid place-items-center bg-white/15 rounded-lg shrink-0">
                   <Shape kind={tile.shape} />
                 </span>
-                <span lang={getLang() === 'ru' ? 'ru' : 'uz'} className="flex-1 leading-snug">{opt}</span>
+                <span lang={isLesson ? 'en' : getLang() === 'ru' ? 'ru' : 'uz'} className="flex-1 leading-snug">{opt}</span>
                 {isCorrect && <span className="text-2xl">✓</span>}
                 {isWrong   && <span className="text-2xl">✕</span>}
               </div>
@@ -409,6 +444,13 @@ function PlayingScreen({
           className={`text-center font-extrabold text-2xl ${picked === q.answer ? 'text-cosmic-mint' : 'text-rose-300'}`}
         >
           <InlineIcon>{picked === -1 ? `⌛ ${t('ui.quiz.timeUp')}` : picked === q.answer ? `🎉 ${t('ui.quiz.correct')}` : `😞 ${t('ui.quiz.wrong')}`}</InlineIcon>
+          {rule && picked !== q.answer && <div className="mt-4 flex flex-col items-center gap-4">
+            <p lang="uz" className="max-w-xl text-base font-medium leading-relaxed text-slate-200">{rule}</p>
+            <button autoFocus onClick={onNext} className="px-8 py-3 rounded-2xl text-base font-bold text-slate-900 transition active:scale-95"
+                    style={{ background: 'linear-gradient(135deg, #7ef7d3, #4fd6a6)' }}>
+              {t('common.next')}
+            </button>
+          </div>}
         </motion.div>
       )}
     </div>

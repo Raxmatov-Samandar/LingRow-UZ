@@ -97,3 +97,7 @@
 .lesson-level-chip { margin-left:auto; font-size:12px; color:#c6c8e3; padding:5px 12px; border-radius:999px; border:1px solid #9da9f055; }
 .lesson-empty-hint { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); margin:0; padding:10px 16px; border-radius:14px; background:#07112799; color:#e6e9ff; font-size:14px; text-align:center; }
 @media(max-width:850px) { .lesson-level-chip { margin-left:0; } .lesson-skills { overflow-x:auto; max-width:100%; } }
+/* Mini-test on the video's own topic, right under its title. */
+.lesson-mini-test { display:flex; align-items:center; gap:14px; width:100%; padding:12px 18px; border:1px solid #54ffe266; border-radius:18px; background:linear-gradient(100deg,#1df4b426,#36d4ff1f); color:#fff; text-align:left; cursor:pointer; transition:background .2s,transform .15s; }
+.lesson-mini-test:hover { background:linear-gradient(100deg,#1df4b440,#36d4ff33); }.lesson-mini-test:active { transform:scale(.99); }
+.lesson-mini-test strong { display:block; font-size:16px; }.lesson-mini-test small { font-size:13px; color:#d6dbf5; }
