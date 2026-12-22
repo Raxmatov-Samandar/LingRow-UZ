@@ -32,17 +32,31 @@ function Reader({ words }: {words:string[]}) {
     const timer = setTimeout(() => setGreeting(false), 1800);
     return () => clearTimeout(timer);
   }, [greeting]);
-  return <button className="lr-reader" data-greeting={greeting}
-    onClick={() => setGreeting(true)} aria-label={words[0]}
+  return <div className="lr-reader" data-greeting={greeting}
+
     onPointerMove={event => {
       if (event.pointerType !== 'mouse') return;
       const bounds = event.currentTarget.getBoundingClientRect();
       const x = (event.clientX - bounds.left) / bounds.width - .5;
-      event.currentTarget.style.setProperty('--lean', (x * 10) + 'deg');
+      event.currentTarget.style.setProperty('--lean', (x * 3) + 'deg');
     }}
     onPointerLeave={event => event.currentTarget.style.removeProperty('--lean')}>
     <svg className="lr-original" viewBox="0 0 220 302" aria-hidden="true">
-      <image href="/mascot-card.png" width="220" height="302"/>
+      <defs>
+        <clipPath id="reader-cover">
+          <path d="M0 0H220V161H197L199 209Q200 225 184 227V302H0Z"/>
+        </clipPath>
+        <linearGradient id="reader-arm" x2="0" y2="1">
+          <stop stopColor="#f3a039"/><stop offset=".42" stopColor="#ae500d"/><stop offset="1" stopColor="#642206"/>
+        </linearGradient>
+        <radialGradient id="reader-palm" cx=".55" cy=".2" r=".8">
+          <stop stopColor="#ffb34a"/><stop offset=".56" stopColor="#cf6613"/><stop offset="1" stopColor="#823006"/>
+        </radialGradient>
+      </defs>
+      <path d="M190 179Q216 212 240 177" fill="none" stroke="url(#reader-arm)" strokeWidth="17" strokeLinecap="round"/>
+      <path fill="url(#reader-palm)" d="M229 181Q227 173 223 167C220 159 230 156 236 166L240 170Q253 173 267 161C276 155 280 164 274 171Q263 188 242 187Q234 187 229 181Z"/>
+      <path d="M245 176Q264 175 275 162" fill="none" stroke="#ffbf66" strokeWidth="2" opacity=".65"/>
+      <image href="/mascot-card.png" width="220" height="302" clipPath="url(#reader-cover)"/>
       <g className="lr-blink">
         <ellipse cx="82" cy="136" rx="20" ry="22" fill="#e1ce26"/>
         <ellipse cx="142" cy="135" rx="21" ry="23" fill="#d8cb1d"/>
@@ -50,8 +64,18 @@ function Reader({ words }: {words:string[]}) {
       </g>
     </svg>
     <img className="lr-cheer" src="/mascot-cheer.png" alt=""/>
+    <button className="lr-greet" onClick={() => setGreeting(true)} aria-label={words[0]}>
     <span aria-live="polite"><Hand size={19} />{greeting ? words[6] : words[0]}</span>
-  </button>;
+    </button>
+    {!greeting && !isNativeApp() && <a className="lr-play" href={PLAY_URL} target="_blank" rel="noopener noreferrer" aria-label="LingRow — Google Play" title="LingRow — Google Play">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path fill="#4285f4" d="M8 4Q6 5 6 8V40Q6 43 8 44L29 24Z"/>
+        <path fill="#34a853" d="M8 4Q10 2 14 4L35 16L27 25Z"/>
+        <path fill="#ea4335" d="M8 44Q10 46 14 44L35 32L27 23Z"/>
+        <path fill="#fbbc04" d="M27 24L35 16L44 21Q48 24 44 27L35 32Z"/>
+      </svg>
+    </a>}
+  </div>;
 }
 
 const questions = [
@@ -157,7 +181,7 @@ export function Landing() {
               <a href="#mini-quiz"><Gamepad2 size={22}/>{words[1]}</a>
             </div>
             {!isNativeApp() && <a className="lr-android" href={PLAY_URL} target="_blank" rel="noopener">
-              <Smartphone size={17}/>{t('landing.appLink')}
+              <Smartphone size={30}/><span><small>{t('landing.appHint')}</small>{t('landing.appLink')}</span>
             </a>}
           </div>
           <div className="lr-scene">

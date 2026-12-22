@@ -124,6 +124,26 @@ export const auth = {
     return res;
   },
 
+  /** Emails a link to /reset-password. */
+  async resetPassword(email: string) {
+    if (useMock) return wait();
+    const { error } = await supabase!.auth.resetPasswordForEmail(email, { redirectTo: 'https://www.ling-row.uz/reset-password' });
+    if (error) throw error;
+  },
+
+  async hasSession(): Promise<boolean> {
+    if (useMock) { await wait(); return true; }
+    return !!(await supabase!.auth.getSession()).data.session;
+  },
+
+  /** Saves the new password and signs out, so the person logs in with it. */
+  async setPassword(password: string) {
+    if (useMock) return wait();
+    const { error } = await supabase!.auth.updateUser({ password });
+    if (error) throw error;
+    await supabase!.auth.signOut();
+  },
+
   async signOut() { if (!useMock && supabase) await supabase.auth.signOut(); },
 
   /** Onboarding answers saved on the profile, or null if never saved. */

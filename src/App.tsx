@@ -13,6 +13,8 @@ import { Landing }   from '@/pages/Landing';
 import { ValleyAuthLayout } from '@/components/login/ValleyAuthLayout';
 import { Login }     from '@/pages/Login';
 import { Register }  from '@/pages/Register';
+import { ForgotPassword } from '@/pages/ForgotPassword';
+import { ResetPassword }  from '@/pages/ResetPassword';
 import { NotFound }  from '@/pages/NotFound';
 
 /**
@@ -108,6 +110,8 @@ export default function App() {
         <Route element={<ValleyAuthLayout />}>
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
+          <Route path="/forgot-password" element={<ForgotPassword />} />
+          <Route path="/reset-password" element={<ResetPassword />} />
         </Route>
         <Route path="/demo/sign-in" element={<GlassSignInDemo />} />
         <Route path="/concept"   element={<MobileConceptIOS />} />

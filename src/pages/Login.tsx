@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { useState } from 'react';
-import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '@/store/auth';
 import { PasswordField } from '@/components/login/PasswordField';
 
@@ -9,7 +9,8 @@ export function Login() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
-  const [message, setMessage] = useState('');
+  const { state } = useLocation();
+  const [message, setMessage] = useState(state?.passwordChanged ? t('ui.auth.passwordChanged') : '');
   const { signIn, setRole } = useAuth();
   const navigate = useNavigate();
   // ?next=/r/<id> — fikr sahifasidan izoh yozish uchun kelganlar o'sha sahifaga qaytadi.
@@ -24,7 +25,10 @@ export function Login() {
       setRole(user.role);
       navigate(safeNext ?? (user.role === 'parent' ? '/parent' : user.role === 'dtm' ? '/dtm/home' : '/home'));
     } catch (error: unknown) {
-      setMessage(error instanceof Error ? error.message : t('ui.auth.tryAgain'));
+      const code = (error as { code?: string }).code;
+      setMessage(code === 'invalid_credentials' ? t('ui.auth.badLogin')
+        : code === 'email_not_confirmed' ? t('ui.auth.notConfirmed')
+        : error instanceof Error ? error.message : t('ui.auth.tryAgain'));
     } finally { setLoading(false); }
   }
 
@@ -35,6 +39,7 @@ export function Login() {
             <label className="valley-field"><span className="sr-only">Email</span><input id="valley-email" type="email" placeholder="Email" autoComplete="email" value={email} onChange={e => setEmail(e.target.value)} required /></label>
             <PasswordField placeholder={t('ui.auth.password')} autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required />
             {message && <p className="valley-message" role="status">{message}</p>}
+            <Link className="valley-forgot" to="/forgot-password" state={{ email }}>{t('ui.auth.forgot')}</Link>
             <button className="valley-submit" disabled={loading}>{loading ? t('ui.auth.signingIn') : t('ui.auth.signIn')}</button>
           </form>
           <div className="valley-divider"><span />{t('ui.auth.or')}<span /></div>
