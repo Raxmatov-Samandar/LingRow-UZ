@@ -1164,12 +1164,16 @@ function LessonBlockEditor({ lesson, onSaved, onError }: {
   const { t } = useTranslation()
   const [value, setValue] = useState(lesson.blockId ?? '')
   const [saving, setSaving] = useState(false)
-  const changed = (normalizeBlockId(value) ?? '') !== (lesson.blockId ?? '')
+  const [order, setOrder] = useState(String(lesson.orderIndex))
+  const blockChanged = (normalizeBlockId(value) ?? '') !== (lesson.blockId ?? '')
+  const orderChanged = /^\d+$/.test(order) && Number(order) !== lesson.orderIndex
+  const changed = blockChanged || orderChanged
 
   async function save() {
     setSaving(true)
     try {
-      await admin.setLessonBlock(lesson.id, normalizeBlockId(value) ?? '')
+      if (blockChanged) await admin.setLessonBlock(lesson.id, normalizeBlockId(value) ?? '')
+      if (orderChanged) await admin.setLessonOrder(lesson.id, Number(order))
       onSaved()
     } catch (e) {
       onError(e instanceof Error ? e.message : String(e))
@@ -1183,6 +1187,11 @@ function LessonBlockEditor({ lesson, onSaved, onError }: {
       <span className="text-[10px] text-slate-400 shrink-0">{t('dev.lessons.blockId')}:</span>
       <input className="input-glass !py-1 !text-xs w-24" value={value} placeholder="beg-01"
              onChange={e => setValue(e.target.value)} />
+      <label className="flex items-center gap-2 text-[10px] text-slate-400 shrink-0">
+        {t('dev.lessons.order')}:
+        <input type="number" min={0} className="input-glass !py-1 !text-xs w-20" value={order}
+               onChange={e => setOrder(e.target.value)} />
+      </label>
       {changed && (
         <button onClick={save} disabled={saving} className="btn-mint !py-1 !px-2.5 text-[11px] disabled:opacity-40">
           {saving ? '…' : t('dev.lessons.blockSave')}

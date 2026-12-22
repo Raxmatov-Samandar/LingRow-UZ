@@ -398,6 +398,17 @@ function mapCambridgeBookRow(r: {
   };
 }
 
+/** Block lessons are numbered block * 100 + position ("beg-03" → 301, 302…),
+ *  so a new one lands at the end of its block. Others keep the default 0. */
+async function nextLessonOrder(blockId?: string): Promise<number> {
+  const blockNo = Number(blockId?.match(/-(\d+)$/)?.[1] ?? 0);
+  if (!blockNo) return 0;
+  const { data, error } = await supabase!.from('lessons').select('order_index')
+    .eq('content->>blockId', blockId!).order('order_index', { ascending: false }).limit(1);
+  if (error) throw error;
+  return Math.max(data?.[0]?.order_index ?? 0, blockNo * 100) + 1;
+}
+
 function mapLessonRow(r: {
   id: string; title: string; level: string; type: string; description: string | null;
   order_index: number; duration_min: number | null;
@@ -774,10 +785,12 @@ export const admin = {
     track?: LessonTrack; skill?: IeltsSkill;
   }): Promise<LessonDetail> {
     if (useMock) throw new Error('Dars nashr qilish faqat real backend rejimida ishlaydi (mock rejimda emas).');
+    const orderIndex = await nextLessonOrder(input.blockId);
     const { data, error } = await supabase!.from('lessons').insert({
       title: input.title, level: input.level, type: input.kind,
       description: input.description ?? null,
       duration_min: input.durationMin ?? null,
+      order_index: orderIndex,
       content: {
         body: input.body, mediaUrl: input.mediaUrl, cues: input.cues, blockId: input.blockId,
         track: input.track, skill: input.track === 'ielts' ? input.skill : undefined,
@@ -796,6 +809,13 @@ export const admin = {
     if (readErr) throw readErr;
     const content = { ...(data?.content ?? {}), cues };
     const { error } = await supabase!.from('lessons').update({ content }).eq('id', id);
+    if (error) throw error;
+  },
+
+  /** Position in the lesson lists (site and app sort by it, smallest first). */
+  async setLessonOrder(id: string, orderIndex: number): Promise<void> {
+    if (useMock) throw new Error('Faqat real backend rejimida ishlaydi.');
+    const { error } = await supabase!.from('lessons').update({ order_index: orderIndex }).eq('id', id);
     if (error) throw error;
   },
 

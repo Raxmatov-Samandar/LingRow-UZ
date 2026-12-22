@@ -1393,6 +1393,7 @@ export const en = {
       track: 'Section',
       skill: 'IELTS skill',
       blockSave: 'Save',
+      order: 'Order',
       save: 'Publish',
       noneYet: 'No lessons yet — create your first.',
     },

@@ -234,7 +234,7 @@ export function Lesson() {
         <div className={`lesson-video ${activeLesson.mediaUrl ? 'lesson-video-real' : ''}`}>
           {activeLesson.mediaUrl ? <LessonPlayer ref={playerRef} url={activeLesson.mediaUrl} onTime={setCurrentTime} onSyncableChange={setSyncable} onPlayingChange={setPlaying} />
             : <img className="lesson-video-poster" src="/images/lesson/reading-poster.png" alt={t('ui.quiz.posterAlt')} />}
-          <div className="lesson-video-heading"><span>{t('ui.lsn.video')}</span><h1>{title}</h1></div>
+          {!activeLesson.mediaUrl && <div className="lesson-video-heading"><span>{t('ui.lsn.video')}</span><h1>{title}</h1></div>}
           {isEmpty && <p className="lesson-empty-hint">{t('lessonPage.emptyHint')}</p>}
           {!activeLesson.mediaUrl && !isEmpty && <>
             <button className="lesson-play" onClick={toggleDemo} aria-label={playing ? t('ui.lsn.pauseDemo') : t('ui.lsn.playDemo')}>
@@ -243,6 +243,8 @@ export function Lesson() {
             <div className="lesson-demo-controls"><div className="lesson-demo-track"><span style={{width: `${demoPosition ? demoPosition * 100 : 69}%`}} /></div><span>Demo</span></div>
           </>}
         </div>
+        {/* A real player shows its own picture edge to edge, so the title goes below it. */}
+        {activeLesson.mediaUrl && <h1 className="lesson-video-title">{title}</h1>}
         <div className="lesson-filters">
           <div className="lesson-tabs" role="tablist" aria-label={t('lessonPage.sections')}>
             {LESSON_TRACKS.map(item => <button key={item} role="tab" aria-selected={track === item}

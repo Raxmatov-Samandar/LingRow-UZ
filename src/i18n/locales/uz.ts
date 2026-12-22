@@ -1373,6 +1373,7 @@ export const uz: Translation = {
       track: "Bo'lim",
       skill: "IELTS ko'nikmasi",
       blockSave: 'Saqlash',
+      order: 'Tartib',
       save: 'Nashr etish',
       noneYet: "Hali darslar yo'q — birinchisini yarating.",
     },
