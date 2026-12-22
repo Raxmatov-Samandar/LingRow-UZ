@@ -13,6 +13,9 @@ export const EMAIL_SUPPORT = 'lingrowsupport@gmail.com'
 /** Legal — privacy policy, terms of service, DMCA, account deletion. */
 export const EMAIL_LEGAL = 'legallingrow@gmail.com'
 
+/** Android app on Google Play. */
+export const PLAY_URL = 'https://play.google.com/store/apps/details?id=uz.lingrow.app'
+
 export const BRAND_NAME = 'LingRow'
 export const BRAND_DOMAIN = 'lingrow.uz'
 export const COPYRIGHT_YEAR_START = 2026

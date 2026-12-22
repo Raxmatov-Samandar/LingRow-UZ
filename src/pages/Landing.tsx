@@ -1,6 +1,7 @@
 import { StudentReviews } from './StudentReviews';
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { PLAY_URL } from '@/lib/contacts';
 import { useTranslation } from 'react-i18next';
 import { Headset, Mail, ShieldCheck, Smartphone, ArrowRight, Dna, UsersRound, Sparkles } from 'lucide-react';
 import '@fontsource-variable/nunito/index.css';
@@ -155,9 +156,9 @@ export function Landing() {
               <Link to="/register">{t('landing.getStarted')} <ArrowRight size={20}/></Link>
               <a href="#mini-quiz"><Gamepad2 size={22}/>{words[1]}</a>
             </div>
-            {!isNativeApp() && <Link className="lr-android" to="/app">
+            {!isNativeApp() && <a className="lr-android" href={PLAY_URL} target="_blank" rel="noopener">
               <Smartphone size={17}/>{t('landing.appLink')}
-            </Link>}
+            </a>}
           </div>
           <div className="lr-scene">
             <div className="lr-lights" aria-hidden>{Array.from({length:22},(_,i)=><i key={i} style={{left:(50+i*17%49)+'%',top:(15+i*31%62)+'%',animationDelay:-i*.42+'s'}}/>)}</div>

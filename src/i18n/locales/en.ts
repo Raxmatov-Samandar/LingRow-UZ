@@ -135,48 +135,30 @@ export const en = {
   },
 
   // ──────────────── Landing page ────────────────
-  waitlist: {
-    badge: 'Android app · in testing',
+  appPage: {
+    badge: "Android app · on Google Play",
     title: 'LingRow, now on your phone',
-    sub: 'The app is in closed testing on Google Play. Leave your email and we will write to you on launch day. If you like, you can start now as a tester.',
+    sub: "The app is open to everyone on Google Play. Install it for free, log in with your website account and carry on.",
     features: {
       lessons: '52 blocks from A1 to C1: grammar, words and a test',
       words: '6,000+ words with Uzbek and Russian translations, audio and examples',
       ai: 'AI grades your IELTS Writing and Speaking',
     },
     bonus: {
-      title: 'A bonus for the first 100 people',
+      title: "A bonus for people who signed up early",
       badge: 'A permanent Founding Member badge in the app',
       premium: 'When Premium launches, badge holders get 1 month free',
-      note: 'To get the badge, log in to the app with the same email you enter here.',
+      note: "To get the badge, log in to the app with the email you gave on the waitlist. The bonus goes to the first 100 people who signed up.",
     },
     shots: { level: 'Elementary level blocks in the app', home: 'App home screen', quiz: 'Word quiz in the app' },
-    form: {
-      title: 'Join the waitlist',
-      name: 'Your name',
-      email: 'Email',
-      goal: 'Your goal',
-      test: 'I want to try it now',
-      testHint: 'You need an Android phone and the Gmail address you use in the Play Store. There is no iPhone version yet.',
-      agree: 'I am over 13 and agree to get emails about the app.',
-      privacy: 'Privacy Policy',
-      submit: 'Join the waitlist',
-      sending: 'Sending…',
+    get: {
+      title: "Install the app",
+      text: "The Play Store has other apps with similar names. This button opens the LingRow page directly.",
+      button: "Get it on Google Play",
+      free: "Free. For Android phones.",
+      iphone: "There is no iPhone version yet, but the website works on phones too.",
     },
-    goals: { ielts: 'IELTS', dtm: 'DTM', general: 'General' },
-    errors: {
-      name: 'Enter your name.',
-      email: 'Check your email address, it has a mistake.',
-      agree: 'Tick the consent box to continue.',
-      server: 'We could not send it. Check your internet and try again shortly.',
-    },
-    done: {
-      title: 'You are on the list',
-      test: 'Once we add you to the testers, we will email you the Google Play link.',
-      wait: 'We will email you when the app opens to everyone.',
-      bonus: 'If you are among the first 100, the Founding Member badge appears when you log in to the app with this email.',
-    },
-    siteOpen: 'Do not want to wait? The website is already open.',
+    siteOpen: "Want to start without installing?",
     siteLink: 'Start on the website',
   },
 
@@ -184,7 +166,7 @@ export const en = {
     tagline: 'Learn English. Master IELTS. Pass DTM.',
     sub: 'The first AI-powered language platform built for Uzbekistan — with parental controls, authentic Cambridge tests, and personalized AI feedback.',
     getStarted: 'Get Started',
-    appLink: "Android app: join the waitlist",
+    appLink: "Android app: get it on Google Play",
     createAccount: 'Create Account',
     stats: {
       ieltsSkills: 'IELTS skills with AI feedback',
