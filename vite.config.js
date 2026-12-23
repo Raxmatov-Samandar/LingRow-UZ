@@ -32,13 +32,13 @@ var pages = function () { return __spreadArray(__spreadArray([], Object.entries(
     var p = seo.levelTest[lang];
     return __spreadArray([
         { path: p.path, lang: lang, title: p.title, description: p.description, image: "/og/daraja-".concat(lang, ".jpg"), canonical: p.path, alternates: alternates }
-    ], seo.levels.map(function (level) { return ({ path: "".concat(p.path, "/").concat(level), lang: lang, title: p.shareTitle.replace('{level}', level.toUpperCase()), description: p.shareDescription, image: "/og/daraja-".concat(level, "-").concat(lang, ".jpg"), canonical: p.path }); }), true);
+    ], seo.levels.map(function (level) { return ({ path: "".concat(p.path, "/").concat(level), lang: lang, title: p.shareTitle.replace('{level}', level.toUpperCase()), description: p.shareDescription, image: "/og/daraja-".concat(level, "-").concat(lang, ".jpg") }); }), true);
 }), true); };
 var esc = function (s) { return s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); };
 function render(html, p) {
     var _a;
     var url = seo.site + p.path, tags = __spreadArray(__spreadArray(__spreadArray([
-        "<link rel=\"canonical\" href=\"".concat(seo.site).concat(p.canonical, "\" />")
+        p.canonical ? "<link rel=\"canonical\" href=\"".concat(seo.site).concat(p.canonical, "\" />") : '<meta name="robots" content="noindex" />'
     ], ((_a = p.alternates) !== null && _a !== void 0 ? _a : []).map(function (_a) {
         var l = _a[0], path = _a[1];
         return "<link rel=\"alternate\" hreflang=\"".concat(l, "\" href=\"").concat(seo.site).concat(path, "\" />");
