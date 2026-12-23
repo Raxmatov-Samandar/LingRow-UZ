@@ -15,7 +15,7 @@
 import { corsHeaders, jsonResponse, preflight, serverError } from '../_shared/cors.ts';
 import { getCallerUser, serviceClient }         from '../_shared/supabase.ts';
 import { chat, extractJson }                    from '../_shared/anthropic.ts';
-import { underAiQuota }                         from '../_shared/rateLimit.ts';
+import { limitResponse, returnAiUse, takeAiUse }                         from '../_shared/rateLimit.ts';
 import { cleanResult, ML_SCHEMA, speakingPrompt, type MlResult } from '../_shared/multilevel.ts';
 
 const STT_API = 'https://api.openai.com/v1/audio/transcriptions';
@@ -64,14 +64,12 @@ async function transcribe(audio: Blob): Promise<string> {
 
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return preflight();
+  let giveBack = async () => {};
   try {
     const user = await getCallerUser(req);
     if (!user) return jsonResponse({ error: 'unauthorized' }, { status: 401 });
 
     const sb = serviceClient();
-    if (!(await underAiQuota(sb, user.id))) {
-      return jsonResponse({ error: 'Daily AI usage limit reached — try again tomorrow' }, { status: 429 });
-    }
 
     const fd = await req.formData();
     const audio  = fd.get('audio')  as File | null;
@@ -83,6 +81,10 @@ Deno.serve(async (req) => {
     if (audio.size > 10 * 1024 * 1024) {
       return jsonResponse({ error: 'audio too large (max 10MB)' }, { status: 400 });
     }
+
+    const use = await takeAiUse(sb, user.id, 'check', fd.get('group'));
+    if (!use.ok) return limitResponse(req, 'check', use);
+    giveBack = () => returnAiUse(sb, user.id, 'check', use, fd.get('group'));
 
     // 1) Upload to Storage
     const path = `${user.id}/${crypto.randomUUID()}.webm`;
@@ -126,6 +128,7 @@ Deno.serve(async (req) => {
 
     return jsonResponse({ ...score, transcript }, { headers: corsHeaders });
   } catch (e) {
+    await giveBack().catch(() => {});
     return serverError(e);
   }
 });

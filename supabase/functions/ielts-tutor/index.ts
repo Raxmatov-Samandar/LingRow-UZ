@@ -7,7 +7,7 @@
 import { corsHeaders, jsonResponse, preflight, serverError } from '../_shared/cors.ts';
 import { getCallerUser, serviceClient }         from '../_shared/supabase.ts';
 import { chat, type AiMessage }                 from '../_shared/anthropic.ts';
-import { underAiQuota }                         from '../_shared/rateLimit.ts';
+import { limitResponse, returnAiUse, takeAiUse }                         from '../_shared/rateLimit.ts';
 
 const SYSTEM = `You are **Tilmo** — the world's most charismatic IELTS instructor and a genuinely fun person to talk to.
 
@@ -92,19 +92,21 @@ const SECTION_HINT: Record<string, string> = {
 
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return preflight();
+  let giveBack = async () => {};
   try {
     const user = await getCallerUser(req);
     if (!user) return jsonResponse({ error: 'unauthorized' }, { status: 401 });
 
     const sb = serviceClient();
-    if (!(await underAiQuota(sb, user.id))) {
-      return jsonResponse({ error: 'Daily AI usage limit reached — try again tomorrow' }, { status: 429 });
-    }
 
     const { messages, section } = await req.json();
     if (!Array.isArray(messages) || messages.length === 0) {
       return jsonResponse({ error: 'messages required' }, { status: 400 });
     }
+
+    const use = await takeAiUse(sb, user.id, 'chat');
+    if (!use.ok) return limitResponse(req, 'chat', use);
+    giveBack = () => returnAiUse(sb, user.id, 'chat', use);
 
     const system = section && SECTION_HINT[section]
       ? `${SYSTEM}\n\n# CURRENT SECTION FOCUS\n${SECTION_HINT[section]}`
@@ -132,6 +134,7 @@ Deno.serve(async (req) => {
 
     return jsonResponse({ reply: text, model: raw.model }, { headers: corsHeaders });
   } catch (e) {
+    await giveBack().catch(() => {});
     return serverError(e);
   }
 });

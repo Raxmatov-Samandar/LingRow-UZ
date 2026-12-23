@@ -11,7 +11,8 @@ import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { MetricRing } from '@/components/ui/MetricRing';
-import { learning } from '@/lib/api';
+import { DailyLimit, learning } from '@/lib/api';
+import { AiLimit } from '@/components/ui/AiLimit';
 import { useActivity } from '@/store/activity';
 import { useSteps } from '@/store/steps';
 import type { WritingTest } from '@/data/writing/cambridge18-test1';
@@ -70,12 +71,21 @@ function WritingTestView({ test: WRITING_TEST, picker }: { test: WritingTest; pi
     setTimeLeft(WRITING_TEST.durationMin * 60);
   }
 
+  const [failed, setFailed] = useState<DailyLimit | 'down' | null>(null);
   const wordCount = useMemo(() => state.text.trim().split(/\s+/).filter(Boolean).length, [state.text]);
   const meetsMin  = wordCount >= task.minWords;
 
   async function submit() {
     setState({ ...state, loading: true });
-    const r = await learning.gradeWriting(state.text, task.prompt);
+    setFailed(null);
+    let r: Awaited<ReturnType<typeof learning.gradeWriting>>;
+    try {
+      r = await learning.gradeWriting(state.text, task.prompt);
+    } catch (e) {
+      setFailed(e instanceof DailyLimit ? e : 'down');   // the text stays in the editor
+      setState({ ...state, loading: false });
+      return;
+    }
     const band = +(4.5 + (r.score / 100) * 4.5).toFixed(1);
     log('writing_submitted', { task: task.taskNum, score: r.score, band, words: wordCount });
     saveStep(`ielts:writing:${WRITING_TEST.id}:${task.taskNum}`, Math.min(100, Math.max(0, Math.round(r.score))), 100);
@@ -178,6 +188,7 @@ function WritingTestView({ test: WRITING_TEST, picker }: { test: WritingTest; pi
               className="flex-1 min-h-[220px] bg-transparent border-0 outline-none resize-none text-[15px] leading-7 px-2"
             />
 
+            {failed && (failed === 'down' ? <p role="alert" className="text-sm font-semibold text-rose-700">{t('cert.aiError')}</p> : <AiLimit limit={failed} paper />)}
             <div className="flex justify-end">
               <button onClick={submit}
                       disabled={state.loading || state.submitted || !state.text.trim()}

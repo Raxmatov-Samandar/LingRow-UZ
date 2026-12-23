@@ -20,7 +20,8 @@ import { TalkCard } from '@/components/speaking/TalkCard';
 import { useSpace } from '@/components/speaking/useSpace';
 import { useTalk, type Talk } from '@/components/speaking/useTalk';
 import { plainQuestion, type Next } from '@/lib/tilmo/reply';
-import { learning } from '@/lib/api';
+import { DailyLimit, learning } from '@/lib/api';
+import { AiLimit } from '@/components/ui/AiLimit';
 import { useActivity } from '@/store/activity';
 import { useSteps } from '@/store/steps';
 import type { SpeakingTest } from '@/data/speaking/test1';
@@ -123,6 +124,7 @@ function SpeakingTestView({ test: SPEAKING_TEST, picker }: { test: SpeakingTest;
   const [feedback, setFeedback] = useState<Record<Part, PartFeedback | null>>({ 1: null, 2: null, 3: null });
   const [loading,  setLoading]  = useState(false);
   const [aiDown, setAiDown] = useState(false);
+  const [limit, setLimit] = useState<DailyLimit | null>(null);
   const latest = useRef(0);
   const talk = useTalk();
   const { clear } = talk;
@@ -136,13 +138,14 @@ function SpeakingTestView({ test: SPEAKING_TEST, picker }: { test: SpeakingTest;
     let r: PartFeedback;
     try {
       r = await learning.gradeSpeaking(audio, target);
-    } catch {
-      aiRestUntil = Date.now() + AI_REST;
-      setAiDown(true);
+    } catch (e) {
+      if (e instanceof DailyLimit) setLimit(e);
+      else { aiRestUntil = Date.now() + AI_REST; setAiDown(true); }
       if (id === latest.current) setLoading(false);
       return null;
     }
     setAiDown(false);
+    setLimit(null);
     const band = +((r.accuracy + r.fluency + r.pronunciation) / 300 * 9).toFixed(1);
     log('speaking_practiced', { part, band, ...r });
     saveStep(`ielts:speaking:${SPEAKING_TEST.id}:${part}`, Math.min(100, Math.max(0, Math.round((r.accuracy + r.fluency + r.pronunciation) / 3))), 100);
@@ -194,8 +197,9 @@ function SpeakingTestView({ test: SPEAKING_TEST, picker }: { test: SpeakingTest;
 
             <TalkCard talk={talk} />
             {loading && <p role="status" className="text-sm text-slate-300">{t('test.analysing')}</p>}
-            {aiDown && !loading && <p className="text-xs text-slate-300">{t('ui.tst.aiDown')}</p>}
-            {feedback[part] ? <FeedbackCard fb={feedback[part]!} /> : !aiDown && !loading && <p className="text-xs text-slate-400">{t('ui.tst.perAxis')}</p>}
+            {limit && !loading && <AiLimit limit={limit} />}
+            {aiDown && !limit && !loading && <p className="text-xs text-slate-300">{t('ui.tst.aiDown')}</p>}
+            {feedback[part] ? <FeedbackCard fb={feedback[part]!} /> : !aiDown && !limit && !loading && <p className="text-xs text-slate-400">{t('ui.tst.perAxis')}</p>}
 
             <div className="glass-soft rounded-2xl p-3 text-[11px] text-slate-400 mt-auto">
               <InlineIcon>{t('ui.tst.micNote')}</InlineIcon>

@@ -4,7 +4,7 @@
 
 export type UserRole = 'student' | 'adult' | 'dtm' | 'parent';
 
-export type Plan = 'kids' | 'teen' | 'ielts' | 'dtm' | 'corporate' | 'family';
+export type Plan = 'free' | 'kids' | 'teen' | 'ielts' | 'dtm' | 'corporate' | 'family';
 
 export interface User {
   id: string;

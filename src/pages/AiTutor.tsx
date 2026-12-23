@@ -14,6 +14,8 @@ import { Cosmos }   from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar }   from '@/components/layout/Topbar';
 import { tutor }    from '@/lib/api';
+import { LIMITS } from '@/lib/plan';
+import { canShowPayments } from '@/lib/platform';
 import { useTutor, type TutorSection } from '@/store/tutor';
 import { useActivity, computeWeeklyStats, summaryForAi as buildSummary } from '@/store/activity';
 
@@ -119,7 +121,7 @@ export function AiTutor() {
     }
   }
 
-  const last = messages[messages.length - 1];
+  const last = messages[messages.length - 1], limit = tutor.limited();
   return (
     <>
       <Cosmos />
@@ -189,6 +191,7 @@ export function AiTutor() {
               </div>
               <p className="mt-2 text-[10px] text-slate-500 text-center">
                 {last?.offline ? t('tutor.offline') : t('tutor.disclaimer')}
+                {last?.offline && limit && <> {t('plan.chatOver', { n: limit.limit })} {!limit.paid && canShowPayments() && <Link className="font-bold text-cosmic-mint underline" to="/tarif">{t('plan.more', { n: LIMITS.paid.chat })}</Link>}</>}
               </p>
             </form>
           </div>

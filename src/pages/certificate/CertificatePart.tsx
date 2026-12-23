@@ -15,7 +15,8 @@ import { NewWords } from '@/components/path/textSkill'
 import { GUIDE, loadVariant } from '@/data/multilevel'
 import type { Variant } from '@/data/multilevel/types'
 import { getLang } from '@/i18n'
-import { learning } from '@/lib/api'
+import { DailyLimit, learning } from '@/lib/api'
+import { AiLimit } from '@/components/ui/AiLimit'
 import { canSpeak, useExamAudio } from '@/lib/examAudio'
 import { isObjective, isPart, partDef, partGoal, readyPart, type ObjectiveId, type SpeakingId, type WritingId } from '@/lib/multilevel'
 import { CERT, certificateNow, countWords, submitMark, submitSheets, taskPath, useCertificate, usePlan, writingPrompt } from '@/lib/multilevelHooks'
@@ -131,7 +132,7 @@ function Objective({ data, id, only }: { data: Variant; id: ObjectiveId; only?: 
 function Writing({ data, id }: { data: Variant; id: WritingId }) {
   const { t } = useTranslation()
   const key = `${data.id}-${id}`, task = data.writing[id], { work, target } = useCertState(), own = work[key]
-  const [text, setText] = useState(own?.text ?? ''), [busy, setBusy] = useState(false), [error, setError] = useState(false), [before, setBefore] = useState<number | null>(null)
+  const [text, setText] = useState(own?.text ?? ''), [busy, setBusy] = useState(false), [error, setError] = useState<true | DailyLimit | null>(null), [before, setBefore] = useState<number | null>(null)
   // Yozilgani yo'qolmasin: sahifa yopilsa ham qoralama qoladi.
   const latest = useRef(text)
   latest.current = text
@@ -141,12 +142,12 @@ function Writing({ data, id }: { data: Variant; id: WritingId }) {
   const shown = useShow(before === null ? null : own?.mark), same = own?.marked !== undefined && own.marked === text
   const submit = async () => {
     setBusy(true)
-    setError(false)
+    setError(null)
     try {
       const mark = await learning.markWriting(id, writingPrompt(data.writing.email, id, task), text)
       setBefore(Math.round(certificateNow().chance[target] * 100))
       submitMark(data.id, id, mark, text)
-    } catch { setError(true) }
+    } catch (e) { setError(e instanceof DailyLimit ? e : true) }
     setBusy(false)
   }
   return (
@@ -155,7 +156,7 @@ function Writing({ data, id }: { data: Variant; id: WritingId }) {
       <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
         <button type="button" className="btn-paper" onClick={() => void submit()} disabled={busy || same || countWords(text) < 10}>{t(busy ? 'cert.marking' : own?.mark ? 'cert.markAgain' : 'cert.mark')}</button>
         {same && <p className="text-sm text-slate-600">{t('cert.improve')}</p>}
-        {error && <p role="alert" className="text-sm font-semibold text-rose-700">{t('cert.aiError')}</p>}
+        {error && (error === true ? <p role="alert" className="text-sm font-semibold text-rose-700">{t('cert.aiError')}</p> : <AiLimit limit={error} paper />)}
       </div>
       <details className="mt-5 rounded-xl border border-slate-300 bg-white/60 p-4">
         <summary className="cursor-pointer font-bold text-slate-900">{t('cert.phrases')}</summary>
@@ -177,26 +178,28 @@ function Writing({ data, id }: { data: Variant; id: WritingId }) {
 function Speaking({ data, id }: { data: Variant; id: SpeakingId }) {
   const { t } = useTranslation()
   const key = `${data.id}-${id}`, { work, target } = useCertState(), own = work[key]
-  const [state, setState] = useState<'ready' | 'marking' | 'error' | 'empty'>('ready'), [before, setBefore] = useState<number | null>(null), [round, setRound] = useState(0)
+  const [state, setState] = useState<'ready' | 'marking' | 'error' | 'empty'>('ready'), [before, setBefore] = useState<number | null>(null), [round, setRound] = useState(0), [limit, setLimit] = useState<DailyLimit | null>(null)
   const audio = useRef<Blob | null>(null), shown = useShow(before === null || state !== 'ready' ? null : own?.mark)
   const send = async (blob: Blob | null) => {
     audio.current = blob
     if (!blob) return setState('empty')
     setState('marking')
+    setLimit(null)
     try {
       const mark = await learning.markSpeaking(id, speakingTarget(data.speaking, id), blob)
       setBefore(Math.round(certificateNow().chance[target] * 100))
       submitMark(data.id, id, mark)
       setState('ready')
       setRound(r => r + 1)
-    } catch { setState('error') }
+    } catch (e) { if (e instanceof DailyLimit) setLimit(e); setState('error') }
   }
   return (
     <div>
       <SpeakingRun key={round} speaking={data.speaking} id={id} onDone={blob => void send(blob)} />
       {state === 'marking' && <p role="status" className="mt-4 text-[15px] font-semibold text-slate-800">{t('cert.marking')}</p>}
       {state === 'empty' && <p role="alert" className="mt-4 text-[15px] font-semibold text-rose-700">{t('cert.noAudio')} <button type="button" className="underline" onClick={() => { setState('ready'); setRound(r => r + 1) }}>{t('cert.retry')}</button></p>}
-      {state === 'error' && <p role="alert" className="mt-4 text-[15px] font-semibold text-rose-700">{t('cert.aiError')} <button type="button" className="underline" onClick={() => void send(audio.current)}>{t('cert.retry')}</button></p>}
+      {state === 'error' && limit && <div className="mt-4"><AiLimit limit={limit} paper /></div>}
+      {state === 'error' && !limit && <p role="alert" className="mt-4 text-[15px] font-semibold text-rose-700">{t('cert.aiError')} <button type="button" className="underline" onClick={() => void send(audio.current)}>{t('cert.retry')}</button></p>}
       {own?.mark && state === 'ready' && <><div ref={shown} className="mt-5 scroll-mt-4"><MarkCard id={id} mark={own.mark} /></div>{before !== null && <After before={before} />}</>}
     </div>
   )

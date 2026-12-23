@@ -79,6 +79,7 @@ const CertificatePart = named(() => import('@/pages/certificate/CertificatePart'
 const CertificateMock = named(() => import('@/pages/certificate/CertificateMock'), 'CertificateMock');
 const AppPage = named(() => import('@/pages/AppPage'), 'AppPage');
 const ReviewPage = named(() => import('@/pages/ReviewPage'), 'ReviewPage');
+const PlanPage = named(() => import('@/pages/PlanPage'), 'PlanPage');
 const Privacy = named(() => import('@/pages/Legal'), 'Privacy');
 const Terms   = named(() => import('@/pages/Legal'), 'Terms');
 // Play needs this reachable without the app installed, so it is public.
@@ -185,6 +186,8 @@ export default function App() {
           <Route path="/library/:id"      element={<ArticleDetail />} />
           <Route path="/stats"       element={<Stats />} />
           <Route path="/tutor"       element={<AiTutor />} />
+          {/* Tariff and code entry are web-only, like Billing below. */}
+          <Route path="/tarif"       element={canShowPayments() ? <PlanPage /> : <Navigate to="/home" replace />} />
         </Route>
 
         {/* DTM routes — separate landing for the Uzbekistan university entrance exam track */}

@@ -7,7 +7,7 @@
 import { corsHeaders, jsonResponse, preflight, serverError } from '../_shared/cors.ts';
 import { getCallerUser, serviceClient }         from '../_shared/supabase.ts';
 import { chat, extractJson }                    from '../_shared/anthropic.ts';
-import { underAiQuota }                         from '../_shared/rateLimit.ts';
+import { limitResponse, returnAiUse, takeAiUse }                         from '../_shared/rateLimit.ts';
 import { cleanResult, ML_SCHEMA, writingPrompt, type MlResult } from '../_shared/multilevel.ts';
 
 interface AiResponse {
@@ -54,16 +54,14 @@ Limit feedback to 4 most useful items. Output JSON only — no prose, no fences.
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return preflight();
 
+  let giveBack = async () => {};
   try {
     const user = await getCallerUser(req);
     if (!user) return jsonResponse({ error: 'unauthorized' }, { status: 401, headers: corsHeaders });
 
     const sb = serviceClient();
-    if (!(await underAiQuota(sb, user.id))) {
-      return jsonResponse({ error: 'Daily AI usage limit reached — try again tomorrow' }, { status: 429 });
-    }
 
-    const { text, prompt, level, mode, task } = await req.json();
+    const { text, prompt, level, mode, task, group } = await req.json();
     const cefr = typeof level === 'string' && LEVELS.includes(level) ? level : null;
     if (!text || typeof text !== 'string' || text.length < 20) {
       return jsonResponse({ error: 'text must be ≥20 chars' }, { status: 400 });
@@ -71,6 +69,10 @@ Deno.serve(async (req) => {
     if (text.length > 6000) {
       return jsonResponse({ error: 'text too long (max 6000 chars)' }, { status: 400 });
     }
+
+    const use = await takeAiUse(sb, user.id, 'check', group);
+    if (!use.ok) return limitResponse(req, 'check', use);
+    giveBack = () => returnAiUse(sb, user.id, 'check', use, group);
 
     // Milliy sertifikat: rasmiy mezon bo'yicha ball (0–5 yoki 0–6), boshqa rejimlarga ta'sir qilmaydi.
     if (mode === 'multilevel') {
@@ -114,6 +116,7 @@ Deno.serve(async (req) => {
       feedback:      data.feedback.map(f => `${f.type[0].toUpperCase() + f.type.slice(1)}: ${f.problem} → ${f.suggestion}`),
     });
   } catch (e) {
+    await giveBack().catch(() => {});
     return serverError(e);
   }
 });

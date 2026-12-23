@@ -215,6 +215,13 @@ export function Sidebar({ forceExpanded }: Props = {}) {
           </NavLink>
         )}
 
+        {user?.role !== 'parent' && canShowPayments() && (
+          <NavLink to="/tarif" title={collapsed ? t('plan.title') : undefined} onClick={closeDrawer} className={({ isActive }) => cn('nav-item', isActive && 'active', collapsed && 'justify-center px-2')}>
+            <span className="opacity-90 shrink-0"><Icon name="card" /></span>
+            {!collapsed && <span className="truncate">{t('plan.title')}</span>}
+          </NavLink>
+        )}
+
         <Link
           to="/profile#review"
           title={collapsed ? t('reviewForm.title') : undefined}

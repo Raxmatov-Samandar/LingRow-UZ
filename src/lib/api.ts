@@ -30,6 +30,11 @@ export const isMockMode = useMock;
 const wait    = (ms = 250) => new Promise(r => setTimeout(r, ms));
 
 /** Helper: call a Supabase edge function with auth token. */
+/** Today's AI allowance is used up (migration 0047): 'check' = marking, 'chat' = AI Tutor. */
+export class DailyLimit extends Error {
+  constructor(readonly kind: 'check' | 'chat', readonly limit: number, readonly paid: boolean) { super('daily_limit'); }
+}
+
 async function fn<T>(name: string, body?: unknown, init: RequestInit = {}): Promise<T> {
   if (!supabase) throw new Error('Supabase not configured');
   const { data: { session } } = await supabase.auth.getSession();
@@ -52,6 +57,7 @@ async function fn<T>(name: string, body?: unknown, init: RequestInit = {}): Prom
   });
   if (!res.ok) {
     const err = await res.json().catch(() => ({ error: res.statusText }));
+    if (err.code === 'daily_limit') throw new DailyLimit(err.kind, err.limit, !!err.paid);
     throw new Error(err.error ?? `HTTP ${res.status}`);
   }
   return res.json();
@@ -304,18 +310,19 @@ export const learning = {
     return fn<{ score: number; accuracy: number; fluency: number; pronunciation: number; feedback: string[] }>('grade-writing', { text, prompt });
   },
 
-  /** Milliy sertifikat yozma topshirig'i: rasmiy mezon bo'yicha ball. */
-  async markWriting(task: string, prompt: string, text: string): Promise<MlMark> {
+  /** Milliy sertifikat yozma topshirig'i: rasmiy mezon bo'yicha ball. `group` — bitta sinovning qismlari bitta tekshiruv hisoblanadi. */
+  async markWriting(task: string, prompt: string, text: string, group?: string): Promise<MlMark> {
     if (useMock) { await wait(700); return { ...MOCK_MARK, mark: Math.min(4, Math.max(1, Math.round(text.split(/\s+/).length / (task === 'w1' ? 13 : task === 'w2' ? 38 : 50)))) }; }
-    return checkedMark(await fn<MlMark>('grade-writing', { mode: 'multilevel', task, prompt, text }));
+    return checkedMark(await fn<MlMark>('grade-writing', { mode: 'multilevel', task, prompt, text, group }));
   },
-  async markSpeaking(part: string, questions: string, audio: Blob): Promise<MlMark> {
+  async markSpeaking(part: string, questions: string, audio: Blob, group?: string): Promise<MlMark> {
     if (useMock) { await wait(700); return { ...MOCK_MARK, transcript: 'My best friend is Jasur. We have known each other for ten years because we live in the same street.' }; }
     const fd = new FormData();
     fd.append('audio', audio, audio.type.includes('mp4') ? 'audio.mp4' : 'audio.webm');
     fd.append('target', questions);
     fd.append('mode', 'multilevel');
     fd.append('part', part);
+    if (group) fd.append('group', group);
     return checkedMark(await fn<MlMark>('grade-speaking', fd));
   },
 
@@ -472,9 +479,15 @@ export interface TutorChatMsg { role: 'user' | 'assistant'; content: string; }
 
 /** AI xato qaytarsa (masalan, balans tugagan), shuncha vaqt so'ralmaydi — o'quvchi har safar kutib qolmasin. */
 const AI_REST = 5 * 60_000;
-let aiRestUntil = 0;
+let rest: { until: number; user?: string; limit?: DailyLimit } = { until: 0 };
+/** Toshkent vaqti bilan yarim tun: kunlik hisob shunda yangilanadi. */
+const nextDay = () => { const day = 86_400_000, uz = 5 * 3_600_000; return (Math.floor((Date.now() + uz) / day) + 1) * day - uz; };
 
 export const tutor = {
+  /** Kod kiritilgach yoki boshqa hisobga o'tilgach AI qayta so'raladi. */
+  reset() { rest = { until: 0 }; },
+  /** Bugungi savollar tugagani uchun AI so'ralmayotgan bo'lsa — chegara haqida ma'lumot. */
+  limited(): DailyLimit | undefined { return Date.now() < rest.until ? rest.limit : undefined; },
   /**
    * Suhbatdagi oxirgi savolga javob. AI ishlasa — AI, aks holda Tilmo'ning o'z bazasi (lib/tilmo).
    * Tilmo bergan mashqqa javob har doim o'zida tekshiriladi.
@@ -485,12 +498,14 @@ export const tutor = {
       const a = await own();
       if (a.kind === 'natija') return a;
     }
-    if (useMock || Date.now() < aiRestUntil) return own();
+    if (useMock) return own();
+    const user = (await supabase!.auth.getSession()).data.session?.user.id;
+    if (Date.now() < rest.until && rest.user === user) return own();
     try {
       const res = await fn<{ reply: string; model: string }>('ielts-tutor', { messages, section });
       return res?.reply?.trim() ? { kind: 'ai', text: res.reply, offline: false } : own();
-    } catch {
-      aiRestUntil = Date.now() + AI_REST;
+    } catch (e) {
+      rest = e instanceof DailyLimit ? { until: nextDay(), user, limit: e } : { until: Date.now() + AI_REST, user };
       return own();
     }
   },

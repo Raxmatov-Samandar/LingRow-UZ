@@ -14,7 +14,8 @@ import { GUIDE, loadVariant, MOCK } from '@/data/multilevel'
 import type { Variant } from '@/data/multilevel/types'
 import { getLang } from '@/i18n'
 import { cn } from '@/lib/cn'
-import { learning } from '@/lib/api'
+import { DailyLimit, learning } from '@/lib/api'
+import { AiLimit } from '@/components/ui/AiLimit'
 import { canSpeak, useExamAudio } from '@/lib/examAudio'
 import { isRight, levelOf, objectiveScore, PARTS, readyPart, SKILLS, speakingScore, writingScore, type ObjectiveId, type Skill, type SpeakingId, type WritingId } from '@/lib/multilevel'
 import { CERT, countWords, mockPath, submitMark, submitSheets, writingPrompt } from '@/lib/multilevelHooks'
@@ -160,23 +161,24 @@ const WRITING: WritingId[] = ['w1', 'w2', 'w3']
 function Writing({ data }: { data: Variant }) {
   const { t } = useTranslation()
   const [texts, setTexts] = useState<Record<WritingId, string>>({ w1: '', w2: '', w3: '' }), [at, setAt] = useState(0)
-  const [state, setState] = useState<'write' | 'marking' | 'error' | 'done'>('write'), { work } = useCertState(), marks = useRef<Partial<Record<WritingId, number>>>({})
+  const [state, setState] = useState<'write' | 'marking' | 'error' | 'done'>('write'), { work } = useCertState(), marks = useRef<Partial<Record<WritingId, number>>>({}), [limit, setLimit] = useState<DailyLimit | null>(null), [group] = useState(() => crypto.randomUUID())
   const mark = async () => {
     setState('marking')
+    setLimit(null)
     try {
       for (const id of WRITING) {
         if (marks.current[id] !== undefined) continue
         saveWork(`${data.id}-${id}`, { text: texts[id] })
         // Bo'sh topshiriq — 0 ball, AI ga yuborilmaydi.
         if (countWords(texts[id]) < 10) { marks.current[id] = 0; continue }
-        const m = await learning.markWriting(id, writingPrompt(data.writing.email, id, data.writing[id]), texts[id])
+        const m = await learning.markWriting(id, writingPrompt(data.writing.email, id, data.writing[id]), texts[id], group)
         submitMark(data.id, id, m, texts[id])
         marks.current[id] = m.mark
       }
       const raw = WRITING.reduce((n, id) => n + marks.current[id]!, 0)
       saveScore('writing', raw, writingScore(raw))
       setState('done')
-    } catch { setState('error') }
+    } catch (e) { if (e instanceof DailyLimit) setLimit(e); setState('error') }
   }
   const left = useDeadline(MINUTES.writing, state === 'write', () => void mark()), id = WRITING[at], raw = WRITING.reduce((n, x) => n + (marks.current[x] ?? 0), 0)
   if (state === 'done') return (
@@ -194,7 +196,7 @@ function Writing({ data }: { data: Variant }) {
       <div className="mt-5 flex flex-wrap items-center gap-4">
         {at < 2 && state === 'write' ? <button type="button" className="btn-paper" onClick={() => setAt(at + 1)}>{t('cert.nextPart')}</button>
           : <button type="button" className="btn-paper" disabled={state === 'marking' || !WRITING.some(w => countWords(texts[w]) >= 10)} onClick={() => void mark()}>{t(state === 'marking' ? 'cert.marking' : state === 'error' ? 'cert.retry' : 'cert.finish')}</button>}
-        {state === 'error' && <p role="alert" className="font-semibold text-rose-700">{t('cert.aiError')}</p>}
+        {state === 'error' && (limit ? <AiLimit limit={limit} paper /> : <p role="alert" className="font-semibold text-rose-700">{t('cert.aiError')}</p>)}
       </div>
     </>
   )
@@ -204,15 +206,16 @@ const SPEAKING: SpeakingId[] = ['s1', 's2', 's3', 's4']
 function Speaking({ data }: { data: Variant }) {
   const { t } = useTranslation()
   const [at, setAt] = useState(0), [state, setState] = useState<'talk' | 'marking' | 'error' | 'done'>('talk'), { work } = useCertState()
-  const blobs = useRef<Partial<Record<SpeakingId, Blob | null>>>({}), marks = useRef<Partial<Record<SpeakingId, number>>>({})
+  const blobs = useRef<Partial<Record<SpeakingId, Blob | null>>>({}), marks = useRef<Partial<Record<SpeakingId, number>>>({}), [limit, setLimit] = useState<DailyLimit | null>(null), [group] = useState(() => crypto.randomUUID())
   const mark = async () => {
     setState('marking')
+    setLimit(null)
     try {
       for (const id of SPEAKING) {
         if (marks.current[id] !== undefined) continue
         const blob = blobs.current[id]
         if (!blob) { marks.current[id] = 0; continue }
-        const m = await learning.markSpeaking(id, speakingTarget(data.speaking, id), blob)
+        const m = await learning.markSpeaking(id, speakingTarget(data.speaking, id), blob, group)
         submitMark(data.id, id, m)
         marks.current[id] = m.mark
       }
@@ -220,7 +223,7 @@ function Speaking({ data }: { data: Variant }) {
       saveScore('speaking', raw, speakingScore(raw))
       setAt(0)
       setState('done')
-    } catch { setState('error') }
+    } catch (e) { if (e instanceof DailyLimit) setLimit(e); setState('error') }
   }
   const id = SPEAKING[at], raw = SPEAKING.reduce((n, x) => n + (marks.current[x] ?? 0), 0)
   if (state === 'done') return (
@@ -235,5 +238,5 @@ function Speaking({ data }: { data: Variant }) {
       <h1 className="mb-4 text-xl font-extrabold text-slate-900">{at + 1} / 4. {short(id)}</h1>
       <SpeakingRun key={id} speaking={data.speaking} id={id} auto={at > 0} onDone={blob => { blobs.current[id] = blob; if (at < 3) setAt(at + 1); else void mark() }} />
     </>
-  ) : <div className="py-8 text-center text-slate-800">{state === 'marking' ? <p role="status" className="font-semibold">{t('cert.marking')}</p> : <p role="alert" className="font-semibold text-rose-700">{t('cert.aiError')} <button type="button" className="underline" onClick={() => void mark()}>{t('cert.retry')}</button></p>}</div>
+  ) : <div className="py-8 text-center text-slate-800">{state === 'marking' ? <p role="status" className="font-semibold">{t('cert.marking')}</p> : limit ? <div className="mx-auto max-w-lg text-left"><AiLimit limit={limit} paper /></div> : <p role="alert" className="font-semibold text-rose-700">{t('cert.aiError')} <button type="button" className="underline" onClick={() => void mark()}>{t('cert.retry')}</button></p>}</div>
 }

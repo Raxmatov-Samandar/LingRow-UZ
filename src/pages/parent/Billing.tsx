@@ -11,13 +11,16 @@ import { PLAN_PRICE_UZS, formatUzs } from '@/lib/pricing';
 import type { Plan } from '@/types';
 
 /** Names and features: ui.par.plan_<id>, ui.par.f_<id>0 … 2. No `ages` = any age. */
-const PLANS: { id: Plan; ages?: string }[] = [
+const PLANS: { id: Exclude<Plan, 'free' | 'dtm'>; ages?: string }[] = [
   { id: 'kids', ages: '10–14' },
   { id: 'teen', ages: '14–18' },
   { id: 'ielts', ages: '18–30' },
   { id: 'family' },
   { id: 'corporate', ages: '25+' },
 ];
+
+/** The checkout link works only after Payme gives a merchant id. */
+const PAY_READY = !!import.meta.env.VITE_PAYME_MERCHANT_ID;
 
 export function Billing() {
   const { t } = useTranslation();
@@ -118,10 +121,10 @@ export function Billing() {
                     </ul>
                     <button
                       className={isCurrent ? 'btn-ghost mt-auto py-2 text-xs opacity-50 cursor-default' : 'btn-mint mt-auto py-2 text-xs'}
-                      disabled={isCurrent}
+                      disabled={isCurrent || !PAY_READY}
                       onClick={() => switchTo(p.id)}
                     >
-                      {isCurrent ? t('parent.billing.currentPlanBtn') : t('parent.billing.switch')}
+                      {isCurrent ? t('parent.billing.currentPlanBtn') : PAY_READY ? t('parent.billing.switch') : t('plan.paySoon')}
                     </button>
                   </div>
                 );
