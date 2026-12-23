@@ -58,8 +58,8 @@ interface Tab {
 const TABS: Tab[] = [
   { key: 'home',    to: '/home',       labelKey: 'tabs.home',    icon: 'home',
     owns: ['/home'] },
-  { key: 'lessons', to: '/lesson',     labelKey: 'tabs.lessons', icon: 'lessons',
-    owns: ['/lesson', '/listening', '/reading', '/speaking', '/writing', '/library'] },
+  { key: 'lessons', to: '/learn',      labelKey: 'tabs.lessons', icon: 'lessons',
+    owns: ['/learn', '/tests', '/lesson', '/blocks', '/exam', '/placement', '/listening', '/reading', '/speaking', '/writing', '/library'] },
   { key: 'vocab',   to: '/vocabulary', labelKey: 'tabs.vocab',   icon: 'vocab',
     owns: ['/vocabulary'] },
   { key: 'stats',   to: '/stats',      labelKey: 'tabs.stats',   icon: 'stats',

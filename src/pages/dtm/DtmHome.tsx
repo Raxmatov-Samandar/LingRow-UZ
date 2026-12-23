@@ -8,6 +8,9 @@ import { Topbar } from '@/components/layout/Topbar'
 import { useAuth } from '@/store/auth'
 import { useActivity } from '@/store/activity'
 import { todayResult, useDtmDaily } from '@/store/dtmDaily'
+import { ContinueCard } from '@/components/path/parts'
+import { useDtmPath } from '@/lib/path/usePath'
+import { countSteps } from '@/lib/path/types'
 import './DtmHome.css'
 
 const subjects = [
@@ -30,6 +33,11 @@ export function DtmHome() {
   const user = useAuth(s => s.user)
   const events = useActivity(s => s.events)
   const daily = useDtmDaily(todayResult)
+  const path = useDtmPath()
+  const passed = (id: string) => {
+    const stage = path.stages.find(s => s.id === id)
+    return stage ? countSteps(stage, 'learn') : { done: 0, total: 0 }
+  }
   const lang = i18n.language.split('-')[0]
   const [hello,time,weekly,days] = labels[lang as keyof typeof labels] ?? labels.en
   const name = user?.name?.trim().split(' ')[0]
@@ -78,6 +86,7 @@ export function DtmHome() {
                 : <><Clock size="1.2em"/> {time}</>}</span>
               <Link to="/dtm/daily">{daily ? t('dtm.daily.more') : t('dtm.home.startBtn')} <ArrowRight strokeWidth={3}/></Link>
             </div>
+            {path.next && <div className="mt-4"><ContinueCard next={path.next} compact /></div>}
             <h2 className="dtm-heading">{t('dtm.home.subjectsTitle')}</h2>
             <div className="dtm-tiles">
               {subjects.map(([id,img,desc]) =>
@@ -89,6 +98,7 @@ export function DtmHome() {
                 }} to={'/dtm/'+id}>
                   <h3>{t('dtm.subjects.'+id+'.title')}</h3>
                   <p>{lang==='uz'?desc:t('dtm.subjects.'+id+'.desc')}</p>
+                  <small>{t('path.topicsDone', { c: passed(id).done, n: passed(id).total })}</small>
                   <ArrowRight/>
                   <img src={'/icons/dtm/'+img} alt=""/>
                 </Link>)}

@@ -13,6 +13,8 @@ import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { useActivity } from '@/store/activity';
+import { useSteps } from '@/store/steps';
+import { PathNext } from '@/components/path/parts';
 import { useWordNotes } from '@/store/wordNotes';
 import { learning } from '@/lib/api';
 import { getLang } from '@/i18n';
@@ -81,6 +83,7 @@ function devBookToReadingTest(book: CambridgeBook): ReadingTest {
 export function Reading() {
   const { t } = useTranslation();
   const log = useActivity(s => s.log);
+  const saveStep = useSteps(s => s.save);
   const [searchParams] = useSearchParams();
   const [devBooks, setDevBooks] = useState<CambridgeBook[]>([]);
   const [booksLoaded, setBooksLoaded] = useState(false);
@@ -184,6 +187,8 @@ export function Reading() {
   function handleSubmit() {
     setSubmitted(true);
     log('quiz_submitted', { lesson: activeTest.id, score: total > 0 ? Math.round((correct / total) * 100) : 0, correct, total });
+    // Bo'sh topshirilgan (yoki vaqti tugagan) test yo'lda bajarilgan hisoblanmaydi.
+    if (Object.values(answers).some(Boolean)) saveStep(`ielts:reading:${activeTest.id}`, correct, total);
   }
 
   // ── UI ─────────────────────────────────────────────────────────────────
@@ -351,6 +356,7 @@ export function Reading() {
             )}
 
             {submitted && <ScoreSummary correct={correct} total={total} band={band} />}
+            {submitted && <PathNext stageId="ielts" stepId={`ielts:reading:${activeTest.id}`} tone="paper" />}
           </aside>
         </section>
       </AppShell>

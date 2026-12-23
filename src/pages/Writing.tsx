@@ -13,6 +13,7 @@ import { Topbar } from '@/components/layout/Topbar';
 import { MetricRing } from '@/components/ui/MetricRing';
 import { learning } from '@/lib/api';
 import { useActivity } from '@/store/activity';
+import { useSteps } from '@/store/steps';
 import type { WritingTest } from '@/data/writing/cambridge18-test1';
 import { WRITING_TESTS } from '@/data/cambridge/writingSpeaking';
 import { CambridgeTestPicker, pickEntry } from '@/components/ui/CambridgeTestPicker';
@@ -40,6 +41,7 @@ export function Writing() {
 function WritingTestView({ test: WRITING_TEST, picker }: { test: WritingTest; picker: ReactNode }) {
   const { t } = useTranslation();
   const log = useActivity(s => s.log);
+  const saveStep = useSteps(s => s.save);
 
   const [taskIdx, setTaskIdx] = useState<0 | 1>(0);
   const [t1, setT1] = useState<TaskState>(initial);
@@ -76,6 +78,7 @@ function WritingTestView({ test: WRITING_TEST, picker }: { test: WritingTest; pi
     const r = await learning.gradeWriting(state.text, task.prompt);
     const band = +(4.5 + (r.score / 100) * 4.5).toFixed(1);
     log('writing_submitted', { task: task.taskNum, score: r.score, band, words: wordCount });
+    saveStep(`ielts:writing:${WRITING_TEST.id}:${task.taskNum}`, Math.min(100, Math.max(0, Math.round(r.score))), 100);
     setState({ text: state.text, submitted: true, result: r, loading: false });
   }
 

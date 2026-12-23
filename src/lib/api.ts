@@ -366,6 +366,29 @@ export const learning = {
     return data ? mapLessonRow(data) : null;
   },
 
+  /** Cambridge tests for the IELTS path: ids and numbers only (the full rows
+   *  carry the whole parsed book). Built-in tests in mock mode. */
+  async getIeltsTests(): Promise<IeltsTestRef[]> {
+    const { WRITING_TESTS, SPEAKING_TESTS } = await import('@/data/cambridge/writingSpeaking');
+    const own = (list: { book: string; label: string; test: { id: string } }[], book: string, test: number) =>
+      list.find(e => e.label === `Test ${test}` && `${book} `.startsWith(`${e.book} `))?.test.id;
+    const ref = (book: string, test: number, id: string, has: { reading: boolean; listening: boolean }): IeltsTestRef => ({
+      book, test, reading: has.reading ? id : undefined, listening: has.listening ? id : undefined,
+      writing: own(WRITING_TESTS, book, test), speaking: own(SPEAKING_TESTS, book, test),
+    });
+    if (useMock) {
+      return [{ ...ref('Cambridge IELTS 18 — General Training', 1, 'camb18-gt-test1', { reading: true, listening: true }), listening: 'camb18-gt-test1-listening' }];
+    }
+    const { data, error } = await supabase!.from('cambridge_books')
+      .select('id, title, source, test_number, reading:parts->0->partNum, listening:listening_parts->0->partNum')
+      .eq('kind', 'cambridge_ielts');
+    if (error) throw error;
+    return ((data ?? []) as unknown as { id: string; title: string; source: string | null; test_number: number | null; reading: number | null; listening: number | null }[])
+      .map(r => ref(r.source && r.source !== 'Unknown source' ? r.source : r.title, r.test_number ?? 1, r.id,
+                    { reading: r.reading != null, listening: r.listening != null }))
+      .sort((a, b) => a.book.localeCompare(b.book, undefined, { numeric: true }) || a.test - b.test);
+  },
+
   /** Dev-uploaded Cambridge Reading test PDFs, parsed + published from the
    *  real cambridge_books table (not the local dev-content store). Empty in
    *  mock mode -- Reading.tsx and Library.tsx fall back to the built-in
@@ -929,6 +952,12 @@ export const siteSettings = {
 export type BlockPart = 'reading' | 'listening';
 export interface BlockResult { blockId: string; part: BlockPart; correct: number; total: number; passed: boolean; updatedAt: string; }
 
+/** One Cambridge test: the id each skill page opens with `?test=`. */
+export interface IeltsTestRef {
+  book: string; test: number;
+  listening?: string; reading?: string; writing?: string; speaking?: string;
+}
+
 const MOCK_BLOCK_KEY = 'lingrow-block-progress';
 const readMockBlocks = (): BlockResult[] => {
   try { return JSON.parse(localStorage.getItem(MOCK_BLOCK_KEY) ?? '[]') as BlockResult[]; } catch { return []; }
@@ -961,6 +990,37 @@ export const blockPractice = {
     }
     const { error } = await supabase!.rpc('submit_block_result', {
       p_block: blockId, p_part: part, p_correct: correct, p_total: total, p_passed: passed,
+    });
+    if (error) throw error;
+  },
+};
+
+// ----------------------- LEARNING PATH RESULTS -----------------------
+// Every other path step (lessons, mini-tests, exams, IELTS and DTM tests),
+// migration 0040. Used only by lib/learningSync.ts.
+
+export const learningProgress = {
+  /** 'YYYY-MM-DD' days the learner opened the app or the site (0027). */
+  async getActiveDays(): Promise<string[]> {
+    if (useMock) return [];
+    const { data, error } = await supabase!.rpc('my_active_days');
+    if (error) throw error;
+    return (data ?? []) as string[];
+  },
+
+  /** null = nothing to sync with (mock mode). Throws when the server can't answer. */
+  async getAll(): Promise<Record<string, { correct: number; total: number }> | null> {
+    if (useMock) return null;
+    const { data, error } = await supabase!.rpc('my_learning_progress');
+    if (error) throw error;
+    return Object.fromEntries(Object.entries((data ?? {}) as Record<string, [number, number]>)
+      .map(([id, [correct, total]]) => [id, { correct, total }]));
+  },
+
+  async save(rows: Record<string, { correct: number; total: number }>): Promise<void> {
+    if (useMock) return;
+    const { error } = await supabase!.rpc('save_learning_progress', {
+      p_rows: Object.fromEntries(Object.entries(rows).map(([id, r]) => [id, [r.correct, r.total]])),
     });
     if (error) throw error;
   },

@@ -15,6 +15,9 @@ import { LessonPlayer, type LessonPlayerHandle } from '@/components/lesson/Lesso
 import { SyncedTranscript } from '@/components/lesson/SyncedTranscript';
 import { LessonQuiz } from '@/components/lesson/LessonQuiz';
 import { findLessonQuiz, loadLessonPractice, type LessonPractice } from '@/lib/lessonQuiz';
+import { videoStepId } from '@/lib/path/levels';
+import { PathNext } from '@/components/path/parts';
+import { useSteps } from '@/store/steps';
 import './lesson.css';
 
 interface VocabRow {
@@ -157,6 +160,9 @@ export function Lesson() {
   const [demoPosition, setDemoPosition] = useState(0);
   const playerRef = useRef<LessonPlayerHandle | null>(null);
   const log = useActivity(s => s.log);
+  const saveStep = useSteps(s => s.save);
+  // Read once: finishing the mini-test must not swap the open lesson for the next one.
+  const [doneSteps] = useState(() => useSteps.getState().results);
 
   useEffect(() => {
     let cancelled = false;
@@ -169,11 +175,14 @@ export function Lesson() {
   const sectionLessons = useMemo(() => catalog.filter(l => (!userLevel || l.level === userLevel)
     && lessonTrack(l) === track && (track !== 'ielts' || lessonSkill(l) === skill)), [catalog, userLevel, track, skill]);
   const routedLesson = id ? catalog.find(l => l.id === id) : undefined;
+  // Without an id the learner continues: the first video of the section not passed yet.
   const activeLesson = useMemo<LessonDetail>(() => routedLesson
-    ?? sectionLessons.find(l => l.mediaUrl) ?? sectionLessons[0]
+    ?? sectionLessons.find(l => l.mediaUrl && !doneSteps[videoStepId(l)]) ?? sectionLessons.find(l => l.mediaUrl) ?? sectionLessons[0]
     ?? { id: EMPTY_ID, title: t('lessonPage.empty'), level: userLevel ?? 'beginner', kind: 'video', body: '', orderIndex: 0, isPublished: true, createdAt: '' },
-  [routedLesson, sectionLessons, userLevel, t]);
+  [routedLesson, sectionLessons, userLevel, t, doneSteps]);
   const isEmpty = activeLesson.id === EMPTY_ID;
+  const stepId = videoStepId(activeLesson);
+  const stepResult = useSteps(s => s.results[stepId]);
   const lessonQuiz = useMemo(() => findLessonQuiz(activeLesson), [activeLesson]);
   // The lesson's own words and phrases; lessons without them keep the greetings demo.
   const quizId = lessonQuiz?.id;
@@ -263,6 +272,11 @@ export function Lesson() {
           <span className="lesson-source-icon lesson-source-icon--gamepad" aria-hidden="true" />
           <span><strong>{t('ui.lsn.miniTest')}</strong><small>{t('ui.lsn.miniTestHint', { n: lessonQuiz.questions.length })}</small></span>
         </button>}
+        {activeLesson.mediaUrl && !lessonQuiz && !stepResult && <button className="lesson-mini-test" onClick={() => { saveStep(stepId, 1, 1); log('lesson_completed', { lesson: title }); }}>
+          <Check aria-hidden="true" size={26} />
+          <span><strong>{t('path.markWatched')}</strong><small>{t('path.markWatchedHint')}</small></span>
+        </button>}
+        {activeLesson.mediaUrl && stepResult && <PathNext stageId={lessonTrack(activeLesson) === 'ielts' ? 'ielts' : activeLesson.level} stepId={stepId} />}
         <div className="lesson-filters">
           <div className="lesson-tabs" role="tablist" aria-label={t('lessonPage.sections')}>
             {LESSON_TRACKS.map(item => <button key={item} role="tab" aria-selected={track === item}
@@ -316,7 +330,8 @@ export function Lesson() {
       </aside>
     </main>
     <LessonQuiz open={quizOpen} onClose={() => { setQuizOpen(false); setPhase(3); }} vocab={vocabRows} count={8}
-      title={lessonQuiz ? title : t('ui.lsn.quizTitle')} questions={lessonQuiz?.questions} rule={lessonQuiz?.rule} />
+      title={lessonQuiz ? title : t('ui.lsn.quizTitle')} questions={lessonQuiz?.questions} rule={lessonQuiz?.rule}
+      onResult={lessonQuiz ? (correct, total) => saveStep(stepId, correct, total) : undefined} />
     </div></AppShell>
   </>;
 }

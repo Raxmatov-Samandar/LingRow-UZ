@@ -6,6 +6,7 @@ import { Cosmos } from '@/components/layout/Cosmos';
 import { LanguageSwitcher } from '@/components/ui/LanguageSwitcher';
 import { useAuth } from '@/store/auth';
 import { parentApi } from '@/lib/api';
+import { PlacementTest } from '@/components/path/PlacementTest';
 
 export function Onboarding() {
   const { t } = useTranslation();
@@ -24,6 +25,7 @@ export function Onboarding() {
   const [step, setStep] = useState(0);
   const [goal, setGoal] = useState<'travel' | 'school' | 'ielts' | 'dtm' | 'work'>('school');
   const [level, setLevel] = useState<'beginner' | 'elementary' | 'intermediate' | 'advanced'>('beginner');
+  const [testing, setTesting] = useState(false);
   const [bandTarget, setBandTarget] = useState(6.5);
   const [examDate, setExamDate] = useState('');
   const [dailyMinutes, setDailyMinutes] = useState(30);
@@ -35,6 +37,25 @@ export function Onboarding() {
   }
 
   const totalSteps = isAdult ? 4 : 3;
+
+  // The placement test takes the whole screen; its result fills the level step.
+  if (testing) return (
+    <>
+      <Cosmos />
+      <div className="h-[100dvh] overflow-y-auto px-3 py-6 sm:px-6">
+        <div className="glass-panel mx-auto w-full max-w-3xl p-4 sm:p-8">
+          <div className="mb-5 flex items-start justify-between gap-3">
+            <div>
+              <h2 className="text-2xl font-bold text-white">{t('path.placementTitle')}</h2>
+              <p className="mt-1 text-sm text-slate-300">{t('path.placementSub')}</p>
+            </div>
+            <button className="btn-ghost shrink-0" onClick={() => setTesting(false)}>{t('common.back')}</button>
+          </div>
+          <PlacementTest onDone={result => { setLevel(result); setTesting(false); setStep(2); }} />
+        </div>
+      </div>
+    </>
+  );
 
   return (
     <>
@@ -68,6 +89,7 @@ export function Onboarding() {
                         emoji={l === 'beginner' ? '🌱' : l === 'elementary' ? '🌿' : l === 'intermediate' ? '🌳' : '🏆'}
                         text={t(`onboarding.level.${l}`)} />
               ))}
+              <Choice active={false} onClick={() => setTesting(true)} emoji="🧭" text={t('path.placementUnknown')} />
             </Section>
           )}
 

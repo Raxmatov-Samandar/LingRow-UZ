@@ -24,7 +24,8 @@ export function FloatingTutor() {
   const setHidden = useUi(s => s.setTutorHidden);
 
   // Hide on the tutor page + public/auth routes (those don't render AppShell anyway)
-  if (pathname.startsWith('/tutor') || hidden) return null;
+  // Imtihon paytida ham yo'q: maslahat berib, javob variantlarini to'sib qo'ymasin.
+  if (pathname.startsWith('/tutor') || pathname.startsWith('/exam/') || pathname === '/placement' || hidden) return null;
 
   function go(path: string, prompt?: string) {
     if (prompt) {

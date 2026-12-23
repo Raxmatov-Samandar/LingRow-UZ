@@ -7,11 +7,19 @@ import { isDevUser } from '@/lib/dev';
 import { canShowPayments } from '@/lib/platform';
 import { cn } from '@/lib/cn';
 
-const STUDENT_NAV = [
+interface NavLinkDef {
+  to: string;
+  labelKey: string;
+  icon: string;
+  /** Other route prefixes this item stays lit for. */
+  owns?: string[];
+}
+
+const STUDENT_NAV: NavLinkDef[] = [
   { to: '/home',       labelKey: 'nav.dashboard',  icon: 'home'    },
+  { to: '/learn',      labelKey: 'nav.lessons',    icon: 'play',   owns: ['/lesson'] },
+  { to: '/tests',      labelKey: 'nav.tests',      icon: 'target', owns: ['/blocks', '/exam', '/placement'] },
   { to: '/tutor',      labelKey: 'nav.aiTutor',    icon: 'sparkle' },
-  { to: '/lesson',     labelKey: 'nav.lesson',     icon: 'play'    },
-  { to: '/blocks',     labelKey: 'nav.blocks',     icon: 'target'  },
   { to: '/listening',  labelKey: 'nav.listening',  icon: 'headphones' },
   { to: '/reading',    labelKey: 'nav.reading',    icon: 'book'    },
   { to: '/library',    labelKey: 'nav.library',    icon: 'news'    },
@@ -22,7 +30,7 @@ const STUDENT_NAV = [
   { to: '/stats',      labelKey: 'nav.stats',      icon: 'chart'   },
 ];
 
-const PARENT_NAV = [
+const PARENT_NAV: NavLinkDef[] = [
   { to: '/parent',          labelKey: 'nav.dashboard', icon: 'home'  },
   { to: '/parent/reports',  labelKey: 'nav.reports',   icon: 'chart' },
   { to: '/parent/settings', labelKey: 'nav.controls',  icon: 'cog'   },
@@ -31,14 +39,15 @@ const PARENT_NAV = [
 
 // DTM English / DTM exam doesn't include a listening section — removed.
 // Core subjects: Math, English, Native language, History.
-const DTM_NAV = [
+// "Darslar" and "Testlar" are the same path pages the other learners use.
+const DTM_NAV: NavLinkDef[] = [
   { to: '/dtm/home',         labelKey: 'dtm.nav.dashboard',  icon: 'home'    },
+  { to: '/learn',            labelKey: 'nav.lessons',        icon: 'play',   owns: ['/lesson'] },
+  { to: '/tests',            labelKey: 'nav.tests',          icon: 'target', owns: ['/blocks', '/exam', '/placement', '/dtm/daily', '/dtm/mock', '/dtm/past-papers'] },
   { to: '/dtm/math',         labelKey: 'dtm.nav.math',       icon: 'sigma'   },
   { to: '/dtm/english',      labelKey: 'dtm.nav.english',    icon: 'book'    },
   { to: '/dtm/native',       labelKey: 'dtm.nav.native',     icon: 'pen'     },
   { to: '/dtm/history',      labelKey: 'dtm.nav.history',    icon: 'landmark' },
-  { to: '/dtm/mock',         labelKey: 'dtm.nav.mock',       icon: 'target'  },
-  { to: '/dtm/past-papers',  labelKey: 'dtm.nav.pastPapers', icon: 'archive' },
   { to: '/dtm/stats',        labelKey: 'dtm.nav.stats',      icon: 'chart'   },
 ];
 
@@ -165,7 +174,7 @@ export function Sidebar({ forceExpanded }: Props = {}) {
               title={collapsed ? label : undefined}
               onClick={closeDrawer}
               className={({ isActive }) =>
-                cn('nav-item', isActive && 'active', collapsed && 'justify-center px-2')
+                cn('nav-item', (isActive || it.owns?.some(p => pathname === p || pathname.startsWith(p + '/'))) && 'active', collapsed && 'justify-center px-2')
               }
             >
               <span className="opacity-90 shrink-0"><Icon name={it.icon} /></span>

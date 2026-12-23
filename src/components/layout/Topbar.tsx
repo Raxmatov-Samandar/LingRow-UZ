@@ -73,7 +73,8 @@ export function Topbar({
 const SHORTCUTS = [
   { to: '/home',       labelKey: 'nav.dashboard',  icon: '🏠' },
   { to: '/tutor',      labelKey: 'nav.aiTutor',    icon: '🎓' },
-  { to: '/lesson',     labelKey: 'nav.lesson',     icon: '🎬' },
+  { to: '/learn',      labelKey: 'nav.lessons',    icon: '📚' },
+  { to: '/tests',      labelKey: 'nav.tests',      icon: '🎯' },
   { to: '/reading',    labelKey: 'nav.reading',    icon: '📖' },
   { to: '/speaking',   labelKey: 'nav.speaking',   icon: '🎤' },
   { to: '/writing',    labelKey: 'nav.writing',    icon: '✍️' },

@@ -5,6 +5,7 @@ import { canShowPayments } from '@/lib/platform';
 import { useAuth } from '@/store/auth';
 import { useOnlineHeartbeat } from '@/lib/presence';
 import { loadPage } from '@/lib/loadPage';
+import { useLearningSync } from '@/lib/learningSync';
 import { PageErrorBoundary } from '@/components/layout/PageErrorBoundary';
 
 // Eager — these sit on the first-paint path. Anyone opening the app lands on one
@@ -31,6 +32,11 @@ const named = <K extends string, M extends Record<K, ComponentType>>(
 
 const Onboarding = named(() => import('@/pages/Onboarding'), 'Onboarding');
 const Dashboard  = named(() => import('@/pages/Dashboard'), 'Dashboard');
+const LearnPage   = named(() => import('@/pages/learn/StagePage'), 'LearnPage');
+const TestsPage   = named(() => import('@/pages/learn/StagePage'), 'TestsPage');
+const BlockLesson = named(() => import('@/pages/learn/BlockLesson'), 'BlockLesson');
+const LevelExam   = named(() => import('@/pages/learn/LevelExam'), 'LevelExam');
+const Placement   = named(() => import('@/pages/learn/Placement'), 'Placement');
 const Lesson     = named(() => import('@/pages/Lesson'), 'Lesson');
 const Listening  = named(() => import('@/pages/Listening'), 'Listening');
 const Reading    = named(() => import('@/pages/Reading'), 'Reading');
@@ -101,6 +107,8 @@ function RouteFallback() {
 export default function App() {
   // Dev Panel "onlayn" holati uchun: kirgan foydalanuvchi har daqiqada ping yuboradi.
   useOnlineHeartbeat(useAuth(s => s.user?.id));
+  // Natijalar akkauntga yoziladi, boshqa qurilmadan ham to'xtagan joyidan davom etadi.
+  useLearningSync();
   return (
     <PageErrorBoundary>
     <Suspense fallback={<RouteFallback />}>
@@ -130,6 +138,13 @@ export default function App() {
         {/* Student / Adult routes */}
         <Route element={<ProtectedRoute roles={['student', 'adult', 'dtm']} />}>
           <Route path="/home"        element={<Dashboard />} />
+          <Route path="/learn"           element={<LearnPage />} />
+          <Route path="/learn/:stage"    element={<LearnPage />} />
+          <Route path="/learn/:stage/:blockId" element={<BlockLesson />} />
+          <Route path="/tests"           element={<TestsPage />} />
+          <Route path="/tests/:stage"    element={<TestsPage />} />
+          <Route path="/exam/:level"     element={<LevelExam />} />
+          <Route path="/placement"       element={<Placement />} />
           <Route path="/lesson"      element={<Lesson />} />
           <Route path="/lesson/:id"  element={<Lesson />} />
           <Route path="/listening"   element={<Listening />} />

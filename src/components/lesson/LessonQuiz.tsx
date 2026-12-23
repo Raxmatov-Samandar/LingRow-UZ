@@ -47,6 +47,8 @@ interface Props {
   questions?: LessonQuestion[]
   /** The lesson's rule (Uzbek), shown after a wrong answer. */
   rule?:    string
+  /** Called once when a run is finished. */
+  onResult?: (correct: number, total: number) => void
 }
 
 export interface LessonQuestion {
@@ -82,7 +84,7 @@ const KAHOOT_TILES: { bg: string; shape: 'triangle' | 'diamond' | 'circle' | 'sq
 
 // ─────────────────────────── Component ───────────────────────────
 
-export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabulary Quiz', questions: lessonQuestions, rule }: Props) {
+export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabulary Quiz', questions: lessonQuestions, rule, onResult }: Props) {
   const questionMs = lessonQuestions ? LESSON_QUESTION_MS : QUESTION_MS
   const { t } = useTranslation()
   const log = useActivity(s => s.log)
@@ -202,6 +204,7 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
     const total = questions.length
     log('quiz_submitted', { lesson: title, score: total ? Math.round((correctCount / total) * 100) : 0, total, correct: correctCount })
     addXp(score)
+    onResult?.(correctCount, total)
   }, [stage]) // eslint-disable-line react-hooks/exhaustive-deps
 
   function close() {

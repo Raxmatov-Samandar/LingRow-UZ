@@ -13,6 +13,8 @@ import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { useActivity } from '@/store/activity';
+import { useSteps } from '@/store/steps';
+import { PathNext } from '@/components/path/parts';
 import { learning } from '@/lib/api';
 import { getLang } from '@/i18n';
 import { bookAudioSlot, bookLabel, boxLetters, sortBooks, splitOptions } from '@/lib/cambridgeBooks';
@@ -95,6 +97,7 @@ function isCorrect(q: ListeningQuestion, given: string) {
 export function Listening() {
   const { t } = useTranslation();
   const log = useActivity(s => s.log);
+  const saveStep = useSteps(s => s.save);
   const [searchParams] = useSearchParams();
 
   const [devBooks,    setDevBooks]    = useState<CambridgeBook[]>([]);
@@ -174,6 +177,8 @@ export function Listening() {
   function handleSubmit() {
     setSubmitted(true);
     log('quiz_submitted', { lesson: `${test.id}-listening`, score: total ? Math.round((correct / total) * 100) : 0, correct, total });
+    // Bo'sh topshirilgan (yoki vaqti tugagan) test yo'lda bajarilgan hisoblanmaydi.
+    if (Object.values(answers).some(Boolean)) saveStep(`ielts:listening:${test.id}`, correct, total);
   }
 
   if (!booksLoaded || !part) {
@@ -322,6 +327,7 @@ export function Listening() {
             ))}
 
             {submitted && <ScoreBox part={part} correct={correct} total={total} band={band} answers={answers} />}
+            {submitted && <PathNext stageId="ielts" stepId={`ielts:listening:${test.id}`} tone="paper" />}
           </aside>
         </section>
       </AppShell>

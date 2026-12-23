@@ -17,6 +17,7 @@ import { SpeakingOrb } from '@/components/ui/SpeakingOrb';
 import { MetricRing } from '@/components/ui/MetricRing';
 import { learning } from '@/lib/api';
 import { useActivity } from '@/store/activity';
+import { useSteps } from '@/store/steps';
 import type { SpeakingTest } from '@/data/speaking/test1';
 import { SPEAKING_TESTS } from '@/data/cambridge/writingSpeaking';
 import { CambridgeTestPicker, pickEntry } from '@/components/ui/CambridgeTestPicker';
@@ -106,6 +107,7 @@ export function Speaking() {
 function SpeakingTestView({ test: SPEAKING_TEST, picker }: { test: SpeakingTest; picker: ReactNode }) {
   const { t } = useTranslation();
   const log = useActivity(s => s.log);
+  const saveStep = useSteps(s => s.save);
 
   const [part, setPart] = useState<Part>(1);
   const [feedback, setFeedback] = useState<Record<Part, PartFeedback | null>>({ 1: null, 2: null, 3: null });
@@ -116,6 +118,7 @@ function SpeakingTestView({ test: SPEAKING_TEST, picker }: { test: SpeakingTest;
     const r = await learning.gradeSpeaking(audio, target);
     const band = +((r.accuracy + r.fluency + r.pronunciation) / 300 * 9).toFixed(1);
     log('speaking_practiced', { part, band, ...r });
+    saveStep(`ielts:speaking:${SPEAKING_TEST.id}:${part}`, Math.min(100, Math.max(0, Math.round((r.accuracy + r.fluency + r.pronunciation) / 3))), 100);
     setFeedback(prev => ({ ...prev, [part]: r }));
     setLoading(false);
   }

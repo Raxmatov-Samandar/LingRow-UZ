@@ -9,24 +9,13 @@ import { ENGLISH_TOPICS } from '@/data/dtm/englishLessons'
 import { MATH_TOPICS } from '@/data/dtm/math'
 import { NATIVE_TOPICS } from '@/data/dtm/nativeLessons'
 import { READY_BOOKS, bookTopics, passedOf } from '@/data/dtm/school'
+import { streakOf } from '@/lib/streak'
 import { useActivity, type ActivityEvent } from '@/store/activity'
 import { useDtmMock } from '@/store/dtmMock'
 import { useHistorySchool } from '@/store/historySchool'
 import { useEnglishLessons, useMathLessons, useNativeLessons } from '@/store/mathLessons'
 
 const dayOf = (ts: number) => new Date(ts).toDateString()
-
-/** Bugun (yoki kecha)dan orqaga uzilmagan kunlar soni. */
-function streakOf(days: Set<string>): number {
-  const d = new Date()
-  if (!days.has(d.toDateString())) d.setDate(d.getDate() - 1)
-  let n = 0
-  while (days.has(d.toDateString())) {
-    n += 1
-    d.setDate(d.getDate() - 1)
-  }
-  return n
-}
 
 function summarize(events: ActivityEvent[]) {
   const by: Record<DtmSubject, { correct: number; total: number }> = {

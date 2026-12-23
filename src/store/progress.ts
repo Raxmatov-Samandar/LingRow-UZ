@@ -13,9 +13,9 @@ interface ProgressState {
 export const useProgress = create<ProgressState>()(
   persist(
     (set, get) => ({
-      xp: 965,
-      streak: 7,
-      level: 4,
+      xp: 0,
+      streak: 0,
+      level: 1,
       lastActiveDate: new Date().toISOString().slice(0, 10),
 
       addXp: (n) => set({ xp: get().xp + n }),
@@ -31,6 +31,14 @@ export const useProgress = create<ProgressState>()(
         });
       },
     }),
-    { name: 'lr-progress' }
+    {
+      name: 'lr-progress',
+      version: 1,
+      // Until v1 every account started with demo numbers (965 XP, 7 days).
+      migrate: old => {
+        const s = old as Partial<ProgressState>;
+        return { ...s, xp: Math.max(0, (s.xp ?? 965) - 965), streak: 0, level: 1 } as ProgressState;
+      },
+    }
   )
 );
