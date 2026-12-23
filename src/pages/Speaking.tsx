@@ -10,6 +10,7 @@ import { InlineIcon } from '../components/ui/InlineIcon'
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Trans, useTranslation } from 'react-i18next';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
@@ -239,16 +240,11 @@ function Part1({ test: SPEAKING_TEST, onPractice, talk }: PartProps) {
 
       <div className="glass-soft rounded-2xl p-4 sm:p-6 flex-1 flex flex-col items-center justify-center text-center">
         <SpeakingTilmo stream={mic.stream} speech={talk.talker} thinking={talk.phase === 'thinking'} />
-        <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">{t('ui.tst.question')} {qIdx + 1} / {topic.questions.length}</p>
+        <QuestionNav at={qIdx} total={topic.questions.length} onGo={i => { talk.hush(); setQIdx(i); }} />
         <p lang="en" className="text-xl xl:text-2xl text-white font-bold leading-snug max-w-xl">{question}</p>
 
-        <div className="flex max-w-full flex-wrap justify-center gap-2 mt-4 sm:mt-6">
-          <button onClick={() => { talk.hush(); setQIdx(i => Math.max(0, i - 1)); }} disabled={qIdx === 0}
-                  className="btn-ghost disabled:opacity-40">{t('ui.tst.prev')}</button>
+        <div className="mt-4 max-w-full sm:mt-5">
           <HoldToSpeak mic={mic} talk={talk} onAnswer={audio => talk.answer(audio, { question, part: 1, next, onNext: goNext, server: audio ? onPractice(question, audio) : NOTHING })} />
-          <button onClick={() => { talk.hush(); setQIdx(i => Math.min(topic.questions.length - 1, i + 1)); }}
-                  disabled={qIdx === topic.questions.length - 1}
-                  className="btn-ghost disabled:opacity-40">{t('ui.tst.next')}</button>
         </div>
       </div>
     </div>
@@ -366,15 +362,11 @@ function Part3({ test: SPEAKING_TEST, onPractice, talk }: PartProps) {
       <p className="text-[10px] tracking-[0.25em] text-slate-400">{t('ui.tst.discussion')} · <span lang="en">{theme}</span></p>
       <div className="glass-soft rounded-2xl p-4 sm:p-6 flex-1 flex flex-col items-center justify-center text-center">
         <SpeakingTilmo stream={mic.stream} speech={talk.talker} thinking={talk.phase === 'thinking'} />
-        <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">{t('ui.tst.question')} {qIdx + 1} / {qs.length}</p>
+        <QuestionNav at={qIdx} total={qs.length} onGo={i => { talk.hush(); setQIdx(i); }} />
         <p lang="en" className="text-xl text-white font-semibold leading-snug max-w-xl">{q}</p>
 
-        <div className="flex gap-2 mt-6 flex-wrap justify-center">
-          <button onClick={() => { talk.hush(); setQIdx(i => Math.max(0, i - 1)); }} disabled={qIdx === 0}
-                  className="btn-ghost disabled:opacity-40">{t('ui.tst.prev')}</button>
+        <div className="mt-4 max-w-full sm:mt-5">
           <HoldToSpeak mic={mic} talk={talk} onAnswer={audio => talk.answer(audio, { question: q, part: 3, next: qs[qIdx + 1] && { q: qs[qIdx + 1].q }, onNext: () => setQIdx(qIdx + 1), server: audio ? onPractice(q, audio) : NOTHING })} />
-          <button onClick={() => { talk.hush(); setQIdx(i => Math.min(qs.length - 1, i + 1)); }} disabled={qIdx === qs.length - 1}
-                  className="btn-ghost disabled:opacity-40">{t('ui.tst.next')}</button>
         </div>
       </div>
     </div>
@@ -382,6 +374,20 @@ function Part3({ test: SPEAKING_TEST, onPractice, talk }: PartProps) {
 }
 
 // ───────────────────────── Hold-to-speak orb ─────────────────────────
+
+/** Question counter with arrows on both sides. */
+function QuestionNav({ at, total, onGo }: { at: number; total: number; onGo(index: number): void }) {
+  const { t } = useTranslation();
+  const arrow = 'grid h-9 w-9 place-items-center rounded-full border border-white/15 text-slate-200 transition hover:bg-white/10 active:scale-95 disabled:opacity-30';
+  const name = (key: string) => t(key).replace(/[←→]/g, '').trim();
+  return (
+    <div className="mb-2 flex items-center justify-center gap-3">
+      <button type="button" className={arrow} disabled={at === 0} onClick={() => onGo(at - 1)} aria-label={name('ui.tst.prev')} title={name('ui.tst.prev')}><ChevronLeft aria-hidden className="h-4 w-4" /></button>
+      <p className="min-w-[6.5rem] text-xs tabular-nums text-slate-300">{t('ui.tst.question')} {at + 1} / {total}</p>
+      <button type="button" className={arrow} disabled={at === total - 1} onClick={() => onGo(at + 1)} aria-label={name('ui.tst.next')} title={name('ui.tst.next')}><ChevronRight aria-hidden className="h-4 w-4" /></button>
+    </div>
+  );
+}
 
 /** Keyboard hint, only where there is a mouse and so most likely a keyboard. */
 function SpaceKey() {
@@ -415,7 +421,7 @@ function HoldToSpeak({ mic, talk, onAnswer }: { mic: ReturnType<typeof useAudioR
   }
   useSpace(() => void begin(), () => void finish());
   return (
-    <div className="order-first flex basis-full flex-col items-center gap-2 sm:order-none sm:basis-auto lg:order-first lg:basis-full xl:order-none xl:basis-auto">
+    <div className="flex flex-col items-center gap-2">
       <button
         onPointerDown={event => {
           if (!event.isPrimary || event.button !== 0) return;
@@ -428,17 +434,18 @@ function HoldToSpeak({ mic, talk, onAnswer }: { mic: ReturnType<typeof useAudioR
         }}
         onKeyUp={event => { if (event.key === 'Enter') void finish(); }}
         onBlur={finish}
-        className={`touch-none select-none relative inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full text-white font-bold border transition
+        className={`touch-none select-none relative inline-flex items-center gap-2.5 px-7 lg:px-4 xl:px-7 py-3.5 rounded-full text-white lg:text-sm xl:text-base font-bold border transition
                     ${holding ? 'border-cosmic-mint bg-cosmic-mint/20 scale-105' : 'border-cosmic-mint/50'}
                     shadow-[0_0_20px_rgba(126,247,211,0.3),inset_0_1px_0_rgba(255,255,255,0.18)]
                     hover:shadow-[0_0_30px_rgba(126,247,211,0.5)]`}
         style={{ background: 'linear-gradient(135deg, rgba(20,30,60,0.7), rgba(15,25,50,0.5))' }}>
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <svg className="shrink-0" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0"/><path d="M12 18v3"/>
         </svg>
         {holding ? t('test.recording') : talk.phase === 'thinking' ? t('ui.tst.tilmoThinking') : talk.phase === 'talking' ? t('ui.tst.tilmoTalking') : t('test.holdToSpeak')}
-        {!holding && talk.phase === 'idle' && <SpaceKey />}
+        {!holding && talk.phase === 'idle' && <span className="lg:hidden xl:inline"><SpaceKey /></span>}
       </button>
+      <span className="hidden text-slate-300 lg:block xl:hidden"><SpaceKey /></span>
       {micError && <p className="text-xs text-rose-300">{micError}</p>}
     </div>
   );
