@@ -1,0 +1,83 @@
+interested|in|qiziqadigan
+depend|on|bog'liq
+good|at|uquvi bor, yaxshi biladi
+bad|at|uquvi yo'q
+afraid|of|qo'rqadigan
+scared|of|qo'rqadigan
+proud|of|faxrlanadigan
+tired|of|charchagan, jonga tekkan
+full|of|to'la
+fond|of|yoqtiradigan
+aware|of|xabardor
+capable|of|qodir
+jealous|of|rashkchi
+married|to|turmush qurgan
+similar|to|o'xshash
+used|to|o'rgangan
+listen|to|tinglamoq
+belong|to|tegishli
+explain|to|tushuntirmoq (kimgadir)
+talk|to|gaplashmoq
+speak|to|gaplashmoq
+write|to|yozmoq (kimgadir)
+happen|to|ro'y bermoq
+different|from|farqli
+suffer|from|azob chekmoq
+borrow|from|qarz olmoq
+responsible|for|javobgar
+famous|for|mashhur
+ready|for|tayyor
+sorry|for|afsus
+wait|for|kutmoq
+look|for|qidirmoq
+ask|for|so'ramoq
+pay|for|to'lamoq
+apply|for|ariza bermoq
+prepare|for|tayyorlanmoq
+thank|for|minnatdor bo'lmoq
+late|for|kechikkan
+angry|with|jahli chiqqan (odamdan)
+agree|with|rozi bo'lmoq (odam bilan)
+pleased|with|mamnun
+satisfied|with|qoniqqan
+busy|with|band
+popular|with|mashhur (kimlar orasida)
+help|with|yordam bermoq
+worry|about|xavotir olmoq
+think|about|o'ylamoq
+dream|about|orzu qilmoq
+complain|about|shikoyat qilmoq
+excited|about|hayajonlangan
+sure|about|ishonchi komil
+care|about|qayg'urmoq
+believe|in|ishonmoq
+succeed|in|erishmoq
+arrive|at / in|yetib kelmoq (at — bino, bekat; in — shahar, mamlakat)
+participate|in|qatnashmoq
+spend|on|sarflamoq
+rely|on|tayanmoq
+concentrate|on|diqqatni jamlamoq
+focus|on|diqqatni jamlamoq
+congratulate|on|tabriklamoq
+laugh|at|kulmoq (ustidan)
+smile|at|jilmaymoq (kimgadir)
+look|at|qaramoq
+surprised|at / by|hayron
+shout|at|baqirmoq
+consist|of|tarkib topmoq
+remind|of|eslatmoq
+opposite|of|teskarisi
+reason|for|sabab
+need|for|ehtiyoj
+influence|on|ta'sir
+effect|on|ta'sir
+solution|to|yechim
+answer|to|javob
+increase|in|oshish
+discuss||predlogsiz: discuss the problem (discuss about emas)
+marry||predlogsiz: marry somebody
+enter||predlogsiz: enter the room
+phone||predlogsiz: phone me
+reach||predlogsiz: reach the station
+answer||predlogsiz: answer the question
+visit||predlogsiz: visit a museum

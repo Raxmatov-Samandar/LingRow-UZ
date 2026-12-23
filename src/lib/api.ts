@@ -11,7 +11,7 @@ import type {
   CambridgeBook, CambridgeBookPart, BookKind, TranscriptCue, OnboardingState,
   LessonTrack, IeltsSkill,
 } from '@/types';
-import { tilmoReply } from '@/lib/tilmoBot';
+import { loadTilmo, type Answer, type Ask } from '@/lib/tilmo';
 import {
   LEVELS, VOCAB, QUIZ, BADGES, LEADERBOARD,
   PARENT_CHILDREN, PARENTAL_CONTROLS, DAILY_REPORTS, CHILD_LEARNING,
@@ -467,22 +467,28 @@ function mapLessonRow(r: {
 
 export interface TutorChatMsg { role: 'user' | 'assistant'; content: string; }
 
+/** AI xato qaytarsa (masalan, balans tugagan), shuncha vaqt so'ralmaydi — o'quvchi har safar kutib qolmasin. */
+const AI_REST = 5 * 60_000;
+let aiRestUntil = 0;
+
 export const tutor = {
-  /** Send the running conversation to Tilmo. */
-  async chat(messages: TutorChatMsg[], section?: 'listening'|'reading'|'writing'|'speaking') {
-    const lastUser = [...messages].reverse().find(m => m.role === 'user')?.content ?? '';
-    const offline = () => ({ reply: tilmoReply(lastUser, section), model: 'tilmo-offline' });
-    if (useMock) {
-      await wait(700 + Math.random() * 700);
-      return offline();
+  /**
+   * Suhbatdagi oxirgi savolga javob. AI ishlasa — AI, aks holda Tilmo'ning o'z bazasi (lib/tilmo).
+   * Tilmo bergan mashqqa javob har doim o'zida tekshiriladi.
+   */
+  async ask(messages: TutorChatMsg[], question: Ask, section?: 'listening'|'reading'|'writing'|'speaking'): Promise<Answer & { offline: boolean }> {
+    const own = async () => ({ ...(await loadTilmo()).answer({ ...question, section }), offline: true });
+    if (question.history?.at(-1)?.meta?.quiz) {
+      const a = await own();
+      if (a.kind === 'natija') return a;
     }
-    // Until the AI backend is reliably available, never leave the learner
-    // without an answer: fall back to Tilmo's built-in replies.
+    if (useMock || Date.now() < aiRestUntil) return own();
     try {
       const res = await fn<{ reply: string; model: string }>('ielts-tutor', { messages, section });
-      return res?.reply?.trim() ? res : offline();
+      return res?.reply?.trim() ? { kind: 'ai', text: res.reply, offline: false } : own();
     } catch {
-      return offline();
+      aiRestUntil = Date.now() + AI_REST;
+      return own();
     }
   },
 };

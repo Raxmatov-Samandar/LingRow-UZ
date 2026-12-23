@@ -1,5 +1,12 @@
 import { learnerNote, useLearner } from '@/lib/path/useLearner';
 import { useAuth } from '@/store/auth';
+import { Link } from 'react-router-dom';
+import { getLang } from '@/i18n';
+import { exerciseKey, remember } from '@/lib/adaptive';
+import { useHistory } from '@/lib/path/useLearner';
+import { learn } from '@/lib/skills';
+import { bandForecast } from '@/lib/textSkill';
+import { loadTilmo, type Action } from '@/lib/tilmo';
 import { BookOpen, Headphones, Mic, PenLine, Sparkles, type LucideIcon } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -71,6 +78,9 @@ export function AiTutor() {
   // Zaif mavzular va unutilayotgan so'zlar — misol va mashqni shularga moslash uchun.
   const learner = useLearner();
   const level = useAuth(s => s.onboarding.level);
+  const memory = useHistory();
+  // Birinchi javob kutdirmasin: Tilmo'ning bazasi sahifa ochilganda yuklanadi.
+  useEffect(() => { void loadTilmo().catch(() => {}); }, []);
 
   async function send(text: string) {
     const trimmed = text.trim();
@@ -89,8 +99,19 @@ export function AiTutor() {
       const history = [contextMsg, ...useTutor.getState().messages]
         .map(m => ({ role: m.role, content: m.content }));
 
-      const res = await tutor.chat(history, section === 'general' ? undefined : section);
-      addMessage({ role: 'assistant', content: res.reply });
+      const turns = useTutor.getState().messages.slice(0, -1).slice(-24).map(m => ({ role: m.role, content: m.content, meta: m.meta }));
+      const band = (part: 'reading' | 'listening') => { const f = bandForecast(memory, part, 'AC', level); return f.reliable ? (f.low === f.high ? f.low.toFixed(1) : `${f.low.toFixed(1)}–${f.high.toFixed(1)}`) : undefined; };
+      const { text: reply, offline, ...meta } = await tutor.ask(history, {
+        text: trimmed, history: turns, ui: getLang(),
+        learner: { level, weak: learner.weak, words: learner.words, slips: learner.slips, learned: Object.keys(memory).filter(k => !k.startsWith('#')).length, band: { reading: band('reading'), listening: band('listening') } },
+      }, section === 'general' ? undefined : section);
+      // Suhbatdagi mashq ham o'quvchining umumiy bilim modeliga yoziladi.
+      if (meta.graded) {
+        const { lesson, q, options, ok } = meta.graded;
+        learn([{ lesson, ok, guess: 1 / options, item: exerciseKey(lesson, q) }]);
+        remember({ [exerciseKey(lesson, q)]: ok });
+      }
+      addMessage({ role: 'assistant', content: reply, ...(offline ? { meta, offline } : {}) });
     } catch (e) {
       addMessage({ role: 'assistant', content: t('ui.tutor.lostThought', { msg: (e as Error).message }) });
     } finally {
@@ -98,6 +119,7 @@ export function AiTutor() {
     }
   }
 
+  const last = messages[messages.length - 1];
   return (
     <>
       <Cosmos />
@@ -140,6 +162,7 @@ export function AiTutor() {
           <div className="glass-panel flex-1 lg:flex-none flex flex-col min-h-0 overflow-hidden">
             <div ref={scrollRef} className="flex-1 overflow-auto p-4 lg:p-6 flex flex-col gap-4">
               {messages.map(m => <Bubble key={m.id} role={m.role} content={m.content} />)}
+              {!isThinking && last?.role === 'assistant' && !!last.meta?.actions?.length && <Actions key={last.id} actions={last.meta.actions} onSend={send} />}
               {isThinking && <Thinking />}
             </div>
 
@@ -165,7 +188,7 @@ export function AiTutor() {
                 </button>
               </div>
               <p className="mt-2 text-[10px] text-slate-500 text-center">
-                {t('tutor.disclaimer')}
+                {last?.offline ? t('tutor.offline') : t('tutor.disclaimer')}
               </p>
             </form>
           </div>
@@ -176,6 +199,22 @@ export function AiTutor() {
 }
 
 // ───────────────────────── helpers ─────────────────────────
+
+/** Javob ostidagi tugmalar: keyingi savol, darsga havola yoki so'zni takrorlashga qo'shish. */
+function Actions({ actions, onSend }: { actions: Action[]; onSend: (text: string) => void }) {
+  const { t } = useTranslation();
+  const [added, setAdded] = useState(false);
+  const style = 'rounded-xl border border-white/15 bg-white/[0.06] px-3.5 py-2 text-left text-[13px] font-semibold text-slate-100 transition hover:bg-white/[0.12] active:scale-[0.98] disabled:opacity-60';
+  return (
+    <div className="-mt-1 ml-[52px] flex flex-wrap gap-2" data-testid="tilmo-actions">
+      {actions.map(a => (a.to
+        ? <Link key={a.label} to={a.to} className={style}>{a.label}</Link>
+        : a.add
+          ? <button key={a.label} type="button" className={style} disabled={added} onClick={() => { remember({ [a.add!]: false }); setAdded(true); }}>{added ? t('practice.text.added') : a.label}</button>
+          : <button key={a.label} type="button" className={style} onClick={() => onSend(a.send!)}>{a.label}</button>))}
+    </div>
+  );
+}
 
 function Bubble({ role, content }: { role: 'user' | 'assistant'; content: string }) {
   if (role === 'user') {

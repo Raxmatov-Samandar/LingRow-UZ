@@ -1,0 +1,445 @@
+# Tilmo sinov savollari. Format: tur | savol | javobda bo'lishi shart (regex, && — hammasi) | bo'lmasligi shart (ixtiyoriy)
+# @uz(so'z) @ru(so'z) @def(so'z) @ipa(so'z) — lug'atdagi qiymat; oldingi savol: "savol1 >> savol2"
+# "dev" — sozlash uchun, "test" — faqat yakuniy o'lchov uchun (o'qitishda ham, sozlashda ham ishlatilmaydi).
+== dev
+so'z | reluctant so'zi nima degani? | @uz(reluctant)
+so'z | abandon tarjimasi | @uz(abandon)
+so'z | achieve nima | @uz(achieve)
+so'z | environment degani nima edi | @uz(environment)
+so'z | recieve so'zining ma'nosi | receive && @uz(receive)
+so'z | what does increase mean | @def(increase)
+so'z | как переводится слово although | @ru(although)
+so'z | kitob inglizcha nima bo'ladi | \bbook\b
+so'z | ingliz tilida yomg'ir qanday aytiladi | \brain\b
+so'z | benefits nima degani | @uz(benefit)
+so'z | qaror qabul qilmoq inglizchasiga | \bdecide\b|make a decision
+so'z | knowledge ruscha tarjimasi | @ru(knowledge)
+so'z | что значит слово improve | @ru(improve)
+so'z | enviroment tarjima | @uz(environment)
+so'z | by the way nima degani | aytgancha|aytmoqchi|darvoqe
+ibora | break the ice idiomasi nimani anglatadi | suhbat|tanish|noqulay|muz
+ibora | take off nima degani | yech|uch
+ibora | what does give up mean | stop|quit
+ibora | look after bilan look for farqi | qara|g'amxo'r|parvarish && qidir|izla
+ibora | piece of cake nima | oson
+ibora | что значит run out of | законч|кончи|израсход|заканч
+ibora | once in a blue moon ma'nosi | kamdan|ahyon|juda kam|juda siyrak
+ibora | get along with nima degani | kelish|chiqish|til top
+farq | borrow va lend farqi nima | borrow && lend && olmoq|olib|olasiz|olish && bermoq|berib|berasiz|berish
+farq | make bilan do ni farqi | make && \bdo\b && homework|mistake|housework
+farq | since bilan for ni qanday ishlataman | since && \bfor\b && boshla|paytdan|vaqtdan|davom|muddat
+farq | What's the difference between say and tell? | \bsay\b && \btell\b && \bme\b|someone|somebody|person|listener
+farq | present perfekt bilan past simple farqi | present perfect && past simple && yesterday|ago|aniq vaqt|last
+farq | В чем разница между will и going to | \bwill\b && going to && план|решени|намерен
+farq | much yoki many qachon | sanal
+farq | some va any farqi | \bsome\b && \bany\b && inkor|so'roq|savol
+farq | few bilan a few ni farqi bormi | a few && yetarli|bir nechta|deyarli|kam
+farq | affect yoki effect | fe'l|verb && \bot\b|noun
+farq | in on at farqi vaqtda | \bin\b && \bon\b && \bat\b && kun && soat
+farq | learn va study farqi | \blearn\b && \bstudy\b
+shakl | go ning past formasi | \bwent\b
+shakl | write ni 3 formasi | written
+shakl | child ko'pligi qanday | children
+shakl | children ko'pligi to'g'rimi childs | children
+shakl | advice sanaladimi | sanalmay
+shakl | good ning qiyosiy darajasi | better && best
+shakl | past participle of eat | eaten
+shakl | форма прошедшего времени buy | bought
+shakl | study past simple da qanday yoziladi | studied
+predlog | interested in yoki interested on | interested in
+predlog | depend dan keyin qaysi predlog keladi | depends? on
+predlog | good at mi good in mi | good at
+predlog | a university yoki an university | \ba university
+predlog | hour oldidan a qo'yamanmi an | an hour
+predlog | dushanba kuni on monday bo'ladimi in monday | on monday
+predlog | listen music to'g'rimi | listen to
+gap | She don't like coffee to'g'rimi? | she doesn't like coffee
+gap | I have went to London last year tekshirib ber | I went to London last year
+gap | nega I am agree xato? | \bI agree\b
+gap | men doim he go deb yozaman nega xato | he goes
+gap | correct my sentence: He have two brother | he has two brothers
+gap | I very like football | I really like football|I like football very much
+gap | проверь предложение: She can to swim very good | she can swim very well
+gap | Yesterday I go to the market and buy apples. xatosi bormi | went to the market && bought
+gap | We was at home yesterday | we were at home
+gap | I am live in Tashkent | \bI live in Tashkent
+gap | He is more taller than me shu gap to'g'rimi | he is taller than me
+gap | She is teacher togrimi | she is a teacher
+gap | Did you went to school? | did you go to school
+gap | I want go home tekshir | I want to go home
+gap | There is many people in the park | there are many people
+gap | If it will rain, I will stay at home | if it rains
+gap | He is my best friend. togrimi? | to'g'ri|xato topmadim|xato yo'q | tuzatilgan
+gap | She has lived here since 2010 to'g'ri yozdimmi | to'g'ri|xato topmadim|xato yo'q | tuzatilgan
+gap | I enjoy to read books | I enjoy reading books
+gap | My informations are old | information is old
+qoida | qachon the ishlatiladi | \bthe\b && aniq|ma'lum|ikkinchi
+qoida | passive voice qanday yasaladi | \bbe\b|is made|was built|is/are|am / is / are|am/is/are && V3|3-shakl|uchinchi shakl|past participle
+qoida | conditional 2 ga misol | \bif\b[^.]*would|would[^.]*\bif\b
+qoida | present perfect qachon ishlatiladi | have|has && tajriba|natija|hozir|aniq vaqt
+qoida | reported speech tushuntirib ber | said|told
+qoida | gerund va infinitive qoidasi | enjoy|finish|avoid && want|decide|hope
+qoida | modal fe'llar nima | \bcan\b|must|should
+qoida | when do I use present continuous | now|at the moment && ing\b
+qoida | как образуется past continuous | was|were && ing\b
+qoida | used to qanday ishlatiladi | used to && odat|ilgari|avval|o'tmish
+qoida | relative clause nima, who which | \bwho\b && which
+qoida | so'roq gap qanday tuziladi | \bdo\b|does|did
+qoida | inversion nima | never|not only|rarely|hardly
+qoida | wish qanday ishlatiladi | \bwish\b && past|had|o'tgan
+qoida | tag question haqida | isn't it|aren't|don't you|isn't
+talaffuz | th tovushini qanday aytaman | \btil && tish
+talaffuz | though qanday o'qiladi | @ipa(though)
+talaffuz | ship va sheep farqi talaffuzda | qisqa && uzun|cho'zi
+shaxsiy | mening zaif joylarim qaysi | much / many
+shaxsiy | bugun nima qilay | takrorla|mashq|dars
+shaxsiy | milliy sertifikat qachon bo'ladi | yanvar|fevral|aprel
+shaxsiy | b2 uchun necha ball kerak milliy sertifikatda | \b51\b
+shaxsiy | menga mashq ber | \bA\)
+shaxsiy | ielts 7 olish uchun nechta togri javob kerak | \b(29|30|31|32)\b
+shaxsiy | parolimni unutdim | parol
+shaxsiy | ilova bormi telefonga | google play
+davom | passive voice qanday yasaladi >> misol ber | \b(is|are|was|were|been|be) \w+(ed|en|t|de|ld)\b
+davom | borrow va lend farqi nima >> yana misol | borrow|lend
+davom | present perfect qachon ishlatiladi >> tushunmadim | have|has
+bilmaydi | kvant fizikasi nima | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | bugun toshkentda havo necha gradus | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | menga python kod yozib ber | bilmayman|ingliz tili|javob bera olmayman|gapira olmayman|yordam bera olmayman
+bilmaydi | dollar kursi qancha | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | who won the world cup in 2018 | don't know|can't|English
+== test
+so'z | opportunity degani nima? | @uz(opportunity)
+so'z | persuade so'zini tarjima qilib ber | @uz(persuade)
+so'z | tell me the meaning of crucial | @def(crucial)
+so'z | necessary ma'nosi nma | @uz(necessary)
+so'z | accomodation nima degan so'z | accommodation && @uz(accommodation)
+so'z | перевод слова environment | @ru(environment)
+so'z | что означает approach | @ru(approach)
+so'z | muvaffaqiyat inglizchada qanday boladi | \bsuccess\b
+so'z | how do you say oila in English | \bfamily\b
+so'z | uchrashuv so'zi ingilizcha | \bmeeting\b|appointment
+so'z | countries degani | @uz(country)
+so'z | definately nima | definitely
+so'z | worth it nima degani | arzi
+so'z | слово здоровье на английском | \bhealth\b
+so'z | as soon as nima degani | bilanoq|zahoti|hamono|bilan darhol
+ibora | under the weather degani nima | tob|kasal|mazasi|betob
+ibora | hit the books nimani bildiradi | o'qi|dars|o'rgan
+ibora | put off ma'nosi | kechik|qoldir|keyinga
+ibora | what does look forward to mean | pleas|happy|excit|wait
+ibora | turn down bilan turn up farqi | past|rad && baland|kel|paydo
+ibora | что такое break down | слома|полом|ломат
+ibora | find out nima | bilib|aniqla
+ibora | cost an arm and a leg ma'nosi | qimmat
+farq | bring va take ni farqi qanday | \bbring\b && \btake\b && olib kel && olib ket|olib bor
+farq | job bilan work bir xilmi | \bjob\b && \bwork\b && sanal
+farq | hear yoki listen | \bhear\b && listen
+farq | look see watch farqi | \blook\b && \bsee\b && watch
+farq | в чем разница между fun и funny | \bfun\b && funny && смешн
+farq | must bilan have to farqi | \bmust\b && have to
+farq | each va every farqi bormi | \beach\b && every
+farq | so va such qachon | \bso\b && \bsuch\b && \bot\b|sifat
+farq | too va very farqi | \btoo\b && \bvery\b && ortiq|haddan|juda
+farq | loose lose farqi | \blose\b && \bloose\b
+farq | been va gone farqi | \bbeen\b && \bgone\b && qayt
+farq | less va fewer | \bless\b && fewer && sanal
+shakl | take past simple da | \btook\b
+shakl | break ning uchinchi shakli nima | broken
+shakl | foot ning kopligi | \bfeet\b
+shakl | bad ning darajalari | worse && worst
+shakl | furniture kopligi bormi | sanalmay
+shakl | second and third forms of begin | began && begun
+shakl | третья форма глагола see | \bseen\b
+shakl | happy qiyosiy daraja | happier
+shakl | stop ga ing qo'shsak qanday yoziladi | stopping
+predlog | afraid dan keyin of keladimi from | afraid of
+predlog | married with or married to | married to
+predlog | an hour mi a hour | an hour
+predlog | arrive at yoki arrive to | arrive (at|in)
+predlog | soat 7 da uchrashamiz at 7 mi on 7 mi | at 7|at seven|soat[^.]*\bat\b|\bat\b[^.]*soat
+predlog | discuss about to'g'rimi | predlogsiz|discuss (the|something|it|a|sth)|aboutsiz|"about" kerak emas|about kerak emas|about ishlatilmaydi
+predlog | honest oldida a yoki an | an honest
+gap | He don't know my name | he doesn't know my name
+gap | My brother work in a bank shu to'g'rimi | my brother works in a bank
+gap | I didn't saw him yesterday | I didn't see him yesterday
+gap | They has a big house. | they have a big house
+gap | I am student of university, xatosi bormi? | I am a student
+gap | check this: She is married with a doctor | married to a doctor
+gap | This is the most biggest city in Uzbekistan | the biggest city
+gap | I have many homeworks | (a lot of|much) homework\b
+gap | We discussed about the problem | we discussed the problem
+gap | I live here since five years tekshiring | for five years
+gap | How many money do you have? | how much money
+gap | Where you live? | where do you live
+gap | He said me that he was tired | he told me that|he said that
+gap | I look forward to meet you | look forward to meeting
+gap | I'm boring in this lesson, to'g'rimi | I'm bored
+gap | исправь ошибки: I born in 1999 | I was born in 1999
+gap | She sings very beautiful | very beautifully
+gap | I have been to Samarkand twice. to'g'rimi | to'g'ri|xato topmadim|xato yo'q | tuzatilgan
+gap | The weather was cold, so we stayed at home. tekshirib bering | to'g'ri|xato topmadim|xato yo'q | tuzatilgan
+gap | I must to go now | I must go now
+qoida | past simple haqida tushuntir | past simple && yesterday|ago|last|-ed|tugagan
+qoida | could have done qanday ishlatiladi | could have
+qoida | present simple da s qachon qo'shiladi | \bhe\b|\bshe\b|he/she/it
+qoida | how to make comparatives | -er\b|\ber\b|more
+qoida | future perfect nima | will have
+qoida | когда используется present perfect continuous | have been|has been
+qoida | there is there are qoidasi | there is && there are
+qoida | unless nima va qanday ishlatiladi | unless && if not|agar|-masa|bo'lmasa
+qoida | however although ni qanday ishlataman | however && although
+qoida | have something done nima | had|have && done|cut|repaired|fixed
+qoida | third conditional formulasi | \bhad\b && would have
+qoida | object pronouns qaysilar | \bme\b && \bhim\b
+qoida | countable uncountable ni tushuntiring | sanal
+qoida | cleft sentence nima | it (is|was)|what i
+qoida | so do I neither do I qachon ishlatiladi | so do i && neither
+talaffuz | w bilan v ni qanday farqlayman | \blab
+talaffuz | comfortable qanday talaffuz qilinadi | @ipa(comfortable)
+talaffuz | ed oxirida qanday oqiladi | /t/ && /d/
+shaxsiy | darajam qanaqa hozir | A2|elementary
+shaxsiy | nimani takrorlashim kerak | much / many|so'z
+shaxsiy | sertifikat necha yil amal qiladi | 2 yil|ikki yil
+shaxsiy | multilevel speaking nechta savol | \b8\b
+shaxsiy | test qilib ko'r meni | \bA\)
+shaxsiy | writing task 2 nechta so'z | \b250\b
+shaxsiy | akkauntimni qanday o'chiraman | o'chir
+shaxsiy | qancha so'z o'rgandim | \b(3|uch)\b
+davom | third conditional formulasi >> yana bitta misol | \bhad\b
+davom | say va tell farqi >> mashq ber shunga | \bA\)
+davom | reluctant nima degani >> gapda ishlatib ber | reluctant
+bilmaydi | retsept yozib ber osh uchun | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | prezident kim | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | matematikadan integral yechib ber | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | bitcoin olsam bo'ladimi | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | какая сегодня погода в москве | не знаю|английск|не могу
+== yangi
+so'z | generous nima deyiladi o'zbekchada | @uz(generous)
+so'z | menga consequence so'zini tushuntirib bering | @uz(consequence)
+so'z | tez so'zi inglizchada nima | \b(fast|quick|quickly|rapid)\b
+so'z | charchadim ingliz tilida qanday bo'ladi | \btired\b
+so'z | what is the meaning of sustainable | @def(sustainable)
+so'z | vocabluary degani nima | vocabulary
+so'z | childhood manosi qanaqa | @uz(childhood)
+so'z | как будет по-английски погода | \bweather\b
+so'z | что такое budget | @ru(budget)
+so'z | sog'liq inglizcha | \bhealth\b
+ibora | get rid of nimani bildiradi | qutul|xalos
+ibora | what does run out of mean | no more|finish|use
+ibora | on time va in time farqi | vaqtida && ulgur|vaqtliroq|oldin
+ibora | grow up o'zbekchasi | ulg'ay|katta bo'l
+ibora | keep in mind degani | yod|esda|xotira|unutma
+farq | will va would farqi | \bwill\b && \bwould\b
+farq | talk bilan speak bir xil ma'nomi | \btalk\b && \bspeak\b
+farq | good va well ni qachon ishlatamiz | \bgood\b && \bwell\b && sifat && ravish
+farq | nima farqi bor its va it's | it is
+farq | in the end va at the end farqi | in the end && at the end
+farq | win beat farqi | \bwin\b && \bbeat\b
+farq | чем отличается lend от borrow | \blend\b && \bborrow\b
+shakl | think ikkinchi shakli | thought
+shakl | teeth birligi nima | tooth
+shakl | cheap cheaper cheapest yoki more cheap | cheaper
+shakl | past tense of teach | taught
+shakl | lie lay lain qaysi fe'l | \blie\b && \blay\b
+shakl | man ning ko'pligi mans bo'ladimi | \bmen\b
+predlog | wait dan keyin for kerakmi | wait for|wait (for)
+predlog | tired of yoki tired from | tired of
+predlog | umbrella oldida an bo'ladimi a | an umbrella
+predlog | in may yoki on may qaysi biri | in may
+gap | My sister have a cat togrimi | my sister has a cat
+gap | I am go to school every day | I go to school every day
+gap | He didn't came yesterday | he didn't come yesterday
+gap | We are students in this school. bu gap to'g'rimi | to'g'ri|xato topmadim|xato yo'q | tuzatilgan
+gap | I have a two sisters | I have two sisters
+gap | Can you tell me where is the station? | where the station is
+gap | She is more beautiful then her sister | more beautiful than
+gap | I want to learning English | want to learn English
+gap | There are a book on the table xatosi nimada | there is a book
+gap | I am here since Monday | have been here since Monday
+gap | He go to work by bus every day | he goes to work
+gap | проверь: I am study English two years | I (have been studying|have studied|study) English
+gap | Everybody know this song | everybody knows
+gap | I'm not agree with you | I don't agree
+qoida | present perfectni tushuntirib bering iltimos | have|has
+qoida | o'zlashtirma gapda zamonlar qanday o'zgaradi | said|told
+qoida | artikl qo'yilmaydigan holatlar | artikl
+qoida | had better qanday ishlatiladi | had better
+qoida | as as qoidasi | \bas\b.*\bas\b
+qoida | when should I use the passive | \bbe\b|was|is
+qoida | can va could o'tmishda | could
+shaxsiy | bugungi rejam qanaqa | takrorla|mashq|dars
+shaxsiy | qaysi mavzularni yaxshi bilmayman | much / many
+shaxsiy | milliy sertifikatga qachongacha yozilish mumkin | dekabr|yanvar|mart
+shaxsiy | c1 olish uchun necha ball | \b65\b
+davom | will va going to farqi >> mashq qilib ko'raylik | \bA\)
+davom | generous nima >> yana bitta misol keltir | generous
+davom | word order haqida >> batafsilroq tushuntir | ega|fe'l
+== yangi2
+so'z | curious degan so'zni bilasizmi | @uz(curious)
+so'z | shoshilmoq inglizchada | \bhurry\b|rush
+so'z | ingilizcha daraxt nima | \btree\b
+so'z | weather soziga misol kerak | weather
+so'z | translate the word gratitude | @def(gratitude)
+so'z | temprature nima degani | temperature
+so'z | knives nima | \bknife\b
+so'z | что означает слово stubborn | упрям|нет в моём словаре
+so'z | как по английски зонт | umbrella
+so'z | men exhausted so'zini eshitdim ma'nosi qanday ekan | charcha|holdan
+so'z | baxtli bo'lish inglizchasi | \bhappy\b|happiness
+ibora | make up my mind nima degani | qaror
+ibora | what's the meaning of by accident | not on purpose|accident
+ibora | figure out bilan find out farqi | tushun|yechim && bilib|aniqla
+ibora | что значит never mind | неважно|ничего
+ibora | spill the beans degani nima | sir
+farq | which va that farqi | \bwhich\b && \bthat\b
+farq | nice bilan good farqi nimada | \bnice\b && \bgood\b
+farq | when should i use do and when make | \bdo\b && \bmake\b
+farq | qachon in qachon at ishlatamiz | \bin\b && \bat\b
+farq | a little va little | a little && yet
+farq | разница между say tell speak | \bsay\b && \btell\b
+farq | remember to do bilan remember doing | remember to do && remember doing
+farq | could bilan can farqi | \bcould\b && \bcan\b
+shakl | drink drank dan keyin nima keladi | drunk
+shakl | wife ko'plikda qanday | wives
+shakl | big qiyosiy va orttirma darajasi | bigger && biggest
+shakl | what is the past participle of choose | chosen
+shakl | travel ing shaklida bitta l mi ikkita | travelling
+shakl | money ko'pligi moneys bo'ladimi | sanalmay
+predlog | proud dan keyin qanday predlog | proud of
+predlog | look at the board to'g'rimi | look at|to'g'ri
+predlog | european oldidan a yoki an | a european
+predlog | at the weekend yoki in the weekend | at the weekend|on the weekend|at the
+predlog | explain me yoki explain to me | explain[^.]*to me|explain to
+gap | I am 16 years. shu to'g'rimi | years old
+gap | Yesterday I have seen him | I saw him yesterday|Yesterday I saw him
+gap | She don't knows my name | she doesn't know my name
+gap | I like to listening music | listen(ing)? to music
+gap | My parents lives in Fergana | my parents live
+gap | What time you wake up? | what time do you wake up
+gap | He is good in football tekshirib bering | good at football
+gap | I'm going to the home now | going home
+gap | This book is more interesting than that one. to'g'rimi | to'g'ri|xato topmadim|xato yo'q | tuzatilgan
+gap | If I will have time, I will help you | if I have time
+gap | I didn't went nowhere yesterday | didn't go anywhere
+gap | My father is a engineer | an engineer
+gap | She can plays the piano very well | she can play the piano
+gap | I have never been in London. xato bormi | never been to London|to'g'ri|xato topmadim
+gap | We are waiting the bus | waiting for the bus
+gap | проверь пожалуйста: he work every day | he works every day
+qoida | how do we form questions in the past simple | \bdid\b
+qoida | s qachon es qachon qo'shiladi ko'plikda | -es|es\b
+qoida | second conditional va first conditional farqi | \bwill\b && \bwould\b
+qoida | much many a lot of | \bmany\b && \bmuch\b
+qoida | nega the sun deyiladi | \bthe\b
+qoida | relative pronouns ro'yxati | \bwho\b && which
+shaxsiy | hozir nimani o'rgansam foydali bo'ladi | takrorla|mashq|dars
+shaxsiy | sertifikat olish narxi qancha | 594
+shaxsiy | listeningda 6.5 olish uchun nechta topish kerak | \b(26|27)\b
+davom | curious nima degani >> mashq | \bA\)
+davom | she don't like tea >> tushunmadim | does|he / she / it|she
+bilmaydi | menga sevgi xati yozib ber | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | o'zbekiston aholisi qancha | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | qaysi telefon yaxshi iphone yoki samsung | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | tushimda ilon ko'rdim bu nima | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+== yangi3
+so'z | delicious so'zi qanday tarjima qilinadi | @uz(delicious)
+so'z | o'rgimchak ingliz tilida | \bspider\b
+so'z | attitude ma'nosini aytib yubor | @uz(attitude)
+so'z | unfortunetly nima | unfortunately
+so'z | what does appointment mean | @def(appointment)
+so'z | что значит although | @ru(although)
+so'z | yordam bermoq inglizcha qanaqa | \bhelp\b
+so'z | cities so'zi qaysi so'zdan | \bcity\b
+so'z | как сказать "скучно" по-английски | \bboring\b|bored
+ibora | run away nimani anglatadi | qoch
+ibora | call off degani bekor qilmoqmi | bekor
+ibora | put on bilan wear farqi | kiymoq|kiy
+ibora | hurry up nima | shosh
+farq | so va because qanday farq qiladi | \bso\b && \bbecause\b && sabab
+farq | is there a difference between trip and travel | \btrip\b && \btravel\b
+farq | which one is right much people or many people | many people
+farq | hard va hardly farqi | \bhard\b && \bhardly\b
+farq | sometimes sometime farqi | ba'zan
+farq | accept bilan except | \baccept\b && \bexcept\b
+shakl | know ning uchala shakli | knew && known
+shakl | mouse ko'plikda | \bmice\b
+shakl | far degan sifatning darajalari | farther|further
+shakl | run ing formasi | running
+shakl | information sanaladimi yoki yo'q | sanalmay
+predlog | angry with yoki angry to | angry with
+predlog | different dan keyin nima qo'yiladi predlog | different from
+predlog | one hour an hour a hour qaysi | an hour
+predlog | in the morning mi at the morning | in the morning
+gap | I don't know nothing about it | don't know anything
+gap | My sister is more younger than me to'g'rimi | my sister is younger than me
+gap | He have went home | he has gone home
+gap | I going to school now | I am going to school
+gap | What did you bought yesterday? | what did you buy
+gap | She is afraid from dogs | afraid of dogs
+gap | I spend a lot of time to learn English. shu gap to'g'rimi | learning English|to'g'ri|xato topmadim
+gap | He suggested me to go there | suggested (that I|going)
+gap | Our teacher don't give us homework | our teacher doesn't give us
+gap | My brother is taller than me. tekshir | to'g'ri|xato topmadim|xato yo'q | tuzatilgan
+gap | They was playing football | they were playing
+gap | How old you are? | how old are you
+gap | I want a advice | (some|a piece of) advice
+gap | исправь: She have three child | she has three children
+qoida | past continuous qachon kerak bo'ladi | was|were && ing\b
+qoida | shart gaplarning turlari | \bif\b
+qoida | what's a phrasal verb | give up|look after|verb
+qoida | can you explain countable nouns | countable|plural
+qoida | sifat va ravish qanday farqlanadi | sifat && ravish
+qoida | perfect zamonlarda qaysi yordamchi fe'l | have|has
+shaxsiy | men qaysi level man | A2|elementary
+shaxsiy | keling bitta test ishlaylik | \bA\)
+shaxsiy | multilevel imtihoni qachon bo'larkan | yanvar|fevral|aprel
+davom | hard va hardly farqi >> misol | \bhard|hardly
+davom | past continuous nima >> bitta mashq ber | \bA\)
+bilmaydi | menga hazil emas jiddiy she'r yoz | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | qazaqstan poytaxti qaysi shahar | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+== yangi4
+suhbat | assalomu alaykum | salom|assalom
+suhbat | rahmat katta yordam berding | arzimaydi|marhamat|xursand|doim|har doim
+suhbat | sen robotmisan | tilmo|robot|yordamchi
+suhbat | ingliz tilini necha oyda o'rgansa bo'ladi | oy|yil
+suhbat | men charchadim o'qigim kelmayapti | 
+suhbat | writingda bog'lovchilarni qanday ko'paytiraman | however|although|moreover
+suhbat | speakingda jim qolib ketsam nima qilay | think|vaqt|savol
+suhbat | listeningda ovoz tez ketadi ulgurmayman | listening|audio|tingla
+suhbat | ielts va cefr qanday mos keladi | b2 && 5\.5|6
+suhbat | true false not given ni farqlay olmayapman | not given
+suhbat | сколько длится ielts | час|минут
+suhbat | how much does ielts cost | \$|usd|fee|price|so'm|soum|cost
+suhbat | reading passageda vaqt yetmayapti | 20|daqiqa
+suhbat | saytda sertifikat olsa bo'ladimi | sertifikat|multilevel
+suhbat | ota-onam natijamni ko'ra oladimi | ota-ona
+suhbat | error dna nima degani | error dna
+so'z | men uchun "brave" so'zini tarjima qiling | @uz(brave)
+so'z | nima degani "it depends" | bog'liq|qarab|vaziyat
+so'z | hamma narsa ingliz tilida qanday | everything
+so'z | pencil | @uz(pencil)
+so'z | скажи как переводится advantage | @ru(advantage)
+so'z | what's the opposite of generous | selfish|mean|stingy|opposite|qarama
+farq | big large great farqlari | \bbig\b && \blarge\b
+farq | farqi nima: lend, borrow | \blend\b && \bborrow\b
+farq | who's bilan whose | \bwhose\b
+farq | present perfect continuous bilan present perfect farqi | have been && v3|result|natija
+shakl | write wrote written misol bilan | written
+shakl | is children singular or plural | child
+shakl | dirty ning comparative shakli | dirtier
+predlog | at home yoki in home | at home
+predlog | on foot yoki by foot | on foot
+gap | I have 2 brother and 1 sister | 2 brothers
+gap | She doesn't likes me | she doesn't like me
+gap | where are you go? | where are you going|where do you go
+gap | I am very exciting for the trip | excited
+gap | Did he went home? | did he go home
+gap | My mother is cooking now. tekshirib bering | to'g'ri|xato topmadim|xato yo'q | tuzatilgan
+gap | he is interesting in music | interested in
+gap | I'll call you when I will arrive | when I arrive
+qoida | a an the ni tushuntirib yubor | \bthe\b
+qoida | present perfect yesterday bilan ishlatiladimi | past simple
+qoida | how to use would rather | would rather
+bilmaydi | menga pul qarz berib tur | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+bilmaydi | yer aylanasi necha km | bilmayman|ingliz tili|javob bera olmayman|yordam bera olmayman
+davom | present continuous qachon >> misollar | \bing\b|ing

@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
+import type { Meta } from '@/lib/tilmo';
 
 export type TutorSection = 'general' | 'listening' | 'reading' | 'writing' | 'speaking';
 
@@ -9,6 +10,9 @@ export interface TutorMessage {
   content:  string;
   ts:       number;
   section?: TutorSection;
+  /** Tilmo'ning o'zi bergan javob: mavzu, mashq va tugmalar. */
+  meta?:    Meta;
+  offline?: boolean;
 }
 
 interface TutorState {

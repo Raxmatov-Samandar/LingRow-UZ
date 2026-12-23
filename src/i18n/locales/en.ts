@@ -743,6 +743,7 @@ export const en = {
     send: 'Send →',
     thinking: 'Tilmo is thinking…',
     disclaimer: 'AI replies can be wrong. Always cross-check band predictions with a real Cambridge mock.',
+    offline: "Tilmo is answering from its own database now: words, rules, sentence checks and exercises.",
   },
 
   // ──────────────── Vocabulary ────────────────

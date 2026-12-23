@@ -1,3 +1,4 @@
+// Eski Tilmo (kalit so'zlar bo'yicha qidiruv): faqat sinov.mjs dagi solishtirish uchun.
 // Tilmo's offline brain: keyword intents from `data/tutor/tilmo-bot.json`.
 // Used in mock mode and whenever the `ielts-tutor` AI is unreachable, so the
 // tutor always answers. The Flutter app ports the same logic

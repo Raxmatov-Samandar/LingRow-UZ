@@ -734,6 +734,7 @@ export const uz: Translation = {
     send: 'Yuborish →',
     thinking: "Tilmo o'ylayapti…",
     disclaimer: "AI javoblari xato bo'lishi mumkin. Bal bashoratlarini har doim haqiqiy Cambridge mock bilan tekshiring.",
+    offline: "Tilmo hozir o'z bazasidan javob beryapti: so'z, qoida, gap tekshirish va mashq.",
   },
 
   vocab: {
