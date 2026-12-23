@@ -23,6 +23,7 @@ import { useActivity } from '@/store/activity'
 import { useProgress } from '@/store/progress'
 import { useTranslation } from 'react-i18next'
 import { getLang } from '@/i18n'
+import { sameSense } from '@/lib/sameSense'
 
 // ─────────────────────────── Types ───────────────────────────
 
@@ -113,7 +114,7 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
     shuffle(pool)
     const picked = pool.slice(0, Math.min(count, pool.length))
     return picked.map(v => {
-      const distractors = vocab.filter(x => x.uz !== v.uz)
+      const distractors = vocab.filter(x => !sameSense(x.uz, v.uz))
       shuffle(distractors)
       const opts = [v.uz, distractors[0]?.uz, distractors[1]?.uz, distractors[2]?.uz].filter(Boolean) as string[]
       while (opts.length < 4) opts.push('—')

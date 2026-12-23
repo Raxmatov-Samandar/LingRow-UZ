@@ -10,13 +10,14 @@ import { DTM_SUBJECTS, tally } from '@/data/dtm/bank'
 import { dailySet } from '@/data/dtm/daily'
 import { useActivity } from '@/store/activity'
 import { useDtmDaily } from '@/store/dtmDaily'
+import { historyNow, itemKey, remember } from '@/lib/adaptive'
 
 export function DtmDaily() {
   const { t } = useTranslation()
   // Natija saqlangach do'kondagi raqam oshadi, lekin ekranda tugagan mashq turadi.
   const [round, setRound] = useState(() => useDtmDaily.getState().round)
   const [right, setRight] = useState<boolean[] | null>(null)
-  const items = useMemo(() => dailySet(round), [round])
+  const items = useMemo(() => dailySet(historyNow()), [round]) // eslint-disable-line react-hooks/exhaustive-deps
   const save = useDtmDaily(s => s.finish)
   const log = useActivity(s => s.log)
 
@@ -25,6 +26,7 @@ export function DtmDaily() {
     const n = r.filter(Boolean).length
     setRight(r)
     save(round, n, items.length)
+    remember(Object.fromEntries(items.map((q, i) => [itemKey('dtm', q.id), r[i]])))
     log('quiz_submitted', { source: 'dtm_daily', correct: n, total: items.length, subjects: tally(items, r) })
   }
   const again = () => {

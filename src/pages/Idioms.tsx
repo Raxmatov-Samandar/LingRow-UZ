@@ -15,6 +15,7 @@ import {
   IDIOM_TOPICS, IDIOMS, idiomsOf, exampleParts, exampleText, matchesIdiom, buildIdiomQuiz,
   type Idiom, type IdiomQuestion,
 } from '@/lib/idioms';
+import { itemKey, remember } from '@/lib/adaptive';
 
 const LEVEL_COLORS: Record<Idiom['level'], string> = {
   B1: 'border-emerald-400/50 text-emerald-300 bg-emerald-400/10',
@@ -47,7 +48,7 @@ export function Idioms() {
   const topicId = params.get('topic') ?? IDIOM_TOPICS[0].id;
   const topic = IDIOM_TOPICS.find(x => x.id === topicId) ?? IDIOM_TOPICS[0];
   const [query, setQuery] = useState('');
-  const [quiz, setQuiz] = useState<{ title: string; picks: Idiom[]; pool: Idiom[]; questions: IdiomQuestion[] } | null>(null);
+  const [quiz, setQuiz] = useState<{ title: string; picks: Idiom[]; questions: IdiomQuestion[] } | null>(null);
   const en = i18n.language.startsWith('en');
   const meaning = useMeaning();
   const activeRef = useRef<HTMLButtonElement>(null);
@@ -59,7 +60,7 @@ export function Idioms() {
   );
 
   const pickTopic = (id: string) => { setQuery(''); setQuiz(null); setParams({ topic: id }, { replace: true }); };
-  const startQuiz = (title: string, picks: Idiom[], pool: Idiom[]) => setQuiz({ title, picks, pool, questions: buildIdiomQuiz(picks, pool, meaning) });
+  const startQuiz = (title: string, picks: Idiom[]) => setQuiz({ title, picks, questions: buildIdiomQuiz(picks, meaning) });
 
   return (
     <>
@@ -77,7 +78,7 @@ export function Idioms() {
             placeholder={t('idioms.search')}
             className="input-glass w-full sm:w-auto sm:flex-1 sm:max-w-xs sm:ml-auto order-last sm:order-none"
           />
-          <button type="button" onClick={() => { setQuery(''); startQuiz(t('idioms.mixed'), IDIOMS, IDIOMS); }}
+          <button type="button" onClick={() => { setQuery(''); startQuiz(t('idioms.mixed'), IDIOMS); }}
                   className="px-4 py-2 rounded-full text-xs font-bold border border-amber-400/50 text-amber-200 bg-amber-400/10 hover:bg-amber-400/20 transition active:scale-[0.97]">
             {t('idioms.mixed')}
           </button>
@@ -103,7 +104,7 @@ export function Idioms() {
           <div className="glass-panel p-4 lg:p-6 lg:overflow-auto min-h-0">
             {quiz ? (
               <IdiomQuiz key={quiz.questions.map(q => q.id).join()} title={quiz.title} questions={quiz.questions}
-                         onAgain={() => setQuiz(q => q && { ...q, questions: buildIdiomQuiz(q.picks, q.pool, meaning) })}
+                         onAgain={() => setQuiz(q => q && { ...q, questions: buildIdiomQuiz(q.picks, meaning) })}
                          onClose={() => setQuiz(null)} />
             ) : (
               <>
@@ -115,7 +116,7 @@ export function Idioms() {
                     {!query && !en && <p lang="en" className="text-sm text-slate-400">{topic.en}</p>}
                   </div>
                   {!query && (
-                    <button type="button" onClick={() => startQuiz(en ? topic.en : topic.uz, idiomsOf(topic.id), idiomsOf(topic.id))}
+                    <button type="button" onClick={() => startQuiz(en ? topic.en : topic.uz, idiomsOf(topic.id))}
                             className="px-4 py-2 rounded-xl text-sm font-bold text-slate-900 bg-cosmic-mint hover:brightness-110 transition active:scale-[0.97]">
                       {t('idioms.practice')}
                     </button>
@@ -228,7 +229,7 @@ function IdiomQuiz({ title, questions, onAgain, onClose }: {
       <div lang={q.kind === 'gap' ? 'en' : undefined} className="mt-4 grid gap-2">
         {q.options.map((o, i) => (
           <button key={o} type="button" disabled={picked !== null}
-                  onClick={() => { setPicked(i); if (i === q.correct) setScore(s => s + 1); }}
+                  onClick={() => { setPicked(i); remember({ [itemKey('idiom', q.idiom.id)]: i === q.correct }); if (i === q.correct) setScore(s => s + 1); }}
                   className={cn('text-left px-4 py-3 rounded-xl border text-sm transition',
                     picked === null && 'border-white/10 text-slate-200 hover:bg-white/[0.06] active:scale-[0.99]',
                     picked !== null && i === q.correct && 'border-emerald-400/60 bg-emerald-400/15 text-emerald-200',

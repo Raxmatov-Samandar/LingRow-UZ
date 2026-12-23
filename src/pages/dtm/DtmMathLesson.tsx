@@ -13,6 +13,7 @@ import { MATH_TOPICS, mathTopic, type MathBlock, type MathExample, type MathQues
 import { passedOf } from '@/data/dtm/school'
 import { useMathLessons } from '@/store/mathLessons'
 import { useActivity } from '@/store/activity'
+import { itemKey, remember } from '@/lib/adaptive'
 
 export function DtmMathLesson() {
   const topic = mathTopic(Number(useParams().n))
@@ -42,6 +43,7 @@ function Lesson({ topic }: { topic: MathTopic }) {
   const submit = () => {
     setSubmitted(true)
     save(topic.id, correct, total)
+    remember(Object.fromEntries(topic.questions.map((q, i) => [itemKey('dtm', `${topic.id}-${i}`), answers[i] === q.answer])))
     log('quiz_submitted', { source: 'dtm_math', topic: topic.id, correct, total, passed })
   }
   useEffect(() => {

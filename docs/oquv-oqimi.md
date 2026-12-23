@@ -38,7 +38,7 @@ Qulf                imtihon bilan      yo'q                     yo'q (fanlar par
 O'quvchining yo'li:
 
 ```
- Ro'yxatdan o'tish ──► Maqsad ──► Daraja ──(bilmayman)──► Aniqlash testi (5 bosqich × 8 savol)
+ Ro'yxatdan o'tish ──► Maqsad ──► Daraja ──(bilmayman)──► Aniqlash testi (10–20 savol, moslashadi)
                                     │                              │
                                     ▼                              ▼
                        ┌────────── Bosh sahifa: "Davom eting" ◄────┘
@@ -84,7 +84,8 @@ Komponentlar:
 - Blok darsi va mini-test: 70%. Ular **ixtiyoriy**: bir marta urinib ko'rilsa, oqimni to'xtatmaydi.
 - Blok yopilishi: Reading va Listening testlari o'tilganda.
 - Imtihon: bloklarning 80%i yopilgach ochiladi, o'tish 24/30. O'tgach daraja ko'tariladi, +200 XP. Pastki daraja imtihonini qayta topshirish darajani tushirmaydi.
-- Aniqlash testi: bosqichdan o'tish 75%, birinchi o'tilmagan bosqichda to'xtaydi. Natija hozirgi darajadan farq qilsa, o'quvchi o'z darajasida qolishi mumkin.
+- Aniqlash testi moslashuvchan (`src/lib/path/placement.ts`): har javobdan keyin daraja ehtimoli qayta hisoblanadi, keyingi savol eng ko'p ma'lumot beradigan bosqichdan olinadi; 85% aniqlikda yoki 20 savolda tugaydi (kamida 10). Boshqa testlar savolni `src/lib/adaptive.ts` orqali o'quvchi tarixidan tanlaydi.
+- Har savolda to'g'ri javob bitta: tarjimasi umumiy so'z (`src/lib/sameSense.ts`) yoki ma'nosi yaqin idioma (`like`) variantga tushmaydi. Natija hozirgi darajadan farq qilsa, o'quvchi o'z darajasida qolishi mumkin.
 - Hozirgi daraja = `profiles.level`; shu darajaning imtihoni o'tilgan bo'lsa — keyingisi.
 - IELTS: ochiq, lekin B1 dan pastda "hali erta" eslatmasi chiqadi va bosh sahifada taklif qilinmaydi. Bo'sh topshirilgan test hisoblanmaydi.
 - DTM: oxirgi ishlangan fandan davom etadi. Tarixning eski nashrlari hisobga kirmaydi.

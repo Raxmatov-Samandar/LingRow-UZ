@@ -1,19 +1,17 @@
-// Darajani aniqlash testi: A1 dan C1 gacha 5 bosqich × 8 savol. Birinchi o'tilmagan bosqichda to'xtaydi.
-import { useRef, useState } from 'react'
+// Moslashuvchan daraja testi: savollar bittalab chiqadi, har javobdan keyin qiyinligi o'zgaradi (lib/path/placement.ts).
+import { useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
 import { ArrowRight } from 'lucide-react'
 import { Bar, stageName } from './parts'
 import { PaperQuestion } from './PaperQuestion'
-import { passedAt } from '@/lib/path/levels'
-import { shuffleOptions, type ChoiceQuestion } from '@/lib/shuffle'
+import { historyNow, itemKey, remember } from '@/lib/adaptive'
+import { AdaptivePlacement, PLACEMENT_MAX } from '@/lib/path/placement'
+import type { ChoiceQuestion } from '@/lib/shuffle'
 import type { LessonLevel } from '@/types'
 
 interface Placement { passMark: number; stages: { cefr: string; questions: ChoiceQuestion[] }[] }
-const load = async () => {
-  const data = (await import('@/data/path/placement.json')).default as Placement
-  return { ...data, stages: data.stages.map(s => ({ ...s, questions: s.questions.map(shuffleOptions) })) }
-}
+const load = async () => (await import('@/data/path/placement.json')).default as Placement
 
 /** O'tilgan bosqichlar soni → daraja (ilovadagi qoida bilan bir xil). */
 export const placementLevel = (passedStages: number): LessonLevel =>
@@ -22,11 +20,8 @@ export const placementLevel = (passedStages: number): LessonLevel =>
 /** `current` — hozirgi daraja: natija undan farq qilsa, o'quvchi o'z darajasida qolishi ham mumkin. */
 export function PlacementTest({ onDone, current }: { onDone: (level: LessonLevel) => void; current?: LessonLevel }) {
   const { t } = useTranslation()
-  const { data, isError } = useQuery({ queryKey: ['placement'], queryFn: load, staleTime: Infinity, gcTime: 0 })
-  const [at, setAt] = useState(0)
-  const [answers, setAnswers] = useState<Record<string, string>>({})
+  const { data, isError } = useQuery({ queryKey: ['placement'], queryFn: load, staleTime: Infinity })
   const [level, setLevel] = useState<LessonLevel | null>(null)
-  const topRef = useRef<HTMLDivElement>(null)
 
   if (!data) return <p role="status" className="py-10 text-center text-sm text-slate-300">{isError ? t('path.loadError') : t('common.loading')}</p>
 
@@ -42,33 +37,40 @@ export function PlacementTest({ onDone, current }: { onDone: (level: LessonLevel
     </div>
   )
 
-  const { questions } = data.stages[at]
-  const left = questions.filter(q => !answers[q.id]).length
-  const submit = () => {
-    const correct = questions.filter(q => answers[q.id] === q.options[q.correctIndex]).length
-    const ok = passedAt(data.passMark, { correct, total: questions.length })
-    if (ok && at + 1 < data.stages.length) {
-      setAt(at + 1)
-      requestAnimationFrame(() => topRef.current?.scrollIntoView({ block: 'start' }))
-    } else setLevel(placementLevel(at + (ok ? 1 : 0)))
+  return <Run stages={data.stages} level={current} onEnd={setLevel} />
+}
+
+function Run({ stages, level, onEnd }: { stages: Placement['stages']; level?: LessonLevel; onEnd: (level: LessonLevel) => void }) {
+  const { t } = useTranslation()
+  const [test] = useState(() => {
+    const seen = historyNow()
+    return new AdaptivePlacement(stages, level, id => itemKey('place', id) in seen)
+  })
+  const [now, setNow] = useState(() => test.next()!)
+  const [value, setValue] = useState<string>()
+  const { question, stage } = now
+
+  const answer = (skipped: boolean) => {
+    const ok = !skipped && value === question.options[question.correctIndex]
+    test.answered(stage, ok, skipped)
+    remember({ [itemKey('place', question.id)]: ok })
+    const next = test.next()
+    if (!next) return onEnd(placementLevel(test.passed))
+    setNow(next)
+    setValue(undefined)
   }
   return (
-    <div ref={topRef} className="flex flex-col gap-3">
+    <div className="flex flex-col gap-3">
       <div className="flex items-center gap-3">
-        <Bar value={at} total={data.stages.length} className="flex-1" />
-        <span className="text-xs text-slate-300">{t('path.placementStage', { n: at + 1, total: data.stages.length })}</span>
+        <Bar value={test.asked} total={PLACEMENT_MAX} className="flex-1" />
+        <span className="text-xs text-slate-300">{t('path.placementAt', { n: test.asked + 1, stage: stages[stage].cefr })}</span>
       </div>
-      <div className="paper-panel flex flex-col gap-3 !p-3 sm:!p-5">
-        {questions.map((q, i) => (
-          <PaperQuestion key={q.id} num={i + 1} prompt={q.prompt} options={q.options} value={answers[q.id]}
-                         onChange={v => setAnswers(a => ({ ...a, [q.id]: v }))} />
-        ))}
+      <div className="paper-panel !p-3 sm:!p-5">
+        <PaperQuestion key={question.id} num={test.asked + 1} prompt={question.prompt} options={question.options} value={value} onChange={setValue} />
       </div>
       <div className="flex flex-wrap items-center gap-3">
-        <button type="button" onClick={submit} disabled={left > 0} className="btn-mint disabled:opacity-50">
-          {left > 0 ? t('path.answersLeft', { n: left }) : t('common.next')}
-        </button>
-        <button type="button" onClick={() => setLevel(placementLevel(at))} className="btn-ghost">{t('path.placementStop')}</button>
+        <button type="button" onClick={() => answer(false)} disabled={!value} className="btn-mint disabled:opacity-50">{t('common.next')}</button>
+        <button type="button" onClick={() => answer(true)} className="btn-ghost">{t('path.placementSkip')}</button>
       </div>
     </div>
   )

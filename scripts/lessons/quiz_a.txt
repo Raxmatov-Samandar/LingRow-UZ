@@ -326,7 +326,7 @@ We ___ never tried sushi. | have | has | did
 He has ___ five books. | written | wrote | write
 = | They have visited Khiva. | They has visited Khiva. | They have visit Khiva.
 @a2-10-2
-Have you ___ ridden a horse? | ever | never | ago
+Have you ___ ridden a horse? | ever | since | ago
 I've ___ seen snow. I live in a hot country. | never | ever | yet
 = | She has never flown. | She hasn't never flown. | She never has flew.
 Has he ever ___ a prize? | won | win | wins

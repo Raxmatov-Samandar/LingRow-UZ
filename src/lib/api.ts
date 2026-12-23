@@ -17,11 +17,12 @@ import {
   PARENT_CHILDREN, PARENTAL_CONTROLS, DAILY_REPORTS,
   MOCK_SUBSCRIPTION, MOCK_INVOICES,
 } from '@/data/mock';
-import { ERROR_CATALOG, DIAGNOSTIC_QUESTIONS, buildStratifiedQuiz } from '@/data/errorDna';
+import { ERROR_CATALOG, DIAGNOSTIC_QUESTIONS } from '@/data/errorDna';
 import { supabase, isSupabaseConfigured } from './supabase';
 import { isDevEmail, DEV_PASSWORD } from './dev';
 import { useDna } from '@/store/dna';
 import { useVocabReview } from '@/store/vocabReview';
+import type { Memory } from '@/lib/adaptive';
 
 const useMock = (import.meta.env.VITE_USE_MOCK_API ?? 'true') === 'true' || !isSupabaseConfigured();
 /** True when running against local mock data — no other real users exist to report on. */
@@ -633,14 +634,13 @@ export const dna = {
     return ERROR_CATALOG;
   },
 
-  /** A fresh 20-question sample (4 per category, reshuffled) — a retake
-   *  shows a different set instead of the same fixed order every time. */
+  /** The whole bank without the answer key; AdaptiveDiagnostic picks 20 from it. */
   async getQuestions(): Promise<DiagnosticQuestion[]> {
     if (useMock) {
       await wait();
-      return buildStratifiedQuiz().map(({ id, category, prompt, options }) => ({ id, category, prompt, options }));
+      return DIAGNOSTIC_QUESTIONS.map(({ id, category, prompt, options }) => ({ id, category, prompt, options }));
     }
-    const { data } = await supabase!.rpc('sample_diagnostic_quiz', { p_per_category: 4 });
+    const { data } = await supabase!.rpc('sample_diagnostic_quiz', { p_per_category: 8 });
     return (data ?? []).map((q: { id: string; category: ErrorCategory; prompt: string; options: string[] }) => ({
       id: q.id, category: q.category, prompt: q.prompt, options: q.options,
     }));
@@ -660,7 +660,9 @@ export const dna = {
       p_question_id: questionId, p_selected_index: selectedIndex,
     });
     if (error) throw error;
-    return { correct: data.correct, correctIndex: data.correct_index, explanation: data.explanation };
+    // 0042 gacha server bitta qatorli ro'yxat qaytarardi, keyin — obyekt.
+    const row = Array.isArray(data) ? data[0] : data;
+    return { correct: row.correct, correctIndex: row.correct_index, explanation: row.explanation };
   },
 
   async submitDiagnostic(answers: { questionId: string; selectedIndex: number }[]) {
@@ -998,6 +1000,21 @@ export const blockPractice = {
 // ----------------------- LEARNING PATH RESULTS -----------------------
 // Every other path step (lessons, mini-tests, exams, IELTS and DTM tests),
 // migration 0040. Used only by lib/learningSync.ts.
+
+/** Savollar tarixi (word_memory, 0041) — ilova bilan umumiy. */
+export const itemMemory = {
+  async getAll(): Promise<Record<string, Memory> | null> {
+    if (useMock) return null;
+    const { data, error } = await supabase!.rpc('my_word_memory');
+    if (error) throw error;
+    return (data ?? {}) as Record<string, Memory>;
+  },
+  async save(rows: Record<string, Memory>): Promise<void> {
+    if (useMock) return;
+    const { error } = await supabase!.rpc('save_word_memory', { p_rows: rows });
+    if (error) throw error;
+  },
+};
 
 export const learningProgress = {
   /** 'YYYY-MM-DD' days the learner opened the app or the site (0027). */

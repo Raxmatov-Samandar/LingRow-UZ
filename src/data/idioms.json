@@ -111,7 +111,8 @@
    "en": "extremely pleased and happy",
    "uz": "juda xursand, boshi osmonga yetgan",
    "ru": "на седьмом небе от счастья",
-   "ex": "She was [over the moon] when she got her IELTS result."
+   "ex": "She was [over the moon] when she got her IELTS result.",
+   "like": 1
   },
   {
    "id": "on-cloud-nine",
@@ -121,7 +122,8 @@
    "en": "very happy, especially for a period of time",
    "uz": "baxtdan uchib yurgan, behad xursand",
    "ru": "на седьмом небе",
-   "ex": "After the wedding, they were [on cloud nine] for weeks."
+   "ex": "After the wedding, they were [on cloud nine] for weeks.",
+   "like": 1
   },
   {
    "id": "in-high-spirits",
@@ -131,7 +133,8 @@
    "en": "cheerful, lively and full of energy",
    "uz": "kayfiyati a'lo, ruhi ko'tarinki",
    "ru": "в приподнятом настроении",
-   "ex": "The team was [in high spirits] after the win."
+   "ex": "The team was [in high spirits] after the win.",
+   "like": 1
   },
   {
    "id": "down-in-the-dumps",
@@ -181,7 +184,8 @@
    "en": "feeling happy and friendly",
    "uz": "kayfiyati yaxshi",
    "ru": "в хорошем настроении",
-   "ex": "Dad is [in a good mood] today, so ask him now."
+   "ex": "Dad is [in a good mood] today, so ask him now.",
+   "like": 1
   },
   {
    "id": "a-weight-off-someones-mind",
@@ -201,7 +205,8 @@
    "en": "very happy and confident",
    "uz": "o'zini dunyoning egasidek his qilgan, juda baxtiyor",
    "ru": "на вершине счастья",
-   "ex": "After the interview, I felt [on top of the world]."
+   "ex": "After the interview, I felt [on top of the world].",
+   "like": 1
   },
   {
    "id": "lose-your-temper",
@@ -211,7 +216,8 @@
    "en": "suddenly become angry",
    "uz": "jahli chiqmoq, o'zini tutolmay qolmoq",
    "ru": "выйти из себя",
-   "ex": "Try not to [lose your temper] with the children."
+   "ex": "Try not to [lose your temper] with the children.",
+   "like": 2
   },
   {
    "id": "drive-someone-crazy",
@@ -221,7 +227,8 @@
    "en": "annoy someone very much",
    "uz": "kimnidir jinni qilmoq, juda bezor qilmoq",
    "ru": "сводить с ума, бесить",
-   "ex": "This noise from the street is [driving me crazy]."
+   "ex": "This noise from the street is [driving me crazy].",
+   "like": 3
   },
   {
    "id": "get-on-someones-nerves",
@@ -231,7 +238,8 @@
    "en": "annoy someone, especially by doing something again and again",
    "uz": "asabiga tegmoq",
    "ru": "действовать на нервы",
-   "ex": "His constant complaining [gets on my nerves]."
+   "ex": "His constant complaining [gets on my nerves].",
+   "like": 3
   },
   {
    "id": "see-red",
@@ -241,7 +249,8 @@
    "en": "become very angry",
    "uz": "qoni qaynab ketmoq, g'azabdan ko'zi qonga to'lmoq",
    "ru": "прийти в ярость",
-   "ex": "When he lied to me again, I [saw red]."
+   "ex": "When he lied to me again, I [saw red].",
+   "like": 2
   },
   {
    "id": "fly-off-the-handle",
@@ -251,7 +260,8 @@
    "en": "suddenly become very angry, often for a small reason",
    "uz": "arzimas narsaga portlab ketmoq",
    "ru": "вспылить, сорваться",
-   "ex": "There's no need to [fly off the handle] - it was only a small mistake."
+   "ex": "There's no need to [fly off the handle] - it was only a small mistake.",
+   "like": 2
   },
   {
    "id": "hit-the-roof",
@@ -261,7 +271,8 @@
    "en": "become extremely angry",
    "uz": "g'azabdan tutoqib ketmoq",
    "ru": "рвать и метать",
-   "ex": "Mum will [hit the roof] when she sees this mess."
+   "ex": "Mum will [hit the roof] when she sees this mess.",
+   "like": 2
   },
   {
    "id": "the-last-straw",
@@ -291,7 +302,8 @@
    "en": "answer someone in a very angry way for no good reason",
    "uz": "kimgadir sababsiz o'shqirib bermoq",
    "ru": "наброситься на кого-то, нагрубить",
-   "ex": "I only asked a question - you don't have to [bite my head off]!"
+   "ex": "I only asked a question - you don't have to [bite my head off]!",
+   "like": 2
   },
   {
    "id": "let-off-steam",
@@ -301,7 +313,8 @@
    "en": "do something to get rid of anger or extra energy",
    "uz": "ichidagi g'azabni (energiyani) chiqarib yubormoq",
    "ru": "выпустить пар",
-   "ex": "After work I go running to [let off steam]."
+   "ex": "After work I go running to [let off steam].",
+   "like": 2
   },
   {
    "id": "have-butterflies-in-your-stomach",
@@ -311,7 +324,8 @@
    "en": "feel very nervous before something",
    "uz": "yuragi hapqirmoq, hayajondan ichi titramoq",
    "ru": "сосёт под ложечкой от волнения",
-   "ex": "Before the speaking test, I [had butterflies in my stomach]."
+   "ex": "Before the speaking test, I [had butterflies in my stomach].",
+   "like": 5
   },
   {
    "id": "scared-stiff",
@@ -321,7 +335,8 @@
    "en": "extremely frightened",
    "uz": "qo'rquvdan qotib qolgan",
    "ru": "до смерти напуган",
-   "ex": "I was [scared stiff] when the plane started shaking."
+   "ex": "I was [scared stiff] when the plane started shaking.",
+   "like": 4
   },
   {
    "id": "get-cold-feet",
@@ -331,7 +346,8 @@
    "en": "suddenly feel too nervous to do something you planned",
    "uz": "so'nggi daqiqada qo'rqib, aytganidan qaytmoq",
    "ru": "струсить в последний момент",
-   "ex": "He wanted to propose, but he [got cold feet] at the last minute."
+   "ex": "He wanted to propose, but he [got cold feet] at the last minute.",
+   "like": 5
   },
   {
    "id": "on-edge",
@@ -341,7 +357,8 @@
    "en": "nervous and unable to relax",
    "uz": "asabi tarang, xavotirda",
    "ru": "на взводе, как на иголках",
-   "ex": "Everyone was [on edge] while we waited for the results."
+   "ex": "Everyone was [on edge] while we waited for the results.",
+   "like": 4
   },
   {
    "id": "a-bag-of-nerves",
@@ -351,7 +368,8 @@
    "en": "a very nervous person",
    "uz": "hayajondan o'zini qo'yishga joy topolmagan odam",
    "ru": "комок нервов",
-   "ex": "On my first day at work, I was [a bag of nerves]."
+   "ex": "On my first day at work, I was [a bag of nerves].",
+   "like": 4
   },
   {
    "id": "jump-out-of-your-skin",
@@ -361,7 +379,8 @@
    "en": "be very surprised or frightened suddenly",
    "uz": "qo'rqib, joyidan sakrab tushmoq",
    "ru": "чуть не выпрыгнуть из кожи от испуга",
-   "ex": "The phone rang so loudly that I nearly [jumped out of my skin]."
+   "ex": "The phone rang so loudly that I nearly [jumped out of my skin].",
+   "like": 5
   },
   {
    "id": "keep-your-cool",
@@ -381,7 +400,8 @@
    "en": "suddenly start sweating because you are afraid",
    "uz": "qo'rquvdan sovuq ter bosmoq",
    "ru": "покрыться холодным потом",
-   "ex": "I [broke out in a cold sweat] when I couldn't find my passport."
+   "ex": "I [broke out in a cold sweat] when I couldn't find my passport.",
+   "like": 5
   },
   {
    "id": "have-your-heart-in-your-mouth",
@@ -391,7 +411,8 @@
    "en": "feel very nervous or frightened",
    "uz": "yuragi og'ziga kelmoq, yuragi shuvillamoq",
    "ru": "сердце в пятки ушло",
-   "ex": "I [had my heart in my mouth] as I opened the envelope."
+   "ex": "I [had my heart in my mouth] as I opened the envelope.",
+   "like": 5
   },
   {
    "id": "pluck-up-the-courage",
@@ -411,7 +432,8 @@
    "en": "stop working for the day",
    "uz": "bugungi ishni tugatmoq, yetar demoq",
    "ru": "закончить на сегодня",
-   "ex": "We've done enough - let's [call it a day]."
+   "ex": "We've done enough - let's [call it a day].",
+   "like": 7
   },
   {
    "id": "learn-the-ropes",
@@ -421,7 +443,8 @@
    "en": "learn how to do a new job",
    "uz": "ishning ko'zini o'rganmoq",
    "ru": "освоиться, войти в курс дела",
-   "ex": "It took me a month to [learn the ropes] at my new job."
+   "ex": "It took me a month to [learn the ropes] at my new job.",
+   "like": 7
   },
   {
    "id": "snowed-under",
@@ -441,7 +464,8 @@
    "en": "move to higher positions in your job",
    "uz": "martaba zinapoyasidan ko'tarilmoq",
    "ru": "подниматься по карьерной лестнице",
-   "ex": "She wants to [climb the career ladder] as quickly as possible."
+   "ex": "She wants to [climb the career ladder] as quickly as possible.",
+   "like": 7
   },
   {
    "id": "get-the-sack",
@@ -461,7 +485,8 @@
    "en": "an ordinary office job with normal hours",
    "uz": "soat to'qqizdan beshgacha oddiy ish",
    "ru": "работа с девяти до пяти",
-   "ex": "He left [a nine-to-five job] to start his own business."
+   "ex": "He left [a nine-to-five job] to start his own business.",
+   "like": 6
   },
   {
    "id": "pull-your-weight",
@@ -471,7 +496,8 @@
    "en": "do your fair share of the work",
    "uz": "o'z hissasini qo'shmoq, ishni teng ko'tarmoq",
    "ru": "вносить свою долю труда",
-   "ex": "In a group project, everyone must [pull their weight]."
+   "ex": "In a group project, everyone must [pull their weight].",
+   "like": 7
   },
   {
    "id": "get-down-to-business",
@@ -481,7 +507,8 @@
    "en": "start working on the important thing",
    "uz": "asosiy ishga kirishmoq",
    "ru": "перейти к делу",
-   "ex": "Let's stop chatting and [get down to business]."
+   "ex": "Let's stop chatting and [get down to business].",
+   "like": 7
   },
   {
    "id": "talk-shop",
@@ -491,7 +518,8 @@
    "en": "talk about work when you are not at work",
    "uz": "ishdan tashqarida ham ish haqida gapirmoq",
    "ru": "говорить о работе в нерабочее время",
-   "ex": "Please don't [talk shop] at dinner."
+   "ex": "Please don't [talk shop] at dinner.",
+   "like": 7
   },
   {
    "id": "a-dead-end-job",
@@ -501,7 +529,8 @@
    "en": "a job with no chance of progress",
    "uz": "kelajagi yo'q, o'sish imkoni yo'q ish",
    "ru": "бесперспективная работа",
-   "ex": "He felt stuck in [a dead-end job]."
+   "ex": "He felt stuck in [a dead-end job].",
+   "like": 6
   },
   {
    "id": "cost-an-arm-and-a-leg",
@@ -511,7 +540,8 @@
    "en": "be very expensive",
    "uz": "juda qimmat turmoq, cho'ntakni qoqib ketmoq",
    "ru": "стоить целое состояние",
-   "ex": "A new phone can [cost an arm and a leg]."
+   "ex": "A new phone can [cost an arm and a leg].",
+   "like": 8
   },
   {
    "id": "make-ends-meet",
@@ -521,7 +551,8 @@
    "en": "have just enough money to live",
    "uz": "kunini zo'rg'a o'tkazmoq, tirikchilikni eplamoq",
    "ru": "сводить концы с концами",
-   "ex": "Many students work part-time to [make ends meet]."
+   "ex": "Many students work part-time to [make ends meet].",
+   "like": 9
   },
   {
    "id": "tighten-your-belt",
@@ -531,7 +562,8 @@
    "en": "spend less money than before",
    "uz": "belni mahkam bog'lamoq, xarajatni kamaytirmoq",
    "ru": "затянуть пояс",
-   "ex": "After prices went up, we had to [tighten our belts]."
+   "ex": "After prices went up, we had to [tighten our belts].",
+   "like": 9
   },
   {
    "id": "save-for-a-rainy-day",
@@ -541,7 +573,8 @@
    "en": "save money for a time when you might need it",
    "uz": "qora kun uchun pul yig'moq",
    "ru": "откладывать на чёрный день",
-   "ex": "It's wise to [save for a rainy day]."
+   "ex": "It's wise to [save for a rainy day].",
+   "like": 9
   },
   {
    "id": "break-the-bank",
@@ -551,7 +584,8 @@
    "en": "cost more than you can afford",
    "uz": "byudjetga og'ir tushmoq",
    "ru": "разорить, ударить по карману",
-   "ex": "A short trip to Bukhara won't [break the bank]."
+   "ex": "A short trip to Bukhara won't [break the bank].",
+   "like": 8
   },
   {
    "id": "a-rip-off",
@@ -581,7 +615,8 @@
    "en": "have only enough money for basic needs",
    "uz": "kunlik topganini kunlik yemoq",
    "ru": "еле сводить концы с концами, жить впроголодь",
-   "ex": "For years, the family [lived from hand to mouth]."
+   "ex": "For years, the family [lived from hand to mouth].",
+   "like": 9
   },
   {
    "id": "be-rolling-in-it",
@@ -611,7 +646,8 @@
    "en": "just in time, at the last possible moment",
    "uz": "aynan o'z vaqtida, so'nggi lahzada",
    "ru": "в самый последний момент",
-   "ex": "We reached the station [in the nick of time]."
+   "ex": "We reached the station [in the nick of time].",
+   "like": 10
   },
   {
    "id": "once-in-a-blue-moon",
@@ -621,7 +657,8 @@
    "en": "very rarely",
    "uz": "juda kamdan-kam, yilda bir marta",
    "ru": "очень редко, раз в сто лет",
-   "ex": "I eat fast food only [once in a blue moon]."
+   "ex": "I eat fast food only [once in a blue moon].",
+   "like": 11
   },
   {
    "id": "kill-time",
@@ -641,7 +678,8 @@
    "en": "trying to finish before a time limit",
    "uz": "vaqt bilan poyga qilib",
    "ru": "в условиях нехватки времени",
-   "ex": "In the exam, you are working [against the clock]."
+   "ex": "In the exam, you are working [against the clock].",
+   "like": 10
   },
   {
    "id": "in-the-long-run",
@@ -651,7 +689,8 @@
    "en": "after a long period, in the end",
    "uz": "uzoq muddatda, oxir-oqibat",
    "ru": "в долгосрочной перспективе",
-   "ex": "Reading every day will help you [in the long run]."
+   "ex": "Reading every day will help you [in the long run].",
+   "like": 11
   },
   {
    "id": "time-flies",
@@ -681,7 +720,8 @@
    "en": "at the last possible moment",
    "uz": "eng so'nggi daqiqada",
    "ru": "в последнюю минуту",
-   "ex": "He submitted the essay [at the eleventh hour]."
+   "ex": "He submitted the essay [at the eleventh hour].",
+   "like": 10
   },
   {
    "id": "around-the-corner",
@@ -701,7 +741,8 @@
    "en": "sometimes, not often",
    "uz": "vaqti-vaqti bilan, ba'zan",
    "ru": "время от времени",
-   "ex": "I still visit my old school [from time to time]."
+   "ex": "I still visit my old school [from time to time].",
+   "like": 11
   },
   {
    "id": "hit-the-books",
@@ -711,7 +752,8 @@
    "en": "start studying hard",
    "uz": "o'qishga jiddiy kirishmoq",
    "ru": "засесть за учебники",
-   "ex": "Exams start next week, so I need to [hit the books]."
+   "ex": "Exams start next week, so I need to [hit the books].",
+   "like": 12
   },
   {
    "id": "learn-something-by-heart",
@@ -721,7 +763,8 @@
    "en": "learn something so that you can say it from memory",
    "uz": "yod olmoq",
    "ru": "выучить наизусть",
-   "ex": "We had to [learn the poem by heart]."
+   "ex": "We had to [learn the poem by heart].",
+   "like": 12
   },
   {
    "id": "pass-with-flying-colours",
@@ -771,7 +814,8 @@
    "en": "a person who loves reading",
    "uz": "kitobxon, kitobga mukkasidan ketgan odam",
    "ru": "книжный червь",
-   "ex": "My sister is [a bookworm] - she reads every evening."
+   "ex": "My sister is [a bookworm] - she reads every evening.",
+   "like": 13
   },
   {
    "id": "teachers-pet",
@@ -781,7 +825,8 @@
    "en": "the student the teacher likes most",
    "uz": "o'qituvchining erkatoyi",
    "ru": "любимчик учителя",
-   "ex": "Nobody wants to be called [the teacher's pet]."
+   "ex": "Nobody wants to be called [the teacher's pet].",
+   "like": 13
   },
   {
    "id": "rack-your-brains",
@@ -811,7 +856,8 @@
    "en": "have great success or luck, often suddenly",
    "uz": "omadi chopmoq, katta yutuqqa erishmoq",
    "ru": "сорвать куш",
-   "ex": "With this new job, she really [hit the jackpot]."
+   "ex": "With this new job, she really [hit the jackpot].",
+   "like": 14
   },
   {
    "id": "go-down-the-drain",
@@ -821,7 +867,8 @@
    "en": "be wasted or lost",
    "uz": "havoga uchmoq, behuda ketmoq",
    "ru": "пойти насмарку",
-   "ex": "All my work [went down the drain] when the computer crashed."
+   "ex": "All my work [went down the drain] when the computer crashed.",
+   "like": 15
   },
   {
    "id": "make-it-big",
@@ -831,7 +878,8 @@
    "en": "become very successful or famous",
    "uz": "katta muvaffaqiyatga erishmoq, mashhur bo'lmoq",
    "ru": "добиться большого успеха",
-   "ex": "He moved to London hoping to [make it big] as a singer."
+   "ex": "He moved to London hoping to [make it big] as a singer.",
+   "like": 14
   },
   {
    "id": "back-to-square-one",
@@ -851,7 +899,8 @@
    "en": "fail to have the effect you wanted",
    "uz": "kutilgan natijani bermaslik, puchga chiqmoq",
    "ru": "провалиться, не произвести впечатления",
-   "ex": "His joke [fell flat] - nobody laughed."
+   "ex": "His joke [fell flat] - nobody laughed.",
+   "like": 15
   },
   {
    "id": "the-skys-the-limit",
@@ -871,7 +920,8 @@
    "en": "become more and more successful",
    "uz": "tobora yuksalib bormoq",
    "ru": "добиваться всё больших успехов",
-   "ex": "Since 2020 the company has [gone from strength to strength]."
+   "ex": "Since 2020 the company has [gone from strength to strength].",
+   "like": 14
   },
   {
    "id": "miss-the-boat",
@@ -891,7 +941,8 @@
    "en": "fail, stop working or stop existing",
    "uz": "barbod bo'lmoq, ishdan chiqmoq",
    "ru": "потерпеть крах, выйти из строя",
-   "ex": "Many small shops [bit the dust] during the crisis."
+   "ex": "Many small shops [bit the dust] during the crisis.",
+   "like": 15
   },
   {
    "id": "win-hands-down",
@@ -901,7 +952,8 @@
    "en": "win very easily",
    "uz": "osonlik bilan, bemalol yutmoq",
    "ru": "победить с лёгкостью",
-   "ex": "Our team [won hands down]."
+   "ex": "Nobody could stop our team - we [won hands down].",
+   "like": 14
   },
   {
    "id": "in-hot-water",
@@ -911,7 +963,8 @@
    "en": "in trouble",
    "uz": "boshi baloda, muammoga duch kelgan",
    "ru": "в беде, в неприятностях",
-   "ex": "He's [in hot water] for missing the meeting."
+   "ex": "He's [in hot water] for missing the meeting.",
+   "like": 16
   },
   {
    "id": "a-blessing-in-disguise",
@@ -921,7 +974,8 @@
    "en": "something bad that later brings something good",
    "uz": "yomonlikda yaxshilik, \"har ishda bir hikmat\"",
    "ru": "не было бы счастья, да несчастье помогло",
-   "ex": "Losing that job was [a blessing in disguise]."
+   "ex": "Losing that job was [a blessing in disguise].",
+   "like": 17
   },
   {
    "id": "the-tip-of-the-iceberg",
@@ -931,7 +985,8 @@
    "en": "a small part of a much bigger problem",
    "uz": "muammoning ko'rinib turgan kichik qismi",
    "ru": "верхушка айсберга",
-   "ex": "These complaints are just [the tip of the iceberg]."
+   "ex": "These complaints are just [the tip of the iceberg].",
+   "like": 17
   },
   {
    "id": "get-out-of-hand",
@@ -951,7 +1006,8 @@
    "en": "a situation where one problem causes another, which makes the first worse",
    "uz": "berk aylana, yomonlikdan yomonlik tug'iladigan holat",
    "ru": "порочный круг",
-   "ex": "Stress causes bad sleep, and bad sleep causes stress - it's [a vicious circle]."
+   "ex": "Stress causes bad sleep, and bad sleep causes stress - it's [a vicious circle].",
+   "like": 17
   },
   {
    "id": "in-the-same-boat",
@@ -961,7 +1017,8 @@
    "en": "in the same difficult situation as others",
    "uz": "bir xil (og'ir) ahvolda",
    "ru": "в одной лодке",
-   "ex": "Don't worry - we're all [in the same boat]."
+   "ex": "Don't worry - we're all [in the same boat].",
+   "like": 16
   },
   {
    "id": "at-a-loss",
@@ -971,7 +1028,8 @@
    "en": "not knowing what to do or say",
    "uz": "nima qilishini bilmay qolgan, gangigan",
    "ru": "в растерянности",
-   "ex": "She was completely [at a loss] about what to do next."
+   "ex": "She was completely [at a loss] about what to do next.",
+   "like": 16
   },
   {
    "id": "face-the-music",
@@ -1011,7 +1069,8 @@
    "en": "avoid choosing between two sides",
    "uz": "ikki o'rtada qolmoq, tanlov qilmaslik",
    "ru": "занимать выжидательную позицию",
-   "ex": "You can't [sit on the fence] forever - choose a university."
+   "ex": "You can't [sit on the fence] forever - choose a university.",
+   "like": 18
   },
   {
    "id": "make-up-your-mind",
@@ -1041,7 +1100,8 @@
    "en": "think about the good and bad sides before deciding",
    "uz": "yaxshi va yomon tomonlarini tarozuga solmoq",
    "ru": "взвесить все за и против",
-   "ex": "Before you sign the contract, [weigh up the pros and cons]."
+   "ex": "Before you sign the contract, [weigh up the pros and cons].",
+   "like": 18
   },
   {
    "id": "sleep-on-it",
@@ -1051,7 +1111,8 @@
    "en": "wait until the next day before deciding",
    "uz": "bir kecha o'ylab ko'rmoq",
    "ru": "отложить решение до утра",
-   "ex": "Don't answer now - [sleep on it] and tell me tomorrow."
+   "ex": "Don't answer now - [sleep on it] and tell me tomorrow.",
+   "like": 18
   },
   {
    "id": "on-the-spur-of-the-moment",
@@ -1071,7 +1132,8 @@
    "en": "accept things as they happen without trying to control them",
    "uz": "oqimga qarab yurmoq",
    "ru": "плыть по течению",
-   "ex": "I don't plan much on holiday - I just [go with the flow]."
+   "ex": "I don't plan much on holiday - I just [go with the flow].",
+   "like": 18
   },
   {
    "id": "the-ball-is-in-your-court",
@@ -1091,7 +1153,8 @@
    "en": "deal with a problem only when it happens",
    "uz": "muammoni kelganda hal qilmoq",
    "ru": "решать проблемы по мере их поступления",
-   "ex": "What if it rains? We'll [cross that bridge when we come to it]."
+   "ex": "What if it rains? We'll [cross that bridge when we come to it].",
+   "like": 18
   },
   {
    "id": "flip-a-coin",
@@ -1111,7 +1174,8 @@
    "en": "make people feel relaxed at the start of a meeting",
    "uz": "tortinchoqlikni yo'qotmoq, suhbatni boshlab yubormoq",
    "ru": "растопить лёд",
-   "ex": "The teacher told a joke to [break the ice]."
+   "ex": "The teacher told a joke to [break the ice].",
+   "like": 19
   },
   {
    "id": "beat-around-the-bush",
@@ -1131,7 +1195,8 @@
    "en": "talk about the most important thing",
    "uz": "gapning indallosiga o'tmoq",
    "ru": "перейти к сути",
-   "ex": "Please [get to the point] - we don't have much time."
+   "ex": "Please [get to the point] - we don't have much time.",
+   "like": 19
   },
   {
    "id": "speak-your-mind",
@@ -1151,7 +1216,8 @@
    "en": "talk to someone for too long",
    "uz": "birovning qulog'ini qoqib, to'xtovsiz gapirmoq",
    "ru": "заговорить кого-то до смерти",
-   "ex": "My neighbour can [talk your ear off] about football."
+   "ex": "My neighbour can [talk your ear off] about football.",
+   "like": 21
   },
   {
    "id": "keep-someone-posted",
@@ -1161,7 +1227,8 @@
    "en": "keep giving someone the latest news",
    "uz": "kimnidir xabardor qilib turmoq",
    "ru": "держать в курсе",
-   "ex": "Please [keep me posted] about your exam results."
+   "ex": "Please [keep me posted] about your exam results.",
+   "like": 21
   },
   {
    "id": "word-of-mouth",
@@ -1171,7 +1238,8 @@
    "en": "people telling each other about something",
    "uz": "og'izdan-og'izga, odamlar orasida tarqalgan gap",
    "ru": "сарафанное радио",
-   "ex": "The cafe became popular through [word of mouth]."
+   "ex": "The cafe became popular through [word of mouth].",
+   "like": 20
   },
   {
    "id": "small-talk",
@@ -1181,7 +1249,8 @@
    "en": "polite conversation about unimportant things",
    "uz": "yengil suhbat (ob-havo va h.k. haqida)",
    "ru": "светская беседа",
-   "ex": "I'm not very good at [small talk] with strangers."
+   "ex": "I'm not very good at [small talk] with strangers.",
+   "like": 20
   },
   {
    "id": "hear-it-on-the-grapevine",
@@ -1201,7 +1270,8 @@
    "en": "the ability to speak easily and persuasively",
    "uz": "notiqlik qobiliyati, so'zamollik",
    "ru": "хорошо подвешенный язык",
-   "ex": "He has [the gift of the gab] - he could sell anything."
+   "ex": "He has [the gift of the gab] - he could sell anything.",
+   "like": 20
   },
   {
    "id": "get-on-like-a-house-on-fire",
@@ -1211,7 +1281,8 @@
    "en": "like each other and become friends very quickly",
    "uz": "juda tez til topishib ketmoq",
    "ru": "быстро подружиться, найти общий язык",
-   "ex": "My roommate and I [get on like a house on fire]."
+   "ex": "My roommate and I [get on like a house on fire].",
+   "like": 22
   },
   {
    "id": "hit-it-off",
@@ -1221,7 +1292,8 @@
    "en": "like each other from the first meeting",
    "uz": "birinchi uchrashuvdayoq chiqishib ketmoq",
    "ru": "сразу поладить",
-   "ex": "We [hit it off] on the first day of the course."
+   "ex": "We [hit it off] on the first day of the course.",
+   "like": 22
   },
   {
    "id": "a-shoulder-to-cry-on",
@@ -1241,7 +1313,8 @@
    "en": "continue to communicate with someone",
    "uz": "aloqani uzmaslik, bog'lanib turmoq",
    "ru": "поддерживать связь",
-   "ex": "Let's [keep in touch] after graduation."
+   "ex": "Let's [keep in touch] after graduation.",
+   "like": 23
   },
   {
    "id": "tie-the-knot",
@@ -1251,7 +1324,8 @@
    "en": "get married",
    "uz": "turmush qurmoq",
    "ru": "пожениться",
-   "ex": "They're going to [tie the knot] next summer."
+   "ex": "They're going to [tie the knot] next summer.",
+   "like": 23
   },
   {
    "id": "fall-out-with-someone",
@@ -1271,7 +1345,8 @@
    "en": "stop arguing and become friends again",
    "uz": "adovatni unutib, yarashmoq",
    "ru": "зарыть топор войны",
-   "ex": "After years of arguing, the brothers decided to [bury the hatchet]."
+   "ex": "After years of arguing, the brothers decided to [bury the hatchet].",
+   "like": 23
   },
   {
    "id": "a-fair-weather-friend",
@@ -1311,7 +1386,8 @@
    "en": "slightly ill",
    "uz": "biroz betob, tobi yo'q",
    "ru": "нездоровится",
-   "ex": "I'm feeling a bit [under the weather] today."
+   "ex": "I'm feeling a bit [under the weather] today.",
+   "like": 25
   },
   {
    "id": "as-fit-as-a-fiddle",
@@ -1321,7 +1397,8 @@
    "en": "very healthy and strong",
    "uz": "sog'-salomat, tetik",
    "ru": "здоров как бык",
-   "ex": "My grandfather is 80, but he's [as fit as a fiddle]."
+   "ex": "My grandfather is 80, but he's [as fit as a fiddle].",
+   "like": 24
   },
   {
    "id": "back-on-your-feet",
@@ -1331,7 +1408,8 @@
    "en": "healthy again after an illness or problem",
    "uz": "oyoqqa turib ketgan, tuzalgan",
    "ru": "снова на ногах",
-   "ex": "After the operation, she was [back on her feet] in a week."
+   "ex": "After the operation, she was [back on her feet] in a week.",
+   "like": 24
   },
   {
    "id": "run-out-of-steam",
@@ -1341,7 +1419,8 @@
    "en": "lose energy and stop",
    "uz": "holdan toymoq, kuchi tugamoq",
    "ru": "выдохнуться",
-   "ex": "I usually [run out of steam] by Friday afternoon."
+   "ex": "I usually [run out of steam] by Friday afternoon.",
+   "like": 25
   },
   {
    "id": "dog-tired",
@@ -1351,7 +1430,8 @@
    "en": "extremely tired",
    "uz": "o'lguday charchagan",
    "ru": "смертельно уставший",
-   "ex": "After the long trip, we were [dog-tired]."
+   "ex": "After the long trip, we were [dog-tired].",
+   "like": 25
   },
   {
    "id": "get-some-shut-eye",
@@ -1391,7 +1471,8 @@
    "en": "getting better after an illness or injury",
    "uz": "tuzalib kelayotgan",
    "ru": "идёт на поправку",
-   "ex": "My broken leg is [on the mend] now."
+   "ex": "My broken leg is [on the mend] now.",
+   "like": 24
   },
   {
    "id": "burn-the-candle-at-both-ends",
@@ -1401,7 +1482,8 @@
    "en": "work or stay up very late and get up early, so you get tired",
    "uz": "o'zini ayamay, kecha-kunduz ishlamoq",
    "ru": "работать на износ",
-   "ex": "If you [burn the candle at both ends], you'll get ill."
+   "ex": "If you [burn the candle at both ends], you'll get ill.",
+   "like": 26
   },
   {
    "id": "go-the-extra-mile",
@@ -1411,7 +1493,8 @@
    "en": "do more than people expect",
    "uz": "kutilganidan ko'proq harakat qilmoq",
    "ru": "сделать больше, чем требуется",
-   "ex": "Good teachers always [go the extra mile] for their students."
+   "ex": "Good teachers always [go the extra mile] for their students.",
+   "like": 26
   },
   {
    "id": "give-it-your-best-shot",
@@ -1421,7 +1504,8 @@
    "en": "try as hard as you can",
    "uz": "qo'lidan kelganini qilmoq",
    "ru": "сделать всё возможное",
-   "ex": "The test is hard, but [give it your best shot]."
+   "ex": "The test is hard, but [give it your best shot].",
+   "like": 26
   },
   {
    "id": "burn-the-midnight-oil",
@@ -1431,7 +1515,8 @@
    "en": "study or work late into the night",
    "uz": "tun yarmigacha o'qimoq (ishlamoq)",
    "ru": "засиживаться допоздна за работой",
-   "ex": "I [burned the midnight oil] to finish my project."
+   "ex": "I [burned the midnight oil] to finish my project.",
+   "like": 26
   },
   {
    "id": "leave-no-stone-unturned",
@@ -1441,7 +1526,8 @@
    "en": "try every possible way to find or achieve something",
    "uz": "hech bir imkoniyatni qoldirmaslik, hamma yoqni titkilamoq",
    "ru": "перевернуть всё вверх дном, испробовать всё",
-   "ex": "The police [left no stone unturned] in their search."
+   "ex": "The police [left no stone unturned] in their search.",
+   "like": 26
   },
   {
    "id": "pull-out-all-the-stops",
@@ -1451,7 +1537,8 @@
    "en": "do everything you can to make something succeed",
    "uz": "bor kuchini ishga solmoq",
    "ru": "приложить все усилия",
-   "ex": "They [pulled out all the stops] to make the festival a success."
+   "ex": "They [pulled out all the stops] to make the festival a success.",
+   "like": 26
   },
   {
    "id": "work-your-fingers-to-the-bone",
@@ -1461,7 +1548,8 @@
    "en": "work extremely hard for a long time",
    "uz": "tinmay, qora terga botib ishlamoq",
    "ru": "работать не покладая рук",
-   "ex": "Her parents [worked their fingers to the bone] to pay for her studies."
+   "ex": "Her parents [worked their fingers to the bone] to pay for her studies.",
+   "like": 26
   },
   {
    "id": "bend-over-backwards",
@@ -1471,7 +1559,8 @@
    "en": "try very hard to help or please someone",
    "uz": "yordam berish uchun jonini jabborga bermoq",
    "ru": "из кожи вон лезть",
-   "ex": "The hotel staff [bent over backwards] to help us."
+   "ex": "The hotel staff [bent over backwards] to help us.",
+   "like": 26
   },
   {
    "id": "keep-your-nose-to-the-grindstone",
@@ -1481,7 +1570,8 @@
    "en": "keep working hard for a long time",
    "uz": "boshini ko'tarmay ishlamoq",
    "ru": "трудиться без отдыха",
-   "ex": "If you [keep your nose to the grindstone], you'll reach Band 7."
+   "ex": "If you [keep your nose to the grindstone], you'll reach Band 7.",
+   "like": 26
   },
   {
    "id": "cut-corners",
@@ -1491,7 +1581,8 @@
    "en": "do something quickly and cheaply but badly",
    "uz": "ishni chala-chulpa qilmoq",
    "ru": "халтурить, делать кое-как",
-   "ex": "Don't [cut corners] when you check your essay."
+   "ex": "Don't [cut corners] when you check your essay.",
+   "like": 27
   },
   {
    "id": "do-things-by-halves",
@@ -1501,7 +1592,8 @@
    "en": "do something only partly or carelessly (usually used with 'never')",
    "uz": "ishni yarim-yorti qilmoq",
    "ru": "делать что-то наполовину",
-   "ex": "She never [does things by halves]."
+   "ex": "She never [does things by halves].",
+   "like": 27
   },
   {
    "id": "take-the-plunge",
@@ -1511,7 +1603,8 @@
    "en": "finally decide to do something risky or important",
    "uz": "tavakkal qilib, qat'iy qadam tashlamoq",
    "ru": "решиться на смелый шаг",
-   "ex": "After years of thinking, he [took the plunge] and opened a cafe."
+   "ex": "After years of thinking, he [took the plunge] and opened a cafe.",
+   "like": 29
   },
   {
    "id": "play-it-safe",
@@ -1531,7 +1624,8 @@
    "en": "a very good chance",
    "uz": "oltin imkoniyat",
    "ru": "золотая возможность",
-   "ex": "This scholarship is [a golden opportunity]."
+   "ex": "This scholarship is [a golden opportunity].",
+   "like": 28
   },
   {
    "id": "put-all-your-eggs-in-one-basket",
@@ -1561,7 +1655,8 @@
    "en": "act quickly while you have a good chance",
    "uz": "temirni qizig'ida bosmoq",
    "ru": "куй железо, пока горячо",
-   "ex": "The company is hiring now, so [strike while the iron is hot]."
+   "ex": "The company is hiring now, so [strike while the iron is hot].",
+   "like": 29
   },
   {
    "id": "a-long-shot",
@@ -1571,7 +1666,8 @@
    "en": "something with only a small chance of success",
    "uz": "ilinji kam urinish",
    "ru": "дело с малыми шансами",
-   "ex": "It's [a long shot], but I'll apply anyway."
+   "ex": "It's [a long shot], but I'll apply anyway.",
+   "like": 28
   },
   {
    "id": "now-or-never",
@@ -1581,7 +1677,8 @@
    "en": "you must do it now or you will lose the chance",
    "uz": "hozir bo'lmasa, hech qachon",
    "ru": "сейчас или никогда",
-   "ex": "It's [now or never] - the deadline is today."
+   "ex": "It's [now or never] - the deadline is today.",
+   "like": 28
   },
   {
    "id": "jump-at-the-chance",
@@ -1591,7 +1688,8 @@
    "en": "accept an opportunity eagerly",
    "uz": "imkoniyatni darhol ilib olmoq",
    "ru": "ухватиться за возможность",
-   "ex": "I would [jump at the chance] to study in the UK."
+   "ex": "I would [jump at the chance] to study in the UK.",
+   "like": 29
   },
   {
    "id": "push-your-luck",
@@ -1611,7 +1709,8 @@
    "en": "tell a secret by mistake",
    "uz": "sirni bilmasdan oshkor qilib qo'ymoq",
    "ru": "проболтаться",
-   "ex": "Who [let the cat out of the bag] about the surprise party?"
+   "ex": "Who [let the cat out of the bag] about the surprise party?",
+   "like": 30
   },
   {
    "id": "spill-the-beans",
@@ -1621,7 +1720,8 @@
    "en": "tell secret information",
    "uz": "sirni ochib tashlamoq, bor gapni aytmoq",
    "ru": "выболтать секрет",
-   "ex": "Come on, [spill the beans] - what did he say?"
+   "ex": "Come on, [spill the beans] - what did he say?",
+   "like": 30
   },
   {
    "id": "keep-it-under-your-hat",
@@ -1641,7 +1741,8 @@
    "en": "tell a small lie to be polite or kind",
    "uz": "ko'ngil uchun kichik yolg'on gapirmoq",
    "ru": "солгать во благо",
-   "ex": "I [told a white lie] and said I loved the gift."
+   "ex": "I [told a white lie] and said I loved the gift.",
+   "like": 30
   },
   {
    "id": "come-clean",
@@ -1651,7 +1752,8 @@
    "en": "tell the truth about something you hid",
    "uz": "bor haqiqatni tan olmoq",
    "ru": "признаться, выложить правду",
-   "ex": "He finally [came clean] about breaking the vase."
+   "ex": "He finally [came clean] about breaking the vase.",
+   "like": 30
   },
   {
    "id": "take-something-with-a-pinch-of-salt",
@@ -1721,7 +1823,8 @@
    "en": "almost remembered but not quite",
    "uz": "tilining uchida turibdi (eslay olmayapti)",
    "ru": "вертится на языке",
-   "ex": "The word is [on the tip of my tongue]!"
+   "ex": "The word is [on the tip of my tongue]!",
+   "like": 31
   },
   {
    "id": "all-greek-to-me",
@@ -1731,7 +1834,8 @@
    "en": "impossible for me to understand",
    "uz": "men uchun qorong'i o'rmon, hech narsa tushunmayman",
    "ru": "китайская грамота",
-   "ex": "This physics book is [all Greek to me]."
+   "ex": "This physics book is [all Greek to me].",
+   "like": 31
   },
   {
    "id": "get-the-hang-of-something",
@@ -1751,7 +1855,8 @@
    "en": "think in a new, creative way",
    "uz": "andozadan tashqari fikrlamoq",
    "ru": "мыслить нестандартно",
-   "ex": "To solve this problem, we need to [think outside the box]."
+   "ex": "To solve this problem, we need to [think outside the box].",
+   "like": 33
   },
   {
    "id": "put-two-and-two-together",
@@ -1761,7 +1866,8 @@
    "en": "guess the truth from what you have seen or heard",
    "uz": "bor dalillardan xulosa chiqarmoq",
    "ru": "сложить два и два",
-   "ex": "When I saw the ring, I [put two and two together]."
+   "ex": "When I saw the ring, I [put two and two together].",
+   "like": 32
   },
   {
    "id": "the-penny-dropped",
@@ -1771,7 +1877,8 @@
    "en": "someone finally understood something",
    "uz": "nihoyat miyasiga yetib bordi, tushundi",
    "ru": "наконец дошло",
-   "ex": "After a minute, [the penny dropped] and I understood the joke."
+   "ex": "After a minute, [the penny dropped] and I understood the joke.",
+   "like": 32
   },
   {
    "id": "read-between-the-lines",
@@ -1781,7 +1888,8 @@
    "en": "understand a meaning that is not said directly",
    "uz": "satrlar orasini o'qimoq, yashirin ma'noni tushunmoq",
    "ru": "читать между строк",
-   "ex": "In Reading Passage 3, you often need to [read between the lines]."
+   "ex": "In Reading Passage 3, you often need to [read between the lines].",
+   "like": 33
   },
   {
    "id": "lose-your-train-of-thought",
@@ -1791,7 +1899,8 @@
    "en": "forget what you were saying or thinking",
    "uz": "fikr ipini yo'qotmoq",
    "ru": "потерять нить мысли",
-   "ex": "Sorry, I've [lost my train of thought]. What was the question?"
+   "ex": "Sorry, I've [lost my train of thought]. What was the question?",
+   "like": 32
   },
   {
    "id": "miss-the-point",
@@ -1801,7 +1910,8 @@
    "en": "not understand the most important part",
    "uz": "asosiy gapni tushunmaslik",
    "ru": "не понять сути",
-   "ex": "You've [missed the point] of the question."
+   "ex": "You've [missed the point] of the question.",
+   "like": 32
   },
   {
    "id": "see-eye-to-eye",
@@ -1811,7 +1921,8 @@
    "en": "agree with someone",
    "uz": "fikri bir joydan chiqmoq",
    "ru": "сходиться во мнениях",
-   "ex": "My father and I don't always [see eye to eye]."
+   "ex": "My father and I don't always [see eye to eye].",
+   "like": 34
   },
   {
    "id": "on-the-same-page",
@@ -1821,7 +1932,8 @@
    "en": "having the same understanding or plan",
    "uz": "bir xil fikrda, bir xil tushunchada",
    "ru": "на одной волне",
-   "ex": "Before we start, let's make sure we're [on the same page]."
+   "ex": "Before we start, let's make sure we're [on the same page].",
+   "like": 34
   },
   {
    "id": "agree-to-disagree",
@@ -1841,7 +1953,8 @@
    "en": "strongly disagreeing",
    "uz": "o'zaro qattiq kelishmovchilikda",
    "ru": "на ножах, в конфликте",
-   "ex": "The two neighbours have been [at loggerheads] for years."
+   "ex": "The two neighbours have been [at loggerheads] for years.",
+   "like": 34
   },
   {
    "id": "hit-the-nail-on-the-head",
@@ -1851,7 +1964,8 @@
    "en": "describe exactly what is causing a problem",
    "uz": "gapni nishonga urmoq, aynan to'g'ri aytmoq",
    "ru": "попасть в точку",
-   "ex": "You've [hit the nail on the head] - that's exactly the problem."
+   "ex": "You've [hit the nail on the head] - that's exactly the problem.",
+   "like": 35
   },
   {
    "id": "you-can-say-that-again",
@@ -1861,7 +1975,8 @@
    "en": "I completely agree with you",
    "uz": "to'ppa-to'g'ri aytdingiz",
    "ru": "это уж точно",
-   "ex": "\"It's so hot today.\" \"[You can say that again]!\""
+   "ex": "\"It's so hot today.\" \"[You can say that again]!\"",
+   "like": 35
   },
   {
    "id": "a-bone-of-contention",
@@ -1911,7 +2026,8 @@
    "en": "something very easy",
    "uz": "juda oson ish, cho'tdek",
    "ru": "проще простого",
-   "ex": "The listening test was [a piece of cake]."
+   "ex": "The listening test was [a piece of cake] - everyone got full marks.",
+   "like": 36
   },
   {
    "id": "easier-said-than-done",
@@ -1921,7 +2037,8 @@
    "en": "easy to talk about but difficult to do",
    "uz": "aytish oson, qilish qiyin",
    "ru": "легче сказать, чем сделать",
-   "ex": "Getting Band 8 is [easier said than done]."
+   "ex": "Everyone wants Band 8, but getting it is [easier said than done].",
+   "like": 37
   },
   {
    "id": "a-walk-in-the-park",
@@ -1931,7 +2048,8 @@
    "en": "something easy and pleasant (often used with 'not')",
    "uz": "oson va yoqimli ish",
    "ru": "лёгкая прогулка",
-   "ex": "Learning a new language isn't [a walk in the park]."
+   "ex": "Learning a new language isn't [a walk in the park] - it takes years of work.",
+   "like": 36
   },
   {
    "id": "no-sweat",
@@ -1941,7 +2059,8 @@
    "en": "no problem, it's easy (informal)",
    "uz": "hech gap emas, oson",
    "ru": "без проблем",
-   "ex": "\"Can you help me with this?\" \"[No sweat]!\""
+   "ex": "\"Can you help me with this?\" \"[No sweat]!\"",
+   "like": 36
   },
   {
    "id": "an-uphill-battle",
@@ -1951,7 +2070,8 @@
    "en": "a struggle that is very difficult",
    "uz": "og'ir kurash, mashaqqatli yo'l",
    "ru": "тяжёлая борьба",
-   "ex": "Learning to swim at fifty was [an uphill battle]."
+   "ex": "Learning to swim at fifty was [an uphill battle], but she never gave up.",
+   "like": 37
   },
   {
    "id": "a-tough-nut-to-crack",
@@ -1961,7 +2081,8 @@
    "en": "a problem or person that is difficult to deal with",
    "uz": "qattiq yong'oq, yechilishi qiyin masala",
    "ru": "крепкий орешек",
-   "ex": "This maths problem is [a tough nut to crack]."
+   "ex": "Nobody can solve this maths problem - it's [a tough nut to crack].",
+   "like": 37
   },
   {
    "id": "childs-play",
@@ -1971,7 +2092,8 @@
    "en": "something very easy",
    "uz": "bolalar o'yinidek oson",
    "ru": "детская игра, пустяк",
-   "ex": "For an expert, this task is [child's play]."
+   "ex": "For an expert, this task is [child's play] - it takes two minutes.",
+   "like": 36
   },
   {
    "id": "plain-sailing",
@@ -1981,7 +2103,8 @@
    "en": "easy and without problems",
    "uz": "silliq, muammosiz kechadigan",
    "ru": "как по маслу",
-   "ex": "After the first week, the course was [plain sailing]."
+   "ex": "The first week was hard, but after that the course was [plain sailing].",
+   "like": 36
   },
   {
    "id": "bite-off-more-than-you-can-chew",
@@ -2011,7 +2134,8 @@
    "en": "start behaving in a better way",
    "uz": "hayotni yangi sahifadan boshlamoq",
    "ru": "начать новую жизнь",
-   "ex": "This year I'm going to [turn over a new leaf] and study every day."
+   "ex": "This year I'm going to [turn over a new leaf] and study every day.",
+   "like": 38
   },
   {
    "id": "a-change-of-heart",
@@ -2031,7 +2155,8 @@
    "en": "change to stay modern",
    "uz": "zamon bilan hamnafas bo'lmoq",
    "ru": "идти в ногу со временем",
-   "ex": "Schools must [move with the times] and use technology."
+   "ex": "Schools must [move with the times] and use technology.",
+   "like": 38
   },
   {
    "id": "the-new-kid-on-the-block",
@@ -2041,7 +2166,8 @@
    "en": "a person or thing that has just arrived in a place or field",
    "uz": "maydondagi yangi o'yinchi, yangi kelgan",
    "ru": "новичок",
-   "ex": "The app is [the new kid on the block], but it's already popular."
+   "ex": "The app is [the new kid on the block], but it's already popular.",
+   "like": 39
   },
   {
    "id": "break-new-ground",
@@ -2051,7 +2177,8 @@
    "en": "do something nobody has done before",
    "uz": "yangi yo'l ochmoq, kashfiyot qilmoq",
    "ru": "открыть новые горизонты",
-   "ex": "The scientists [broke new ground] in cancer research."
+   "ex": "The scientists [broke new ground] in cancer research.",
+   "like": 40
   },
   {
    "id": "out-with-the-old-in-with-the-new",
@@ -2071,7 +2198,8 @@
    "en": "something new, different and pleasant",
    "uz": "toza havodek yangilik",
    "ru": "глоток свежего воздуха",
-   "ex": "The new teacher is [a breath of fresh air]."
+   "ex": "The new teacher is [a breath of fresh air].",
+   "like": 39
   },
   {
    "id": "old-habits-die-hard",
@@ -2091,7 +2219,8 @@
    "en": "change a situation so you now have the advantage",
    "uz": "vaziyatni o'z foydasiga o'zgartirmoq",
    "ru": "поменяться ролями, переломить ситуацию",
-   "ex": "In the second half, our team [turned the tables] and won."
+   "ex": "In the second half, our team [turned the tables] and won.",
+   "like": 40
   },
   {
    "id": "start-from-scratch",
@@ -2101,7 +2230,8 @@
    "en": "start again from the very beginning",
    "uz": "noldan boshlamoq",
    "ru": "начать с нуля",
-   "ex": "I lost my notes and had to [start from scratch]."
+   "ex": "I lost my notes and had to [start from scratch].",
+   "like": 38
   }
  ]
 }

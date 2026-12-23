@@ -14,6 +14,7 @@ import { shuffle } from '@/data/dtm/history'
 import { passedOf } from '@/data/dtm/school'
 import type { LessonStore } from '@/store/mathLessons'
 import { useActivity } from '@/store/activity'
+import { itemKey, remember } from '@/lib/adaptive'
 
 export interface LessonSubject {
   key: 'english' | 'native'
@@ -73,6 +74,7 @@ function Lesson({ topic, subject }: { topic: LessonTopic; subject: LessonSubject
   const submit = () => {
     setSubmitted(true)
     save(topic.id, correct, total)
+    remember(Object.fromEntries(questions.map(q => [itemKey('dtm', q.id), answers[q.id] === q.options[0]])))
     log('quiz_submitted', { source: `dtm_${key}`, topic: topic.id, correct, total, passed })
   }
   useEffect(() => {

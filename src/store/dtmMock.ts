@@ -2,6 +2,7 @@ import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import type { DtmSubject } from '@/data/dtm/bank'
 import { MOCK_MINUTES, buildMock, mockParts, sumParts, type MockItem, type MockMode, type MockPart } from '@/data/dtm/mock'
+import { itemKey, remember } from '@/lib/adaptive'
 
 export interface MockExam {
   mode: MockMode
@@ -65,6 +66,8 @@ export const useDtmMock = create<DtmMockState>()(
         if (!exam || exam.finishedAt) return null
         const finishedAt = Math.min(Date.now(), exam.endsAt)
         const parts = mockParts(exam.items, exam.answers)
+        // Bo'sh qoldirilganlari yozilmaydi: vaqt yetmagan bo'lishi mumkin.
+        remember(Object.fromEntries(exam.items.flatMap((q, i) => (exam.answers[i] === null ? [] : [[itemKey('dtm', q.id), exam.answers[i] === q.correct]]))))
         const result: MockResult = {
           mode: exam.mode, finishedAt, parts, ...sumParts(parts),
           minutes: Math.max(1, Math.round((finishedAt - exam.startedAt) / 60_000)),

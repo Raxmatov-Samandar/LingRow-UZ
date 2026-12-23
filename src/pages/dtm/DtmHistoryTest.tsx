@@ -8,11 +8,13 @@ import { Topbar } from '@/components/layout/Topbar'
 import { QuizRunner, type QuizItem } from '@/components/dtm/QuizRunner'
 import { useActivity } from '@/store/activity'
 import { HISTORY_QUESTIONS, HISTORY_TOPICS, shuffle, type HistoryTopic } from '@/data/dtm/history'
+import { adaptiveOrder, historyNow, itemKey, remember } from '@/lib/adaptive'
 
 const MIXED_COUNT = 20
 
 function build(topic: HistoryTopic | null): QuizItem[] {
-  const pool = topic ? HISTORY_QUESTIONS.filter(q => q.topic === topic) : shuffle(HISTORY_QUESTIONS).slice(0, MIXED_COUNT)
+  const pool = topic ? HISTORY_QUESTIONS.filter(q => q.topic === topic)
+    : adaptiveOrder(HISTORY_QUESTIONS, q => itemKey('dtm', q.id), historyNow()).slice(0, MIXED_COUNT)
   return shuffle(pool).map(q => {
     const order = shuffle([0, 1, 2, 3])
     return { id: q.id, q: q.q, note: q.note, options: order.map(i => q.options[i]), correct: order.indexOf(q.answer) }
@@ -33,6 +35,7 @@ export default function DtmHistoryTest() {
   const finish = (right: boolean[]) => {
     const n = right.filter(Boolean).length
     setScore(n)
+    remember(Object.fromEntries(items.map((q, i) => [itemKey('dtm', q.id), right[i]])))
     log('quiz_submitted', { source: 'dtm_history', topic: topic ?? 'mixed', score: n, total: items.length })
   }
   const restart = () => {

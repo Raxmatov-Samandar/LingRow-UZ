@@ -6,6 +6,7 @@ import { useAuth } from '@/store/auth';
 import { useOnlineHeartbeat } from '@/lib/presence';
 import { loadPage } from '@/lib/loadPage';
 import { useLearningSync } from '@/lib/learningSync';
+import { useMemorySync } from '@/lib/memorySync';
 import { PageErrorBoundary } from '@/components/layout/PageErrorBoundary';
 
 // Eager — these sit on the first-paint path. Anyone opening the app lands on one
@@ -109,6 +110,7 @@ export default function App() {
   useOnlineHeartbeat(useAuth(s => s.user?.id));
   // Natijalar akkauntga yoziladi, boshqa qurilmadan ham to'xtagan joyidan davom etadi.
   useLearningSync();
+  useMemorySync();
   return (
     <PageErrorBoundary>
     <Suspense fallback={<RouteFallback />}>

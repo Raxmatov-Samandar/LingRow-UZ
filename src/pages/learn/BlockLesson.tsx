@@ -16,6 +16,8 @@ import { useActivity } from '@/store/activity'
 import { useProgress } from '@/store/progress'
 import { useSteps } from '@/store/steps'
 import { cn } from '@/lib/cn'
+import { hash, historyNow, itemKey, remember } from '@/lib/adaptive'
+import { shuffle } from '@/lib/shuffle'
 
 type Exercise =
   | { type: 'choice'; q: string; options: string[]; answer: number; explain: string }
@@ -37,6 +39,12 @@ const loadLessons = async (level: string) => (await FILES[`/src/data/path/lesson
 const norm = (s: string) => s.trim().toLowerCase().replace(/[‘’`]/g, "'").replace(/\s+/g, ' ').replace(/[.!?]$/, '')
 const isRight = (e: Exercise, given = '') =>
   e.type === 'choice' ? given === e.options[e.answer] : e.answers.some(a => norm(a) === norm(given))
+
+/** Birinchi marta dars tartibida, qayta ishlaganda avval xato qilingan mashqlar. */
+const retryOrder = (all: Exercise[], key: (e: Exercise) => string) => {
+  const h = historyNow(), failed = (e: Exercise) => (h[key(e)]?.[0] ?? 9) < 1
+  return [...all.filter(failed), ...shuffle(all.filter(e => !failed(e)))]
+}
 
 const PASS_XP = 20
 
@@ -83,7 +91,8 @@ function LessonView({ level, block, lesson }: { level: Level; block: Block; less
   const { stages, loading } = useLevelsPath()
   const resultRef = useRef<HTMLDivElement>(null)
 
-  const { exercises } = lesson
+  const exKey = (e: Exercise) => itemKey('ex', `${block.id}:${hash(e.q)}`)
+  const [exercises, setExercises] = useState(() => (best ? retryOrder(lesson.exercises, exKey) : lesson.exercises))
   const total = exercises.length
   const answered = exercises.filter((_, i) => answers[i]?.trim()).length
   const correct = useMemo(() => exercises.filter((e, i) => isRight(e, answers[i])).length, [exercises, answers])
@@ -95,10 +104,11 @@ function LessonView({ level, block, lesson }: { level: Level; block: Block; less
     setSubmitted(true)
     if (passed && !passedAt(LESSON_PASS, best)) addXp(PASS_XP)
     save(stepId, correct, total)
+    remember(Object.fromEntries(exercises.map((e, i) => [exKey(e), isRight(e, answers[i])])))
     log('lesson_completed', { lesson: lesson.title, block: block.id, correct, total })
     requestAnimationFrame(() => resultRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }))
   }
-  const retry = () => { setAnswers({}); setSubmitted(false) }
+  const retry = () => { setExercises(retryOrder(lesson.exercises, exKey)); setAnswers({}); setSubmitted(false) }
 
   return (
     <>

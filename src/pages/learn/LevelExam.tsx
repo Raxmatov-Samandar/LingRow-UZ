@@ -11,14 +11,16 @@ import { PaperQuestion } from '@/components/path/PaperQuestion'
 import { stageName } from '@/components/path/parts'
 import { EXAM_PASS, EXAM_UNLOCK, LEVEL_IDS, nextLevel, passedAt } from '@/lib/path/levels'
 import { useLevelsPath } from '@/lib/path/usePath'
-import { shuffleOptions, type ChoiceQuestion } from '@/lib/shuffle'
+import { historyNow, remember } from '@/lib/adaptive'
+import { retakeExam, type ExamQuestion } from '@/lib/path/retakeExam'
+import { shuffleOptions } from '@/lib/shuffle'
 import { useActivity } from '@/store/activity'
 import { useAuth } from '@/store/auth'
 import { useProgress } from '@/store/progress'
 import { useSteps } from '@/store/steps'
 import type { LessonLevel } from '@/types'
 
-interface Section { id: 'grammar' | 'vocab' | 'reading'; passageTitle?: string; passage?: string; questions: ChoiceQuestion[] }
+interface Section { id: 'grammar' | 'vocab' | 'reading'; passageTitle?: string; passage?: string; questions: ExamQuestion[] }
 interface ExamData { durationMin: number; sections: Section[] }
 
 const loadExams = async () => (await import('@/data/path/exams.json')).default as unknown as { levels: Record<LessonLevel, ExamData> }
@@ -32,14 +34,22 @@ export function LevelExam() {
 }
 
 function ExamGate({ level }: { level: LessonLevel }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const { stages, loading, error } = useLevelsPath()
   const { data, isError } = useQuery({ queryKey: ['level-exams'], queryFn: loadExams, staleTime: Infinity })
   const [started, setStarted] = useState(false)
   const stage = stages.find(s => s.id === level)!
   const exam = stage.exam!
   const name = stageName(t, stage)
-  const paper = data?.levels[level]
+  const standard = data?.levels[level]
+  const [retake, setRetake] = useState<ExamData | null>(null)
+  const paper = retake ?? standard
+  const taken = useSteps(s => !!s.results[`exam:${level}`])
+  const start = async () => {
+    // Birinchi urinish hammaga bir xil, qayta topshirishda savollar almashadi.
+    if (taken && standard) setRetake(await retakeExam(level, standard, historyNow(), w => t('path.examWord', { w }), i18n.language.startsWith('ru')).catch(() => standard))
+    setStarted(true)
+  }
   const total = paper?.sections.reduce((n, s) => n + s.questions.length, 0) ?? 0
   const allowed = exam.unlocked && stage.state !== 'locked'
 
@@ -64,7 +74,7 @@ function ExamGate({ level }: { level: LessonLevel }) {
                       <li>{t('path.examRule2', { c: Math.ceil(EXAM_PASS * total), n: total })}</li>
                       <li>{t('path.examRule3')}</li>
                     </ul>
-                    <button type="button" onClick={() => setStarted(true)} className="btn-mint mt-6">{t('path.examStart')} <ArrowRight className="w-4 h-4" strokeWidth={2.6} /></button>
+                    <button type="button" onClick={start} className="btn-mint mt-6">{t('path.examStart')} <ArrowRight className="w-4 h-4" strokeWidth={2.6} /></button>
                   </>
                 ) : (
                   <>
@@ -95,7 +105,7 @@ function ExamRun({ level, paper, total, name }: { level: LessonLevel; paper: Exa
   const save = useSteps(s => s.save)
   const log = useActivity(s => s.log)
   const addXp = useProgress(s => s.addXp)
-  const right = (q: ChoiceQuestion) => answers[q.id] === q.options[q.correctIndex]
+  const right = (q: ExamQuestion) => answers[q.id] === q.options[q.correctIndex]
   const all = useMemo(() => sections.flatMap(s => s.questions), [sections])
   const correct = all.filter(right).length
   const answered = all.filter(q => answers[q.id]).length
@@ -106,6 +116,9 @@ function ExamRun({ level, paper, total, name }: { level: LessonLevel; paper: Exa
     if (done) return
     setDone(true)
     save(`exam:${level}`, correct, total)
+    // So'z savollari ilovadagi takrorlash bilan umumiy: bilmagani navbatga tushadi, bilgani — faqat avval o'rganilgan bo'lsa.
+    const known = historyNow()
+    remember(Object.fromEntries(all.flatMap(q => (q.word && (!right(q) || known[q.word]) ? [[q.word, right(q)]] : []))))
     log('quiz_submitted', { lesson: `exam:${level}`, score: Math.round((correct / total) * 100), correct, total, passed })
     if (passed && !passedAt(EXAM_PASS, before)) addXp(PASS_XP)
     // Faqat hozirgi daraja imtihoni oldinga siljitadi: pastkisini qayta topshirish darajani tushirmaydi.

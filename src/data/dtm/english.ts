@@ -19,7 +19,7 @@ export const ENGLISH_QUESTIONS = bank('en', [
   ['Be quiet! The baby ___.', ['is sleeping', 'sleeps', 'slept', 'has slept'], "\"Be quiet!\" ish-harakat aynan hozir bo'layotganini bildiradi — Present Continuous."],
   ['We ___ in this house since 2015.', ['have lived', 'live', 'are living', 'lived'], "since + boshlanish vaqti — ish hozirgacha davom etgan, Present Perfect kerak."],
   ['When I got to the station, the train ___ already ___.', ['had / left', 'has / left', 'was / leaving', 'did / leave'], "O'tgan zamondagi ikki ishdan oldingisi — Past Perfect (had + V3)."],
-  ['I ___ TV when the lights went out.', ['was watching', 'watched', 'am watching', 'have watched'], "O'tmishda davom etayotgan ish ustiga boshqa ish sodir bo'lgan — Past Continuous."],
+  ['I ___ TV when the lights went out.', ['was watching', 'were watching', 'am watching', 'have watched'], "O'tmishda davom etayotgan ish ustiga boshqa ish sodir bo'lgan — Past Continuous."],
   ['If it ___ tomorrow, we will stay at home.', ['rains', 'will rain', 'rained', 'would rain'], "First Conditional: if qismida Present Simple, asosiy gapda will."],
   ['If I ___ more money, I would travel around the world.', ['had', 'have', 'will have', 'would have'], "Second Conditional: hozirgi xayoliy shart — if + Past Simple, would + V1."],
   ['If she had studied harder, she ___ the exam.', ['would have passed', 'would pass', 'will pass', 'had passed'], "Third Conditional: o'tmishdagi amalga oshmagan shart — would have + V3."],

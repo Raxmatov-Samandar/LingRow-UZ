@@ -14,7 +14,7 @@ export const ERROR_CATALOG: ErrorCatalogEntry[] = [
   { id: 'e2',  category: 'articles',     wrongExample: 'She is best student in class.',               correctExample: 'She is the best student in the class.',      uzbekRootCause: 'Superlativ va yagona narsalar bilan "the" ishlatilishi zarurligi unutiladi.' },
   { id: 'e3',  category: 'articles',     wrongExample: 'I want to be doctor.',                         correctExample: 'I want to be a doctor.',                     uzbekRootCause: 'Kasb nomlaridan oldin artikl kerakligi tushunilmaydi.' },
   { id: 'e4',  category: 'articles',     wrongExample: 'Sun rises in east.',                           correctExample: 'The sun rises in the east.',                 uzbekRootCause: "Yagona/noyob obyektlar va tomon nomlari bilan \"the\" zarurligi bilinmaydi." },
-  { id: 'e5',  category: 'articles',     wrongExample: 'He plays guitar every day.',                   correctExample: 'He plays the guitar every day.',             uzbekRootCause: "Musiqa asboblari bilan \"the\" ishlatilishi qoidasi ona tilida yo'q." },
+  { id: 'e5',  category: 'articles', wrongExample: 'London is capital of England.', correctExample: 'London is the capital of England.', uzbekRootCause: "O'zbekchada \"Angliya poytaxti\" deymiz — ot oldida hech narsa turmaydi, artikl unutiladi." },
   { id: 'e6',  category: 'articles',     wrongExample: 'I go to school by a bus.',                     correctExample: 'I go to school by bus.',                     uzbekRootCause: "Transport turi bilan artikl QO'YILMASLIGI kerak bo'lgan joyda giperkorreksiya." },
 
   { id: 'e7',  category: 'prepositions', wrongExample: 'I am interesting about music.',                correctExample: 'I am interested in music.',                  uzbekRootCause: '"-ing"/"-ed" farqi va preposition tanlovi bir vaqtda chalkashadi.' },
@@ -39,11 +39,11 @@ export const ERROR_CATALOG: ErrorCatalogEntry[] = [
   { id: 'e24', category: 'word_order',   wrongExample: "Yesterday night I didn't sleep well.",         correctExample: "Last night I didn't sleep well.",            uzbekRootCause: "Vaqt birikmalari so'zma-so'z tarjima qilinadi." },
 
   { id: 'e25', category: 'vocabulary',   wrongExample: 'I went to the magazin to buy bread.',          correctExample: 'I went to the shop to buy bread.',           uzbekRootCause: '"Магазин" so\'zi ingliz "magazine" (jurnal) bilan aralashtiriladi.' },
-  { id: 'e26', category: 'vocabulary',   wrongExample: 'He is very sympathetic, everyone likes him.',  correctExample: 'He is very likeable, everyone likes him.',   uzbekRootCause: '"Sympathetic" — "hamdard", "yoqimli" emas (false friend).' },
+  { id: 'e26', category: 'vocabulary', wrongExample: 'He has a sympathetic new car.', correctExample: 'He has a lovely new car.', uzbekRootCause: '"Sympathetic" — "hamdard", "chiroyli, yoqimli" emas (false friend).' },
   { id: 'e27', category: 'vocabulary',   wrongExample: 'I have a lot of informations.',                correctExample: 'I have a lot of information.',               uzbekRootCause: '"Information" sanalmaydigan ot, ko\'plik qo\'shimchasi qo\'shib yuboriladi.' },
-  { id: 'e28', category: 'vocabulary',   wrongExample: 'Actually, I work as a teacher every day.',     correctExample: 'Actually, I meant something different.',     uzbekRootCause: '"Actually" "hozirda" deb noto\'g\'ri tushuniladi.' },
+  { id: 'e28', category: 'vocabulary', wrongExample: 'Climate change is a very actual problem.', correctExample: 'Climate change is a very important problem.', uzbekRootCause: '"Actual" — "haqiqiy", "dolzarb" emas (false friend).' },
   { id: 'e29', category: 'vocabulary',   wrongExample: 'I will control my homework before submitting.',correctExample: 'I will check my homework before submitting.',uzbekRootCause: '"Control" — "boshqarmoq", "tekshirmoq" emas.' },
-  { id: 'e30', category: 'vocabulary',   wrongExample: 'My friend is very nervous, she gets angry quickly.', correctExample: 'My friend is quick-tempered, she gets angry quickly.', uzbekRootCause: '"Nervous" — "xavotirli", "tez achchiqlanadigan" emas.' },
+  { id: 'e30', category: 'vocabulary', wrongExample: 'My uncle works in a shoe fabric.', correctExample: 'My uncle works in a shoe factory.', uzbekRootCause: '"Fabric" — "mato", "fabrika" emas (false friend).' },
 ];
 
 export interface MockDiagnosticQuestion extends DiagnosticQuestion {
@@ -58,16 +58,16 @@ export interface MockDiagnosticQuestion extends DiagnosticQuestion {
 export const DIAGNOSTIC_QUESTIONS: MockDiagnosticQuestion[] = [
   // ─────────────────────────── articles (8) ───────────────────────────
   { id: 'q1',  category: 'articles', prompt: 'Choose the correct sentence:',
-    options: ['I saw beautiful sunset.', 'I saw a beautiful sunset.', 'I saw the beautiful sunset.', 'I saw beautiful the sunset.'],
+    options: ['I saw beautiful sunset.', 'I saw a beautiful sunset.', 'I saw an beautiful sunset.', 'I saw beautiful the sunset.'],
     correctIndex: 1, explanation: "O'zbekchada article yo'q, shuning uchun biz 'a' ni tushirib qoldiramiz. Ingliz tilida sanaladigan ot oldida 'a' kerak: a beautiful sunset." },
   { id: 'q2',  category: 'articles', prompt: 'Choose the correct sentence:',
     options: ['She is best student in class.', 'She is a best student in class.', 'She is the best student in class.', 'She is best the student in class.'],
     correctIndex: 2, explanation: "Superlative (eng yaxshi) oldida doim 'the' keladi: the best. O'zbekchada 'eng yaxshi' oldiga hech narsa qo'ymaymiz, shuning uchun bu xato ko'p uchraydi." },
   { id: 'q3',  category: 'articles', prompt: 'Choose the correct sentence:',
-    options: ['He is an university student.', 'He is a university student.', 'He is university student.', 'He is the university student.'],
+    options: ['He is an university student.', 'He is a university student.', 'He is university student.', 'He is university a student.'],
     correctIndex: 1, explanation: "'University' harfi 'u' bo'lsa ham, tovushi 'yu' (undosh) bo'lib eshitiladi, shuning uchun 'a' ishlatiladi, 'an' emas. Tovushga qaraymiz, harfga emas." },
   { id: 'q4',  category: 'articles', prompt: 'Choose the correct sentence:',
-    options: ['I want to be doctor.', 'I want to be a doctor.', 'I want to be the doctor.', 'I want to be doctors.'],
+    options: ['I want to be doctor.', 'I want to be a doctor.', 'I want to be an doctor.', 'I want to be doctors.'],
     correctIndex: 1, explanation: "Kasb aytilganda 'a' kerak: a doctor, a teacher, an engineer. O'zbekchada 'shifokor bo'laman' — article yo'q, shuning uchun tushirib qoldiramiz." },
   { id: 'q5',  category: 'articles', prompt: 'Choose the correct sentence:',
     options: ['Sun rises in the east.', 'A sun rises in the east.', 'The sun rises in the east.', 'Sun rises in east.'],
@@ -76,10 +76,10 @@ export const DIAGNOSTIC_QUESTIONS: MockDiagnosticQuestion[] = [
     options: ['I have information for you.', 'I have an information for you.', 'I have a information for you.', 'I have the informations for you.'],
     correctIndex: 0, explanation: "'Information' sanalmaydigan ot, shuning uchun 'a/an' olmaydi va ko'plikda ishlatilmaydi. Bu o'zbek o'quvchilar uchun juda qiyin qoida." },
   { id: 'q7',  category: 'articles', prompt: 'Choose the correct sentence:',
-    options: ['She plays the piano very well.', 'She plays piano very well.', 'She plays a piano very well.', 'She plays pianos very well.'],
-    correctIndex: 0, explanation: "Musiqa asboblari oldida 'the' keladi: play the piano, the guitar. O'zbekcha tarjimada bu his qilinmaydi, shuning uchun tushirib qoldiriladi." },
+    options: ['I found it on the internet.', 'I found it on internet.', 'I found it on an internet.', 'I found it in internet.'],
+    correctIndex: 0, explanation: "'Internet' oldida doim 'the' keladi, predlogi esa 'on': on the internet. O'zbekchada 'internetda' deymiz — artikl yo'q, shuning uchun 'the' tushib qoladi." },
   { id: 'q8',  category: 'articles', prompt: 'Choose the correct sentence:',
-    options: ['I go to school by bus.', 'I go to the school by bus.', 'I go to a school by bus.', 'I go to school by the bus.'],
+    options: ['I go to school by bus.', 'I go to an school by bus.', 'I go to school by a bus.', 'I go to school by the bus.'],
     correctIndex: 0, explanation: "'Go to school', 'go to work', 'by bus' — bu turg'un iboralarda article ishlatilmaydi. Yodlab olish kerak." },
 
   // ─────────────────────────── prepositions (8) ───────────────────────────
@@ -90,7 +90,7 @@ export const DIAGNOSTIC_QUESTIONS: MockDiagnosticQuestion[] = [
     options: ['I will meet you in Monday.', 'I will meet you on Monday.', 'I will meet you at Monday.', 'I will meet you to Monday.'],
     correctIndex: 1, explanation: "Kunlar oldida 'on' keladi: on Monday, on Friday. Oylar/yillar oldida 'in', aniq vaqt oldida 'at'. Bu tizimni yodlash kerak." },
   { id: 'q11', category: 'prepositions', prompt: 'Choose the correct sentence:',
-    options: ['She is good in English.', 'She is good at English.', 'She is good on English.', 'She is good with English.'],
+    options: ['She is good in English.', 'She is good at English.', 'She is good on English.', 'She is good to English.'],
     correctIndex: 1, explanation: "'Good AT something' — biror narsani yaxshi bilish/uddalash. O'zbekcha 'ingliz tilida yaxshi' tuzilishi 'in' ishlatishga undaydi, lekin to'g'risi 'at'." },
   { id: 'q12', category: 'prepositions', prompt: 'Choose the correct sentence:',
     options: ['I live in Tashkent at Chilonzor street.', 'I live in Tashkent on Chilonzor street.', 'I live at Tashkent in Chilonzor street.', 'I live on Tashkent at Chilonzor street.'],
@@ -105,7 +105,7 @@ export const DIAGNOSTIC_QUESTIONS: MockDiagnosticQuestion[] = [
     options: ['I am married with a teacher.', 'I am married to a teacher.', 'I am married on a teacher.', 'I am married at a teacher.'],
     correctIndex: 1, explanation: "'Married TO someone' — doim 'to'. Ko'p tillarda 'with' ishlatiladi (kimdir bilan), lekin ingliz tilida 'to'." },
   { id: 'q16', category: 'prepositions', prompt: 'Choose the correct sentence:',
-    options: ['Listen me carefully.', 'Listen to me carefully.', 'Listen at me carefully.', 'Listen for me carefully.'],
+    options: ['Listen me carefully.', 'Listen to me carefully.', 'Listen at me carefully.', 'Listen on me carefully.'],
     correctIndex: 1, explanation: "'Listen TO someone' — 'to' kerak. O'zbekcha 'meni tingla' to'g'ridan-to'g'ri, shuning uchun 'to' tushirib qoldiriladi." },
 
   // ─────────────────────────── tense (8) ───────────────────────────
@@ -131,12 +131,12 @@ export const DIAGNOSTIC_QUESTIONS: MockDiagnosticQuestion[] = [
     options: ["I didn't went to school today.", "I didn't go to school today.", "I don't went to school today.", 'I not went to school today.'],
     correctIndex: 1, explanation: "'Did' allaqachon o'tgan zamonni ko'rsatadi, shuning uchun asosiy fe'l asosiy shaklda qoladi: didn't GO, went emas. Ikki marta o'tgan zamon bo'lmaydi." },
   { id: 'q24', category: 'tense', prompt: 'Choose the correct sentence:',
-    options: ['If I will have time, I will help you.', 'If I have time, I will help you.', 'If I had time, I will help you.', 'If I have time, I help you.'],
+    options: ['If I will have time, I will help you.', 'If I have time, I will help you.', 'If I had time, I will help you.', 'If I would have time, I will help you.'],
     correctIndex: 1, explanation: "First Conditional: 'if' qismida Present Simple (have), asosiy qismda 'will'. 'If' dan keyin 'will' ishlatilmaydi." },
 
   // ─────────────────────────── word_order (8) ───────────────────────────
   { id: 'q25', category: 'word_order', prompt: 'Choose the correct sentence:',
-    options: ['Always I drink tea in the morning.', 'I always drink tea in the morning.', 'I drink always tea in the morning.', 'I drink tea always in the morning.'],
+    options: ['Always I drink tea in the morning.', 'I always drink tea in the morning.', 'I drink always tea in the morning.', 'I drink tea in always the morning.'],
     correctIndex: 1, explanation: "Chastota ravishlari (always, usually, often) asosiy fe'ldan OLDIN keladi: I always drink. O'zbekchada 'doim' gap boshiga qo'yiladi, shuning uchun bu xato ko'p." },
   { id: 'q26', category: 'word_order', prompt: 'Choose the correct sentence:',
     options: ['I have a car red.', 'I have a red car.', 'I a red car have.', 'I red car have.'],
@@ -154,62 +154,35 @@ export const DIAGNOSTIC_QUESTIONS: MockDiagnosticQuestion[] = [
     options: ['Do you know where is the station?', 'Do you know where the station is?', 'Do you know where station is?', 'Do you know is where the station?'],
     correctIndex: 1, explanation: "Bilvosita savolda (indirect question) so'z tartibi oddiy gapdek: where the station IS. To'g'ridan-to'g'ri savoldagidek 'is the station' emas." },
   { id: 'q31', category: 'word_order', prompt: 'Choose the correct sentence:',
-    options: ['I like very much this song.', 'I like this song very much.', 'I very much like this song.', 'I this song like very much.'],
+    options: ['I like very much this song.', 'I like this song very much.', 'I very like this song.', 'I this song like very much.'],
     correctIndex: 1, explanation: "'Very much' gap oxiriga keladi: I like this song very much. O'zbekcha 'bu qo'shiqni juda yaxshi ko'raman' tuzilishi chalkashtiradi." },
   { id: 'q32', category: 'word_order', prompt: 'Choose the correct sentence:',
-    options: ['He gave to me a book.', 'He gave me a book.', 'He gave a book to me.', 'He me gave a book.'],
-    correctIndex: 1, explanation: "'Give someone something' — 'to' kerak emas: gave me a book. 'To me' bo'lsa tartib boshqacha: gave a book to me. Ikkalasi to'g'ri, lekin 'gave to me a book' xato." },
+    options: ['He gave to me a book.', 'He gave me a book.', 'He gave a book me.', 'He me gave a book.'],
+    correctIndex: 1, explanation: "'Give someone something' — 'to' kerak emas: gave me a book. 'To' bilan tartib boshqacha: gave a book to me. 'Gave to me a book' va 'gave a book me' — xato." },
 
   // ─────────────────────────── vocabulary (8) ───────────────────────────
   { id: 'q33', category: 'vocabulary', prompt: 'Choose the correct word. I bought a new phone from the ___.',
-    options: ['magazine', 'shop', "market's magazine", 'librarian'],
+    options: ['magazine', 'shop', 'library', 'kitchen'],
     correctIndex: 1, explanation: "'Magazin' o'zbekchada do'kon, lekin inglizcha 'magazine' — jurnal! Do'kon = shop/store. Bu klassik 'yolg'on do'st' (false friend)." },
-  { id: 'q34', category: 'vocabulary', prompt: 'Choose the correct word. My father works as a ___ in a company.',
-    options: ['director', 'manager', 'chef', 'artist'],
-    correctIndex: 1, explanation: "Kompaniyada 'manager' (menejer). 'Chef' — oshpaz, 'director' aslida boshqaruvchi lekin kontekstga bog'liq. 'Artist' — rassom." },
+  { id: 'q34', category: 'vocabulary', prompt: 'Choose the correct word. My mother makes the best plov. She is a great ___.',
+    options: ['cooker', 'cook', 'kitchen', 'recipe'],
+    correctIndex: 1, explanation: "'Cook' — oshpaz, ovqat pishiradigan odam. 'Cooker' — gaz plita, odam emas! 'Kitchen' — oshxona, 'recipe' — retsept." },
   { id: 'q35', category: 'vocabulary', prompt: 'Choose the correct word. I need to ___ my English before the exam.',
-    options: ['repeat', 'improve', 'translate', 'correct'],
+    options: ['repeat', 'improve', 'translate', 'grow'],
     correctIndex: 1, explanation: "'Improve' — yaxshilash. O'zbek o'quvchilar ko'pincha 'repeat' (takrorlash) ishlatadi, lekin bu yerda 'improve' to'g'ri." },
   { id: 'q36', category: 'vocabulary', prompt: 'Choose the correct word. She is very ___ and always helps others.',
-    options: ['sympathetic', 'kind', 'comfortable', 'actual'],
-    correctIndex: 1, explanation: "'Kind' — mehribon. 'Sympathetic' hamdard degani, 'simpatichniy' emas. 'Comfortable' — qulay, odam haqida ishlatilmaydi. Yana false friendlar." },
-  { id: 'q37', category: 'vocabulary', prompt: 'Choose the correct word. The weather is very ___ today.',
-    options: ['hot', 'warm', 'boiling', 'temperature'],
-    correctIndex: 1, explanation: "'Warm' — iliq (yoqimli). 'Hot' — juda issiq. Kontekstga qarab tanlanadi. 'Temperature' — harorat, sifat emas." },
+    options: ['selfish', 'kind', 'comfortable', 'actual'],
+    correctIndex: 1, explanation: "'Kind' — mehribon. 'Selfish' — xudbin, ma'nosi teskari. 'Comfortable' — qulay, odamning fe'li haqida ishlatilmaydi. 'Actual' — haqiqiy, 'aktual' emas." },
+  { id: 'q37', category: 'vocabulary', prompt: 'Choose the correct word. It is 40 degrees today. The weather is very ___.',
+    options: ['heat', 'hot', 'cold', 'temperature'],
+    correctIndex: 1, explanation: "'Hot' — issiq (sifat). 'Heat' — issiqlik, 'temperature' — harorat: ikkalasi ot, 'very' dan keyin esa sifat keladi. 40 daraja — 'cold' (sovuq) emas." },
   { id: 'q38', category: 'vocabulary', prompt: 'Choose the correct word. Can you ___ me how to solve this?',
     options: ['learn', 'teach', 'study', 'know'],
     correctIndex: 1, explanation: "'Teach' — o'rgatish (boshqaga). 'Learn' — o'rganish (o'zing). O'zbekcha 'o'rgatmoq/o'rganmoq' chalkashadi. Bu yerda 'teach me' to'g'ri." },
   { id: 'q39', category: 'vocabulary', prompt: 'Choose the correct word. I ___ a lot of money on books last month.',
     options: ['spent', 'spend', 'paid', 'bought'],
     correctIndex: 0, explanation: "'Spend money ON something' — pul sarflash. O'tgan zamon 'spent'. 'Pay' to'lash (aniq narsaga), 'buy' sotib olish. Kontekst 'spent' ni talab qiladi." },
-  { id: 'q40', category: 'vocabulary', prompt: 'Choose the correct word. This exam was very ___, I couldn\'t answer half.',
-    options: ['difficult', 'hard', 'heavy', 'strong'],
-    correctIndex: 0, explanation: "'Difficult' yoki 'hard' — qiyin. 'Heavy' — og'ir (vazn), imtihon uchun ishlatilmaydi. Ikkalasi to'g'ri bo'lsa ham 'difficult' rasmiyroq va IELTS uchun yaxshiroq." },
+  { id: 'q40', category: 'vocabulary', prompt: "Choose the correct word. This exam was very ___, I couldn't answer half.",
+    options: ['difficult', 'hardly', 'heavy', 'strong'],
+    correctIndex: 0, explanation: "'Difficult' — qiyin ('hard' ham shu ma'noda). 'Hardly' esa 'deyarli … emas' degani. 'Heavy' — og'ir (vazn), 'strong' — kuchli: imtihon haqida ishlatilmaydi." },
 ];
-
-/** Samples `perCategory` questions from each category (shuffled), then
- *  shuffles the overall order — so a retake doesn't repeat the same set,
- *  and categories aren't presented as a predictable block. */
-export function buildStratifiedQuiz(
-  pool: MockDiagnosticQuestion[] = DIAGNOSTIC_QUESTIONS,
-  perCategory = 4
-): MockDiagnosticQuestion[] {
-  const quiz: MockDiagnosticQuestion[] = [];
-  for (const category of ERROR_CATEGORIES) {
-    const inCategory = pool.filter(q => q.category === category);
-    if (inCategory.length < perCategory) {
-      console.warn(`[errorDna] "${category}" kategoriyasida faqat ${inCategory.length} ta savol bor (${perCategory} kerak edi).`);
-    }
-    quiz.push(...shuffle(inCategory).slice(0, perCategory));
-  }
-  return shuffle(quiz);
-}
-
-function shuffle<T>(arr: T[]): T[] {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}

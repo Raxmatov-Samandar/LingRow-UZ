@@ -204,7 +204,7 @@ Flights were delayed ___ bad weather. | because of | because | although
 = | We stayed in because it was cold. | We stayed in because of it was cold. | We stayed in because the cold.
 I like tea, ___ my sister prefers coffee. | whereas | because of | despite
 @b2-16-1
-She's ___ engineer. | an | the | —
+She's ___ engineer. | an | a | —
 ___ sun rises in the east. | The | A | —
 I love ___ music. | — | a | an
 It was ___ best day of my life. | the | a | —

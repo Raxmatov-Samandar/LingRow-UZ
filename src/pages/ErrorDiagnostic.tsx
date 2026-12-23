@@ -1,8 +1,8 @@
 import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Uzbek Error DNA — 20-question diagnostic test.
-// 4 questions per category, freshly resampled from an 8-per-category bank
-// each attempt. Grading (and the real answer key) lives server-side; this
+// Adaptive: at least 3 questions per category, the rest go where the result is
+// least certain; questions missed before come back first. Grading (and the real answer key) lives server-side; this
 // page collects answers, reveals correct/incorrect + a Uzbek explanation
 // after each one (the "aha moment" worth sharing), then submits at the end.
 // =============================================================================
@@ -13,6 +13,8 @@ import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { dna } from '@/lib/api';
+import { dnaKey, historyNow, remember } from '@/lib/adaptive';
+import { AdaptiveDiagnostic } from '@/lib/dnaDiagnostic';
 import { useActivity } from '@/store/activity';
 import type { DiagnosticQuestion, DiagnosticAnswerCheck } from '@/types';
 
@@ -21,7 +23,9 @@ export function ErrorDiagnostic() {
   const log = useActivity(s => s.log);
   const navigate = useNavigate();
 
-  const [questions, setQuestions] = useState<DiagnosticQuestion[] | null>(null);
+  const [test, setTest] = useState<AdaptiveDiagnostic | null>(null);
+  const [question, setQuestion] = useState<DiagnosticQuestion | null>(null);
+  const [right, setRight] = useState<Record<string, boolean>>({});
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<{ questionId: string; selectedIndex: number }[]>([]);
   const [selected, setSelected] = useState<number | null>(null);
@@ -30,10 +34,14 @@ export function ErrorDiagnostic() {
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
-    dna.getQuestions().then(setQuestions);
+    dna.getQuestions().then(bank => {
+      const next = new AdaptiveDiagnostic(bank, historyNow());
+      setTest(next);
+      setQuestion(next.next());
+    });
   }, []);
 
-  if (!questions) {
+  if (!test || !question) {
     return (
       <>
         <Cosmos />
@@ -45,12 +53,11 @@ export function ErrorDiagnostic() {
     );
   }
 
-  const question = questions[idx];
-  const progress = Math.round((idx / questions.length) * 100);
-  const isLast = idx + 1 >= questions.length;
+  const progress = Math.round((idx / test.total) * 100);
+  const isLast = idx + 1 >= test.total;
 
   async function choose(selectedIndex: number) {
-    if (check) return; // already answered — ignore further clicks until "Next"
+    if (check || !question) return; // already answered — ignore further clicks until "Next"
     setSelected(selectedIndex);
     setChecking(true);
     const result = await dna.checkAnswer(question.id, selectedIndex);
@@ -59,17 +66,24 @@ export function ErrorDiagnostic() {
   }
 
   async function next() {
+    if (!test || !question || !check) return;
+    test.answered(question, check.correct);
+    const known = { ...right, [dnaKey(question)]: check.correct };
+    setRight(known);
     const nextAnswers = [...answers, { questionId: question.id, selectedIndex: selected! }];
     setAnswers(nextAnswers);
     setSelected(null);
     setCheck(null);
 
-    if (!isLast) {
+    const following = isLast ? null : test.next();
+    if (following) {
+      setQuestion(following);
       setIdx(idx + 1);
       return;
     }
 
     setSubmitting(true);
+    remember(known);
     const result = await dna.submitDiagnostic(nextAnswers);
     log('dna_diagnostic_completed', { weakestCategory: result.weakestCategory });
     setSubmitting(false);
@@ -89,7 +103,7 @@ export function ErrorDiagnostic() {
             <div className="flex-1 h-1.5 rounded-full bg-white/10 overflow-hidden">
               <div className="h-full bg-gradient-to-r from-cosmic-mint to-cosmic-sky transition-all duration-300" style={{ width: `${progress}%` }} />
             </div>
-            <span className="text-xs tabular-nums text-slate-400">{idx + 1} / {questions.length}</span>
+            <span className="text-xs tabular-nums text-slate-400">{idx + 1} / {test.total}</span>
           </div>
 
           {submitting ? (
