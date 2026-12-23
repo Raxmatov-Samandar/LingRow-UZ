@@ -8,7 +8,8 @@ import { Topbar } from '@/components/layout/Topbar'
 import { QuizRunner, type QuizItem } from '@/components/dtm/QuizRunner'
 import { useActivity } from '@/store/activity'
 import { HISTORY_QUESTIONS, HISTORY_TOPICS, shuffle, type HistoryTopic } from '@/data/dtm/history'
-import { adaptiveOrder, historyNow, itemKey, remember } from '@/lib/adaptive'
+import { adaptiveOrder, historyNow, itemKey } from '@/lib/adaptive'
+import { learnDtm } from '@/lib/dtmModel'
 
 const MIXED_COUNT = 20
 
@@ -35,7 +36,7 @@ export default function DtmHistoryTest() {
   const finish = (right: boolean[]) => {
     const n = right.filter(Boolean).length
     setScore(n)
-    remember(Object.fromEntries(items.map((q, i) => [itemKey('dtm', q.id), right[i]])))
+    learnDtm(items.map((q, i) => ({ id: q.id, topic: `history-${HISTORY_QUESTIONS.find(x => x.id === q.id)!.topic}`, ok: right[i] })))
     log('quiz_submitted', { source: 'dtm_history', topic: topic ?? 'mixed', score: n, total: items.length })
   }
   const restart = () => {

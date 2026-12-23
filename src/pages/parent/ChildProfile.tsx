@@ -5,7 +5,9 @@ import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { useQuery } from '@tanstack/react-query';
+import { Learning } from '@/components/parent/Learning';
 import { parentApi } from '@/lib/api';
+import { childStats } from '@/lib/parentStats';
 import { BarChart, Bar, XAxis, YAxis, ResponsiveContainer } from 'recharts';
 
 export function ChildProfile() {
@@ -14,6 +16,7 @@ export function ChildProfile() {
   const { data: children } = useQuery({ queryKey: ['parent.children'], queryFn: () => parentApi.getChildren('p1') });
   const { data: reports }  = useQuery({ queryKey: ['parent.reports', id], queryFn: () => parentApi.getReports(id) });
   const child = children?.find(c => c.childId === id);
+  const stats = childStats(id, reports ?? []);
 
   return (
     <>
@@ -25,11 +28,13 @@ export function ChildProfile() {
           <Link to="/parent" className="text-xs text-slate-400 hover:text-white"><ArrowLeft size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t('ui.par.back')}</Link>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-5">
-            <Stat label={t('parent.child.todayMin')} value={t('ui.par.minN', { n: reports?.[reports.length - 1]?.minutesSpent ?? 0 })} />
-            <Stat label={t('parent.child.lessons')} value={String(reports?.[reports.length - 1]?.lessonsDone ?? 0)} />
-            <Stat label={t('parent.child.xpEarned')} value={String(reports?.reduce((a, r) => a + r.xpEarned, 0) ?? 0)} />
-            <Stat label={t('parent.child.streakLabel')} value={t('ui.par.days', { n: 7 })} />
+            <Stat label={t('parent.child.todayMin')} value={t('ui.par.minN', { n: stats.minutesToday })} />
+            <Stat label={t('parent.child.lessons')} value={String(stats.lessonsToday)} />
+            <Stat label={t('parent.child.xpEarned')} value={String(stats.totalXp)} />
+            <Stat label={t('parent.child.streakLabel')} value={t('ui.par.days', { n: stats.streak })} />
           </div>
+
+          <Learning childId={id} name={child?.name ?? t('ui.par.childName')} />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             <div className="glass-panel p-5">

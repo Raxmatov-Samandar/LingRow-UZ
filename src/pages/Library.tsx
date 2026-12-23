@@ -15,6 +15,7 @@ import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { useAuth } from '@/store/auth';
 import { useUserArticles } from '@/store/userArticles';
+import { useArticleFit } from '@/lib/path/useLearner';
 import { learning } from '@/lib/api';
 import type { CambridgeBook } from '@/types';
 import {
@@ -136,11 +137,15 @@ function ArticlesList() {
   const [cefrFilter, setCefr] = useState<Set<string>>(new Set());
   const [topicFilter, setTopic] = useState<Set<string>>(new Set());
 
-  const today = getTodaysArticle(userList);
-  const filtered = useMemo(
-    () => searchArticles(query, cefrFilter, topicFilter, userList).filter(a => a.id !== today.id),
-    [query, cefrFilter, topicFilter, today.id, userList]
-  );
+  // Tavsiya: so'z boyligiga eng mos, hali o'qilmagan maqola (lib/articleFit.ts); ro'yxat ham shu tartibda.
+  const fit = useArticleFit();
+  const ranked = useMemo(() => [...ARTICLES].sort((a, b) => (fit(b.id)?.score ?? -9) - (fit(a.id)?.score ?? -9)), [fit]);
+  const today = ranked[0] ?? getTodaysArticle(userList);
+  const filtered = useMemo(() => {
+    const place = new Map(ranked.map((a, i) => [a.id, i]));
+    return searchArticles(query, cefrFilter, topicFilter, userList).filter(a => a.id !== today.id)
+      .sort((a, b) => (place.get(a.id) ?? -1) - (place.get(b.id) ?? -1)); // o'quvchining o'z maqolalari birinchi
+  }, [query, cefrFilter, topicFilter, today.id, userList, ranked]);
   const allTopics = useMemo(() => {
     const set = new Set<string>(ALL_ARTICLE_TOPICS);
     userList.forEach(a => a.topics.forEach(t => set.add(t)));
@@ -222,7 +227,7 @@ function FeaturedCard({ article }: { article: Article }) {
             <img src={article.cover} alt="" className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
             <span className="absolute top-3 left-3 px-2 py-1 rounded-full bg-cosmic-mint text-slate-900 text-[10px] font-bold tracking-wider uppercase">
-              <InlineIcon>{t('library.todaysRead')}</InlineIcon>
+              <InlineIcon>{t('practice.forYou')}</InlineIcon>
             </span>
           </div>
         )}
@@ -230,6 +235,7 @@ function FeaturedCard({ article }: { article: Article }) {
           <div className="flex flex-wrap gap-2">
             <span className={`px-2 py-0.5 rounded text-[10px] font-bold border ${CEFR_COLORS[article.cefr]}`}>{article.cefr}</span>
             <span className="px-2 py-0.5 rounded-full bg-white/[0.04] border border-white/8 text-[10px] text-slate-300">{article.readingMin} {t('library.minRead')}</span>
+            <Familiar id={article.id} />
             {article.topics.map(t => (
               <span lang="en" key={t} className="px-2 py-0.5 rounded-full text-[10px] uppercase tracking-wide bg-white/[0.04] border border-white/8 text-slate-300">{t}</span>
             ))}
@@ -247,6 +253,13 @@ function FeaturedCard({ article }: { article: Article }) {
   );
 }
 
+/** Maqoladagi so'zlarning necha foizi tanish. */
+function Familiar({ id }: { id: string }) {
+  const { t } = useTranslation();
+  const fit = useArticleFit()(id);
+  return fit && <span className="text-[10px] font-semibold text-cosmic-mint">{t('practice.familiar', { n: Math.round(fit.coverage * 100) })}</span>;
+}
+
 function ArchiveCard({ a }: { a: Article }) {
   const { t } = useTranslation();
   return (
@@ -262,6 +275,7 @@ function ArchiveCard({ a }: { a: Article }) {
         <div className="flex flex-wrap gap-1.5">
           <span className={`px-1.5 py-0.5 rounded text-[9px] font-bold border ${CEFR_COLORS[a.cefr]}`}>{a.cefr}</span>
           <span className="text-[10px] text-slate-400">{a.readingMin} {t('ui.lib.minShort')}</span>
+          <Familiar id={a.id} />
           <span className="text-slate-600">·</span>
           {a.topics.slice(0, 2).map(t => <span lang="en" key={t} className="text-[10px] text-slate-400 uppercase tracking-wide">{t}</span>)}
         </div>

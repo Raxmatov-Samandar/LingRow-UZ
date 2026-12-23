@@ -86,6 +86,8 @@ Komponentlar:
 - Imtihon: bloklarning 80%i yopilgach ochiladi, o'tish 24/30. O'tgach daraja ko'tariladi, +200 XP. Pastki daraja imtihonini qayta topshirish darajani tushirmaydi.
 - Aniqlash testi moslashuvchan (`src/lib/path/placement.ts`): har javobdan keyin daraja ehtimoli qayta hisoblanadi, keyingi savol eng ko'p ma'lumot beradigan bosqichdan olinadi; 85% aniqlikda yoki 20 savolda tugaydi (kamida 10). Boshqa testlar savolni `src/lib/adaptive.ts` orqali o'quvchi tarixidan tanlaydi.
 - Har savolda to'g'ri javob bitta: tarjimasi umumiy so'z (`src/lib/sameSense.ts`) yoki ma'nosi yaqin idioma (`like`) variantga tushmaydi. Natija hozirgi darajadan farq qilsa, o'quvchi o'z darajasida qolishi mumkin.
+- Aqlli mashq (`/practice`): 10 savol — vaqti kelgan eski xatolar va zaif mavzular (`src/lib/practice.ts`). Mavzular modeli `src/lib/skills.ts`, imtihon prognozi `src/lib/forecast.ts`, DTM `src/lib/dtmModel.ts`. Ilova bilan umumiy tarix: `word_memory`.
+- Reading/Listening: `src/lib/textSkill.ts` savol turlari bo'yicha zaif joy va band prognozini beradi (faqat birinchi topshirishdan), notanish so'zlar — `src/lib/textWords.ts`. Savol qiyinligi — `src/lib/calibration.ts` (migratsiya 0044).
 - Hozirgi daraja = `profiles.level`; shu darajaning imtihoni o'tilgan bo'lsa — keyingisi.
 - IELTS: ochiq, lekin B1 dan pastda "hali erta" eslatmasi chiqadi va bosh sahifada taklif qilinmaydi. Bo'sh topshirilgan test hisoblanmaydi.
 - DTM: oxirgi ishlangan fandan davom etadi. Tarixning eski nashrlari hisobga kirmaydi.

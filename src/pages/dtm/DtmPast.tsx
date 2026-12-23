@@ -9,6 +9,7 @@ import { Topbar } from '@/components/layout/Topbar'
 import { MathText } from '@/components/ui/MathText'
 import { PAST_PAPERS, PAST_SOURCE, PAST_YEAR, type PastPaper } from '@/data/dtm/past'
 import { passedOf } from '@/data/dtm/school'
+import { learnDtm } from '@/lib/dtmModel'
 import { useActivity } from '@/store/activity'
 import { useDtmPast } from '@/store/dtmPast'
 
@@ -89,6 +90,7 @@ function Sheet({ paper }: { paper: PastPaper }) {
 
   const submit = () => {
     check(paper.id, { correct, total })
+    learnDtm(paper.key.flatMap((_, i) => (answers[i] === null ? [] : [{ id: `past-${paper.id}-${i}`, topic: `${paper.subject}-past`, ok: isRight(i) }])))
     log('quiz_submitted', { source: `dtm_${paper.subject}_past`, paper: paper.id, correct, total })
   }
 

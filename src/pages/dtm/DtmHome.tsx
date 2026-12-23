@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { ArrowRight, Clock, Target, SquareCheck } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
@@ -11,6 +11,9 @@ import { todayResult, useDtmDaily } from '@/store/dtmDaily'
 import { ContinueCard } from '@/components/path/parts'
 import { useDtmPath } from '@/lib/path/usePath'
 import { countSteps } from '@/lib/path/types'
+import { dtmForecast, weakDtm } from '@/lib/dtmModel'
+import { useHistory } from '@/lib/path/useLearner'
+import { useDtmGoal } from '@/store/dtmGoal'
 import './DtmHome.css'
 
 const subjects = [
@@ -62,7 +65,11 @@ export function DtmHome() {
   const selected = (values: number[]) => day === null ? values.reduce((a,b)=>a+b,0) : values[day]
   const solved = selected(counts)
   const correct = selected(hits)
-  const target = 70
+  const { first, second, target } = useDtmGoal()
+  const history = useHistory()
+  const forecast = useMemo(() => dtmForecast(history, first, second), [history, first, second])
+  const weak = useMemo(() => weakDtm(history)[0], [history])
+  const shown = forecast.reliable ? forecast.expected : target
   return <>
     <Cosmos />
     <AppShell>
@@ -87,6 +94,13 @@ export function DtmHome() {
               <Link to="/dtm/daily">{daily ? t('dtm.daily.more') : t('dtm.home.startBtn')} <ArrowRight strokeWidth={3}/></Link>
             </div>
             {path.next && <div className="mt-4"><ContinueCard next={path.next} compact /></div>}
+            {weak && (
+              <Link to={weak.to} className="glass-panel mt-3 flex items-center gap-3 px-4 py-3.5 transition hover:bg-white/[0.08]">
+                <Target aria-hidden className="h-5 w-5 shrink-0 text-cosmic-mint" />
+                <span className="min-w-0 flex-1 text-sm text-slate-200"><b className="text-white">{t('practice.weakest')}</b> <span lang="uz">{weak.titleKey ? t(weak.titleKey) : weak.title}</span></span>
+                <ArrowRight aria-hidden className="h-4 w-4 shrink-0 text-slate-400" />
+              </Link>
+            )}
             <h2 className="dtm-heading">{t('dtm.home.subjectsTitle')}</h2>
             <div className="dtm-tiles">
               {subjects.map(([id,img,desc]) =>
@@ -106,14 +120,17 @@ export function DtmHome() {
           </div>
           <aside>
             <div>
-              <h3>{t('dtm.home.stats.target')}</h3>
+              <h3>{forecast.reliable ? t('practice.dtm.title') : t('dtm.home.stats.target')}</h3>
               <svg viewBox="0 0 200 121" className="mt-2 w-full">
                 <defs><linearGradient id="goal"><stop stopColor="#800aff"/><stop offset=".5" stopColor="#fb89ff"/><stop offset="1" stopColor="#aa90ff"/></linearGradient></defs>
                 <path d="M12 100 A88 88 0 0 1 188 100" stroke="#5034b7" strokeWidth="18" strokeLinecap="round" fill="none"/>
-                <path d="M12 100 A88 88 0 0 1 188 100" stroke="url(#goal)" pathLength="189" strokeDasharray={target+' 189'} strokeWidth="18" strokeLinecap="round" fill="none"/>
-                <text x="100" y="85" textAnchor="middle" fontSize="46" fontWeight="800" fill="white">{target}</text>
+                <path d="M12 100 A88 88 0 0 1 188 100" stroke="url(#goal)" pathLength="189" strokeDasharray={shown+' 189'} strokeWidth="18" strokeLinecap="round" fill="none"/>
+                <text x="100" y="85" textAnchor="middle" fontSize="46" fontWeight="800" fill="white">{shown}</text>
                 <text x="100" y="111" textAnchor="middle" fontSize="22" fill="#c7b7ff">/ 189</text>
               </svg>
+              <Link to="/dtm/stats" className="mt-1 block text-center text-xs leading-relaxed text-slate-300 hover:text-white">
+                {forecast.reliable ? t('practice.dtm.range', { a: forecast.low, b: forecast.high, n: target }) : t('practice.dtm.more')}
+              </Link>
             </div>
             <div className="dtm-week">
               <h3>{weekly}</h3>

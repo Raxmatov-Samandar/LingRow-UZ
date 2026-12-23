@@ -17,6 +17,11 @@ import { useSteps } from '@/store/steps';
 import { PathNext } from '@/components/path/parts';
 import { learning } from '@/lib/api';
 import { getLang } from '@/i18n';
+import { itemKey } from '@/lib/adaptive';
+import { bandOf } from '@/lib/ieltsBand';
+import { ieltsDifficulty, learnText, TEXT_TYPES, type TextType } from '@/lib/textSkill';
+import { TypeReview } from '@/components/path/textSkill';
+import { useAuth } from '@/store/auth';
 import { bookAudioSlot, bookLabel, boxLetters, sortBooks, splitOptions } from '@/lib/cambridgeBooks';
 import type { CambridgeBook, CambridgeBookQuestion } from '@/types';
 import { LIST_TEST, type ListeningQuestion, type ListeningPart, type ListeningKind } from '@/data/listening/cambridge18-test1';
@@ -26,6 +31,9 @@ import { LIST_TEST, type ListeningQuestion, type ListeningPart, type ListeningKi
 type Part = ListeningPart & { audioSlot?: string; paper?: string; image?: string };
 interface Test { id: string; source: string; durationMin: number; parts: Part[] }
 interface TestEntry { test: Test; book: string; label: string }
+
+const TYPE: Record<ListeningKind, TextType> = { fill_in: 'gap', mcq: 'choice', pick_two: 'choice', matching: 'match' };
+const guessOf = (q: ListeningQuestion) => (q.kind === 'fill_in' ? 0.02 : 1 / Math.max(2, q.options?.length ?? 4));
 
 const BUILT_IN_BOOK = 'Cambridge IELTS 18 — General Training';
 
@@ -172,11 +180,32 @@ export function Listening() {
     [gradable, answers]
   );
   const total = gradable.length;
-  const band  = bandFromScore(correct);
+  const band  = bandOf('listening', 'AC', correct, total);
+  const results = useSteps(s => s.results);
+  const ownLevel = useAuth(s => s.onboarding.level);
+  /** Hech bo'lmasa bitta javob berilgan qismlar. */
+  const tried = test.parts.map((p, i) => ({ i, questions: p.questions.filter(q => q.answers.length > 0) })).filter(p => p.questions.some(q => answers[q.num]));
+  const byType = TEXT_TYPES.flatMap(type => {
+    const own = tried.flatMap(p => p.questions).filter(q => TYPE[q.kind] === type);
+    return own.length ? [{ type, total: own.length, right: own.filter(q => isCorrect(q, answers[q.num] ?? '')).length }] : [];
+  });
+  /** Zaif turdan eng ko'p savoli bor, hali topshirilmagan qism. */
+  function nextOfType(type: TextType) {
+    const found = entries.filter(e => e.test.id !== test.id && !results[`ielts:listening:${e.test.id}`])
+      .flatMap(entry => entry.test.parts.map((p, i) => ({ entry, i, partNum: p.partNum, count: p.questions.filter(q => TYPE[q.kind] === type && q.answers.length > 0).length })))
+      .filter(x => x.count >= 3).sort((a, b) => b.count - a.count)[0];
+    return found ? { label: `${found.entry.book} · ${found.entry.label} · Part ${found.partNum}`, count: found.count, go: () => { selectTest(found.entry.test.id); setPartIdx(found.i); } } : null;
+  }
 
   function handleSubmit() {
     setSubmitted(true);
     log('quiz_submitted', { lesson: `${test.id}-listening`, score: total ? Math.round((correct / total) * 100) : 0, correct, total });
+    // Listening ko'nikmasi faqat birinchi topshirishdan o'lchanadi.
+    if (!results[`ielts:listening:${test.id}`]) {
+      learnText('listening', tried.flatMap(p => p.questions.map(q => ({
+        item: itemKey('rl', `${test.id}-l${q.num}`), type: TYPE[q.kind], ok: isCorrect(q, answers[q.num] ?? ''), guess: guessOf(q), difficulty: ieltsDifficulty('listening', 'AC', p.i),
+      }))), { level: ownLevel, ielts: true });
+    }
     // Bo'sh topshirilgan (yoki vaqti tugagan) test yo'lda bajarilgan hisoblanmaydi.
     if (Object.values(answers).some(Boolean)) saveStep(`ielts:listening:${test.id}`, correct, total);
   }
@@ -327,6 +356,7 @@ export function Listening() {
             ))}
 
             {submitted && <ScoreBox part={part} correct={correct} total={total} band={band} answers={answers} />}
+            {submitted && <TypeReview part="listening" module="AC" results={byType} next={nextOfType} />}
             {submitted && <PathNext stageId="ielts" stepId={`ielts:listening:${test.id}`} tone="paper" />}
           </aside>
         </section>
@@ -512,19 +542,4 @@ function ScoreBox({ part, correct, total, band, answers }: { part: ListeningPart
 function fmt(s: number): string {
   const m = Math.floor(s / 60); const sec = s % 60;
   return `${String(m).padStart(2,'0')}:${String(sec).padStart(2,'0')}`;
-}
-
-/** Cambridge GT Listening band conversion (rough). */
-function bandFromScore(c: number): number {
-  if (c >= 39) return 9.0;
-  if (c >= 37) return 8.5;
-  if (c >= 35) return 8.0;
-  if (c >= 32) return 7.5;
-  if (c >= 30) return 7.0;
-  if (c >= 26) return 6.5;
-  if (c >= 23) return 6.0;
-  if (c >= 18) return 5.5;
-  if (c >= 16) return 5.0;
-  if (c >= 12) return 4.5;
-  return 4.0;
 }

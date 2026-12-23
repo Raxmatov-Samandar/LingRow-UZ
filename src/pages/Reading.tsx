@@ -18,7 +18,12 @@ import { PathNext } from '@/components/path/parts';
 import { useWordNotes } from '@/store/wordNotes';
 import { learning } from '@/lib/api';
 import { getLang } from '@/i18n';
+import { itemKey } from '@/lib/adaptive';
 import { bookLabel, sortBooks, splitOptions } from '@/lib/cambridgeBooks';
+import { bandOf } from '@/lib/ieltsBand';
+import { ieltsDifficulty, learnText, TEXT_TYPES, type TextType } from '@/lib/textSkill';
+import { NewWords, TypeReview } from '@/components/path/textSkill';
+import { useAuth } from '@/store/auth';
 import type { CambridgeBook } from '@/types';
 import { AnnotatedText } from '@/components/ui/AnnotatedText';
 import {
@@ -29,6 +34,12 @@ import {
 const VALID_KINDS = new Set<QuestionKind>([
   'tfng', 'paragraph_match', 'note_completion', 'table_completion', 'heading_match', 'summary_completion', 'mcq',
 ]);
+
+const TYPE: Record<QuestionKind, TextType> = {
+  tfng: 'tf', mcq: 'choice', paragraph_match: 'match', heading_match: 'heading', note_completion: 'gap', table_completion: 'gap', summary_completion: 'gap',
+};
+const guessOf = (q: ReadingQuestion) => (TYPE[q.kind] === 'gap' ? 0.02 : TYPE[q.kind] === 'tf' ? 1 / 3 : 1 / Math.max(2, q.options?.length ?? 4));
+const passageText = (p: ReadingPart) => (Array.isArray(p.passage) ? p.passage.map(x => x.text).join('\n') : p.passage);
 
 const BUILT_IN_BOOK = 'Cambridge IELTS 18 — General Training';
 
@@ -182,11 +193,40 @@ export function Reading() {
     [gradableQuestions, answers]
   );
   const total = gradableQuestions.length;
-  const band  = bandFromScore(correct);
+  const band  = bandOf('reading', activeTest.module, correct, total);
+  const results = useSteps(s => s.results);
+  const ownLevel = useAuth(s => s.onboarding.level);
+  /** Hech bo'lmasa bitta javob berilgan bo'limlar: ochilmagan bo'lim — bilmaslik emas, ishlanmagan degani. */
+  const tried = activeTest.sections.map((s, i) => ({ i, questions: s.parts.flatMap(p => p.questions).filter(q => q.answers.length > 0) }))
+    .filter(s => s.questions.some(q => answers[q.num]));
+  const byType = TEXT_TYPES.flatMap(type => {
+    const own = tried.flatMap(s => s.questions).filter(q => TYPE[q.kind] === type);
+    return own.length ? [{ type, total: own.length, right: own.filter(q => isCorrect(q, answers[q.num] ?? '')).length }] : [];
+  });
+  /** Zaif turdan eng ko'p savoli bor, hali topshirilmagan bo'lim. */
+  function nextOfType(type: TextType) {
+    let best: { entry: TestEntry; section: number; count: number } | null = null;
+    for (const entry of entries) {
+      if (entry.test.id === activeTest.id || results[`ielts:reading:${entry.test.id}`]) continue;
+      entry.test.sections.forEach((s, section) => {
+        const count = s.parts.flatMap(p => p.questions).filter(q => TYPE[q.kind] === type && q.answers.length > 0).length;
+        if (count >= 3 && count > (best?.count ?? 0)) best = { entry, section, count };
+      });
+    }
+    const b = best as { entry: TestEntry; section: number; count: number } | null;
+    return b && { label: `${b.entry.book} · ${b.entry.label} · Section ${b.section + 1}`, count: b.count, go: () => { selectTest(b.entry.test.id); setSectionIdx(b.section); } };
+  }
 
   function handleSubmit() {
     setSubmitted(true);
     log('quiz_submitted', { lesson: activeTest.id, score: total > 0 ? Math.round((correct / total) * 100) : 0, correct, total });
+    // Reading ko'nikmasi faqat birinchi topshirishdan o'lchanadi (keyin javoblar tanish bo'ladi).
+    if (!results[`ielts:reading:${activeTest.id}`]) {
+      learnText('reading', tried.flatMap(s => s.questions.map(q => ({
+        item: itemKey('rl', `${activeTest.id}-r${q.num}`), type: TYPE[q.kind], ok: isCorrect(q, answers[q.num] ?? '') === true, guess: guessOf(q),
+        difficulty: ieltsDifficulty('reading', activeTest.module, s.i),
+      }))), { level: ownLevel, ielts: true });
+    }
     // Bo'sh topshirilgan (yoki vaqti tugagan) test yo'lda bajarilgan hisoblanmaydi.
     if (Object.values(answers).some(Boolean)) saveStep(`ielts:reading:${activeTest.id}`, correct, total);
   }
@@ -356,6 +396,8 @@ export function Reading() {
             )}
 
             {submitted && <ScoreSummary correct={correct} total={total} band={band} />}
+            {submitted && <TypeReview part="reading" module={activeTest.module} results={byType} next={nextOfType} />}
+            {submitted && <NewWords key={`${activeTest.id}-${sectionIdx}-${partIdx}`} id={`${activeTest.id}:${sectionIdx}:${partIdx}`} title={t('practice.text.missedWords')} text={passageText(part)} tone="paper" max={12} />}
             {submitted && <PathNext stageId="ielts" stepId={`ielts:reading:${activeTest.id}`} tone="paper" />}
           </aside>
         </section>
@@ -520,21 +562,4 @@ function fmt(seconds: number): string {
   const m = Math.floor(seconds / 60);
   const s = seconds % 60;
   return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
-}
-
-/** Cambridge GT Reading band conversion (rough approximation of public chart). */
-function bandFromScore(correct: number): number {
-  if (correct >= 40) return 9.0;
-  if (correct >= 39) return 8.5;
-  if (correct >= 37) return 8.0;
-  if (correct >= 36) return 7.5;
-  if (correct >= 34) return 7.0;
-  if (correct >= 32) return 6.5;
-  if (correct >= 30) return 6.0;
-  if (correct >= 27) return 5.5;
-  if (correct >= 23) return 5.0;
-  if (correct >= 19) return 4.5;
-  if (correct >= 15) return 4.0;
-  if (correct >= 12) return 3.5;
-  return 3.0;
 }

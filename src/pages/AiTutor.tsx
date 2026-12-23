@@ -1,3 +1,5 @@
+import { learnerNote, useLearner } from '@/lib/path/useLearner';
+import { useAuth } from '@/store/auth';
 import { BookOpen, Headphones, Mic, PenLine, Sparkles, type LucideIcon } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -66,6 +68,10 @@ export function AiTutor() {
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: 'smooth' });
   }, [messages, isThinking]);
 
+  // Zaif mavzular va unutilayotgan so'zlar — misol va mashqni shularga moslash uchun.
+  const learner = useLearner();
+  const level = useAuth(s => s.onboarding.level);
+
   async function send(text: string) {
     const trimmed = text.trim();
     if (!trimmed || isThinking) return;
@@ -78,7 +84,7 @@ export function AiTutor() {
       // Tilmo can give personalised, data-aware advice.
       const summary = buildSummary(useActivity.getState().events);
       const contextMsg = { role: 'user' as const,
-        content: `[CONTEXT — not visible to the learner]\n${summary}\n\nUse this when relevant; otherwise ignore.` };
+        content: `[CONTEXT — not visible to the learner]\n${summary}\n${learnerNote(level, learner)}\n\nUse this when relevant; otherwise ignore.` };
 
       const history = [contextMsg, ...useTutor.getState().messages]
         .map(m => ({ role: m.role, content: m.content }));

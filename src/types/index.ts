@@ -148,6 +148,18 @@ export interface Invoice {
   status: string;             // 'paid' | 'pending' | 'cancelled' | 'failed' | 'refunded'
 }
 
+/** Ota-ona sahifasi uchun farzandning o'zlashtirishi (child_learning, migratsiya 0044). */
+export interface ChildLearning {
+  role?: UserRole; goal?: string | null; level?: LessonLevel | null;
+  /** Mavzu → [bilish ehtimoli × 100, oxirgi javob (ms), javoblar soni]. */
+  skills: Record<string, [p: number, last: number, n: number]>;
+  /** Reading/Listening ko'nikmasi — `#text:` qatorlari (lib/textSkill.ts). */
+  texts: Record<string, [number, number, number, number, number]>;
+  words: { total: number; due: number; week: number };
+  /** Hali tuzatilmagan xato mashqlar. */
+  mistakes: number;
+}
+
 export interface DailyReport {
   id: string;
   childId: string;

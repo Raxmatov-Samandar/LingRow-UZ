@@ -7,7 +7,7 @@ import curriculum from '@/data/path/curriculum.json'
 import { makeStage, unitDone, type Exam, type Result, type Stage, type StageState, type Step, type StepKind, type Unit } from './types'
 
 export interface Block { id: string; n: number; topic: string; grammar: string; outcome: string; stage?: string }
-export interface Level { id: LessonLevel; cefr: string; goal: string; blocks: Block[] }
+export interface Level { id: LessonLevel; cefr: string; goal: string; words: [from: number, to: number]; blocks: Block[] }
 
 export const CURRICULUM = curriculum as Level[]
 export const LEVEL_IDS = CURRICULUM.map(l => l.id)

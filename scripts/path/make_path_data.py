@@ -8,6 +8,11 @@ Manba — ilova (../lingrow_flutter/assets/data) va saytdagi DTM darslari:
   lessons/<daraja>.json  blok darsi: grammatika + 24 mavzu so'zi
   exams.json             daraja yakuniy imtihonlari
   placement.json         darajani aniqlash testi
+  evidence.json          test savoli -> mavzu (ilovadagi lib/data/weak_spots.dart dan)
+  lessons/extra.json     testlar ishora qiladigan, saytda alohida sahifasi yo'q mavzular (Aqlli mashq uchun)
+  articles.json          maqolalardagi so'zlar va ularning chastota raqami (tanish so'zlar ulushi uchun)
+  words.json             fe'lning tartibsiz shakllari va mavzu so'zlari qaysi darajadan (matndagi notanish so'zlarni topish uchun)
+  titles.json            ilovadagi qo'shimcha mavzular nomi (ota-ona sahifasida farzandning zaif mavzulari)
   dtm.json               DTM mavzulari ro'yxati (to'liq darslar 4 MB — bosh sahifaga yuklanmaydi)
 Ilovada blok/imtihon/lug'at yoki saytda DTM mavzusi o'zgarsa — qayta ishga tushiring.
 """
@@ -36,7 +41,7 @@ def curriculum():
     src = app('curriculum')
     assert [lv['id'] for lv in src['levels']] == list(LEVELS)
     levels = [{
-        'id': lv['id'], 'cefr': lv['cefr'], 'goal': lv['goal'],
+        'id': lv['id'], 'cefr': lv['cefr'], 'goal': lv['goal'], 'words': lv['words'],
         'blocks': [{k: b[k] for k in ('id', 'n', 'topic', 'grammar', 'outcome', 'stage') if b.get(k)} for b in lv['blocks']],
     } for lv in src['levels']]
     practice = json.loads((WEB / 'src/data/blocks/practice.json').read_text(encoding='utf-8'))
@@ -75,6 +80,77 @@ def exams():
     save('placement', app('placement'))
 
 
+def evidence():
+    """Savol qaysi mavzuni tekshiradi — bitta manba: ilovadagi weak_spots.dart."""
+    dart = (APP.parents[1] / 'lib' / 'data' / 'weak_spots.dart').read_text(encoding='utf-8')
+
+    def block(name):
+        a = dart.index(f'const {name} = {{')
+        return dart[a:dart.index('\n};', a) if name != 'dnaMainLesson' else dart.index('};', a)]
+
+    topics = dict(re.findall(r"'([\w-]+)': '([\w-]+)'", block('_topics')))
+    exam = {lv: re.findall(r"'([\w-]+)'", ids) for lv, ids in re.findall(r"'(\w+)': \[([^\]]+)\]", block('_examTopics'))}
+    dna = dict(re.findall(r"'(\w+)': '([\w-]+)'", block('dnaMainLesson')))
+    assert len(topics) == len(re.findall(r"': '", block('_topics'))), 'takror kalit'
+    assert set(exam) == set(LEVELS) and all(len(v) == 15 for v in exam.values()) and len(dna) == 4
+    used = {*topics.values(), *dna.values(), *(x for v in exam.values() for x in v)}
+    extra = {t['id']: t for name in ('grammar_topics', 'vocab_topics') for t in app(name) if t['id'] in used}
+    blocks = {b['id'] for lv in json.loads((OUT / 'curriculum.json').read_text(encoding='utf-8')) for b in lv['blocks']}
+    assert used - blocks == set(extra), used - blocks - set(extra)
+    save('lessons/extra', {k: {f: t[f] for f in ('title', 'intro', 'sections', 'mistakes', 'exercises')} | {'words': []} for k, t in extra.items()})
+    save('evidence', {'topics': topics, 'exam': exam, 'dna': dna, 'extra': {k: [t['title'], t['level']] for k, t in extra.items()}})
+
+
+IRREGULAR = dict(re.findall(r"'([a-z]+)': '([a-z]+)'", (APP.parents[1] / 'lib' / 'data' / 'lemma.dart').read_text(encoding='utf-8')))
+
+
+def lemma(token, known):
+    """Ilovadagi lib/data/lemma.dart bilan bir xil qoida."""
+    w = re.sub(r"('s|')$", '', token.lower().replace('’', "'"))
+    if w in known:
+        return w
+    if IRREGULAR.get(w) in known:
+        return IRREGULAR[w]
+    tries = []
+    for end, cuts in (('ies', ['3y']), ('ied', ['3y']), ('es', [2, 1]), ('ed', [2, 1]), ('s', [1]), ('ing', [3, '3e']), ('ier', ['3y']), ('iest', ['4y']),
+                      ('er', [2, 1]), ('est', [3, 2]), ('ly', [2])):
+        if w.endswith(end):
+            tries += [w[:-c] if isinstance(c, int) else w[:-int(c[0])] + c[1] for c in cuts]
+    for t in tries:
+        if len(t) < 2:
+            continue
+        if t in known:
+            return t
+        if len(t) > 3 and t[-1] == t[-2] and t[:-1] in known:
+            return t[:-1]
+    return None
+
+
+def words():
+    vocab = app('block_vocab')
+    level = {w: i for i, lv in reversed(list(enumerate(app('curriculum')['levels']))) for b in lv['blocks'] for w in vocab[b['id']]}
+    save('words', {'irregular': IRREGULAR, 'taught': level})
+    save('titles', {t['id']: t['title'] for name in ('grammar_topics', 'vocab_topics', 'sounds') for t in app(name)})
+    return level
+
+
+def articles(level):
+    rank = {e['en']: e.get('rank') or 5000 for e in app('dictionary')}
+    out = {}
+    for a in app('articles'):
+        tokens = re.findall(r"[A-Za-z]+(?:['’-][A-Za-z]+)*", a['body'])
+        names = {t.lower() for t in tokens if t[0].isupper()} - {t for t in tokens if t[0].islower()}
+        found, unknown = {}, 0
+        for t in tokens:
+            w = lemma(t, rank)
+            if w:
+                found[w] = found.get(w, 0) + 1
+            elif t.lower() not in names:
+                unknown += 1
+        out[a['id']] = {'x': unknown, 'w': [[w, n, rank[w], level.get(w, -1)] for w, n in found.items()]}
+    save('articles', out)
+
+
 def dtm():
     d = WEB / 'src' / 'data' / 'dtm'
     math = []
@@ -106,4 +182,6 @@ if __name__ == '__main__':
     lv = curriculum()
     lessons(lv)
     exams()
+    evidence()
+    articles(words())
     dtm()

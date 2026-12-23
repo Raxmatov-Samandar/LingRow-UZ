@@ -14,7 +14,8 @@ import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { dna } from '@/lib/api';
 import { dnaKey, historyNow, remember } from '@/lib/adaptive';
-import { AdaptiveDiagnostic } from '@/lib/dnaDiagnostic';
+import { AdaptiveDiagnostic, dnaTopic } from '@/lib/dnaDiagnostic';
+import { learn, type Evidence } from '@/lib/skills';
 import { useActivity } from '@/store/activity';
 import type { DiagnosticQuestion, DiagnosticAnswerCheck } from '@/types';
 
@@ -26,6 +27,7 @@ export function ErrorDiagnostic() {
   const [test, setTest] = useState<AdaptiveDiagnostic | null>(null);
   const [question, setQuestion] = useState<DiagnosticQuestion | null>(null);
   const [right, setRight] = useState<Record<string, boolean>>({});
+  const [topics, setTopics] = useState<Evidence[]>([]);
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<{ questionId: string; selectedIndex: number }[]>([]);
   const [selected, setSelected] = useState<number | null>(null);
@@ -70,6 +72,9 @@ export function ErrorDiagnostic() {
     test.answered(question, check.correct);
     const known = { ...right, [dnaKey(question)]: check.correct };
     setRight(known);
+    const lesson = dnaTopic(question);
+    const evidence = lesson ? [...topics, { lesson, ok: check.correct, guess: 1 / question.options.length, item: dnaKey(question) }] : topics;
+    setTopics(evidence);
     const nextAnswers = [...answers, { questionId: question.id, selectedIndex: selected! }];
     setAnswers(nextAnswers);
     setSelected(null);
@@ -84,6 +89,7 @@ export function ErrorDiagnostic() {
 
     setSubmitting(true);
     remember(known);
+    learn(evidence);
     const result = await dna.submitDiagnostic(nextAnswers);
     log('dna_diagnostic_completed', { weakestCategory: result.weakestCategory });
     setSubmitting(false);

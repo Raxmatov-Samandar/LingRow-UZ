@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next'
 import { ArrowRight, Shuffle, Target } from 'lucide-react'
 import { StageView, type Part } from '@/components/path/StageView'
 import { stageName } from '@/components/path/parts'
+import { IeltsForecast } from '@/components/path/textSkill'
 import { DTM_STAGES } from '@/lib/path/dtm'
 import { countSteps } from '@/lib/path/types'
 import { useDtmPath, useLevelsPath } from '@/lib/path/usePath'
@@ -25,7 +26,8 @@ function LevelStage({ part, id }: { part: Part; id?: string }) {
   if (!stage) return <Navigate to={part === 'learn' ? '/learn' : '/tests'} replace />
   // IELTS'da hozircha faqat testlar bor: bo'sh "Darslar" o'rniga testlarini ochadi.
   if (part === 'learn' && !loading && !countSteps(stage, 'learn').total && countSteps(stage, 'test').total) return <Navigate to={`/tests/${stage.id}`} replace />
-  return <StageView key={stage.id} part={part} stage={stage} stages={stages} loading={loading} error={error} />
+  return <StageView key={stage.id} part={part} stage={stage} stages={stages} loading={loading} error={error}
+                    top={part === 'test' && stage.id === 'ielts' && stage.state !== 'locked' && <IeltsForecast />} />
 }
 
 function DtmStage({ part, id }: { part: Part; id?: string }) {

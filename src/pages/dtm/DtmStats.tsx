@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next'
 import { Cosmos } from '@/components/layout/Cosmos'
 import { AppShell } from '@/components/layout/AppShell'
 import { Topbar } from '@/components/layout/Topbar'
+import { DtmForecastPanel, WeakDtmList } from '@/components/dtm/Forecast'
 import { DTM_SUBJECTS, type DtmSubject, type SubjectTally } from '@/data/dtm/bank'
 import { ENGLISH_TOPICS } from '@/data/dtm/englishLessons'
 import { MATH_TOPICS } from '@/data/dtm/math'
@@ -73,6 +74,8 @@ export function DtmStats() {
             <Tile label={t('dtm.stats.lastMock')} value={lastFull ? `${lastFull.score} / ${lastFull.max}` : '—'} />
           </div>
           {total === 0 && <p className="glass-panel p-6 text-center text-sm text-slate-300">{t('dtm.stats.empty')}</p>}
+          <DtmForecastPanel />
+          <WeakDtmList />
           <div className="grid gap-4 md:grid-cols-2">
             {DTM_SUBJECTS.map(s => (
               <Link key={s} to={`/dtm/${s}`} className="glass-panel block p-5 transition hover:bg-white/[0.08] active:scale-[0.99]">

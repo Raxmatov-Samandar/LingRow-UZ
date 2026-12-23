@@ -16,29 +16,11 @@ import { useActivity } from '@/store/activity'
 import { useProgress } from '@/store/progress'
 import { useSteps } from '@/store/steps'
 import { cn } from '@/lib/cn'
-import { hash, historyNow, itemKey, remember } from '@/lib/adaptive'
+import { exerciseKey, historyNow, remember } from '@/lib/adaptive'
+import { isRight, loadLessons, type Exercise, type LessonData } from '@/lib/path/exercise'
+import { useHistory } from '@/lib/path/useLearner'
+import { guessOf, learn } from '@/lib/skills'
 import { shuffle } from '@/lib/shuffle'
-
-type Exercise =
-  | { type: 'choice'; q: string; options: string[]; answer: number; explain: string }
-  | { type: 'input'; q: string; answers: string[]; explain: string }
-
-interface LessonData {
-  title: string
-  intro: string
-  sections: { heading: string; text: string; table: string[][]; examples: [string, string][] }[]
-  mistakes: [wrong: string, right: string, why: string][]
-  exercises: Exercise[]
-  words: [en: string, ipa: string, uz: string, ru: string][]
-}
-
-const FILES = import.meta.glob<{ default: Record<string, LessonData> }>('/src/data/path/lessons/*.json')
-const loadLessons = async (level: string) => (await FILES[`/src/data/path/lessons/${level}.json`]()).default
-
-/** Ilovadagi tekshiruv bilan bir xil: katta-kichik harf, bo'shliq, apostrof turi va oxirgi nuqta farq qilmaydi. */
-const norm = (s: string) => s.trim().toLowerCase().replace(/[‘’`]/g, "'").replace(/\s+/g, ' ').replace(/[.!?]$/, '')
-const isRight = (e: Exercise, given = '') =>
-  e.type === 'choice' ? given === e.options[e.answer] : e.answers.some(a => norm(a) === norm(given))
 
 /** Birinchi marta dars tartibida, qayta ishlaganda avval xato qilingan mashqlar. */
 const retryOrder = (all: Exercise[], key: (e: Exercise) => string) => {
@@ -91,7 +73,9 @@ function LessonView({ level, block, lesson }: { level: Level; block: Block; less
   const { stages, loading } = useLevelsPath()
   const resultRef = useRef<HTMLDivElement>(null)
 
-  const exKey = (e: Exercise) => itemKey('ex', `${block.id}:${hash(e.q)}`)
+  const exKey = (e: Exercise) => exerciseKey(block.id, e.q)
+  const history = useHistory()
+  const newWords = lesson.words.filter(([en]) => !history[en])
   const [exercises, setExercises] = useState(() => (best ? retryOrder(lesson.exercises, exKey) : lesson.exercises))
   const total = exercises.length
   const answered = exercises.filter((_, i) => answers[i]?.trim()).length
@@ -105,6 +89,7 @@ function LessonView({ level, block, lesson }: { level: Level; block: Block; less
     if (passed && !passedAt(LESSON_PASS, best)) addXp(PASS_XP)
     save(stepId, correct, total)
     remember(Object.fromEntries(exercises.map((e, i) => [exKey(e), isRight(e, answers[i])])))
+    learn(exercises.map((e, i) => ({ lesson: block.id, ok: isRight(e, answers[i]), guess: guessOf(e), item: exKey(e) })))
     log('lesson_completed', { lesson: lesson.title, block: block.id, correct, total })
     requestAnimationFrame(() => resultRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }))
   }
@@ -134,7 +119,14 @@ function LessonView({ level, block, lesson }: { level: Level; block: Block; less
               </button>
             ))}
           </div>
-          {tab === 'rule' ? <Rule lesson={lesson} /> : (
+          {tab === 'rule' ? <Rule lesson={lesson} /> : (<>
+            <div className="mb-3 flex flex-wrap items-center gap-3 rounded-xl border border-slate-300 bg-white/60 px-3.5 py-2.5">
+              <p className="min-w-0 flex-1 text-[13.5px] leading-relaxed text-slate-700">{newWords.length ? t('practice.wordsHint') : t('practice.wordsAdded')}</p>
+              {newWords.length > 0 && (
+                <button type="button" onClick={() => remember(Object.fromEntries(newWords.map(([en]) => [en, true])))}
+                        className="rounded-lg bg-blue-600 px-3 py-1.5 text-sm font-semibold text-white hover:bg-blue-700 active:scale-[0.97]">{t('practice.addWords', { n: newWords.length })}</button>
+              )}
+            </div>
             <ul className="divide-y divide-slate-300/80">
               {lesson.words.map(([en, ipa, uz, rus]) => (
                 <li key={en} className="flex items-center gap-3 py-2.5">
@@ -149,7 +141,7 @@ function LessonView({ level, block, lesson }: { level: Level; block: Block; less
                 </li>
               ))}
             </ul>
-          )}
+          </>)}
         </article>
 
         <aside className="paper-panel min-w-0 lg:overflow-auto flex flex-col gap-4">

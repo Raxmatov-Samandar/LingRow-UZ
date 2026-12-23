@@ -7,6 +7,7 @@ import { useOnlineHeartbeat } from '@/lib/presence';
 import { loadPage } from '@/lib/loadPage';
 import { useLearningSync } from '@/lib/learningSync';
 import { useMemorySync } from '@/lib/memorySync';
+import { useCalibrationSync } from '@/lib/calibration';
 import { PageErrorBoundary } from '@/components/layout/PageErrorBoundary';
 
 // Eager — these sit on the first-paint path. Anyone opening the app lands on one
@@ -37,6 +38,7 @@ const LearnPage   = named(() => import('@/pages/learn/StagePage'), 'LearnPage');
 const TestsPage   = named(() => import('@/pages/learn/StagePage'), 'TestsPage');
 const BlockLesson = named(() => import('@/pages/learn/BlockLesson'), 'BlockLesson');
 const LevelExam   = named(() => import('@/pages/learn/LevelExam'), 'LevelExam');
+const Practice   = named(() => import('@/pages/Practice'), 'Practice');
 const Placement   = named(() => import('@/pages/learn/Placement'), 'Placement');
 const Lesson     = named(() => import('@/pages/Lesson'), 'Lesson');
 const Listening  = named(() => import('@/pages/Listening'), 'Listening');
@@ -111,6 +113,7 @@ export default function App() {
   // Natijalar akkauntga yoziladi, boshqa qurilmadan ham to'xtagan joyidan davom etadi.
   useLearningSync();
   useMemorySync();
+  useCalibrationSync();
   return (
     <PageErrorBoundary>
     <Suspense fallback={<RouteFallback />}>
@@ -147,6 +150,7 @@ export default function App() {
           <Route path="/tests/:stage"    element={<TestsPage />} />
           <Route path="/exam/:level"     element={<LevelExam />} />
           <Route path="/placement"       element={<Placement />} />
+          <Route path="/practice"        element={<Practice />} />
           <Route path="/lesson"      element={<Lesson />} />
           <Route path="/lesson/:id"  element={<Lesson />} />
           <Route path="/listening"   element={<Listening />} />

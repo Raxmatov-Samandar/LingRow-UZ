@@ -11,7 +11,13 @@ import { PaperQuestion } from '@/components/path/PaperQuestion'
 import { stageName } from '@/components/path/parts'
 import { EXAM_PASS, EXAM_UNLOCK, LEVEL_IDS, nextLevel, passedAt } from '@/lib/path/levels'
 import { useLevelsPath } from '@/lib/path/usePath'
-import { historyNow, remember } from '@/lib/adaptive'
+import { historyNow, itemKey, remember } from '@/lib/adaptive'
+import { ForecastCard, WeakAfterTest } from '@/components/path/learner'
+import { examForecast } from '@/lib/forecast'
+import { loadLessons } from '@/lib/path/exercise'
+import { useHistory } from '@/lib/path/useLearner'
+import { learn, topicOf } from '@/lib/skills'
+import { learnText, textAnswer } from '@/lib/textSkill'
 import { retakeExam, type ExamQuestion } from '@/lib/path/retakeExam'
 import { shuffleOptions } from '@/lib/shuffle'
 import { useActivity } from '@/store/activity'
@@ -51,6 +57,13 @@ function ExamGate({ level }: { level: LessonLevel }) {
     setStarted(true)
   }
   const total = paper?.sections.reduce((n, s) => n + s.questions.length, 0) ?? 0
+  // Prognoz: mavzular modeli va daraja so'zlarining xotirasidan.
+  const history = useHistory()
+  const lessons = useQuery({ queryKey: ['block-lessons', level], queryFn: () => loadLessons(level), staleTime: Infinity })
+  const needed = Math.ceil(EXAM_PASS * total)
+  const forecast = useMemo(() => (standard && lessons.data
+    ? examForecast(standard.sections, Object.values(lessons.data).flatMap(l => l.words.map(w => w[0])), needed, history) : null),
+  [standard, lessons.data, needed, history])
   const allowed = exam.unlocked && stage.state !== 'locked'
 
   return (
@@ -74,6 +87,7 @@ function ExamGate({ level }: { level: LessonLevel }) {
                       <li>{t('path.examRule2', { c: Math.ceil(EXAM_PASS * total), n: total })}</li>
                       <li>{t('path.examRule3')}</li>
                     </ul>
+                    {forecast && !exam.step.done && <ForecastCard forecast={forecast} needed={needed} />}
                     <button type="button" onClick={start} className="btn-mint mt-6">{t('path.examStart')} <ArrowRight className="w-4 h-4" strokeWidth={2.6} /></button>
                   </>
                 ) : (
@@ -81,6 +95,7 @@ function ExamGate({ level }: { level: LessonLevel }) {
                     <p className="mt-3 text-sm text-slate-300">
                       {stage.state === 'locked' ? t('path.examPrevFirst') : t('path.examLockedLong', { p: EXAM_UNLOCK * 100, c: stage.doneUnits, n: exam.needed })}
                     </p>
+                    {forecast && stage.state !== 'locked' && <ForecastCard forecast={forecast} needed={needed} />}
                     <Link to={`/tests/${stage.state === 'locked' ? '' : level}`} className="btn-mint mt-6">{t('path.toTests')}</Link>
                   </>
                 )}
@@ -118,6 +133,9 @@ function ExamRun({ level, paper, total, name }: { level: LessonLevel; paper: Exa
     save(`exam:${level}`, correct, total)
     // So'z savollari ilovadagi takrorlash bilan umumiy: bilmagani navbatga tushadi, bilgani — faqat avval o'rganilgan bo'lsa.
     const known = historyNow()
+    learn(all.flatMap(q => { const lesson = topicOf(q.id); return lesson ? [{ lesson, ok: right(q), guess: 1 / q.options.length, item: q.item ?? itemKey('exam', q.id) }] : [] }))
+    // O'qish matni — Reading ko'nikmasiga; matn o'zgarmaydi, shuning uchun faqat birinchi topshirishda.
+    if (!before) learnText('reading', sections.flatMap(s => (s.id === 'reading' ? s.questions.map(q => textAnswer(q, right(q), itemKey('rl', q.id), level)) : [])), { level: current })
     remember(Object.fromEntries(all.flatMap(q => (q.word && (!right(q) || known[q.word]) ? [[q.word, right(q)]] : []))))
     log('quiz_submitted', { lesson: `exam:${level}`, score: Math.round((correct / total) * 100), correct, total, passed })
     if (passed && !passedAt(EXAM_PASS, before)) addXp(PASS_XP)
@@ -163,6 +181,7 @@ function ExamRun({ level, paper, total, name }: { level: LessonLevel; paper: Exa
             <span className="text-slate-300">{t('dtm.history.school.answered', { n: answered, total })}</span>
           </div>
         )}
+        {done && <WeakAfterTest only={l => all.some(q => topicOf(q.id) === l)} />}
         {sections.map(s => {
           const shown = done ? s.questions.filter(q => !right(q)) : s.questions
           return shown.length > 0 && (

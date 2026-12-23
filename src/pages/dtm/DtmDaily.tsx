@@ -10,7 +10,8 @@ import { DTM_SUBJECTS, tally } from '@/data/dtm/bank'
 import { dailySet } from '@/data/dtm/daily'
 import { useActivity } from '@/store/activity'
 import { useDtmDaily } from '@/store/dtmDaily'
-import { historyNow, itemKey, remember } from '@/lib/adaptive'
+import { historyNow } from '@/lib/adaptive'
+import { learnDtm } from '@/lib/dtmModel'
 
 export function DtmDaily() {
   const { t } = useTranslation()
@@ -26,7 +27,7 @@ export function DtmDaily() {
     const n = r.filter(Boolean).length
     setRight(r)
     save(round, n, items.length)
-    remember(Object.fromEntries(items.map((q, i) => [itemKey('dtm', q.id), r[i]])))
+    learnDtm(items.map((q, i) => ({ id: q.id, topic: q.topic, ok: r[i] })))
     log('quiz_submitted', { source: 'dtm_daily', correct: n, total: items.length, subjects: tally(items, r) })
   }
   const again = () => {

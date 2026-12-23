@@ -8,6 +8,7 @@ import { useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
+import { SmartCards } from '@/components/path/learner';
 import { ContinueCard, StageMap, StepIcon, stepName, unitName } from '@/components/path/parts';
 import { useLevelsPath } from '@/lib/path/usePath';
 import { upcoming, type NextStep } from '@/lib/path/types';
@@ -15,7 +16,8 @@ import { useStreak } from '@/lib/useStreak';
 import { useAuth } from '@/store/auth';
 import { useProgress } from '@/store/progress';
 import { useActivity, type ActivityKind } from '@/store/activity';
-import { getTodaysArticle } from '@/data/articles/daily-articles';
+import { ARTICLES, getTodaysArticle } from '@/data/articles/daily-articles';
+import { useArticleFit } from '@/lib/path/useLearner';
 import { useUserArticles } from '@/store/userArticles';
 
 export function Dashboard() {
@@ -41,6 +43,7 @@ export function Dashboard() {
                   <section className="crystal-card p-6 text-lg font-bold text-white">{t('path.examWinLast')}</section>
                 )}
                 {nextIelts && <ContinueCard next={nextIelts} compact />}
+                <SmartCards />
               </div>
             )}
 
@@ -67,7 +70,10 @@ export function Dashboard() {
 function DailyArticleStrip() {
   const { t } = useTranslation();
   const userList = useUserArticles(s => s.list);
-  const a = getTodaysArticle(userList);
+  // O'quvchi so'z boyligiga eng mos o'qilmagan maqola (lib/articleFit.ts); o'z maqolasi qo'shilgan kunlarda ham.
+  const fit = useArticleFit();
+  const a = [...ARTICLES].sort((x, y) => (fit(y.id)?.score ?? -9) - (fit(x.id)?.score ?? -9))[0] ?? getTodaysArticle(userList);
+  const known = fit(a.id)?.coverage;
   return (
     <Link to={`/library/${a.id}`}
           className="group glass-panel shrink-0 flex items-center gap-3 px-3 py-2 hover:-translate-y-0.5 transition">
@@ -76,7 +82,7 @@ function DailyArticleStrip() {
       )}
       <span className="px-1.5 py-0.5 rounded-full bg-cosmic-mint text-slate-900 text-[8px] font-bold tracking-widest uppercase whitespace-nowrap"><InlineIcon>📰</InlineIcon> <InlineIcon>{t('dashboard.todayBadge')}</InlineIcon></span>
       <span className="px-1 py-0.5 rounded text-[9px] font-bold border bg-blue-500/15 text-blue-200 border-blue-500/40">{a.cefr}</span>
-      <span className="text-[10px] text-slate-400 whitespace-nowrap">{a.readingMin} {t('dashboard.minRead')}</span>
+      <span className="text-[10px] text-slate-400 whitespace-nowrap">{known ? t('practice.familiar', { n: Math.round(known * 100) }) : `${a.readingMin} ${t('dashboard.minRead')}`}</span>
       <h3 lang="en" className="text-sm font-bold text-white truncate flex-1 min-w-0 group-hover:text-cosmic-mint transition">{a.title}</h3>
       <span className="text-cosmic-mint text-xs font-bold whitespace-nowrap shrink-0">{t('dashboard.readArrow')}</span>
     </Link>

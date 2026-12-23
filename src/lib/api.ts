@@ -5,7 +5,7 @@
 // =============================================================================
 import type {
   User, Lesson, VocabWord, QuizQuestion, Badge, LeaderboardEntry,
-  ParentChild, ParentalControls, DailyReport, UserRole,
+  ParentChild, ParentalControls, DailyReport, ChildLearning, UserRole,
   DiagnosticQuestion, DiagnosticAnswerCheck, DnaScores, ErrorCategory, ErrorCatalogEntry,
   Subscription, Invoice, RetentionRow, PresenceDaySummary, PresenceDayRow, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind,
   CambridgeBook, CambridgeBookPart, BookKind, TranscriptCue, OnboardingState,
@@ -14,7 +14,7 @@ import type {
 import { tilmoReply } from '@/lib/tilmoBot';
 import {
   LEVELS, VOCAB, QUIZ, BADGES, LEADERBOARD,
-  PARENT_CHILDREN, PARENTAL_CONTROLS, DAILY_REPORTS,
+  PARENT_CHILDREN, PARENTAL_CONTROLS, DAILY_REPORTS, CHILD_LEARNING,
   MOCK_SUBSCRIPTION, MOCK_INVOICES,
 } from '@/data/mock';
 import { ERROR_CATALOG, DIAGNOSTIC_QUESTIONS } from '@/data/errorDna';
@@ -562,6 +562,14 @@ export const parentApi = {
     return c;
   },
 
+  /** Farzandning mavzulari, so'zlari va Reading/Listening darajasi (migratsiya 0044). */
+  async getLearning(childId: string): Promise<ChildLearning> {
+    if (useMock) { await wait(); return CHILD_LEARNING[childId] ?? { skills: {}, texts: {}, words: { total: 0, due: 0, week: 0 }, mistakes: 0 }; }
+    const { data, error } = await supabase!.rpc('child_learning', { p_child: childId });
+    if (error) throw error;
+    return data as ChildLearning;
+  },
+
   async getReports(childId: string): Promise<DailyReport[]> {
     if (useMock) { await wait(); return DAILY_REPORTS.filter(r => r.childId === childId); }
     const { data } = await supabase!.from('daily_reports').select('*').eq('child_id', childId).order('date');
@@ -1014,6 +1022,38 @@ export const itemMemory = {
     const { error } = await supabase!.rpc('save_word_memory', { p_rows: rows });
     if (error) throw error;
   },
+};
+
+/** Savol qiyinligi (migratsiya 0044, lib/calibration.ts). */
+export const calibrationApi = {
+  async save(rows: Record<string, [0 | 1, number]>): Promise<void> {
+    if (useMock) return;
+    const { error } = await supabase!.rpc('save_question_answers', { p_rows: rows });
+    if (error) throw error;
+  },
+  /** Savol kaliti → tuzatish (logit). null — namuna rejimi. */
+  async difficulty(): Promise<Record<string, number> | null> {
+    if (useMock) return null;
+    const { data, error } = await supabase!.rpc('question_difficulty');
+    if (error) throw error;
+    return (data ?? {}) as Record<string, number>;
+  },
+  /** Dev Panel → Savollar. */
+  async report(): Promise<QuestionReport> {
+    if (useMock) return MOCK_QUESTION_REPORT;
+    const { data, error } = await supabase!.rpc('admin_question_report');
+    if (error) throw error;
+    return data as QuestionReport;
+  },
+};
+export interface QuestionReport {
+  answers: number; learners: number; items: number; measured: number;
+  /** `z` — necha standart og'ish yomon (manfiy). */
+  rows: { item: string; n: number; ok: number; expected: number; z: number }[];
+}
+const MOCK_QUESTION_REPORT: QuestionReport = {
+  answers: 1240, learners: 18, items: 610, measured: 74,
+  rows: [{ item: '#place:a2-3', n: 12, ok: 3, expected: 8.4, z: -3.1 }, { item: '#exam:elementary-grammar-4', n: 9, ok: 3, expected: 6.2, z: -2.2 }],
 };
 
 export const learningProgress = {

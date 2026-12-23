@@ -10,6 +10,7 @@ import type {
   ParentChild,
   DailyReport,
   ParentalControls,
+  ChildLearning,
   Subscription,
   Invoice,
 } from '@/types';
@@ -73,6 +74,19 @@ export const PARENTAL_CONTROLS: Record<string, ParentalControls> = {
 // Relative to "today" so the parent dashboard demo shows real-looking recent
 // activity instead of a permanently stale, fixed calendar date.
 const daysAgo = (n: number) => new Date(Date.now() - n * 86_400_000).toISOString().slice(0, 10);
+
+export const CHILD_LEARNING: Record<string, ChildLearning> = {
+  c1: {
+    role: 'student', goal: 'school', level: 'elementary',
+    skills: {
+      'beg-01': [95, Date.now() - 86_400_000, 30], 'beg-02': [91, Date.now() - 3 * 86_400_000, 24], 'beg-05': [88, Date.now() - 2 * 86_400_000, 22],
+      'ele-04': [24, Date.now() - 86_400_000, 16], 'g-dep-prep': [31, Date.now() - 2 * 86_400_000, 9], 'ele-02': [47, Date.now() - 4 * 86_400_000, 15],
+      'v-collocations': [12, Date.now(), 1], 'dtm-math-5': [38, Date.now() - 86_400_000, 8],
+    },
+    texts: { reading: [975, 2.1, Date.now() - 86_400_000, 45, 0], listening: [860, 2.3, Date.now() - 86_400_000, 30, 0] },
+    words: { total: 312, due: 31, week: 54 }, mistakes: 7,
+  },
+};
 
 export const DAILY_REPORTS: DailyReport[] = [
   { id: 'r1', childId: 'c1', date: daysAgo(4), minutesSpent: 38, lessonsDone: 3, xpEarned: 120, streakMaintained: true },

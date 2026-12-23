@@ -9,6 +9,7 @@ import { BookOpen, ChevronDown, MessageSquare, Trash2, X } from 'lucide-react'
 import { Cosmos } from '@/components/layout/Cosmos'
 import { AppShell } from '@/components/layout/AppShell'
 import { Topbar } from '@/components/layout/Topbar'
+import { learnDtm } from '@/lib/dtmModel'
 import { useActivity } from '@/store/activity'
 import { NOTE_COLORS, useHistorySchool, type NoteColor, type TextNote } from '@/store/historySchool'
 import {
@@ -292,6 +293,7 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
   const submit = () => {
     setSubmitted(true)
     save(topic.id, correct, total)
+    learnDtm(topic.questions.map((q, i) => ({ id: `school-${topic.id}-${i}`, topic: `school-${topic.id}`, ok: isCorrect(q, answers[i]), options: q.kind === 'tf' ? 3 : q.options?.length })))
     log('quiz_submitted', { source: 'dtm_history_school', topic: topic.id, correct, total, passed })
   }
   // Kichik ekranda butun sahifa, kattasida faqat savollar ustuni aylanadi — scrollIntoView ikkalasiga mos.

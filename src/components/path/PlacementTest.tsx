@@ -1,11 +1,13 @@
 // Moslashuvchan daraja testi: savollar bittalab chiqadi, har javobdan keyin qiyinligi o'zgaradi (lib/path/placement.ts).
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
 import { ArrowRight } from 'lucide-react'
 import { Bar, stageName } from './parts'
 import { PaperQuestion } from './PaperQuestion'
 import { historyNow, itemKey, remember } from '@/lib/adaptive'
+import { harderBy, noteAnswer } from '@/lib/calibration'
+import { learn, topicOf } from '@/lib/skills'
 import { AdaptivePlacement, PLACEMENT_MAX } from '@/lib/path/placement'
 import type { ChoiceQuestion } from '@/lib/shuffle'
 import type { LessonLevel } from '@/types'
@@ -44,18 +46,27 @@ function Run({ stages, level, onEnd }: { stages: Placement['stages']; level?: Le
   const { t } = useTranslation()
   const [test] = useState(() => {
     const seen = historyNow()
-    return new AdaptivePlacement(stages, level, id => itemKey('place', id) in seen)
+    return new AdaptivePlacement(stages, level, id => itemKey('place', id) in seen, id => harderBy(itemKey('place', id)))
   })
   const [now, setNow] = useState(() => test.next()!)
   const [value, setValue] = useState<string>()
   const { question, stage } = now
+  const asked = useRef<{ item: string; stage: number; ok: boolean; skipped: boolean; first: boolean }[]>([])
 
   const answer = (skipped: boolean) => {
     const ok = !skipped && value === question.options[question.correctIndex]
-    test.answered(stage, ok, skipped)
-    remember({ [itemKey('place', question.id)]: ok })
+    const item = itemKey('place', question.id)
+    test.answered(stage, ok, skipped, question.id)
+    asked.current.push({ item, stage, ok, skipped, first: !(item in historyNow()) })
+    remember({ [item]: ok })
+    const lesson = topicOf(question.id)
+    if (lesson) learn([{ lesson, ok, guess: skipped ? 0 : 1 / question.options.length }])
     const next = test.next()
-    if (!next) return onEnd(placementLevel(test.passed))
+    if (!next) {
+      // Savol qiyinligini o'lchash uchun: kutilgan ehtimol test oxiridagi (aniqroq) bahodan.
+      for (const a of asked.current) if (a.first) noteAnswer(a.item, a.ok, test.chance(a.stage, a.skipped))
+      return onEnd(placementLevel(test.passed))
+    }
     setNow(next)
     setValue(undefined)
   }

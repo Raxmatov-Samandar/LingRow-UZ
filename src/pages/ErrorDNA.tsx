@@ -11,6 +11,7 @@ import { useTranslation } from 'react-i18next';
 import i18n from '@/i18n';
 import { Link } from 'react-router-dom';
 import { toSvg } from 'html-to-image';
+import { WeakAfterTest } from '@/components/path/learner';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
@@ -210,6 +211,8 @@ export function ErrorDNA() {
                 <p className="text-xs text-slate-400 mt-1">{t('ui.dna.focusHint')}</p>
               </div>
             )}
+
+            {hasScores && <WeakAfterTest />}
 
             <div className="glass-panel p-5 flex-1">
               <p className="text-[10px] uppercase tracking-widest text-slate-400 mb-3">{t('ui.dna.recommended')}</p>

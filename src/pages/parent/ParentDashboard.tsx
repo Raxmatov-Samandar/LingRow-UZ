@@ -7,18 +7,7 @@ import { Topbar } from '@/components/layout/Topbar';
 import { useAuth } from '@/store/auth';
 import { useQuery } from '@tanstack/react-query';
 import { parentApi } from '@/lib/api';
-import type { DailyReport } from '@/types';
-
-function childStats(childId: string, reports: DailyReport[]) {
-  const own = reports.filter(r => r.childId === childId).sort((a, b) => b.date.localeCompare(a.date));
-  let streak = 0;
-  for (const r of own) {
-    if (!r.streakMaintained) break;
-    streak++;
-  }
-  const totalXp = own.reduce((sum, r) => sum + r.xpEarned, 0);
-  return { streak, totalXp };
-}
+import { childStats } from '@/lib/parentStats';
 
 export function ParentDashboard() {
   const { t } = useTranslation();

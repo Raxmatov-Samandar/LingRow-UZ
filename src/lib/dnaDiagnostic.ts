@@ -1,5 +1,8 @@
 // Error DNA diagnostikasi: 20 savol, har turdan kamida 3 ta, qolgani natijasi eng noaniq turlarga (ilovadagi bilan bir xil).
 import { adaptiveOrder, dnaKey, type History } from '@/lib/adaptive'
+import { DIAGNOSTIC_QUESTIONS } from '@/data/errorDna'
+import evidence from '@/data/path/evidence.json'
+import { topicOf } from '@/lib/skills'
 import type { DiagnosticQuestion } from '@/types'
 
 const LENGTH = 20, LEAST = 3
@@ -29,4 +32,11 @@ export class AdaptiveDiagnostic {
     const c = short.length ? short.reduce((a, b) => (this.asked(b) < this.asked(a) ? b : a)) : open.reduce((a, b) => (this.doubt(b) > this.doubt(a) ? b : a))
     return this.pools.get(c)!.shift()!
   }
+}
+
+const DNA: Record<string, string | undefined> = evidence.dna
+/** Savol qaysi mavzudan. Serverda savol raqami boshqa, shuning uchun variantlaridan topiladi; topilmasa — turning asosiy darsi. */
+export function dnaTopic(q: DiagnosticQuestion): string | undefined {
+  const key = dnaKey(q), known = DIAGNOSTIC_QUESTIONS.find(x => dnaKey(x) === key)
+  return (known && topicOf(known.id)) ?? DNA[q.category]
 }

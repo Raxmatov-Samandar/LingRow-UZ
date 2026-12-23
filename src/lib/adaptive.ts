@@ -3,7 +3,8 @@
 //   - har savolning tarixi FSRS-5 holatida (barqarorlik, qiyinlik, vaqt) saqlanadi;
 //   - xato qilingan yoki vaqti kelgan savol har testda har ikkinchi o'rinda qaytadi, qolgani — keraklisi oldinroq;
 //   - akkauntga word_memory (0041) orqali yoziladi, shuning uchun ilova va sayt bitta tarixdan foydalanadi.
-// Kalit: so'zning o'zi yoki `#idiom:…`, `#dna:…`, `#place:…`, `#dtm:…`, `#ex:…`.
+// Kalit: so'zning o'zi yoki `#idiom:…`, `#dna:…`, `#place:…`, `#dtm:…`, `#ex:…`; `#skill:…` — mavzu (lib/skills.ts),
+// `#text:…` — Reading/Listening ko'nikmasi (lib/textSkill.ts).
 // =============================================================================
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
@@ -29,16 +30,19 @@ export function isDue(m: Memory, now: number): boolean {
   return due.getTime() <= now
 }
 
-/** Javobdan keyingi holat: xato — "again", to'g'ri — "good". */
-export function review(m: Memory | undefined, ok: boolean, now: number): Memory {
-  const g = ok ? 3 : 1
+/** Kartochkadagi baho: 1 — esimda yo'q, 2 — qiyin, 3 — yaxshi, 4 — oson. */
+export type Grade = 1 | 2 | 3 | 4
+
+/** Javobdan keyingi holat. Testda faqat xato (1) va to'g'ri (3). */
+export function review(m: Memory | undefined, answer: boolean | Grade, now: number): Memory {
+  const g = answer === true ? 3 : answer === false ? 1 : answer, ok = g > 1
   if (!m) return [W[g - 1], clamp(d0(g), 1, 10), now, 1, ok ? 0 : 1]
   const [s, d, last, reps, lapses] = m
   const r = recall(m, now)
   let next: number
   if (now - last < DAY) next = s * Math.exp(W[17] * (g - 3 + W[18]))
   else if (!ok) next = Math.min(s / Math.exp(W[17] * W[18]), W[11] * Math.pow(d, -W[12]) * (Math.pow(s + 1, W[13]) - 1) * Math.exp(W[14] * (1 - r)))
-  else next = s * (1 + Math.exp(W[8]) * (11 - d) * Math.pow(s, -W[9]) * (Math.exp(W[10] * (1 - r)) - 1))
+  else next = s * (1 + Math.exp(W[8]) * (11 - d) * Math.pow(s, -W[9]) * (Math.exp(W[10] * (1 - r)) - 1) * (g === 2 ? W[15] : g === 4 ? W[16] : 1))
   const step = d - W[6] * (g - 3) * (10 - d) / 9
   return [clamp(next, 0.1, 3650), clamp(W[7] * d0(4) + (1 - W[7]) * step, 1, 10), now, reps + 1, lapses + (ok ? 0 : 1)]
 }
@@ -48,10 +52,12 @@ export function hash(s: string): string {
   for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619) & 0x7fffffff
   return h.toString(36)
 }
-export function itemKey(kind: 'idiom' | 'dna' | 'place' | 'dtm' | 'ex', id: string): string {
+export function itemKey(kind: 'idiom' | 'dna' | 'place' | 'dtm' | 'ex' | 'exam' | 'rl', id: string): string {
   const k = `#${kind}:${id}`
   return k.length <= 80 ? k : `#${kind}:${hash(id)}`
 }
+/** Dars mashqi: ilovadagi kalit bilan bir xil (savol|tinglash matni), shuning uchun xatolar ikkalasida umumiy. */
+export const exerciseKey = (lesson: string, question: string) => itemKey('ex', `${lesson}:${hash(question + '|')}`)
 export const dnaKey = (q: { options: string[] }) => itemKey('dna', hash([...q.options].sort().join('|')))
 
 /** Savol hozir qanchalik kerak (0–1): xato qilingani yuqori, yangisi o'rtada, yaqinda bilgani past. */
@@ -62,11 +68,11 @@ export function itemNeed(m: Memory | undefined, now: number): number {
   return isDue(m, now) ? Math.max(0.6, forgotten) : forgotten
 }
 
-/** Tarix bo'lmasa oddiy aralashtirish. */
-export function adaptiveOrder<T>(items: readonly T[], key: (item: T) => string, history: History, now = Date.now()): T[] {
+/** Tarix bo'lmasa oddiy aralashtirish. `boost` — qo'shimcha ko'paytuvchi (masalan, mavzu zaifligi). */
+export function adaptiveOrder<T>(items: readonly T[], key: (item: T) => string, history: History, now = Date.now(), boost: (item: T) => number = () => 1): T[] {
   const scored = items.map(item => {
     const need = itemNeed(history[key(item)], now)
-    return { item, need, at: Math.log(1 - Math.random()) / (0.03 + need * need) }
+    return { item, need, at: Math.log(1 - Math.random()) / ((0.03 + need * need) * boost(item)) }
   }).sort((a, b) => b.at - a.at)
   const urgent = scored.filter(s => s.need >= 0.6), other = scored.filter(s => s.need < 0.6)
   const out: T[] = []
@@ -98,8 +104,10 @@ export const useMemory = create<MemoryState>()(persist((set) => ({
 
 export const historyNow = (): History => useMemory.getState().byUser[uid()] ?? EMPTY
 
-/** Test javoblari: kalit → to'g'rimi. */
-export function remember(answers: Record<string, boolean>) {
+export const saveMemory = (rows: Record<string, Memory>) => useMemory.getState().merge(uid(), rows)
+
+/** Test javoblari: kalit → to'g'rimi (kartochkada — baho). */
+export function remember(answers: Record<string, boolean | Grade>) {
   const now = Date.now(), old = historyNow()
-  useMemory.getState().merge(uid(), Object.fromEntries(Object.entries(answers).map(([k, ok]) => [k, review(old[k], ok, now)])))
+  saveMemory(Object.fromEntries(Object.entries(answers).map(([k, ok]) => [k, review(old[k], ok, now)])))
 }

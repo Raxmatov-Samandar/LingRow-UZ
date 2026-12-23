@@ -2,6 +2,7 @@
 // Bilim — bitta son (0 = A1 … 4 = C1 savollarining qiyinligi) va chegara keskinligi (kimdadir asta kamayadi, kimdadir
 // «shu yergacha biladi»). Har javobdan keyin taqsimot yangilanadi, keyingi savol natijaga eng ko'p aniqlik qo'shadigan
 // bosqichdan olinadi, 85% ishonchda test tugaydi.
+import { tilt } from '@/lib/calibration'
 import { shuffle, shuffleOptions, type ChoiceQuestion } from '@/lib/shuffle'
 import type { LessonLevel } from '@/types'
 
@@ -20,7 +21,8 @@ export class AdaptivePlacement {
   private p: number[]
   private pools: ChoiceQuestion[][]
 
-  constructor(stages: { questions: ChoiceQuestion[] }[], level?: LessonLevel, seen: (id: string) => boolean = () => false) {
+  /** `harder` — savolning bosqichdagi boshqa savollarga nisbatan qiyinligi (lib/calibration.ts). */
+  constructor(stages: { questions: ChoiceQuestion[] }[], level?: LessonLevel, seen: (id: string) => boolean = () => false, private harder: (id: string) => number = () => 0) {
     const mean = level ? MEAN[level] : 1.5
     this.p = GRID.map(([t]) => Math.exp(-0.5 * ((t - mean) / 2) ** 2))
     this.normalize()
@@ -57,10 +59,17 @@ export class AdaptivePlacement {
     return { stage, question: this.pools[stage].shift()! }
   }
 
-  answered(stage: number, ok: boolean, skipped = false) {
+  /** Hozirgi bahoga ko'ra shu bosqich savoliga to'g'ri javob ehtimoli. */
+  chance(stage: number, skipped = false) {
+    const guess = skipped ? 0 : GUESS
+    return sum(this.p.map((v, i) => { const k = knows(GRID[i], stage); return v * (k + (1 - k) * guess) }))
+  }
+
+  answered(stage: number, ok: boolean, skipped = false, id = '') {
     this.asked++
+    const harder = this.harder(id)
     this.p = this.p.map((v, i) => {
-      const k = knows(GRID[i], stage)
+      const k = tilt(knows(GRID[i], stage), harder)
       return v * (ok ? k + (1 - k) * GUESS : skipped ? 1 - k : (1 - k) * (1 - GUESS))
     })
     this.normalize()

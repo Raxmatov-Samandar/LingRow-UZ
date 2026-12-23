@@ -2,11 +2,12 @@
 // DTM kunlik isish: har mashqda 10 ta aralash savol, o'quvchiga moslab. Har fandan kamida
 // bittasi bor, qolgan 6 tasi ko'proq xato qilinayotgan fanlarga ketadi (tarix bo'lmasa
 // 3 matematika, 3 ingliz tili, 2 ona tili, 2 tarix). Fan ichida avval xato qilingan va
-// vaqti kelgan savollar qaytadi, qolgani — hali ko'rilmaganlari.
+// vaqti kelgan savollar qaytadi, qolgani — hali ko'rilmaganlari, zaif mavzulardan ko'proq.
 // =============================================================================
 import { adaptiveOrder, itemKey, type History } from '@/lib/adaptive'
 import { BANK, DTM_SUBJECTS, toItem, type DtmItem, type DtmSubject } from './bank'
 import { shuffle } from './history'
+import { topicBoost } from '@/lib/dtmModel'
 
 const EXTRA: Record<DtmSubject, number> = { math: 2, english: 2, native: 1, history: 1 }
 const TOTAL = 10
@@ -30,5 +31,5 @@ export function dailyShares(history: History): Record<DtmSubject, number> {
 
 export function dailySet(history: History): DtmItem[] {
   const n = dailyShares(history)
-  return shuffle(DTM_SUBJECTS.flatMap(s => adaptiveOrder(BANK[s], q => itemKey('dtm', q.id), history).slice(0, n[s]))).map(toItem)
+  return shuffle(DTM_SUBJECTS.flatMap(s => adaptiveOrder(BANK[s], q => itemKey('dtm', q.id), history, undefined, q => topicBoost(history, q.topic)).slice(0, n[s]))).map(toItem)
 }

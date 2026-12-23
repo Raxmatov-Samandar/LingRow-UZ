@@ -19,7 +19,12 @@ import { shuffle } from '@/lib/shuffle';
 import { Pause, Play, RotateCcw, SkipBack, SkipForward } from 'lucide-react';
 import practice from '@/data/blocks/practice.json';
 import { PathNext } from '@/components/path/parts';
+import { NewWords } from '@/components/path/textSkill';
+import { itemKey } from '@/lib/adaptive';
+import { findBlock } from '@/lib/path/levels';
 import { useRefreshBlocks } from '@/lib/path/usePath';
+import { learnText, textAnswer } from '@/lib/textSkill';
+import { useAuth } from '@/store/auth';
 import type { LessonLevel } from '@/types';
 
 interface PracticeQuestion { id: string; prompt: string; options: string[]; correctIndex: number; explanation: string }
@@ -221,6 +226,8 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
   const [submitted, setSubmitted] = useState(false);
   const [save, setSave] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
   const { results } = useResults();
+  const learned = useRef(false);
+  const ownLevel = useAuth(s => s.onboarding.level);
   const prev = results?.find(r => r.blockId === blockId && r.part === part);
   const dialogue = useDialogue(part === 'listening' ? block.listening.lines : []);
 
@@ -242,6 +249,11 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
     setSubmitted(true);
     log(part === 'reading' ? 'reading_completed' : 'quiz_submitted', { block: blockId, part, correct, total, passed });
     if (passed && !prev?.passed) addXp(PASS_XP);
+    // Natijalar yuklanib, oldin topshirilmagani aniq bo'lsagina: qayta topshirishda javoblar tanish.
+    if (results && !prev && !learned.current) {
+      learned.current = true;
+      learnText(part, questions.map((q, i) => textAnswer(q, answers[i] === q.correctIndex, itemKey('rl', q.id), block.level as LessonLevel, findBlock(blockId)?.block.stage)), { level: ownLevel });
+    }
     store();
   };
 
@@ -259,6 +271,10 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
           <div className="grid gap-5 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
             <div className="crystal-card p-5">
               <h2 lang="en" className="text-lg font-semibold text-white mb-3">{content.title}</h2>
+              <div className="mb-4">
+                <NewWords id={`${blockId}:${part}`} title={t(part === 'reading' ? 'practice.text.newWords' : 'practice.text.newWordsAudio')}
+                          text={part === 'reading' ? block.reading.text : block.listening.lines.map(l => l.text).join(' ')} />
+              </div>
               {part === 'reading' ? (
                 <p lang="en" className="text-slate-100 leading-7 whitespace-pre-line">{block.reading.text}</p>
               ) : (

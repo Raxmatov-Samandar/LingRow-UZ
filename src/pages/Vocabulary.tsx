@@ -1,3 +1,4 @@
+import { useHistory, useLearner } from '@/lib/path/useLearner';
 import { InlineIcon } from '../components/ui/InlineIcon'
 // =============================================================================
 // Vocabulary page — Cambridge Dictionary-style premium UX.
@@ -422,8 +423,11 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 
 function ReviewButton() {
   const { t } = useTranslation();
-  const [due, setDue] = useState<number | null>(null);
-  useEffect(() => { learning.getDueVocab().then(words => setDue(words.length)); }, []);
+  const { words } = useLearner();
+  const [old, setOld] = useState<string[]>([]);
+  useEffect(() => { learning.getDueVocab().then(list => setOld(list.map(w => w.word.toLowerCase()))).catch(() => {}); }, []);
+  const history = useHistory();
+  const due = words.length + old.filter(w => !history[w]).length;
 
   return (
     <Link to="/vocabulary/review"

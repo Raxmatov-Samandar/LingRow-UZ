@@ -13,30 +13,31 @@ import { NATIVE_TOPICS } from './nativeLessons'
 
 export const DTM_SUBJECTS = ['math', 'english', 'native', 'history'] as const
 export type DtmSubject = (typeof DTM_SUBJECTS)[number]
-export type DtmItem = QuizItem & { subject: DtmSubject }
+/** `topic` — mavzular modelidagi nomi (lib/dtmModel.ts). */
+export type DtmItem = QuizItem & { subject: DtmSubject; topic?: string }
 /** `core` — majburiy blokka mos: ona tilida adabiyotsiz, tarixda faqat O'zbekiston tarixi. */
 export type BankItem = Omit<DtmItem, 'correct'> & { answer: number; core: boolean }
 
 const fromLessons = (subject: 'english' | 'native', topics: LessonTopic[], lang: 'en' | 'uz') =>
   topics.filter(tp => !tp.groups[0].passage).flatMap(tp => tp.groups[0].questions.map((q): BankItem => ({
-    ...q, note: q.note.replaceAll('**', ''), subject, lang, answer: 0, core: tp.id !== 'adabiyot', link: `/dtm/${subject}/${tp.id}`,
+    ...q, note: q.note.replaceAll('**', ''), subject, lang, answer: 0, core: tp.id !== 'adabiyot', topic: `${subject}-${tp.id}`, link: `/dtm/${subject}/${tp.id}`,
   })))
 
 export const BANK: Record<DtmSubject, BankItem[]> = {
   math: MATH_TOPICS.flatMap(tp => tp.questions.map((q, i): BankItem => ({
     id: `${tp.id}-${i}`, subject: 'math', math: true, q: q.prompt, options: q.options, answer: q.answer, note: q.explain,
-    core: true, link: `/dtm/math/${tp.n}`,
+    core: true, topic: tp.id, link: `/dtm/math/${tp.n}`,
   }))),
   english: [
-    ...ENGLISH_QUESTIONS.map((q): BankItem => ({ ...q, subject: 'english', lang: 'en', answer: 0, core: true })),
+    ...ENGLISH_QUESTIONS.map((q): BankItem => ({ ...q, subject: 'english', topic: 'english-mixed', lang: 'en', answer: 0, core: true })),
     ...fromLessons('english', ENGLISH_TOPICS, 'en'),
   ],
   native: [
-    ...NATIVE_QUESTIONS.map((q, i): BankItem => ({ ...q, subject: 'native', answer: 0, core: i < FIRST_LITERATURE })),
+    ...NATIVE_QUESTIONS.map((q, i): BankItem => ({ ...q, subject: 'native', topic: i < FIRST_LITERATURE ? 'native-mixed' : 'native-adabiyot', answer: 0, core: i < FIRST_LITERATURE })),
     ...fromLessons('native', NATIVE_TOPICS, 'uz'),
   ],
   history: HISTORY_QUESTIONS.map((q): BankItem => ({
-    id: q.id, subject: 'history', q: q.q, options: q.options, answer: q.answer, note: q.note, core: !q.topic.endsWith('World'),
+    id: q.id, subject: 'history', topic: `history-${q.topic}`, q: q.q, options: q.options, answer: q.answer, note: q.note, core: !q.topic.endsWith('World'),
   })),
 }
 
