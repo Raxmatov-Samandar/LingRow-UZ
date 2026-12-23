@@ -3,6 +3,9 @@
   "levels": ["a1", "a2", "b1", "b2", "c1"],
   "home": {
     "/": { "lang": "uz", "image": "/og/lingrow.jpg", "title": "LingRow: ingliz tili, IELTS va DTM'ga tayyorgarlik", "description": "Ingliz tilini A1 dan C1 gacha o'zbekcha tushuntirish bilan o'rganing. IELTS va DTM testlari, so'z takrorlash, AI ustoz. Bepul boshlang." },
+    "/legal/privacy": { "lang": "uz", "image": "/og/lingrow.jpg", "title": "Maxfiylik siyosati | LingRow", "description": "LingRow qanday ma'lumot yig'adi, undan qanday foydalanadi va uni qanday o'chirish mumkin." },
+    "/legal/terms": { "lang": "uz", "image": "/og/lingrow.jpg", "title": "Foydalanish shartlari | LingRow", "description": "LingRow sayti va ilovasidan foydalanish shartlari." },
+    "/legal/delete-account": { "lang": "uz", "image": "/og/lingrow.jpg", "title": "Akkauntni o'chirish | LingRow", "description": "LingRow akkauntingiz va ma'lumotlaringizni qanday o'chirishni so'rash." },
     "/app": { "lang": "uz", "image": "/og/lingrow.jpg", "title": "LingRow Android ilovasi: ingliz tili va IELTS", "description": "Google Play'dan bepul yuklab oling: 52 ta blok, 6000 dan ortiq so'z, talaffuz va o'zbekcha izohlar." }
   },
   "levelTest": {
