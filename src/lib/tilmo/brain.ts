@@ -71,6 +71,9 @@ export class Tilmo {
   private phraseKeys: string[]
   private keywords = new Map<string, Set<string>>()
   private turns: Record<string, number> = {}
+  /** Bitta gapni tekshirish (og'zaki javoblar uchun). */
+  check(sentence: string): Checked { return checkSentence(sentence, this.W) }
+  isTopic(word: string): boolean { const e = this.W.lookup(word); return e?.pos === 'noun' && (e.en !== word || UNCOUNTABLE.has(word)) }
   constructor(dict: Entry[], private K: Bilim, private M: Model, private ruFor: (en: string) => string | undefined = () => undefined) {
     this.W = new Words(dict)
     const add = (map: Map<string, Entry[]>, text: string | undefined, e: Entry) => text?.split(/[;,/]/).forEach((part, i) => {

@@ -322,11 +322,14 @@ export const learning = {
   async gradeSpeaking(audio: Blob, target: string) {
     if (useMock) {
       await wait(800);
-      return { accuracy: 98, fluency: 95, pronunciation: 92, transcript: target, tip: `Great pronunciation of "${target}"! Try slowing down a touch on "practice".` };
+      return { accuracy: 98, fluency: 95, pronunciation: 92, transcript: 'Yes, I can. There are many restaurant in my city because people like different food.', tip: `Savolga aniq javob berdingiz. Yana bitta misol qo'shing.` };
     }
     const fd = new FormData();
-    fd.append('audio', audio, 'audio.webm');
+    fd.append('audio', audio, audio.type.includes('mp4') ? 'audio.mp4' : 'audio.webm');
     fd.append('target', target);
+    // The target is a question, so the answer is marked as an answer (B2 = IELTS 5.5–6.5), not compared with its words.
+    fd.append('mode', 'task');
+    fd.append('level', 'B2');
     return fn<{ accuracy: number; fluency: number; pronunciation: number; transcript: string; tip: string }>('grade-speaking', fd);
   },
 

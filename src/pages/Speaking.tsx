@@ -13,8 +13,12 @@ import { Trans, useTranslation } from 'react-i18next';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
-import { SpeakingOrb } from '@/components/ui/SpeakingOrb';
+import { SpeakingTilmo } from '@/components/ui/SpeakingTilmo';
 import { MetricRing } from '@/components/ui/MetricRing';
+import { TalkCard } from '@/components/speaking/TalkCard';
+import { useSpace } from '@/components/speaking/useSpace';
+import { useTalk, type Talk } from '@/components/speaking/useTalk';
+import { plainQuestion, type Next } from '@/lib/tilmo/reply';
 import { learning } from '@/lib/api';
 import { useActivity } from '@/store/activity';
 import { useSteps } from '@/store/steps';
@@ -23,6 +27,10 @@ import { SPEAKING_TESTS } from '@/data/cambridge/writingSpeaking';
 import { CambridgeTestPicker, pickEntry } from '@/components/ui/CambridgeTestPicker';
 
 type Part = 1 | 2 | 3;
+
+/** After a failed grading request the server is left alone for a while; Tilmo answers by himself. */
+const AI_REST = 5 * 60_000;
+let aiRestUntil = 0;
 
 interface PartFeedback {
   accuracy: number; fluency: number; pronunciation: number;
@@ -49,6 +57,7 @@ function useAudioRecorder() {
       input = await navigator.mediaDevices.getUserMedia({ audio: true });
       if (attempt !== request.current) {
         input.getTracks().forEach(track => track.stop());
+        setError(t('ui.tst.keepHolding'));   // released before the microphone was ready
         return false;
       }
       const recorder = new MediaRecorder(input);
@@ -112,15 +121,32 @@ function SpeakingTestView({ test: SPEAKING_TEST, picker }: { test: SpeakingTest;
   const [part, setPart] = useState<Part>(1);
   const [feedback, setFeedback] = useState<Record<Part, PartFeedback | null>>({ 1: null, 2: null, 3: null });
   const [loading,  setLoading]  = useState(false);
+  const [aiDown, setAiDown] = useState(false);
+  const latest = useRef(0);
+  const talk = useTalk();
+  const { clear } = talk;
+  useEffect(() => { clear(); }, [part, clear]);
 
-  async function submitPart(target: string, audio: Blob) {
+  /** Marks the recording on the server. Resolves to the transcript, or null when the AI is not available. */
+  async function submitPart(target: string, audio: Blob): Promise<string | null> {
+    if (Date.now() < aiRestUntil) { setAiDown(true); return null; }
+    const id = ++latest.current;
     setLoading(true);
-    const r = await learning.gradeSpeaking(audio, target);
+    let r: PartFeedback;
+    try {
+      r = await learning.gradeSpeaking(audio, target);
+    } catch {
+      aiRestUntil = Date.now() + AI_REST;
+      setAiDown(true);
+      if (id === latest.current) setLoading(false);
+      return null;
+    }
+    setAiDown(false);
     const band = +((r.accuracy + r.fluency + r.pronunciation) / 300 * 9).toFixed(1);
     log('speaking_practiced', { part, band, ...r });
     saveStep(`ielts:speaking:${SPEAKING_TEST.id}:${part}`, Math.min(100, Math.max(0, Math.round((r.accuracy + r.fluency + r.pronunciation) / 3))), 100);
-    setFeedback(prev => ({ ...prev, [part]: r }));
-    setLoading(false);
+    if (id === latest.current) { setFeedback(prev => ({ ...prev, [part]: r })); setLoading(false); }
+    return r.transcript ?? null;
   }
 
   return (
@@ -150,12 +176,12 @@ function SpeakingTestView({ test: SPEAKING_TEST, picker }: { test: SpeakingTest;
           </span>
         </div>
 
-        <section className="grid lg:grid-cols-[minmax(0,1fr)_360px] grid-cols-1 gap-3 lg:gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
+        <section className="grid lg:grid-cols-[minmax(0,1fr)_360px] grid-cols-1 auto-rows-max lg:auto-rows-auto gap-3 lg:gap-5 flex-1 min-h-0 lg:overflow-hidden overflow-y-auto">
           <div className="glass-panel min-w-0 overflow-hidden border-white/30 shadow-none after:hidden">
             <div className="h-full overflow-auto p-3 sm:p-6">
-              {part === 1 && <Part1 test={SPEAKING_TEST} onPractice={submitPart} loading={loading} feedback={feedback[1]} />}
-              {part === 2 && <Part2 test={SPEAKING_TEST} onPractice={submitPart} loading={loading} feedback={feedback[2]} />}
-              {part === 3 && <Part3 test={SPEAKING_TEST} onPractice={submitPart} loading={loading} feedback={feedback[3]} />}
+              {part === 1 && <Part1 test={SPEAKING_TEST} onPractice={submitPart} talk={talk} />}
+              {part === 2 && <Part2 test={SPEAKING_TEST} onPractice={submitPart} talk={talk} />}
+              {part === 3 && <Part3 test={SPEAKING_TEST} onPractice={submitPart} talk={talk} />}
             </div>
           </div>
 
@@ -165,7 +191,10 @@ function SpeakingTestView({ test: SPEAKING_TEST, picker }: { test: SpeakingTest;
               <p className="text-sm text-slate-300">{t('ui.tst.feedbackFrom', { n: part })}</p>
             </header>
 
-            {feedback[part] ? <FeedbackCard fb={feedback[part]!} /> : <Placeholder />}
+            <TalkCard talk={talk} />
+            {loading && <p role="status" className="text-sm text-slate-300">{t('test.analysing')}</p>}
+            {aiDown && !loading && <p className="text-xs text-slate-300">{t('ui.tst.aiDown')}</p>}
+            {feedback[part] ? <FeedbackCard fb={feedback[part]!} /> : !aiDown && !loading && <p className="text-xs text-slate-400">{t('ui.tst.perAxis')}</p>}
 
             <div className="glass-soft rounded-2xl p-3 text-[11px] text-slate-400 mt-auto">
               <InlineIcon>{t('ui.tst.micNote')}</InlineIcon>
@@ -179,19 +208,26 @@ function SpeakingTestView({ test: SPEAKING_TEST, picker }: { test: SpeakingTest;
 
 // ───────────────────────── Part 1 ─────────────────────────
 
-function Part1({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: SpeakingTest;  onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+const NOTHING = Promise.resolve(null);
+interface PartProps { test: SpeakingTest; onPractice(target: string, audio: Blob): Promise<string | null>; talk: Talk }
+
+function Part1({ test: SPEAKING_TEST, onPractice, talk }: PartProps) {
   const { t } = useTranslation();
   const [topicIdx, setTopicIdx] = useState(0);
   const [qIdx, setQIdx] = useState(0);
   const mic = useAudioRecorder();
   const topic = SPEAKING_TEST.part1[topicIdx];
   const question = topic.questions[qIdx];
+  const following = SPEAKING_TEST.part1[topicIdx + 1];
+  const next: Next | undefined = qIdx < topic.questions.length - 1 ? { q: topic.questions[qIdx + 1] }
+    : following && { q: following.questions[0], intro: `Now let's talk about ${plainQuestion(following.topic.replace('&', 'and')).toLowerCase()}.` };
+  const goNext = () => { if (qIdx < topic.questions.length - 1) setQIdx(qIdx + 1); else { setTopicIdx(topicIdx + 1); setQIdx(0); } };
 
   return (
     <div className="flex flex-col gap-4 h-full">
       <div lang="en" className="flex flex-wrap gap-1.5">
         {SPEAKING_TEST.part1.map((t, i) => (
-          <button key={t.topic} onClick={() => { setTopicIdx(i); setQIdx(0); }}
+          <button key={t.topic} onClick={() => { talk.hush(); setTopicIdx(i); setQIdx(0); }}
                   className={`px-3 py-1.5 rounded-full text-[11px] transition
                               ${i === topicIdx
                                 ? 'bg-cosmic-sky/15 border border-cosmic-sky/45 text-cosmic-sky'
@@ -201,16 +237,16 @@ function Part1({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
         ))}
       </div>
 
-      <div className="glass-soft rounded-2xl p-6 flex-1 flex flex-col items-center justify-center text-center">
-        <SpeakingOrb stream={mic.stream} />
+      <div className="glass-soft rounded-2xl p-4 sm:p-6 flex-1 flex flex-col items-center justify-center text-center">
+        <SpeakingTilmo stream={mic.stream} speech={talk.talker} thinking={talk.phase === 'thinking'} />
         <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">{t('ui.tst.question')} {qIdx + 1} / {topic.questions.length}</p>
-        <p lang="en" className="text-2xl text-white font-bold leading-snug max-w-xl">{question}</p>
+        <p lang="en" className="text-xl xl:text-2xl text-white font-bold leading-snug max-w-xl">{question}</p>
 
-        <div className="flex max-w-full flex-wrap justify-center gap-2 mt-6">
-          <button onClick={() => setQIdx(i => Math.max(0, i - 1))} disabled={qIdx === 0}
+        <div className="flex max-w-full flex-wrap justify-center gap-2 mt-4 sm:mt-6">
+          <button onClick={() => { talk.hush(); setQIdx(i => Math.max(0, i - 1)); }} disabled={qIdx === 0}
                   className="btn-ghost disabled:opacity-40">{t('ui.tst.prev')}</button>
-          <HoldToSpeak mic={mic} onPractice={audio => onPractice(question, audio)} loading={loading} feedback={feedback} />
-          <button onClick={() => setQIdx(i => Math.min(topic.questions.length - 1, i + 1))}
+          <HoldToSpeak mic={mic} talk={talk} onAnswer={audio => talk.answer(audio, { question, part: 1, next, onNext: goNext, server: audio ? onPractice(question, audio) : NOTHING })} />
+          <button onClick={() => { talk.hush(); setQIdx(i => Math.min(topic.questions.length - 1, i + 1)); }}
                   disabled={qIdx === topic.questions.length - 1}
                   className="btn-ghost disabled:opacity-40">{t('ui.tst.next')}</button>
         </div>
@@ -221,7 +257,7 @@ function Part1({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
 
 // ───────────────────────── Part 2 ─────────────────────────
 
-function Part2({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: SpeakingTest;  onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+function Part2({ test: SPEAKING_TEST, onPractice, talk }: PartProps) {
   const { t } = useTranslation();
   const p2 = SPEAKING_TEST.part2;
   const [phase, setPhase] = useState<'idle' | 'prep' | 'speak' | 'done'>('idle');
@@ -244,16 +280,23 @@ function Part2({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
     return () => clearInterval(id);
   }, [phase]); // eslint-disable-line
 
+  // the cue card is long: on a phone bring the timer into view when a phase starts
+  const stage = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (phase === 'speak') startRecording();
+    if (phase === 'speak') void startRecording().then(ok => { if (ok) talk.listen(); });
+    if (phase === 'prep' || phase === 'speak') stage.current?.scrollIntoView({ block: 'nearest' });
   }, [phase]); // eslint-disable-line
 
   async function finish() {
     const audio = await stopRecording();
-    if (audio) onPractice(p2.cueCard, audio);
+    void talk.answer(audio, { question: p2.cueCard, part: 2, server: audio ? onPractice(p2.cueCard, audio) : NOTHING });
   }
 
-  function start() { setPhase('prep'); setSeconds(p2.prepSec); }
+  function start() { talk.prepare(); setPhase('prep'); setSeconds(p2.prepSec); }
+  function speak() { talk.prepare(); setPhase('speak'); setSeconds(p2.speakSec); }
+  function end() { setPhase('done'); void finish(); }
+  // a two-minute talk is too long to hold a key: here each press moves on to the next step
+  useSpace(() => { if (phase === 'idle') start(); else if (phase === 'prep') speak(); else if (phase === 'speak') end(); });
 
   return (
     <div className="flex flex-col gap-4 h-full">
@@ -267,11 +310,11 @@ function Part2({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
         <p className="mt-2 text-sm text-slate-300">{p2.closing}</p>
       </div>
 
-      <div className="flex-1 flex flex-col items-center justify-center text-center">
+      <div ref={stage} className="flex-1 flex flex-col items-center justify-center text-center">
         {phase === 'idle' && (
           <>
             <p className="text-slate-300 mb-4"><Trans i18nKey="ui.tst.prepare" components={{ b: <b /> }} /></p>
-            <button className="btn-mint" onClick={start}>{t('ui.tst.startPart2')}</button>
+            <button className="btn-mint" onClick={start}>{t('ui.tst.startPart2')}<SpaceKey /></button>
             {micError && <p className="mt-3 text-xs text-rose-300">{micError}</p>}
           </>
         )}
@@ -280,24 +323,28 @@ function Part2({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
             <p className="text-[10px] tracking-[0.25em] text-cosmic-sky mb-1">{t('ui.tst.preparation')}</p>
             <p className="text-6xl font-extrabold text-white tabular-nums">{seconds}</p>
             <p className="text-sm text-slate-400 mt-2">{t('ui.tst.prepHint')}</p>
+            <button className="btn-ghost mt-4" onClick={speak}>{t('ui.tst.speakEarly')}<SpaceKey /></button>
           </>
         )}
         {phase === 'speak' && (
           <>
-            <SpeakingOrb stream={stream} />
+            <div className="flex items-center justify-center gap-3 sm:gap-6">
+              <SpeakingTilmo stream={stream} size="md" />
+              <div className="min-w-[7rem]">
+                <p className="text-[10px] tracking-[0.25em] text-cosmic-mint mb-1">{t('ui.tst.speakNow')}</p>
+                <p className="text-6xl font-extrabold text-cosmic-mint tabular-nums">{seconds}</p>
+              </div>
+            </div>
             {micError && <p className="text-xs text-rose-300">{micError}</p>}
-            <p className="text-[10px] tracking-[0.25em] text-cosmic-mint mb-1">{t('ui.tst.speakNow')}</p>
-            <p className="text-6xl font-extrabold text-cosmic-mint tabular-nums">{seconds}</p>
             <p className="text-sm text-slate-400 mt-2">{t('ui.tst.speakHint')}</p>
-            <button className="btn-ghost mt-4" onClick={() => { setPhase('done'); finish(); }}>{t('ui.tst.finishEarly')}</button>
+            <button className="btn-ghost mt-4" onClick={end}>{t('ui.tst.finishEarly')}<SpaceKey /></button>
           </>
         )}
         {phase === 'done' && (
           <>
-            <p className="text-3xl mb-2"><InlineIcon>🎤</InlineIcon></p>
-            <p className="text-white font-bold">{loading ? t('ui.tst.recSent') : t('ui.tst.recDone')}</p>
-            {feedback && <p className="mt-2 text-sm text-slate-300">"{feedback.tip}"</p>}
-            <button className="btn-ghost mt-4" onClick={() => { setPhase('idle'); setSeconds(p2.prepSec); }}>{t('ui.tst.tryAgain')}</button>
+            <SpeakingTilmo stream={null} speech={talk.talker} thinking={talk.phase === 'thinking'} size="md" />
+            <p className="text-white font-bold">{talk.phase === 'thinking' ? t('ui.tst.tilmoThinking') : talk.phase === 'talking' ? t('ui.tst.tilmoTalking') : t('ui.tst.recDone')}</p>
+            <button className="btn-ghost mt-4" onClick={() => { talk.hush(); setPhase('idle'); setSeconds(p2.prepSec); }}>{t('ui.tst.tryAgain')}</button>
           </>
         )}
       </div>
@@ -307,7 +354,7 @@ function Part2({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
 
 // ───────────────────────── Part 3 ─────────────────────────
 
-function Part3({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: SpeakingTest;  onPractice(target: string, audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+function Part3({ test: SPEAKING_TEST, onPractice, talk }: PartProps) {
   const { t } = useTranslation();
   const [qIdx, setQIdx] = useState(0);
   const mic = useAudioRecorder();
@@ -317,16 +364,16 @@ function Part3({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
   return (
     <div className="flex flex-col gap-4 h-full">
       <p className="text-[10px] tracking-[0.25em] text-slate-400">{t('ui.tst.discussion')} · <span lang="en">{theme}</span></p>
-      <div className="glass-soft rounded-2xl p-6 flex-1 flex flex-col items-center justify-center text-center">
-        <SpeakingOrb stream={mic.stream} />
+      <div className="glass-soft rounded-2xl p-4 sm:p-6 flex-1 flex flex-col items-center justify-center text-center">
+        <SpeakingTilmo stream={mic.stream} speech={talk.talker} thinking={talk.phase === 'thinking'} />
         <p className="text-[10px] tracking-[0.25em] text-slate-400 mb-2">{t('ui.tst.question')} {qIdx + 1} / {qs.length}</p>
         <p lang="en" className="text-xl text-white font-semibold leading-snug max-w-xl">{q}</p>
 
         <div className="flex gap-2 mt-6 flex-wrap justify-center">
-          <button onClick={() => setQIdx(i => Math.max(0, i - 1))} disabled={qIdx === 0}
+          <button onClick={() => { talk.hush(); setQIdx(i => Math.max(0, i - 1)); }} disabled={qIdx === 0}
                   className="btn-ghost disabled:opacity-40">{t('ui.tst.prev')}</button>
-          <HoldToSpeak mic={mic} onPractice={audio => onPractice(q, audio)} loading={loading} feedback={feedback} />
-          <button onClick={() => setQIdx(i => Math.min(qs.length - 1, i + 1))} disabled={qIdx === qs.length - 1}
+          <HoldToSpeak mic={mic} talk={talk} onAnswer={audio => talk.answer(audio, { question: q, part: 3, next: qs[qIdx + 1] && { q: qs[qIdx + 1].q }, onNext: () => setQIdx(qIdx + 1), server: audio ? onPractice(q, audio) : NOTHING })} />
+          <button onClick={() => { talk.hush(); setQIdx(i => Math.min(qs.length - 1, i + 1)); }} disabled={qIdx === qs.length - 1}
                   className="btn-ghost disabled:opacity-40">{t('ui.tst.next')}</button>
         </div>
       </div>
@@ -336,7 +383,12 @@ function Part3({ test: SPEAKING_TEST, onPractice, loading, feedback }: { test: S
 
 // ───────────────────────── Hold-to-speak orb ─────────────────────────
 
-function HoldToSpeak({ mic, onPractice, loading }: { mic: ReturnType<typeof useAudioRecorder>; onPractice(audio: Blob): void; loading: boolean; feedback: PartFeedback | null }) {
+/** Keyboard hint, only where there is a mouse and so most likely a keyboard. */
+function SpaceKey() {
+  return <kbd className="ml-2 hidden rounded-md border border-current px-1.5 py-0.5 font-sans text-[11px] font-semibold leading-none opacity-70 [@media(hover:hover)]:inline-block">Space</kbd>;
+}
+
+function HoldToSpeak({ mic, talk, onAnswer }: { mic: ReturnType<typeof useAudioRecorder>; talk: Talk; onAnswer(audio: Blob | null): void }) {
   const { t } = useTranslation();
   const [holding, setHolding] = useState(false);
   const timerRef = useRef<number | null>(null);
@@ -345,10 +397,12 @@ function HoldToSpeak({ mic, onPractice, loading }: { mic: ReturnType<typeof useA
   useEffect(() => () => { if (timerRef.current) clearTimeout(timerRef.current); }, []);
 
   async function begin() {
-    if (pressed.current || loading) return;
+    if (pressed.current) return;
     pressed.current = true;
+    talk.prepare();   // Tilmo stops talking as soon as the learner wants to speak
     const ok = await startRecording();
     if (!ok) return;
+    talk.listen();
     setHolding(true);
     timerRef.current = window.setTimeout(() => { finish(); }, 30_000);
   }
@@ -357,11 +411,11 @@ function HoldToSpeak({ mic, onPractice, loading }: { mic: ReturnType<typeof useA
     pressed.current = false;
     if (timerRef.current) clearTimeout(timerRef.current);
     setHolding(false);
-    const audio = await stopRecording();
-    if (audio) onPractice(audio);
+    onAnswer(await stopRecording());
   }
+  useSpace(() => void begin(), () => void finish());
   return (
-    <div className="flex flex-col items-center gap-2">
+    <div className="order-first flex basis-full flex-col items-center gap-2 sm:order-none sm:basis-auto lg:order-first lg:basis-full xl:order-none xl:basis-auto">
       <button
         onPointerDown={event => {
           if (!event.isPrimary || event.button !== 0) return;
@@ -370,11 +424,10 @@ function HoldToSpeak({ mic, onPractice, loading }: { mic: ReturnType<typeof useA
         }}
         onPointerUp={finish} onPointerCancel={finish} onLostPointerCapture={finish}
         onKeyDown={event => {
-          if (event.key === ' ' || event.key === 'Enter') { event.preventDefault(); if (!event.repeat) void begin(); }
+          if (event.key === 'Enter') { event.preventDefault(); if (!event.repeat) void begin(); }
         }}
-        onKeyUp={event => { if (event.key === ' ' || event.key === 'Enter') void finish(); }}
+        onKeyUp={event => { if (event.key === 'Enter') void finish(); }}
         onBlur={finish}
-        disabled={loading}
         className={`touch-none select-none relative inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full text-white font-bold border transition
                     ${holding ? 'border-cosmic-mint bg-cosmic-mint/20 scale-105' : 'border-cosmic-mint/50'}
                     shadow-[0_0_20px_rgba(126,247,211,0.3),inset_0_1px_0_rgba(255,255,255,0.18)]
@@ -383,7 +436,8 @@ function HoldToSpeak({ mic, onPractice, loading }: { mic: ReturnType<typeof useA
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0"/><path d="M12 18v3"/>
         </svg>
-        {loading ? t('test.analysing') : holding ? t('test.recording') : t('test.holdToSpeak')}
+        {holding ? t('test.recording') : talk.phase === 'thinking' ? t('ui.tst.tilmoThinking') : talk.phase === 'talking' ? t('ui.tst.tilmoTalking') : t('test.holdToSpeak')}
+        {!holding && talk.phase === 'idle' && <SpaceKey />}
       </button>
       {micError && <p className="text-xs text-rose-300">{micError}</p>}
     </div>
@@ -411,16 +465,5 @@ function FeedbackCard({ fb }: { fb: PartFeedback }) {
         {fb.tip}
       </div>
     </>
-  );
-}
-
-function Placeholder() {
-  const { t } = useTranslation();
-  return (
-    <div className="rounded-2xl p-6 text-center text-slate-300/70 border border-white/8 bg-white/[0.03]">
-      <p className="text-3xl mb-2"><InlineIcon>🎤</InlineIcon></p>
-      <p className="text-sm">{t('ui.tst.tapHold')}</p>
-      <p className="text-xs text-slate-400 mt-2">{t('ui.tst.perAxis')}</p>
-    </div>
   );
 }

@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Mic } from 'lucide-react'
-import { SpeakingOrb } from '@/components/ui/SpeakingOrb'
+import { SpeakingTilmo } from '@/components/ui/SpeakingTilmo'
 import type { Variant, WritingTask } from '@/data/multilevel/types'
 import type { MlMark } from '@/lib/api'
 import { cn } from '@/lib/cn'
@@ -135,7 +135,7 @@ export function SpeakingRun({ speaking, id, onDone, auto }: { speaking: Speaking
       {phase === 'idle' ? <button type="button" onClick={() => void begin()} className="btn-paper w-fit"><Mic aria-hidden className="h-4 w-4" />{t(now.prep ? 'cert.startPrep' : 'cert.startTalk')}</button>
         : phase !== 'end' && (
           <div className="flex flex-wrap items-center gap-4 rounded-xl bg-slate-900 p-4 text-white">
-            <div className="shrink-0 [&>picture]:mb-0 [&>picture]:w-16 sm:[&>picture]:w-20"><SpeakingOrb stream={phase === 'talk' ? recorder.current?.stream ?? null : null} /></div>
+            <SpeakingTilmo size="sm" stream={phase === 'talk' ? recorder.current?.stream ?? null : null} />
             <div className="min-w-0 flex-1">
               <p aria-live="polite" className="font-bold">{t(`cert.phase.${phase}`)}{turns.length > 1 && <span className="ml-2 font-normal text-slate-300">{turn + 1} / {turns.length}</span>}</p>
               <p className="text-3xl font-extrabold tabular-nums">{clock(left)}</p>
