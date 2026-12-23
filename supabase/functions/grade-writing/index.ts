@@ -8,7 +8,7 @@ import { corsHeaders, jsonResponse, preflight, serverError } from '../_shared/co
 import { getCallerUser, serviceClient }         from '../_shared/supabase.ts';
 import { chat, extractJson }                    from '../_shared/anthropic.ts';
 import { underAiQuota }                         from '../_shared/rateLimit.ts';
-import { cleanResult, writingPrompt, type MlResult } from '../_shared/multilevel.ts';
+import { cleanResult, ML_SCHEMA, writingPrompt, type MlResult } from '../_shared/multilevel.ts';
 
 interface AiResponse {
   score: number;
@@ -76,7 +76,7 @@ Deno.serve(async (req) => {
     if (mode === 'multilevel') {
       const ml = writingPrompt(task, text);
       if (!ml) return jsonResponse({ error: 'unknown task' }, { status: 400 });
-      const { text: out } = await chat([{ role: 'user', content: `Task:\n${String(prompt ?? '').slice(0, 2000)}\n\n${ml.note}\n\nCandidate's answer:\n${text}` }], { system: ml.system, maxTokens: 1400, temperature: 0 });
+      const { text: out } = await chat([{ role: 'user', content: `Task:\n${String(prompt ?? '').slice(0, 2000)}\n\n${ml.note}\n\nCandidate's answer:\n${text}` }], { system: ml.system, maxTokens: 1600, temperature: 0, effort: 'medium', schema: ML_SCHEMA });
       const result = cleanResult(extractJson<Partial<MlResult>>(out), task);
       await sb.from('ai_feedback').insert({ user_id: user.id, kind: 'writing', prompt: `multilevel ${task}`, submission: text, score: Math.round((result.mark / (task === 'w3' ? 6 : 5)) * 100), feedback: result });
       return jsonResponse(result);

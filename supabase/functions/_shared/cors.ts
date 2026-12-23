@@ -25,5 +25,10 @@ export function preflight() {
  */
 export function serverError(e: unknown) {
   console.error(e);
-  return jsonResponse({ error: 'Internal server error' }, { status: 500 });
+  // Which outside service failed and its status (e.g. "Anthropic 400") — never the message itself.
+  const text = e instanceof Error ? e.message : '';
+  const service = /^(Anthropic|Whisper) \d{3}/.exec(text)?.[0];
+  const topic = /credit balance|insufficient_quota|billing/i.test(text) ? 'balance' : /model/i.test(text) ? 'model' : /schema|output_config|format/i.test(text) ? 'format' : '';
+  const code = service && `${service} ${topic}`.trim();
+  return jsonResponse({ error: 'Internal server error', ...(code ? { code } : {}) }, { status: 500 });
 }

@@ -161,17 +161,15 @@ function Writing({ data, id }: { data: Variant; id: WritingId }) {
         <summary className="cursor-pointer font-bold text-slate-900">{t('cert.phrases')}</summary>
         <ul lang="en" className="mt-2 flex flex-col gap-1 text-[15px] text-slate-800">{task.phrases.map(p => <li key={p}>{p}</li>)}</ul>
       </details>
-      {own?.mark && (
-        <>
-          <div ref={shown} className="mt-5 scroll-mt-4"><MarkCard id={id} mark={own.mark} /></div>
-          {/* Namuna faqat o'zi yozgandan keyin ochiladi. */}
-          <details className="mt-4 rounded-xl border border-slate-300 bg-white/60 p-4">
-            <summary className="cursor-pointer font-bold text-slate-900">{t('cert.model')}</summary>
-            <p lang="en" className="mt-3 whitespace-pre-line text-[15px] leading-relaxed text-slate-800">{task.model}</p>
-          </details>
-          {before !== null && <After before={before} />}
-        </>
+      {own?.mark && <div ref={shown} className="mt-5 scroll-mt-4"><MarkCard id={id} mark={own.mark} /></div>}
+      {/* Namuna faqat o'zi yozgandan keyin ochiladi (AI ishlamay qolsa ham solishtirish mumkin). */}
+      {(own?.mark || error) && (
+        <details className="mt-4 rounded-xl border border-slate-300 bg-white/60 p-4">
+          <summary className="cursor-pointer font-bold text-slate-900">{t('cert.model')}</summary>
+          <p lang="en" className="mt-3 whitespace-pre-line text-[15px] leading-relaxed text-slate-800">{task.model}</p>
+        </details>
       )}
+      {own?.mark && before !== null && <After before={before} />}
     </div>
   )
 }

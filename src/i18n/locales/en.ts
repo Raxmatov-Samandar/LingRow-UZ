@@ -408,7 +408,7 @@ export const en = {
     markAgain: "Mark again",
     marking: "AI is marking, please wait about half a minute.",
     improve: "Make the corrections and submit again: improving one text teaches more than writing a new one.",
-    aiError: "Marking failed. Check your connection or try again later.",
+    aiError: "Marking isn't available right now. Try again a little later.",
     retry: "Try again",
     phrases: "Useful phrases",
     model: "Model answer",

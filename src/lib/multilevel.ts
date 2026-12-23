@@ -114,6 +114,8 @@ export interface Certificate {
   known: number
 }
 
+/** Bo'limlar bo'yicha bilim noaniqligining bog'liqligi. */
+const LINK = 0.3
 const NODES: [number, number][] = [[-1.6, 0.1], [-0.8, 0.24], [0, 0.32], [0.8, 0.24], [1.6, 0.1]]
 const cdf = (z: number) => { const t = 1 / (1 + 0.2316419 * Math.abs(z)), p = 0.3989423 * Math.exp((-z * z) / 2) * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - p : p }
 const partChance = (p: PartDef, theta: number) => textChance(STEEP * (theta - p.b), p.guess)
@@ -131,7 +133,7 @@ function skillScore(skill: Skill, parts: PartDef[], theta: (id: PartId) => numbe
 }
 
 export function certificate(history: History, target: Target, level?: LessonLevel, now = Date.now()): Certificate {
-  const theta = {} as Record<PartId, number>, count = {} as Record<PartId, number>, skills: SkillState[] = []
+  const theta = {} as Record<PartId, number>, count = {} as Record<PartId, number>, skills: SkillState[] = [], doubts: number[] = []
   for (const skill of SKILLS) {
     const own = PARTS.filter(p => p.skill === skill)
     const all = skill === 'listening' || skill === 'reading' ? ability(history, skill, level, now) : productive(history, skill, level, now)
@@ -141,17 +143,21 @@ export function certificate(history: History, target: Target, level?: LessonLeve
       count[p.id] = g.n
     }
     // Bilim bahosining noaniqligi va savollar tasodifi birga.
-    let mean = 0, square = 0
+    let mean = 0, square = 0, chance = 0
     for (const [z, w] of NODES) {
       const [s, noise] = skillScore(skill, own, id => theta[id] + z * Math.sqrt(all.variance))
       mean += w * s
-      square += w * (s * s + noise * noise)
+      square += w * s * s
+      chance += w * noise * noise
     }
-    skills.push({ skill, score: mean, sd: Math.sqrt(Math.max(1, square - mean * mean)), n: all.n })
+    const doubt = Math.max(0, square - mean * mean)
+    doubts.push(Math.sqrt(doubt))
+    skills.push({ skill, score: mean, sd: Math.sqrt(Math.max(1, doubt + chance)), n: all.n })
   }
   const total = skills.reduce((n, s) => n + s.score, 0) / 4
-  // Bo'limlar bir-biriga bog'liq (kuchli o'quvchi hammasida kuchli) — shuning uchun oddiy yig'indidan kengroq.
-  const sd = Math.sqrt(skills.reduce((n, s) => n + s.sd ** 2, 0) / 16) * 1.15
+  // Bo'limlar bir-biriga bog'liq: bittasida kuchli bo'lgan odatda hammasida kuchli, shuning uchun noaniqliklar qisman qo'shiladi.
+  const together = doubts.reduce((a, b) => a + b, 0) ** 2 - doubts.reduce((a, b) => a + b * b, 0)
+  const sd = Math.sqrt((skills.reduce((n, s) => n + s.sd ** 2, 0) + LINK * together) / 16)
   const parts = PARTS.map((p): PartState => {
     const own = PARTS.filter(x => x.skill === p.skill), goal = Math.max(theta[p.id], TARGET_THETA[target])
     const [before] = skillScore(p.skill, own, id => theta[id]), [after] = skillScore(p.skill, own, id => (id === p.id ? goal : theta[id]))

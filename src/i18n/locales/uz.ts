@@ -406,7 +406,7 @@ export const uz: Translation = {
     markAgain: "Qayta baholash",
     marking: "AI baholayapti, yarim daqiqacha kuting.",
     improve: "Tuzatishlarni kiritib, yana baholating: bitta ishni ikki marta yaxshilash yangi ish yozishdan foydaliroq.",
-    aiError: "Baholab bo'lmadi. Internetni tekshiring yoki birozdan keyin qayta urinib ko'ring.",
+    aiError: "Hozir baholab bo'lmadi. Birozdan keyin qayta urinib ko'ring.",
     retry: "Qayta urinish",
     phrases: "Foydali iboralar",
     model: "Namuna javob",

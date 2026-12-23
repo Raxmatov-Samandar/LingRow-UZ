@@ -16,7 +16,7 @@ import { corsHeaders, jsonResponse, preflight, serverError } from '../_shared/co
 import { getCallerUser, serviceClient }         from '../_shared/supabase.ts';
 import { chat, extractJson }                    from '../_shared/anthropic.ts';
 import { underAiQuota }                         from '../_shared/rateLimit.ts';
-import { cleanResult, speakingPrompt, type MlResult } from '../_shared/multilevel.ts';
+import { cleanResult, ML_SCHEMA, speakingPrompt, type MlResult } from '../_shared/multilevel.ts';
 
 const STT_API = 'https://api.openai.com/v1/audio/transcriptions';
 
@@ -97,7 +97,7 @@ Deno.serve(async (req) => {
     const part = fd.get('part')?.toString() ?? '';
     const ml = fd.get('mode')?.toString() === 'multilevel' ? speakingPrompt(part) : null;
     if (ml) {
-      const { text: out } = await chat([{ role: 'user', content: `Questions or topic:\n${target.slice(0, 1500)}\n\nTranscript:\n${transcript || '(silence)'}` }], { system: ml, maxTokens: 1200, temperature: 0 });
+      const { text: out } = await chat([{ role: 'user', content: `Questions or topic:\n${target.slice(0, 1500)}\n\nTranscript:\n${transcript || '(silence)'}` }], { system: ml, maxTokens: 1600, temperature: 0, effort: 'medium', schema: ML_SCHEMA });
       const result = cleanResult(extractJson<Partial<MlResult>>(out), part);
       await sb.from('ai_feedback').insert({ user_id: user.id, kind: 'speaking', prompt: `multilevel ${part}`, submission: transcript, audio_url: signed?.signedUrl, score: Math.round((result.mark / (part === 's4' ? 6 : 5)) * 100), feedback: result });
       return jsonResponse({ ...result, transcript }, { headers: corsHeaders });

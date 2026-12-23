@@ -39,6 +39,15 @@ const SPEAKING: Record<string, { max: number; system: string }> = {
   s4: { max: 6, system: 'Part 3 (C1 level): one-minute preparation, then two minutes presenting BOTH sides of a statement using at least two points for and two against. 6 = above C1. 5 = C1: balanced, developed arguments, precise vocabulary, skilful linking. 4 = upper B2: both sides, four points, clear structure. 3 = lower B2: both sides but thin, or only three points. 2 = B1: one side only, or the points are just read out. 1 = A2. 0 = no relevant speech.' },
 }
 
+const text = { type: 'string' };
+export const ML_SCHEMA = {
+  type: 'object', additionalProperties: false, required: ['mark', 'level', 'reason', 'missing', 'feedback', 'next'],
+  properties: {
+    mark: { type: 'number' }, level: { type: 'string', enum: ['A1', 'A2', 'B1', 'B2', 'C1'] }, reason: text, next: text,
+    missing: { type: 'array', items: text },
+    feedback: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['wrong', 'right', 'note'], properties: { wrong: text, right: text, note: text } } },
+  },
+};
 export interface MlResult { mark: number; level: string; reason: string; missing: string[]; feedback: { wrong: string; right: string; note: string }[]; next: string }
 
 export function writingPrompt(task: unknown, text: string): { system: string; note: string } | null {
