@@ -304,6 +304,21 @@ export const learning = {
     return fn<{ score: number; accuracy: number; fluency: number; pronunciation: number; feedback: string[] }>('grade-writing', { text, prompt });
   },
 
+  /** Milliy sertifikat yozma topshirig'i: rasmiy mezon bo'yicha ball. */
+  async markWriting(task: string, prompt: string, text: string): Promise<MlMark> {
+    if (useMock) { await wait(700); return { ...MOCK_MARK, mark: Math.min(4, Math.max(1, Math.round(text.split(/\s+/).length / (task === 'w1' ? 13 : task === 'w2' ? 38 : 50)))) }; }
+    return checkedMark(await fn<MlMark>('grade-writing', { mode: 'multilevel', task, prompt, text }));
+  },
+  async markSpeaking(part: string, questions: string, audio: Blob): Promise<MlMark> {
+    if (useMock) { await wait(700); return { ...MOCK_MARK, transcript: 'My best friend is Jasur. We have known each other for ten years because we live in the same street.' }; }
+    const fd = new FormData();
+    fd.append('audio', audio, audio.type.includes('mp4') ? 'audio.mp4' : 'audio.webm');
+    fd.append('target', questions);
+    fd.append('mode', 'multilevel');
+    fd.append('part', part);
+    return checkedMark(await fn<MlMark>('grade-speaking', fd));
+  },
+
   async gradeSpeaking(audio: Blob, target: string) {
     if (useMock) {
       await wait(800);
@@ -1046,6 +1061,21 @@ export const calibrationApi = {
     return data as QuestionReport;
   },
 };
+export interface MlMark {
+  mark: number; level: string; reason: string; next: string; missing: string[]
+  feedback: { wrong: string; right: string; note: string }[]
+  transcript?: string
+}
+/** Serverdagi funksiya eski bo'lsa, u boshqa shakldagi javob qaytaradi — ball sifatida qabul qilinmaydi. */
+function checkedMark(m: MlMark): MlMark {
+  if (typeof m?.mark !== 'number' || !Array.isArray(m.feedback) || !Array.isArray(m.missing)) throw new Error('grading failed');
+  return m;
+}
+const MOCK_MARK: MlMark = {
+  mark: 3, level: 'B1', reason: "Topshiriq bajarilgan, lekin murakkab gaplar kam, shuning uchun keyingi ballga yetmadi.", next: "Kamida ikkita gapni although yoki because bilan bog'lang.",
+  missing: [], feedback: [{ wrong: 'I am agree with you', right: 'I agree with you', note: "agree — fe'l, oldidan am kerak emas." }],
+};
+
 /** Ochiq daraja testi hisoblagichi (migratsiya 0045): faqat umumiy kunlik sonlar. */
 export const levelTestStats = {
   async count(event: string, lang: string, level = ''): Promise<void> {

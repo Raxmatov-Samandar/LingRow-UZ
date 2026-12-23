@@ -74,6 +74,9 @@ const DevPanel = named(() => import('@/pages/dev/DevPanel'), 'DevPanel');
 const MobileConceptIOS = lazy(() => loadPage(() => import('@/pages/dev/MobileConceptIOS')));
 
 const LevelTest = named(() => import('@/pages/LevelTest'), 'LevelTest');
+const Certificate = named(() => import('@/pages/certificate/Certificate'), 'Certificate');
+const CertificatePart = named(() => import('@/pages/certificate/CertificatePart'), 'CertificatePart');
+const CertificateMock = named(() => import('@/pages/certificate/CertificateMock'), 'CertificateMock');
 const AppPage = named(() => import('@/pages/AppPage'), 'AppPage');
 const ReviewPage = named(() => import('@/pages/ReviewPage'), 'ReviewPage');
 const Privacy = named(() => import('@/pages/Legal'), 'Privacy');
@@ -137,6 +140,7 @@ export default function App() {
         <Route path="/concept"   element={<MobileConceptIOS />} />
         <Route path="/app"       element={<AppPage />} />
         {LANGS.map(l => <Route key={l} path={`${testPath(l)}/:level?`} element={<LevelTest />} />)}
+        <Route path="/milliy-sertifikat" element={<Certificate />} />
         <Route path="/r/:id"     element={<ReviewPage />} />
         <Route path="/legal/privacy" element={<Privacy />} />
         <Route path="/legal/terms"   element={<Terms />} />
@@ -159,6 +163,8 @@ export default function App() {
           <Route path="/exam/:level"     element={<LevelExam />} />
           <Route path="/placement"       element={<Placement />} />
           <Route path="/practice"        element={<Practice />} />
+          <Route path="/milliy-sertifikat/mashq/:variant/:part" element={<CertificatePart />} />
+          <Route path="/milliy-sertifikat/sinov/:skill" element={<CertificateMock />} />
           <Route path="/lesson"      element={<Lesson />} />
           <Route path="/lesson/:id"  element={<Lesson />} />
           <Route path="/listening"   element={<Listening />} />

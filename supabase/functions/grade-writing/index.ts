@@ -8,6 +8,7 @@ import { corsHeaders, jsonResponse, preflight, serverError } from '../_shared/co
 import { getCallerUser, serviceClient }         from '../_shared/supabase.ts';
 import { chat, extractJson }                    from '../_shared/anthropic.ts';
 import { underAiQuota }                         from '../_shared/rateLimit.ts';
+import { cleanResult, writingPrompt, type MlResult } from '../_shared/multilevel.ts';
 
 interface AiResponse {
   score: number;
@@ -62,13 +63,23 @@ Deno.serve(async (req) => {
       return jsonResponse({ error: 'Daily AI usage limit reached — try again tomorrow' }, { status: 429 });
     }
 
-    const { text, prompt, level } = await req.json();
+    const { text, prompt, level, mode, task } = await req.json();
     const cefr = typeof level === 'string' && LEVELS.includes(level) ? level : null;
     if (!text || typeof text !== 'string' || text.length < 20) {
       return jsonResponse({ error: 'text must be ≥20 chars' }, { status: 400 });
     }
     if (text.length > 6000) {
       return jsonResponse({ error: 'text too long (max 6000 chars)' }, { status: 400 });
+    }
+
+    // Milliy sertifikat: rasmiy mezon bo'yicha ball (0–5 yoki 0–6), boshqa rejimlarga ta'sir qilmaydi.
+    if (mode === 'multilevel') {
+      const ml = writingPrompt(task, text);
+      if (!ml) return jsonResponse({ error: 'unknown task' }, { status: 400 });
+      const { text: out } = await chat([{ role: 'user', content: `Task:\n${String(prompt ?? '').slice(0, 2000)}\n\n${ml.note}\n\nCandidate's answer:\n${text}` }], { system: ml.system, maxTokens: 1400, temperature: 0 });
+      const result = cleanResult(extractJson<Partial<MlResult>>(out), task);
+      await sb.from('ai_feedback').insert({ user_id: user.id, kind: 'writing', prompt: `multilevel ${task}`, submission: text, score: Math.round((result.mark / (task === 'w3' ? 6 : 5)) * 100), feedback: result });
+      return jsonResponse(result);
     }
 
     const userMsg = prompt

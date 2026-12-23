@@ -17,7 +17,8 @@ export function LandingFooter({ compact = false }: { compact?: boolean } = {}) {
   return (
     <footer className="w-full max-w-5xl mt-14 mx-auto px-4 pb-6">
       {compact ? (
-        <div className="flex justify-center gap-5 text-sm text-slate-300">
+        <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-300">
+          <Link to="/milliy-sertifikat">{t('nav.certificate')}</Link>
           <Link to="/legal/privacy">{t('footer.privacy')}</Link>
           <Link to="/legal/terms">{t('footer.terms')}</Link>
         </div>

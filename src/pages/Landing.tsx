@@ -170,7 +170,7 @@ export function Landing() {
       <div className="lr-intro">
         <header>
           <strong><img src="/logo.png" alt=""/>LingRow</strong>
-          <nav><a href="#features">{features}</a><Link to={testPath(getLang())}>{t('levelTest.nav')}</Link></nav>
+          <nav><a href="#features">{features}</a><Link to={testPath(getLang())}>{t('levelTest.nav')}</Link><Link to="/milliy-sertifikat">{t('nav.certificate')}</Link></nav>
           <div className="lr-tools"><LanguageSwitcher /><SupportMenu /><Link to="/login">{t('common.signIn')}</Link></div>
         </header>
         <main>

@@ -197,6 +197,12 @@ export function Listening() {
     return found ? { label: `${found.entry.book} · ${found.entry.label} · Part ${found.partNum}`, count: found.count, go: () => { selectTest(found.entry.test.id); setPartIdx(found.i); } } : null;
   }
 
+  // ?type=heading — shu savol turi ko'p bo'lgan, hali topshirilmagan bo'lim darhol ochiladi (Milliy sertifikat rejasidan).
+  useEffect(() => {
+    const type = TEXT_TYPES.find(x => x === searchParams.get('type'));
+    if (booksLoaded && type && !searchParams.get('test')) nextOfType(type)?.go();
+  }, [booksLoaded]); // eslint-disable-line
+
   function handleSubmit() {
     setSubmitted(true);
     log('quiz_submitted', { lesson: `${test.id}-listening`, score: total ? Math.round((correct / total) * 100) : 0, correct, total });

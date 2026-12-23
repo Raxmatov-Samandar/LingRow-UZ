@@ -19,6 +19,7 @@ const STUDENT_NAV: NavLinkDef[] = [
   { to: '/home',       labelKey: 'nav.dashboard',  icon: 'home'    },
   { to: '/learn',      labelKey: 'nav.lessons',    icon: 'play',   owns: ['/lesson'] },
   { to: '/tests',      labelKey: 'nav.tests',      icon: 'target', owns: ['/blocks', '/exam', '/placement'] },
+  { to: '/milliy-sertifikat', labelKey: 'nav.certificate', icon: 'award' },
   { to: '/tutor',      labelKey: 'nav.aiTutor',    icon: 'sparkle' },
   { to: '/listening',  labelKey: 'nav.listening',  icon: 'headphones' },
   { to: '/reading',    labelKey: 'nav.reading',    icon: 'book'    },
@@ -44,6 +45,7 @@ const DTM_NAV: NavLinkDef[] = [
   { to: '/dtm/home',         labelKey: 'dtm.nav.dashboard',  icon: 'home'    },
   { to: '/learn',            labelKey: 'nav.lessons',        icon: 'play',   owns: ['/lesson'] },
   { to: '/tests',            labelKey: 'nav.tests',          icon: 'target', owns: ['/blocks', '/exam', '/placement', '/dtm/daily', '/dtm/mock', '/dtm/past-papers'] },
+  { to: '/milliy-sertifikat', labelKey: 'nav.certificate', icon: 'award' },
   { to: '/dtm/math',         labelKey: 'dtm.nav.math',       icon: 'sigma'   },
   { to: '/dtm/english',      labelKey: 'dtm.nav.english',    icon: 'book'    },
   { to: '/dtm/native',       labelKey: 'dtm.nav.native',     icon: 'pen'     },
@@ -55,6 +57,7 @@ const Icon = ({ name }: { name: string }) => {
   const props = { width: 20, height: 20, fill: 'none', stroke: 'currentColor', strokeWidth: 1.7, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const };
   switch (name) {
     case 'home':    return <svg viewBox="0 0 24 24" {...props}><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>;
+    case 'award':   return <svg viewBox="0 0 24 24" {...props}><circle cx="12" cy="9" r="6"/><path d="M8.5 14l-1.5 7 5-2.6L17 21l-1.5-7"/><path d="M9.6 9.2l1.6 1.6 3-3.2"/></svg>;
     case 'play':    return <svg viewBox="0 0 24 24" {...props}><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>;
     case 'book':    return <svg viewBox="0 0 24 24" {...props}><path d="M4 5a2 2 0 012-2h12v16H6a2 2 0 00-2 2V5z"/><path d="M4 19a2 2 0 002 2h12"/></svg>;
     case 'mic':     return <svg viewBox="0 0 24 24" {...props}><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0"/><path d="M12 18v3"/></svg>;

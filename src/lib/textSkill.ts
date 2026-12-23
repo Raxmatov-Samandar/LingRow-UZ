@@ -34,14 +34,17 @@ const read = (m: Memory | undefined, now: number, prior: Estimate): Estimate => 
   ? { mu: m[0] / 100 - 10, variance: Math.min(PRIOR, ((m[1] - 1) / 3) ** 2 + (DRIFT * Math.max(0, now - m[2])) / DAY), n: m[3], ielts: m[4] }
   : prior)
 const write = (e: Estimate, now: number): Memory => [(Math.min(8, Math.max(-8, e.mu)) + 10) * 100, 1 + 3 * Math.sqrt(e.variance), now, e.n, e.ielts]
-const key = (part: IeltsPart, type?: TextType) => `#text:${part}${type ? `:${type}` : ''}`
+const key = (part: IeltsPart, type?: SkillType) => `#text:${part}${type ? `:${type}` : ''}`
 
 export const ability = (history: History, part: IeltsPart, level?: LessonLevel, now = Date.now()): Estimate =>
   read(history[key(part)], now, { mu: level ? levelDifficulty(level) + 0.5 : 0, variance: PRIOR, n: 0, ielts: 0 })
-export const typeGap = (history: History, part: IeltsPart, type: TextType, now = Date.now()): Estimate =>
+export const typeGap = (history: History, part: IeltsPart, type: SkillType, now = Date.now()): Estimate =>
   read(history[key(part, type)], now, { mu: 0, variance: TYPE_PRIOR, n: 0, ielts: 0 })
 
-export interface TextAnswer { item: string; type: TextType; ok: boolean; guess: number; difficulty: number }
+/** Milliy sertifikat qismlari ham shu modelda: umumiy bilim bitta, har qismning o'z og'ishi bor (`l1` … `r5`). */
+export type SkillType = TextType | `${'l' | 'r'}${number}`
+/** `steep` — savol bilganni bilmagandan qanchalik keskin ajratishi (odatda 1). */
+export interface TextAnswer { item: string; type: SkillType; ok: boolean; guess: number; difficulty: number; steep?: number }
 
 /** Variantli savol (blok matni, imtihon matni) javobi. */
 export const textAnswer = (q: { options: string[] }, ok: boolean, item: string, level: LessonLevel, stage?: string): TextAnswer =>
@@ -51,7 +54,7 @@ export const textAnswer = (q: { options: string[] }, ok: boolean, item: string, 
 function proof(answers: TextAnswer[], x: (a: TextAnswer) => number): [grad: number, info: number] {
   let grad = 0, info = 0
   for (const a of answers) {
-    const s = sigmoid(x(a)), p = textChance(x(a), a.guess), slope = (1 - a.guess) * s * (1 - s), w = SAME_TEXT / (p * (1 - p))
+    const k = a.steep ?? 1, s = sigmoid(k * x(a)), p = textChance(k * x(a), a.guess), slope = k * (1 - a.guess) * s * (1 - s), w = SAME_TEXT / (p * (1 - p))
     grad += w * slope * ((a.ok ? 1 : 0) - p)
     info += w * slope * slope
   }
@@ -63,7 +66,7 @@ export function learnText(part: IeltsPart, answers: TextAnswer[], { level, ielts
   if (!answers.length) return
   const now = Date.now(), history = historyNow(), before = ability(history, part, level, now)
   const groups = [...new Set(answers.map(a => a.type))].map(type => { const was = typeGap(history, part, type, now); return { type, was, mu: was.mu, own: answers.filter(a => a.type === type) } })
-  const hard = new Map(answers.map(a => [a, a.difficulty + harderBy(a.item)])), gapOf = (type: TextType) => groups.find(g => g.type === type)!.mu
+  const hard = new Map(answers.map(a => [a, a.difficulty + harderBy(a.item)])), gapOf = (type: SkillType) => groups.find(g => g.type === type)!.mu
   // Eng ehtimolli bilim va og'ishlar birga topiladi (navbat bilan, yaqinlashguncha), shuning uchun savollar tartibi ta'sir qilmaydi.
   let mu = before.mu, info = 0
   for (let i = 0; i < 60; i++) {
@@ -75,7 +78,7 @@ export function learnText(part: IeltsPart, answers: TextAnswer[], { level, ielts
       e.mu += (eg - (e.mu - e.was.mu) / e.was.variance) / (en + 1 / e.was.variance)
     }
   }
-  for (const a of answers) noteAnswer(a.item, a.ok, textChance(mu + gapOf(a.type) - a.difficulty, a.guess))
+  for (const a of answers) noteAnswer(a.item, a.ok, textChance((a.steep ?? 1) * (mu + gapOf(a.type) - a.difficulty), a.guess))
   saveMemory({
     [key(part)]: write({ mu, variance: 1 / (1 / before.variance + info), n: before.n + answers.length, ielts: before.ielts + (ielts ? answers.length : 0) }, now),
     ...Object.fromEntries(groups.map(e => {
