@@ -6,10 +6,12 @@ import { useTranslation } from 'react-i18next';
 import { Headset, Mail, ShieldCheck, Smartphone, ArrowRight, Dna, UsersRound, Sparkles } from 'lucide-react';
 import '@fontsource-variable/nunito/index.css';
 
-import { Gamepad2, GraduationCap, Bot, Hand, Check, RotateCcw } from 'lucide-react';
+import { Gamepad2, Gauge, GraduationCap, Bot, Hand, Check, RotateCcw } from 'lucide-react';
 import { LanguageSwitcher } from '@/components/ui/LanguageSwitcher';
 import { LandingFooter } from '@/components/layout/LandingFooter';
 import { isNativeApp } from '@/lib/platform';
+import { getLang } from '@/i18n';
+import { testPath } from '@/lib/levelTest';
 import { EMAIL_HELLO, EMAIL_SUPPORT, EMAIL_LEGAL, mailto } from '@/lib/contacts';
 import './Landing.css';
 
@@ -168,7 +170,7 @@ export function Landing() {
       <div className="lr-intro">
         <header>
           <strong><img src="/logo.png" alt=""/>LingRow</strong>
-          <nav><a href="#features">{features}</a><a href="#mini-quiz">{words[1]}</a></nav>
+          <nav><a href="#features">{features}</a><Link to={testPath(getLang())}>{t('levelTest.nav')}</Link></nav>
           <div className="lr-tools"><LanguageSwitcher /><SupportMenu /><Link to="/login">{t('common.signIn')}</Link></div>
         </header>
         <main>
@@ -178,7 +180,7 @@ export function Landing() {
             <p>{description}</p>
             <div className="lr-actions">
               <Link to="/register">{t('landing.getStarted')} <ArrowRight size={20}/></Link>
-              <a href="#mini-quiz"><Gamepad2 size={22}/>{words[1]}</a>
+              <Link to={testPath(getLang())}><Gauge size={22}/>{t('levelTest.short')}</Link>
             </div>
             {!isNativeApp() && <a className="lr-android" href={PLAY_URL} target="_blank" rel="noopener">
               <Smartphone size={30}/><span><small>{t('landing.appHint')}</small>{t('landing.appLink')}</span>
@@ -195,7 +197,7 @@ export function Landing() {
         )}</ul>
       <div className="lr-practice" id="mini-quiz">
         <div><div className="lr-track"><Sparkles size={17}/> English · A1</div><h2>{tryIt}</h2><p>{note}</p>
-          <Link to="/register">{t('landing.createAccount')} <ArrowRight size={18}/></Link>
+          <Link to={testPath(getLang())}>{t('levelTest.short')} <ArrowRight size={18}/></Link>
         </div>
         <MiniQuiz words={words} />
       </div>

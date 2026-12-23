@@ -75,6 +75,9 @@ export class AdaptivePlacement {
     this.normalize()
   }
 
+  /** Har natija ehtimoli: [A1 gacha, A1, …, C1]. */
+  get shares() { return this.levels(this.p) }
+
   /** O'tilgan bosqichlar soni (0–5). */
-  get passed() { const q = this.levels(this.p); return q.indexOf(Math.max(...q)) }
+  get passed() { const q = this.shares; return q.indexOf(Math.max(...q)) }
 }

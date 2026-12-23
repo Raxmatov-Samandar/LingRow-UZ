@@ -1046,6 +1046,20 @@ export const calibrationApi = {
     return data as QuestionReport;
   },
 };
+/** Ochiq daraja testi hisoblagichi (migratsiya 0045): faqat umumiy kunlik sonlar. */
+export const levelTestStats = {
+  async count(event: string, lang: string, level = ''): Promise<void> {
+    if (useMock) return;
+    const { error } = await supabase!.rpc('count_level_test', { p_event: event, p_lang: lang, p_level: level });
+    if (error) throw error;
+  },
+  async report(): Promise<{ events: Record<string, number>; levels: Record<string, number> }> {
+    if (useMock) return { events: { shared_visit: 40, start: 120, finish: 87, share: 21, signup: 14 }, levels: { A1: 20, A2: 31, B1: 24, B2: 9, C1: 3 } };
+    const { data, error } = await supabase!.rpc('admin_level_test_report');
+    if (error) throw error;
+    return data as { events: Record<string, number>; levels: Record<string, number> };
+  },
+};
 export interface QuestionReport {
   answers: number; learners: number; items: number; measured: number;
   /** `z` — necha standart og'ish yomon (manfiy). */

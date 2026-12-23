@@ -7,6 +7,7 @@ import { LanguageSwitcher } from '@/components/ui/LanguageSwitcher';
 import { useAuth } from '@/store/auth';
 import { parentApi } from '@/lib/api';
 import { PlacementTest } from '@/components/path/PlacementTest';
+import { lessonLevel, levelName, useLevelTest } from '@/lib/levelTest';
 
 export function Onboarding() {
   const { t } = useTranslation();
@@ -24,7 +25,9 @@ export function Onboarding() {
   const isDtm   = user.role === 'dtm';
   const [step, setStep] = useState(0);
   const [goal, setGoal] = useState<'travel' | 'school' | 'ielts' | 'dtm' | 'work'>('school');
-  const [level, setLevel] = useState<'beginner' | 'elementary' | 'intermediate' | 'advanced'>('beginner');
+  // Ro'yxatdan o'tishdan oldin ochiq daraja testini ishlagan bo'lsa, shu natija tanlab qo'yiladi.
+  const tested = useLevelTest(s => (s.result?.owner === user.id ? s.result : null));
+  const [level, setLevel] = useState<'beginner' | 'elementary' | 'intermediate' | 'advanced'>(() => { const r = useLevelTest.getState().result; return r && (!r.owner || r.owner === user.id) ? lessonLevel(r.passed) : 'beginner'; });
   const [testing, setTesting] = useState(false);
   const [bandTarget, setBandTarget] = useState(6.5);
   const [examDate, setExamDate] = useState('');
@@ -84,6 +87,7 @@ export function Onboarding() {
 
           {step === 1 && (
             <Section title={t('onboarding.level.title')}>
+              {tested && <p className="-mt-1 mb-1 text-sm text-cosmic-mint">{t('levelTest.onboarding', { level: levelName(tested.passed) })}</p>}
               {(['beginner','elementary','intermediate','advanced'] as const).map(l => (
                 <Choice key={l} active={level === l} onClick={() => setLevel(l)}
                         emoji={l === 'beginner' ? '🌱' : l === 'elementary' ? '🌿' : l === 'intermediate' ? '🌳' : '🏆'}

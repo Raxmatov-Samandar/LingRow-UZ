@@ -13,7 +13,7 @@ import type { ChoiceQuestion } from '@/lib/shuffle'
 import type { LessonLevel } from '@/types'
 
 interface Placement { passMark: number; stages: { cefr: string; questions: ChoiceQuestion[] }[] }
-const load = async () => (await import('@/data/path/placement.json')).default as Placement
+export const loadPlacement = async () => (await import('@/data/path/placement.json')).default as Placement
 
 /** O'tilgan bosqichlar soni → daraja (ilovadagi qoida bilan bir xil). */
 export const placementLevel = (passedStages: number): LessonLevel =>
@@ -22,7 +22,7 @@ export const placementLevel = (passedStages: number): LessonLevel =>
 /** `current` — hozirgi daraja: natija undan farq qilsa, o'quvchi o'z darajasida qolishi ham mumkin. */
 export function PlacementTest({ onDone, current }: { onDone: (level: LessonLevel) => void; current?: LessonLevel }) {
   const { t } = useTranslation()
-  const { data, isError } = useQuery({ queryKey: ['placement'], queryFn: load, staleTime: Infinity })
+  const { data, isError } = useQuery({ queryKey: ['placement'], queryFn: loadPlacement, staleTime: Infinity })
   const [level, setLevel] = useState<LessonLevel | null>(null)
 
   if (!data) return <p role="status" className="py-10 text-center text-sm text-slate-300">{isError ? t('path.loadError') : t('common.loading')}</p>
@@ -39,10 +39,14 @@ export function PlacementTest({ onDone, current }: { onDone: (level: LessonLevel
     </div>
   )
 
-  return <Run stages={data.stages} level={current} onEnd={setLevel} />
+  return <PlacementRun stages={data.stages} level={current} onEnd={r => setLevel(placementLevel(r.passed))} />
 }
 
-function Run({ stages, level, onEnd }: { stages: Placement['stages']; level?: LessonLevel; onEnd: (level: LessonLevel) => void }) {
+export interface PlacementAnswer { question: ChoiceQuestion; stage: number; ok: boolean; picked?: string }
+export interface PlacementReport { passed: number; shares: number[]; answers: PlacementAnswer[] }
+
+/** Testning o'zi. `onProgress` — har javobdan keyingi darajalar ehtimoli (ochiq test sahifasidagi zina uchun). */
+export function PlacementRun({ stages, level, onEnd, onProgress }: { stages: Placement['stages']; level?: LessonLevel; onEnd: (report: PlacementReport) => void; onProgress?: (shares: number[]) => void }) {
   const { t } = useTranslation()
   const [test] = useState(() => {
     const seen = historyNow()
@@ -51,13 +55,13 @@ function Run({ stages, level, onEnd }: { stages: Placement['stages']; level?: Le
   const [now, setNow] = useState(() => test.next()!)
   const [value, setValue] = useState<string>()
   const { question, stage } = now
-  const asked = useRef<{ item: string; stage: number; ok: boolean; skipped: boolean; first: boolean }[]>([])
+  const asked = useRef<(PlacementAnswer & { item: string; skipped: boolean; first: boolean })[]>([])
 
   const answer = (skipped: boolean) => {
     const ok = !skipped && value === question.options[question.correctIndex]
     const item = itemKey('place', question.id)
     test.answered(stage, ok, skipped, question.id)
-    asked.current.push({ item, stage, ok, skipped, first: !(item in historyNow()) })
+    asked.current.push({ item, question, stage, ok, skipped, picked: skipped ? undefined : value, first: !(item in historyNow()) })
     remember({ [item]: ok })
     const lesson = topicOf(question.id)
     if (lesson) learn([{ lesson, ok, guess: skipped ? 0 : 1 / question.options.length }])
@@ -65,8 +69,9 @@ function Run({ stages, level, onEnd }: { stages: Placement['stages']; level?: Le
     if (!next) {
       // Savol qiyinligini o'lchash uchun: kutilgan ehtimol test oxiridagi (aniqroq) bahodan.
       for (const a of asked.current) if (a.first) noteAnswer(a.item, a.ok, test.chance(a.stage, a.skipped))
-      return onEnd(placementLevel(test.passed))
+      return onEnd({ passed: test.passed, shares: test.shares, answers: asked.current })
     }
+    onProgress?.(test.shares)
     setNow(next)
     setValue(undefined)
   }

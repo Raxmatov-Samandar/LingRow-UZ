@@ -1,0 +1,15 @@
+{
+  "site": "https://www.ling-row.uz",
+  "levels": ["a1", "a2", "b1", "b2", "c1"],
+  "home": {
+    "/": { "lang": "uz", "image": "/og/lingrow.jpg", "title": "LingRow: ingliz tili, IELTS va DTM'ga tayyorgarlik", "description": "Ingliz tilini A1 dan C1 gacha o'zbekcha tushuntirish bilan o'rganing. IELTS va DTM testlari, so'z takrorlash, AI ustoz. Bepul boshlang." },
+    "/app": { "lang": "uz", "image": "/og/lingrow.jpg", "title": "LingRow Android ilovasi: ingliz tili va IELTS", "description": "Google Play'dan bepul yuklab oling: 52 ta blok, 6000 dan ortiq so'z, talaffuz va o'zbekcha izohlar." }
+  },
+  "levelTest": {
+    "uz": { "path": "/daraja-testi", "title": "Ingliz tili darajasini aniqlash testi: bepul va onlayn | LingRow", "description": "10–20 ta savolda ingliz tili darajangizni biling: A1, A2, B1, B2 yoki C1. Ro'yxatdan o'tish shart emas, natija darhol chiqadi.", "shareTitle": "Ingliz tili darajam: {level}. Sizniki-chi?", "shareDescription": "10–20 ta savol, taxminan 5 daqiqa, bepul. Ro'yxatdan o'tish shart emas." },
+    "ru": { "path": "/ru/test-urovnya", "title": "Тест на уровень английского: бесплатно и онлайн | LingRow", "description": "Узнайте свой уровень английского за 10–20 вопросов: A1, A2, B1, B2 или C1. Без регистрации, результат сразу.", "shareTitle": "Мой уровень английского: {level}. А ваш?", "shareDescription": "10–20 вопросов, около 5 минут, бесплатно. Без регистрации." },
+    "en": { "path": "/en/level-test", "title": "Free online English level test: A1 to C1 | LingRow", "description": "Find your English level in 10–20 questions: A1, A2, B1, B2 or C1. No sign-up, instant result.", "shareTitle": "My English level is {level}. What's yours?", "shareDescription": "10–20 questions, about 5 minutes, free. No sign-up." }
+  },
+  "sitemap": ["/", "/app", "/legal/privacy", "/legal/terms"],
+  "private": ["/dev", "/demo/", "/concept"]
+}

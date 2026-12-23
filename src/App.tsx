@@ -8,6 +8,9 @@ import { loadPage } from '@/lib/loadPage';
 import { useLearningSync } from '@/lib/learningSync';
 import { useMemorySync } from '@/lib/memorySync';
 import { useCalibrationSync } from '@/lib/calibration';
+import { LANGS, testPath, useAdoptLevelTest } from '@/lib/levelTest';
+import { PageTitle } from '@/components/layout/PageTitle';
+import { getLang } from '@/i18n';
 import { PageErrorBoundary } from '@/components/layout/PageErrorBoundary';
 
 // Eager — these sit on the first-paint path. Anyone opening the app lands on one
@@ -70,6 +73,7 @@ const Billing         = named(() => import('@/pages/parent/Billing'), 'Billing')
 const DevPanel = named(() => import('@/pages/dev/DevPanel'), 'DevPanel');
 const MobileConceptIOS = lazy(() => loadPage(() => import('@/pages/dev/MobileConceptIOS')));
 
+const LevelTest = named(() => import('@/pages/LevelTest'), 'LevelTest');
 const AppPage = named(() => import('@/pages/AppPage'), 'AppPage');
 const ReviewPage = named(() => import('@/pages/ReviewPage'), 'ReviewPage');
 const Privacy = named(() => import('@/pages/Legal'), 'Privacy');
@@ -114,8 +118,11 @@ export default function App() {
   useLearningSync();
   useMemorySync();
   useCalibrationSync();
+  // Akkauntsiz ishlangan daraja testi natijasi yangi akkauntga o'tadi.
+  useAdoptLevelTest(getLang());
   return (
     <PageErrorBoundary>
+    <PageTitle />
     <Suspense fallback={<RouteFallback />}>
       <Routes>
         {/* Public */}
@@ -129,6 +136,7 @@ export default function App() {
         <Route path="/demo/sign-in" element={<GlassSignInDemo />} />
         <Route path="/concept"   element={<MobileConceptIOS />} />
         <Route path="/app"       element={<AppPage />} />
+        {LANGS.map(l => <Route key={l} path={`${testPath(l)}/:level?`} element={<LevelTest />} />)}
         <Route path="/r/:id"     element={<ReviewPage />} />
         <Route path="/legal/privacy" element={<Privacy />} />
         <Route path="/legal/terms"   element={<Terms />} />

@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '@/store/auth';
+import { levelName, useLevelTest } from '@/lib/levelTest';
 import { PasswordField } from '@/components/login/PasswordField';
 import type { UserRole } from '@/types';
 
@@ -24,6 +25,7 @@ export function Register() {
   const [confirmEmailSent, setConfirmEmailSent] = useState(false);
   const { signUp, setRole: storeSetRole } = useAuth();
   const navigate = useNavigate();
+  const tested = useLevelTest(s => (s.result && !s.result.owner ? s.result : null));
 
   async function submit(e: React.FormEvent) {
     e.preventDefault(); setError(null); setLoading(true);
@@ -47,7 +49,8 @@ export function Register() {
 
   return (
     <div className="valley-card valley-register-card">
-      <h1>{t('ui.auth.register')}</h1>
+      <h1 className={tested ? '!mb-3' : undefined}>{t('ui.auth.register')}</h1>
+      {tested && role !== 'parent' && <p className="mb-6 text-[15px] leading-snug">{t('levelTest.register', { level: levelName(tested.passed) })}</p>}
       <form onSubmit={submit}>
         <div className="valley-roles" role="group" aria-label={t('ui.auth.accountType')}>
           {ROLES.map(item => <button key={item.id} type="button" aria-pressed={role === item.id} onClick={() => setRole(item.id)}>{t(item.labelKey)}</button>)}

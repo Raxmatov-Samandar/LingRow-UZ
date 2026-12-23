@@ -21,7 +21,7 @@ import { isDevUser, DEV_EMAIL } from '@/lib/dev'
 import { cn } from '@/lib/cn'
 import { extractPdfText, parseCambridgeReading, parseCambridgeListening, looksScanned, ocrPdfPages, type OcrProgress, type PdfExtraction, type ParsedPart } from '@/lib/pdfParser'
 import { MediaPlayer } from '@/components/ui/MediaPlayer'
-import { admin, learning, isMockMode, siteSettings } from '@/lib/api'
+import { admin, learning, isMockMode, levelTestStats, siteSettings } from '@/lib/api'
 import { LOGIN_SCENES, isLoginScene, resolveScene, type LoginScene } from '@/components/login/seasons'
 import { detectMedia } from '@/lib/media'
 import type { RetentionRow, PresenceDaySummary, PresenceDayRow, UserRole, ListeningAudioRow, LessonDetail, LessonLevel, LessonKind, CambridgeBook, BookKind, TranscriptCue, LessonTrack, IeltsSkill } from '@/types'
@@ -90,7 +90,7 @@ export function DevPanel() {
           {tab === 'books'    && <BooksTab />}
           {tab === 'dtm'      && <><DtmTab /><TextbooksAdmin /></>}
           {tab === 'lessons'  && <LessonsTab />}
-          {tab === 'stats'    && <StatsTab />}
+          {tab === 'stats'    && <><LevelTestStats /><StatsTab /></>}
           {tab === 'retention' && <RetentionTab />}
           {tab === 'waitlist' && <WaitlistTab />}
           {tab === 'reviews' && <ReviewsTab />}
@@ -1398,6 +1398,34 @@ function LessonsTab() {
 }
 
 // ───────────────────────── Stats ─────────────────────────
+
+/** Ochiq daraja testi: boshlagan → tugatgan → ulashgan → ro'yxatdan o'tgan (migratsiya 0045). */
+function LevelTestStats() {
+  const { t } = useTranslation()
+  const [data, setData] = useState<Awaited<ReturnType<typeof levelTestStats.report>> | null>(null)
+  const [error, setError] = useState('')
+  useEffect(() => { levelTestStats.report().then(setData).catch(e => setError((e as { message?: string }).message ?? String(e))) }, [])
+  const levels = data ? Object.entries(data.levels).sort(([a], [b]) => a.localeCompare(b)) : []
+  return (
+    <div className="glass-panel mb-5 p-5">
+      <h3 className="text-lg font-bold text-white">{t('levelTest.dev.title')}</h3>
+      {error && <p className="mt-2 break-all text-xs text-amber-300">{error}</p>}
+      {data && (
+        <>
+          <dl className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-5">
+            {(['shared_visit', 'start', 'finish', 'share', 'signup'] as const).map(e => (
+              <div key={e} className="rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-3">
+                <dt className="text-xs text-slate-400">{t(`levelTest.dev.${e}`)}</dt>
+                <dd className="mt-0.5 text-xl font-bold tabular-nums text-white">{data.events[e] ?? 0}</dd>
+              </div>
+            ))}
+          </dl>
+          {levels.length > 0 && <p className="mt-3 text-sm text-slate-300">{t('levelTest.dev.levels')}: {levels.map(([l, n]) => `${l} — ${n}`).join(', ')}</p>}
+        </>
+      )}
+    </div>
+  )
+}
 
 function StatsTab() {
   const { t } = useTranslation()

@@ -14,7 +14,14 @@ import { ru } from './locales/ru'
 
 export type Lang = 'en' | 'uz' | 'ru'
 export const SUPPORTED_LANGS: Lang[] = ['en', 'uz', 'ru']
-const STORAGE_KEY = 'lr-lang'
+const STORAGE_KEY = 'lr-lang', CHOSEN_KEY = 'lr-lang-chosen'
+
+// /ru/… va /en/… ochiq sahifalari: til hali tanlanmagan bo'lsa, manzildagi til bilan ochiladi.
+try {
+  const fromPath = /^\/(ru|en)\//.exec(window.location.pathname)?.[1], stored = localStorage.getItem(STORAGE_KEY)
+  const signedIn = !!JSON.parse(localStorage.getItem('lr-auth') ?? 'null')?.state?.user
+  if (fromPath && (!stored || stored === 'uz') && !signedIn && !localStorage.getItem(CHOSEN_KEY)) localStorage.setItem(STORAGE_KEY, fromPath)
+} catch { /* localStorage yopiq — odatdagi til */ }
 
 // Brauzer tarjimasi va ekran o'qigich uchun <html lang> interfeys tiliga mos turadi.
 i18n.on('languageChanged', () => { document.documentElement.lang = getLang() })
@@ -44,7 +51,7 @@ export default i18n
 
 export function setLang(lang: Lang) {
   void i18n.changeLanguage(lang)
-  try { localStorage.setItem(STORAGE_KEY, lang) } catch { /* ignore */ }
+  try { localStorage.setItem(STORAGE_KEY, lang); localStorage.setItem(CHOSEN_KEY, '1') } catch { /* ignore */ }
 }
 
 export function getLang(): Lang {
