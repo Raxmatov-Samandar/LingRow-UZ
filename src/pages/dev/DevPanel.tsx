@@ -509,8 +509,9 @@ function BookManager({ scope }: { scope: 'cambridge' | 'other' }) {
     setError(null)
     try {
       // Re-extract from the public PDF URL (bucket is public, so a plain fetch works).
-      const blob = await (await fetch(book.pdfUrl)).blob()
-      const file = new File([blob], book.pdfFilename, { type: 'application/pdf' })
+      const res = await fetch(book.pdfUrl)
+      if (!res.ok) throw new Error(t('dev.cambridge.pdfGone'))   // PDFs were removed on 2026-12-24 to free storage
+      const file = new File([await res.blob()], book.pdfFilename, { type: 'application/pdf' })
       const { extraction, usedOcr } = await resolveExtraction(file)
       const { reading, listening } = parseBothSkills(extraction, book.testNumber ?? 1, usedOcr)
       if (!reading && !listening) throw new Error(t('dev.cambridge.nothingFound'))

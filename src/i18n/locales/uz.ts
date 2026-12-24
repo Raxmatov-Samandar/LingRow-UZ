@@ -1745,6 +1745,7 @@ export const uz: Translation = {
       skill: { reading: 'Reading', listening: 'Listening' },
       skillTargetHint: "Reading pastdagi passage/savol ko'rinishini to'ldiradi. Listening esa faqat savol matnini (javob kaliti bari bir yo'q) alohida bo'limga ajratadi, Reading'ga tegmaydi.",
       nothingFound: "Ajratilgan sahifalarda Reading ham, Listening ham topilmadi. Test raqami va OCR sahifa oralig'ini tekshiring.",
+      pdfGone: "Bu kitobning PDF fayli serverdan o'chirilgan (2026-12-24, joy bo'shatish uchun). Testlar o'zgarmadi. Nusxasi kompyuterda: _supabase_zaxira papkasi.",
       listeningQuestions: 'Listening savollari',
       noListeningYet: 'Hali Listening savollari parse qilinmagan.',
       answerKey: 'Javoblar kaliti',
