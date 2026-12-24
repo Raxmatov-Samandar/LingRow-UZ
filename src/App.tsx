@@ -4,6 +4,7 @@ import { ProtectedRoute } from '@/components/layout/ProtectedRoute';
 import { canShowPayments } from '@/lib/platform';
 import { useAuth } from '@/store/auth';
 import { useOnlineHeartbeat } from '@/lib/presence';
+import { useSessionWatch } from '@/lib/session';
 import { loadPage } from '@/lib/loadPage';
 import { useLearningSync } from '@/lib/learningSync';
 import { useMemorySync } from '@/lib/memorySync';
@@ -116,6 +117,7 @@ function RouteFallback() {
 }
 
 export default function App() {
+  useSessionWatch();
   // Dev Panel "onlayn" holati uchun: kirgan foydalanuvchi har daqiqada ping yuboradi.
   useOnlineHeartbeat(useAuth(s => s.user?.id));
   // Natijalar akkauntga yoziladi, boshqa qurilmadan ham to'xtagan joyidan davom etadi.

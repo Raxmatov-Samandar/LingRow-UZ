@@ -151,7 +151,8 @@ export const auth = {
     await supabase!.auth.signOut();
   },
 
-  async signOut() { if (!useMock && supabase) await supabase.auth.signOut(); },
+  /** Only this browser: the default scope would also end the session in the learner's phone app. */
+  async signOut() { if (!useMock && supabase) await supabase.auth.signOut({ scope: 'local' }); },
 
   /** Onboarding answers saved on the profile, or null if never saved. */
   async loadOnboarding(userId: string): Promise<OnboardingState | null> {

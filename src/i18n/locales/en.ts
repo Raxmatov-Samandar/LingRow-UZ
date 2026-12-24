@@ -1248,6 +1248,7 @@ export const en = {
       showPassword: "Show password",
       hidePassword: "Hide password",
       badLogin: "Wrong email or password. Check them or reset your password.",
+      sessionEnded: "Your session has ended, please log in again. Your results on this device are saved.",
       notConfirmed: "Your email is not confirmed yet. Open the link we emailed you.",
       forgot: "Forgot your password?",
       forgotTitle: "Reset password",

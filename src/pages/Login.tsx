@@ -1,16 +1,19 @@
 import { useTranslation } from 'react-i18next'
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '@/store/auth';
 import { PasswordField } from '@/components/login/PasswordField';
 
 export function Login() {
   const { t } = useTranslation()
-  const [email, setEmail] = useState('');
+  // The session ended by itself: say why the login page is here and keep the email.
+  const [ended] = useState(() => { const s = useAuth.getState(); return s.sessionEndedAt === null ? null : s.user?.email ?? '' });
+  useEffect(() => { if (ended !== null) useAuth.setState({ user: null, sessionEndedAt: null }) }, [ended]);
+  const [email, setEmail] = useState(ended ?? '');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const { state } = useLocation();
-  const [message, setMessage] = useState(state?.passwordChanged ? t('ui.auth.passwordChanged') : '');
+  const [message, setMessage] = useState(state?.passwordChanged ? t('ui.auth.passwordChanged') : ended !== null ? t('ui.auth.sessionEnded') : '');
   const { signIn, setRole } = useAuth();
   const navigate = useNavigate();
   // ?next=/r/<id> — fikr sahifasidan izoh yozish uchun kelganlar o'sha sahifaga qaytadi.

@@ -9,9 +9,10 @@ interface Props {
 
 export function ProtectedRoute({ roles }: Props) {
   const user = useAuth(s => s.user);
+  const endedAt = useAuth(s => s.sessionEndedAt);
   const location = useLocation();
 
-  if (!user) return <Navigate to="/login" state={{ from: location }} replace />;
+  if (!user || (endedAt !== null && endedAt !== location.pathname)) return <Navigate to="/login" state={{ from: location }} replace />;
   if (roles && !roles.includes(user.role)) return <Navigate to="/home" replace />;
   return <Outlet />;
 }

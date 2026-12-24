@@ -9,6 +9,9 @@ interface AuthState {
   selectedRole: UserRole | null;
   /** True only between a fresh sign-up and finishing the onboarding questions. */
   needsOnboarding: boolean;
+  /** The server ended the session: the page it happened on ('' — before any page opened), else null.
+   *  That page stays open so an unfinished test or essay is not lost; the next one is the login page. */
+  sessionEndedAt: string | null;
 
   setRole: (role: UserRole) => void;
   setOnboarding: (patch: Partial<OnboardingState>) => void;
@@ -20,6 +23,7 @@ interface AuthState {
   signIn: (email: string, password: string, role?: UserRole) => Promise<User>;
   signUp: (opts: { name: string; email: string; password: string; role: UserRole; age?: number }) => Promise<User>;
   signOut: () => Promise<void>;
+  loseSession: (path: string) => void;
   /** Dev-only: locally override the signed-in user's role to preview another
    *  panel (student / adult / dtm / parent). Client-side only — never touches
    *  the real profile in Supabase. Guarded in the UI by the Dev Panel. */
@@ -33,6 +37,7 @@ export const useAuth = create<AuthState>()(
       onboarding: {},
       selectedRole: null,
       needsOnboarding: false,
+      sessionEndedAt: null,
 
       setRole: role => set({ selectedRole: role }),
       setOnboarding: patch => set({ onboarding: { ...get().onboarding, ...patch } }),
@@ -61,20 +66,22 @@ export const useAuth = create<AuthState>()(
       async signIn(email, password, role) {
         const user = await auth.signIn(email, password, role ?? get().selectedRole ?? 'student');
         const saved = await auth.loadOnboarding(user.id).catch(() => null);
-        set({ user, needsOnboarding: false, ...(saved ? { onboarding: saved } : {}) });
+        set({ user, needsOnboarding: false, sessionEndedAt: null, ...(saved ? { onboarding: saved } : {}) });
         return user;
       },
 
       async signUp(opts) {
         const user = await auth.signUp(opts);
-        set({ user, onboarding: {}, needsOnboarding: true });
+        set({ user, onboarding: {}, needsOnboarding: true, sessionEndedAt: null });
         return user;
       },
 
       async signOut() {
         await auth.signOut();
-        set({ user: null, onboarding: {}, selectedRole: null, needsOnboarding: false });
+        set({ user: null, onboarding: {}, selectedRole: null, needsOnboarding: false, sessionEndedAt: null });
       },
+
+      loseSession(path) { if (get().user) set({ sessionEndedAt: path }); },
 
       previewRole(role) {
         const user = get().user;

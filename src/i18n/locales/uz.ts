@@ -1230,6 +1230,7 @@ export const uz: Translation = {
       showPassword: "Parolni ko‘rsatish",
       hidePassword: "Parolni yashirish",
       badLogin: "Email yoki parol noto'g'ri. Tekshirib ko'ring yoki parolni tiklang.",
+      sessionEnded: "Seans tugadi, hisobingizga qayta kiring. Shu qurilmadagi natijalaringiz saqlangan.",
       notConfirmed: "Email hali tasdiqlanmagan. Emailingizga kelgan havolani bosing.",
       forgot: "Parolni unutdingizmi?",
       forgotTitle: "Parolni tiklash",
