@@ -45,6 +45,13 @@ const BUILT_IN_BOOK = 'Cambridge IELTS 18 — General Training';
 
 interface TestEntry { test: ReadingTest; book: string; label: string }
 
+/** Diagrams of the "Label the diagram" groups, cut from the books: book-test-passage. */
+const DIAGRAMS = new Set(['c11-t1-r2', 'c11-t2-r1', 'c16-t4-r1']);
+const readingDiagram = (book: CambridgeBook, part: number) => {
+  const id = `c${/IELTS (\d+)/.exec(book.title)?.[1]}-t${book.testNumber}-r${part}`;
+  return DIAGRAMS.has(id) ? `/cambridge/reading/${id}.webp` : undefined;
+};
+
 /**
  * Turns a dev-uploaded, heuristically-parsed Cambridge PDF into the same
  * shape Reading.tsx already renders. The parser is a best-effort text
@@ -75,6 +82,7 @@ function devBookToReadingTest(book: CambridgeBook): ReadingTest {
           options: kind === 'tfng' ? (yesNo ? ['Yes', 'No', 'Not Given'] : undefined) : split ? split.options : q.options,
           answers: q.answers ?? [],
           instructions: q.instructions,
+          image: /^label the diagrams?/i.test(q.instructions ?? '') ? p.image ?? readingDiagram(book, p.partNum) : undefined,
         };
       }),
     }],
@@ -435,6 +443,12 @@ function QuestionItem({
       <div className="rounded-xl border border-slate-300 bg-slate-900/[0.04] p-3.5 text-[13px] leading-6 text-slate-800 whitespace-pre-line">
         {q.instructions}
       </div>
+    )}
+    {q.image && (
+      <a href={q.image} target="_blank" rel="noreferrer" className="block">
+        <img lang="en" src={q.image} alt={q.instructions?.split('\n').filter(Boolean).pop()} loading="lazy"
+             className="w-full rounded-xl border border-slate-300 bg-white" />
+      </a>
     )}
     <div className={`rounded-xl p-3.5 border transition
                      ${right ? 'border-emerald-500/60 bg-emerald-500/10'

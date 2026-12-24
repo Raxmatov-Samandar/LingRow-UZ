@@ -24,6 +24,8 @@ export interface ReadingQuestion {
   wordLimit?: number;
   /** Task instructions (and any box/list) shown above this question's group. */
   instructions?: string;
+  /** Picture of a "Label the diagram" group (public URL), shown under the instructions. */
+  image?: string;
 }
 
 export interface ReadingPart {
