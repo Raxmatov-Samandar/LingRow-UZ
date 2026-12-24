@@ -50,7 +50,7 @@ Deno.serve(async (req) => {
       const plan   = params.account?.plan;
       const amount = params.amount;            // tiyin
 
-      const expected = PLAN_PRICE_UZS[plan] * 100;
+      const expected = (PLAN_PRICE_UZS[plan as 'premium' | 'family'] ?? 0) * 100;
       if (!expected || amount !== expected) return rpcError(id, ERR.INVALID_AMOUNT);
 
       const { data: u } = await sb.from('profiles').select('id').eq('id', userId).maybeSingle();

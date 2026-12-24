@@ -57,7 +57,7 @@ Deno.serve(async (req) => {
   if (!row) return Response.json({ error: -5, error_note: 'Order not found' });
 
   const plan = row.raw?.plan;
-  const expected = PLAN_PRICE_UZS[plan];
+  const expected = PLAN_PRICE_UZS[plan as 'premium' | 'family'];
   if (!expected || amount !== expected) {
     return Response.json({ error: -2, error_note: 'Amount mismatch' });
   }

@@ -2,8 +2,7 @@
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { cn } from '@/lib/cn'
-import { codeState, formatCode, PAID_PLANS, plans, type AccessCode, type CodeState } from '@/lib/plan'
-import type { Plan } from '@/types'
+import { codeState, formatCode, PAID_PLANS, planKey, plans, type AccessCode, type CodeState, type PaidPlan } from '@/lib/plan'
 
 const columns = '170px 110px 70px minmax(120px,1fr) 110px minmax(150px,1.2fr) 100px'
 const COLOR: Record<CodeState, string> = { free: 'text-cosmic-mint', used: 'text-slate-300', blocked: 'text-rose-300', expired: 'text-amber-300' }
@@ -12,7 +11,7 @@ const field = 'h-10 rounded-lg border border-white/15 bg-slate-900/70 px-3 text-
 export function CodesTab() {
   const { t } = useTranslation()
   const [rows, setRows] = useState<AccessCode[] | null>(null), [error, setError] = useState<string | null>(null)
-  const [form, setForm] = useState({ plan: 'ielts' as Plan, days: 30, count: 1, note: '', useDays: 90 })
+  const [form, setForm] = useState({ plan: 'premium' as PaidPlan, days: 30, count: 1, note: '', useDays: 90 })
   const [made, setMade] = useState<string[]>([]), [copied, setCopied] = useState(''), [show, setShow] = useState<CodeState | 'all'>('all'), [busy, setBusy] = useState(false)
 
   const run = useCallback(async (action?: () => Promise<unknown>) => {
@@ -40,7 +39,7 @@ export function CodesTab() {
       <p className="mt-1 text-xs leading-relaxed text-slate-300">{t('dev.codes.sub')}</p>
       <form onSubmit={e => void create(e)} className="mt-4 flex flex-wrap items-end gap-3">
         <label className="flex flex-col gap-1 text-xs text-slate-300">{t('dev.codes.plan')}
-          <select value={form.plan} onChange={e => setForm(f => ({ ...f, plan: e.target.value as Plan }))} className={field}>{PAID_PLANS.map(p => <option key={p} value={p}>{t(`ui.par.plan_${p}`)}</option>)}</select>
+          <select value={form.plan} onChange={e => setForm(f => ({ ...f, plan: e.target.value as PaidPlan }))} className={field}>{PAID_PLANS.map(p => <option key={p} value={p}>{t(planKey(p))}</option>)}</select>
         </label>
         {number('days', 366)}{number('count', 200)}{number('useDays', 730)}
         <label className="flex min-w-[180px] flex-1 flex-col gap-1 text-xs text-slate-300">{t('dev.codes.note')}
@@ -68,7 +67,7 @@ export function CodesTab() {
                 return (
                   <div key={r.id} className="grid items-center gap-2 rounded-lg px-2 py-2 text-[13px] text-slate-200 hover:bg-white/[0.04]" style={{ gridTemplateColumns: columns }}>
                     <button type="button" onClick={() => void copy(r.id, [r.code])} title={t('dev.codes.copyOne')} className="text-left font-mono text-white hover:text-cosmic-mint">{copied === r.id ? t('dev.waitlist.copied') : formatCode(r.code)}</button>
-                    <span>{t(`ui.par.plan_${r.plan}`)}</span><span className="tabular-nums">{r.days}</span><span className="break-words">{r.note ?? '—'}</span><span className="tabular-nums">{day(r.use_before)}</span>
+                    <span>{t(planKey(r.plan))}</span><span className="tabular-nums">{r.days}</span><span className="break-words">{r.note ?? '—'}</span><span className="tabular-nums">{day(r.use_before)}</span>
                     <span className={cn('break-all', COLOR[s])}>{t(`dev.codes.s_${s}`)}{r.redeemed_at && ` · ${day(r.redeemed_at)} · ${r.redeemed_email ?? '—'}`}</span>
                     {s === 'used' ? <span /> : <button type="button" onClick={() => void run(() => plans.block(r.id, !r.blocked_at))} className="btn-ghost !px-2 !py-1 !text-xs">{t(r.blocked_at ? 'dev.codes.unblock' : 'dev.codes.block')}</button>}
                   </div>

@@ -624,7 +624,7 @@ export const parentApi = {
 
 export const billing = {
   /** Build a Payme checkout URL. The user is redirected; Payme calls our merchant function. */
-  paymeCheckoutUrl(opts: { userId: string; plan: 'kids'|'teen'|'ielts'|'family'|'corporate'; amountUzs: number }) {
+  paymeCheckoutUrl(opts: { userId: string; plan: 'premium' | 'family'; amountUzs: number }) {
     const merchant = import.meta.env.VITE_PAYME_MERCHANT_ID ?? '';
     const params = new URLSearchParams({
       m: merchant,

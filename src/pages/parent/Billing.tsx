@@ -1,163 +1,84 @@
-import { CreditCard, Check } from 'lucide-react';
-import { useState } from 'react';
+import { CreditCard } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
+import { useQuery } from '@tanstack/react-query';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
+import { CodeBox } from '@/components/ui/CodeBox';
+import { UsageMeter } from '@/components/ui/UsageMeter';
 import { useAuth } from '@/store/auth';
 import { billing } from '@/lib/api';
+import { EMAIL_SUPPORT, mailto } from '@/lib/contacts';
+import { FAMILY_CHILDREN, LIMITS, longDate, planKey, plans } from '@/lib/plan';
 import { PLAN_PRICE_UZS, formatUzs } from '@/lib/pricing';
-import type { Plan } from '@/types';
 
-/** Names and features: ui.par.plan_<id>, ui.par.f_<id>0 … 2. No `ages` = any age. */
-const PLANS: { id: Exclude<Plan, 'free' | 'dtm'>; ages?: string }[] = [
-  { id: 'kids', ages: '10–14' },
-  { id: 'teen', ages: '14–18' },
-  { id: 'ielts', ages: '18–30' },
-  { id: 'family' },
-  { id: 'corporate', ages: '25+' },
-];
+/** The checkout link works only after Payme gives a merchant id and the price is set. */
+const PRICE = PLAN_PRICE_UZS.family;
+const PAY_READY = !!import.meta.env.VITE_PAYME_MERCHANT_ID && !!PRICE;
 
-/** The checkout link works only after Payme gives a merchant id. */
-const PAY_READY = !!import.meta.env.VITE_PAYME_MERCHANT_ID;
-
+/** Parent's tariff: the Family plan covers the first three linked children. */
 export function Billing() {
   const { t } = useTranslation();
   const user = useAuth(s => s.user);
-  const qc = useQueryClient();
-  const [confirmingCancel, setConfirmingCancel] = useState(false);
-
-  const { data: subscription } = useQuery({
-    queryKey: ['billing.subscription'],
-    queryFn: () => billing.getCurrentSubscription(),
-  });
-  const { data: invoices } = useQuery({
-    queryKey: ['billing.invoices'],
-    queryFn: () => billing.getInvoices(),
-  });
-
-  const cancel = useMutation({
-    mutationFn: () => billing.cancelSubscription(),
-    onSuccess: () => {
-      setConfirmingCancel(false);
-      qc.invalidateQueries({ queryKey: ['billing.subscription'] });
-    },
-  });
-
-  function switchTo(planId: Plan) {
-    if (!user) return;
-    const amountUzs = PLAN_PRICE_UZS[planId];
-    const url = billing.paymeCheckoutUrl({ userId: user.id, plan: planId as 'kids'|'teen'|'ielts'|'family'|'corporate', amountUzs });
-    window.location.href = url;
-  }
+  const { data, isError } = useQuery({ queryKey: ['plan'], queryFn: plans.mine });
+  const { data: invoices } = useQuery({ queryKey: ['billing.invoices'], queryFn: () => billing.getInvoices() });
+  const paid = !!data && data.plan !== 'free', children = data?.children ?? [];
 
   return (
     <>
       <Cosmos />
       <AppShell>
-        <Topbar variant="banner" bannerEmoji={<CreditCard size="1em" className="text-cosmic-mint" aria-hidden />} bannerTitle={t('parent.billing.title')} bannerSubtitle={t('parent.billing.subtitle')} />
+        <Topbar variant="banner" bannerEmoji={<CreditCard size="1em" className="text-cosmic-mint" aria-hidden />} bannerTitle={t('plan.title')} bannerSubtitle={t('parent.billing.subtitle')} />
 
-        <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5">
-          <div className="glass-panel p-5">
-            {subscription ? (
-              <>
-                <p className="text-xs text-slate-400">{t('parent.billing.currentPlan')}</p>
-                <p className="text-2xl font-extrabold text-white mt-1 capitalize">
-                  {t(`ui.par.plan_${subscription.plan}`)} · {formatUzs(PLAN_PRICE_UZS[subscription.plan] ?? 0)}{t('ui.par.perMonth')}
-                </p>
-                <p className="text-sm text-slate-300 mt-1">
-                  {t(subscription.cancelAtPeriodEnd ? 'ui.par.cancelsOn' : 'ui.par.renewsOn', { date: new Date(subscription.currentPeriodEnd).toLocaleDateString() })}
-                </p>
-                {!subscription.cancelAtPeriodEnd && (
-                  confirmingCancel ? (
-                    <div className="mt-3 flex items-center gap-2">
-                      <span className="text-xs text-slate-300">{t('ui.par.cancelAsk')}</span>
-                      <button className="btn-mint text-xs px-3 py-1.5" disabled={cancel.isPending}
-                              onClick={() => cancel.mutate()}>
-                        {cancel.isPending ? t('ui.par.cancelling') : t('ui.par.cancelYes')}
-                      </button>
-                      <button className="btn-ghost text-xs px-3 py-1.5" onClick={() => setConfirmingCancel(false)}>{t('ui.par.keep')}</button>
-                    </div>
-                  ) : (
-                    <div className="mt-3">
-                      <button className="btn-ghost text-xs px-4 py-2" onClick={() => setConfirmingCancel(true)}>{t('parent.billing.cancel')}</button>
-                    </div>
-                  )
-                )}
-                {subscription.cancelAtPeriodEnd && (
-                  <p className="mt-3 text-xs text-amber-300">{t('ui.par.wontRenew')}</p>
-                )}
-              </>
-            ) : (
-              <>
-                <p className="text-xs text-slate-400">{t('parent.billing.currentPlan')}</p>
-                <p className="text-2xl font-extrabold text-white mt-1">{t('ui.par.noSub')}</p>
-                <p className="text-sm text-slate-300 mt-1">{t('ui.par.pick')}</p>
-              </>
-            )}
+        <section className="flex min-h-0 flex-1 flex-col gap-4 overflow-auto pb-24 lg:gap-5 lg:pb-6 [&>*]:shrink-0">
+          <div className="grid gap-4 lg:grid-cols-2 lg:gap-5">
+            <div className="glass-panel p-5 sm:p-6" data-testid="plan-now">
+              <h2 className="text-sm text-slate-300">{t('plan.now')}</h2>
+              <p className="mt-1 text-3xl font-extrabold text-white">{data ? t(planKey(data.plan)) : '…'}</p>
+              <p className="mt-1 text-sm text-slate-300">{isError ? t('plan.loadError') : paid && data.until ? t('plan.until', { date: longDate(data.until) }) : t('parent.billing.freeNote')}</p>
+              <h3 className="mt-5 font-bold text-white">{t('parent.billing.children')}</h3>
+              {data && children.length === 0 && <p className="mt-1 text-sm leading-relaxed text-slate-300">{t('parent.billing.noChildren')} <Link className="font-bold text-cosmic-mint underline" to="/parent">{t('parent.billing.linkChild')}</Link></p>}
+              <ul className="mt-3 flex flex-col gap-4">
+                {children.map(c => (
+                  <li key={c.id}>
+                    <UsageMeter label={c.name} usage={c.check} />
+                    <p className="mt-1 text-xs text-slate-300">{t(paid && c.covered ? 'parent.billing.covered' : paid ? 'parent.billing.notCovered' : 'parent.billing.childFree')}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <CodeBox help={t('parent.billing.codeHelp')} />
           </div>
 
-          <div>
-            <h3 className="text-lg font-bold text-white mb-3">{t('parent.billing.available')}</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-              {PLANS.map(p => {
-                const isCurrent = subscription?.plan === p.id && !subscription.cancelAtPeriodEnd;
-                return (
-                  <div key={p.id}
-                       className={`glass-panel p-5 relative flex flex-col gap-3
-                                   ${isCurrent ? 'ring-2 ring-cosmic-mint/50' : ''}`}>
-                    {isCurrent && (
-                      <span className="absolute -top-2 left-1/2 -translate-x-1/2 px-3 py-0.5 text-[10px] font-bold rounded-full
-                                       bg-cosmic-mint text-slate-900">{t('ui.par.current')}</span>
-                    )}
-                    <p className="font-bold text-white">{t(`ui.par.plan_${p.id}`)}</p>
-                    <p className="text-xs text-slate-400">{p.ages ? t('ui.par.ages', { a: p.ages }) : t('ui.par.anyAge')}</p>
-                    <p className="text-xl font-extrabold text-white">
-                      {formatUzs(PLAN_PRICE_UZS[p.id])}<span className="text-xs font-normal text-slate-400">{t('ui.par.perMonth')}</span>
-                    </p>
-                    <ul className="text-xs text-slate-300 flex flex-col gap-1.5 mt-1">
-                      {[0, 1, 2].map(f => <li key={f}><Check size="1em" className="inline-block align-[-0.13em] shrink-0" aria-hidden /> {t(`ui.par.f_${p.id}${f}`)}</li>)}
-                    </ul>
-                    <button
-                      className={isCurrent ? 'btn-ghost mt-auto py-2 text-xs opacity-50 cursor-default' : 'btn-mint mt-auto py-2 text-xs'}
-                      disabled={isCurrent || !PAY_READY}
-                      onClick={() => switchTo(p.id)}
-                    >
-                      {isCurrent ? t('parent.billing.currentPlanBtn') : PAY_READY ? t('parent.billing.switch') : t('plan.paySoon')}
-                    </button>
-                  </div>
-                );
-              })}
+          <div className="glass-panel p-5 sm:p-6">
+            <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+              <h2 className="text-xl font-extrabold text-white">{t('parent.billing.family')}</h2>
+              <p className="text-lg font-extrabold text-white">{PRICE ? <>{formatUzs(PRICE)}<span className="text-xs font-normal text-slate-300">{t('ui.par.perMonth')}</span></> : <span className="text-sm font-bold text-slate-300">{t('parent.billing.priceLater')}</span>}</p>
             </div>
+            <ul className="mt-3 flex max-w-[70ch] list-disc flex-col gap-1.5 pl-5 text-sm leading-relaxed text-slate-200">
+              <li>{t('parent.billing.f_children', { n: FAMILY_CHILDREN })}</li>
+              <li>{t('parent.billing.f_ai', { check: LIMITS.paid.check, chat: LIMITS.paid.chat })}</li>
+              <li>{t('parent.billing.f_free')}</li>
+            </ul>
+            {PAY_READY && user && <a className="btn-mint mt-4 inline-block" href={billing.paymeCheckoutUrl({ userId: user.id, plan: 'family', amountUzs: PRICE! })}>{t('parent.billing.pay')}</a>}
+            <p className="mt-4 max-w-[70ch] text-sm leading-relaxed text-slate-300">{t(PAY_READY ? 'ui.par.secure' : 'plan.where')} {!PAY_READY && <a className="font-bold text-cosmic-mint underline" href={mailto(EMAIL_SUPPORT, 'LingRow tarif')}>{EMAIL_SUPPORT}</a>}</p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            <div className="glass-panel p-5">
-              <h3 className="text-lg font-bold text-white mb-3">{t('parent.billing.paymentMethod')}</h3>
-              <p className="text-sm text-slate-300">
-                {t('ui.par.secure')}
-              </p>
-              <p className="mt-3 text-xs text-slate-400">{t('parent.billing.acceptingNote')}</p>
+          {!!invoices?.length && (
+            <div className="glass-panel p-5 sm:p-6">
+              <h2 className="mb-3 text-lg font-bold text-white">{t('parent.billing.invoices')}</h2>
+              <ul className="flex flex-col gap-2">
+                {invoices.map(inv => (
+                  <li key={inv.id} className="flex items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-sm">
+                    <span className="text-slate-300">{new Date(inv.date).toLocaleDateString()}</span>
+                    <span className="font-bold text-white">{formatUzs(inv.amountUzs)}</span>
+                    <span className="text-xs capitalize text-slate-300">{t(`ui.par.st_${inv.status}`, { defaultValue: inv.status })}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
-
-            <div className="glass-panel p-5">
-              <h3 className="text-lg font-bold text-white mb-3">{t('parent.billing.invoices')}</h3>
-              {!invoices || invoices.length === 0 ? (
-                <p className="text-sm text-slate-400">{t('ui.par.noInvoices')}</p>
-              ) : (
-                <ul className="flex flex-col gap-2">
-                  {invoices.map(inv => (
-                    <li key={inv.id} className="flex items-center justify-between px-3 py-2 rounded-lg bg-white/[0.03] border border-white/10 text-sm">
-                      <span className="text-slate-300">{new Date(inv.date).toLocaleDateString()}</span>
-                      <span className="text-white font-bold">{formatUzs(inv.amountUzs)}</span>
-                      <span className="text-slate-400 text-xs capitalize">{t(`ui.par.st_${inv.status}`, { defaultValue: inv.status })}</span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-          </div>
+          )}
         </section>
       </AppShell>
     </>

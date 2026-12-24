@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import type { TFunction } from 'i18next';
 import { useAuth } from '@/store/auth';
+import { planKey } from '@/lib/plan';
 import { useActivity, type ActivityEvent } from '@/store/activity';
 import { LanguageSwitcher } from '@/components/ui/LanguageSwitcher';
 import type { User } from '@/types';
@@ -250,7 +251,7 @@ function AvatarMenu({ user }: { user: User | null }) {
                 <p className="font-bold text-white text-sm truncate">{user?.name ?? t('ui.layout.guest')}</p>
                 <p className="text-[11px] text-slate-400 truncate">{user?.email ?? '—'}</p>
                 <p className="text-[10px] text-cosmic-mint mt-0.5 capitalize">
-                  {user?.role ? t(`role.${user.role}`) : ''} · {t(`ui.par.plan_${user?.plan ?? 'free'}`)}
+                  {user?.role ? t(`role.${user.role}`) : ''} · {t(planKey(user?.plan ?? 'free'))}
                 </p>
               </div>
             </div>

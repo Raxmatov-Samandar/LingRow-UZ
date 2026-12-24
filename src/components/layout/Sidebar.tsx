@@ -173,7 +173,7 @@ export function Sidebar({ forceExpanded }: Props = {}) {
           return (
             <NavLink
               key={it.to}
-              to={it.to}
+              to={it.to} end={it.to === '/parent'}
               title={collapsed ? label : undefined}
               onClick={closeDrawer}
               className={({ isActive }) =>
