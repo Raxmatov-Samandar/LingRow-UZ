@@ -15,6 +15,8 @@ import { useActivity, type ActivityEvent } from '@/store/activity'
 import { useDtmMock } from '@/store/dtmMock'
 import { useHistorySchool } from '@/store/historySchool'
 import { useEnglishLessons, useMathLessons, useNativeLessons } from '@/store/mathLessons'
+import { useHistory } from '@/lib/path/useLearner'
+import { xpOf } from '@/store/progress'
 
 const dayOf = (ts: number) => new Date(ts).toDateString()
 
@@ -47,6 +49,7 @@ export function DtmStats() {
   const { t } = useTranslation()
   const { by, correct, total, streak } = summarize(useActivity(s => s.events))
   const lastFull = useDtmMock(s => s.results.find(r => r.mode === 'full'))
+  const xp = xpOf(useHistory())
   const math = useMathLessons(s => s.results)
   const english = useEnglishLessons(s => s.results)
   const native = useNativeLessons(s => s.results)
@@ -67,10 +70,11 @@ export function DtmStats() {
       <AppShell>
         <Topbar variant="banner" bannerEmoji="📊" bannerTitle={t('dtm.stats.title')} bannerSubtitle={t('dtm.stats.subtitle')} />
         <section className="flex-1 min-h-0 overflow-auto flex flex-col gap-5 pb-6 [&>*]:shrink-0">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 gap-4 lg:grid-cols-5 [&>*:last-child]:col-span-2 lg:[&>*:last-child]:col-span-1">
             <Tile label={t('dtm.stats.solved')} value={String(total)} />
             <Tile label={t('dtm.stats.accuracy')} value={total ? `${pct(correct, total)}%` : '—'} />
             <Tile label={t('dtm.stats.streak')} value={String(streak)} />
+            <Tile label={t('dashboard.xp')} value={xp.toLocaleString('ru')} />
             <Tile label={t('dtm.stats.lastMock')} value={lastFull ? `${lastFull.score} / ${lastFull.max}` : '—'} />
           </div>
           {total === 0 && <p className="glass-panel p-6 text-center text-sm text-slate-300">{t('dtm.stats.empty')}</p>}

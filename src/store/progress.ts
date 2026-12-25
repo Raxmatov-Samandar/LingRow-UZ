@@ -28,6 +28,9 @@ export function addXp(n: number) {
   saveMemory({ [key]: row((before?.[3] ?? 0) + Math.round(n), before) })
 }
 
+/** DTM mavzusi birinchi marta o'tilganda (75%). */
+export const TOPIC_XP = 20
+
 export function xpOf(history: History): number {
   let sum = 0
   for (const k in history) if (k.startsWith(XP_PREFIX)) sum += history[k][3]

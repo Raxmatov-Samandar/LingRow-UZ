@@ -12,6 +12,7 @@ import { Topbar } from '@/components/layout/Topbar'
 import { learnDtm } from '@/lib/dtmModel'
 import { useActivity } from '@/store/activity'
 import { NOTE_COLORS, useHistorySchool, type NoteColor, type TextNote } from '@/store/historySchool'
+import { addXp, TOPIC_XP } from '@/store/progress'
 import {
   PASS_SHARE, READY_BOOKS, SCHOOL_BOOKS, TF_OPTIONS, bookById, bookTopics, findTopic, isCorrect,
   type SchoolBook, type SchoolQuestion, type SchoolTopic,
@@ -290,8 +291,12 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
     return out
   }, [topic])
 
+  const [won, setWon] = useState(false)
   const submit = () => {
     setSubmitted(true)
+    const first = passed && !passedOf(best)
+    setWon(first)
+    if (first) addXp(TOPIC_XP)
     save(topic.id, correct, total)
     learnDtm(topic.questions.map((q, i) => ({ id: `school-${topic.id}-${i}`, topic: `school-${topic.id}`, ok: isCorrect(q, answers[i]), options: q.kind === 'tf' ? 3 : q.options?.length })))
     log('quiz_submitted', { source: 'dtm_history_school', topic: topic.id, correct, total, passed })
@@ -372,7 +377,7 @@ function TopicView({ book, data, chapter, topic, prev, next }: NonNullable<Retur
                 <p className={`text-lg font-extrabold ${passed ? 'text-emerald-700' : 'text-amber-700'}`}>
                   {t('dtm.history.school.result', { c: correct, n: total })}
                 </p>
-                <p className="text-sm text-slate-700 mt-1">{passed ? t('dtm.history.school.passed') : t('dtm.history.school.failed')}</p>
+                <p className="text-sm text-slate-700 mt-1">{passed ? t('dtm.history.school.passed') : t('dtm.history.school.failed')}{won && <b className="ml-1.5 whitespace-nowrap text-emerald-700">+{TOPIC_XP} XP</b>}</p>
                 <div className="mt-3 flex gap-2 flex-wrap">
                   <button type="button" onClick={retry}
                           className="rounded-lg px-3 py-1.5 text-sm border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 active:scale-[0.97]">

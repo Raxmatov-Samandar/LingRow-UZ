@@ -12,6 +12,7 @@ import { MathCircle, MathGraph } from '@/components/ui/MathGraph'
 import { MATH_TOPICS, mathTopic, type MathBlock, type MathExample, type MathQuestion, type MathTopic } from '@/data/dtm/math'
 import { passedOf } from '@/data/dtm/school'
 import { useMathLessons } from '@/store/mathLessons'
+import { addXp, TOPIC_XP } from '@/store/progress'
 import { useActivity } from '@/store/activity'
 import { learnDtm } from '@/lib/dtmModel'
 
@@ -40,8 +41,12 @@ function Lesson({ topic }: { topic: MathTopic }) {
   const prev = MATH_TOPICS[at - 1]
   const next = MATH_TOPICS[at + 1]
 
+  const [won, setWon] = useState(false)
   const submit = () => {
     setSubmitted(true)
+    const first = passed && !passedOf(best)
+    setWon(first)
+    if (first) addXp(TOPIC_XP)
     save(topic.id, correct, total)
     learnDtm(topic.questions.map((q, i) => ({ id: `${topic.id}-${i}`, topic: topic.id, ok: answers[i] === q.answer })))
     log('quiz_submitted', { source: 'dtm_math', topic: topic.id, correct, total, passed })
@@ -102,7 +107,7 @@ function Lesson({ topic }: { topic: MathTopic }) {
                 <p className={`text-lg font-extrabold ${passed ? 'text-emerald-700' : 'text-amber-700'}`}>
                   {t('dtm.history.school.result', { c: correct, n: total })}
                 </p>
-                <p className="text-sm text-slate-700 mt-1">{passed ? t('dtm.history.school.passed') : t('dtm.math.failed')}</p>
+                <p className="text-sm text-slate-700 mt-1">{passed ? t('dtm.history.school.passed') : t('dtm.math.failed')}{won && <b className="ml-1.5 whitespace-nowrap text-emerald-700">+{TOPIC_XP} XP</b>}</p>
                 <div className="mt-3 flex gap-2 flex-wrap">
                   <button type="button" onClick={retry}
                           className="rounded-lg px-3 py-1.5 text-sm border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 active:scale-[0.97]">
