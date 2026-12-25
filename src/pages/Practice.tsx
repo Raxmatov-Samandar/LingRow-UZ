@@ -19,7 +19,7 @@ import { PRACTICE_SIZE, buildPractice, type PracticeItem } from '@/lib/practice'
 import { guessOf, learn } from '@/lib/skills'
 import { useActivity } from '@/store/activity'
 import { useAuth } from '@/store/auth'
-import { useProgress } from '@/store/progress'
+import { addXp } from '@/store/progress'
 
 const loadAll = async (): Promise<Record<string, LessonData>> => Object.assign({}, ...(await Promise.all([...LEVEL_IDS, 'extra' as const].map(loadLessons))))
 /** Har to'g'ri javobga (ilovadagi mashqlar kabi). */
@@ -92,7 +92,6 @@ function Run({ items, onAgain, onList }: { items: PracticeItem[]; onAgain: () =>
   const [checked, setChecked] = useState<boolean | null>(null)
   const [score, setScore] = useState(0)
   const log = useActivity(s => s.log)
-  const addXp = useProgress(s => s.addXp)
   const nextRef = useRef<HTMLButtonElement>(null)
   const item = items[at]
   useEffect(() => { if (checked !== null) nextRef.current?.focus() }, [checked])

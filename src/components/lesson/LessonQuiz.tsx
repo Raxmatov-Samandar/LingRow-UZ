@@ -20,7 +20,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useActivity } from '@/store/activity'
-import { useProgress } from '@/store/progress'
+import { addXp } from '@/store/progress'
 import { useTranslation } from 'react-i18next'
 import { getLang } from '@/i18n'
 import { sameSense } from '@/lib/sameSense'
@@ -89,7 +89,6 @@ export function LessonQuiz({ open, onClose, vocab, count = 8, title = 'Vocabular
   const questionMs = lessonQuestions ? LESSON_QUESTION_MS : QUESTION_MS
   const { t } = useTranslation()
   const log = useActivity(s => s.log)
-  const addXp = useProgress(s => s.addXp)
 
   const [stage, setStage] = useState<'intro' | 'playing' | 'summary'>('intro')
   const [qIdx, setQIdx] = useState(0)

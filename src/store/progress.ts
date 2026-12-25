@@ -1,44 +1,58 @@
-import { create } from 'zustand';
-import { persist } from 'zustand/middleware';
+// =============================================================================
+// XP va saqlangan so'zlar — hisobniki: ilova va hamma brauzer bitta sonni ko'radi (word_memory, 0041).
+//   - `#xp:<qurilma>` — shu qurilmada yig'ilgan XP (4-o'rinda). Jami XP — hamma qurilmalar yig'indisi,
+//     shuning uchun internetsiz ikki joyda ishlansa ham hech biri yo'qolmaydi va ikki marta sanalmaydi;
+//   - `#saved:<so'z>` — 1 saqlangan, 0 olib tashlangan; oxirgi o'zgarish qoladi.
+// Ilovadagi nusxasi: lib/data/account_rows.dart — qoidani o'zgartirsangiz ikkalasida o'zgartiring.
+// =============================================================================
+import { historyNow, saveMemory, XP_PREFIX, type History, type Memory } from '@/lib/adaptive'
 
-interface ProgressState {
-  xp: number;
-  streak: number;
-  level: number;
-  lastActiveDate: string;
-  addXp: (n: number) => void;
-  pingActive: () => void;
+const SAVED = '#saved:'
+const DEVICE_KEY = 'lr-xp-device'
+
+function device(): string {
+  let id = localStorage.getItem(DEVICE_KEY)
+  if (!id) {
+    id = Array.from(crypto.getRandomValues(new Uint8Array(6)), b => b.toString(16).padStart(2, '0')).join('')
+    localStorage.setItem(DEVICE_KEY, id)
+  }
+  return id
 }
 
-export const useProgress = create<ProgressState>()(
-  persist(
-    (set, get) => ({
-      xp: 0,
-      streak: 0,
-      level: 1,
-      lastActiveDate: new Date().toISOString().slice(0, 10),
+/** Vaqt doim oldinga yuradi: bir lahzadagi ikki o'zgarishning ikkinchisi ham yoziladi. */
+const row = (value: number, before?: Memory): Memory => [1, 1, Math.max(Date.now(), (before?.[2] ?? 0) + 1), value, 0]
 
-      addXp: (n) => set({ xp: get().xp + n }),
+export function addXp(n: number) {
+  if (n <= 0) return
+  const key = XP_PREFIX + device(), before = historyNow()[key]
+  saveMemory({ [key]: row((before?.[3] ?? 0) + Math.round(n), before) })
+}
 
-      pingActive: () => {
-        const today = new Date().toISOString().slice(0, 10);
-        const last  = get().lastActiveDate;
-        if (last === today) return;
-        const yesterday = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
-        set({
-          lastActiveDate: today,
-          streak: last === yesterday ? get().streak + 1 : 1,
-        });
-      },
-    }),
-    {
-      name: 'lr-progress',
-      version: 1,
-      // Until v1 every account started with demo numbers (965 XP, 7 days).
-      migrate: old => {
-        const s = old as Partial<ProgressState>;
-        return { ...s, xp: Math.max(0, (s.xp ?? 965) - 965), streak: 0, level: 1 } as ProgressState;
-      },
-    }
-  )
-);
+export function xpOf(history: History): number {
+  let sum = 0
+  for (const k in history) if (k.startsWith(XP_PREFIX)) sum += history[k][3]
+  return sum
+}
+
+export function savedWordsOf(history: History): Set<string> {
+  const out = new Set<string>()
+  for (const k in history) if (k.startsWith(SAVED) && history[k][3] > 0) out.add(k.slice(SAVED.length))
+  return out
+}
+
+export function setSavedWord(word: string, on: boolean) {
+  const key = SAVED + word
+  if (key.length <= 80) saveMemory({ [key]: row(on ? 1 : 0, historyNow()[key]) })
+}
+
+/** Ilgari XP brauzerniki edi (`lr-progress`): birinchi kirgan hisobga bir marta o'tadi. */
+export function claimOldXp() {
+  const raw = localStorage.getItem('lr-progress')
+  if (!raw) return
+  localStorage.removeItem('lr-progress')
+  try {
+    const { state, version } = JSON.parse(raw) as { state?: { xp?: number }; version?: number }
+    // 1-versiyagacha har hisob 965 namunaviy XP bilan boshlanardi.
+    addXp((state?.xp ?? 0) - (version ? 0 : 965))
+  } catch { /* buzilgan yozuv */ }
+}

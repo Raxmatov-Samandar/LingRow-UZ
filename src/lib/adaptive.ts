@@ -4,7 +4,7 @@
 //   - xato qilingan yoki vaqti kelgan savol har testda har ikkinchi o'rinda qaytadi, qolgani — keraklisi oldinroq;
 //   - akkauntga word_memory (0041) orqali yoziladi, shuning uchun ilova va sayt bitta tarixdan foydalanadi.
 // Kalit: so'zning o'zi yoki `#idiom:…`, `#dna:…`, `#place:…`, `#dtm:…`, `#ex:…`; `#skill:…` — mavzu (lib/skills.ts),
-// `#text:…` — Reading/Listening ko'nikmasi (lib/textSkill.ts).
+// `#text:…` — Reading/Listening ko'nikmasi (lib/textSkill.ts); `#xp:…`, `#saved:…` — store/progress.ts.
 // =============================================================================
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
@@ -90,6 +90,9 @@ interface MemoryState {
   merge: (user: string, rows: Record<string, Memory>) => void
 }
 const EMPTY: History = {}
+export const XP_PREFIX = '#xp:'
+/** Oxirgi vaqtdagi holat yangiroq; XP hisoblagichi esa faqat o'sadi — kattasi. */
+const newer = (k: string, a: Memory, b: Memory) => (k.startsWith(XP_PREFIX) ? a[3] > b[3] : a[2] > b[2])
 const uid = () => useAuth.getState().user?.id ?? 'guest'
 
 export const useMemory = create<MemoryState>()(persist((set) => ({
@@ -97,7 +100,7 @@ export const useMemory = create<MemoryState>()(persist((set) => ({
   /** Har kalitda oxirgi vaqtdagi holat qoladi. */
   merge: (user, rows) => set(s => {
     const own = { ...s.byUser[user] }
-    for (const [k, m] of Object.entries(rows)) if (!own[k] || m[2] > own[k][2]) own[k] = m
+    for (const [k, m] of Object.entries(rows)) if (!own[k] || newer(k, m, own[k])) own[k] = m
     return { byUser: { ...s.byUser, [user]: own } }
   }),
 }), { name: 'lr-memory' }))

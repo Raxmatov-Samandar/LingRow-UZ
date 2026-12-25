@@ -11,7 +11,8 @@ import { useQuery } from '@tanstack/react-query';
 import { gamify, learning } from '@/lib/api';
 import { BarChart, Bar, ResponsiveContainer, XAxis, YAxis, AreaChart, Area } from 'recharts';
 import { useActivity, computeWeeklyStats, type ActivityEvent, type ActivityKind } from '@/store/activity';
-import { useProgress } from '@/store/progress';
+import { xpOf } from '@/store/progress';
+import { useHistory } from '@/lib/path/useLearner';
 
 const ANY_ACTIVITY: ActivityKind[] = ['lesson_completed', 'quiz_submitted', 'writing_submitted', 'speaking_practiced', 'vocab_reviewed'];
 
@@ -37,7 +38,7 @@ export function Stats() {
   const { data: levels }      = useQuery({ queryKey: ['levels'],      queryFn: learning.getLevels });
 
   const events = useActivity(s => s.events);
-  const xp     = useProgress(s => s.xp);
+  const xp     = xpOf(useHistory());
 
   const weekly = useMemo(() => computeWeeklyStats(events), [events]);
   const activityByDay = useMemo(() => dayBuckets(events, ANY_ACTIVITY, 7), [events]);

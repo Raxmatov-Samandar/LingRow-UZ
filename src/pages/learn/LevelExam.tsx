@@ -22,7 +22,7 @@ import { retakeExam, type ExamQuestion } from '@/lib/path/retakeExam'
 import { shuffleOptions } from '@/lib/shuffle'
 import { useActivity } from '@/store/activity'
 import { useAuth } from '@/store/auth'
-import { useProgress } from '@/store/progress'
+import { addXp } from '@/store/progress'
 import { useSteps } from '@/store/steps'
 import type { LessonLevel } from '@/types'
 
@@ -119,7 +119,6 @@ function ExamRun({ level, paper, total, name }: { level: LessonLevel; paper: Exa
   const before = useSteps(s => s.results[`exam:${level}`])
   const save = useSteps(s => s.save)
   const log = useActivity(s => s.log)
-  const addXp = useProgress(s => s.addXp)
   const right = (q: ExamQuestion) => answers[q.id] === q.options[q.correctIndex]
   const all = useMemo(() => sections.flatMap(s => s.questions), [sections])
   const correct = all.filter(right).length

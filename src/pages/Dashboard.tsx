@@ -14,10 +14,10 @@ import { useLevelsPath } from '@/lib/path/usePath';
 import { upcoming, type NextStep } from '@/lib/path/types';
 import { useStreak } from '@/lib/useStreak';
 import { useAuth } from '@/store/auth';
-import { useProgress } from '@/store/progress';
+import { xpOf } from '@/store/progress';
 import { useActivity, type ActivityKind } from '@/store/activity';
 import { ARTICLES, getTodaysArticle } from '@/data/articles/daily-articles';
-import { useArticleFit } from '@/lib/path/useLearner';
+import { useArticleFit, useHistory } from '@/lib/path/useLearner';
 import { useUserArticles } from '@/store/userArticles';
 
 export function Dashboard() {
@@ -117,7 +117,7 @@ function Divider() {
 
 function Totals() {
   const { t } = useTranslation();
-  const xp = useProgress(s => s.xp);
+  const xp = xpOf(useHistory());
   const streak = useStreak();
   return (
     <dl className="grid grid-cols-2 gap-4 px-6 py-5">

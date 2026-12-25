@@ -10,11 +10,13 @@ import { InlineIcon } from '../components/ui/InlineIcon'
 import { useTranslation } from 'react-i18next';
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { Star } from 'lucide-react';
 import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { useActivity } from '@/store/activity';
 import { useMemoryLab } from '@/store/memoryLab';
+import { savedWordsOf, setSavedWord } from '@/store/progress';
 import { learning } from '@/lib/api';
 import {
   CAMBRIDGE_BANK, searchDictionary, ALL_CEFR, ALL_TOPICS,
@@ -56,22 +58,29 @@ export function Vocabulary() {
   const [cefrFilter, setCefr] = useState<Set<CEFR>>(new Set());
   const [topicFilter, setTopic] = useState<Set<string>>(new Set());
   const [selectedId, setSelectedId] = useState<string>(CAMBRIDGE_BANK[0]?.id ?? '');
-  const [saved, setSaved] = useState<Set<string>>(() => {
-    try { return new Set(JSON.parse(localStorage.getItem('lr-saved-words') ?? '[]')); }
-    catch { return new Set(); }
-  });
+  // Saved words belong to the account: the app and the site share one list.
+  const history = useHistory();
+  const saved = useMemo(() => savedWordsOf(history), [history]);
+  const [onlySaved, setOnlySaved] = useState(false);
 
-  // Persist saved words
+  // Until 25.12.2026 they lived in this browser, by Cambridge entry id.
   useEffect(() => {
-    localStorage.setItem('lr-saved-words', JSON.stringify(Array.from(saved)));
-  }, [saved]);
+    const raw = localStorage.getItem('lr-saved-words');
+    if (!raw) return;
+    localStorage.removeItem('lr-saved-words');
+    try {
+      const ids = new Set(JSON.parse(raw) as string[]);
+      for (const e of CAMBRIDGE_BANK) if (ids.has(e.id)) setSavedWord(e.headword, true);
+    } catch { /* damaged copy */ }
+  }, []);
 
   const results = useMemo(() => {
     let list = searchDictionary(query);
+    if (onlySaved) list = list.filter(e => saved.has(e.headword));
     if (cefrFilter.size  > 0) list = list.filter(e => cefrFilter.has(e.cefr));
     if (topicFilter.size > 0) list = list.filter(e => (e.topics ?? []).some(t => topicFilter.has(t)));
     return list;
-  }, [query, cefrFilter, topicFilter]);
+  }, [query, cefrFilter, topicFilter, onlySaved, saved]);
 
   // Words that exist in the other banks but have no full Cambridge entry. They
   // used to be unfindable here, so a search for an academic word came back empty
@@ -87,9 +96,14 @@ export function Vocabulary() {
   }, []);
 
   const extras = useMemo(() => {
-    if (!query.trim() || cefrFilter.size > 0 || topicFilter.size > 0) return [];
-    return lookupWord(query).filter(e => !e.dictId);
-  }, [query, cefrFilter, topicFilter, dictLoaded]);
+    if (cefrFilter.size > 0 || topicFilter.size > 0) return [];
+    if (onlySaved) {
+      const q = query.trim().toLowerCase();
+      return [...saved].filter(w => w.toLowerCase().includes(q)).sort((a, b) => a.localeCompare(b))
+        .flatMap(w => lookupWord(w).find(e => e.en === w) ?? []).filter(e => !e.dictId);
+    }
+    return query.trim() ? lookupWord(query).filter(e => !e.dictId) : [];
+  }, [query, cefrFilter, topicFilter, dictLoaded, onlySaved, saved]);
 
   // Auto-select first result if current selection no longer matches
   useEffect(() => {
@@ -108,11 +122,10 @@ export function Vocabulary() {
   function toggleTopic(t: string) {
     const n = new Set(topicFilter); n.has(t) ? n.delete(t) : n.add(t); setTopic(n);
   }
-  function toggleSaved(id: string, headword: string) {
-    const n = new Set(saved);
-    if (n.has(id)) n.delete(id);
-    else { n.add(id); log('vocab_reviewed', { word: headword, action: 'saved' }); }
-    setSaved(n);
+  function toggleSaved(headword: string) {
+    const on = !saved.has(headword);
+    if (on) log('vocab_reviewed', { word: headword, action: 'saved' });
+    setSavedWord(headword, on);
   }
 
   const wordOfTheDay = CAMBRIDGE_BANK[Math.floor((Date.now() / 86_400_000) % CAMBRIDGE_BANK.length)];
@@ -164,8 +177,13 @@ export function Vocabulary() {
           </div>
 
           <span className="ml-auto text-xs text-slate-400">
-            {results.length} {results.length === 1 ? t('vocab.word') : t('vocab.words')} · {saved.size} {t('vocab.savedCount')}
+            {results.length + (onlySaved ? extras.length : 0)} {results.length === 1 ? t('vocab.word') : t('vocab.words')}
           </span>
+          <button onClick={() => setOnlySaved(v => !v)} aria-pressed={onlySaved} disabled={!saved.size && !onlySaved}
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border transition disabled:opacity-60
+                              ${onlySaved ? 'bg-yellow-300/15 border-yellow-300/45 text-yellow-200' : 'border-white/12 text-slate-200 hover:bg-white/[0.06]'}`}>
+            <Star size={13} fill={onlySaved ? 'currentColor' : 'none'} aria-hidden /> {t('vocab.savedList', { n: saved.size })}
+          </button>
         </div>
 
         {/* Two-column: results + entry */}
@@ -173,7 +191,7 @@ export function Vocabulary() {
           {/* Results list */}
           <aside className="glass-panel p-3 overflow-auto">
             {/* Word of the day */}
-            {!query && cefrFilter.size === 0 && topicFilter.size === 0 && (
+            {!query && !onlySaved && cefrFilter.size === 0 && topicFilter.size === 0 && (
               <div className="rounded-2xl p-4 mb-3 border border-cosmic-mint/30 bg-cosmic-mint/[0.05]">
                 <p className="text-[10px] tracking-[0.2em] text-cosmic-mint mb-1">{t('vocab.wordOfTheDay')}</p>
                 <button onClick={() => setSelectedId(wordOfTheDay.id)} className="text-left w-full">
@@ -195,7 +213,7 @@ export function Vocabulary() {
                   <div className="flex items-center gap-2 mb-0.5">
                     <span className={`px-1.5 py-0.5 rounded text-[9px] font-bold border ${CEFR_COLORS[e.cefr]}`}>{e.cefr}</span>
                     <span lang="en" className="text-sm font-bold text-white truncate">{e.headword}</span>
-                    {saved.has(e.id) && <span className="ml-auto text-yellow-300 text-xs">★</span>}
+                    {saved.has(e.headword) && <span className="ml-auto text-yellow-300 text-xs">★</span>}
                   </div>
                   <p lang={glossLang(e.headword, isRu)} className="text-[11px] text-cosmic-mint truncate">{gloss(e.headword, e.uz, isRu)}</p>
                   <p className="text-[10px] text-slate-500 italic">{e.pron.uk}</p>
@@ -218,6 +236,12 @@ export function Vocabulary() {
                             AWL {e.sublist}
                           </span>
                         )}
+                        <button onClick={() => toggleSaved(e.en)} aria-pressed={saved.has(e.en)}
+                                title={saved.has(e.en) ? t('vocab.removeTitle') : t('vocab.saveTitle')}
+                                aria-label={`${saved.has(e.en) ? t('vocab.removeTitle') : t('vocab.saveTitle')}: ${e.en}`}
+                                className={`shrink-0 p-1 rounded-full transition hover:bg-white/[0.08] ${e.sublist ? '' : 'ml-auto'} ${saved.has(e.en) ? 'text-yellow-300' : 'text-slate-400'}`}>
+                          <Star size={14} fill={saved.has(e.en) ? 'currentColor' : 'none'} aria-hidden />
+                        </button>
                       </div>
                       <p lang={glossLang(e.en, isRu)} className="text-[11px] text-cosmic-mint truncate">{gloss(e.en, e.uz, isRu)}</p>
                       {e.phonetic && <p className="text-[10px] text-slate-500 italic">{e.pos ? `${e.pos} · ` : ''}{e.phonetic}</p>}
@@ -233,11 +257,11 @@ export function Vocabulary() {
             )}
           </aside>
 
-          {/* Entry detail */}
-          <div className="glass-panel p-7 overflow-auto">
-            {entry ? <EntryDetail e={entry} saved={saved.has(entry.id)} onSave={() => toggleSaved(entry.id, entry.headword)} />
+          {/* Entry detail — words from the short dictionary have none, so no empty "not found" pane next to them */}
+          {(entry || extras.length === 0) && <div className="glass-panel p-7 overflow-auto">
+            {entry ? <EntryDetail e={entry} saved={saved.has(entry.headword)} onSave={() => toggleSaved(entry.headword)} />
                    : <div className="grid place-items-center h-full text-slate-300">{t('vocab.noMatches')}</div>}
-          </div>
+          </div>}
         </section>
       </AppShell>
     </>

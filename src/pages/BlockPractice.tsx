@@ -12,7 +12,7 @@ import { Cosmos } from '@/components/layout/Cosmos';
 import { AppShell } from '@/components/layout/AppShell';
 import { Topbar } from '@/components/layout/Topbar';
 import { useActivity } from '@/store/activity';
-import { useProgress } from '@/store/progress';
+import { addXp } from '@/store/progress';
 import { blockPractice, type BlockPart, type BlockResult } from '@/lib/api';
 import { cn } from '@/lib/cn';
 import { shuffle } from '@/lib/shuffle';
@@ -216,7 +216,6 @@ function PracticeRun({ blockId, part }: { blockId: string; part: BlockPart }) {
   const { t } = useTranslation();
   const navigate = useNavigate();
   const log = useActivity(s => s.log);
-  const addXp = useProgress(s => s.addXp);
   const block = DATA.blocks[blockId];
   const listUrl = `/tests/${block.level}`;
   const refreshBlocks = useRefreshBlocks();

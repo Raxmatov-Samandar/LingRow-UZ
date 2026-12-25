@@ -796,7 +796,7 @@ export const ru: Translation = {
     },
     word: 'слово',
     words: 'слов',
-    savedCount: 'сохранено',
+    savedList: 'Сохранённые ({{n}})',
     noMatches: 'Ничего не найдено.',
   },
 

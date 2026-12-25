@@ -12,7 +12,7 @@ import { learnText } from '@/lib/textSkill'
 import { useActivity } from '@/store/activity'
 import { useAuth } from '@/store/auth'
 import { addDone, certNow, countTags, saveWork, today, useCertState } from '@/store/multilevel'
-import { useProgress } from '@/store/progress'
+import { addXp } from '@/store/progress'
 import { useSteps } from '@/store/steps'
 
 export const CERT = '/milliy-sertifikat'
@@ -52,7 +52,7 @@ export function submitSheets(variant: string, sheets: Sheet[], { only, minutes =
       item: mlItem(variant, s.id, i.n), type: s.id, ok, guess: itemGuess(s.part, i), difficulty: partDef(s.id).b, steep: STEEP,
     })), { level })
     countTags(fresh.map(({ i, ok }) => ({ tag: i.tag, ok })))
-    useProgress.getState().addXp(2 * fresh.filter(r => r.ok).length)
+    addXp(2 * fresh.filter(r => r.ok).length)
   }
   remember(Object.fromEntries(rows.map(({ s, i, ok }) => [mistakeKey(variant, s.id, i.n), ok])))
   for (const s of sheets) {
@@ -71,7 +71,7 @@ export function submitMark(variant: string, id: WritingId | SpeakingId, mark: Ml
   saveMemory(markRows(historyNow(), id, mark.mark, useAuth.getState().onboarding.level))
   saveWork(`${variant}-${id}`, { mark, ...(text === undefined ? {} : { text, marked: text }) })
   useSteps.getState().save(stepId(variant, id), Math.round(mark.mark * 2), max * 2)
-  useProgress.getState().addXp(10)
+  addXp(10)
   addDone(id, minutes)
   useActivity.getState().log(skill === 'writing' ? 'writing_submitted' : 'speaking_practiced', { task: `ml-${variant}-${id}`, mark: mark.mark, max })
 }

@@ -13,7 +13,7 @@ import { LESSON_PASS, findBlock, passedAt, type Block, type Level } from '@/lib/
 import { stepAfter } from '@/lib/path/types'
 import { useLevelsPath } from '@/lib/path/usePath'
 import { useActivity } from '@/store/activity'
-import { useProgress } from '@/store/progress'
+import { addXp } from '@/store/progress'
 import { useSteps } from '@/store/steps'
 import { cn } from '@/lib/cn'
 import { exerciseKey, historyNow, remember } from '@/lib/adaptive'
@@ -69,7 +69,6 @@ function LessonView({ level, block, lesson }: { level: Level; block: Block; less
   const best = useSteps(s => s.results[stepId])
   const save = useSteps(s => s.save)
   const log = useActivity(s => s.log)
-  const addXp = useProgress(s => s.addXp)
   const { stages, loading } = useLevelsPath()
   const resultRef = useRef<HTMLDivElement>(null)
 

@@ -799,7 +799,7 @@ export const uz: Translation = {
     },
     word: "so'z",
     words: "so'z",
-    savedCount: 'saqlangan',
+    savedList: 'Saqlanganlar ({{n}})',
     noMatches: 'Topilmadi.',
   },
 

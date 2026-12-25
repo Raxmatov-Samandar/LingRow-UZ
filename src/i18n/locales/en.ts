@@ -809,7 +809,7 @@ export const en = {
     },
     word: 'word',
     words: 'words',
-    savedCount: 'saved',
+    savedList: 'Saved ({{n}})',
     noMatches: 'No matches.',
   },
 

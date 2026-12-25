@@ -3,6 +3,7 @@ import { useEffect } from 'react'
 import { itemMemory } from '@/lib/api'
 import { useMemory, type Memory } from '@/lib/adaptive'
 import { useAuth } from '@/store/auth'
+import { claimOldXp } from '@/store/progress'
 
 const CHUNK = 400
 
@@ -33,6 +34,7 @@ function startSync(user: string): () => void {
   }
   const retry = () => { if (known) schedule(); else pull().catch(() => {}) }
 
+  claimOldXp()
   pull().catch(() => {})
   const off = useMemory.subscribe(schedule)
   window.addEventListener('online', retry)
